@@ -10,7 +10,8 @@
    never posted, and the assessment is completed only to reach its result.
 
    What it proves, on a phone (390x844) and a desktop (1280x800):
-     - the homepage's one question and one button are on the first screen,
+     - the homepage's headline and its first choice (four kinds of care and
+       the six questions) are on the first screen,
        and the words a visitor sees without tapping anything stay under the
        budget (details rows closed, menus closed);
      - a result page keeps its budget too, leads with the level in plain
@@ -286,12 +287,18 @@ async function main() {
       let pathWords = 0;
       for (const part of PATH_PARTS) pathWords += Math.max(0, await ev(VISIBLE_WORDS_IN(part)));
       check(`the way to the six questions shows ${pathWords} words before any tap (budget ${BUDGET.path})`, pathWords <= BUDGET.path);
-      check("the one question is the h1", (await ev(`document.querySelector('h1').textContent`)).replace(/\s+/g, " ").includes("Not sure what kind of help"));
-      check("the h1 is inclusive, not parent-only", (await ev(`document.querySelector('h1').textContent`)).includes("you or someone you love"));
+      /* 25 Dec 2026: the owner approved a new first screen ("I want finding
+         senior living to become the primary purpose of the business"; "Proceed
+         with the homepage"). The h1 now says what the site is for, and the
+         first choice is four kinds of care with the six questions as the
+         fifth. The word budgets are unchanged and the new screen fits them. */
+      check("the h1 says what the site is for", (await ev(`document.querySelector('h1').textContent`)).replace(/\s+/g, " ").includes("Find senior living in Evanston"));
+      check("the h1 is inclusive, not parent-only", !/\b(parent|mom|dad|mother|father)\b/i.test(await ev(`document.querySelector('h1').textContent`)));
       check("the h1 is on the first screen", (await ev(IN_VIEW("h1"))) === "in", await ev(IN_VIEW("h1")));
-      check("the one button is on the first screen", (await ev(IN_VIEW(".hero__actions .btn--primary"))) === "in", await ev(IN_VIEW(".hero__actions .btn--primary")));
-      check("the button says what happens next", (await ev(`document.querySelector('.hero__actions .btn--primary').textContent`)).includes("Start the 6 questions"));
-      check("the hero button is at least 56px tall", (await ev(HEIGHTS(".hero__actions .btn--primary")))[0] >= 56);
+      check("the first choice is on the first screen", (await ev(IN_VIEW(".find"))) === "in", await ev(IN_VIEW(".find")));
+      check("the first choice has four kinds of care and the six questions", (await ev(`document.querySelectorAll('.find__opt').length`)) === 5);
+      check("the way to the six questions says what happens next", (await ev(`document.querySelector('.find__opt--unsure').textContent`)).includes("6 questions"));
+      check("every choice is at least 56px tall", (await ev(HEIGHTS(".find__opt"))).every((h) => h >= 56), String(await ev(HEIGHTS(".find__opt"))));
       check("the hero offers the three shortcuts", await ev(`!!document.querySelector('.hero__skip a[href="#cost"]') && !!document.querySelector('.hero__skip a[href="#paying-nav"]') && !!document.querySelector('.hero__skip a[href="/?tour=form#plan-visit"]')`));
       check("how-it-works has three numbered steps", (await ev(`document.querySelectorAll('.steps__list li').length`)) === 3);
       check("the reading text is 18px or larger", (await ev(FONTS(".hero__lede, .hero__meta--lead, .steps__list p, .quiz__intro, .quiz__privacy, .cat__desc, .cost__plain, .paynav__intro, .lead__p, .about__lead, .more > summary, .narrow-p"))).every((f) => f >= 18));

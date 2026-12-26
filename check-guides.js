@@ -226,6 +226,11 @@ const PRIMARY_HOSTS = [
   // site for its own police and fire services. Named under Tests changed in
   // the review pull request.
   "northfieldil.org",     // Village of Northfield, its own services only
+  // illinoisattorneygeneral.gov added 2026-12-25 by the ESCG worker (ACQ-1776)
+  // under the owner's source rule of 15 Dec 2026: the Illinois Attorney
+  // General, a state office, cited on its own site for its own Senior Citizens
+  // Consumer Fraud Helpline. Named under Tests changed in the review pull request.
+  "illinoisattorneygeneral.gov", // Illinois Attorney General, its own helpline only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -382,6 +387,19 @@ const OWN_SERVICE_SOURCES = {
     // phone only. Named under 'Tests changed' in its review pull request;
     // drop this path and the section that cites it to leave it out.
     "cje.net/wp-content/uploads/2026/06/1622_ADS_CareCollective"],
+
+  // Free and low-cost legal help page (ESCG worker ACQ-1776, 25 Dec 2026):
+  // Legal Aid Chicago, the Center for Disability and Elder Law, CARPLS, Chicago
+  // Volunteer Legal Services, the Chicago Bar Association's Lawyer Referral
+  // Service and Illinois Legal Aid Online, each one's own pages, for its own
+  // service, who it serves, what it costs and how to reach it, never a rule or
+  // a statement of law. Named under 'Tests changed' in its review pull
+  // request; drop this entry and the guide to leave it out.
+  "free-legal-help-older-parent-cook-county": ["legalaidchicago.org/get-help/",
+    "cdelaw.org/legal-help", "cdelaw.org/how-to-qualify-request-help",
+    "carpls.org/services/cook-county-hotline/", "cvls.org/get-legal-help/",
+    "chicagobar.org/CBA/Legal_Help_for_the_Public/Lawyer_Referral_Service.aspx",
+    "illinoislegalaid.org/legal-information/population/senior-60-years-or-older"],
 };
 function isOwnServiceSource(slug, href) {
   const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));
@@ -2154,8 +2172,105 @@ if (fs.existsSync(ROUTINE)) {
    organizations (/for-organizations/) is a fifth page that is not a guide
    and is listed in the sitemap; the checks after this one hold it there and
    keep it a general page. */
+/* 25 Dec 2026. The page /senior-living-evanston/ is built by tools/build_hub.py
+   from data/evanston-communities.json. The owner approved the front door that
+   evening and held the naming of communities until he has checked his
+   employer's outside-activity rules. These checks hold the page to that data
+   and to his rules in both states: held (it names no community) and named
+   (alphabetical order inside each kind, Westminster Place marked on every
+   card). In both: the approved disclosure wording and the homepage's counts. */
+(function evanstonCommunities() {
+  const rootHub = path.join(__dirname, "senior-living-evanston", "index.html");
+  const distHub = path.join(DIST, "senior-living-evanston", "index.html");
+  if (!fs.existsSync(rootHub) || !fs.existsSync(distHub)) {
+    check("Evanston page is built", false, "missing");
+    return;
+  }
+  const hub = read(distHub);
+  const data = JSON.parse(read(path.join(__dirname, "data", "evanston-communities.json")));
+  /* The owner's switch (25 Dec 2026, evening). While it is not true the page
+     names no community; setting it is his decision. */
+  const named = data.names_published === true;
+  const KINDS = [["assisted", "assisted-living"], ["memory", "memory-care"],
+    ["independent", "independent-living"], ["nursing", "nursing-homes"],
+    ["affordable", "affordable-senior-apartments"]];
+  const sortKey = (n) => n.replace(/^The /, "").toLowerCase();
+  const section = (id) => {
+    const at = hub.indexOf('<section class="kind" id="' + id + '"');
+    if (at < 0) return "";
+    return hub.slice(at, hub.indexOf("</section>", at));
+  };
+  const counts = {};
+  for (const [kind] of KINDS) counts[kind] = data.communities.filter((c) => c.kinds[kind]).length;
+  if (named) {
+    const bad = [];
+    for (const [kind, id] of KINDS) {
+      const want = data.communities.filter((c) => c.kinds[kind]).map((c) => c.name);
+      const got = (section(id).match(/<h3 class="place__name">([^<*]+)/g) || [])
+        .map((m) => m.replace(/<h3 class="place__name">/, "").replace(/&dagger;/, "").trim());
+      const sorted = want.slice().sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+      if (JSON.stringify(got) !== JSON.stringify(sorted)) bad.push(id + ": " + got.join(", "));
+    }
+    check("Evanston communities page: same places as the data, alphabetical in each kind",
+      bad.length === 0, bad.slice(0, 3).join(" | "));
+    const wp = (hub.match(/<h3 class="place__name">Westminster Place[^<]*/g) || []);
+    check("Evanston communities page: Westminster Place is marked on every card that names it",
+      wp.length >= 1 && wp.every((m) => m.endsWith("*")), wp.length + " cards");
+  } else {
+    const body = hub.slice(hub.indexOf("<main"), hub.indexOf('id="independent-disclosure"'));
+    const leaked = data.communities.map((c) => c.name).filter((n) => body.includes(n));
+    check("Evanston page, held: it names no community", leaked.length === 0, leaked.join(", "));
+    check("Evanston page, held: no community card and no list of them in its data block",
+      !hub.includes('class="place__name"') && !hub.includes('"itemListElement"'));
+    const n = (id) => { const m = section(id).match(/<span class="kind__n">(\d+) /); return m ? Number(m[1]) : -1; };
+    check("Evanston page, held: the counts are the public lists' counts",
+      n("assisted-living") === counts.assisted && n("memory-care") === counts.memory &&
+      n("nursing-homes") === counts.nursing,
+      [n("assisted-living"), n("memory-care"), n("nursing-homes")].join("/"));
+    check("Evanston page, held: every section links a public list or this guide's own page",
+      ["assisted-living", "memory-care", "independent-living", "nursing-homes"]
+        .every((id) => /<ul class="res__list kind__lists">\s*<li><a /.test(section(id))));
+  }
+  check("Evanston page: same file in the repository and the build", read(rootHub) === hub);
+  check("Evanston page: one h1, canonical, disclosure and sources",
+    (hub.match(/<h1[\s>]/g) || []).length === 1 &&
+    hub.includes('rel="canonical" href="https://evanstonseniorcareguide.com/senior-living-evanston/"') &&
+    hub.includes("I work at Westminster Place") &&
+    hub.includes("currently receives no referral fees or commissions") &&
+    hub.includes("Illinois Department of Public Health") &&
+    hub.includes("Care Compare"));
+  check("Evanston page: no ranking or recommending words",
+    !/\b(best|top-rated|top rated|recommended|we recommend|our pick|#1)\b/i.test(
+      hub.replace(/<script[\s\S]*?<\/script>/g, "").replace(/never[^.]*\./gi, "")
+         .replace(/not[^.]*recommend[^.]*\./gi, "")));
+  const ext = hub.match(/<a [^>]*href="https?:\/\/(?!evanstonseniorcareguide\.com)[^>]*>/g) || [];
+  check("Evanston page: every outside link opens safely (rel noopener)",
+    ext.length > 0 && ext.every((a) => /rel="[^"]*noopener/.test(a)), ext.length + " links");
+  const home = read(path.join(DIST, "index.html"));
+  const tile = (label) => {
+    const m = home.match(new RegExp(label + " <span>(\\d+) "));
+    return m ? Number(m[1]) : -1;
+  };
+  check("homepage tiles carry the data's counts",
+    tile("Assisted living") === counts.assisted && tile("Memory care") === counts.memory &&
+    tile("Nursing home or rehab") === counts.nursing &&
+    (!named || tile("Independent living") === counts.independent),
+    [tile("Assisted living"), tile("Memory care"), tile("Nursing home or rehab")].join("/"));
+  check("homepage, held: it promises no list of communities",
+    named || !/side by side|every community|Evanston&rsquo;s communities/.test(
+      home.slice(home.indexOf('id="top"'), home.indexOf("</header>", home.indexOf('id="top"')))));
+  const guidePages = SLUGS.map((s) => read(path.join(DIST, "guides", s, "index.html")));
+  check("every guide carries the strap once, before its main content, and the next step under its short answer",
+    guidePages.every((h) => (h.match(/<aside class="strap"/g) || []).length === 1 &&
+      h.indexOf('<aside class="strap"') < h.indexOf('<main class="band" id="main">') &&
+      h.includes("bridge__go--find") && h.includes('href="/senior-living-evanston/')));
+})();
+
+/* 25 Dec 2026 (front-door proposal, owner's review): + 6. The page of every
+   Evanston community (/senior-living-evanston/) is a sixth page that is not
+   a guide and is listed in the sitemap. */
 check("sitemap has one url per page",
-  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 5,
+  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 6,
   (sitemap.match(/<url>/g) || []).length + " urls for "
     + SLUGS.length + " guides");
 (function forOrganizations() {
@@ -2647,6 +2762,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "wnpld.org": "Winnetka-Northfield Public Library District",
     // 25 Dec 2026 (ESCG worker, TOWN-PAGES): northfieldil.org joined PRIMARY_HOSTS.
     "northfieldil.org": "Village of Northfield",
+    // 25 Dec 2026 (ESCG worker ACQ-1776): illinoisattorneygeneral.gov joined PRIMARY_HOSTS.
+    "illinoisattorneygeneral.gov": "Illinois Attorney General",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));

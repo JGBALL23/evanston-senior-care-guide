@@ -172,6 +172,125 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Frail Elderly Individual Family Visitation Protection Act (750 ILCS 95) and Probate Act 755 ILCS 5/11a-17,
+    # read on ftp.ilga.gov 26 Dec 2026 (ESCG worker ACQ-1798).
+    "ilcs_visit_1": ('Illinois General Assembly \u2014 750 ILCS 95/1 (Frail Elderly Individual Family Visitation Protection Act, Sec. 1, Short title)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K1.htm'),
+    "ilcs_visit_5": ('Illinois General Assembly \u2014 750 ILCS 95/5 (Frail Elderly Individual Family Visitation Protection Act, Sec. 5, Definitions)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K5.htm'),
+    "ilcs_visit_10": ('Illinois General Assembly \u2014 750 ILCS 95/10 (Frail Elderly Individual Family Visitation Protection Act, Sec. 10, Visitation with frail elderly individuals)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K10.htm'),
+    "ilcs_visit_15": ('Illinois General Assembly \u2014 750 ILCS 95/15 (Frail Elderly Individual Family Visitation Protection Act, Sec. 15, Notice of hospitalization, change in residence, or death)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K15.htm'),
+    "ilcs_visit_20": ('Illinois General Assembly \u2014 750 ILCS 95/20 (Frail Elderly Individual Family Visitation Protection Act, Sec. 20, Commencement of proceeding; notice)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K20.htm'),
+    "ilcs_visit_25": ('Illinois General Assembly \u2014 750 ILCS 95/25 (Frail Elderly Individual Family Visitation Protection Act, Sec. 25, Applicability)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K25.htm'),
+    "ilcs_poa_2_10": ('Illinois General Assembly \u2014 755 ILCS 45/2-10 (Illinois Power of Attorney Act, Agency-court relationship)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500450K2-10.htm'),
+    "ilcs_probate_11a_17": ('Illinois General Assembly \u2014 755 ILCS 5/11a-17 (Probate Act, Duties of personal guardian)',
+                            'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K11a-17.htm'),
+    # Emergency Contact and Caregiver Advise, Record, and Enable Act (210 ILCS 91, as amended by
+    # P.A. 104-46, eff. 1-1-26), read on ftp.ilga.gov 26 Dec 2026 (ESCG worker ACQ-1788).
+    "ilcs_care_30": ('Illinois General Assembly \u2014 210 ILCS 91/30 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 30, No private right of action)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K30.htm'),
+    "ilcs_hla_3": ('Illinois General Assembly \u2014 210 ILCS 85/3 (Hospital Licensing Act, Definitions)',
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000850K3.htm'),
+    "ilcs_care_5": ('Illinois General Assembly \u2014 210 ILCS 91/5 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 5, Definitions)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K5.htm'),
+    "ilcs_care_10": ('Illinois General Assembly \u2014 210 ILCS 91/10 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 10, Opportunity to designate an emergency contact and a caregiver)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K10.htm'),
+    "ilcs_care_14": ('Illinois General Assembly \u2014 210 ILCS 91/14 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 14, Notice to designated emergency contact)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K14.htm'),
+    "ilcs_care_15": ('Illinois General Assembly \u2014 210 ILCS 91/15 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 15, Notice to designated caregiver)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K15.htm'),
+    "ilcs_care_20": ('Illinois General Assembly \u2014 210 ILCS 91/20 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 20, Instruction to designated caregiver)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K20.htm'),
+    "ilcs_care_25": ('Illinois General Assembly \u2014 210 ILCS 91/25 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 25, Non-interference with health care directives)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K25.htm'),
+    # Added 25 Dec 2026 (ESCG worker) for the Aid and Attendance guide's free-help paragraph.
+    "va_accredited_faq": ('VA.gov \u2014 VA accredited representative FAQs',
+                          'https://www.va.gov/resources/va-accredited-representative-faqs/'),
+    "idva_service_offices": ('Illinois Department of Veterans\u2019 Affairs \u2014 Veteran Service Officers',
+                             'https://veterans.illinois.gov/serviceoffices.html'),
+    # Free and low-cost legal help page (ESCG worker ACQ-1776, 25 Dec 2026):
+    # each organisation's own page, for its own service, who it serves, what it
+    # costs and how to reach it (OWN_SERVICE_SOURCES), never a rule of law.
+    "lac_how_help": ('Legal Aid Chicago \u2014 How Can We Help?, read 25 Dec 2026',
+                     'https://www.legalaidchicago.org/get-help/how-can-we-help/'),
+    "lac_apply": ('Legal Aid Chicago \u2014 How Do I Apply for Legal Aid?, read 25 Dec 2026',
+                  'https://www.legalaidchicago.org/get-help/how-do-i-apply-for-legal-aid/'),
+    "cdel_qualify_request": ('Center for Disability and Elder Law \u2014 How to Qualify & Request Help, read 25 Dec 2026',
+                             'https://www.cdelaw.org/how-to-qualify-request-help'),
+    "carpls_hotline": ('CARPLS \u2014 Cook County Legal Hotline, read 25 Dec 2026',
+                       'https://carpls.org/services/cook-county-hotline/'),
+    "cvls_what": ('Chicago Volunteer Legal Services \u2014 What We Do, read 25 Dec 2026',
+                  'https://www.cvls.org/get-legal-help/what-we-do/'),
+    "cvls_how": ('Chicago Volunteer Legal Services \u2014 How to Obtain Our Help, read 25 Dec 2026',
+                 'https://www.cvls.org/get-legal-help/how-to-obtain-our-help/'),
+    "cba_lrs": ('The Chicago Bar Association \u2014 Lawyer Referral Service, read 25 Dec 2026',
+                'https://www.chicagobar.org/CBA/Legal_Help_for_the_Public/Lawyer_Referral_Service.aspx'),
+    "ilao_seniors": ('Illinois Legal Aid Online \u2014 Senior (60 years or older), read 25 Dec 2026',
+                     'https://www.illinoislegalaid.org/legal-information/population/senior-60-years-or-older'),
+    "gac_las": ('Illinois Guardianship and Advocacy Commission \u2014 Legal Advocacy Service',
+                'https://gac.illinois.gov/las.html'),
+    "gac_osg": ('Illinois Guardianship and Advocacy Commission \u2014 Office of State Guardian',
+                'https://gac.illinois.gov/osg.html'),
+    "ag_senior": ('Illinois Attorney General \u2014 Senior Advocacy',
+                  'https://www.illinoisattorneygeneral.gov/rights-of-the-people/senior-advocacy/'),
+    # Bill or denial looks wrong: free help, ported from drafts with parent-medical-bill-or-insurance-denial-free-help-illinois (ESCG worker ACQ-1794, 25 Dec 2026).
+    "idoi_external_review": ('Illinois Department of Insurance \u2014 How to File an External Review',
+                             'https://idoi.illinois.gov/consumers/file-an-external-review.html'),
+    "mc_appeals": ('Medicare.gov \u2014 Filing an appeal',
+                   'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals'),
+    "mc_appeals_om": ('Medicare.gov \u2014 Appeals in Original Medicare',
+                      'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare'),
+    "mc_appeals_plans": ('Medicare.gov \u2014 Appeals in Medicare health plans',
+                         'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/medicare-health-plans'),
+    "mc_claims": ('Medicare.gov \u2014 Filing a claim',
+                  'https://www.medicare.gov/providers-services/claims-appeals-complaints/claims'),
+    "mc_msp_basics": ('Medicare.gov \u2014 Medicare Savings Programs (2026 limits)',
+                      'https://www.medicare.gov/basics/costs/help/medicare-savings-programs'),
+    # Ported from drafts with new-guardian-of-parent-illinois (ESCG worker ACQ-1777, 25 Dec 2026).
+    "gac_forms": ('Illinois Guardianship and Advocacy Commission \u2014 Forms (Guardian of a Person)',
+                  'https://gac.illinois.gov/forms.html'),
+    "gac_trainings": ('Illinois Guardianship and Advocacy Commission \u2014 Guardianship Trainings',
+                      'https://gac.illinois.gov/osg/guardianshiptrainings.html'),
+    "gac_factsheet": ('Illinois Guardianship and Advocacy Commission \u2014 Guardianship Fact Sheet',
+                      'https://gac.illinois.gov/osg/guardianship-fact-sheet.html'),
+    "gac_resources": ('Illinois Guardianship and Advocacy Commission \u2014 Resources for Guardians',
+                      'https://gac.illinois.gov/resourcesforguardians.html'),
+    # Ported from drafts with illinois-medicaid-immigrant-parent-care (ESCG worker ACQ-1777, 25 Dec 2026).
+    "hfs_noncitizen_changes": ('Illinois HFS \u2014 Medicaid Changes (If You do NOT have United States Citizenship)',
+                               'https://hfs.illinois.gov/medicalclients/medicaidguide/changes.html'),
+    "hfs_immigrant_benefits": ('Illinois HFS \u2014 Health Benefits for Immigrants',
+                               'https://hfs.illinois.gov/medicalclients/healthbenefitsforimmigrants.html'),
+    "hfs_hbis": ('Illinois HFS \u2014 Health Benefits for Immigrant Seniors',
+                 'https://hfs.illinois.gov/medicalclients/healthbenefitsforimmigrants/healthbenefitsforimmigrantseniors.html'),
+    "hfs_hbis_faq": ('Illinois HFS \u2014 Health Benefits for Immigrant Adults and Seniors: Frequently Asked Questions',
+                     'https://hfs.illinois.gov/medicalclients/healthbenefitsforimmigrants/healthbenefitsforimmigrantseniors/hbiafaq.html'),
+    # Ported from drafts with leave-nursing-home-go-home-medicaid-illinois (ESCG worker ACQ-1777, 25 Dec 2026).
+    "hfs_mfp_home": ('Illinois HFS \u2014 Pathways to Community Living (Money Follows the Person)',
+                     'https://hfs.illinois.gov/medicalprograms/mfp.html'),
+    "hfs_mfp_overview": ('Illinois HFS \u2014 Pathways to Community Living: Overview',
+                         'https://hfs.illinois.gov/medicalprograms/mfp/overview.html'),
+    "hfs_mfp_participants": ('Illinois HFS \u2014 Pathways to Community Living: Information for Participants',
+                             'https://hfs.illinois.gov/medicalprograms/mfp/participants.html'),
+    "hfs_mfp_coordinator": ('Illinois HFS \u2014 Pathways to Community Living: Transition Coordinator',
+                            'https://hfs.illinois.gov/medicalprograms/mfp/transition.html'),
+    "hfs_mfp_colbert": ('Illinois HFS \u2014 Colbert v Quinn',
+                        'https://hfs.illinois.gov/medicalprograms/mfp/colbert.html'),
+    "hfs_mfp_referral": ('Illinois HFS \u2014 Facility Transition Referral',
+                         'https://mfp.hfs.illinois.gov/mfpreferral.aspx'),
+    # Ported from drafts with illinois-tax-on-parent-retirement-income (ESCG worker ACQ-1777, 25 Dec 2026).
+    "idor_pension": ('Illinois Department of Revenue \u2014 Social Security benefits and certain retirement plans',
+                     'https://tax.illinois.gov/individuals/pension.html'),
+    "idor_pub120": ('Illinois Department of Revenue \u2014 Publication 120, Retirement Income (December 2025)',
+                    'https://tax.illinois.gov/research/publications/pubs/retirement-income.html'),
+    "irs_tc423": ('IRS \u2014 Topic no. 423, Social Security and equivalent Railroad Retirement benefits',
+                  'https://www.irs.gov/taxtopics/tc423'),
+    "irs_p915": ('IRS \u2014 Publication 915 (2026), Social Security and Equivalent Railroad Retirement Benefits',
+                 'https://www.irs.gov/publications/p915'),
     "dph_complaints": ('Illinois Department of Public Health \u2014 File a Health Care Complaint',
                        'https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html'),
     "dph_complaint_form": ('Illinois Department of Public Health \u2014 Health Care Facilities Complaint Form (PDF)',
@@ -3058,7 +3177,7 @@ GUIDES = [
         "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "medicare_choose_nh", "cms_sff_list", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210", "ilcs_nh_3_304_2", "ilcs_nh_3_304_1",
                         "ilcs_nh_aa", "ilcs_nh_a", "ilcs_nh_b", "ilcs_nh_c",
                         "ilcs_al_10", "idph_al_div", "ilcs_al_110", "iac_al_1020",
-                        "ilcs_alz_15", "idph_ltc_report_2025"),
+                        "ilcs_alz_15", "idph_ltc_report_2025", "hfs_slp"),
         "body": [
             ("Start with what each part is licensed as", [
                 "<p>Illinois licenses nursing homes and assisted living under "
@@ -3187,7 +3306,11 @@ GUIDES = [
                 "Public Health licenses it, and the law calls for an unannounced state "
                 "visit to each establishment every year. Check that the community "
                 "appears on the department&rsquo;s online list of licensed establishments, "
-                "linked from its assisted living page. Then ask to see its most recent "
+                "linked from its assisted living page. A supportive living community, "
+                "Illinois&rsquo;s Medicaid alternative to nursing home care, is not "
+                "licensed under that law and will not be on that list; the Illinois "
+                "Department of Healthcare and Family Services runs the Supportive Living "
+                "Program. Then ask to see its most recent "
                 "state survey results and any statement of correction still in "
                 "effect. Illinois rules require it to make these available for review. "
                 "The rule is written for residents, so a community may not have to "
@@ -3244,8 +3367,10 @@ GUIDES = [
                 "violation type tells you which you are reading.</li>"
                 "<li><strong>Check whether it recurred.</strong> Correction is normal. "
                 "Repetition is the problem.</li>"
-                "<li><strong>Read absence carefully.</strong> A community missing from "
-                "one quarter&rsquo;s report had no state action listed that quarter. "
+                # 26 Dec 2026 (ESCG worker ACQ-1818, per ops/reviews/check-a-place-yourself.md):
+                # the quarterly report covers nursing homes only; supportive living added above.
+                "<li><strong>Read absence carefully.</strong> A nursing home missing from "
+                "one quarter&rsquo;s report of violators had no state action listed that quarter. "
                 "That is not the same as a clean record.</li>"
                 "<li><strong>Take it with you.</strong> Print the record and ask the "
                 "community about a specific finding on your visit. How they answer tells "
@@ -3970,6 +4095,25 @@ GUIDES = [
                 "may file anonymously or leave contact information to receive written "
                 "notice of the outcome. Describing who, what, when, where and how gives "
                 "investigators the most to work with.</p>",
+                # 25 Dec 2026 (ESCG worker ACQ-1790, demand study 2 row 7): the same
+                # registry for a hospital, hospice or dialysis unit, read on IDPH's
+                # complaints page that day.
+                "<p><strong>A hospital, hospice or dialysis unit.</strong> The same "
+                "registry takes complaints about other health care providers. IDPH&rsquo;s "
+                "complaints page says the complaints submitted through its site are "
+                "limited to &ldquo;hospitals, home health agencies, hospices, end-stage "
+                "renal dialysis units, ambulatory surgical treatment centers&rdquo; and "
+                "other providers it lists; for those, a complaint can also be filed online "
+                "through the department&rsquo;s OHCR Portal, as well as by the hotline or "
+                "the form. To check on a complaint that is not about long-term care, the "
+                "page gives the Division of Health Care Facilities and Programs at "
+                "217-782-7412, which it says is not a toll-free call.</p>",
+                "<p>The same page sends some concerns elsewhere: insurance billing issues "
+                "to the Illinois Department of Insurance at 877-527-9431 or 866-445-5364; "
+                "Medicare billing problems to a Medicare Customer Services Representative "
+                "at 800-633-4227 or to the Department of Insurance at 800-548-9034; and "
+                "issues with licensed personnel to the Illinois Department of Financial "
+                "and Professional Regulation at 312-814-6910.</p>",
                 "<p><strong>From 1 January 2027</strong>, Illinois nursing homes also "
                 "have a reporting duty of their own (the Act and the bill&rsquo;s "
                 "status page were read on 17 December 2026). Public Act 104-0778 adds "
@@ -5026,7 +5170,7 @@ GUIDES = [
         "bridge": ("Qualifying for a VA pension tells you that your parent can get help "
                "paying for care. It does not tell you which level of care their health "
                "actually calls for."),
-        "reviewed": "2026-12-16",
+        "reviewed": "2026-12-25",
         "listed": "2026-10-29",
         "title": "Does the VA Pay for Senior Care? Aid and Attendance, Explained",
         "h1": "Does the VA pay for senior care? Aid and Attendance, explained",
@@ -5048,7 +5192,7 @@ GUIDES = [
                    "guide will not calculate what any one family would actually "
                    "receive."),
         "sources": srcs("va_aa", "va_elig", "va_rates", "va_survivors",
-                        "va_survivors_rates", "va_apply", "va_90"),
+                        "va_survivors_rates", "va_apply", "va_90", "va_accredited_faq", "idva_service_offices"),
         "body": [
             ("What Aid and Attendance and Housebound actually are", [
                 "<p>Many Evanston families have a veteran parent and no idea this exists, "
@@ -5199,6 +5343,22 @@ GUIDES = [
                 "<li>Bring the completed form to a VA regional office in person.</li>"
                 "<li>Get help from an accredited attorney, claims agent, or Veterans "
                 "Service Organization representative.</li></ul>",
+                # 25 Dec 2026 (ESCG worker, demand study 2 row 10): free help and
+                # when a fee is allowed, from VA.gov's accredited representative FAQs
+                # and the Illinois Department of Veterans' Affairs' service offices page.
+                "<p><strong>Free help, and when a fee is allowed.</strong> VA.gov says: "
+                "&ldquo;The services that an accredited VSO representative provides on "
+                "your VA benefit claim are always free.&rdquo; It says an accredited "
+                "attorney or claims agent can charge fees only after VA has made a "
+                "decision on the initial claim, has received a fee agreement signed by "
+                "both the claimant and the attorney or claims agent, and has received VA "
+                "Form 21-22a appointing them as representative. In Illinois, the "
+                "Department of Veterans&rsquo; Affairs says: &ldquo;Our VSOs are trained "
+                "and accredited by the US Department of Veterans Affairs to provide free "
+                "assistance to veterans and their dependents and survivors.&rdquo; That "
+                "includes applying for federal and state benefits. Its Veteran Service "
+                "Officers page links to a county list of its offices and to a VSO "
+                "Support Request form for asking a VSO to contact you.</p>",
                 "<p>Aid and Attendance or Housebound specifically also needs VA Form "
                 "21-2680, &ldquo;Examination for Housebound Status or Permanent Need for "
                 "Regular Aid and Attendance,&rdquo; completed in part by a medical "
@@ -33545,6 +33705,1022 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "blocked-from-visiting-elderly-parent-illinois",
+        "reviewed": "2026-12-26",
+        "title": "Someone Won't Let You Visit Your Elderly Parent? Illinois Law",
+        "h1": "Someone won't let me visit my elderly parent. What can I do in Illinois?",
+        "desc": ("When a relative caring for a parent over 60 at home, or a private guardian, "
+                 "blocks visits, Illinois lets close family ask a court. Who can ask, what it weighs."),
+        "intent": "illinois cannot visit elderly parent caregiver blocking visitation petition court guardian kasem law family member",
+        "bridge": ("Getting to see your parent again is a different question from knowing what "
+                   "kind of care your parent needs now."),
+        "answer": ("<strong>Illinois lets you ask a court, in two cases.</strong> If the person "
+                   "keeping you away is a family member who provides in-home care to your "
+                   "parent, your parent is over 60 and a court finds them functionally impaired, "
+                   "the Frail Elderly Individual Family Visitation Protection Act lets a family "
+                   "member file a verified petition, and the court may order the visits it deems "
+                   "reasonable; that Act does not apply if your parent has a guardian or the "
+                   "relative is acting under a power of attorney. If your parent has a "
+                   "court-appointed guardian other than a public guardian or the State&rsquo;s own "
+                   "guardian office, the Probate Act lets an adult child, spouse, adult grandchild, "
+                   "parent or adult sibling petition the court the same way. In both cases the court will not "
+                   "order visits if your parent has capacity to decide about visits and says they "
+                   "do not want them. This guide reports the statutes; it is not legal advice."),
+        "sources": srcs("ilcs_visit_1", "ilcs_visit_5", "ilcs_visit_10", "ilcs_visit_15",
+                        "ilcs_visit_20", "ilcs_visit_25", "ilcs_probate_11a_17", "ilcs_poa_2_10"),
+        "body": [
+            ("When a family caregiver keeps you away", [
+                "<p>The Frail Elderly Individual Family Visitation Protection Act, which the "
+                "statute says may also be referred to as the Kasem/Baksys Visitation Law, took "
+                "effect on 1 January 2019. Its Section 10 says: &ldquo;If a family caregiver "
+                "unreasonably prevents a family member from visiting the frail elderly "
+                "individual, the court, upon a verified petition by the family member, may "
+                "order the family caregiver to permit such visitation as the court deems "
+                "reasonable and appropriate under the circumstances.&rdquo;</p>",
+                "<p>The words have set meanings in the Act. A &ldquo;Family caregiver&rdquo; is "
+                "&ldquo;an adult family member who is a provider of in-home care to a frail "
+                "elderly individual.&rdquo; A family member is the spouse, adult child, adult "
+                "grandchild, or other close relative. A frail elderly individual is an adult "
+                "over 60 whom a court determines to be functionally impaired, because the "
+                "person cannot perform at least 2 activities of daily living without "
+                "substantial human assistance, or because a cognitive or other mental "
+                "impairment means the person needs substantial supervision to avoid a serious "
+                "health or safety hazard. So the Act is about a relative who provides "
+                "in-home care.</p>",
+            ]),
+            ("What the court weighs, and when it says no", [
+                "<p>At the hearing, the court considers the nature and extent of your "
+                "parent&rsquo;s functional impairment, your parent&rsquo;s previously expressed "
+                "preferences about visits with you, the history of visits between you, the "
+                "opinions of family members and the family caregiver, and anything else it "
+                "deems appropriate.</p>",
+                "<p>The court shall not allow visitation if it finds that your parent "
+                "&ldquo;has capacity to evaluate and communicate decisions regarding "
+                "visitation and expresses a desire to not have visitation with the "
+                "petitioner&rdquo;, or that visitation is not in your parent&rsquo;s best "
+                "interests. The court may appoint a guardian ad litem for your parent, and "
+                "must if your parent does not appear at the hearing or cannot because of "
+                "hardship. The petitioner pays the guardian ad litem&rsquo;s court-awarded "
+                "compensation, unless the court grants the petition and finds the family "
+                "caregiver acted maliciously in denying visits, in which case the caregiver "
+                "pays.</p>",
+            ]),
+            ("Filing, notice, and what an order can add", [
+                "<p>The case is brought &ldquo;in the court of the county in which the frail "
+                "elderly individual resides.&rdquo; Your parent and the family caregiver must be "
+                "personally served with the petition and a summons not less than 14 days before "
+                "the hearing, and you must mail notice of the hearing to any other family "
+                "members not less than 14 days before it.</p>",
+                "<p>If the court grants visits, it may also order the family caregiver to use "
+                "reasonable efforts to notify you of your parent&rsquo;s hospitalization, "
+                "admission to a healthcare facility, change in permanent residence, or "
+                "death.</p>",
+            ]),
+            ("If your parent has a guardian, or an agent under a power of attorney", [
+                "<p>Section 25 says the Act does not apply if your parent is under guardianship "
+                "under the Probate Act, or if the family caregiver is acting as agent, or at the "
+                "direction of an agent, under a power of attorney under the Illinois Power of "
+                "Attorney Act.</p>",
+                "<p><strong>A guardian.</strong> The Probate Act, Section 11a-17(g)(2), says: "
+                "&ldquo;If a guardian unreasonably prevents an adult child, spouse, adult "
+                "grandchild, parent, or adult sibling of the ward from visiting the ward, the "
+                "court, upon a verified petition, may order the guardian to permit visitation "
+                "between the ward and the adult child, spouse, adult grandchild, parent, or "
+                "adult sibling.&rdquo; Here too the court shall not allow visitation if your "
+                "parent has capacity to evaluate and communicate decisions about visits and "
+                "expresses a desire not to have visits with you. That subsection does not "
+                "apply to duly appointed public guardians or the State&rsquo;s own guardian "
+                "office.</p>",
+                "<p><strong>An agent under a power of attorney.</strong> The Illinois Power of "
+                "Attorney Act, Section 2-10, lets any interested person, which includes the "
+                "principal&rsquo;s spouse, parent or descendant, petition the court; with a "
+                "finding that the principal lacks either the capacity to control or the capacity "
+                "to revoke the agency, the court may review the agent&rsquo;s conduct. If it finds "
+                "that the agent&rsquo;s action or inaction, &ldquo;including restricting or not "
+                "allowing an interested person to have reasonable visitation with the "
+                "principal&rdquo;, has caused or threatens substantial harm to the "
+                "principal&rsquo;s person or property in a manner not authorized or intended by "
+                "the principal, it may order a guardian to exercise the principal&rsquo;s powers "
+                "under the agency, including revoking it, or enter other orders in the "
+                "principal&rsquo;s best interests.</p>",
+                "<p><strong>Anyone else.</strong> These provisions are about a family caregiver, "
+                "a guardian and an agent under a power of attorney. This guide does not cover "
+                "visits blocked by anyone else, such as a care facility.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If you believe your parent is being abused, neglected or exploited, see "
+                '<a href="/guides/illinois-elder-abuse-reporting/">how to report elder abuse '
+                "in Illinois</a>. For how guardianship works, see "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">when a '
+                "parent refuses to move and guardianship comes up</a>.</p>",
+                "<p>If you are worried about your parent&rsquo;s care, the free "
+                '<a href="/">six-question assessment</a> on this site can help you think '
+                "through what level of care fits your parent now. It asks for no name, no "
+                "email and no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "hospital-caregiver-designation-illinois",
+        "reviewed": "2026-12-26",
+        "title": "Can I Be Named My Parent's Caregiver at an Illinois Hospital?",
+        "h1": "Can I be named my parent's caregiver at the hospital in Illinois, so they tell me things?",
+        "desc": ("Illinois general acute care hospitals, other than federal ones such as the VA, "
+                 "must offer an inpatient the chance to name an emergency contact and a caregiver."),
+        "intent": "illinois hospital designate caregiver emergency contact care act discharge notice parent inpatient family told",
+        "bridge": ("Being named at the hospital is a different question from knowing what "
+                   "level of care your parent will need after it."),
+        "answer": ("<strong>Yes, if your parent (or their legal representative) names you.</strong> "
+                   "Under the Illinois Emergency Contact and Caregiver Advise, Record, and Enable "
+                   "Act, a general acute care hospital must give each inpatient the opportunity to "
+                   "designate an emergency contact, including the opportunity to authorize the "
+                   "hospital to share protected health information with that person, and a "
+                   "caregiver before discharge home or transfer. A named caregiver is told of the "
+                   "discharge or transfer, unless your parent says not to, and before a discharge "
+                   "home the hospital consults the caregiver on a discharge plan. Being named "
+                   "does not oblige you to give any care. The choice is your parent&rsquo;s, or "
+                   "their legal representative&rsquo;s."),
+        "sources": srcs("ilcs_care_5", "ilcs_care_10", "ilcs_care_14", "ilcs_care_15",
+                        "ilcs_care_20", "ilcs_care_25", "ilcs_care_30", "ilcs_hla_3"),
+        "body": [
+            ("Two things your parent can name: an emergency contact and a caregiver", [
+                "<p>Section 10 of the Act says that following admission as an inpatient, "
+                "&ldquo;a hospital shall provide each patient or, if applicable, the "
+                "patient's legal representative with an opportunity to designate&rdquo; "
+                "(1) an emergency contact, &ldquo;including the opportunity to authorize "
+                "the hospital to share protected health information with the patient's "
+                "emergency contact&rdquo;, and (2) a caregiver, before the patient&rsquo;s "
+                "discharge to the patient&rsquo;s residence or transfer to another facility. "
+                "These are two separate choices: naming you as the emergency contact is not "
+                "the same as authorizing the hospital to share your parent&rsquo;s health "
+                "information with you.</p>",
+                "<p>The Act covers a hospital that provides general acute care and is "
+                "licensed under the Hospital Licensing Act or operated under the University "
+                "of Illinois Hospital Act. The Hospital Licensing Act&rsquo;s definition of a "
+                "hospital leaves out facilities maintained by the federal government or its "
+                "agencies, so a federal hospital, such as a VA medical center, is outside this "
+                "Act. Its definition of &ldquo;Patient&rdquo; is an "
+                "individual admitted as an inpatient; it excludes a pediatric patient and "
+                "&ldquo;a patient who is not capable of designating a caregiver due to a "
+                "health care condition or other circumstances, as determined by the health "
+                "care provider.&rdquo; A caregiver may be, among others, &ldquo;a relative, "
+                "spouse, partner, friend, or neighbor.&rdquo;</p>",
+            ]),
+            ("If your parent is unconscious, or changes their mind", [
+                "<p>If a patient is unconscious or otherwise incapacitated, the hospital "
+                "must give the patient or the patient&rsquo;s legal representative the "
+                "opportunity to designate an emergency contact and a caregiver &ldquo;within "
+                "a timeframe deemed appropriate by the attending physician or other licensed "
+                "health care provider.&rdquo; The Act defines a legal representative as a "
+                "personal representative having designated legal status, &ldquo;including an "
+                "agent designated through a power of attorney.&rdquo;</p>",
+                "<p>When your parent names you, Section 10(d) says the hospital records your "
+                "relationship to your parent and your name, telephone number and address in the "
+                "medical record, so give staff those details and ask them to confirm they are "
+                "recorded.</p>",
+                "<p>Your parent can change the emergency contact or caregiver at any time, "
+                "and the hospital must record the change. If your parent declines to name "
+                "anyone, the hospital documents that and has no further responsibilities "
+                "under this Act. Nothing in the Act requires a patient to name anyone, and "
+                "Section 25 says it does not interfere with the rights of an agent under a "
+                "valid health care directive or power of attorney: see "
+                '<a href="/guides/illinois-advance-directive-power-of-attorney/">the '
+                "Illinois advance directive and power of attorney guide</a>.</p>",
+            ]),
+            ("What the hospital must do for a named caregiver", [
+                "<p><strong>Notice of discharge or transfer.</strong> Section 15 says the "
+                "hospital shall notify a designated caregiver of the patient&rsquo;s discharge "
+                "or transfer to another hospital or facility licensed by the Department of "
+                "Public Health &ldquo;as soon as possible prior to the patient's actual "
+                "discharge or transfer and, in any event, upon issuance of a discharge order "
+                "by the patient's attending physician, unless the patient indicates he or she "
+                "does not wish the designated caregiver to be so notified.&rdquo;</p>",
+                "<p><strong>A discharge plan and instruction, for a discharge home.</strong> "
+                "Section 20 applies before a discharge &ldquo;to the patient's "
+                "residence&rdquo;: the hospital consults the designated caregiver and issues "
+                "a discharge plan describing the after care needs at home, with contact "
+                "information for someone at the hospital who can answer questions about it. "
+                "The hospital must make an effort to provide or arrange instruction in that "
+                "after care, including a live or recorded demonstration and &ldquo;An "
+                "opportunity for the caregiver to ask questions about the after care.&rdquo; "
+                "The Act&rsquo;s definition of residence excludes a rehabilitation facility, "
+                "nursing home and assisted living establishment, so this part does not "
+                "apply when your parent moves from the hospital to one of those.</p>",
+                "<p>The Act also says that if the hospital cannot reach the caregiver, that "
+                "does not delay an appropriate discharge, and Section 30 says nothing in the Act "
+                "shall delay the provision of care, a discharge or a transfer; it also says the "
+                "Act creates no private right of action against a hospital for attempting to "
+                "contact an emergency contact or for instructing a caregiver, and that a hospital "
+                "&ldquo;shall not be held liable, except for willful or wanton misconduct, for "
+                "services rendered or not rendered by the caregiver to the patient or for the "
+                "hospital's inability to contact, or timeliness in contacting, an emergency "
+                "contact.&rdquo; And: &ldquo;A designation of an "
+                "emergency contact or a caregiver by a patient or the patient's legal "
+                "representative does not obligate any individual to provide any after care "
+                "for the patient.&rdquo;</p>",
+            ]),
+            ("What it means for an emergency contact", [
+                "<p>Section 14, added from 1 January 2026, says that if a patient has "
+                "authorized the hospital to share protected health information with an "
+                "emergency contact who is not the patient&rsquo;s legal representative, and "
+                "the legal representative does not object, the hospital shall notify that "
+                "emergency contact of the patient&rsquo;s death as soon as practicable. If a "
+                "patient does not authorize sharing, or revokes it, &ldquo;the hospital may "
+                "contact the emergency contact only as otherwise allowed by law.&rdquo;</p>",
+                "<p>The Act does not list what else a hospital tells an emergency contact. "
+                "Ask the hospital&rsquo;s staff at admission how your parent records the "
+                "authorization to share information with you.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If the hospital says your parent is ready to leave and you do not think "
+                "it is safe, see <a href=\"/guides/hospital-discharge-not-safe-to-go-home/\">"
+                "when a hospital discharge is not safe</a>; for Medicare&rsquo;s fast appeal, "
+                "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the "
+                "Medicare fast appeal guide</a>. This guide reports what the statute says; it "
+                "is not legal advice.</p>",
+                "<p>If the discharge raises the question of where your parent should live "
+                "next, the free <a href=\"/\">six-question assessment</a> on this site can "
+                "help you think through what level of care fits your parent now. It asks for "
+                "no name, no email and no phone number, and your answers never leave your "
+                "device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "free-legal-help-older-parent-cook-county",
+        "reviewed": "2026-12-25",
+        "title": "Free and Low-Cost Legal Help for an Older Parent in Cook County",
+        "h1": "Where can an older parent in Evanston or Cook County get free or low-cost legal help?",
+        "desc": ("Legal aid, elder law help, a free advice hotline, volunteer lawyers, the bar's "
+                 "$30 referral and the state offices, as each describes itself."),
+        "intent": "free legal help seniors cook county legal aid elderly power of attorney guardianship medicaid evanston",
+        "bridge": ("Finding someone to help with the paperwork is a different question "
+                   "from knowing what level of care your parent needs now."),
+        "answer": ("<strong>Four nonprofits in Cook County give older adults free or "
+                   "low-cost legal help, and each has its own rules.</strong> Legal Aid "
+                   "Chicago serves Chicago and suburban Cook County and says all its "
+                   "services are free, with higher income limits for seniors; the Center "
+                   "for Disability and Elder Law serves people 60 and over (or with a "
+                   "permanent disability) in Chicago and suburban Cook County; the CARPLS "
+                   "hotline gives free advice by phone to low- and moderate-income Cook "
+                   "County residents; and Chicago Volunteer Legal Services takes "
+                   "guardianship, probate, wills and advance directives. For a lawyer you "
+                   "pay, the lawyer the Chicago Bar Association&rsquo;s referral service "
+                   "sends you to collects $30 at the first consultation for the service, "
+                   "and may also charge for their own time. Legal Aid Chicago, the Center "
+                   "for Disability and Elder Law and CVLS each screen first before they "
+                   "take a case; the CARPLS hotline gives advice by phone and says it often "
+                   "resolves issues in a single call."),
+        "sources": srcs("lac_how_help", "lac_eligible", "lac_apply", "cdel_legal_help",
+                        "cdel_qualify_request", "carpls_hotline", "cvls_what", "cvls_how",
+                        "cba_lrs", "ilao_seniors", "gac_las", "gac_osg", "idoa_legal",
+                        "ag_senior"),
+        "body": [
+            ("Free legal aid: Legal Aid Chicago and the Center for Disability and Elder Law", [
+                "<p><strong>Legal Aid Chicago.</strong> Its service area is "
+                "&ldquo;Chicago and Suburban Cook County&rdquo;, and it says: "
+                "&ldquo;All Legal Aid Chicago services are free.&rdquo; People with "
+                "limited assets and income at or below 150 percent of the federal "
+                "poverty level are financially eligible, and it says &ldquo;We have "
+                "higher income limits for homeowners at risk of foreclosure, seniors, "
+                "veterans&rdquo; and some other groups. Because it is funded by the "
+                "Legal Services Corporation, clients must also be U.S. citizens or in "
+                "one of the immigration categories its page lists. The matters it "
+                "lists include financial exploitation of older adults, power of "
+                "attorney for financial or property matters, Medicaid and Medicare, "
+                "healthcare power of attorney and living wills, and the rights of "
+                "long-term care residents in suburban Cook and Lake County.</p>",
+                "<p>To apply, its online application &ldquo;is available 24/7&rdquo;, "
+                "or call its Client Screening Unit at "
+                '<a href="tel:+13123411070">312-341-1070</a>. &ldquo;The intake line '
+                "accepts calls weekdays beginning at 8 a.m.&rdquo; It takes a limited "
+                "number of calls each day, so it suggests calling early, and it does "
+                "not accept requests for help by email. On the phone, its intake staff "
+                "ask questions to check eligibility first, and it says: &ldquo;We "
+                "provide free telephone interpreters for all other languages.&rdquo; "
+                "Legal Aid Chicago does not take probate (wills and estates), though "
+                "it does powers of attorney and Transfer on Death Instruments for "
+                "property; for a will, CDEL and CVLS below list wills among their "
+                "cases.</p>",
+                "<p><strong>The Center for Disability and Elder Law (CDEL).</strong> "
+                "In general, applicants must live in Chicago or suburban Cook County, and "
+                "&ldquo;Applicants must be at least 60 years of age or live with a "
+                "permanent disability.&rdquo; It generally gives priority to "
+                "applicants with limited assets and income, and says applicants above "
+                "250% of the federal poverty level may still qualify under other "
+                "funding. Its cases include adult guardianship, power of attorney for "
+                "health care and property, living wills, simple wills and Transfer on "
+                "Death Instruments, landlord and tenant matters, and consumer debt; it "
+                "also helps people who file an adult guardianship case themselves. For "
+                "adult guardianship it offers help to higher earning households, with "
+                "fees on a sliding scale based on income. Call "
+                '<a href="tel:+13123761880">312.376.1880</a> between 9:00 am and '
+                "12:00 pm, Monday through Friday; some matters, guardianship among "
+                "them, can also be applied for online.</p>",
+            ]),
+            ("Free advice by phone, and volunteer lawyers", [
+                "<p><strong>The CARPLS Cook County Legal Hotline.</strong> CARPLS "
+                "says: &ldquo;We serve low- and moderate-income residents of Cook "
+                "County.&rdquo; The cost is free, and its list of issues includes "
+                "guardianship, estates, public benefits, health care, landlord-tenant "
+                "and consumer debt. It is advice, not a lawyer in court: "
+                "&ldquo;CARPLS attorneys give free legal advice; our attorneys do not "
+                "represent clients in the courtroom.&rdquo; If a case needs a lawyer "
+                "in court, its attorneys try to refer the caller to an organization "
+                "that may help. Call "
+                '<a href="tel:+13127389200">(312) 738-9200</a>, Monday to Friday, 9 '
+                "a.m. to 4:30 p.m.</p>",
+                "<p><strong>Chicago Volunteer Legal Services (CVLS).</strong> Its list "
+                "of cases includes minor and adult guardianship, probate assistance, "
+                "wills and advance directives, rescue fraud, tenant eviction and "
+                "consumer problems; it does not take fee-generating matters. Apply "
+                "online, go to one of its legal clinics, or call "
+                '<a href="tel:+13123321624">312-332-1624</a>. Its intake specialists '
+                "decide whether CVLS can help and, if so, set an appointment; "
+                "&ldquo;A CVLS attorney will review your case and reach out within "
+                "four weeks.&rdquo; It also says: &ldquo;If you have a court date "
+                "scheduled before we contact you, you MUST attend. Tell the judge you "
+                "are trying to find an attorney, and ask for a continuance.&rdquo; The two "
+                "pages read for this guide do not state an income limit.</p>",
+            ]),
+            ("A lawyer you pay: the bar association&rsquo;s referral service", [
+                "<p>&ldquo;The Lawyer Referral Service is a non-profit public service "
+                "of the Chicago Bar Association.&rdquo; It refers callers to a lawyer "
+                "in Cook County or the surrounding counties; its areas include estate "
+                "planning, with will drafting, trusts, probate and will contests. If "
+                "you meet the lawyer it refers, &ldquo;the lawyer will collect $30 at "
+                "the initial consultation&rdquo;, and the lawyer may charge for their "
+                "time, which should be discussed before the meeting. There is no "
+                "obligation to go beyond the first contact. Call "
+                '<a href="tel:+13125542001">(312) 554-2001</a> or ask for a referral '
+                "online.</p>",
+            ]),
+            ("Information and forms, and the state&rsquo;s own offices", [
+                "<p><strong>Illinois Legal Aid Online</strong> has a section for "
+                "seniors (60 or older) with plain explanations and easy forms on, "
+                "among other things, the Medicaid spend-down, nursing home financing, "
+                "nursing home residents&rsquo; rights, wills and the Transfer on "
+                "Death Instrument. It is information, not a lawyer for your "
+                "case.</p>",
+                "<p><strong>The Illinois Department on Aging.</strong> &ldquo;The "
+                "Illinois Department on Aging provides funding to local Area Agencies "
+                "on Aging (AAA) to contract with legal aid representatives throughout "
+                "the State.&rdquo; To learn what is available locally, it says to "
+                "contact the local Area Agency on Aging through its map tool; its "
+                "Senior HelpLine is "
+                '<a href="tel:+18002528966">1-800-252-8966</a>.</p>',
+                "<p><strong>The Illinois Guardianship and Advocacy Commission.</strong> "
+                "Its Legal Advocacy Service gives eligible children and adults with a "
+                "disability legal advice and representation to protect their rights "
+                "under Illinois&rsquo; mental health laws, and says: &ldquo;LAS "
+                "attorneys provide needed assistance to persons with disabilities in "
+                "a variety of settings: mental health facilities, residential "
+                "programs, community placements, and nursing homes.&rdquo; The issues "
+                "it names include admission and discharge from hospitalization and "
+                "refusal of unwanted services. The Commission&rsquo;s Office of State "
+                "Guardian serves as guardian for its wards (its page says it serves "
+                "&ldquo;nearly 5,000 adult disabled wards&rdquo;) and for them handles "
+                "&ldquo;the personal, financial, and legal affairs of "
+                "developmentally disabled, mentally ill and elderly persons with "
+                "disabilities&rdquo;; its page links to an online intake form.</p>",
+                "<p><strong>The Illinois Attorney General.</strong> &ldquo;The "
+                "Attorney General provides a Senior Citizens Consumer Fraud "
+                "Helpline.&rdquo; Call "
+                '<a href="tel:+18002435377">1-800-243-5377</a> or email '
+                "seniorhelpline@ilag.gov. The office says it protects Illinois seniors "
+                "&ldquo;by taking legal action against those who prey on "
+                "seniors&rdquo;; it is the state&rsquo;s office, not a lawyer of your "
+                "parent&rsquo;s own. To report abuse, neglect or exploitation, the same "
+                "page gives the 24-hour Illinois Elder Abuse Hotline, "
+                '<a href="tel:+18668001409">1-866-800-1409</a>, for an older person '
+                "living in the community, and the Department of Public Health, "
+                '<a href="tel:+18002524343">1-800-252-4343</a>, for an older person '
+                "living in a long-term care facility.</p>",
+            ]),
+            ("Before you call", [
+                "<p>Legal Aid Chicago, the Center for Disability and Elder Law and CVLS "
+                "each screen an applicant before taking a case, and each names its own "
+                "limits on who it serves; CARPLS gives advice, not representation in "
+                "court. "
+                "CVLS asks clients to bring any court papers, leases, contracts or "
+                "other paperwork related to the matter, and the names and addresses "
+                "of the people involved. This guide lists what each organization says "
+                "about itself; it does not recommend one over another, and it is not "
+                "legal advice.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>For the documents themselves, see "
+                '<a href="/guides/illinois-advance-directive-power-of-attorney/">Illinois '
+                "advance directives and power of attorney</a>; for a parent who will "
+                "not accept help, "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">when '
+                "guardianship comes up</a>; and if money has been taken, "
+                '<a href="/guides/elderly-parent-scammed-illinois/">what to do when a '
+                "parent has been scammed</a>.</p>",
+                "<p>If the legal question comes with a care decision, the free "
+                '<a href="/">six-question assessment</a> on this site can help you '
+                "think through what level of care fits your parent now. It asks for "
+                "no name, no email and no phone number, and your answers never leave "
+                "your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-tax-on-parent-retirement-income",
+        "reviewed": "2026-12-25",
+        "title": "Does Illinois Tax a Parent's Social Security, Pension or IRA?",
+        "h1": "Does Illinois tax my parent's Social Security, pension or IRA withdrawals?",
+        "desc": ("What the Illinois Department of Revenue lets a retiree subtract on "
+                 "Form IL-1040, what it does not, and how federal tax on Social "
+                 "Security works for 2026."),
+        "intent": "does illinois tax social security pension ira retirement income parent",
+        "bridge": ("Knowing what the state taxes is a different question from knowing "
+                   "what kind of care the money will need to pay for."),
+        "answer": ("<strong>For most retirement income, no.</strong> The Illinois "
+                   "Department of Revenue lets a taxpayer subtract, on Form IL-1040, "
+                   "Line 5, the federally taxed Social Security and retirement income "
+                   "included in their adjusted gross income that came from qualified "
+                   "employee benefit plans (including 401(k) plans and railroad "
+                   "retirement), Individual Retirement Accounts and self-employed "
+                   "retirement plans, Social Security, and government retirement and "
+                   "government disability plans, among others. Publication 120 says income "
+                   "that is not from a qualified employee benefit plan cannot be "
+                   "subtracted, such as third-party sick pay and payments from deferred "
+                   "compensation and disability plans that are not government plans. "
+                   "Federal tax is "
+                   "a separate question: the IRS says Social Security benefits may be "
+                   "partly taxable, depending on your other income."),
+        "sources": srcs("idor_pension", "idor_pub120", "irs_tc423", "irs_p915"),
+        "body": [
+            ("What Illinois lets a retiree subtract", [
+                "<p>Illinois starts from the federal figure. The Department of "
+                "Revenue&rsquo;s page says: &ldquo;You may subtract the amount of "
+                "federally taxed Social Security and retirement income included in your "
+                "adjusted gross income on Form IL-1040, Line 1, that you received "
+                "from&rdquo; a list of sources. Publication 120 (December 2025) makes "
+                "the same point and adds that it is the federally taxed portion, "
+                "&ldquo;(not the gross amount)&rdquo;. The sources it lists include:</p>",
+                "<ul><li>a qualified employee benefit plan, including 401(k) plans;</li>"
+                "<li>railroad retirement income;</li>"
+                "<li>an Individual Retirement Account (IRA), including amounts rolled "
+                "over to a Roth IRA, or a self-employed retirement (SEP) plan;</li>"
+                "<li>Social Security benefits;</li>"
+                "<li>a government retirement and government disability plan, including "
+                "military plans;</li>"
+                "<li>a state or local governmental deferred compensation plan paid "
+                "under IRC Section 457.</li></ul>",
+                "<p>Publication 120 also says: &ldquo;You may include early "
+                "distributions from qualified plans and IRAs.&rdquo; None of the "
+                "Department&rsquo;s pages read for this guide sets an age for the "
+                "subtraction. A qualified employee benefit plan is one defined in "
+                "Internal Revenue Code Sections 402 through 408, and the publication "
+                "says: &ldquo;If you do not know whether your employee benefit plan is "
+                "qualified, check with your employer.&rdquo;</p>",
+            ]),
+            ("What Illinois does not let you subtract", [
+                "<p>Publication 120 says you may not subtract &ldquo;income that is not "
+                "from a qualified employee benefit plan&rdquo;, which it says includes "
+                "income received as third-party sick pay, or from deferred compensation "
+                "and disability plans that are not government plans. It also excludes "
+                "ordinary income from a qualified retirement plan for which the "
+                "taxpayer elected the &ldquo;Special 10-Year Averaging Method&rdquo; on "
+                "U.S. Form 4972.</p>",
+                "<p>When a parent subtracts retirement income on Line 5, Publication 120 "
+                "says a copy of pages 1 and 2 of the federal return is attached to "
+                "support the subtraction for income from qualified employee benefit "
+                "plans, including 401(k), and railroad retirement, among others. If "
+                "federal Lines 4b, 5b and 6b do not clearly identify the Social Security "
+                "benefits and retirement income reported on Line 5, it says a copy of "
+                "Form 1099-R or Form SSA-1099 must be attached as well.</p>",
+                "<p>A parent who receives a beneficiary share of payments from certain "
+                "retirement plans through an estate or trust, reported on Schedule "
+                "K-1-T, does not include it on Line 5; the Department&rsquo;s page "
+                "points to the Schedule M instructions for that case.</p>",
+            ]),
+            ("Federal tax on Social Security is a separate question", [
+                "<p>The IRS says that if Social Security was a parent&rsquo;s only "
+                "income, the benefits may not be taxable, and that on a joint return a "
+                "spouse&rsquo;s income is added even if the spouse received no "
+                "benefits. It also says: &ldquo;Your "
+                "benefits won't be taxable unless the sum of your modified adjusted "
+                "gross income (MAGI) plus one half of your benefits received in the tax "
+                "year is more than the base amount for your filing status.&rdquo; "
+                "Publication 915 (2026) gives the base amount as $25,000 for a single "
+                "filer and $32,000 for a married couple filing jointly ($0 for a parent "
+                "who is married filing separately and lived with the spouse at any time "
+                "during 2026), and says: "
+                "&ldquo;Generally, up to 50% of your benefits will be taxable.&rdquo; "
+                "It says up to 85% can be taxable when one-half of the benefits plus "
+                "all other income is more than $34,000 ($44,000 for a married couple "
+                "filing jointly), or when the parent is married filing separately and "
+                "lived with the spouse at any time during 2026. Whatever share is "
+                "federally taxed is the share "
+                "Illinois then lets your parent subtract.</p>",
+                "<p>This guide reports what the Department of Revenue and the IRS "
+                "publish. It is not tax advice, and the forms and line numbers above "
+                "are the ones these pages give for the current return. For a "
+                "parent&rsquo;s own return, the Department of Revenue and the IRS are "
+                "the bodies that answer.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>Whether a parent&rsquo;s assisted living or memory care costs can be "
+                "deducted as medical expenses is a federal question of its own: see "
+                '<a href="/guides/assisted-living-tax-deduction-parent/">Can we deduct '
+                "our parent&rsquo;s assisted living or memory care costs?</a></p>",
+                "<p>If the question behind the taxes is how long the money will cover "
+                "care, the free "
+                '<a href="/">six-question assessment</a> on this site can help you '
+                "think through what level of care fits your parent now. It asks for no "
+                "name, no email and no phone number, and your answers never leave your "
+                "device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "leave-nursing-home-go-home-medicaid-illinois",
+        "reviewed": "2026-12-25",
+        "title": "Leaving an Illinois Nursing Home on Medicaid: Pathways Program",
+        "h1": "My parent is on Medicaid in an Illinois nursing home and wants to go home. Will the state help them move out?",
+        "desc": ("Illinois' Pathways to Community Living: who can use it, the 90-day rule, "
+                 "the transition coordinator, and the different route for a Cook County "
+                 "nursing home."),
+        "intent": "leave nursing home medicaid illinois go home pathways to community living money follows the person colbert",
+        "bridge": ("Whether the state will help with a move is a different question from "
+                   "what level of care your parent will need after it."),
+        "answer": ("<strong>It may: Illinois runs a program for this.</strong> HFS says "
+                   "its Pathways to Community Living program, developed under the federal "
+                   "Money Follows the Person demonstration, considers people over 60, people "
+                   "with physical disabilities, people with mental illness and people with "
+                   "developmental or intellectual disabilities who now live in a nursing "
+                   "home (or an ICF/DD), have lived there for at least 90 days, receive or "
+                   "are eligible for Medicaid, choose to move back to the community and "
+                   "can have their needs met safely there; HFS says people who meet these "
+                   "conditions may be eligible to participate. A transition coordinator "
+                   "helps find housing, makes a service plan and helps with the move. For "
+                   "someone in a nursing facility in Cook County, which includes Evanston, "
+                   "HFS&rsquo;s referral page says not to use its online form but to make "
+                   "the referral to the Comprehensive Program Hotline instead; staff working "
+                   "with the Comprehensive Program (the Colbert and Williams consent "
+                   "decrees) then make contact."),
+        "sources": srcs("hfs_mfp_home", "hfs_mfp_overview", "hfs_mfp_participants",
+                        "hfs_mfp_coordinator", "hfs_mfp_colbert", "hfs_mfp_referral"),
+        "body": [
+            ("Who can use Pathways to Community Living", [
+                "<p>HFS says the program &ldquo;provides individuals choices about where "
+                "they can live, as well as assistance with community supports and "
+                "services.&rdquo; Its participants page says Pathways is available to "
+                "individuals who are over age 60, individuals with physical disabilities, "
+                "persons with mental illness, and individuals with developmental or "
+                "intellectual disabilities, and that &ldquo;The individual must also "
+                "currently reside in a long term care facility (nursing home) or "
+                "Intermediate Care Facility for Persons with Developmental Disabilities "
+                "(ICF/DD).&rdquo;</p>",
+                "<p>To be considered, the page says an individual must have resided in "
+                "the facility for at least 90 days, be currently receiving or be eligible "
+                "for Medicaid, be interested in moving back to the community and choose "
+                "to do so, and be able to have their needs met appropriately and safely "
+                "in the community. It adds: &ldquo;Individuals who meet these "
+                "requirements may be eligible to participate.&rdquo; So meeting the list "
+                "is a start, not a promise.</p>",
+            ]),
+            ("What the transition coordinator does", [
+                "<p>HFS says: &ldquo;A trained transition coordinator can help you "
+                "determine if you are eligible and if a community move is right for "
+                "you.&rdquo; For a participant, the coordinator gives one-on-one support "
+                "before the move and for one year after it, and works with the person to "
+                "find qualified community housing, to create an individualized service "
+                "plan based on their needs, and to assist with the move.</p>",
+                "<p>The coordinators are affiliated with agencies contracted to the state "
+                "of Illinois, and HFS says they assess each person&rsquo;s ability to live "
+                "safely in the community with available supports and services. The "
+                "University of Illinois at Chicago College of Nursing trains them and "
+                "reviews cases before and after a move.</p>",
+            ]),
+            ("A parent in a Cook County nursing home: the Colbert evaluation", [
+                "<p>If your parent&rsquo;s nursing home is in Cook County (Evanston&rsquo;s nursing homes are), the route is different from the rest of the state. HFS says the "
+                "lawsuit Colbert versus Quinn was filed &ldquo;On behalf of a class of "
+                "Illinois residents with disabilities living in nursing facilities in Cook "
+                "County, Illinois&rdquo;, and settled on December 20, 2012, when a "
+                "consent decree was issued. HFS is the lead agency for carrying it out. "
+                "Its page says: &ldquo;To submit a referral for an evaluation of Cook "
+                "County Nursing Home residents under the Colbert Consent Decree please "
+                "visit the MFP Referral Web page.&rdquo;</p>",
+                "<p>That referral page, in turn, says under &ldquo;In Cook County:&rdquo;: "
+                "&ldquo;If this referral is for someone currently living in a nursing "
+                "facility in Cook County, do not complete the referral form below. "
+                "Instead, please click on the following link and make the referral to "
+                "the Comprehensive Program Hotline&rdquo;. It says that once the referral "
+                "is made, staff working with the Comprehensive Program (Colbert and "
+                "Williams Consent Decrees) will be in contact. The Colbert page does not "
+                "say on its own who in the class qualifies for a move; it points to a "
+                "fact sheet and other documents (PDF files) for that.</p>",
+            ]),
+            ("How to start, and what to ask first", [
+                "<p><strong>A parent in a Cook County nursing facility</strong> (Evanston, "
+                "Skokie and the rest of the county): start from HFS&rsquo;s Facility "
+                "Transition Referral page and follow its link to the Comprehensive "
+                "Program Hotline, as that page says; do not fill in its online form. "
+                "<strong>A parent in a nursing facility outside Cook County</strong>: "
+                "the same page&rsquo;s online form is the first step, and it says someone "
+                "from one of the agencies that work with people returning to the "
+                "community will contact you to discuss Medicaid eligibility and the "
+                "assessment process. &ldquo;This referral form is only a first "
+                "step.&rdquo;</p>",
+                "<p>The participants page also links an email address for the program, "
+                "HFS.MFP@illinois.gov, and points to the Additional Information page for "
+                "HFS&rsquo;s brochures and FAQs.</p>",
+                "<p>Some of HFS&rsquo;s Pathways pages have not been brought up to date: "
+                "the main page gives a count &ldquo;As of January 7, 2015&rdquo;, and the "
+                "overview says the federal demonstration was extended &ldquo;until "
+                "September 2016&rdquo;. The referral page itself is in use, so when you "
+                "make the referral, ask what services and housing are available where "
+                "your parent would live.</p>",
+                "<p>This guide reports what HFS publishes about the program. It does not "
+                "say whether your parent will qualify, and it is not legal advice.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If a move is coming because a nursing home wants your parent to "
+                "leave rather than because your parent wants to go, see "
+                '<a href="/guides/illinois-nursing-home-resident-rights/">what rights a '
+                "parent keeps in an Illinois nursing home</a>. For help at "
+                "home paid by the state, see "
+                '<a href="/guides/illinois-community-care-program/">the Illinois Community '
+                "Care Program</a>.</p>",
+                "<p>Before a move home, the free "
+                '<a href="/">six-question assessment</a> on this site can help you think '
+                "through what level of care fits your parent now. It asks for no name, no "
+                "email and no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-medicaid-immigrant-parent-care",
+        "reviewed": "2026-12-25",
+        "title": "Can Illinois Medicaid Pay for an Immigrant Parent's Care in 2026?",
+        "h1": "My parent is not a U.S. citizen. Can Illinois Medicaid still pay for their care?",
+        "desc": ("Who HFS says stays eligible for federally funded Medicaid from 1 October "
+                 "2026, who does not, Emergency Medicaid, and the paused program for "
+                 "immigrant seniors."),
+        "intent": "illinois medicaid immigrant parent noncitizen green card refugee nursing home hbis october 2026",
+        "bridge": ("Whether Medicaid can pay is a different question from what level of "
+                   "care your parent needs now."),
+        "answer": ("<strong>It depends on your parent&rsquo;s immigration status, and the "
+                   "rules changed on 1 October 2026.</strong> HFS says a new federal law, HR "
+                   "1, means some noncitizens, including refugees, asylees, humanitarian "
+                   "parolees and survivors of domestic violence or human trafficking, no "
+                   "longer qualify for federally funded Medicaid, though they may still "
+                   "receive Emergency Medicaid, which pays only for care during a serious "
+                   "medical emergency. It names the groups that remain eligible, "
+                   "among them naturalized citizens, lawful permanent residents who have met "
+                   "or are exempt from the five-year eligibility bar, certain Cuban and "
+                   "Haitian entrants, COFA migrants, and people enrolled in a state-funded "
+                   "program such as Health Benefits for Immigrant Seniors (HBIS). HFS says "
+                   "enrollment in HBIS has been paused, and its HBIS questions page says "
+                   "long-term care, including nursing facility care, is not covered."),
+        "sources": srcs("hfs_noncitizen_changes", "hfs_immigrant_benefits", "hfs_hbis", "hfs_hbis_faq"),
+        "body": [
+            ("What changed on 1 October 2026", [
+                "<p>HFS says: &ldquo;A new federal law, HR 1, makes significant changes "
+                "to Medicaid eligibility for many noncitizens.&rdquo; and &ldquo;These "
+                "changes are required under federal law and are not changes initiated by "
+                "the State of Illinois.&rdquo; Its page says some noncitizens, including "
+                "but not limited to refugees, asylees, humanitarian parolees, and "
+                "survivors of domestic violence or human trafficking, will no longer "
+                "qualify for federally funded Medicaid, and: &ldquo;Individuals in these "
+                "groups may still receive Emergency Medicaid, but not regular, full-scope "
+                "benefits.&rdquo; The same page says of Emergency Medicaid: &ldquo;This "
+                "program only pays for care during a serious medical emergency. Emergency "
+                "Medicaid does not cover regular doctor visits, prescriptions, or ongoing "
+                "treatment.&rdquo;</p>",
+                "<p>The groups HFS lists as remaining eligible are naturalized citizens; "
+                "lawful permanent residents who have met or are exempt from the "
+                "five-year eligibility bar; certain Cuban and Haitian entrants; COFA "
+                "migrants (from the Marshall Islands, Micronesia or Palau); children under "
+                "19 and pregnant people; and individuals enrolled in a state-funded "
+                "program, including AATV, VTTC and HBIS. HFS&rsquo;s Medicaid changes page "
+                "gives, as an example of a group not subject to the five-year bar, "
+                "refugees, asylees and trafficking survivors who adjust to lawful "
+                "permanent resident status from that status. A parent who has had a green "
+                "card for less than five years and is not exempt from the bar is not on "
+                "that list.</p>",
+            ]),
+            ("Health Benefits for Immigrant Seniors (HBIS)", [
+                "<p>HFS says the State of Illinois &ldquo;in 2020 committed to providing "
+                "medical coverage to seniors regardless of their immigration status&rdquo;, "
+                "and that the HBIS program continues to operate and provide coverage for "
+                "enrollees aged 65 and over. But: &ldquo;Enrollment into the HBIS program "
+                "has been paused. Do not submit new applications.&rdquo; HFS says people "
+                "enrolled in a state-funded program like HBIS are not affected by the HR 1 "
+                "federal changes.</p>",
+                "<p>HFS lists the requirements that those now covered met: 65 or older, an "
+                "Illinois resident, an undocumented immigrant (including individuals in a "
+                "Temporary Protected Status), income at or below the 2022 limits it "
+                "gives, and assets below $17,500. HBIS enrollees go through a yearly "
+                "redetermination, as Medicaid customers do. On long-term care, HFS&rsquo;s "
+                "HBIS questions page says: &ldquo;Long term care services, including "
+                "nursing facility and home and community-based waiver services, are not "
+                "covered.&rdquo; For an enrollee in a managed care organization, it says "
+                "medically necessary post-acute rehabilitation is covered in a nursing "
+                "facility for no more than 90 days per episode, with prior authorization "
+                "from the plan; for an enrollee in fee-for-service, it says post-acute "
+                "rehabilitation is covered only in an acute or rehabilitation hospital "
+                "setting.</p>",
+            ]),
+            ("What to do now", [
+                "<p>HFS urges customers to update their contact information and "
+                "immigration status on file with the state right away, through "
+                "&ldquo;Manage My Case&rdquo; at abe.illinois.gov, and to watch their mail: "
+                "it says it mailed notices to noncitizen customers in July and August 2026 "
+                "and planned another for September 2026. The August notice, as HFS&rsquo;s "
+                "Health Benefits for Immigrants page reproduces it, says: &ldquo;If you "
+                "have questions about this letter, please call the All Kids Unit "
+                "toll-free at 1-877-805-5312 (TTY: 1-877-204-1012).&rdquo; Among the ways "
+                "to send updated immigration documents, it lists the ABE Customer Call "
+                'Center, <a href="tel:+18008436154">1-800-843-6154</a>.</p>',
+                "<p>For questions about whether using a program could affect a current or "
+                "future request to change immigration status (public charge), the HBIS "
+                "page points to Protecting Immigrant Families Illinois "
+                "(pifillinois@legalcouncil.org) and the Immigrant Family Resource Program. "
+                "To reach that program, HFS&rsquo;s Health Benefits for Immigrants page "
+                "says: &ldquo;you can call the Illinois Coalition for Immigrant and Refugee "
+                "Rights (ICIRR) hotline and ask to be connected to an Immigrant Family "
+                "Resource Program (IFRP) partner at "
+                '<a href="tel:+18554357693">1-855-435-7693</a>&rdquo;. The HBIS page '
+                "prints a different number for the program, 1-855-437-7669. The Health "
+                "Benefits for Immigrants page gives 1-855-435-7693 as above, and gives it "
+                "again for ICIRR&rsquo;s Family Support Network; for an HBIS enrollee&rsquo;s "
+                "questions about rights and responsibilities in the yearly redetermination, "
+                "it says &ldquo;you can also call the Immigrant Family Resource Program at "
+                '<a href="tel:+13127937120">312-793-7120</a>&rdquo;.</p>',
+                "<p>This guide reports what HFS publishes. It is not legal or immigration "
+                "advice, and it does not say whether your parent qualifies.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>For how Illinois Medicaid pays for a nursing home once a parent is "
+                "eligible, see "
+                '<a href="/guides/illinois-medicaid-long-term-care/">Illinois Medicaid '
+                "for long-term care</a>; for the yearly paperwork, "
+                '<a href="/guides/illinois-medicaid-redetermination-renewal/">Medicaid '
+                "renewal in Illinois</a>.</p>",
+                "<p>Whatever pays, the free "
+                '<a href="/">six-question assessment</a> on this site can help you think '
+                "through what level of care fits your parent now. It asks for no name, no "
+                "email and no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "new-guardian-of-parent-illinois",
+        "reviewed": "2026-12-25",
+        "title": "Just Appointed Your Parent's Guardian in Illinois? What Comes Next",
+        "h1": "I have just been appointed my parent's guardian in Illinois. What do I have to file, and is there training?",
+        "desc": ("The Illinois Guardianship and Advocacy Commission's forms and training for a "
+                 "new guardian: annual report, accounts, placement, short-term and standby "
+                 "guardians."),
+        "intent": "new guardian illinois what to file annual report training certificate placement petition short-term standby guardian",
+        "bridge": ("Knowing what the court expects of a guardian is a different question "
+                   "from knowing what level of care your parent needs now."),
+        "answer": ("<strong>The court that appointed you oversees you, and the State "
+                   "publishes forms and an online training for this.</strong> The Illinois "
+                   "Guardianship and Advocacy Commission says a guardian of the person may "
+                   "be required to submit an annual report to the court, and that a "
+                   "guardian of the estate must file inventories of the ward&rsquo;s assets "
+                   "and periodic accounts. It offers a training for each kind of guardian, "
+                   "with a certificate you can file with the court. For a guardian of the "
+                   "person it publishes forms for the annual report, a placement in a "
+                   "residential facility, a short-term guardian and a standby guardian; a "
+                   "guardian of the estate is pointed to the sample accounting forms on the "
+                   "county circuit clerk&rsquo;s website. Your court order and the county&rsquo;s probate "
+                   "court say what applies to you."),
+        "sources": srcs("gac_factsheet", "gac_forms", "gac_trainings", "gac_resources"),
+        "body": [
+            ("Two kinds of guardian, two kinds of duty", [
+                "<p>The Commission&rsquo;s fact sheet says a guardian of the person makes "
+                "decisions about medical treatment, residential placement, social "
+                "services and other needs, and a guardian of the estate makes decisions, "
+                "subject to court supervision, about the ward&rsquo;s funds. It says: "
+                "&ldquo;A person guardian also may be required to submit an annual report "
+                "to the court concerning the services provided to the ward and the status "
+                "of the ward's personal care.&rdquo; and &ldquo;Estate guardians must file "
+                "inventories of the ward's assets and periodic accounting of estate "
+                "receipts and disbursements.&rdquo; It adds that all estate expenditures "
+                "are subject to court review, and that the guardian may be held "
+                "accountable for estate assets improperly managed.</p>",
+            ]),
+            ("The training, and its certificate", [
+                "<p>The Commission&rsquo;s Office of State Guardian says it &ldquo;offers "
+                "two distinct trainings for guardians, one for guardians of the person and "
+                "one for guardians of the estate.&rdquo; and &ldquo;Upon completion of each "
+                "training, you will be provided with a certificate that you can file with "
+                "the court.&rdquo; To get the certificate you register with an email "
+                "address; each training can also be watched without registering, but then "
+                "no certificate is given.</p>",
+            ]),
+            ("The forms the Commission publishes for a guardian of the person", [
+                "<p><strong>Annual report.</strong> The Commission describes its form as "
+                "&ldquo;A report form detailing the ward&rsquo;s condition, living "
+                "arrangement, and services provided&rdquo; that should be filed annually "
+                "with the court; it may be attached to the most recent care plan.</p>",
+                "<p><strong>Placement.</strong> It provides a petition and draft order "
+                "&ldquo;to facilitate placement of a ward in a residential "
+                "facility.&rdquo;</p>",
+                "<p><strong>A short-term guardian.</strong> The guardian may appoint in "
+                "writing, without court approval, a short-term guardian to take over the "
+                "guardian&rsquo;s duties, to the extent provided in Section 11a-18.3, each "
+                "time the guardian is unavailable or unable to carry them out. That person "
+                "can act &ldquo;for a cumulative total of 60 days during any 12 month "
+                "period.&rdquo;</p>",
+                "<p><strong>A standby guardian.</strong> The guardian may designate in any "
+                "written document, including a will, a person qualified to be appointed "
+                "as standby guardian or successor standby guardian; the Commission says a "
+                "standby guardian is someone the court has appointed to act when the "
+                "guardian dies or is no longer willing or able to make and carry out "
+                "day-to-day care decisions. It also provides a petition and order for "
+                "naming a successor guardian.</p>",
+                "<p><strong>When the ward dies.</strong> &ldquo;Guardianship terminates "
+                "upon death of the ward.&rdquo; The Commission attaches a petition to "
+                "notify the court and close the case.</p>",
+            ]),
+            ("For an estate guardian in Cook County", [
+                "<p>For annual accountings, the Commission&rsquo;s resources page says "
+                "sample forms can be found on the circuit clerk&rsquo;s website for the "
+                "county of probate and should be used when available. Under Cook County "
+                "Specific Resources it links a webinar on guardianship inventories and "
+                "accounts in Cook County, shared by Chicago Volunteer Legal Services. The "
+                "Commission&rsquo;s number on that page is "
+                '<a href="tel:+18662748023">1-866-274-8023</a>.</p>',
+                "<p>If the guardianship should change, the fact sheet says a petition for "
+                "modification or termination can be filed, and the judge may then end the "
+                "guardianship or modify the guardian&rsquo;s duties. It adds: &ldquo;A court "
+                "may also appoint a successor guardian if a guardian is unwilling or unable "
+                "to perform his duties.&rdquo; The Commission&rsquo;s forms page also links "
+                "probate forms for Cook County.</p>",
+                "<p>This guide reports what the Commission publishes. It is not legal "
+                "advice; your court order says what you must file and when.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>For how guardianship is sought in the first place, see "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">when a '
+                "parent refuses to move and guardianship comes up</a>; for the documents "
+                "that can make it unnecessary, "
+                '<a href="/guides/illinois-power-of-attorney-for-property/">the Illinois '
+                "power of attorney for property</a>.</p>",
+                "<p>If a placement decision is in front of you, the free "
+                '<a href="/">six-question assessment</a> on this site can help you think '
+                "through what level of care fits your parent now. It asks for no name, no "
+                "email and no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "parent-medical-bill-or-insurance-denial-free-help-illinois",
+        "reviewed": "2026-12-25",
+        "title": "Parent's Bill or Insurance Denial Looks Wrong? Free Help in Illinois",
+        "h1": "My parent's medical bill or insurance denial looks wrong. Who helps for free in Illinois?",
+        "desc": ("Free help when a parent's bill or denial looks wrong: SHIP for Medicare, "
+                 "Medicare's appeal deadlines, and the Illinois Department of Insurance "
+                 "for private plans"),
+        "intent": "medical bill wrong insurance denied claim appeal free help illinois parent medicare ship external review department of insurance complaint",
+        "bridge": ("Sorting out a bill is a different question from knowing whether the care "
+                   "behind it is still the right level of care for your parent."),
+        "answer": ("<strong>Who helps depends on what pays for your parent&rsquo;s care.</strong> "
+                   "If your parent has Medicare, the Illinois Senior Health Insurance Program "
+                   "(SHIP) is free: the Department on Aging says its counselors are trained to "
+                   "&ldquo;Organize and assist in filing Medicare and Medicare Supplement "
+                   "claims.&rdquo; Call 1-800-252-8966 (711 TRS). A Medicare decision is appealed "
+                   "through Medicare&rsquo;s own process: with Original Medicare, by the date in "
+                   "the Medicare Summary Notice; with a Medicare Advantage plan, within 65 days "
+                   "from the date on the plan&rsquo;s initial denial notice. If the denial "
+                   "comes from a private health insurer regulated in Illinois, the Illinois "
+                   "Department of Insurance takes written complaints, and after the insurer&rsquo;s "
+                   "own appeal it may offer an independent external review, which it says costs "
+                   "the consumer nothing."),
+        "sources": srcs("idoa_ship_about", "mc_appeals", "mc_appeals_om", "mc_appeals_plans",
+                        "mc_claims", "mc_msp_basics", "idoi_complaints", "idoi_external_review"),
+        "body": [
+            ("First: what pays for the care on the bill?", [
+                "<p>Every route below starts from the same question: is the bill or denial "
+                "from Original Medicare, from a Medicare Advantage or other Medicare health "
+                "plan, from a Medicare drug plan, or from a private health insurer? The "
+                "notice, the plan card or the bill itself usually names it. The Illinois "
+                "Department of Insurance says not all health plans fall under its "
+                "jurisdiction, and lists among those that may be referred elsewhere coverage "
+                "&ldquo;through Medicare, Medicaid, Federal Employees Health Benefits Program, "
+                "Tricare or other military coverage&rdquo;, self-insured employer, union, church "
+                "or non-federal governmental plans, and group plans issued in another state. "
+                "So for most parents on Medicare, the appeal goes through Medicare, and the "
+                "free help is SHIP. This guide does not cover Medicaid appeals; a Medicaid "
+                "notice says how to ask for a review of its decision.</p>",
+            ]),
+            ("If your parent has Medicare: SHIP, free", [
+                "<p>The Illinois Department on Aging describes SHIP as &ldquo;a free statewide "
+                "health insurance counseling service for Medicare beneficiaries and their "
+                "caregivers.&rdquo; It says &ldquo;SHIP is not affiliated with any insurance "
+                "company.&rdquo; and that its counselors are trained to &ldquo;Organize and "
+                "assist in filing Medicare and Medicare Supplement claims.&rdquo; Its mission "
+                "statement says individual counseling sessions provide an effective way to "
+                "approach specific problems with claims. The number on the Department&rsquo;s "
+                "pages is <a href=\"tel:+18002528966\">1-800-252-8966</a> (711 TRS).</p>",
+                "<p>Medicare.gov names SHIP as the help for an appeal too: &ldquo;SHIPs are "
+                "state programs that get money from the federal government to give free local "
+                "health insurance counseling to people with Medicare.&rdquo; It adds that a "
+                "trusted family member or friend can be appointed as a representative. "
+                "Medicare also takes calls itself on 1-800-MEDICARE (1-800-633-4227; TTY "
+                "1-877-486-2048).</p>",
+            ]),
+            ("Why a Medicare bill may have arrived", [
+                "<p>Medicare.gov says that with Original Medicare &ldquo;the law requires your "
+                "doctor, provider, or supplier to file Medicare claims for covered services "
+                "and supplies you get.&rdquo; It lists reasons a bill can still come: the "
+                "provider does not accept assignment, opted out of Medicare and entered into a "
+                "private contract with your parent, gave services Medicare does not cover, or "
+                "did not collect the deductible and coinsurance owed at the time. If no claim "
+                "was filed, it says to ask the provider to file one, and that Medicare claims "
+                "must be filed no later than 12 months (or 1 full calendar year) after the "
+                "date of service unless an exception applies. If the provider still has not filed "
+                "it, Medicare.gov says to call 1-800-MEDICARE and ask for the exact time limit for "
+                "that service, and, if the limit is close, to file the claim yourself with the "
+                "Patient Request for Medical Payment form (CMS-1490S).</p>",
+                "<p><strong>If your parent is in the QMB program.</strong> Medicare.gov says of "
+                "the Qualified Medicare Beneficiary program: &ldquo;Medicare providers "
+                "aren&rsquo;t allowed to bill you for services and items Medicare covers, "
+                "including deductibles, coinsurance, and copayments.&rdquo; It says a bill may "
+                "still come for a small Medicaid copayment, if one applies, and that your "
+                "parent should show both the Medicare card and the Medicaid or QMB card each "
+                "time they get care. For who qualifies in Illinois, see "
+                "<a href=\"/guides/illinois-medicare-savings-program/\">the Illinois Medicare "
+                "Savings Programs guide</a>.</p>",
+            ]),
+            ("Appealing a Medicare decision: the deadline starts from the notice", [
+                "<p><strong>Original Medicare.</strong> The first level is called a "
+                "Redetermination, and it starts from the Medicare Summary Notice (MSN): "
+                "&ldquo;You must file your appeal by the date in the MSN.&rdquo; Medicare.gov "
+                "says a late appeal may still be decided if you can show good cause, such as "
+                "an illness that delayed it. The decision generally comes within 60 days. "
+                "There are 5 levels of appeal, and each decision letter says how to go to the "
+                "next one.</p>",
+                "<p><strong>A Medicare Advantage plan.</strong> Medicare.gov says you, your "
+                "representative, or your doctor or health care provider must file an appeal "
+                "within 65 days from the date on the initial denial notice sent by the plan; "
+                "if the deadline is missed, a reason for filing late must be given. "
+                "If your parent&rsquo;s health could be seriously harmed by waiting the "
+                "standard 30 days, ask the plan for a fast appeal; the plan must decide within "
+                "72 hours if it determines, or the doctor tells it, that waiting may seriously "
+                "jeopardize your parent&rsquo;s life, health, or ability to regain maximum "
+                "function. A drug plan has its own process, described in its materials. In PACE "
+                "(the Program of All-Inclusive Care for the Elderly), Medicare.gov says appeal "
+                "rights are different and the PACE organization gives them in writing; in a "
+                "Medicare Cost plan, services got outside the plan&rsquo;s network are appealed "
+                "through the Original Medicare process.</p>",
+                "<p>If a hospital, skilled nursing facility, home health agency, comprehensive "
+                "outpatient rehabilitation facility or hospice says your parent&rsquo;s "
+                "Medicare-covered services are ending too soon, Medicare.gov says that is a "
+                "separate fast appeal: see "
+                "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the "
+                "Medicare fast appeal guide</a>.</p>",
+            ]),
+            ("If the insurer is a private health plan regulated in Illinois", [
+                "<p><strong>A complaint.</strong> The Department of Insurance says it handles "
+                "most insurance complaints, including health and HMO, and that complaints may "
+                "include coverage issues and claim disputes. Before filing, it asks you to "
+                "contact the insurance company or agent, note who you spoke to, the date and "
+                "what was said, and keep copies of all written communications. Its Consumer "
+                "Assistance line is <a href=\"tel:+18664455364\">(866) 445-5364</a>, but "
+                "complaints must be submitted in writing: online at the IDOI Help Center, by "
+                "email to DOI.complaints@illinois.gov, or by mail. It says &ldquo;Illinois law "
+                "allows 21 days for an insurer or agent to respond to a complaint.&rdquo; and "
+                "asks you to allow four to six weeks for its investigation. It cannot act as "
+                "your lawyer, give legal advice or make medical judgments.</p>",
+                "<p><strong>An external review of a denial.</strong> If your parent completes "
+                "the insurer&rsquo;s internal appeal and is still denied, the Department says "
+                "your parent may be eligible for an independent medical review by an "
+                "Independent Review Organization it approves, and: &ldquo;In Illinois there is "
+                "no cost to the consumer to file an external review.&rdquo; Denials that "
+                "involve medical judgment are eligible, including medical necessity, level of "
+                "care, health care setting and length of treatment. The deadline: &ldquo;You "
+                "must file your external review within 4 months of receipt of your final "
+                "adverse benefit determination (denial) from the health carrier.&rdquo; For an "
+                "expedited review, your parent&rsquo;s provider completes a certification form, and the "
+                "Department says: &ldquo;Internal appeal and external review rights are exhausted at "
+                "the same time in expedited circumstances.&rdquo; A family member who files for your parent uses the "
+                "Department&rsquo;s Appointment of Authorized Representative form. The Department&rsquo;s "
+                "external review staff are on <a href=\"tel:+18778504740\">877-850-4740</a>. "
+                "This route does not apply to coverage through Medicare or Medicaid.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>For what SHIP does for a parent choosing a plan, see "
+                "<a href=\"/guides/illinois-senior-health-insurance-program/\">who helps a "
+                "parent choose a Medicare plan for free</a>. This guide reports what the "
+                "agencies publish; it is not legal or insurance advice, and the notice your "
+                "parent received sets or starts the deadline that applies.</p>",
+                "<p>If a bill has made you wonder whether your parent&rsquo;s care should change, "
+                "the free <a href=\"/\">six-question assessment</a> on this site can help you "
+                "think through what level of care fits your parent now. It asks for no name, "
+                "no email and no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -33604,7 +34780,7 @@ HEAD = """<!DOCTYPE html>
       </span>
     </a>
     <div class="nav__links">
-      <a href="/#levels">Levels of living</a>
+      <a href="/senior-living-evanston/">Find a community</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav"><span class="nav__long">Paying for care</span><span class="nav__short">How to pay</span></a>
       <a href="/#tour">Tour questions</a>
@@ -33620,10 +34796,11 @@ HEAD = """<!DOCTYPE html>
   <div class="nav__menu" id="navMenu" hidden>
     <div class="wrap">
       <a href="/">Home</a>
-      <a href="/#levels">Levels of living &amp; care</a>
+      <a href="/senior-living-evanston/">Senior living in Evanston</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav">Paying for care</a>
       <a href="/#tour">Tour questions</a>
+      <a href="/#levels">Levels of living &amp; care</a>
       <a href="/guides/">Care Guides</a>
       <a href="/#assessment">Start assessment</a>
     </div>
@@ -33925,6 +35102,46 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # blocked-from-visiting-elderly-parent-illinois (26 Dec 2026, ESCG worker ACQ-1798).
+    "blocked-from-visiting-elderly-parent-illinois": [
+        "illinois-elder-abuse-reporting",
+        "illinois-parent-refuses-to-move-guardianship",
+        "illinois-advance-directive-power-of-attorney"],
+    # hospital-caregiver-designation-illinois (26 Dec 2026, ESCG worker ACQ-1788).
+    "hospital-caregiver-designation-illinois": [
+        "hospital-discharge-not-safe-to-go-home",
+        "illinois-advance-directive-power-of-attorney",
+        "medicare-fast-appeal-hospital-rehab-discharge"],
+    # Free and low-cost legal help (ESCG worker ACQ-1776, 25 Dec 2026).
+    "free-legal-help-older-parent-cook-county": [
+        "illinois-advance-directive-power-of-attorney",
+        "illinois-parent-refuses-to-move-guardianship",
+        "elderly-parent-scammed-illinois"],
+    # parent-medical-bill-or-insurance-denial-free-help-illinois (ported 25 Dec 2026, ESCG worker ACQ-1794).
+    "parent-medical-bill-or-insurance-denial-free-help-illinois": [
+        "illinois-senior-health-insurance-program",
+        "medicare-fast-appeal-hospital-rehab-discharge",
+        "illinois-medicare-savings-program"],
+    # new-guardian-of-parent-illinois (ported 25 Dec 2026, ESCG worker ACQ-1777).
+    "new-guardian-of-parent-illinois": [
+        "illinois-parent-refuses-to-move-guardianship",
+        "illinois-power-of-attorney-for-property",
+        "illinois-advance-directive-power-of-attorney"],
+    # illinois-medicaid-immigrant-parent-care (ported 25 Dec 2026, ESCG worker ACQ-1777).
+    "illinois-medicaid-immigrant-parent-care": [
+        "illinois-medicaid-long-term-care",
+        "illinois-medicaid-redetermination-renewal",
+        "illinois-medicaid-denied-appeal"],
+    # leave-nursing-home-go-home-medicaid-illinois (ported 25 Dec 2026, ESCG worker ACQ-1777).
+    "leave-nursing-home-go-home-medicaid-illinois": [
+        "illinois-community-care-program",
+        "nursing-home-discharge-next-place-illinois",
+        "illinois-medicaid-long-term-care"],
+    # illinois-tax-on-parent-retirement-income (ported 25 Dec 2026, ESCG worker ACQ-1777).
+    "illinois-tax-on-parent-retirement-income": [
+        "assisted-living-tax-deduction-parent",
+        "assisted-living-cost-illinois",
+        "senior-care-cost-calculator"],
     # 25 Dec 2026 (ESCG worker ACQ-1769): the nursing home discharge hearing
     # timetable; named from the next-place guide and the ombudsman guide.
     "illinois-nursing-home-discharge-hearing-timeline": [
@@ -33951,10 +35168,11 @@ RELATED = {
     # 25 Dec 2026 (ESCG worker ACQ-1769): the discharge hearing timetable page is
     # this page's reader's next question; it replaces the nursing home rights
     # guide here (5 inbound, 5 after this change).
+    # 25 Dec 2026 (ESCG worker ACQ-1777): leave-nursing-home-go-home-medicaid-illinois replaces illinois-nursing-home-bed-hold-hospitalization here.
     "nursing-home-discharge-next-place-illinois": [
         "illinois-nursing-home-discharge-hearing-timeline",
         "illinois-long-term-care-ombudsman",
-        "illinois-nursing-home-bed-hold-hospitalization"],
+        "leave-nursing-home-go-home-medicaid-illinois"],
     # 25 Dec 2026 (ESCG worker ACQ-1660): appealing a Medicaid denial; named from
     # the Medicaid-pending guide (was the long-term care guide, 6 inbound) and the
     # renewal guide (was the Supportive Living guide, 6 inbound).
@@ -33974,9 +35192,10 @@ RELATED = {
         "illinois-home-care-ombudsman-program",
         "illinois-home-caregiver-background-check"],
     # 24 Dec 2026 (ESCG worker ACQ-1629).
+    # 26 Dec 2026 (ESCG worker ACQ-1788): hospital-caregiver-designation-illinois replaces medicare-fast-appeal-hospital-rehab-discharge here.
     "hospital-discharge-who-to-call-evanston": [
         "hospital-discharge-not-safe-to-go-home",
-        "medicare-fast-appeal-hospital-rehab-discharge",
+        "hospital-caregiver-designation-illinois",
         "illinois-medicaid-pending-nursing-home"],
     # Parent on dialysis (ESCG worker ACQ-1589, 24 Dec 2026).
     "parent-on-dialysis-assisted-living-or-nursing-home-illinois": [
@@ -34149,9 +35368,10 @@ RELATED = {
         "nursing-home-discharge-next-place-illinois",
         "check-illinois-inspection-records",
         "does-medicare-pay-for-nursing-home-care"],
+    # 25 Dec 2026 (ESCG worker ACQ-1776): the legal-help page replaces the Medicare authorization guide here (it keeps 2 inbound).
     "illinois-power-of-attorney-for-property": [
         "senior-living-no-family-nearby-illinois",
-        "call-medicare-for-parent-authorization",
+        "free-legal-help-older-parent-cook-county",
         "illinois-nursing-home-responsible-party"],
     # 2026-11-30: the care cost calculator replaces the Medicare guide here
     # (the Medicare guide is still named from other guides).
@@ -34171,10 +35391,11 @@ RELATED = {
     # illinois-senior-health-insurance-program, which keeps 5).
     # 24 Dec 2026 (ESCG worker ACQ-1589): names the dialysis guide in place of
     # the equipment guide (which keeps 3 inbound).
+    # 25 Dec 2026 (ESCG worker ACQ-1777): illinois-tax-on-parent-retirement-income replaces medicare-fast-appeal-hospital-rehab-discharge here.
     "does-medicare-pay-for-senior-care": [
         "parent-dental-dentures-medicare-medicaid-illinois",
         "parent-on-dialysis-assisted-living-or-nursing-home-illinois",
-        "medicare-fast-appeal-hospital-rehab-discharge"],
+        "illinois-tax-on-parent-retirement-income"],
     "illinois-supportive-living-program": [
         "illinois-pace-program",
         "does-medicaid-pay-for-assisted-living-illinois",
@@ -34208,10 +35429,11 @@ RELATED = {
         "adult-day-care-medicare-illinois-va"],
     # 19 Dec 2026 (ESCG worker ACQ-1402): the 1 January 2027 changes page
     # replaces illinois-medicaid-estate-recovery here (it keeps 3 inbound).
+    # 25 Dec 2026 (ESCG worker ACQ-1777): leave-nursing-home-go-home-medicaid-illinois replaces illinois-medicaid-pending-nursing-home here.
     "illinois-medicaid-long-term-care": [
         "new-year-changes-older-parents-illinois",
         "illinois-medicaid-redetermination-renewal",
-        "illinois-medicaid-pending-nursing-home"],
+        "leave-nursing-home-go-home-medicaid-illinois"],
     # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
     # illinois-elder-abuse-reporting here (it keeps five other inbound links).
     # 24 Dec 2026 (ESCG worker ACQ-1624): names the home care agency
@@ -34253,9 +35475,10 @@ RELATED = {
         "caregiver-support-groups-evanston",
         "parent-move-in-with-you-or-assisted-living-illinois",
         "illinois-hire-family-member-caregiver"],
+    # 25 Dec 2026 (ESCG worker ACQ-1794): parent-medical-bill-or-insurance-denial-free-help-illinois replaces medicare-hospice-benefit-explained here.
     "illinois-senior-health-insurance-program": [
         "illinois-fide-snp-explained",
-        "medicare-hospice-benefit-explained",
+        "parent-medical-bill-or-insurance-denial-free-help-illinois",
         "call-medicare-for-parent-authorization"],
     "illinois-nursing-home-resident-rights": [
         # 2026-11-30 (ESCG worker, ACQ-322): keep the bed-hold guide (#110) and
@@ -34372,14 +35595,20 @@ RELATED = {
         "illinois-medicaid-denied-appeal",
         "moving-parent-to-illinois-from-another-state",
         "illinois-nursing-home-preadmission-screening"],
+    # 26 Dec 2026 (ESCG worker ACQ-1798): blocked-from-visiting-elderly-parent-illinois replaces illinois-elder-abuse-reporting here (16 inbound before).
     "illinois-money-management-program": [
         "illinois-advance-directive-power-of-attorney",
         "elderly-parent-scammed-illinois",
-        "illinois-elder-abuse-reporting"],
+        "blocked-from-visiting-elderly-parent-illinois"],
+    # 26 Dec 2026 (ESCG worker ACQ-1798): blocked-from-visiting-elderly-parent-illinois replaces illinois-elder-abuse-reporting here (16 inbound before).
+    # 25 Dec 2026 (ESCG worker ACQ-1776): the legal-help page replaces the elder-abuse reporting guide here (it keeps 14 inbound).
+    # 26 Dec 2026 (package of 26 Dec, worker cse_014eaiSbXzCWoejHYrktHVvX): #547 and #553 each replaced
+    # illinois-elder-abuse-reporting here; both are kept, and illinois-power-of-attorney-for-property
+    # (three inbound before) gives its place so that every guide keeps two or more.
     "elderly-parent-scammed-illinois": [
-        "illinois-elder-abuse-reporting",
-        "illinois-money-management-program",
-        "illinois-power-of-attorney-for-property"],
+        "free-legal-help-older-parent-cook-county",
+        "blocked-from-visiting-elderly-parent-illinois",
+        "illinois-money-management-program"],
     # 13 Dec 2026 (ESCG worker ACQ-922): the guide on talking to a parent
     # about assisted living replaces the family-meeting guide here (it keeps
     # two inbound links; the build check holds every guide at two or more).
@@ -34389,10 +35618,11 @@ RELATED = {
         "elderly-parent-depressed-wont-get-help-illinois",
         "noticed-changes-in-parent-holiday-visit",
         "talk-to-parent-about-assisted-living-illinois"],
+    # 25 Dec 2026 (ESCG worker ACQ-1794): parent-medical-bill-or-insurance-denial-free-help-illinois replaces hospital-discharge-not-safe-to-go-home here.
     "medicare-fast-appeal-hospital-rehab-discharge": [
         "does-medicare-pay-for-nursing-home-care",
         "medicare-home-health-care",
-        "hospital-discharge-not-safe-to-go-home"],
+        "parent-medical-bill-or-insurance-denial-free-help-illinois"],
     "va-home-based-primary-care-and-aide": [
         "va-aid-and-attendance-benefit",
         "va-caregiver-support-program",
@@ -34405,11 +35635,12 @@ RELATED = {
         "pay-for-memory-care-illinois",
         "memory-care-evanston",
         "couple-different-care-needs-assisted-living-illinois"],
+    # 26 Dec 2026 (ESCG worker ACQ-1788): hospital-caregiver-designation-illinois replaces rehab-hospital-or-nursing-home-rehab-medicare here.
     "hospital-discharge-not-safe-to-go-home": [
         # 24 Dec 2026 (ESCG worker ACQ-1629): the hospital who-to-call page
         # replaces the falls guide here (it keeps three inbound links).
         "hospital-discharge-who-to-call-evanston",
-        "rehab-hospital-or-nursing-home-rehab-medicare",
+        "hospital-caregiver-designation-illinois",
         # 17 Dec 2026 (ESCG worker ACQ-1241): the heart failure guide replaces
         # home-care-or-assisted-living-illinois here (it keeps seven other inbound links).
         "heart-failure-assisted-living-or-nursing-home-illinois"],
@@ -34432,10 +35663,11 @@ RELATED = {
         "elderly-parent-refuses-to-bathe-illinois",
         "home-modifications-stair-lift-ramp-illinois",
         "parent-move-in-with-you-or-assisted-living-illinois"],
+    # 25 Dec 2026 (ESCG worker ACQ-1777): illinois-medicaid-immigrant-parent-care replaces illinois-senior-health-insurance-program here.
     "moving-parent-to-illinois-from-another-state": [
         "tour-assisted-living-holiday-week-evanston",
         "illinois-nursing-home-preadmission-screening",
-        "illinois-senior-health-insurance-program"],
+        "illinois-medicaid-immigrant-parent-care"],
     # (13 Dec 2026, ESCG worker: the holiday-week touring guide above replaces
     # illinois-medicaid-long-term-care, which keeps six inbound links.)
     "medicare-guide-model-dementia-care": [
@@ -34489,8 +35721,9 @@ RELATED = {
         "parent-living-alone-lonely-illinois",
         "va-veteran-directed-care-program",
         "adult-day-care-evanston"],
+    # 25 Dec 2026 (ESCG worker ACQ-1777): illinois-tax-on-parent-retirement-income replaces assisted-living-cost-illinois here.
     "assisted-living-tax-deduction-parent": [
-        "assisted-living-cost-illinois",
+        "illinois-tax-on-parent-retirement-income",
         "long-term-care-insurance-assisted-living-illinois",
         "senior-care-cost-calculator"],
     # 12 Dec 2026 (ESCG worker ACQ-869): the staffing guide replaces assisted-living-money-runs-out-illinois
@@ -34720,9 +35953,10 @@ RELATED = {
         "licensed-assisted-living-evanston-idph-list"],
     # Language help, ported 2026-12-12 (ESCG worker ACQ-880): named from the
     # Medicare authorization and nursing home resident rights guides.
+    # 25 Dec 2026 (ESCG worker ACQ-1777): illinois-medicaid-immigrant-parent-care replaces illinois-nursing-home-resident-rights here.
     "parent-limited-english-interpreter-illinois": [
         "levels-of-senior-care-explained",
-        "illinois-nursing-home-resident-rights",
+        "illinois-medicaid-immigrant-parent-care",
         "assisted-living-quote-checklist-illinois"],
     # Hospice in assisted living guide, 12 Dec 2026 (ESCG worker ACQ-881):
     # named from the Medicare hospice guide and the move-out guide.
@@ -34865,8 +36099,9 @@ RELATED = {
     # the bathing guide (replacing home-care-or-assisted-living-illinois,
     # which keeps six inbound) and the elder abuse reporting guide (replacing
     # the parent-refuses-to-move guide, which keeps four).
+    # 25 Dec 2026 (ESCG worker ACQ-1777): new-guardian-of-parent-illinois replaces illinois-elder-abuse-reporting here.
     "parent-refuses-help-at-home-self-neglect-illinois": [
-        "illinois-elder-abuse-reporting",
+        "new-guardian-of-parent-illinois",
         "illinois-parent-refuses-to-move-guardianship",
         "home-care-or-assisted-living-illinois"],
     # Who-qualifies guide, 15 Dec 2026 (ESCG worker ACQ-1056): named from the
@@ -34923,8 +36158,9 @@ RELATED = {
     # elder-abuse guide (replacing illinois-home-care-ombudsman-program, which
     # keeps 2 inbound) and from evanston-who-to-call (replacing
     # illinois-parent-unsafe-driving-family-report, which keeps 2).
+    # 25 Dec 2026 (ESCG worker ACQ-1777): new-guardian-of-parent-illinois replaces illinois-elder-abuse-reporting here.
     "parent-hoarding-unsafe-home-illinois": [
-        "illinois-elder-abuse-reporting",
+        "new-guardian-of-parent-illinois",
         "illinois-parent-refuses-to-move-guardianship",
         "parent-belongings-moving-assisted-living-evanston"],
     # 16 Dec 2026 (ESCG worker ACQ-1164): the drinking guide, named from
@@ -35068,6 +36304,52 @@ def bridge_block(g):
             'no email and no phone number, and your answers never leave your '
             'device. It is educational guidance, not a diagnosis.</p>\n'
             '</aside>' % text)
+
+
+# FRONT DOOR (proposal of 25 Dec 2026, owner's review; not live until he
+# approves it). Most readers arrive on a guide and never see the homepage, so
+# every guide names, straight under its short answer, what this site is for:
+# finding a senior living community in Evanston. One plain link to the page
+# of Evanston communities (/senior-living-evanston/), worded for the
+# stage the guide's category puts the reader in. It promises only what that
+# page holds: the communities, by kind of care, with public facts.
+HUB_HREF = "/senior-living-evanston/"
+FIND_BY_CATEGORY = {
+    "Medicare": ("Need a nursing home or rehab in Evanston?",
+                 "Where Medicare lists the eight in town, and what to check",
+                 "#nursing-homes"),
+    "Costs": ("Pricing a place in Evanston?",
+              "Start with the kind of care, then ask each place for its own price sheet", ""),
+    "Staying at home": ("If home stops being enough:",
+                        "senior living in Evanston, by kind of care", ""),
+    "Checking a community": ("Checking a place in Evanston?",
+                             "Where the public lists are, by kind of care", ""),
+}
+FIND_DEFAULT = ("Looking for a place in Evanston?",
+                "Start with the kind of care", "")
+
+
+MAIN_OPEN = '<main class="band" id="main">'
+STRAP = ('<aside class="strap" aria-label="What this site is for">'
+         '<a href="%s"><strong>Find senior living in Evanston.</strong> '
+         'Start with the kind of care '
+         '<span aria-hidden="true">&rarr;</span></a></aside>\n' % HUB_HREF)
+
+
+def find_line(g):
+    lead, text, anchor = FIND_BY_CATEGORY.get(CARDS[g["slug"]][0], FIND_DEFAULT)
+    return ('<p class="bridge__go bridge__go--find">%s <a href="%s%s">%s</a>.</p>'
+            % (lead, HUB_HREF, anchor, text))
+
+
+def closing_find_block(g):
+    return ('<section class="res__block">\n'
+            '<h2 class="res__h">Looking at senior living in Evanston?</h2>\n'
+            '<p>One page sorts senior living in Evanston by kind of care: where '
+            'the public list is for each, this guide&rsquo;s own page on it, '
+            'and what to check before a visit. No sign-up.</p>\n'
+            '<p><a href="%s">Senior living in Evanston, by kind of care</a></p>\n'
+            '</section>\n' % HUB_HREF)
 
 
 # Guides that get a named next step under the short answer, with the ref
@@ -35300,6 +36582,11 @@ def build_guide(g):
     parts = [share_card(g, HEAD.format(title=g["title"], desc=strip_tags(g["desc"]),
                          canon=canon, site=SITE, jsonld=article_jsonld(g, canon),
                          wrapcls="narrow"))]
+    # FRONT DOOR (proposal of 25 Dec 2026, owner's review): one line under the
+    # navigation of every guide saying what this site is for and where to go,
+    # for the reader who arrives from a search and never sees the homepage.
+    assert parts[0].count(MAIN_OPEN) == 1, g["slug"]
+    parts[0] = parts[0].replace(MAIN_OPEN, STRAP + MAIN_OPEN)
     # SITE NAME ON THE FIRST SCREEN (ESCG worker, 1 Dec 2026, strategy note
     # L13): under 480px the nav hides the wordmark (styles.css), so a phone
     # reader arriving on a guide from a post or a search saw no name for the
@@ -35333,7 +36620,7 @@ def build_guide(g):
     # site collects, stores and sends nothing. The ref tag only names where
     # the click came from, as every other ref tag on the site does.
     tag = ANSWER_NEXT.get(g["slug"])
-    extra = []
+    extra = [find_line(g)]
     if tag:
         extra.append('<p class="bridge__go">Not sure which kind of care fits? '
                      '<a href="/?ref=%s#assessment">Which care fits? 6 '
@@ -35385,7 +36672,7 @@ def build_guide(g):
     # where the reader is, just above the assessment block, which stays
     # exactly as it is on every guide. A guide not in CLOSING_STAGE renders
     # exactly as before.
-    parts.append(closing_stage_block(g))
+    parts.append(closing_stage_block(g) or closing_find_block(g))
     parts.append('<section class="res__block plan plan--primary">\n'
                  '<h2 class="res__h plan__h">Not sure which level of care applies?</h2>\n'
                  '<p class="plan__lead">Six questions, about two minutes. It asks for no '
@@ -36277,6 +37564,47 @@ CARDS = {
         "Appealed a nursing home discharge? The hearing timetable",
         "IDPH's own notice form: 10 days to ask for a hearing, a hearing "
         "within 10 days of the request, and the earliest move if it is lost."),
+    "blocked-from-visiting-elderly-parent-illinois": (
+        "Legal and planning",
+        "Someone won't let you visit your parent?",
+        "When a family caregiver or a guardian blocks visits: who can petition, what the "
+        "court weighs, and when it says no."),
+    "hospital-caregiver-designation-illinois": (
+        "Legal and planning",
+        "Named your parent's caregiver at the hospital?",
+        "The emergency contact and caregiver an inpatient at an Illinois general acute care hospital "
+        "(not a VA or other federal hospital) can name, the "
+        "discharge notice and the discharge plan for a caregiver."),
+    "free-legal-help-older-parent-cook-county": (
+        "Legal and planning",
+        "Free or low-cost legal help for an older parent",
+        "Legal aid, an elder law center, a free advice hotline, volunteer lawyers "
+        "and the bar's $30 referral, in Cook County."),
+    "illinois-tax-on-parent-retirement-income": (
+        "Costs",
+        "Does Illinois tax a parent's retirement income?",
+        "What a retiree subtracts on Form IL-1040, what cannot be subtracted, "
+        "and federal tax on Social Security for 2026."),
+    "leave-nursing-home-go-home-medicaid-illinois": (
+        "Paying with Medicaid",
+        "On Medicaid in a nursing home and wants to go home?",
+        "Pathways to Community Living: who can use it, the 90-day rule, the "
+        "transition coordinator and the Cook County Colbert evaluation."),
+    "illinois-medicaid-immigrant-parent-care": (
+        "Paying with Medicaid",
+        "Parent not a U.S. citizen? Medicaid after October 2026",
+        "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
+        "and the paused Health Benefits for Immigrant Seniors program."),
+    "new-guardian-of-parent-illinois": (
+        "Legal and planning",
+        "Just appointed your parent's guardian?",
+        "The annual report, inventories and accounts, the free training and its "
+        "certificate, placement, short-term and standby guardians."),
+    "parent-medical-bill-or-insurance-denial-free-help-illinois": (
+        "Medicare",
+        "A bill or denial looks wrong?",
+        "Free help from SHIP for Medicare, Medicare's appeal deadlines, and the "
+        "Department of Insurance for private health plans."),
 }
 
 
@@ -36487,7 +37815,7 @@ SOURCING_BODY = [
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
-        "services, the Village of Northfield for its own services, the Winnetka-Northfield Public Library District for its own "
+        "services, the Village of Northfield for its own services, the Illinois Attorney General for its own senior helpline, the Winnetka-Northfield Public Library District for its own "
         "home delivery, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
         "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "
@@ -36649,6 +37977,12 @@ FOR_ORGS_SHEETS = [
      "Illinois Department of Public Health; Supportive Living settings and "
      "nursing homes follow other rules.",
      "illinois-assisted-living-involuntary-move-out"),
+    ("check-a-place-yourself.pdf",
+     "How to check a nursing home or assisted living yourself",
+     "For the family that asks which place is good: where each kind of "
+     "place&rsquo;s public record is and how to read it, in the guide&rsquo;s "
+     "own words. Names no place and recommends none.",
+     "check-illinois-inspection-records"),
     ("assisted-living-rate-letter-checklist.pdf",
      "A rate increase letter from assisted living",
      "An Illinois checklist for a family whose parent&rsquo;s assisted living "
@@ -36875,6 +38209,9 @@ def build_sitemap():
     urls += [(SITE + "/guides/%s/" % g["slug"], "0.7", "yearly", reviewed_iso(g))
              for g in GUIDES]
     urls.append((SITE + "/assisted-living-evanston/", "0.8", "monthly", "2026-11-21"))
+    # 25 Dec 2026, front-door proposal: the page of every Evanston community.
+    # Its date is the day its records were last read (data/evanston-communities.json).
+    urls.append((SITE + "/senior-living-evanston/", "0.9", "monthly", "2026-12-25"))
     # 24 Dec 2026 (ACQ-1626): the page for organizations; its date is the day
     # it was written, and it does not move with the newest guide.
     urls.append((FOR_ORGS_URL, "0.5", "yearly", "2026-12-24"))
@@ -36930,7 +38267,10 @@ def write_indexnow_key():
 SHARED_ASSETS = ["styles.css", "app.js", "assessment.js", "nav.js",
                  "guides.js", "index.html", "paying-nav.js", "calc.js",
                  "pay-plan-data.js", "pay-plan.js", "pay-plan-figures.js",
-                 "assisted-living-evanston/index.html"]
+                 "assisted-living-evanston/index.html",
+                 # 25 Dec 2026, front-door proposal (owner's review): the page
+                 # of every Evanston community, written by tools/build_hub.py.
+                 "senior-living-evanston/index.html"]
 
 
 def write_pay_plan_figures():
@@ -37081,7 +38421,7 @@ def main():
     print("  %-42s %6d bytes" % ("/guides/", os.path.getsize(p)))
     io.open("_dist/sitemap.xml", "w", encoding="utf-8", newline="").write(build_sitemap())
     io.open("sitemap.xml", "w", encoding="utf-8", newline="").write(build_sitemap())
-    print("  sitemap.xml regenerated with %d URLs" % (len(GUIDES) + 5))
+    print("  sitemap.xml regenerated with %d URLs" % (len(GUIDES) + 6))
 
 
 if __name__ == "__main__":
