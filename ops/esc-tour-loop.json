@@ -512,22 +512,6 @@
    "progress": "24 Dec 2026 (cse_014eaiSbcPcXfd4J8zpr9eVe): blocked; no read attempted past the bot check."
   },
   {
-   "id": "ACQ-1759",
-   "task": "Improve assisted-living-come-and-go-illinois with the three recommended additions of the d212820 review (representative per 295.200; financial records 295.7000(e); closed records off-site), after #534 is merged",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "improve:assisted-living-come-and-go-illinois:d212820",
-   "priority": 2,
-   "evidence": "ops/reviews/live/assisted-living-come-and-go-illinois.md",
-   "expected_tour_acquisition_value": "a family learns whether it can see the file without written permission",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a review PR with the three additions, reader-verified",
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-26T16:00Z",
-   "found_utc": "2026-12-25T14:07Z"
-  },
-  {
    "id": "ACQ-1775",
    "task": "PREPARE, DO NOT PUBLISH: THE SMALLER REQUEST AS A HELD REVIEW PULL REQUEST (the owner's list, line F). The supervising session has put the question to the owner three times since 25 Dec 00:43Z; it is unanswered, and it is the one change two research reads of 24 Dec name as most likely to bring the first inquiry. So that his yes takes effect within minutes and not a day later, build it now to the last step. WHAT TO BUILD, exactly as it was put to him and nothing more: (1) ONE LINE ON THE GUIDES that invites a family to email a question to hello@evanstonseniorcareguide.com: an email link that opens the reader's own mail app; no form, no field, nothing stored by the site, no tag that identifies a visitor (a subject line prefilled with the guide's title is enough to tell which page the question came from). Place it where a reader ends a guide, before the sources. The wording says what the reader gets (an answer by email that points to the page or the public office that answers the question), that it costs nothing, and what it is not (no decision on eligibility, coverage or savings; not a diagnosis). It does not say or imply that a person reads or writes the answer. (2) THIS SENTENCE ON THE PRIVACY PAGE, word for word as it was proposed to him: 'If you email a question, your address and your words are read only to answer you, are not shared or used for marketing, and are deleted if you ask.' (3) NOTHING ELSE: no change to the tour form, the six questions, their invitation, the consent sentence or any existing privacy sentence. HOW IT IS HELD: a review pull request against main titled 'OWNER REVIEW (line F): ...'; its number goes into controller/package/excluded with the reason 'owner line F: his yes by name'; it is in no package and nobody merges it before his yes. Its description shows the line as it would read on one guide and the privacy page's change, in plain words he can read on a phone. ALSO PREPARE in ops/proposals/ (public-safe: no price, no private person, none of his reasons): the one-page procedure for answering such a question, for his approval with the same yes. Its points: answers only from the guide's published, sourced pages and from the public office's own page read that day; each answer names the office to call; never a promise of eligibility, coverage, availability or savings (his words of 12 Dec 2026); no recommendation or ranking of a community; a question that names Westminster Place, asks for a tour, or carries a complaint or a legal matter goes to the owner first; for the first month every question and answer is shown to him the next morning in the supervising session's message (in the repository only counts and topics, never a family's name, address or words); deleted on request. MEASURE TO PROPOSE (his to change): 60 days; questions received, answered within one day, and how many go on to the six questions or a tour request.",
    "workstream": "build",
@@ -47496,6 +47480,52 @@
    "lesson": "A personalized sheet must not print an organisation's name on a page that carries the Westminster Place tour link; the option sits on the sheet with no tour line first.",
    "done_utc": "2026-12-26T16:04Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1759",
+   "task": "Improve assisted-living-come-and-go-illinois with the three recommended additions of the d212820 review (representative per 295.200; financial records 295.7000(e); closed records off-site), after #534 is merged",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:assisted-living-come-and-go-illinois:d212820",
+   "priority": 2,
+   "evidence": "ops/reviews/live/assisted-living-come-and-go-illinois.md",
+   "expected_tour_acquisition_value": "a family learns whether it can see the file without written permission",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR with the three additions, reader-verified",
+   "status": "done",
+   "not_before_utc": "2026-12-26T16:00Z",
+   "found_utc": "2026-12-25T14:07Z",
+   "note": "26 Dec 2026: #534 merged 25 Dec 15:33Z; condition met",
+   "result": "Review PR #561 (claude/al-records-additions-20261226). It applies the three recommended additions from the d212820 reader review (PR #534, merged 25 Dec) to the live guide assisted-living-come-and-go-illinois: who counts as the representative (295.200), financial records kept apart (295.7000(e)) and closed records kept off-site (295.7000(d)(4)), in 209f138. A first reader reopened one sentence because it dropped the Illinois limit on the power of attorney and guardianship; that was fixed in 5a2c258 with the reader's own wording. A second reader verified it. quotecheck 45/45 found; test.js 840/840; check-guides 12750/0. The d212820 packet had been overwritten in the packet file at 6ccdfbe; it was recovered from git history and is cited there.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "561"
+   },
+   "lesson": "Two packets for one guide shared one file and the second replaced the first, losing the recommended additions until git history was read: append a packet, never replace it.",
+   "done_utc": "2026-12-26T16:18Z"
+  },
+  {
+   "id": "ACQ-1832",
+   "task": "Verify the corrections to assisted-living-come-and-go-illinois (209f138 on claude/al-records-additions-20261226: three recommended additions of the d212820 review)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-come-and-go-illinois:209f138",
+   "priority": 1,
+   "evidence": "commit 209f138; packet ops/reviews/live/assisted-living-come-and-go-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-26T16:12Z",
+   "result": "The reader check of 209f138 reopened 1 of 3 sentences: the 295.200 representative sentence dropped the Illinois Power of Attorney Act and Probate Act limit. That was corrected in 5a2c258, and the reader check of 5a2c258 gave Corrections verified. Both checks were done by fresh agents in this session and are in ops/reviews/live/assisted-living-come-and-go-illinois.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/assisted-living-come-and-go-illinois.md"
+   },
+   "done_utc": "2026-12-26T16:18Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -47506,7 +47536,7 @@
   "picked": "ACQ-1817 done, ACQ-1825 done, ACQ-1828 done (reopened 3, fixed in cfddbb7), ACQ-1829 done, ACQ-1826 waiting_on_data, ACQ-1827 waiting_on_data",
   "why": "Worked: desk cards and dated sheets built, read twice and verified (PR #559); stopped: no-worthwhile-work; resume: #559 merge or 17:29Z angle"
  },
- "last_verified_action": "ACQ-1831 done 2026-12-26T16:04Z: Review PR #560 (claude/personalized-sheet-20261226, 7b8a8e8): tools/personalized_sheet.mjs plus an option on the check-a-place sheet (--for REQUEST.json --out …",
+ "last_verified_action": "ACQ-1832 done 2026-12-26T16:18Z: The reader check of 209f138 reopened 1 of 3 sentences: the 295.200 representative sentence dropped the Illinois Power of Attorney Act and Probate Act limit. Th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48604,18 +48634,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWiPJDaPxLMirbF6P",
-   "utc": "2026-12-26T16:04Z",
+   "utc": "2026-12-26T16:18Z",
    "since_utc": "2026-12-26T15:57Z",
    "stock_ready_start": 62,
-   "productive_min": 8,
+   "productive_min": 13,
    "deliverables": [
     "email_draft:ops/proposals/first-five-distributors-2026-12-26.md",
-    "pr:560"
+    "pr:560",
+    "pr:561",
+    "verification:ops/reviews/live/assisted-living-come-and-go-illinois.md"
    ],
    "time_s": {
-    "tasks": 452
+    "tasks": 1270
    },
-   "mark_utc": "2026-12-26T16:04:32Z"
+   "mark_utc": "2026-12-26T16:18:10Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -60202,9 +60234,10 @@
     "open_prs": [
      307,
      550,
-     551
+     551,
+     561
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-25T19:45Z",
     "last_plan_result": "After the 15:33-15:40Z merge of #532/#540 (live 16:31Z): crawl of the live sitemap 155 URLs all 200, sitemap equals main's _dist, robots ok, 15 linked non-sitemap internal targets all 200, no broken internal link; main test.js 840/840, check-guides 11977/0. No defect, nothing to fix.",
