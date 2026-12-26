@@ -370,6 +370,16 @@ const WP_LINES = {
 const WP_GENERAL = { label: "General Inquiries",
                      tel: "8475703422", display: "(847) 570-3422" };
 
+/* The section of /senior-living-evanston/ for each care level (front-door
+   proposal of 25 Dec 2026). */
+const HUB_ANCHOR = {
+  independent: "independent-living",
+  assisted: "assisted-living",
+  memory: "memory-care",
+  skilled: "nursing-homes",
+  rehab: "nursing-homes",
+};
+
 function westminsterLine(levelId) {
   return WP_LINES[levelId] || WP_GENERAL;
 }
@@ -954,6 +964,13 @@ function renderResult() {
 
       <section class="res__block local">
         <h4 class="res__h">Considering ${esc(level.name.toLowerCase())} in Evanston?</h4>
+        ${/* Owner's approval of 25 Dec 2026 (evening): the result also
+             points to this level's section of the page that sorts senior
+             living in Evanston by kind of care. The Westminster Place card
+             below and its wording are unchanged. */ ""}
+        <p class="local__all"><a href="/senior-living-evanston/#${HUB_ANCHOR[level.id] || ""}">Looking
+          for ${esc(level.name.toLowerCase())} in Evanston? Start here</a>: where
+          the public list is, and what to check before a visit.</p>
 
         <div class="wp">
           <p class="wp__name">Westminster Place</p>
