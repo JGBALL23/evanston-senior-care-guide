@@ -106,7 +106,7 @@ p { margin: 0 0 2.5pt; }
 .site { color: #12324a; font-size: 9.6pt; font-weight: 600; }
 </style></head><body>
 <h1>Questions to ask on a memory care visit</h1>
-<p class="lead">For a family visiting memory care in Illinois. From this guide&rsquo;s page &ldquo;Memory care in Evanston, IL: how to check, compare and pay&rdquo;. It names no place and recommends none.</p>
+<p class="lead">For a family visiting memory care in Illinois. From this guide&rsquo;s page &ldquo;Memory care facilities in Evanston, IL: how to check, compare and pay&rdquo;. It names no place and recommends none.</p>
 
 <h2>BEFORE THE VISIT</h2>
 <p>${s(0, 2)}</p>

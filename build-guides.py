@@ -30160,11 +30160,14 @@ GUIDES = [
         "bridge": ("Knowing how memory care is licensed and checked in Evanston "
                    "does not settle whether your parent needs it yet, or whether "
                    "assisted living or more help at home would still do."),
-        "title": "Memory Care in Evanston, IL: How to Check, Compare and Pay",
-        "h1": "Memory care in Evanston, IL: how to check, compare and pay",
-        "desc": ("How Illinois licenses memory care, how to check an Evanston "
-                 "setting in the state's lookup and Medicare Care Compare, who "
-                 "pays, and whom to call."),
+        "title": "Memory Care Facilities in Evanston, IL: How to Check, Compare and Pay",
+        # 26 Dec 2026 (ESCG worker ACQ-1842): title, first heading and description in the
+        # words families type (41 of 62 memory care showings 18-25 Dec also say facility,
+        # facilities, community or communities; Search Console, read by the audit session).
+        "h1": "Memory care facilities in Evanston, IL: how to check, compare and pay",
+        "desc": ("How Illinois licenses memory care facilities and communities, how to "
+                 "check one in Evanston in the state's lookup or Care Compare, who pays, "
+                 "and whom to call."),
         "intent": "memory care evanston il / dementia care evanston / alzheimer's care evanston",
         "answer": ("<strong>Check the state&rsquo;s record first, then visit with "
                    "questions the record cannot answer.</strong> Memory care in an "
