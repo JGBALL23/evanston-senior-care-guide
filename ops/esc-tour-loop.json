@@ -632,8 +632,10 @@
    "expected_tour_acquisition_value": "When he has checked his employer's rules, the named page can go live the same day, with the count that shows which communities families go on to.",
    "executor": "worker (on the draft's branch; never main)",
    "done_when": "The draft carries the counting with its privacy line and tests, and every fact has two readers and a date.",
-   "status": "ready",
-   "found_utc": "2026-12-26T05:10Z"
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-26T05:10Z",
+   "progress": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC). PART A NOT DONE BY THE WORKER: it adds counting to the site and a line to the privacy notice, and the worker's limits (ROLE AND LIMITS: never change the privacy notice or what the site collects) do not allow it even with the owner's approval of 25 Dec; it is the supervising session's to build. PART B, first reading of the entries that are only independent living or affordable (curl, 26 Dec 12:2xZ): Ann Rainey Apartments (Housing Authority of Cook County page) and Avidor Evanston: the link opens (200) and the page shows the name and the street address. The Merion and Ten Twenty Grove: their sites refuse a plain request (403), so name and address need a reader with a browser. Ebenezer Primm Towers, Evanston Senior Redevelopment, Jacob Blake Manor: no contact link in the data, facts from HUD's record (not re-read here). The four with a State assisted living record and the mixed entries (The Mather, Three Crowns Park, Trulee Evanston, Westminster Place): the State's lookup is a script-only page, not readable by curl. Nothing written to the draft branch: one reader's partial reading is not the two-reader check the task asks for, and the facts are read again on the day the owner releases the page.",
+   "decision": "Supervising session: build part A (the click count and its privacy-notice line) on #546; part B needs a reader with a browser for the State lookup and the two walled sites."
   },
   {
    "id": "ACQ-1811",
@@ -647,9 +649,11 @@
    "expected_tour_acquisition_value": "A family that is deciding this month is handed the page by the person already advising it. This is the route to a qualified inquiry that does not depend on outranking the directories.",
    "executor": "worker (the list, the texts, the records) and the supervising session (what is sent)",
    "done_when": "Each organisation on the two lists has the offer, a recorded reason it cannot be sent, or a recorded decline; and the scorecard's question A shows what they sent.",
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-26T06:30Z",
-   "supervising_session_note": "26 Dec 2026, the supervising session, for the part this task names for it (what is sent). (1) ONE NOTE PER ORGANISATION: where task ACQ-1652's note to an organisation that answered is not yet sent, the offer of the Evanston page goes into that same note, in its own thread; no organisation gets two messages from these two tasks. (2) DISCLOSURE, by ops/operator/disclosure-policy.md section 2 as written: while the page is held, a link to /senior-living-evanston/ is a general communication (the page names no community, has no tour link, and states the employment itself where it names Westminster Place), so the default line stands under the note and nothing else is added. A link to the tour checklist printable is on item 2's list and needs the employment sentence, and in a thread with an organisation that answered a text that names Westminster Place goes to the owner first (section 10): so these notes link the page only; the page links the checklist. When the owner releases the named page this changes, and a link to it then needs the employment sentence, like the licensed-list page. (3) NOT BEFORE THE PAGE IS LIVE: pull request 554 is expected in the package of 26 Dec; items are stocked with not_before the first weekday after its live check (Monday 28 Dec). (4) Unchanged: one relevant follow-up to an organisation that has not answered; a decline or an opt-out stays closed; nothing is promised; nothing is sold in these threads; senior living communities are not written to (line H on the owner's list is his)."
+   "supervising_session_note": "26 Dec 2026, the supervising session, for the part this task names for it (what is sent). (1) ONE NOTE PER ORGANISATION: where task ACQ-1652's note to an organisation that answered is not yet sent, the offer of the Evanston page goes into that same note, in its own thread; no organisation gets two messages from these two tasks. (2) DISCLOSURE, by ops/operator/disclosure-policy.md section 2 as written: while the page is held, a link to /senior-living-evanston/ is a general communication (the page names no community, has no tour link, and states the employment itself where it names Westminster Place), so the default line stands under the note and nothing else is added. A link to the tour checklist printable is on item 2's list and needs the employment sentence, and in a thread with an organisation that answered a text that names Westminster Place goes to the owner first (section 10): so these notes link the page only; the page links the checklist. When the owner releases the named page this changes, and a link to it then needs the employment sentence, like the licensed-list page. (3) NOT BEFORE THE PAGE IS LIVE: pull request 554 is expected in the package of 26 Dec; items are stocked with not_before the first weekday after its live check (Monday 28 Dec). (4) Unchanged: one relevant follow-up to an organisation that has not answered; a decline or an opt-out stays closed; nothing is promised; nothing is sold in these threads; senior living communities are not written to (line H on the owner's list is his).",
+   "not_before_utc": "2026-12-27T14:00Z",
+   "progress": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC). THE ORGANISATIONS THAT ANSWERED: done with ACQ-1652, one note per organisation: 15 notes ans-0101 to ans-0115 offer /senior-living-evanston/ (with a variant without it until it answers 200) and the one thing on /for-organizations/ that fits; 10 keepers have a recorded reason for no note (ops/proposals/answerers-to-listings-2026-12-28.md). The sheet a referrer can hand a family is review PR #555 (built on #554). THE 22 HIGH-INTENT REFERRERS (ops/research/high-intent-referrers-2026-12-03.md): not written yet, because what they are offered is /senior-living-evanston/, which answers 404 until #554 is merged; when it is live, each gets the offer, a recorded reason, or its recorded decline, after the duplicate check (Gmail in:sent, state.json hashes, growth.json DROP), with the sheet of #555 where it is live too. Hospitals and hospices with phone or form routes only go to the ONLY YOU line."
   },
   {
    "id": "ACQ-1813",
@@ -48208,9 +48212,9 @@
     "email_draft:ops/growth.json positioning_edit (15 items)"
    ],
    "time_s": {
-    "tasks": 903
+    "tasks": 956
    },
-   "mark_utc": "2026-12-26T12:27:03Z"
+   "mark_utc": "2026-12-26T12:27:56Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
