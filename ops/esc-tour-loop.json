@@ -719,8 +719,10 @@
    "expected_tour_acquisition_value": "Adoption and recurrence become numbers: which organisations hand the page on, and which keep doing it.",
    "executor": "worker (the daily scoreboard read)",
    "done_when": "A daily row carries tags_active and the scorecard prints the two counts.",
-   "status": "ready",
-   "found_utc": "2026-12-26T15:10Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-26T15:10Z",
+   "not_before_utc": "2026-12-26T20:30Z",
+   "progress": "26 Dec 14:4xZ (cse_014eaiSbXzCWoejHYrktHVvX): checked ops/operator/scorecard.py: it already reads row.tags_active (line 131) and prints the two counts. What remains is writing tags_active into the daily row, which belongs to the monitoring pass (cloud.json conventions, ANNEX monitor); the monitor is not due before 20:28Z (last 08:28Z). Work it at that pass: add tags_active to the row it writes (tags with one or more genuine visits or sheet fetches that day, with the count, from the totals it already reads), then run scorecard.py and finish this task with its two lines."
   }
  ],
  "completed": [
@@ -48374,16 +48376,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXzCWoejHYrktHVvX",
-   "utc": "2026-12-26T14:42Z",
+   "utc": "2026-12-26T14:43Z",
    "since_utc": "2026-12-26T13:12Z",
    "stock_ready_start": 62,
    "time_s": {
     "planning": 203,
     "lab: nothing found": 53,
-    "tasks": 5130,
+    "tasks": 5163,
     "projects": 53
    },
-   "mark_utc": "2026-12-26T14:42:39Z",
+   "mark_utc": "2026-12-26T14:43:12Z",
    "productive_min": 39,
    "deliverables": [
     "publish_pr:PR #556",
@@ -48393,8 +48395,8 @@
     "review_packet:ops/reviews/evanston-where-to-look-sheet.md"
    ],
    "current": {
-    "what": "ACQ-1819",
-    "since_utc": "2026-12-26T14:41Z"
+    "what": "ACQ-1820",
+    "since_utc": "2026-12-26T14:42Z"
    }
   },
   "monitor": {
