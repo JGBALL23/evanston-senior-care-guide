@@ -708,6 +708,22 @@
    "found_utc": "2026-12-26T15:10Z",
    "not_before_utc": "2026-12-26T20:30Z",
    "progress": "26 Dec 14:4xZ (cse_014eaiSbXzCWoejHYrktHVvX): checked ops/operator/scorecard.py: it already reads row.tags_active (line 131) and prints the two counts. What remains is writing tags_active into the daily row, which belongs to the monitoring pass (cloud.json conventions, ANNEX monitor); the monitor is not due before 20:28Z (last 08:28Z). Work it at that pass: add tags_active to the row it writes (tags with one or more genuine visits or sheet fetches that day, with the count, from the totals it already reads), then run scorecard.py and finish this task with its two lines."
+  },
+  {
+   "id": "ACQ-1824",
+   "task": "Once package #556 is on main: link /downloads/check-a-place-yourself.pdf from /senior-living-evanston/ (tools/build_hub.py, beside the tour checklist and the Evanston sheet), as a small review pull request with its test line; the last part of ACQ-1818's done_when.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "link-check-a-place-from-hub",
+   "priority": 2,
+   "evidence": "ACQ-1818 result; #557 and #558 both in package #556 (26 Dec)",
+   "expected_tour_acquisition_value": "a family on the Evanston choosing page gets the how-to-check sheet beside the lists",
+   "executor": "worker (review pull request under the routine)",
+   "done_when": "review pull request open with the link and a passing test",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-27T12:00Z",
+   "found_utc": "2026-12-26T15:00Z"
   }
  ],
  "completed": [
@@ -48428,17 +48444,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXzCWoejHYrktHVvX",
-   "utc": "2026-12-26T15:00Z",
+   "utc": "2026-12-26T15:01Z",
    "since_utc": "2026-12-26T13:12Z",
    "stock_ready_start": 62,
    "time_s": {
     "planning": 203,
     "lab: nothing found": 53,
     "tasks": 6186,
-    "projects": 53
+    "projects": 106
    },
-   "mark_utc": "2026-12-26T15:00:15Z",
-   "productive_min": 48,
+   "mark_utc": "2026-12-26T15:01:08Z",
+   "productive_min": 49,
    "deliverables": [
     "publish_pr:PR #556",
     "publish_pr:PR #556",
@@ -48447,7 +48463,8 @@
     "review_packet:ops/reviews/evanston-where-to-look-sheet.md",
     "review_packet:ops/reviews/check-a-place-yourself.md",
     "verification:ops/reviews/check-a-place-yourself.md",
-    "resource:PR #558"
+    "resource:PR #558",
+    "project:PJ31 investigate"
    ]
   },
   "monitor": {
@@ -81276,9 +81293,9 @@
     "metric": "Tour-path steps (assessment starts, tour-form views) and genuine visitors on tags em-1216a01..a04; replies from a person and placements. Baseline 13 Dec: 0 visitors on these tags; 4 replies and 0 placements from these four threads.",
     "why": "13 Dec 2026: 29 replies from a person recorded in state.json; every thank-you back said 'nothing asked'. PJ14 and PJ22 already ask offices and the two 10 Dec agencies a second question; four warm answerers near families at a decision (Mesulam Institute care-partner groups, Progress CIL SHIP counsellors, Wilmette Park District Mallinckrodt 50+ members, Cornerstone Caregiving Northbrook) are in no project. Their pages read 13 Dec; no new message in their threads (Gmail 13 Dec). GROWTH-LOOP 'learned': one small question about their own work is what gets answered (verify frame about four in ten).",
     "plan": "1 (13 Dec, done): four one-question replies in the open threads, checks passed, ops/proposals/answered-next-step-2026-12-13.md, growth.json ready em-1216a01..a04, NEXT.md for Wed 16 Dec. 2: operator sends 16 Dec. 3: each answer: build what it asks for (a sheet, a corrected line, a handout) the same day. 4: read 26 Dec.",
-    "next_step": "Operator sends em-1216a01..a04 on Wed 16 Dec; read replies, placements and tagged visitors on 26 Dec 2026 Placements on the four answerers' own pages: python3 -I ops/research/placement_watch.py (14 Dec baseline: 0 of 4; all readable by script).",
+    "next_step": "Read placements again (placement_watch.py) and tags after the answerer notes of 28 Dec to 5 Jan: on 6 Jan 2027",
     "kill_when": "26 Dec 2026: 0 replies of 4 and 0 tagged visitors: a second question to warm verify-answerers does not carry; stop. 1 placement or 2 replies: write the same next step for every remaining warm answerer not held by another project.",
-    "not_before_utc": "2026-12-26T15:00Z",
+    "not_before_utc": "2027-01-06T15:00Z",
     "id": "PJ31",
     "status": "waiting",
     "stage": "investigate",
@@ -81290,10 +81307,16 @@
       "run": "cse_014eaiSdMB7sXcQYVYDk3aeN",
       "result": "Step 1 done 13 Dec 2026: four one-question replies in the four organisations' open threads written and checked (disclosure_check 4 PASS, similarity_guard none held), ops/proposals/answered-next-step-2026-12-13.md; growth.json ready em-1216a01..a04 not before 16 Dec 15:10Z; NEXT.md EMAIL Wed 16 Dec.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-26T15:01Z",
+      "run": "cse_014eaiSbXzCWoejHYrktHVvX",
+      "result": "26 Dec 2026 15:0xZ: python3 -I ops/research/placement_watch.py read 26 watched pages: 2 placements seen, the two known ones (State Rep. Olickal's seniors page; 211 Metro Chicago), 0 new; 25 pages answered 200 and do not name or link the guide; ward-48 answered 429 (rate limit, not retried). The four answerers of em-1216a01..a04 are among the 24 that do not list the guide. Tagged visits on every answerer's tag: 0 (ops/cloud.json metrics.per_tag as read by the audit session on 26 Dec). The next steps for these organisations are already prepared and dated: the 13 answerer notes from Mon 28 Dec, nfa notes from 29 Dec, ans-0108 on 5 Jan, each now carrying one question fitted to what the organisation keeps (ACQ-1819).",
+      "stage": "investigate"
      }
     ],
     "lens": "partners",
-    "updated_utc": "2026-12-13T18:26Z"
+    "updated_utc": "2026-12-26T15:01Z"
    },
    {
     "name": "The payment tool in front of the families it was built for",
