@@ -667,21 +667,6 @@
    "supervising_session_note": "26 Dec 2026, the supervising session, for the part this task names for it (what is sent). (1) ONE NOTE PER ORGANISATION: where task ACQ-1652's note to an organisation that answered is not yet sent, the offer of the Evanston page goes into that same note, in its own thread; no organisation gets two messages from these two tasks. (2) DISCLOSURE, by ops/operator/disclosure-policy.md section 2 as written: while the page is held, a link to /senior-living-evanston/ is a general communication (the page names no community, has no tour link, and states the employment itself where it names Westminster Place), so the default line stands under the note and nothing else is added. A link to the tour checklist printable is on item 2's list and needs the employment sentence, and in a thread with an organisation that answered a text that names Westminster Place goes to the owner first (section 10): so these notes link the page only; the page links the checklist. When the owner releases the named page this changes, and a link to it then needs the employment sentence, like the licensed-list page. (3) NOT BEFORE THE PAGE IS LIVE: pull request 554 is expected in the package of 26 Dec; items are stocked with not_before the first weekday after its live check (Monday 28 Dec). (4) Unchanged: one relevant follow-up to an organisation that has not answered; a decline or an opt-out stays closed; nothing is promised; nothing is sold in these threads; senior living communities are not written to (line H on the owner's list is his)."
   },
   {
-   "id": "ACQ-1812",
-   "task": "A ONE-PAGE PRINTABLE OF THE EVANSTON PAGE, for a referrer to hand a family: 'Senior living in Evanston: where to look, by kind of care'. On one side of a sheet: the four kinds of care in a line each; for each, the public list and where to find it, with the count and the date read; the three things to ask before a visit; the guide's address. It names no community while names_published is false (the same switch as the page; the same check). Built like the other sheets (a tools/*_sheet.mjs with its PDF test), linked from the Evanston page beside the tour checklist. A referrer prints what a family can hold; a link in an email is read once.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "audit",
-   "key": "evanston-page-printable-20261226",
-   "priority": 2,
-   "evidence": "The site's other one-page sheets (tour checklist, who to call, discharge questions) are what organisations have asked for and listed; ops/research/high-intent-referrers-2026-12-03.md names the asset that fits each referrer.",
-   "expected_tour_acquisition_value": "Gives the referrers' task its strongest thing to offer, and a second way from a referrer's desk to the Evanston page.",
-   "executor": "worker (review pull request under the routine)",
-   "done_when": "The sheet is built with its test, linked from the page, and in a review pull request.",
-   "status": "ready",
-   "found_utc": "2026-12-26T06:30Z"
-  },
-  {
    "id": "ACQ-1813",
    "task": "REPAIR OR RETIRE browser-test.mjs. Pointed at Chrome on 25 Dec, it fails in the same two places on the unchanged live build and on #554: 'assessment renders question 1' and 'question 1 has four options (got 2)'. It predates the step that asks who the questions are for, and its browser path is fixed to Edge on Windows. Either teach it the audience step and let it find a browser the way tools/simple_first_check.mjs does, or remove it and say in the package notes which gate replaced it. Until then it proves nothing about a branch.",
    "workstream": "technical",
@@ -47086,6 +47071,28 @@
    "lesson": "A keeper count by mail domain hides which office answered: the Northwestern domain's 'confirmed' came from the dementia institute, not the HR page counted as the keeper. Read the thread before writing to the page's office.",
    "done_utc": "2026-12-26T12:17Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1812",
+   "task": "A ONE-PAGE PRINTABLE OF THE EVANSTON PAGE, for a referrer to hand a family: 'Senior living in Evanston: where to look, by kind of care'. On one side of a sheet: the four kinds of care in a line each; for each, the public list and where to find it, with the count and the date read; the three things to ask before a visit; the guide's address. It names no community while names_published is false (the same switch as the page; the same check). Built like the other sheets (a tools/*_sheet.mjs with its PDF test), linked from the Evanston page beside the tour checklist. A referrer prints what a family can hold; a link in an email is read once.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "audit",
+   "key": "evanston-page-printable-20261226",
+   "priority": 2,
+   "evidence": "The site's other one-page sheets (tour checklist, who to call, discharge questions) are what organisations have asked for and listed; ops/research/high-intent-referrers-2026-12-03.md names the asset that fits each referrer.",
+   "expected_tour_acquisition_value": "Gives the referrers' task its strongest thing to offer, and a second way from a referrer's desk to the Evanston page.",
+   "executor": "worker (review pull request under the routine)",
+   "done_when": "The sheet is built with its test, linked from the page, and in a review pull request.",
+   "status": "done",
+   "found_utc": "2026-12-26T06:30Z",
+   "result": "Review pull request #555 (branch claude/evanston-sheet-20261226, commit 58f693b, built on #554): a one-page Letter PDF 'Senior living in Evanston: where to look, by kind of care' for a referrer to hand a family; the four kinds of care, each public list with its count and read date, the three questions before a visit, the page address tagged ref=sheet-evanston. Generator tools/evanston_where_to_look_sheet.mjs; test tools/test_evanston_where_to_look_pdf.py (every sentence word for word on the built page, counts from the data file, lists are the page's links, no community named, no Westminster Place or tour line, default disclosure once, one page, the page links it): PASS. Link added under the tour checklist on the page via tools/build_hub.py. test.js 840/840, check-guides 12141/0. Names no community; refuses to build while names_published is true.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "555"
+   },
+   "done_utc": "2026-12-26T12:25Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -47096,7 +47103,7 @@
   "picked": "none (outside operating window)",
   "why": "Worked: night watch ok (site 4/4, 0 tour requests, 0 org replies, PRs unchanged); stopped: time (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1652 done 2026-12-26T12:17Z: 15 notes ready for the operator in ops/growth.json (ans-0101..0115; 13 for Mon 28 Dec 14:30Z, one 29 Dec, one 30 Dec, one 5 Jan), one per keeper thread: what i…",
+ "last_verified_action": "ACQ-1812 done 2026-12-26T12:25Z: Review pull request #555 (branch claude/evanston-sheet-20261226, commit 58f693b, built on #554): a one-page Letter PDF 'Senior living in Evanston: where to loo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48184,21 +48191,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwLQZz6cy1GwqXWcC",
-   "utc": "2026-12-26T12:23Z",
+   "utc": "2026-12-26T12:25Z",
    "since_utc": "2026-12-26T12:12Z",
    "stock_ready_start": 57,
    "productive_min": 6,
    "deliverables": [
-    "email_draft:ops/proposals/answerers-to-listings-2026-12-28.md"
+    "email_draft:ops/proposals/answerers-to-listings-2026-12-28.md",
+    "pr:555"
    ],
    "time_s": {
-    "tasks": 662
+    "tasks": 809
    },
-   "mark_utc": "2026-12-26T12:23:02Z",
-   "current": {
-    "what": "ACQ-1807",
-    "since_utc": "2026-12-26T12:17Z"
-   }
+   "mark_utc": "2026-12-26T12:25:29Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -59730,9 +59734,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      518,
-     547
+     547,
+     555
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-25T18:46Z",
     "last_plan_result": "Screened the last named town-page candidates on their own sources (Highwood: no senior page, Moraine Township and Highland Park fire already on the live Highland Park page; Golf 403; Edgewater covered by rogers-park-west-ridge and city-wide DFSS). Each would be a near-duplicate or walled; ledger TO…",
