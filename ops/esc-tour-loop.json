@@ -603,21 +603,6 @@
    "found_utc": "2026-12-25T23:27Z",
    "not_before_utc": "2027-01-01T15:00Z",
    "note": "26 Dec 00:2xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov is readable through ops/tools/ilga.sh (ftp.ilga.gov). 755 ILCS 5/25-1, the small estate affidavit this page rests on, is amended by P.A. 104-624 effective 1 Jan 2027 (the compiled text carries both versions); build on the amended text from 1 Jan, as a review pull request against main (ilga.gov is not allowed on drafts)."
-  },
-  {
-   "id": "ACQ-1806",
-   "task": "Refresh PR #518 (build lane): GitHub shows mergeable_state dirty since 26 Dec 03:4xZ. In a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the SOURCES-LIST UNION exception of ANNEX monitor d applies to build-guides.py; any conflict that changes a sentence, a figure, a title or a test stays unresolved and goes under OUT in the next package with which two changes collide.",
-   "workstream": "monitor",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:518",
-   "priority": 1,
-   "executor": "worker",
-   "evidence": "gh api pulls/518 mergeable_state=dirty, read 2026-12-26 by the monitor pass; PRs 542-544 merged since the previous pass.",
-   "done_when": "#518 shows mergeable_state clean after a non-force push, or its source conflict is named for OUT in the next package.",
-   "expected_tour_acquisition_value": "Keeps a built page shippable in the owner's next merge.",
-   "status": "ready",
-   "found_utc": "2026-12-26T03:44Z"
   }
  ],
  "completed": [
@@ -46949,6 +46934,39 @@
    "lesson": "A Christmas-day read: 15 stylesheet loads against 416 browser-class requests; Google sent 9 browser HTML requests, about half a visit by the method.",
    "done_utc": "2026-12-26T02:39Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1806",
+   "task": "Refresh PR #518 (build lane): GitHub shows mergeable_state dirty since 26 Dec 03:4xZ. In a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the SOURCES-LIST UNION exception of ANNEX monitor d applies to build-guides.py; any conflict that changes a sentence, a figure, a title or a test stays unresolved and goes under OUT in the next package with which two changes collide.",
+   "workstream": "monitor",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:518",
+   "priority": 1,
+   "executor": "worker",
+   "evidence": "gh api pulls/518 mergeable_state=dirty, read 2026-12-26 by the monitor pass; PRs 542-544 merged since the previous pass.",
+   "done_when": "#518 shows mergeable_state clean after a non-force push, or its source conflict is named for OUT in the next package.",
+   "expected_tour_acquisition_value": "Keeps a built page shippable in the owner's next merge.",
+   "status": "done",
+   "found_utc": "2026-12-26T03:44Z",
+   "result": "Not refreshed, on purpose. #518 is titled by its own author 'DO NOT MERGE (duplicate of #502)'; #502 is merged (read 26 Dec via gh api). Merging main into a duplicate that must never ship would be busywork and would make it look shippable. It conflicts with main now because its twin is on main. Closing it is not the worker's job; it should go under OUT in the next package as 'close #518, duplicate of merged #502'. It stays in the build lane's open_prs while GitHub shows it open.",
+   "verdicts": [
+    {
+     "target": "PR #518",
+     "verdict": "DROP",
+     "reason": "duplicate of merged #502; refresh would serve no ship"
+    }
+   ],
+   "sources": [
+    "gh api repos/JGBALL23/evanston-senior-care-guide/pulls/518",
+    "gh api repos/JGBALL23/evanston-senior-care-guide/pulls/502"
+   ],
+   "lesson": "A dirty PR whose title says DO NOT MERGE needs no refresh task; check the title before queueing refresh-pr.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #518"
+   },
+   "done_utc": "2026-12-26T03:45Z"
   }
  ],
  "blocked": [],
@@ -46959,7 +46977,7 @@
   "picked": "none",
   "why": "Worked: search planned +0 (same 23 Dec read), follow-up pool screened (0 relevant), local-seo lab look empty; stopped: no-worthwhile-work; resume: 26 Dec package merges, SC read after 27 Dec, owner lines C/D"
  },
- "last_verified_action": "ACQ-1662 done 2026-12-26T02:39Z: The 25 Dec Chicago row now carries the adopted method's estimates for 06:00Z 25 Dec to 02:38Z 26 Dec (Netlify totals only): visits 15 (browser /styles.css), so…",
+ "last_verified_action": "ACQ-1806 done 2026-12-26T03:45Z: Not refreshed, on purpose. #518 is titled by its own author 'DO NOT MERGE (duplicate of #502)'; #502 is merged (read 26 Dec via gh api). Merging main into a du…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48047,13 +48065,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkv7tUVgYAwoELcjH",
-   "utc": "2026-12-26T03:44Z",
+   "utc": "2026-12-26T03:45Z",
    "since_utc": "2026-12-26T03:42Z",
    "stock_ready_start": 57,
    "time_s": {
-    "monitor": 149
+    "monitor": 149,
+    "tasks": 33
    },
-   "mark_utc": "2026-12-26T03:44:29Z"
+   "mark_utc": "2026-12-26T03:45:02Z",
+   "deliverables": [
+    "verdict:PR #518"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-26T03:44Z"
