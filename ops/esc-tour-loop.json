@@ -48861,13 +48861,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbyCzXE34jK31bofhk",
-   "utc": "2026-12-26T18:20Z",
+   "utc": "2026-12-26T18:21Z",
    "since_utc": "2026-12-26T18:12Z",
    "stock_ready_start": 63,
    "time_s": {
-    "tasks": 536
+    "tasks": 536,
+    "planning": 49
    },
-   "mark_utc": "2026-12-26T18:20:56Z"
+   "mark_utc": "2026-12-26T18:21:45Z",
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-26T18:21Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -60395,9 +60400,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T16:50Z",
-    "last_plan_result": "26 Dec 17:0xZ: crawled all 166 sitemap URLs live: every one 200, self-canonical, one h1, a description, structured data, no noindex, no duplicate titles; 165 of 166 link to /senior-living-evanston/ (the one without is privacy.html, which has no description and is off-limits to the worker). No verif…",
-    "last_plan_run": "cse_014eaiSbXpH4c8wvMTRiQejY"
+    "last_planned_utc": "2026-12-26T18:21Z",
+    "last_plan_result": "Search Console 23 Nov-20 Dec (fire payload) checked against live titles: the local choosing searches are ACQ-1840/PR #564; the largest statewide cluster (Medicare and assisted living, ~700 showings, /guides/does-medicare-pay-for-senior-care/ place 46) was split and retitled on 25 Dec (ACQ-1659), so…",
+    "last_plan_run": "cse_014eaiSbyCzXE34jK31bofhk"
    },
    {
     "id": "technical",
@@ -60451,9 +60456,9 @@
     "open_prs": [],
     "owner_open": 18,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T16:18Z",
-    "last_plan_result": "Looked at the next step of the first-five play (ACQ-1830): 13 answerer notes for 28 Dec onward still offer the Evanston page only on the email's tag. One task passed (ACQ-1833). Nothing else was added: the open distribution items wait on sends from 28 Dec.",
-    "last_plan_run": "cse_014eaiSeWiPJDaPxLMirbF6P"
+    "last_planned_utc": "2026-12-26T18:21Z",
+    "last_plan_result": "Distribution map: 6 act items are all old handoffs already prepared (W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry); no new measured yield since channel_yield; operator stock is short but 35 classes are used up and the remaining ready stock is 63. No candidate with…",
+    "last_plan_run": "cse_014eaiSbyCzXE34jK31bofhk"
    },
    {
     "id": "partnerships",
@@ -60930,6 +60935,8 @@
    }
   ],
   "log": [
+   "2026-12-26T18:21Z distribution +0: Distribution map: 6 act items are all old handoffs already prepared (W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry); no new m…",
+   "2026-12-26T18:21Z search +0: Search Console 23 Nov-20 Dec (fire payload) checked against live titles: the local choosing searches are ACQ-1840/PR #564; the largest statewide cluster (Medic…",
    "2026-12-26T17:47Z technical +0: 26 Dec 17:5xZ, after today's 14:06Z package merge (#556): live sitemap 166 URLs all 200; 19 linked non-sitemap internal targets all 200; robots ok; sitemap equ…",
    "2026-12-26T16:51Z publish +0: 26 Dec 17:1xZ: matched every ops/reviews packet marked publish-ready against the live sitemap (166 URLs) and the 38 open pull requests. 18 not in the sitemap: …",
    "2026-12-26T16:50Z search +0: 26 Dec 17:0xZ: crawled all 166 sitemap URLs live: every one 200, self-canonical, one h1, a description, structured data, no noindex, no duplicate titles; 165 o…",
@@ -60967,9 +60974,7 @@
    "2026-12-25T14:44Z technical +0: Crawl of the live site 25 Dec 14:50Z: 150 sitemap URLs all 200; every internal href/src on them resolves 200. Outbound non-200: fonts preconnect roots (expecte…",
    "2026-12-25T14:44Z demand +0: Search Console queries in this launch's payload (read 23 Dec, 23 Nov-20 Dec; 180 queries) checked against 150 live sitemap URLs and drafts DEMAND.md: every fam…",
    "2026-12-25T13:25Z partnerships +0: Lane owner_open 12 at the operator; no map item with an ACT verdict is open (open_items empty); the organisations this session's pages name are covered by the …",
-   "2026-12-25T13:25Z distribution +0: Lane evidence read (channel_yield, lane owner_open 18): the operator already holds 18 open distribution items; more post texts add stock the operator cannot sh…",
-   "2026-12-25T12:52Z build +0: Build lane: 24 unshipped review PRs (#498-#521) plus #522 and #523 from this session wait for the 14:00Z cut; the next page of the pages-by-need series stays i…",
-   "2026-12-25T12:52Z search +0: Read gsc-2026-12-24-chrome.md and the 28-day read: the zero-click pages with impressions are already in review (#492, #497 titles and descriptions for 12 pages…"
+   "2026-12-25T13:25Z distribution +0: Lane evidence read (channel_yield, lane owner_open 18): the operator already holds 18 open distribution items; more post texts add stock the operator cannot sh…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
