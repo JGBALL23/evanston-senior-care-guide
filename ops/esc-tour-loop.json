@@ -46853,10 +46853,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-25T23:41Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make API fire with GSC payload read 2026-12-23)",
-  "picked": "ACQ-1775 blocked (privacy notice outside worker limits; procedure page prepared); ACQ-1776 done; ACQ-1777 done; ACQ-1778 done; ACQ-1779 done; ACQ-1780 done; ACQ-1781 waiting_on_data (two readers passed; package cut 26 Dec); ACQ-1782 done; ACQ-1783 done; ACQ-1784 done; ACQ-1785 done; ACQ-1786 done; ACQ-1787 waiting_on_data (ilga.gov unreachable); ACQ-1788 waiting_on_data (ilga.gov unreachable); ACQ-1789 done; ACQ-1790 done; ACQ-1791 done; ACQ-1792 done; ACQ-1793 done",
-  "why": "Worked: legal-help page PR #547 + 6 verify items; demand study 2; 4 statewide guides reviewed, verified, in publish batch #549; live improvements #550, #551; #548 two readers pass; stopped: context-full; resume: next session continues"
+  "utc": "2026-12-26T00:32Z",
+  "event": "Make controller: completion of cse_014eaiSdindUWXQ3LzjxsLSA",
+  "picked": "ACQ-1794 done; ACQ-1795 done; ACQ-1796 done; ACQ-1788 done (PR #552); ACQ-1797 done; ACQ-1799 done (reopened, fixed); ACQ-1800 done; ACQ-1798 done (PR #553); ACQ-1801 done; ACQ-1802 done; ACQ-1787 waiting_on_data to 1 Jan 2027",
+  "why": "Worked: 3 reader-verified guides (bill-or-denial in batch #549; PR #552 hospital caregiver; PR #553 blocked visits); stopped: context-full; resume: next session continues"
  },
  "last_verified_action": "ACQ-1798 done 2026-12-26T00:32Z: PR #553: new statewide guide blocked-from-visiting-elderly-parent-illinois from the Frail Elderly Individual Family Visitation Protection Act (750 ILCS 95/1-25…",
  "last_stop": {
@@ -47945,34 +47945,135 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeCos6dvEsELUES7K3",
-   "utc": "2026-12-26T00:32Z",
-   "since_utc": "2026-12-25T23:42Z",
-   "stock_ready_start": 56,
-   "time_s": {
-    "planning": 152,
-    "lab: nothing found": 426,
-    "tasks": 2428
-   },
-   "mark_utc": "2026-12-26T00:32:06Z",
-   "productive_min": 15,
-   "deliverables": [
-    "review_packet:ops/reviews/parent-medical-bill-or-insurance-denial-free-help-illinois.md",
-    "verification:ops/reviews/parent-medical-bill-or-insurance-denial-free-help-illinois.md",
-    "guide:drafts b34ed07",
-    "review_packet:ops/reviews/hospital-caregiver-designation-illinois.md",
-    "verification:ops/reviews/hospital-caregiver-designation-illinois.md",
-    "verification:ops/reviews/hospital-caregiver-designation-illinois.md",
-    "pr:PR #552",
-    "review_packet:ops/reviews/blocked-from-visiting-elderly-parent-illinois.md",
-    "verification:ops/reviews/blocked-from-visiting-elderly-parent-illinois.md",
-    "pr:PR #553"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeCos6dvEsELUES7K3",
+    "start_utc": "2026-12-25T23:42Z",
+    "end_utc": "2026-12-26T00:32Z",
+    "launch": "completion of cse_014eaiSdindUWXQ3LzjxsLSA",
+    "time_by_kind": {
+     "planning": 3,
+     "lab: nothing found": 7,
+     "tasks": 40,
+     "close": 0
+    },
+    "helper": {
+     "calls": 84,
+     "chars": 135995,
+     "status_calls": 2,
+     "status_chars": 63859,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "start (annex not read)": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 26019
+    },
+    "outcome": "Worked: 3 reader-verified guides (bill-or-denial in batch #549; PR #552 hospital caregiver; PR #553 blocked visits); stopped: context-full; resume: next session continues",
+    "done": 9,
+    "changed": 14,
+    "tasks": "ACQ-1794 done; ACQ-1795 done; ACQ-1796 done; ACQ-1788 done (PR #552); ACQ-1797 done; ACQ-1799 done (reopened, fixed); ACQ-1800 done; ACQ-1798 done (PR #553); ACQ-1801 done; ACQ-1802 done; ACQ-1787 waiting_on_data to 1 Jan 2027",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-26T03:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 6.9,
+    "budget_used_hours_7d": 24.7,
+    "productive_min": 15,
+    "deliverables": [
+     "review_packet:ops/reviews/parent-medical-bill-or-insurance-denial-free-help-illinois.md",
+     "verification:ops/reviews/parent-medical-bill-or-insurance-denial-free-help-illinois.md",
+     "guide:drafts b34ed07",
+     "review_packet:ops/reviews/hospital-caregiver-designation-illinois.md",
+     "verification:ops/reviews/hospital-caregiver-designation-illinois.md",
+     "verification:ops/reviews/hospital-caregiver-designation-illinois.md",
+     "pr:PR #552",
+     "review_packet:ops/reviews/blocked-from-visiting-elderly-parent-illinois.md",
+     "verification:ops/reviews/blocked-from-visiting-elderly-parent-illinois.md",
+     "pr:PR #553"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "demand planned +1 (study 2 row 8) and worked rows 4 and 6 once ilga.gov proved readable via ops/tools/ilga.sh; row 2 waits for P.A. 104-624 (eff. 1 Jan 2027); rows 11, 12 IDHS and ilsos.gov unreachable (connection reset, timeout); lab lens assets: no project (top-ten pages without a click have 33 or fewer weekly impressions); other lanes (build, publish, search, technical, conversion, distribution, partnerships) not planned: working context too large to plan them safely; operator stock not touched (outreach annex not read this session)",
+    "resume_when": "next session continues at once: plan the other lanes; Search Console read after 27 Dec; 26 Dec 14:00Z package cut carries #549, #552, #553",
+    "sweep_due_left": [],
+    "sessions_24h": 23,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "competitors"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 56,
+     "ready_end": 56,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: EMAIL-VERIFY-LINE, next step: Owner merges #547 (in the next package); then the operator sends em-1228lh01..06; who: owner, then operator",
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Row 2 (small estate affidavit) on the amended text from 1 Jan 2027 (ACQ-1787); rows 11 and 12 when IDHS and ilsos.gov answer; otherwise the first Search Console read 28 …",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "operator stock: short by 154 (first day to fill: 2026-12-28)",
+     "project discovery: lens competitors",
+     "planning: build, publish, search, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdindUWXQ3LzjxsLSA",
     "start_utc": "2026-12-25T22:27Z",
@@ -58992,155 +59093,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbAhHERQEgnNNv6tur",
-    "start_utc": "2026-12-22T21:11Z",
-    "end_utc": "2026-12-22T21:18Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc 16 Dec payload)",
-    "time_by_kind": {
-     "tasks": 6,
-     "planning": 1,
-     "lab: nothing found": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 42,
-     "chars": 161111,
-     "status_calls": 2,
-     "status_chars": 58674,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 78 the": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 26019
-    },
-    "outcome": "Worked: #427 re-cut on main as PR #466 (reader verified), SC1 scout 0 new, lab look, plans +0; stopped: no-worthwhile-work; resume: 23 Dec Search Console read or 14:00Z cut",
-    "done": 2,
-    "changed": 5,
-    "tasks": "ACQ-1539 done (PR #466); ACQ-1540 done (SC1 0 added)",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-23T01:18Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 16.0,
-    "productive_min": 6,
-    "deliverables": [
-     "publish_pr:PR #466",
-     "verdict:opportunity_map/discovery/scouts SC1"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "What holds the business back (STATUS.constraint, 28 days to 22 Dec): 98 qualified visitors, 6 tour-form views, 0 inquiries; local decision searches sit at positions 56-90 and the pages that answer them (#432-#439, #418, #384) wait on owner line D; no way of earning is on (MODEL). This session shipped the one executable verified item: #427 re-cut on main as PR #466 (independent reader verified), so the IDPH complaint line can go into the 23 Dec cut. Weighed: TOWN-PAGES (Glencoe/New Trier still 403, Deerfield #465 waits on the cut), SC1 scout (0 new), lab open-field (Medicare page gap already worked F864/F887/F899; open-house transfer dropped 14 Dec), plan passes for distribution and partners…",
-     "open": {
-      "play": {
-       "basis": "external-event",
-       "why": "TOWN-PAGES next town needs New Trier Township and Village of Glencoe pages readable (403 today) and the 23/30 Dec Search Console reads; WHO-HELPS-CHOOSE and HOME-CARE-STATE-LIST read on dated events (4 Jan, 1 Jan); EMAI…"
-      },
-      "operator stock": {
-       "basis": "low-value",
-       "why": "23 Dec is fully stocked (50); 24 Dec (Christmas Eve) has 21. 34 classes are recorded used up, the latest on 22 Dec, and the two volume rules (50 a weekday, one email per organisation) are on the owner's board. Screening…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "One lab look done this session (open-field): every idea it reached is already in the repository or held on owner line D/MODEL; the next real input is the 23 Dec Search Console read."
-      },
-      "planning": {
-       "basis": "needs-evidence",
-       "why": "distribution and partnerships planned +0 this session (no new reply, no tour request, no new read since 20:46Z); the other six lanes were planned today with +0 on the same evidence; a new Search Console read or reply is…"
-      },
-      "backlog discovery": {
-       "basis": "low-value",
-       "why": "Covered by this session's project-discovery look; 991 frontier questions explored, frontier not due; the sweep angles fall due at 01:18Z with new evidence windows."
-      }
-     },
-     "constraint": {
-      "ten_times": "Organisation emails brought the most per attempt (47 replies, 2 live placements from 262); ten times needs new organisations, a larger daily volume and a second email per organisation: the pool is used up and both volume rules wait on the owner's decision.",
-      "next_best": "Screening one more used-up stock class for Christmas Eve sends: recorded used up with zero yield in the last pass, and holiday-eve email draws few answers, so its expected value is below the cost of a session start.",
-      "worthwhile_when": "The 23 Dec Search Console read; the 23 Dec 14:00Z package cut merging #465/#466 (opens verify-line pools); an organisation reply; the owner's answers on lines A, C, D, F, MODEL or the email volume rules; New Trier/Glencoe pages becoming readable."
-     }
-    },
-    "considered": "unshipped #427: re-cut as PR #466; play TOWN-PAGES: Glencoe/New Trier 403, ledger next step updated; plan distribution +0, partnerships +0 (no new evidence since 20:46Z; Gmail newest inbound 18:22Z); scout SC1: 0 added; lab open-field: nothing new; operator stock: skipped, 34 classes used up, volume rules on owner's board; waiting on Joseph: lines A, C, D, F, MODEL, email volume rules",
-    "resume_when": "2026-12-23T01:18Z sweep angles, the 23 Dec Search Console read, the 23 Dec 14:00Z package cut (#465, #466, #461), or an organisation reply",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-22T21:18Z",
-      "run": "cse_014eaiSbAhHERQEgnNNv6tur",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "open-field",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assumptions"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 91,
-     "ready_end": 91,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 2,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: EMAIL-VERIFY-LINE, next step: worker: with each new town page built under TOWN-PAGES (from 23 Dec: Deerfield and the next towns), run pool-check on its outside domains the same day and draft a verify…",
-     "play: TOWN-PAGES, next step: supervising session: #465 (Deerfield) goes into the next daily cut. Worker: once #465 is live, run pool-check on deerfield.il.us and morainetownship.org and draft verify…",
-     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "operator stock: short by 78 (first day to fill: 2026-12-24)",
-     "project discovery: lens assumptions",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-25T23:41Z",
+   "written_utc": "2026-12-26T00:32Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -59386,7 +59342,7 @@
    "recut_merged_note": "#540 (re-cut of 25 Dec: 4 new guides, Medicare split; carried #537-#539) merged 2026-12-25T15:40:45Z; live with the 16:31Z publish (ops/live.json main 5680314). Recorded by monitor cse_014eaiSe2Xjh7PoEpEZFTgsm.",
    "excluded_why_1225": "#546 (front door: homepage, the page of sixteen Evanston communities, every guide's line, the result link) is a draft prepared by the audit session on the owner's request of 25 Dec. It names communities beyond the one published list and changes the homepage, so it waits for his yes by name, like the drafts of line D."
   },
-  "next_discovery": "Next due: sweep channel-yield 22:43Z, ACQ-1662 26 Dec 03:30Z, night watch 04:00Z, window reopens 26 Dec 12:00Z (PJ31 read). Waiting on Joseph: lines A, C, D, F, H, I, J and MODEL.",
+  "next_discovery": "Next: plan the lanes not planned this session (build, publish, search, technical, conversion, distribution, partnerships); ACQ-1662 26 Dec 03:30Z; 26 Dec 14:00Z package cut carries #549 (5 guides), #552 and #553; ACQ-1787 from 1 Jan. Waiting on Joseph: lines A, C, D, F, H, I, J and MODEL.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
