@@ -206,7 +206,7 @@ def check(cloud, journey, by_org, state=None, growth=None, ledger=None, payload_
             add("ERROR", "family-tag-unseen", "%d family links are held by organisations and are not in the tag record (%s): their landings would read as none." % (len(fam_known), ", ".join(fam_known[:3])))
     # A post's record that says two things: pending, and visible. Whether a group's slot is open, and whether the
     # visits on the post's tag were members, both hang on which is true (found 26 Dec 2026 on a post of 15 Dec).
-    two = sorted(str(p.get("tag")) for p in ((state or {}).get("posts") or []) if isinstance(p, dict) and "pending" in str(p.get("status") or "").lower()
+    two = sorted(str(p.get("tag")) for p in ((state or {}).get("posts") or []) if isinstance(p, dict) and str(p.get("status") or "").lower().startswith("pending")
                  and (p.get("visible_utc") or "published at once" in str(p.get("note") or "").lower()))
     if two:
         add("WARN", "post-says-two-things", "%d posts read both pending and visible in ops/state.json (%s). A pending post closes its group to the next one and its visits were not members; a visible one does neither. Only a look at the group settles it: the operator's next Facebook pass corrects the status or the note."
@@ -334,14 +334,15 @@ def selftest():
            "metrics": {"per_tag": {"em-x1": {"genuine_visitors": 0}}}}
     state = {"actions": [{"type": "email", "status": "completed", "utc": "2026-12-01T10:00Z", "tag": "em-x1"}, {"id": "P-1", "type": "email", "status": "completed"},
                          {"type": "reply", "utc": "2026-12-02T10:00Z", "tag": "em-x1", "domain_sha256": "d"}], "outreach": {"sent_total": 2},
-             "posts": [{"tag": "fb-a-1", "status": "pending", "visible_utc": "2026-12-15T15:26Z"}, {"tag": "fb-a-2", "status": "pending admin approval"}, {"tag": "fb-a-3", "status": "live", "visible_utc": "x"}]}
+             "posts": [{"tag": "fb-a-1", "status": "pending", "visible_utc": "2026-12-15T15:26Z"}, {"tag": "fb-a-2", "status": "pending admin approval"}, {"tag": "fb-a-3", "status": "live", "visible_utc": "x"},
+                       {"tag": "fb-a-4", "status": "gone (not in posted, pending or declined lists)", "visible_utc": "x"}]}
     growth = {"ready": [{"tag": "fb-a-1", "type": "post_text", "status": "ready", "measure": "visitors (cloud.json metrics.per_tag)"}]}
     got = codes(check(bad, {"emails": 1, "qualified_visits": 99, "organisations_that_answered": 1}, [{"org": "x", "landing_days": ["2026-12-25"], "family_tags": ["fd-9"]}], state, growth, {}))
     want = {"missing-field", "unread-days", "funnel-order", "mixed-methods", "own-checks", "steps-unconfirmed", "search-total", "search-period", "send-without-time",
             "outreach-total", "answered-many-numbers", "placements-total", "placements-stale", "two-reports", "window-is-not-the-record", "per-tag-cited", "unknown-tags", "ledger-behind", "post-says-two-things",
             "family-tag-unseen", "inquiries-unread"}
     assert want <= got, sorted(want - got)
-    said = [f["text"] for f in check(bad, None, None, state) if f["code"] == "post-says-two-things"]; assert said and "fb-a-1" in said[0] and "fb-a-2" not in said[0] and "fb-a-3" not in said[0]
+    said = [f["text"] for f in check(bad, None, None, state) if f["code"] == "post-says-two-things"]; assert said and "fb-a-1" in said[0] and "fb-a-2" not in said[0] and "fb-a-3" not in said[0] and "fb-a-4" not in said[0]
     assert "row-total" in codes(check({"scoreboard": {"daily": [row("2026-12-20", by_source={"search": 5})]}}, None, None))
     assert {"funnel-unread", "actions-unread"} <= codes(check(bad, None, None, {"actions": []}))
     led = {"tags": {"sheet-a": {"kind": "sheet", "days": {"2026-11-01": None}, "doubt": "same address fetched by a machine"}, "ls-b": {"kind": "listing", "days": {"2026-11-03": 1, "2026-11-12": 1}},
