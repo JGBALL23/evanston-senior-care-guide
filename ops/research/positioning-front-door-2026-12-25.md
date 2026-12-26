@@ -66,3 +66,14 @@ Proposal, not a rule: with about three genuine visitors a day, no wording test r
 - The communities' facts were read on 19 and 20 Dec and need reading again on the day of publication.
 - The independent living and affordable apartment lists have no single public source and may not be complete; the page says so.
 - The browser tests were not run on either branch.
+
+## 25 December 2026, evening: his answer
+
+He approved the direction and four of the five parts; the page that names communities is held until he has checked his employer's outside-activity rules (owner_decisions 2026-12-26T03:22Z).
+
+- **#554** carries what he approved. The Evanston page is in its held state: by kind of care, the public list, the count on it and this guide's own page. It names no community.
+- **#546** is #554 plus the named state. Draft, out of every package.
+- **#548** is contained in #554.
+- The "eight weeks" above is withdrawn: he asked for a weekly review that tells a traffic problem from a conversion problem. `ops/operator/scorecard.py` prints his three questions and that reading.
+- Read again on 25 December: Medicare's data for the eight nursing homes. All match the register.
+- `browser-test.mjs` fails in the same two places on the unchanged live build (it predates the step that asks who the questions are for). It needs repair before it can gate anything.

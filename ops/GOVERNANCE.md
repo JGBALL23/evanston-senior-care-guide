@@ -429,3 +429,25 @@ Nothing in force rests on one of the seven alone. The private table stands on hi
 **The lessons index and its lookup (24 December 2026, supervising session, on the owner's words of that day).** The owner: "Maintain concise, persistent and searchable knowledge that survives session changes, workspace replacements and system upgrades." "Future sessions should retrieve relevant lessons automatically and apply them to new situations." "Do not convert every lesson into another mandatory rule, restriction or checklist." What changed: ops/strategy/lessons/INDEX.md holds one line for each lesson, newest first; every status carries the newest lines under the key lessons and the digest prints three of them; `python3 ops/loopctl.py lessons WORD` prints the lines and the ledger entries that match. A lesson is evidence for judgment: it holds back no prepared step and nothing in the index is a rule. UNDO: in ops/loopctl.py remove lessons_path, lessons_rows, lessons_brief, the three lines after the ledger brief in main and the block of the command lessons; in ops/tools/status_digest.py remove the lessons entry. No rule changed.
 
 **The scorecard and the path (24 December 2026, supervising session, on the owner's words of that evening).** The owner: "Maintain a concise, continuously updated business scorecard" and "Integrate this into existing reporting without creating unnecessary administrative work." "Develop a realistic monthly trajectory with measurable leading indicators and milestones." "Do not manipulate projections to make the goal appear achievable." What was added: `ops/operator/scorecard.py` (nine lines from the records; it writes nothing; a count that was not read is said to be unread) and `ops/strategy/trajectory.json` (estimates for the leading indicators by month, with the dates they are read and what would raise or lower confidence). The Daily Report prints the scorecard's lines. Neither is a rule: the path is a yardstick for reading results, not a quota, a cap or a reason to hold or to manufacture work, and a session that finds it wrong corrects it with the evidence beside it. Money (prospects, revenue, expenses, profit) stays in the private table. UNDO: delete the two files and the scorecard sentence in the Daily Report task.
+
+## 25 December 2026 (21:22 Chicago; 26 Dec 03:22Z): finding senior living is the purpose, the guides support it
+
+His words, in the audit chat, answering its report on draft #546 (owner_decisions 2026-12-26T03:22Z):
+
+> I approve the strategic direction of draft 546. I want finding senior living to become the primary purpose of the business, with educational content supporting that purpose.
+
+> Proceed with the homepage, navigation, guide improvements and assessment result link.
+
+> Hold employer-related publication until I verify my outside-activity rules. Continue everything independent of that decision.
+
+> Going forward, apply this positioning to SEO, Facebook, outreach, partnerships, website design and future business decisions.
+
+> Review evidence weekly, distinguish traffic problems from conversion problems, and continuously improve within existing authorization.
+
+> Never imply we arrange tours or provide services we don't actually offer.
+
+What follows from them, and who set what:
+
+- **His:** the positioning; the four parts to proceed with (#554); the hold; counting clicks on to communities' own sites in totals, with a privacy line and no additional personal information; three questions measured separately and read weekly; no implied tours or services.
+- **The audit's reading, his to correct:** "employer-related publication" is the page that names communities. The switch is `names_published` in `data/evanston-communities.json`; only he sets it. Draft #546 is #554 plus the named state.
+- **Nobody's rule:** the "eight weeks" in the audit's report of 25 Dec was a proposal. He replaced it with the weekly review. No number in the scorecard's reading is a target or a limit.

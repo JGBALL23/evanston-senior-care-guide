@@ -11,7 +11,13 @@ ops/operator/verify_funnel.py. It writes nothing and uses no network. A number t
 unread, never counted as zero. Money (prospects, revenue, expenses, profit, the money side of the path) is kept
 in the private table only: the lines say so.
 
-  python3 ops/operator/scorecard.py            the nine lines as text
+The owner, 25 Dec 2026 (evening): "I want us to measure three things separately: 1. Are we attracting families
+actively looking for senior living? 2. Are those families exploring communities and taking meaningful next steps?
+3. Can we turn that demonstrated demand into sustainable revenue?" and "Review evidence weekly, distinguish
+traffic problems from conversion problems". The three questions are printed above the nine lines, from the same
+numbers, with one reading of which of the first two is the limit this week. The reading is an aid, not a verdict.
+
+  python3 ops/operator/scorecard.py            the three questions and the nine lines as text
   python3 ops/operator/scorecard.py --json     lines and numbers
 """
 import json, os, re, subprocess, sys, datetime
@@ -38,7 +44,8 @@ def window(daily, days, end=None):
     if end: rows = [r for r in rows if r["date_chicago"] <= end]
     rows = rows[-days:]
     out = {"from": rows[0]["date_chicago"] if rows else None, "to": rows[-1]["date_chicago"] if rows else None}
-    for k in ("genuine_visitors", "assessment_starts", "assessment_completions", "tour_form_views", "tour_requests", "checklist_opens"):
+    for k in ("genuine_visitors", "assessment_starts", "assessment_completions", "tour_form_views", "tour_requests", "checklist_opens",
+              "evanston_page_loads", "community_site_clicks"):
         vals = [r.get(k) for r in rows]
         out[k] = sum(v for v in vals if isinstance(v, (int, float)))
         out[k + "_days_read"] = sum(1 for v in vals if isinstance(v, (int, float)))
@@ -103,13 +110,38 @@ def main():
          key or "no month on file", "what needs no new decision", "; ".join(path_bits) or "no path on file",
          ("With the owner's two decisions (path B) the month would read: inquiries %s, clicks from families choosing near Evanston %s." % (B.get("inquiries_total"), B.get("local_decision_clicks_28d"))) if B else ""),
     ]
-    out = {"as_of_utc": today.strftime("%Y-%m-%dT%H:%MZ"), "lines": lines,
+    # The owner's three questions (25 Dec 2026), from the numbers above.
+    lc = local["clicks"] or 0
+    steps = (w["assessment_starts"] or 0) + (w["tour_form_views"] or 0)
+    page_loads = ("%s in 28 days%s" % (w["evanston_page_loads"], unread("evanston_page_loads"))) if w["evanston_page_loads_days_read"] else "not on the scoreboard yet"
+    site_clicks = ("%s in 28 days%s" % (w["community_site_clicks"], unread("community_site_clicks"))) if w["community_site_clicks_days_read"] else "not counted (the page that names communities is held)"
+    if not (qs.get("queries") or []):
+        reading = "the search lists are unread, so the first question cannot be read."
+    elif lc == 0:
+        reading = ("the limit is traffic. Families choosing a place near Evanston are not reaching the site (%s impressions, no click, position %s), "
+                   "so conversion cannot be judged yet: the visitors who do arrive came for a rule or a benefit." % (local["impressions"], local["position"]))
+    elif steps == 0 and inquiries_total == 0:
+        reading = "the limit is conversion. Choosing families arrive (%s clicks in the period) and none has taken a next step." % lc
+    else:
+        reading = "choosing families arrive (%s clicks) and some take a next step (%s assessment starts and tour-form views in 28 days); compare each with last week and look at where they stop." % (lc, steps)
+    three = [
+     "THE THREE QUESTIONS (owner, 25 Dec 2026), read every week:",
+     "A. Are we attracting families actively looking for senior living? Searches of a family choosing a place near Evanston: %s impressions, %s clicks, position %s (%s searches on file)%s." % (
+         local["impressions"], local["clicks"], local["position"], local["queries"],
+         ("; all search clicks: %s in the last 7 days against %s the week before" % (l7.get("clicks"), p7.get("clicks"))) if l7 and p7 else ""),
+     "B. Are those families exploring and taking a next step? Loads of /senior-living-evanston/: %s; assessment starts %s, completions %s; tour-form views %s; clicks on to a community's own site: %s; inquiries %s." % (
+         page_loads, w["assessment_starts"], w["assessment_completions"], w["tour_form_views"], site_clicks, inquiries_total),
+     "C. Can that demand become sustainable revenue? " + money + ".",
+     "Reading (an aid, not a verdict): " + reading,
+     "",
+    ]
+    out = {"as_of_utc": today.strftime("%Y-%m-%dT%H:%MZ"), "three_questions": three[:-1], "lines": lines,
            "numbers": {"window": w, "search_console": {k: sc.get(k) for k in ("read_utc", "period", "clicks", "impressions", "average_position")},
                        "local_decision": local, "medicare_and_assisted_living": med, "pages_in_first_ten": first_ten, "pages_with_a_click": with_click,
                        "journey": j, "inquiries_total": inquiries_total, "path_month": key, "path_A": A, "path_B": B, "actual": actual},
            "note": "A number that was not read is said to be unread, never counted as zero. The path is an estimate for reading results, not a quota."}
     if "--json" in sys.argv: print(json.dumps(out, ensure_ascii=False, indent=1))
-    else: print("\n".join(lines))
+    else: print("\n".join(three + lines))
 
 if __name__ == "__main__":
     main()
