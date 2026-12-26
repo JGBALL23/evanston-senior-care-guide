@@ -769,6 +769,21 @@
    "done_when": "The guide's title, first heading and description use the family's words and pass the guide checks; the older page's sentence says it once; the next two Search Console reads are on file.",
    "status": "ready",
    "found_utc": "2026-12-26T19:08Z"
+  },
+  {
+   "id": "ACQ-1844",
+   "task": "Verify the corrections to memory-care-visit-questions (sheet commit 4652074 on claude/memory-care-tour-sheet-20261226) and to the four post texts in ops/proposals/P-JAN-CHK-2026-12-26.json.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:memory-care-visit-questions:4652074",
+   "priority": 1,
+   "evidence": "packet ops/reviews/memory-care-visit-questions.md, corrections 1-8",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "independent reader agent in cse_014eaiSePGANvstXCPGf1V6P",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-26T18:58Z"
   }
  ],
  "completed": [
@@ -47786,6 +47801,35 @@
    },
    "done_utc": "2026-12-26T17:46Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1843",
+   "task": "Review memory-care-visit-questions under the review rules: the one-page memory care visit sheet (tools/memory_care_visit_sheet.mjs, commit 16f43dd on claude/memory-care-tour-sheet-20261226) against /guides/memory-care-evanston/, and the four January checklist post texts of ACQ-1841.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:memory-care-visit-questions",
+   "priority": 1,
+   "evidence": "build commit 16f43dd on claude/memory-care-tour-sheet-20261226 (ACQ-1841)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "independent reader agent in cse_014eaiSePGANvstXCPGf1V6P",
+   "done_when": "packet at ops/reviews/memory-care-visit-questions.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-26T18:58Z",
+   "result": "Independent reader (agent in this session) reviewed the memory care visit sheet at 16f43dd and the four January checklist post texts: 23 of 23 guide quotations FOUND by quotecheck; 9 quotations and 31 claims checked; 2 scope defects on the sheet (cost line lacked the Medicaid route; HelpLine lacked its 60-and-older scope) and 6 post corrections (the twelve questions are on the homepage, not on the one-page PDF; #employed, not #affiliated, in Wilmette and Winnetka for a post that links the tour path). Verdict: publish-ready after corrections. All 8 applied together (sheet 4652074; posts in ops/proposals/P-JAN-CHK-2026-12-26.json); one verify task follows (ACQ-1844). The site commit message names this review ACQ-1842, the id it had before the work list moved; it is ACQ-1843.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "ops/reviews/memory-care-visit-questions.md"
+   ],
+   "lesson": "The general tour checklist PDF does not carry the homepage's twelve questions; posts must not say it does.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/memory-care-visit-questions.md"
+   },
+   "done_utc": "2026-12-26T18:58Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -47796,7 +47840,7 @@
   "picked": "ACQ-1840 waiting_on_data (PR #564); ACQ-1839 waiting_on_data (monitor pass 20:28Z)",
   "why": "Worked: PR #564 links the Evanston memory care, nursing home and cost pages from the page Google shows; stopped: no-worthwhile-work; resume: monitor 20:28Z"
  },
- "last_verified_action": "ACQ-1838 done 2026-12-26T17:46Z: Four decisions re-read from the daily rows. Assumption 12 (12 Dec, 'per_tag reads 0 for fb-rp-1122 and fb-lkf-1129'): REVERSED: their days show 7 and 4 visits,…",
+ "last_verified_action": "ACQ-1843 done 2026-12-26T18:58Z: Independent reader (agent in this session) reviewed the memory care visit sheet at 16f43dd and the four January checklist post texts: 23 of 23 guide quotations…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48894,9 +48938,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSePGANvstXCPGf1V6P",
-   "utc": "2026-12-26T18:42Z",
+   "utc": "2026-12-26T18:58Z",
    "since_utc": "2026-12-26T18:42Z",
-   "stock_ready_start": 63
+   "stock_ready_start": 63,
+   "productive_min": 0,
+   "deliverables": [
+    "review_packet:ops/reviews/memory-care-visit-questions.md"
+   ],
+   "time_s": {
+    "tasks": 989
+   },
+   "mark_utc": "2026-12-26T18:58:29Z",
+   "current": {
+    "what": "ACQ-1844",
+    "since_utc": "2026-12-26T18:58Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
