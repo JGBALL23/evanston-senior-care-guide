@@ -1,0 +1,140 @@
+#!/usr/bin/env node
+// Desk cards: one small printable per one-page sheet, to stand at a desk or
+// go in a folder's pocket (ESCG worker ACQ-1817, 26 Dec 2026).
+//
+// Why: the owner, 26 Dec 2026: "Make the resource genuinely valuable enough
+// that distributing it makes their own jobs easier." A desk that hands out
+// a sheet has to keep a stack printed and current. A card does neither: a
+// professional points at it, a family scans its code, and the code opens
+// the live page that always carries the current sheet. The card prints the
+// question it answers in the family's words (as /for-organizations/ already
+// prints it), the code, the guide's address, the sheet's Checked on and
+// Good through dates, and a short "What this is" box with the default
+// disclosure in full (ops/operator/disclosure-policy.md on the loop branch).
+// It names no community and carries no tour line: it leads only to the
+// sheet's own guide page, so it is a general printable.
+//
+// What it is: a 4.25 x 5.5 inch one-page PDF per card (a quarter of a US
+// Letter sheet), built from the HTML below by Chromium, as the sheets are.
+// No form, no script, no tracking pixel. The code's link carries the card's
+// own ref tag (card-...), so visits from a card are counted the way the site
+// already counts ?ref= visits (the privacy notice: a tag names the link, for
+// example "one sheet"). The QR code is drawn as SVG by the vendored MIT
+// library tools/vendor/qrcode-generator-2.0.4.mjs (Kazuhiko Arase).
+//
+// Usage: node tools/desk_cards.mjs [--html DIR]
+// Writes _dist/downloads/desk-card-<name>.pdf for each card in CARDS.
+// Test:  python3 tools/test_desk_cards_pdf.py
+
+import { createRequire } from "node:module";
+import { writeFileSync, mkdirSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import qrcode from "./vendor/qrcode-generator-2.0.4.mjs";
+import { goodThrough, LINK_LINE } from "./sheet_dates.mjs";
+import * as wtc from "./who_to_call_sheet.mjs";
+import * as dc from "./discharge_questions_sheet.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const SITE = "https://evanstonseniorcareguide.com";
+export const DEFAULT_LINE = "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.";
+
+// name, question (the words /for-organizations/ prints for it), what the
+// sheet is, guide slug the code opens (a page that offers the sheet), ref
+// tag, checked date, good-through date, what the sheet's contents rest on.
+export const CARDS = [
+  {
+    name: "who-to-call",
+    question: "Who do we call first?",
+    what: "Evanston\u2019s public offices and the statewide hotlines, on one free page.",
+    slug: "evanston-who-to-call",
+    ref: "card-wtc",
+    sheet: "evanston-who-to-call.pdf",
+    checked: wtc.CHECKED,
+    good: wtc.GOOD_THROUGH,
+    basis: "Every number is read on the office\u2019s own public page, and the sheet gives each date.",
+  },
+  {
+    name: "discharge-questions",
+    question: "The hospital says Mom can go home, and we don\u2019t think she\u2019s safe.",
+    what: "The questions to ask before the discharge day, on one free page.",
+    slug: "hospital-discharge-who-to-call-evanston",
+    ref: "card-dc",
+    sheet: "hospital-discharge-questions.pdf",
+    checked: dc.CHECKED,
+    good: dc.GOOD_THROUGH,
+    basis: "Every line is taken from one of the site\u2019s dated guides, each citing its official sources.",
+  },
+];
+export const cardUrl = (c) => `${SITE}/guides/${c.slug}/?ref=${c.ref}`;
+export const cardOut = (c) => join(ROOT, "_dist", "downloads", `desk-card-${c.name}.pdf`);
+
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+export function qrSvg(text) {
+  const q = qrcode(0, "M");
+  q.addData(text);
+  q.make();
+  const n = q.getModuleCount(), quiet = 4, size = n + 2 * quiet;
+  let d = "";
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++)
+    if (q.isDark(r, c)) d += `M${c + quiet},${r + quiet}h1v1h-1z`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges" role="img" aria-label="QR code: ${esc(text)}"><rect width="${size}" height="${size}" fill="#fff"/><path d="${d}" fill="#12324a"/></svg>`;
+}
+
+export function html(c) {
+  const url = cardUrl(c);
+  const shown = url.replace(/^https:\/\//, "").replace(/\?.*$/, "");
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=block" rel="stylesheet">
+<title>${esc(c.question)} (desk card, Evanston Senior Care Guide)</title>
+<style>
+@page { size: 4.25in 5.5in; margin: 0.3in 0.32in; }
+* { box-sizing: border-box; }
+body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 8.6pt; line-height: 1.28; margin: 0; }
+a { color: inherit; text-decoration: none; }
+.brand { font-weight: 600; font-size: 8pt; letter-spacing: .06em; color: #8a5a12; text-transform: uppercase; margin: 0 0 6pt; }
+h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 17pt; line-height: 1.15; margin: 0 0 5pt; color: #12324a; }
+.what { margin: 0 0 8pt; color: #3c4a55; font-size: 9.4pt; }
+.code { display: flex; gap: 10pt; align-items: center; margin: 0 0 8pt; }
+.code svg { width: 1.45in; height: 1.45in; flex: none; }
+.code .t { font-size: 9pt; }
+.site { font-weight: 600; color: #12324a; }
+.dates { margin: 0 0 7pt; font-size: 8.4pt; }
+.dates b { color: #12324a; }
+.box { border: 1px solid #d9d2c3; border-radius: 4pt; padding: 5pt 7pt; font-size: 7.6pt; color: #44525c; }
+.box h2 { font-size: 7.6pt; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 2pt; color: #8a5a12; }
+.box p { margin: 0 0 2pt; }
+</style></head><body>
+<p class="brand">Evanston Senior Care Guide</p>
+<h1>${esc(c.question)}</h1>
+<p class="what">${esc(c.what)}</p>
+<div class="code"><a href="${url}">${qrSvg(url)}</a>
+<div class="t">Scan to open it, or type<br><a class="site" href="${url}">${esc(shown).replace(/\//g, "/<wbr>")}</a></div></div>
+<p class="dates"><b>Checked on</b> ${esc(c.checked)}. <b>Good through</b> ${esc(c.good)}. ${esc(LINK_LINE)}</p>
+<div class="box"><h2>What this is</h2>
+<p>${esc(c.basis)} No sign-up, no form, nothing sold. Educational only, not legal or medical advice.</p>
+<p>${esc(DEFAULT_LINE)}</p></div>
+</body></html>`;
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const i = process.argv.indexOf("--html");
+  const { chromium } = createRequire(import.meta.url)("playwright");
+  const browser = await chromium.launch();
+  for (const c of CARDS) {
+    const doc = html(c);
+    if (i > 0) writeFileSync(join(process.argv[i + 1], `desk-card-${c.name}.html`), doc);
+    const out = cardOut(c);
+    mkdirSync(dirname(out), { recursive: true });
+    const page = await browser.newPage();
+    await page.setContent(doc, { waitUntil: "networkidle" });
+    await page.evaluate(() => document.fonts.ready);
+    const ok = await page.evaluate(() => ["600 12px Fraunces", "400 12px Inter", "600 12px Inter"].every((f) => document.fonts.check(f)));
+    if (!ok) { await browser.close(); console.error("web fonts did not load; not writing " + out); process.exit(1); }
+    await page.pdf({ path: out, width: "4.25in", height: "5.5in", printBackground: true, preferCSSPageSize: true, tagged: true });
+    await page.close();
+    console.log("wrote " + out);
+  }
+  await browser.close();
+}

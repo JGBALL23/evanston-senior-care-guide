@@ -38385,6 +38385,15 @@ def build_for_orgs():
         "guides say, and names its sources or the guides behind it. You may print them, hand them out and link to them without "
         "asking and without credit.</p>",
         '<ul class="related__list">\n' + "\n".join(items) + "\n</ul>",
+        # 26 Dec 2026 (ESCG worker ACQ-1817; tools/desk_cards.mjs): a small
+        # card per sheet for a desk or a folder's pocket; its code opens the
+        # page that always carries the current sheet.
+        "<p>Desk cards: a small card to stand at a desk or slip into a "
+        "folder, with a code that opens the current sheet, so nobody has to "
+        "keep a stack printed. Each says when it was checked and when to "
+        'fetch a new one: <a href="/downloads/desk-card-who-to-call.pdf">Who '
+        'to call in Evanston</a> and <a href="/downloads/desk-card-discharge-'
+        'questions.pdf">Before the discharge day</a> (one small PDF each).</p>',
     ]))
 
     items = []
