@@ -603,6 +603,21 @@
    "found_utc": "2026-12-25T23:27Z",
    "not_before_utc": "2027-01-01T15:00Z",
    "note": "26 Dec 00:2xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov is readable through ops/tools/ilga.sh (ftp.ilga.gov). 755 ILCS 5/25-1, the small estate affidavit this page rests on, is amended by P.A. 104-624 effective 1 Jan 2027 (the compiled text carries both versions); build on the amended text from 1 Jan, as a review pull request against main (ilga.gov is not allowed on drafts)."
+  },
+  {
+   "id": "ACQ-1806",
+   "task": "Refresh PR #518 (build lane): GitHub shows mergeable_state dirty since 26 Dec 03:4xZ. In a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; the SOURCES-LIST UNION exception of ANNEX monitor d applies to build-guides.py; any conflict that changes a sentence, a figure, a title or a test stays unresolved and goes under OUT in the next package with which two changes collide.",
+   "workstream": "monitor",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:518",
+   "priority": 1,
+   "executor": "worker",
+   "evidence": "gh api pulls/518 mergeable_state=dirty, read 2026-12-26 by the monitor pass; PRs 542-544 merged since the previous pass.",
+   "done_when": "#518 shows mergeable_state clean after a non-force push, or its source conflict is named for OUT in the next package.",
+   "expected_tour_acquisition_value": "Keeps a built page shippable in the owner's next merge.",
+   "status": "ready",
+   "found_utc": "2026-12-26T03:44Z"
   }
  ],
  "completed": [
@@ -48032,12 +48047,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkv7tUVgYAwoELcjH",
-   "utc": "2026-12-26T03:42Z",
+   "utc": "2026-12-26T03:44Z",
    "since_utc": "2026-12-26T03:42Z",
-   "stock_ready_start": 57
+   "stock_ready_start": 57,
+   "time_s": {
+    "monitor": 149
+   },
+   "mark_utc": "2026-12-26T03:44:29Z"
   },
   "monitor": {
-   "last_utc": "2026-12-25T19:43Z"
+   "last_utc": "2026-12-26T03:44Z"
   },
   "sessions": [
    {
@@ -59660,7 +59679,6 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      518,
-     544,
      547
     ],
     "owner_open": 6,
@@ -59681,10 +59699,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     543,
      549
     ],
-    "owner_open": 1,
+    "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-26T01:58Z",
     "last_plan_result": "drafts (fcb04ab, 26 Dec 00:44Z) vs main: 6 guide pages not on main; 5 are in open publish batch #549 (incl. the 00:44Z IFRP correction), the licensed-list page is in #384 held on owner line D; #543 closed. No unported publish-ready page, nothing to add.",
@@ -59748,11 +59765,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     542,
      550,
      551
     ],
-    "owner_open": 4,
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-25T19:45Z",
     "last_plan_result": "After the 15:33-15:40Z merge of #532/#540 (live 16:31Z): crawl of the live sitemap 155 URLs all 200, sitemap equals main's _dist, robots ok, 15 linked non-sitemap internal targets all 200, no broken internal link; main test.js 840/840, check-guides 11977/0. No defect, nothing to fix.",
