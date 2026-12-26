@@ -172,6 +172,20 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Emergency Contact and Caregiver Advise, Record, and Enable Act (210 ILCS 91, as amended by
+    # P.A. 104-46, eff. 1-1-26), read on ftp.ilga.gov 26 Dec 2026 (ESCG worker ACQ-1788).
+    "ilcs_care_5": ('Illinois General Assembly \u2014 210 ILCS 91/5 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 5, Definitions)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K5.htm'),
+    "ilcs_care_10": ('Illinois General Assembly \u2014 210 ILCS 91/10 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 10, Opportunity to designate an emergency contact and a caregiver)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K10.htm'),
+    "ilcs_care_14": ('Illinois General Assembly \u2014 210 ILCS 91/14 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 14, Notice to designated emergency contact)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K14.htm'),
+    "ilcs_care_15": ('Illinois General Assembly \u2014 210 ILCS 91/15 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 15, Notice to designated caregiver)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K15.htm'),
+    "ilcs_care_20": ('Illinois General Assembly \u2014 210 ILCS 91/20 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 20, Instruction to designated caregiver)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K20.htm'),
+    "ilcs_care_25": ('Illinois General Assembly \u2014 210 ILCS 91/25 (Emergency Contact and Caregiver Advise, Record, and Enable Act, Sec. 25, Non-interference with health care directives)',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000910K25.htm'),
     "dph_complaints": ('Illinois Department of Public Health \u2014 File a Health Care Complaint',
                        'https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html'),
     "dph_complaint_form": ('Illinois Department of Public Health \u2014 Health Care Facilities Complaint Form (PDF)',
@@ -33545,6 +33559,118 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "hospital-caregiver-designation-illinois",
+        "reviewed": "2026-12-26",
+        "title": "Can I Be Named My Parent's Caregiver at an Illinois Hospital?",
+        "h1": "Can I be named my parent's caregiver at the hospital in Illinois, so they tell me things?",
+        "desc": ("Illinois hospitals must offer an inpatient the chance to name an emergency "
+                 "contact and a caregiver. What each choice does, and what it does not."),
+        "intent": "illinois hospital designate caregiver emergency contact care act discharge notice parent inpatient family told",
+        "bridge": ("Being named at the hospital is a different question from knowing what "
+                   "level of care your parent will need after it."),
+        "answer": ("<strong>Yes, if your parent (or their legal representative) names you.</strong> "
+                   "Under the Illinois Emergency Contact and Caregiver Advise, Record, and Enable "
+                   "Act, a general acute care hospital must give each inpatient the opportunity to "
+                   "designate an emergency contact, including the opportunity to authorize the "
+                   "hospital to share protected health information with that person, and a "
+                   "caregiver before discharge home or transfer. A named caregiver is told of the "
+                   "discharge or transfer, unless your parent says not to, and before a discharge "
+                   "home the hospital consults the caregiver on a discharge plan. Being named "
+                   "does not oblige you to give any care. The choice is your parent&rsquo;s, or "
+                   "their legal representative&rsquo;s."),
+        "sources": srcs("ilcs_care_5", "ilcs_care_10", "ilcs_care_14", "ilcs_care_15",
+                        "ilcs_care_20", "ilcs_care_25"),
+        "body": [
+            ("Two things your parent can name: an emergency contact and a caregiver", [
+                "<p>Section 10 of the Act says that following admission as an inpatient, "
+                "&ldquo;a hospital shall provide each patient or, if applicable, the "
+                "patient's legal representative with an opportunity to designate&rdquo; "
+                "(1) an emergency contact, &ldquo;including the opportunity to authorize "
+                "the hospital to share protected health information with the patient's "
+                "emergency contact&rdquo;, and (2) a caregiver, before the patient&rsquo;s "
+                "discharge to the patient&rsquo;s residence or transfer to another facility. "
+                "These are two separate choices: naming you as the emergency contact is not "
+                "the same as authorizing the hospital to share your parent&rsquo;s health "
+                "information with you.</p>",
+                "<p>The Act covers a hospital that provides general acute care and is "
+                "licensed under the Hospital Licensing Act or operated under the University "
+                "of Illinois Hospital Act. Its definition of &ldquo;Patient&rdquo; is an "
+                "individual admitted as an inpatient; it excludes a pediatric patient and "
+                "&ldquo;a patient who is not capable of designating a caregiver due to a "
+                "health care condition or other circumstances, as determined by the health "
+                "care provider.&rdquo; A caregiver may be, among others, &ldquo;a relative, "
+                "spouse, partner, friend, or neighbor.&rdquo;</p>",
+            ]),
+            ("If your parent is unconscious, or changes their mind", [
+                "<p>If a patient is unconscious or otherwise incapacitated, the hospital "
+                "must give the patient or the patient&rsquo;s legal representative the "
+                "opportunity to designate an emergency contact and a caregiver &ldquo;within "
+                "a timeframe deemed appropriate by the attending physician or other licensed "
+                "health care provider.&rdquo; The Act defines a legal representative as a "
+                "personal representative having designated legal status, &ldquo;including an "
+                "agent designated through a power of attorney.&rdquo;</p>",
+                "<p>Your parent can change the emergency contact or caregiver at any time, "
+                "and the hospital must record the change. If your parent declines to name "
+                "anyone, the hospital documents that and has no further responsibilities "
+                "under this Act. Nothing in the Act requires a patient to name anyone, and "
+                "Section 25 says it does not interfere with the rights of an agent under a "
+                "valid health care directive or power of attorney: see "
+                '<a href="/guides/illinois-advance-directive-power-of-attorney/">the '
+                "Illinois advance directive and power of attorney guide</a>.</p>",
+            ]),
+            ("What the hospital must do for a named caregiver", [
+                "<p><strong>Notice of discharge or transfer.</strong> Section 15 says the "
+                "hospital shall notify a designated caregiver of the patient&rsquo;s discharge "
+                "or transfer to another hospital or facility licensed by the Department of "
+                "Public Health &ldquo;as soon as possible prior to the patient's actual "
+                "discharge or transfer and, in any event, upon issuance of a discharge order "
+                "by the patient's attending physician, unless the patient indicates he or she "
+                "does not wish the designated caregiver to be so notified.&rdquo;</p>",
+                "<p><strong>A discharge plan and instruction, for a discharge home.</strong> "
+                "Section 20 applies before a discharge &ldquo;to the patient's "
+                "residence&rdquo;: the hospital consults the designated caregiver and issues "
+                "a discharge plan describing the after care needs at home, with contact "
+                "information for someone at the hospital who can answer questions about it. "
+                "The hospital must make an effort to provide or arrange instruction in that "
+                "after care, including a live or recorded demonstration and &ldquo;An "
+                "opportunity for the caregiver to ask questions about the after care.&rdquo; "
+                "The Act&rsquo;s definition of residence excludes a rehabilitation facility, "
+                "nursing home and assisted living establishment, so this part does not "
+                "apply when your parent moves from the hospital to one of those.</p>",
+                "<p>The Act also says that if the hospital cannot reach the caregiver, that "
+                "does not delay an appropriate discharge. And: &ldquo;A designation of an "
+                "emergency contact or a caregiver by a patient or the patient's legal "
+                "representative does not obligate any individual to provide any after care "
+                "for the patient.&rdquo;</p>",
+            ]),
+            ("What it means for an emergency contact", [
+                "<p>Section 14, added from 1 January 2026, says that if a patient has "
+                "authorized the hospital to share protected health information with an "
+                "emergency contact who is not the patient&rsquo;s legal representative, and "
+                "the legal representative does not object, the hospital shall notify that "
+                "emergency contact of the patient&rsquo;s death as soon as practicable. If a "
+                "patient does not authorize sharing, or revokes it, &ldquo;the hospital may "
+                "contact the emergency contact only as otherwise allowed by law.&rdquo;</p>",
+                "<p>The Act does not list what else a hospital tells an emergency contact. "
+                "Ask the hospital&rsquo;s staff at admission how your parent records the "
+                "authorization to share information with you.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If the hospital says your parent is ready to leave and you do not think "
+                "it is safe, see <a href=\"/guides/hospital-discharge-not-safe-to-go-home/\">"
+                "when a hospital discharge is not safe</a>; for Medicare&rsquo;s fast appeal, "
+                "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the "
+                "Medicare fast appeal guide</a>. This guide reports what the statute says; it "
+                "is not legal advice.</p>",
+                "<p>If the discharge raises the question of where your parent should live "
+                "next, the free <a href=\"/\">six-question assessment</a> on this site can "
+                "help you think through what level of care fits your parent now. It asks for "
+                "no name, no email and no phone number, and your answers never leave your "
+                "device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -33925,6 +34051,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # hospital-caregiver-designation-illinois (26 Dec 2026, ESCG worker ACQ-1788).
+    "hospital-caregiver-designation-illinois": [
+        "hospital-discharge-not-safe-to-go-home",
+        "illinois-advance-directive-power-of-attorney",
+        "medicare-fast-appeal-hospital-rehab-discharge"],
     # 25 Dec 2026 (ESCG worker ACQ-1769): the nursing home discharge hearing
     # timetable; named from the next-place guide and the ombudsman guide.
     "illinois-nursing-home-discharge-hearing-timeline": [
@@ -33974,9 +34105,10 @@ RELATED = {
         "illinois-home-care-ombudsman-program",
         "illinois-home-caregiver-background-check"],
     # 24 Dec 2026 (ESCG worker ACQ-1629).
+    # 26 Dec 2026 (ESCG worker ACQ-1788): hospital-caregiver-designation-illinois replaces medicare-fast-appeal-hospital-rehab-discharge here.
     "hospital-discharge-who-to-call-evanston": [
         "hospital-discharge-not-safe-to-go-home",
-        "medicare-fast-appeal-hospital-rehab-discharge",
+        "hospital-caregiver-designation-illinois",
         "illinois-medicaid-pending-nursing-home"],
     # Parent on dialysis (ESCG worker ACQ-1589, 24 Dec 2026).
     "parent-on-dialysis-assisted-living-or-nursing-home-illinois": [
@@ -34405,11 +34537,12 @@ RELATED = {
         "pay-for-memory-care-illinois",
         "memory-care-evanston",
         "couple-different-care-needs-assisted-living-illinois"],
+    # 26 Dec 2026 (ESCG worker ACQ-1788): hospital-caregiver-designation-illinois replaces rehab-hospital-or-nursing-home-rehab-medicare here.
     "hospital-discharge-not-safe-to-go-home": [
         # 24 Dec 2026 (ESCG worker ACQ-1629): the hospital who-to-call page
         # replaces the falls guide here (it keeps three inbound links).
         "hospital-discharge-who-to-call-evanston",
-        "rehab-hospital-or-nursing-home-rehab-medicare",
+        "hospital-caregiver-designation-illinois",
         # 17 Dec 2026 (ESCG worker ACQ-1241): the heart failure guide replaces
         # home-care-or-assisted-living-illinois here (it keeps seven other inbound links).
         "heart-failure-assisted-living-or-nursing-home-illinois"],
@@ -36277,6 +36410,11 @@ CARDS = {
         "Appealed a nursing home discharge? The hearing timetable",
         "IDPH's own notice form: 10 days to ask for a hearing, a hearing "
         "within 10 days of the request, and the earliest move if it is lost."),
+    "hospital-caregiver-designation-illinois": (
+        "Legal and planning",
+        "Named your parent's caregiver at the hospital?",
+        "The emergency contact and caregiver an Illinois inpatient can name, the "
+        "discharge notice and the discharge plan for a caregiver."),
 }
 
 
