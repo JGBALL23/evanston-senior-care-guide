@@ -19,10 +19,15 @@
 //
 // Usage: node tools/check_a_place_sheet.mjs [--html out.html]
 // Writes _dist/downloads/check-a-place-yourself.pdf.
+// A personalized copy, only on an organisation's written request (task
+// ACQ-1831, tools/personalized_sheet.mjs):
+//   node tools/check_a_place_sheet.mjs --for REQUEST.json --out PATH.pdf
+// PATH may not be inside _dist/; the copy is not published on the site.
 // Test:  python3 tools/test_check_a_place_pdf.py
 
 import { createRequire } from "node:module";
-import { writeFileSync, mkdirSync } from "node:fs";
+import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
+import { requestFrom, block, CSS as PS_CSS, checkOut } from "./personalized_sheet.mjs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -32,6 +37,10 @@ export const REF = "sheet-check";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE = "check-illinois-inspection-records";
 export const GUIDE_URL = `${SITE}/guides/${GUIDE}/?ref=${REF}`;
+// The oldest reviewed date of the guides its sentences are printed on
+// (check-illinois-inspection-records 2026-12-03, nursing-homes-evanston
+// 2026-12-13); the test reads both from build-guides.py.
+export const CHECKED_ISO = "2026-12-03";
 export const DISCLOSURE = "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.";
 
 // [sentence, the guide it is printed on]
@@ -77,7 +86,11 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, 
 const s = (...ix) => ix.map((i) => esc(SENTENCES[i][0])).join(" ");
 const list = (k) => `<p class="where"><b>Where:</b> ${esc(LISTS[k][0])}<br><span class="url">${esc(LISTS[k][1].replace(/^https:\/\//, ""))}</span></p>`;
 
-export function html() {
+// html() is the published sheet, unchanged. html(p), with p from
+// requestFrom(), is a personalized copy: the From block under the title and
+// p.tag on the link in place of REF. Nothing else differs.
+export function html(p = null) {
+  const url = p ? `${SITE}/guides/${GUIDE}/?ref=${p.tag}` : GUIDE_URL;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=block" rel="stylesheet">
 <title>How to Check a Nursing Home or Assisted Living Yourself, from Public Records</title>
@@ -95,9 +108,9 @@ p { margin: 0 0 3pt; }
 .tick { display: inline-block; width: 8pt; height: 8pt; border: 1px solid #12324a; margin-right: 5pt; vertical-align: -1pt; }
 .foot { margin-top: 12pt; border-top: 2px solid #12324a; padding-top: 6pt; font-size: 8.4pt; color: #44525c; }
 .site { color: #12324a; font-size: 9.8pt; font-weight: 600; }
-</style></head><body>
+${p ? PS_CSS : ""}</style></head><body>
 <h1>How to check a nursing home or assisted living yourself, from public records</h1>
-<p class="lead">For a family choosing a place in Illinois. From this guide&rsquo;s page &ldquo;How to check an Illinois care community's inspection record&rdquo;. It names no place and recommends none.</p>
+${p ? block(p) : ""}<p class="lead">For a family choosing a place in Illinois. From this guide&rsquo;s page &ldquo;How to check an Illinois care community's inspection record&rdquo;. It names no place and recommends none.</p>
 
 <h2>FIRST: WHAT IS EACH PART LICENSED AS?</h2>
 <p>${s(0, 1, 2, 3, 4)}</p>
@@ -127,7 +140,7 @@ ${list("assisted")}
 <p><span class="tick"></span>${s(26, 27)}</p>
 
 <div class="foot">
-  <a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com/guides/${GUIDE}</a><br>
+  <a class="site" href="${url}">evanstonseniorcareguide.com/guides/${GUIDE}</a><br>
   The page explains the star ratings, the warning symbols, Illinois&rsquo;s violation types and the sources behind every line. Free, no sign-up. Records and rules change; check each place directly.<br><br>
   ${esc(DISCLOSURE)} Educational only, not medical, legal or financial advice.
 </div>
@@ -135,10 +148,21 @@ ${list("assisted")}
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const doc = html();
+  const fi = process.argv.indexOf("--for");
+  let p = null, out = OUT;
+  if (fi > 0) {
+    const oi = process.argv.indexOf("--out");
+    if (oi < 0) { console.error("--for needs --out PATH (outside _dist/)"); process.exit(2); }
+    try {
+      p = requestFrom(JSON.parse(readFileSync(process.argv[fi + 1], "utf8")),
+        { baseRef: REF, checkedIso: CHECKED_ISO, today: new Date().toISOString().slice(0, 10) });
+      out = checkOut(process.argv[oi + 1], ROOT);
+    } catch (e) { console.error(e.message); process.exit(2); }
+  }
+  const doc = html(p);
   const i = process.argv.indexOf("--html");
   if (i > 0) writeFileSync(process.argv[i + 1], doc);
-  mkdirSync(dirname(OUT), { recursive: true });
+  mkdirSync(dirname(out), { recursive: true });
   const { chromium } = createRequire(import.meta.url)("playwright");
   const browser = await chromium.launch();
   const page = await browser.newPage();
@@ -147,7 +171,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const ok = await page.evaluate(() => ["600 12px Fraunces", "400 12px Inter", "600 12px Inter"].every((f) => document.fonts.check(f)));
   const loaded = await page.evaluate(() => [...document.fonts].filter((f) => f.status === "loaded").length);
   if (!ok || loaded < 3) { await browser.close(); console.error("web fonts did not load; not writing the PDF"); process.exit(1); }
-  await page.pdf({ path: OUT, format: "Letter", printBackground: true, preferCSSPageSize: true, tagged: true });
+  await page.pdf({ path: out, format: "Letter", printBackground: true, preferCSSPageSize: true, tagged: true });
   await browser.close();
-  console.log("wrote " + OUT);
+  console.log("wrote " + out);
 }
