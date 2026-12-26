@@ -687,8 +687,10 @@
    "expected_tour_acquisition_value": "The one page a professional can hand over at the moment a family chooses, without recommending anyone. It is also the page a family takes to the Evanston page.",
    "executor": "worker (review pull request under the routine)",
    "done_when": "The sheet is built with its test and two readers, linked from the Evanston page and the page for organisations, in a review pull request.",
-   "status": "ready",
-   "found_utc": "2026-12-26T15:10Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-26T15:10Z",
+   "not_before_utc": "2026-12-26T16:30Z",
+   "progress": "26 Dec (cse_014eaiSbXzCWoejHYrktHVvX): built. PR #558 (branch claude/check-a-place-sheet-20261226, fc66592): /downloads/check-a-place-yourself.pdf, one Letter page, every sentence word for word from check-illinois-inspection-records (25) and nursing-homes-evanston (1, the hotline), each checked by tools/test_check_a_place_pdf.py; names no community; default disclosure; ref=sheet-check; listed on /for-organizations/. Suites green. Reader 1 (agent) started as ACQ-1822. Remaining: its verdict and any correction, the second reader, and the link from /senior-living-evanston/ once #557 is on main; then the package."
   },
   {
    "id": "ACQ-1819",
@@ -723,6 +725,21 @@
    "found_utc": "2026-12-26T15:10Z",
    "not_before_utc": "2026-12-26T20:30Z",
    "progress": "26 Dec 14:4xZ (cse_014eaiSbXzCWoejHYrktHVvX): checked ops/operator/scorecard.py: it already reads row.tags_active (line 131) and prints the two counts. What remains is writing tags_active into the daily row, which belongs to the monitoring pass (cloud.json conventions, ANNEX monitor); the monitor is not due before 20:28Z (last 08:28Z). Work it at that pass: add tags_active to the row it writes (tags with one or more genuine visits or sheet fetches that day, with the count, from the totals it already reads), then run scorecard.py and finish this task with its two lines."
+  },
+  {
+   "id": "ACQ-1822",
+   "task": "Review check-a-place-yourself (PR #558, branch claude/check-a-place-sheet-20261226, commit fc66592) under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:check-a-place-yourself",
+   "priority": 1,
+   "evidence": "build commit fc66592 (ACQ-1818)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/check-a-place-yourself.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-26T14:46Z"
   }
  ],
  "completed": [
@@ -48376,16 +48393,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXzCWoejHYrktHVvX",
-   "utc": "2026-12-26T14:43Z",
+   "utc": "2026-12-26T14:46Z",
    "since_utc": "2026-12-26T13:12Z",
    "stock_ready_start": 62,
    "time_s": {
     "planning": 203,
     "lab: nothing found": 53,
-    "tasks": 5163,
+    "tasks": 5373,
     "projects": 53
    },
-   "mark_utc": "2026-12-26T14:43:12Z",
+   "mark_utc": "2026-12-26T14:46:42Z",
    "productive_min": 39,
    "deliverables": [
     "publish_pr:PR #556",
@@ -59889,9 +59906,10 @@
     "open_prs": [
      518,
      547,
-     555
+     555,
+     558
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-26T13:13Z",
     "last_plan_result": "26 Dec 13:3xZ: 0 lane visitors. Payload Search Console read is the 23 Dec read (23 Nov-20 Dec) planned five times already. The local decision searches with impressions (memory care evanston il 24/18/17/17/16 at 68-81; assisted living cost evanston il 47 at 72.9; nursing home(s) evanston il 16/15 at…",
@@ -88387,5 +88405,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next: #554 needs its author's one correction (independent living sentence) and a reader check before the package; then ACQ-1808/1811/1814 open on the Evanston page going live. Waiting on Joseph: Line C, Line D, MODEL, the browser-test decision (ACQ-1813) and the click count on #546 (ACQ-1809)."
+ "next_discovery": "Ready for the next session: ACQ-1817 (desk cards, checked-on and good-through dates, what-this-is box on the sheets) and ACQ-1818 (the check-a-place-yourself sheet), both builds with readers. 15:00Z project step; 16:00Z ACQ-1759; 20:30Z monitoring pass carries ACQ-1820 (tags_active). Package #556 (cut three times today, holds #557 front door and #555) waits for the supervising session merge about 15:10Z. Waiting on Joseph: lines A, C, D (community pages, #546 after his employer-rules check), F, H, I, J."
 }
