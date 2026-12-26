@@ -172,6 +172,11 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Added 25 Dec 2026 (ESCG worker) for the Aid and Attendance guide's free-help paragraph.
+    "va_accredited_faq": ('VA.gov \u2014 VA accredited representative FAQs',
+                          'https://www.va.gov/resources/va-accredited-representative-faqs/'),
+    "idva_service_offices": ('Illinois Department of Veterans\u2019 Affairs \u2014 Veteran Service Officers',
+                             'https://veterans.illinois.gov/serviceoffices.html'),
     "dph_complaints": ('Illinois Department of Public Health \u2014 File a Health Care Complaint',
                        'https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html'),
     "dph_complaint_form": ('Illinois Department of Public Health \u2014 Health Care Facilities Complaint Form (PDF)',
@@ -5026,7 +5031,7 @@ GUIDES = [
         "bridge": ("Qualifying for a VA pension tells you that your parent can get help "
                "paying for care. It does not tell you which level of care their health "
                "actually calls for."),
-        "reviewed": "2026-12-16",
+        "reviewed": "2026-12-25",
         "listed": "2026-10-29",
         "title": "Does the VA Pay for Senior Care? Aid and Attendance, Explained",
         "h1": "Does the VA pay for senior care? Aid and Attendance, explained",
@@ -5048,7 +5053,7 @@ GUIDES = [
                    "guide will not calculate what any one family would actually "
                    "receive."),
         "sources": srcs("va_aa", "va_elig", "va_rates", "va_survivors",
-                        "va_survivors_rates", "va_apply", "va_90"),
+                        "va_survivors_rates", "va_apply", "va_90", "va_accredited_faq", "idva_service_offices"),
         "body": [
             ("What Aid and Attendance and Housebound actually are", [
                 "<p>Many Evanston families have a veteran parent and no idea this exists, "
@@ -5199,6 +5204,22 @@ GUIDES = [
                 "<li>Bring the completed form to a VA regional office in person.</li>"
                 "<li>Get help from an accredited attorney, claims agent, or Veterans "
                 "Service Organization representative.</li></ul>",
+                # 25 Dec 2026 (ESCG worker, demand study 2 row 10): free help and
+                # when a fee is allowed, from VA.gov's accredited representative FAQs
+                # and the Illinois Department of Veterans' Affairs' service offices page.
+                "<p><strong>Free help, and when a fee is allowed.</strong> VA.gov says: "
+                "&ldquo;The services that an accredited VSO representative provides on "
+                "your VA benefit claim are always free.&rdquo; It says an accredited "
+                "attorney or claims agent can charge fees only after VA has made a "
+                "decision on the initial claim, has received a fee agreement signed by "
+                "both the claimant and the attorney or claims agent, and has received VA "
+                "Form 21-22a appointing them as representative. In Illinois, the "
+                "Department of Veterans&rsquo; Affairs says: &ldquo;Our VSOs are trained "
+                "and accredited by the US Department of Veterans Affairs to provide free "
+                "assistance to veterans and their dependents and survivors.&rdquo; That "
+                "includes applying for federal and state benefits. Its Veteran Service "
+                "Officers page links to a county list of its offices and to a VSO "
+                "Support Request form for asking a VSO to contact you.</p>",
                 "<p>Aid and Attendance or Housebound specifically also needs VA Form "
                 "21-2680, &ldquo;Examination for Housebound Status or Permanent Need for "
                 "Regular Aid and Attendance,&rdquo; completed in part by a medical "
