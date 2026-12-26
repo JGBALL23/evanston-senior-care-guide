@@ -159,7 +159,7 @@ h2 { font-weight: 600; font-size: 9.5pt; letter-spacing: .06em; color: #8a5a12; 
 .note { color: #44525c; font-size: 8.4pt; }
 .num { white-space: nowrap; font-size: 12.5pt; font-weight: 600; color: #12324a; min-width: 1.6in; text-align: right; }
 .num sup, li sup { font-size: 6.5pt; font-weight: 400; color: #6b7780; margin-left: 2pt; }
-.foot { margin-top: 4pt; border-top: 2px solid #12324a; padding-top: 4pt; display: flex; gap: 16pt; font-size: 8pt; color: #44525c; }
+.foot { margin-top: 4pt; border-top: 2px solid #12324a; padding-top: 4pt; display: flex; gap: 16pt; font-size: 7.7pt; color: #44525c; }
 .foot .l { flex: 1; } .foot .r { flex: 1.15; }
 .foot ol { list-style: none; padding: 0; margin: 2pt 0 0; }
 .foot li { display: inline; margin: 0 4pt 0 0; }
@@ -176,7 +176,7 @@ ${sections}
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care. The full version of this sheet, &ldquo;Who to call in Evanston,&rdquo; says what each office does, eligibility and the next step.<br>
   <div class="box"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(LINK_LINE)}<br>
-  <b>What this is.</b> Every number is from the office&rsquo;s own public page, dated above. No sign-up, no form, nothing sold.
+  <b>What this is.</b> Every number is from an official public page, the office&rsquo;s own or the Illinois Department on Aging&rsquo;s, dated above. No sign-up needed and nothing sold on this sheet; the tour line below is the only link to a form, and it is optional.
   Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.</div>
   <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
 </div>
