@@ -48223,10 +48223,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwLQZz6cy1GwqXWcC",
-   "utc": "2026-12-26T12:30Z",
+   "utc": "2026-12-26T12:31Z",
    "since_utc": "2026-12-26T12:12Z",
    "stock_ready_start": 57,
-   "productive_min": 9,
+   "productive_min": 10,
    "deliverables": [
     "email_draft:ops/proposals/answerers-to-listings-2026-12-28.md",
     "pr:555",
@@ -48234,9 +48234,10 @@
    ],
    "time_s": {
     "tasks": 1024,
-    "planning": 65
+    "planning": 65,
+    "lab: nothing found": 90
    },
-   "mark_utc": "2026-12-26T12:30:09Z"
+   "mark_utc": "2026-12-26T12:31:39Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -81298,10 +81299,10 @@
      "marker": "2026-12-24T23:36Z"
     },
     "retrospective": {
-     "last_utc": "2026-12-25T15:53Z",
-     "run": "cse_014eaiSdyKzpubvLWt4CbmhX",
+     "last_utc": "2026-12-26T12:31Z",
+     "run": "cse_014eaiScwLQZz6cy1GwqXWcC",
      "project": null,
-     "result": "Lens retrospective, read 25 Dec 2026 16:0xZ from the ledger (36 entries), STATUS.constraint and outcomes --days 28. FACT: what worked shares one shape: the guide asks a local organisation about its own service, or gives a town its own who-to-call page (verify-line emails about 46% answered vs about 5% for offers; town pages brought the first page-level impressions beyond Evanston and a State representative's citation; the two live placements came from answers). What failed shares the other: a statewide or national explainer (search grows on national Medicare questions, not local decisions), a…",
+     "result": "Lens retrospective, 26 Dec 2026, read in this session: ops/state.json actions (sends per day 7 to 24 Dec; every reply of the 25 keepers), ops/operator/answerers_keeps.json, ops/growth.json ready items, the ledger (37 entries, DIRECTORIES and ANSWER-TO-PLACEMENT in full). WHAT WORKED SHARES ONE SHAPE: both live placements (2-1-1 Metro Chicago; a State representative's resource page) and the inbound listing request (a placement nonprofit) came when the keeper got something its own process already takes in: a directory's application form, statewide lines for a page it keeps, a listing in our wor…",
      "marker": null
     },
     "seekers": {
@@ -81341,6 +81342,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-26T12:31Z",
+     "run": "cse_014eaiScwLQZz6cy1GwqXWcC",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens retrospective, 26 Dec 2026, read in this session: ops/state.json actions (sends per day 7 to 24 Dec; every reply of the 25 keepers), ops/operator/answerers_keeps.json, ops/growth.json ready items, the ledger (37 entries, DIRECTORIES and ANSWER-TO-PLACEMENT in full). WHAT WORKED SHARES ONE SHAPE: both live placements (2-1-1 Metro Chicago; a State representative's resource page) and the inbound listing request (a placement nonprofit) came when the keeper got something its own process already takes in: a directory's application form, statewide lines for a page it keeps, a listing in our words checked against its site. Answers without such an object (question emails, thank-yous) brought replies but no placement: 61 answers from 52 organisations, 2 placements. This session's 15 notes follow that shape (one object per keeper, matched to what it keeps); the read of 15 and 31 Jan tests it. WHAT FAILED SHARES ONE SHAPE: offers with nothing the keeper's process takes in (EMAIL-OFFER failed-hypothesis), employer pages (failed-hypothesis), statewide explainers for search (failed-hypothesis). FOUND TODAY: the keeper count by mail domain mixes offices (the Northwestern domain's 'confirmed' came from the dementia institute, not the HR page counted; the State's domain holds eight offices): a keeper must be read by thread before it is written to (lesson recorded with ACQ-1652). The 28 Dec round holds 49 items, inside the operator's observed busy days (49 to 68 emails on 9, 17, 18, 22, 23 Dec): no scheduling problem. NO NEW PROJECT: every approach that would move the constraint now either runs with a dated read (ANSWER-TO-PLACEMENT 15/31 Jan; DIRECTORIES 28 Dec read; TOWN-PAGES and EASIER-LOCAL-SEARCHES at a Search Console period ending after 27 Dec) or waits for the owner (MODEL, COMMUNITY-NAME, LOCAL-PRESS, NEXTDOOR, PAID-LOCAL-SEARCH, OTHER-LANGUAGES, AFFORDABLE-SENIOR-HOUSING, line C). What would reopen it: the 28 Dec directory read, the first answers to the ans- notes, #554 live."
+    },
     {
      "utc": "2026-12-26T03:14Z",
      "run": "cse_014eaiSaoSbLXrxrEaHxGmeK",
@@ -82077,18 +82090,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, 23 Dec 2026 (cse_014eaiSennGsWntDLeoy3gWp), lens competitors narrowed to the play EASIER-LOCAL-SEARCHES (untested, experiment ACQ-1399 waits for the 23 Dec Search Console read): who meets a family searching for respite or a caregiver group in Evanston today, and is the guide among them? Read first: lab-competitors-local-adviser-2026-12-22.md, ledger EASIER-LOCAL-SEARCHES, ACQ-1399. Read today (web search results pages, not Google; positions unknown): 1. \"respite care Evanston IL\": care.com (caregiver marketplace), seniorhousingnet.com (\"Talk to a local advisor for free\", four communities offering short stays, \"call for pricing\"), home care franchises (Visiting Angels Northbrook, Homewatch, Right at Home Skokie, Senior Helpers), epl.org's community directory (home care, adult day, senior services categories). The guide does not appear. 2. \"caregiver support group Evanston IL\": almost all results are the Alzheimer's Association's communityresourcefinder.org event listings (groups hosted by Evanston communities and the library), then the City's Dementia Friendly Evanston page. The guide does not appear. What it teaches (hypothesis): for these searches the competitors are listing aggregators and franchise pages, not deep guides. The guide's respite and caregiver-group pages already give what those lack (who pays, the state's respite rules, confirm-first notes). Nothing to build: the gap is ranking, and the experiment's own read comes today at 15:30Z (ACQ-1399). One fact for the next look: epl.org's community directory is the library's own list of local organisations by category. pool-check: epl.org is already on record in ops/state.json (written to before), so no new route. Verdict: empty. Nothing built. Reopen: the 23 Dec Search Console read for the two pages' queries."
-    },
-    {
-     "utc": "2026-12-23T02:44Z",
-     "run": "cse_014eaiSd5XnfKHXBCMeuFjK4",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 23 Dec 2026 02:5xZ-03:1xZ UTC (cse_014eaiSd5XnfKHXBCMeuFjK4). Lens offered: search-demand; taken instead with a question of my own, because that lens had four looks on 20-22 Dec against the 19 Dec read and this launch's payload carries only Make's older read of 16 Dec (no new evidence). Question: this week (24-27 Dec) is the year's peak moment for families who notice a parent's decline on a holiday visit; does the live site meet that family where it lands and lead it to the tour form? Read today: the live sitemap (145 URLs) and all 145 live pages by curl; the live home page; research index for 'holiday' (14 files: the follow-up sets, the RoundTable letter, both reader reviews). FACT: two pages serve the moment and are live: /guides/noticed-changes-in-parent-holiday-visit/ (inbound links from 6 guides plus the /guides/ hub; it links to the assessment 5 times, to /#tour twice and to the holiday-week touring page) and /guides/tour-assisted-living-holiday-week-evanston/ (4 guides plus the hub). FACT: the home page carries no link to either. Candidate weighed: a seasonal home-page link for 24-27 Dec as a review PR against main. Not taken: index.html is a site-wide file with pinned tests, the home page's search reach is small (74 impressions in the 16 Nov-13 Dec read), and the outreach stock already carries 27 holiday follow-ups pointing families to these pages; expected gain 1-2 visitors over four days, unknown whether any at a decision (HYPOTHESIS). Empty sprint, said plainly. Reopen if: the 23 Dec Search Console read shows the holiday-visit page gaining impressions (then a home link or a statewide-guide link is worth a PR), or the operator's holiday follow-ups bring replies naming the page."
     }
    ],
    "lenses": [
@@ -82239,9 +82240,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 8,
+    "empty_streak": 9,
     "empty_minutes": 2,
-    "last_utc": "2026-12-26T03:14Z",
+    "last_utc": "2026-12-26T12:31Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
