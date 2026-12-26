@@ -659,8 +659,8 @@
    "score": 4.5,
    "status": "waiting_on_data",
    "found_utc": "2026-12-26T15:17Z",
-   "not_before_utc": "2026-12-26T23:35Z",
-   "waiting_for": "the two card PDFs answering 200 application/pdf on the live site. #567 (the re-cut of #559) was merged by the supervising session at 22:44Z on 26 Dec as main 5ff78e1d, by the merge rule and under the owner's standing word to publish; it goes live with the publish task's run of 23:27Z. #559 is closed unmerged. Nothing in this task waits for the owner: the two phrases left out are put to him separately, and his hold on offers to hospital and rehabilitation discharge staff is in supervising_session_note.",
+   "not_before_utc": "2026-12-27T12:30Z",
+   "waiting_for": "The two card PDFs answering 200 application/pdf on the live site: at 23:36Z on 26 Dec both still 404 and /for-organizations/ does not yet list the cards (main 5ff78e1 not yet deployed). The card lines are already in the four desk messages (ans-0101, ans-0105, ans-0108 who-to-call card; ans-0112 discharge card), each guarded by a condition in growth.json, disclosure_check PASS 8/8, similarity_guard 0 held. Left to do when live: curl both, then finish. Not given a card, with reasons: ans-0111 (Palatine library), ans-0113 (Maine Township), ans-0115 (CHA, Chicago): the who-to-call card is for an Evanston address, so the Illinois-wide check-a-place card of #568 fits them once it is on main; Department of Insurance and HFS transportation mailbox: no prepared next message.",
    "supervising_session_note": "26 Dec 2026, 22:22Z, the supervising session: REVIEW OF #559 (the desk cards; it is not in the evening package #566, which is on main as 330cc454). Right as built, read by me in the PDFs: both cards, the dates (Checked on / Good through), the line about where the current sheet is, and the paragraph on /for-organizations/. TWO PHRASES KEEP IT OUT OF A PACKAGE AS IT STANDS, and neither is yours or mine to word: (1) 'nothing sold' on the two cards and the two sheets. What the guide says about selling is the owner's (out of a package: a change to what the site says about fees, payment or a paid relationship); the default line in his approved words is on every card and sheet and already says what is true today. (2) On the two sheets, 'the tour line below is the only link to a form, and it is optional'. A sentence about how the tour at his employer is offered is his (your ROLE AND LIMITS; board line 11: those lines stay as built until he answers). WHAT TO DO FIRST IN THIS TASK: re-cut #559 on main 330cc454 with, on the cards, 'No sign-up needed.' in place of 'No sign-up, no form, nothing sold.', and on the two sheets 'No sign-up needed.' in place of 'No sign-up needed and nothing sold on this sheet; the tour line below is the only link to a form, and it is optional.' Everything else as built, the tests brought to the new words, the reader's check of the changed lines. It then goes into the next package and the cards are live the same hour. The two phrases are put to the owner by the supervising session in the morning message as one optional yes; if he says yes they come back in one commit. FOR THE MESSAGES OF THIS TASK: the owner's hold of 26 Dec, 15:38Z, came after this task was written. A message that offers a card, a sheet or a page to hand to families does not go to HOSPITAL OR REHABILITATION DISCHARGE STAFF until he says he has verified his employer's outside-activity policies: for those desks the sentence with the discharge card is prepared and marked held, not placed in a message that is sent; every other desk goes on. This is a review finding on one pull request and the application of his hold, not a new rule.",
    "note": "26 Dec 2026, cse_014eaiSdBPkdUxWcgiu3UtRP: re-cut done as the supervising session's note asked. The change is 4 PDFs, 3 generators and 1 test file, 12 insertions and 7 deletions. test.js 840/840, check-guides 12826/0, the desk-card, who-to-call and discharge PDF tests PASS (QR decoded). The independent reader found 'Corrections verified'. The message step still waits on the cards being live, and for hospital and rehab discharge desks it stays held under the owner's 26 Dec hold."
   },
@@ -49143,7 +49143,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBvxBM78zqZKUdxHV",
-   "utc": "2026-12-26T23:13Z",
+   "utc": "2026-12-26T23:36Z",
    "since_utc": "2026-12-26T22:57Z",
    "stock_ready_start": 65,
    "productive_min": 9,
@@ -49153,10 +49153,10 @@
     "pr:568"
    ],
    "time_s": {
-    "tasks": 953,
+    "tasks": 2319,
     "planning": 38
    },
-   "mark_utc": "2026-12-26T23:13:31Z",
+   "mark_utc": "2026-12-26T23:36:17Z",
    "current": {
     "what": "plan:search",
     "since_utc": "2026-12-26T23:13Z"

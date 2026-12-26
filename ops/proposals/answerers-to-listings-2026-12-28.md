@@ -28,6 +28,7 @@ https://evanstonseniorcareguide.com/senior-living-evanston/?ref=fd-0101
 
 For a phone desk, the page for organizations has one-page sheets to print or email, starting with Who to call in Evanston, free to use without asking:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0101
+For the desk itself, a small card can stand in for a stack: its code opens the page that always carries the current Who to call in Evanston sheet, and it says when to fetch a new one: https://evanstonseniorcareguide.com/downloads/desk-card-who-to-call.pdf?ref=ans-0101
 
 January's changes for older Illinoisans (the Part B premium, Medicaid's shorter retroactive coverage) are on one page too:
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=ans-0101
@@ -50,6 +51,7 @@ Thank you again for confirming in December that our line about the Senior HelpLi
 
 For a phone desk, the page for organizations has one-page sheets to print or email, starting with Who to call in Evanston, free to use without asking:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0101
+For the desk itself, a small card can stand in for a stack: its code opens the page that always carries the current Who to call in Evanston sheet, and it says when to fetch a new one: https://evanstonseniorcareguide.com/downloads/desk-card-who-to-call.pdf?ref=ans-0101
 
 January's changes for older Illinoisans (the Part B premium, Medicaid's shorter retroactive coverage) are on one page too:
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=ans-0101
@@ -224,6 +226,7 @@ https://evanstonseniorcareguide.com/senior-living-evanston/?ref=fd-0105
 
 For your information and referral staff, the page for organizations has printable one-page sheets (who to call, the hospital discharge day, a move-out notice), free to hand out:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0105
+For the desk itself, a small card can stand in for a stack: its code opens the page that always carries the current Who to call in Evanston sheet, and it says when to fetch a new one: https://evanstonseniorcareguide.com/downloads/desk-card-who-to-call.pdf?ref=ans-0105
 
 Nothing is asked in return.
 
@@ -242,6 +245,7 @@ Your main office number now stands next to the line you confirmed in December, o
 
 For your information and referral staff, the page for organizations has printable one-page sheets (who to call, the hospital discharge day, a move-out notice), free to hand out:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0105
+For the desk itself, a small card can stand in for a stack: its code opens the page that always carries the current Who to call in Evanston sheet, and it says when to fetch a new one: https://evanstonseniorcareguide.com/downloads/desk-card-who-to-call.pdf?ref=ans-0105
 
 Nothing is asked in return.
 
@@ -361,6 +365,7 @@ https://evanstonseniorcareguide.com/senior-living-evanston/?ref=fd-0108
 
 For the front desk, the one-page Who to call in Evanston sheet and others are free to print here:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0108
+For the desk itself, a small card can stand in for a stack: its code opens the page that always carries the current Who to call in Evanston sheet, and it says when to fetch a new one: https://evanstonseniorcareguide.com/downloads/desk-card-who-to-call.pdf?ref=ans-0108
 
 The January changes to Medicaid's retroactive coverage and the Part B premium are on one dated page:
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=ans-0108
@@ -383,6 +388,7 @@ Thank you for telling us in December what residents bring to the office most: Me
 
 For the front desk, the one-page Who to call in Evanston sheet and others are free to print here:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0108
+For the desk itself, a small card can stand in for a stack: its code opens the page that always carries the current Who to call in Evanston sheet, and it says when to fetch a new one: https://evanstonseniorcareguide.com/downloads/desk-card-who-to-call.pdf?ref=ans-0108
 
 The January changes to Medicaid's retroactive coverage and the Part B premium are on one dated page:
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=ans-0108
@@ -520,6 +526,7 @@ https://evanstonseniorcareguide.com/senior-living-evanston/?ref=fd-0112
 
 For your caregiver staff, printable sheets (the discharge day, a planner for a move, and a new one on checking a nursing home or assisted living from public records) are free to hand out here:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0112
+For the desk itself, a small card can stand in for a stack: its code opens the page that always carries the current discharge-day sheet, and it says when to fetch a new one: https://evanstonseniorcareguide.com/downloads/desk-card-discharge-questions.pdf?ref=ans-0112
 
 We also put January's Medicare and Medicaid changes on one page:
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=ans-0112
@@ -540,6 +547,7 @@ Since your correction, our Evanston respite and who-to-call pages give your Care
 
 For your caregiver staff, printable sheets (the discharge day, a planner for a move, and a new one on checking a nursing home or assisted living from public records) are free to hand out here:
 https://evanstonseniorcareguide.com/for-organizations/?ref=ans-0112
+For the desk itself, a small card can stand in for a stack: its code opens the page that always carries the current discharge-day sheet, and it says when to fetch a new one: https://evanstonseniorcareguide.com/downloads/desk-card-discharge-questions.pdf?ref=ans-0112
 
 We also put January's Medicare and Medicaid changes on one page:
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=ans-0112
