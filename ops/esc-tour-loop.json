@@ -751,21 +751,6 @@
    "found_utc": "2026-12-26T15:17Z",
    "not_before_utc": "2026-12-27T15:30Z",
    "waiting_for": "#559 on main and the two card PDFs live"
-  },
-  {
-   "id": "ACQ-1831",
-   "task": "A PERSONALIZED SHEET ON AN ORGANISATION'S EXPLICIT REQUEST. The owner, 26 Dec: 'Yes to personalized sheets when explicitly requested and authorized by the organization. Preserve our independence and disclosures, and avoid implying endorsements or partnerships that don't exist.' Build it as an option of the sheet tools, with tests: (1) the organisation's name and its own line, as it confirmed them, in a 'from' line; (2) the words that the sheet was prepared at its request; (3) the default disclosure unchanged and in full; (4) a tag of its own on the sheet's link and QR code, so a family's visit is told from the office's; (5) the 'checked on' and 'good through' dates. NEVER on such a sheet: 'partner', 'in partnership with', 'recommended by', 'endorsed by', a logo the organisation did not send for this purpose, or any sentence that speaks for the organisation. BEFORE ONE IS MADE: the organisation's request in writing, kept with the sheet's record (who asked, the day, the tag); its authorization is that request, and a second line of its own approving the finished sheet before it is used. A session never proposes money, referrals in exchange or any arrangement: those remain the owner's. Two readers on the first one made.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "audit",
-   "key": "personalized-sheet-on-request-20261226",
-   "priority": 2,
-   "evidence": "owner_decisions 2026-12-26T15:38Z. The lesson of 24 Dec, section 4, last row.",
-   "expected_tour_acquisition_value": "A sheet that carries an organisation's own name and line is the strongest reason for it to keep handing the sheet out, and its tag shows whether it does.",
-   "executor": "worker (review pull request under the routine; each sheet made only on a recorded request)",
-   "done_when": "The option is built with tests and in a review pull request, and the record format for a request exists.",
-   "status": "ready",
-   "found_utc": "2026-12-26T16:20Z"
   }
  ],
  "completed": [
@@ -47488,6 +47473,29 @@
    "lesson": "A tag on an email's link counts the office; the link an organisation passes on needs its own tag (fd-*), offered as a second link in the same note.",
    "done_utc": "2026-12-26T16:00Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1831",
+   "task": "A PERSONALIZED SHEET ON AN ORGANISATION'S EXPLICIT REQUEST. The owner, 26 Dec: 'Yes to personalized sheets when explicitly requested and authorized by the organization. Preserve our independence and disclosures, and avoid implying endorsements or partnerships that don't exist.' Build it as an option of the sheet tools, with tests: (1) the organisation's name and its own line, as it confirmed them, in a 'from' line; (2) the words that the sheet was prepared at its request; (3) the default disclosure unchanged and in full; (4) a tag of its own on the sheet's link and QR code, so a family's visit is told from the office's; (5) the 'checked on' and 'good through' dates. NEVER on such a sheet: 'partner', 'in partnership with', 'recommended by', 'endorsed by', a logo the organisation did not send for this purpose, or any sentence that speaks for the organisation. BEFORE ONE IS MADE: the organisation's request in writing, kept with the sheet's record (who asked, the day, the tag); its authorization is that request, and a second line of its own approving the finished sheet before it is used. A session never proposes money, referrals in exchange or any arrangement: those remain the owner's. Two readers on the first one made.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "audit",
+   "key": "personalized-sheet-on-request-20261226",
+   "priority": 2,
+   "evidence": "owner_decisions 2026-12-26T15:38Z. The lesson of 24 Dec, section 4, last row.",
+   "expected_tour_acquisition_value": "A sheet that carries an organisation's own name and line is the strongest reason for it to keep handing the sheet out, and its tag shows whether it does.",
+   "executor": "worker (review pull request under the routine; each sheet made only on a recorded request)",
+   "done_when": "The option is built with tests and in a review pull request, and the record format for a request exists.",
+   "status": "done",
+   "found_utc": "2026-12-26T16:20Z",
+   "result": "Review PR #560 (claude/personalized-sheet-20261226, 7b8a8e8): tools/personalized_sheet.mjs plus an option on the check-a-place sheet (--for REQUEST.json --out PATH, never inside _dist/). It adds a From line (the organisation's confirmed name and line), 'Prepared by Evanston Senior Care Guide at the request of ...', Checked on / Good through (+90 days, the same proposed number as #559), a ps- tag on the link, and a PROOF banner until the organisation's approval is recorded. The default disclosure stays unchanged, once. It refuses partner, recommend, endorse, sponsor, approved by, official, affiliated, on behalf of, '@', a missing request hash, bad tags and bad dates. The published sheet's HTML is byte-identical. 41 checks pass, including a one-page PDF; test.js 840/840; check-guides 12750/0. Record format: ops/operator/personalized_sheets.json. Who-to-call sheet left out (its Westminster Place tour line beside an organisation's name is for the owner to decide); QR code follows #559.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "560"
+   },
+   "lesson": "A personalized sheet must not print an organisation's name on a page that carries the Westminster Place tour link; the option sits on the sheet with no tour line first.",
+   "done_utc": "2026-12-26T16:04Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -47498,7 +47506,7 @@
   "picked": "ACQ-1817 done, ACQ-1825 done, ACQ-1828 done (reopened 3, fixed in cfddbb7), ACQ-1829 done, ACQ-1826 waiting_on_data, ACQ-1827 waiting_on_data",
   "why": "Worked: desk cards and dated sheets built, read twice and verified (PR #559); stopped: no-worthwhile-work; resume: #559 merge or 17:29Z angle"
  },
- "last_verified_action": "ACQ-1830 done 2026-12-26T16:00Z: Seven named organisations each have a fitted step or a recorded reason (ops/proposals/first-five-distributors-2026-12-26.md). Three prepared notes now carry a …",
+ "last_verified_action": "ACQ-1831 done 2026-12-26T16:04Z: Review PR #560 (claude/personalized-sheet-20261226, 7b8a8e8): tools/personalized_sheet.mjs plus an option on the check-a-place sheet (--for REQUEST.json --out …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48596,17 +48604,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWiPJDaPxLMirbF6P",
-   "utc": "2026-12-26T16:00Z",
+   "utc": "2026-12-26T16:04Z",
    "since_utc": "2026-12-26T15:57Z",
    "stock_ready_start": 62,
-   "productive_min": 4,
+   "productive_min": 8,
    "deliverables": [
-    "email_draft:ops/proposals/first-five-distributors-2026-12-26.md"
+    "email_draft:ops/proposals/first-five-distributors-2026-12-26.md",
+    "pr:560"
    ],
    "time_s": {
-    "tasks": 231
+    "tasks": 452
    },
-   "mark_utc": "2026-12-26T16:00:51Z"
+   "mark_utc": "2026-12-26T16:04:32Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -60105,9 +60114,10 @@
      547,
      555,
      558,
-     559
+     559,
+     560
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-26T15:16Z",
     "last_plan_result": "26 Dec 15:2xZ: looked at what #559 left out (sheets of #555 and #558 not on main, so not stacked; tour checklist card needs the employment sentence: decision named in #559). Passed: desk cards for the #555 and #558 sheets after their merge (ACQ-1826, waiting on the merges). Nothing else passed the …",

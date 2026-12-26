@@ -1,0 +1,16 @@
+{
+ "about": "Requests for a personalized sheet (task ACQ-1831; the owner, 26 Dec 2026: 'Yes to personalized sheets when explicitly requested and authorized by the organization. Preserve our independence and disclosures, and avoid implying endorsements or partnerships that don't exist.'). One entry per request. A sheet is made ONLY when the organisation asked for it in writing; its authorization is that request, and it is used only after a second message of its own approves the finished sheet (until then the generator prints it as a PROOF). Organisations only: never a person's name, address or message text here; each message is identified by the first 16 hex characters of sha256 of its Message-ID. Generator: node tools/check_a_place_sheet.mjs --for REQUEST.json --out PATH.pdf (PR #560; PATH never inside _dist/). A session never proposes money, referrals in exchange or any arrangement: those remain the owner's. Two independent readers on the first sheet made.",
+ "format": {
+  "organisation": "the name exactly as the organisation confirmed it",
+  "line": "its own line as it confirmed it (no '@', no partner, recommended, endorsed, sponsor, approved by, official, affiliated, on behalf of)",
+  "tag": "ps-<short>, unique, never a sheet's own tag",
+  "sheet": "check-a-place (the only sheet with the option so far)",
+  "requested_on": "YYYY-MM-DD",
+  "request_msg_sha256": "16 hex",
+  "approved_on": "YYYY-MM-DD or null",
+  "approval_msg_sha256": "16 hex or null",
+  "readers": "the two independent readers' packets (first sheet), or null",
+  "made_by": "RUN"
+ },
+ "requests": []
+}
