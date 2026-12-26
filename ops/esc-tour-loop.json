@@ -48239,13 +48239,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXzCWoejHYrktHVvX",
-   "utc": "2026-12-26T13:14Z",
+   "utc": "2026-12-26T13:15Z",
    "since_utc": "2026-12-26T13:12Z",
    "stock_ready_start": 62,
    "time_s": {
-    "planning": 154
+    "planning": 203
    },
-   "mark_utc": "2026-12-26T13:14:34Z",
+   "mark_utc": "2026-12-26T13:15:23Z",
    "productive_min": 2
   },
   "monitor": {
@@ -60654,13 +60654,14 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-25T17:31Z",
-    "next_check_utc": "2026-12-26T13:31Z",
+    "last_checked_utc": "2026-12-26T13:15Z",
+    "next_check_utc": "2026-12-27T09:15Z",
     "last_added": 0,
-    "last_result": "25 Dec 17:3xZ: NEXT.md UPDATE written. 24 Dec block shipped (8 sends, 1 bounce; cg01/cg02 rolled to 28 Dec). Defect found and fixed: 7 post rows sat minutes inside the each-group-7-days rule (Lake Forest, Wilmette, Rogers Park and their follow-on rows): not_before_utc moved in growth.json and the t…"
+    "last_result": "26 Dec 13:2xZ: NEXT.md UPDATE written for 26-28 Dec. Post links of hol-fm-1226, fb-lf-1227, fb-wil-1228 answer 200. Mon 28 Dec order set: verify-our-line checks and follow-ups first, then the 13 answerer notes (variant without /senior-living-evanston/, which answers 404 until #554 merges; /for-orga…"
    }
   ],
   "sweep_log": [
+   "2026-12-26T13:15Z operator-next +0: 26 Dec 13:2xZ: NEXT.md UPDATE written for 26-28 Dec. Post links of hol-fm-1226, fb-lf-1227, fb-wil-1228 answer 200. Mon 28 Dec order set: verify-our-line check…",
    "2026-12-26T13:14Z search-presence +0: 26 Dec 13:2xZ: research index re-read for one choosing-stage search and the domain: 0 of 2, directories own the results, the domain still absent (ACQ-1013 hold…",
    "2026-12-26T13:14Z site-health +0: 26 Dec 13:2xZ: live sitemap 157 URLs (145 on 23 Dec; the 25 Dec merges #541-#545 added pages) all 200 with title and canonical; 170 internal link targets all r…",
    "2026-12-26T12:30Z asset-gaps +0: 26 Dec 12:5xZ: from the payload's Search Console read (23 Nov-20 Dec), the local decision queries with impressions (assisted living cost evanston 47, memory ca…",
@@ -60719,8 +60720,7 @@
    "2026-12-21T14:03Z demand-questions +0: 21 Dec 14:1xZ: one public-question search in family wording (Illinois parent, assisted living, December 2026) returned directory and Q&A index pages, no dated …",
    "2026-12-21T13:44Z live-accuracy +0: main still d8b03b67 (13:40Z): no guide changed on main since the 20 Dec sweep checked all 36 guides #442 changed; the new pages in today's package were each re…",
    "2026-12-21T13:44Z asset-gaps +0: Evidence unchanged: newest Search Console read 19 Dec (swept), the fire payload carries the 16 Dec read (swept); DEMAND.md on drafts fe57760 has no open topic …",
-   "2026-12-21T13:10Z publish-ready +0: parent-home-alone-winter-heat-illinois is in open batch #446 (ported from drafts 4303290; drafts has changed since only in DEMAND.md, fe57760), going into toda…",
-   "2026-12-21T13:10Z draft-review +0: drafts fe57760 (no 6 AM routine commit today) vs main plus today's package branch: only licensed-assisted-living-near-evanston-idph-list is not on main; it has…"
+   "2026-12-21T13:10Z publish-ready +0: parent-home-alone-winter-heat-illinois is in open batch #446 (ported from drafts 4303290; drafts has changed since only in DEMAND.md, fe57760), going into toda…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
