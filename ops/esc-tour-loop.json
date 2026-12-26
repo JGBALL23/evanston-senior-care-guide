@@ -709,6 +709,42 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-27T12:00Z",
    "found_utc": "2026-12-26T15:00Z"
+  },
+  {
+   "id": "ACQ-1825",
+   "task": "Review desk-cards (PR #559, branch claude/desk-cards-20261226, commit febc375: the two desk cards, the Checked on / Good through lines and What this is boxes on the who-to-call and discharge-questions sheets, and the paragraph on /for-organizations/) under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:desk-cards",
+   "priority": 1,
+   "evidence": "build commit febc375 on claude/desk-cards-20261226 (PR #559), ESCG worker ACQ-1817, cse_014eaiSbmWHWCG5ty9DP5rBH",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/desk-cards.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-26T15:16Z"
+  },
+  {
+   "id": "ACQ-1826",
+   "task": "DESK CARDS FOR THE NEXT TWO SHEETS. Once #559 (desk cards, tools/desk_cards.mjs) and the sheets of #555 (senior-living-evanston-where-to-look.pdf) and #558 (check-a-place-yourself.pdf) are on main: add a CARDS entry for each (the question in the family's words as the page that offers the sheet prints it, its own card- ref tag, Checked on / Good through from the sheet's own dates via tools/sheet_dates.mjs, the What this is box), add the dates line and box to those two sheets, offer the cards on /for-organizations/, extend tools/test_desk_cards_pdf.py; one review pull request cut from main, then the independent reader. The Evanston card leads to /senior-living-evanston/, which names communities: check it against ops/operator/disclosure-policy.md (rule 2) before building, and if the employment sentence would be needed, record that as a decision instead of building that card.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:desk-cards-next-sheets",
+   "priority": 2,
+   "evidence": "PR #559 (26 Dec 2026, ACQ-1817) built cards only for the two sheets on main; #555 and #558 were open and PRs are not stacked; owner 26 Dec 2026 'Make the resource genuinely valuable enough that distributing it makes their own jobs easier.'; ops/operator/answerers.md 24 Dec: 9 organisations keep a desk.",
+   "expected_tour_acquisition_value": "The two sheets closest to a choosing family (where to look in Evanston; how to check a place) stand at the desks that keep a place for families; counted by visits on the card- tags by week (ACQ-1820).",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Cards, dates and box for both sheets built with tests in one review pull request from main, reviewed by the independent reader.",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-26T15:16Z",
+   "not_before_utc": "2026-12-27T15:30Z",
+   "waiting_for": "merge of #559, #555 and #558 into main (found with git log origin/main)"
   }
  ],
  "completed": [
@@ -48452,7 +48488,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmWHWCG5ty9DP5rBH",
-   "utc": "2026-12-26T15:15Z",
+   "utc": "2026-12-26T15:16Z",
    "since_utc": "2026-12-26T15:02Z",
    "stock_ready_start": 62,
    "productive_min": 13,
@@ -48460,9 +48496,14 @@
     "pr:#559"
    ],
    "time_s": {
-    "tasks": 804
+    "tasks": 899,
+    "planning": 0
    },
-   "mark_utc": "2026-12-26T15:15:24Z"
+   "mark_utc": "2026-12-26T15:16:59Z",
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-26T15:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -59947,10 +59988,10 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T13:13Z",
-    "last_plan_result": "26 Dec 13:3xZ: 0 lane visitors. Payload Search Console read is the 23 Dec read (23 Nov-20 Dec) planned five times already. The local decision searches with impressions (memory care evanston il 24/18/17/17/16 at 68-81; assisted living cost evanston il 47 at 72.9; nursing home(s) evanston il 16/15 at…",
+    "last_planned_utc": "2026-12-26T15:16Z",
+    "last_plan_result": "26 Dec 15:2xZ: looked at what #559 left out (sheets of #555 and #558 not on main, so not stacked; tour checklist card needs the employment sentence: decision named in #559). Passed: desk cards for the #555 and #558 sheets after their merge (ACQ-1826, waiting on the merges). Nothing else passed the …",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSbXzCWoejHYrktHVvX"
+    "last_plan_run": "cse_014eaiSbmWHWCG5ty9DP5rBH"
    },
    {
     "id": "publish",
@@ -60548,6 +60589,7 @@
    }
   ],
   "log": [
+   "2026-12-26T15:16Z build +1: 26 Dec 15:2xZ: looked at what #559 left out (sheets of #555 and #558 not on main, so not stacked; tour checklist card needs the employment sentence: decision n…",
    "2026-12-26T13:13Z build +0: 26 Dec 13:3xZ: 0 lane visitors. Payload Search Console read is the 23 Dec read (23 Nov-20 Dec) planned five times already. The local decision searches with imp…",
    "2026-12-26T13:13Z partnerships +0: 26 Dec 13:3xZ: third by 28-day lane_visitors (11). Map ACT items in referral classes read: D-weak-ties (em-1208c sent, kill 8 Jan stands), D-estate-sales (clas…",
    "2026-12-26T12:29Z search +0: 26 Dec 12:3xZ: second by lane_visitors (12). The payload's Search Console read is the same one (read 23 Dec, 23 Nov-20 Dec) planned five times on 25-26 Dec wit…",
@@ -60586,8 +60628,7 @@
    "2026-12-24T19:06Z demand +0: Search Console read of 23 Dec (non-local queries with impressions) checked against guide slugs on drafts and main and DEMAND.md: home care agency reporting bui…",
    "2026-12-24T18:58Z build +1: Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry…",
    "2026-12-24T18:28Z partnerships +0: 24 Dec 18:4xZ: second by lane_visitors (11). No organisation reply recorded in ops/state.json since the 14:58Z pass; congregation batch em-1224cg01-05 (12:45Z)…",
-   "2026-12-24T18:28Z distribution +0: 24 Dec 18:4xZ: first by 28-day lane_visitors (17). No new evidence since the 17:13Z pass: no operator commit with a send, reply or post read after 17:27Z (only…",
-   "2026-12-24T17:13Z partnerships +0: 24 Dec 17:2xZ: second by lane_visitors (11). No new organisation reply recorded in ops/state.json since the 14:58Z pass (last operator commit 15:56Z); Township…"
+   "2026-12-24T18:28Z distribution +0: 24 Dec 18:4xZ: first by 28-day lane_visitors (17). No new evidence since the 17:13Z pass: no operator commit with a send, reply or post read after 17:27Z (only…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
