@@ -712,8 +712,10 @@
    "expected_tour_acquisition_value": "The first family inquiry and the reviews at 25, 50 and 100 tour-form views are read on counts that hold only families.",
    "executor": "supervising session (its own checks, its posts, the Search Console read, the annex) and worker (the monitor's rows)",
    "done_when": "The checks print no line 'to put right', and a daily row carries own_checks and tags_active.",
-   "status": "ready",
-   "found_utc": "2026-12-26T18:00Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-26T18:00Z",
+   "not_before_utc": "2026-12-26T20:28Z",
+   "waiting_for": "The next monitoring pass (due 20:28Z): it writes own_checks and tags_active into the daily row and runs tagrecord.py --fold after the night watch closes a day. Parts (1) marking our own live checks, (3) the tue-gvnb-1222 record, (4) the Search Console read and (6) are the supervising session's; this session opened no live page in a browser (curl only), so it added no own checks."
   },
   {
    "id": "ACQ-1840",
@@ -48861,18 +48863,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbyCzXE34jK31bofhk",
-   "utc": "2026-12-26T18:21Z",
+   "utc": "2026-12-26T18:22Z",
    "since_utc": "2026-12-26T18:12Z",
    "stock_ready_start": 63,
    "time_s": {
-    "tasks": 536,
-    "planning": 49
+    "tasks": 544,
+    "planning": 49,
+    "lab: nothing found": 36
    },
-   "mark_utc": "2026-12-26T18:21:45Z",
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-26T18:21Z"
-   }
+   "mark_utc": "2026-12-26T18:22:29Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -81877,10 +81877,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-25T19:14Z",
-     "run": "cse_014eaiSexe6i5K5Woc151GfR",
+     "last_utc": "2026-12-26T18:22Z",
+     "run": "cse_014eaiSbyCzXE34jK31bofhk",
      "project": null,
-     "result": "LAB LOOK, lens seekers, 25 Dec 2026 (Christmas Day), question of my own: what does a family search right after a holiday visit where they noticed a parent declining, and does a page of ours answer it within seven days at no cost? Read today: two web searches (this week's Evanston senior-care news: national directories only, newest dated item July 2026; 'noticed parent declining during holiday visit what to do next Illinois': TV-station and agency articles of 7-21 Dec 2026, a Patch Wilmette brand post, a Daily Herald item of 2019, no Illinois step-by-step page); the live sitemap (guides/notice…",
+     "result": "Lens seekers, 26 Dec 2026, read today: web results for 'memory care Evanston IL', 'Evanston senior news December 2026 assisted living' and 'Evanston senior services January 2027 caregiver workshop'. FACT: the first results for the choosing searches are directories (A Place for Mom, Caring.com, Seniorly, seniorliving.org) and one agency page; no local news item this week names a decision moment (no closure, opening or rate notice found; the affordable senior building's groundbreaking is an older item). FACT: the dated events within reach are the CJE Care Collective at the Evanston Public Libra…",
      "marker": null
     },
     "open-field": {
@@ -81913,6 +81913,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-26T18:22Z",
+     "run": "cse_014eaiSbyCzXE34jK31bofhk",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens seekers, 26 Dec 2026, read today: web results for 'memory care Evanston IL', 'Evanston senior news December 2026 assisted living' and 'Evanston senior services January 2027 caregiver workshop'. FACT: the first results for the choosing searches are directories (A Place for Mom, Caring.com, Seniorly, seniorliving.org) and one agency page; no local news item this week names a decision moment (no closure, opening or rate notice found; the affordable senior building's groundbreaking is an older item). FACT: the dated events within reach are the CJE Care Collective at the Evanston Public Library on 26 Jan 2027 and the library's monthly dementia care workshop; both are already in the live caregiver-support-groups-evanston guide (PR #475) and in the operator's files, so no move is new. Seasonal triggers (January rate letters, holiday visits, falls on ice, discharge) each already have a live page (illinois-assisted-living-rate-increase, tour-assisted-living-holiday-week-evanston, parent-keeps-falling-at-home-illinois, hospital-discharge-not-safe-to-go-home). Verdict: no project. The way to the choosing family on these results pages is the directories' first page, which the guide can reach only through PR #564 and the local pages ranking (ACQ-1840) or through a listing, which waits for the owner (ledger COMMUNITY-NAME, PAID-LOCAL-SEARCH). Reopens when: a Search Console read after #564 merges, a local news item about a closure or opening, or the owner's decision on the named-communities page."
+    },
     {
      "utc": "2026-12-26T17:49Z",
      "run": "cse_014eaiSbyAGH61nqh5ySWa3T",
@@ -82650,18 +82662,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens assumptions, 23 Dec 2026 14:5xZ-15:0xZ, cse_014eaiScGamsfcJBS2QYDq67. Taken: assumption 20 (keepers place what fits a process they already run, not a favour asked of a desk), because its answer decides how every remaining email and follow-up is framed. What shows it false: a placement found on a watched page that came from a plain request. Looked today: placement_watch.py over all 16 watched pages, every one HTTP 200 (ward-48, 429 on 21 Dec, now readable). Placements seen: 2 of 16, the same two (State representative's office and 2-1-1, both known since 14 Dec); none of the other 14 names or links the guide. Also pool-checked the outside domains of the pages live since 22 Dec (memory-care-evanston, caregiver-support-groups-evanston, deerfield-who-to-call) and of PR #471: every one is already written to, stocked (em-1228v01) or screened (walled, no route), so the frame the assumption favours has no new keeper to try today. Decision: KEEP assumption 20 untested; no new placement means no evidence either way. Nothing changes in tomorrow's work. Reopens when placement_watch shows a third placement (then: did it come from a process or a request), or when a new live page names organisations not yet written to."
-    },
-    {
-     "utc": "2026-12-23T14:29Z",
-     "run": "cse_014eaiSdN8BNLRsmLrv2tWyD",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "23 Dec 14:4xZ, lens open-field. Transfers weighed: (1) how booked-visit businesses win a first visit (open houses with dated RSVPs): a neutral calendar of North Shore community open houses would name communities, which is Line D and waits for the owner; (2) the week before first contact: families look up a named community's record, cost and reviews; the record pages (#432 to #438, hub #439, ACQ-1435) already exist and wait for the owner's yes by name; (3) a decision trigger outside care (Cook County senior exemptions and the senior freeze, which reach every older homeowner): already cited in live guides and in ops/research (lab-calendar-2026-12-18, illinois-2027-laws-gap-scan). No idea found that is in no file and testable today without the owner. The look converges on the stated constraint: the plays that reach families at a decision wait for the owner's lines C, D, F and the way of earning."
     }
    ],
    "lenses": [
@@ -82812,9 +82812,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-26T17:49Z",
+    "last_utc": "2026-12-26T18:22Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
