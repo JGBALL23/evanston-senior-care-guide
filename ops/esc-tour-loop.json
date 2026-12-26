@@ -671,6 +671,27 @@
    "found_utc": "2026-12-26T06:30Z",
    "progress": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC): branch claude/browser-test-audience-20261226 (commit c516400, no pull request opened) makes the script find a browser on any platform and answer the who-is-this-for step; no assertion changed. Run against a local build of main at 390 wide: 76 pass, 22 fail (was 3 pass, then a harness error). The 22 are assertions about the result page's Westminster Place card and its links, the disclosure, the tracking beacons, the trust statement and the plan-visit form: they describe the result page before its current layout. The worker may not change or delete an assertion about the tour form, consent, tracking, the assessment or how Westminster Place is presented, so the rest is a decision for the owner: (a) rewrite those 22 to the result page as it is now, by the supervising session, or (b) retire the script and name tools/simple_first_check.mjs and check-guides.js as the browser gates. CAUTION for whoever runs it: its step 16 submits the real tour form, so run it only against a local build or a deploy preview, never the live site. Until then the gates that run are test.js, check-guides.js and a Playwright walk of the pages at 320 to 390 wide.",
    "decision": "Owner: (a) rewrite the 22 stale assertions to the current result page, or (b) retire browser-test.mjs and name the gates that replace it. Recommendation: (a) by the supervising session, because the script is the only one that walks the assessment end to end."
+  },
+  {
+   "id": "ACQ-1814",
+   "task": "POST TEXTS THAT SEND A CHOOSING FAMILY TO THE EVANSTON PAGE. Once /senior-living-evanston/ is live (#554), write post texts for the operator for the town groups with the best yield (Evanston first, then Skokie and the North Shore groups in state.json venues): one concrete question a family choosing assisted living, memory care or a nursing home in Evanston can act on this week (for example: check the State's record or Medicare's list before a tour, with the count and the date the page prints), the town in the first sentence, the disclosure the policy gives for a Facebook post, the link last with its tag. Never 'best', 'we match', 'we arrange tours' or a list of communities while the named page is held. Within the operator's posting cap and the venue rules in state.json.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:evanston-page-posts",
+   "evidence": "Constraint evidence (STATUS.constraint, 26 Dec 2026): town Facebook posts brought the most visitors per attempt (34 of 57 qualified visits in the first 26 days). Owner, 25 Dec 22:15 Chicago: 'Now prioritize acquiring families actively searching for facilities.' No ready post text links /senior-living-evanston/ (growth.json, 26 Dec). #554 (open, two readers) creates the page; #555 adds its one-page sheet.",
+   "expected_tour_acquisition_value": "Moves qualified visitors at a decision onto the one page built for them; read as loads of /senior-living-evanston/ (ACQ-1808) and tour-form views by channel.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "not_before_utc": "2026-12-27T14:00Z",
+   "done_when": "At least two post texts in ops/growth.json (status ready) for named venues, each passing disclosure_check (kind fb), linking /senior-living-evanston/ with a tag, written only after the page answers 200.",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-26T12:28Z",
+   "progress": "Added 26 Dec by plan (distribution). Waits for /senior-living-evanston/ to answer 200 (#554)."
   }
  ],
  "completed": [
@@ -48202,7 +48223,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwLQZz6cy1GwqXWcC",
-   "utc": "2026-12-26T12:27Z",
+   "utc": "2026-12-26T12:29Z",
    "since_utc": "2026-12-26T12:12Z",
    "stock_ready_start": 57,
    "productive_min": 6,
@@ -48212,9 +48233,10 @@
     "email_draft:ops/growth.json positioning_edit (15 items)"
    ],
    "time_s": {
-    "tasks": 956
+    "tasks": 1024,
+    "planning": 1
    },
-   "mark_utc": "2026-12-26T12:27:56Z"
+   "mark_utc": "2026-12-26T12:29:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -59818,9 +59840,9 @@
     ],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T03:12Z",
-    "last_plan_result": "26 Dec 03:2xZ: this launch carries the same Search Console read (read 23 Dec, 23 Nov-20 Dec) already planned at 12:52Z, 17:28Z, 20:28Z and 21:58Z on 25 Dec; the chrome read of 24 Dec (to 22 Dec) is newer and on file. No query or page in it is new: the Medicare/assisted-living cluster (does-medicare…",
-    "last_plan_run": "cse_014eaiSaoSbLXrxrEaHxGmeK"
+    "last_planned_utc": "2026-12-26T12:29Z",
+    "last_plan_result": "26 Dec 12:3xZ: second by lane_visitors (12). The payload's Search Console read is the same one (read 23 Dec, 23 Nov-20 Dec) planned five times on 25-26 Dec with +0; the plays that wait on a read (TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE) need a period ending after 27 Dec. Nothing new to …",
+    "last_plan_run": "cse_014eaiScwLQZz6cy1GwqXWcC"
    },
    {
     "id": "technical",
@@ -59871,9 +59893,9 @@
     "open_prs": [],
     "owner_open": 18,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T01:29Z",
-    "last_plan_result": "26 Dec 01:4xZ: first by 28-day lane_visitors (17). New since the 21:58Z pass: only the supervising evening block (22:36Z): Facebook reads show no new comment, Edgewater post still in admins' review; no operator send or post read after it. Posts are stocked to 5 Jan. No candidate with new evidence; …",
-    "last_plan_run": "cse_014eaiSdVK1oZywYHFjbLVvs"
+    "last_planned_utc": "2026-12-26T12:29Z",
+    "last_plan_result": "26 Dec 12:3xZ: first by 28-day lane_visitors (17). New since 01:29Z: /for-organizations/ live, 15 answerer notes prepared this session, #555 sheet. Passed: post texts that send a choosing family to the Evanston page (ACQ-1814, waits for #554 live). Not added: a second round to town groups on other …",
+    "last_plan_run": "cse_014eaiScwLQZz6cy1GwqXWcC"
    },
    {
     "id": "partnerships",
@@ -60350,6 +60372,8 @@
    }
   ],
   "log": [
+   "2026-12-26T12:29Z search +0: 26 Dec 12:3xZ: second by lane_visitors (12). The payload's Search Console read is the same one (read 23 Dec, 23 Nov-20 Dec) planned five times on 25-26 Dec wit…",
+   "2026-12-26T12:29Z distribution +1: 26 Dec 12:3xZ: first by 28-day lane_visitors (17). New since 01:29Z: /for-organizations/ live, 15 answerer notes prepared this session, #555 sheet. Passed: pos…",
    "2026-12-26T03:12Z search +0: 26 Dec 03:2xZ: this launch carries the same Search Console read (read 23 Dec, 23 Nov-20 Dec) already planned at 12:52Z, 17:28Z, 20:28Z and 21:58Z on 25 Dec; th…",
    "2026-12-26T01:58Z conversion +0: outcomes 28d to 25 Dec: 92 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries (unchanged since 15:52Z pass); owner's 25 Dec 22:22Z positioning word…",
    "2026-12-26T01:58Z publish +0: drafts (fcb04ab, 26 Dec 00:44Z) vs main: 6 guide pages not on main; 5 are in open publish batch #549 (incl. the 00:44Z IFRP correction), the licensed-list page…",
@@ -60387,9 +60411,7 @@
    "2026-12-24T18:28Z distribution +0: 24 Dec 18:4xZ: first by 28-day lane_visitors (17). No new evidence since the 17:13Z pass: no operator commit with a send, reply or post read after 17:27Z (only…",
    "2026-12-24T17:13Z partnerships +0: 24 Dec 17:2xZ: second by lane_visitors (11). No new organisation reply recorded in ops/state.json since the 14:58Z pass (last operator commit 15:56Z); Township…",
    "2026-12-24T17:13Z distribution +0: 24 Dec 17:2xZ: first by 28-day lane_visitors (17). Nothing new since the 14:58Z pass: no operator commit after 15:56Z, no new post read or map verdict; the pos…",
-   "2026-12-24T16:44Z demand +1: 24 Dec 17:1xZ: new evidence this session: 210 ILCS 9/90 read on ftp.ilga.gov and Part 295 scanned (no guarantor rule; designated representative only) closes th…",
-   "2026-12-24T16:12Z search +1: 24 Dec 16:2xZ: the 23 Dec read again, page by query: 'idph complaint lookup' (13 imp, pos 20.6) lands on the complaint page, whose only link to the record-chec…",
-   "2026-12-24T16:07Z build +1: 24 Dec 16:2xZ: new evidence this session: none of 16 who-to-call pages links the live transportation guide and Evanston's page has no rides section (grep of ma…"
+   "2026-12-24T16:44Z demand +1: 24 Dec 17:1xZ: new evidence this session: 210 ILCS 9/90 read on ftp.ilga.gov and Part 295 scanned (no guarantor rule; designated representative only) closes th…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
