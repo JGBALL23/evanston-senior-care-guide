@@ -745,6 +745,27 @@
    "found_utc": "2026-12-26T15:16Z",
    "not_before_utc": "2026-12-27T15:30Z",
    "waiting_for": "merge of #559, #555 and #558 into main (found with git log origin/main)"
+  },
+  {
+   "id": "ACQ-1827",
+   "task": "THE DESK CARD IN THE NEXT MESSAGE TO EACH DESK. Once #559 is on main and the cards answer at /downloads/desk-card-who-to-call.pdf and /downloads/desk-card-discharge-questions.pdf (curl 200, application/pdf): in the next message already prepared for each organisation that keeps a desk (ops/operator/answerers.md: 9 desks; the prepared steps of 29 Dec to 11 Jan in ops/operator), replace the offer of a stack of sheets by the card that fits its desk (who to call for a senior centre, township or library desk; the discharge card for a hospital, rehabilitation or care-management desk), in one sentence: what it is, that it renews itself through its code, and its link. Nothing extra is sent; one message per organisation stays one; ACQ-1819's one question stays the only question; his rules of 22 and 24 Dec and the default disclosure stand. Record per organisation the card offered and the tag it will show (card-wtc, card-dc), so ACQ-1820's tags_active can count a desk that sends families in two different weeks.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:desk-card-in-next-message",
+   "priority": 2,
+   "evidence": "ops/operator/answerers.md (24 Dec 2026): 9 organisations keep a desk, 0 visits on their tags; ops/research/professionals-hand-it-on-unprompted-2026-12-26.md (a page is handed on when it sits where the work happens and renews itself); PR #559 (26 Dec 2026) built the cards.",
+   "expected_tour_acquisition_value": "A desk that keeps one card instead of a stack hands the page on without being reminded; measured by visits on card-wtc and card-dc by week (ACQ-1820).",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Each desk's next prepared message carries its card in one sentence, checked by ops/operator/disclosure_check.py, with the card and tag recorded per organisation.",
+   "score": 4.5,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-26T15:17Z",
+   "not_before_utc": "2026-12-27T15:30Z",
+   "waiting_for": "#559 on main and the two card PDFs live"
   }
  ],
  "completed": [
@@ -48488,7 +48509,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmWHWCG5ty9DP5rBH",
-   "utc": "2026-12-26T15:16Z",
+   "utc": "2026-12-26T15:17Z",
    "since_utc": "2026-12-26T15:02Z",
    "stock_ready_start": 62,
    "productive_min": 13,
@@ -48496,13 +48517,13 @@
     "pr:#559"
    ],
    "time_s": {
-    "tasks": 899,
-    "planning": 0
+    "tasks": 942,
+    "planning": 1
    },
-   "mark_utc": "2026-12-26T15:16:59Z",
+   "mark_utc": "2026-12-26T15:17:43Z",
    "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-26T15:16Z"
+    "what": "plan:distribution",
+    "since_utc": "2026-12-26T15:17Z"
    }
   },
   "monitor": {
@@ -60110,9 +60131,9 @@
     "open_prs": [],
     "owner_open": 18,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T12:29Z",
-    "last_plan_result": "26 Dec 12:3xZ: first by 28-day lane_visitors (17). New since 01:29Z: /for-organizations/ live, 15 answerer notes prepared this session, #555 sheet. Passed: post texts that send a choosing family to the Evanston page (ACQ-1814, waits for #554 live). Not added: a second round to town groups on other …",
-    "last_plan_run": "cse_014eaiScwLQZz6cy1GwqXWcC"
+    "last_planned_utc": "2026-12-26T15:17Z",
+    "last_plan_result": "26 Dec 15:2xZ: read ACQ-1811, 1819, 1820 and the stock (every class used up; 9 desks among the answerers, 0 visits on their tags). Passed: the desk card in the next prepared message to each desk (ACQ-1827, waits for #559 on main); no extra message. Failed: new outreach classes (none with fresh evid…",
+    "last_plan_run": "cse_014eaiSbmWHWCG5ty9DP5rBH"
    },
    {
     "id": "partnerships",
@@ -60589,6 +60610,7 @@
    }
   ],
   "log": [
+   "2026-12-26T15:17Z distribution +1: 26 Dec 15:2xZ: read ACQ-1811, 1819, 1820 and the stock (every class used up; 9 desks among the answerers, 0 visits on their tags). Passed: the desk card in the…",
    "2026-12-26T15:16Z build +1: 26 Dec 15:2xZ: looked at what #559 left out (sheets of #555 and #558 not on main, so not stacked; tour checklist card needs the employment sentence: decision n…",
    "2026-12-26T13:13Z build +0: 26 Dec 13:3xZ: 0 lane visitors. Payload Search Console read is the 23 Dec read (23 Nov-20 Dec) planned five times already. The local decision searches with imp…",
    "2026-12-26T13:13Z partnerships +0: 26 Dec 13:3xZ: third by 28-day lane_visitors (11). Map ACT items in referral classes read: D-weak-ties (em-1208c sent, kill 8 Jan stands), D-estate-sales (clas…",
@@ -60627,8 +60649,7 @@
    "2026-12-24T19:44Z technical +0: 24 Dec 19:5xZ: live sitemap 147 URLs all 200; 166 internal links/assets all 200 (sourcing/ outside the sitemap by design, as found 23 Dec); main dff9dff (packa…",
    "2026-12-24T19:06Z demand +0: Search Console read of 23 Dec (non-local queries with impressions) checked against guide slugs on drafts and main and DEMAND.md: home care agency reporting bui…",
    "2026-12-24T18:58Z build +1: Search Console read of 23 Dec checked against live guides: home care agency reporting queries (22 impressions) have no guide naming the IDPH complaint registry…",
-   "2026-12-24T18:28Z partnerships +0: 24 Dec 18:4xZ: second by lane_visitors (11). No organisation reply recorded in ops/state.json since the 14:58Z pass; congregation batch em-1224cg01-05 (12:45Z)…",
-   "2026-12-24T18:28Z distribution +0: 24 Dec 18:4xZ: first by 28-day lane_visitors (17). No new evidence since the 17:13Z pass: no operator commit with a send, reply or post read after 17:27Z (only…"
+   "2026-12-24T18:28Z partnerships +0: 24 Dec 18:4xZ: second by lane_visitors (11). No organisation reply recorded in ops/state.json since the 14:58Z pass; congregation batch em-1224cg01-05 (12:45Z)…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
