@@ -34,6 +34,7 @@ import qrcode from "./vendor/qrcode-generator-2.0.4.mjs";
 import { goodThrough, LINK_LINE } from "./sheet_dates.mjs";
 import * as wtc from "./who_to_call_sheet.mjs";
 import * as dc from "./discharge_questions_sheet.mjs";
+import * as cap from "./check_a_place_sheet.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://evanstonseniorcareguide.com";
@@ -65,6 +66,21 @@ export const CARDS = [
     sheet: "hospital-discharge-questions.pdf",
     checked: dc.CHECKED,
     good: dc.GOOD_THROUGH,
+    basis: "Every line is taken from one of the site\u2019s dated guides, each citing its official sources.",
+  },
+  // 26 Dec 2026 (ESCG worker ACQ-1826): the sheet "How to check a nursing home
+  // or assisted living yourself". Its guide offers the sheet (build-guides.py,
+  // CHECK_A_PLACE_SHEET). The card for /senior-living-evanston/ is not built
+  // here: it is the owner's decision (the page may come to name communities).
+  {
+    name: "check-a-place",
+    question: "Which place is good?",
+    what: "Where each kind of place\u2019s public record is in Illinois and how to read it, on one free page. It names no place and recommends none.",
+    slug: "check-illinois-inspection-records",
+    ref: "card-check",
+    sheet: "check-a-place-yourself.pdf",
+    checked: cap.CHECKED,
+    good: cap.GOOD_THROUGH,
     basis: "Every line is taken from one of the site\u2019s dated guides, each citing its official sources.",
   },
 ];

@@ -30,6 +30,7 @@ import { createRequire } from "node:module";
 import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { goodThrough, oldestDay, LINK_LINE } from "./sheet_dates.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "senior-living-evanston-where-to-look.pdf");
@@ -41,6 +42,11 @@ export const HELD = DATA.names_published !== true;
 const count = (k) => DATA.communities.filter((c) => k in c.kinds).length;
 export const N = { assisted: count("assisted"), memory: count("memory"), nursing: count("nursing") };
 const R = DATA.read;
+// 26 Dec 2026 (ESCG worker ACQ-1826): Checked on is the older of the two read
+// dates the counts rest on (the State's list and Medicare's list); Good through
+// counts from it (tools/sheet_dates.mjs). The page the sheet links offers it.
+export const CHECKED = oldestDay(R.idph, R.cms);
+export const GOOD_THROUGH = goodThrough(CHECKED);
 export const DISCLOSURE = "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.";
 
 // Sentences as the page prints them (tools/build_hub.py, held mode).
@@ -88,6 +94,7 @@ p { margin: 0 0 3pt; }
 .where { margin-top: 3pt; color: #2b3a44; }
 .url { color: #12324a; font-weight: 600; }
 .tick { display: inline-block; width: 8pt; height: 8pt; border: 1px solid #12324a; margin-right: 5pt; vertical-align: -1pt; }
+.box { border: 1px solid #d9d2c3; border-radius: 3pt; padding: 3pt 5pt; margin: 4pt 0 0; } .box b { color: #12324a; }
 .foot { margin-top: 14pt; border-top: 2px solid #12324a; padding-top: 7pt; font-size: 8.6pt; color: #44525c; }
 .site { color: #12324a; font-size: 10pt; font-weight: 600; }
 </style></head><body>
@@ -114,8 +121,10 @@ ${list("care_compare")}
 
 <div class="foot">
   <a class="site" href="${PAGE_URL}">evanstonseniorcareguide.com/senior-living-evanston</a><br>
-  The page links this guide&rsquo;s own pages for each kind of care, what each costs in Illinois and the programs that may help pay, and a one-page tour checklist. Free, no sign-up. Licenses, ratings and availability change; verify each place directly.<br><br>
-  ${esc(DISCLOSURE)} Educational only, not medical, legal or financial advice.
+  The page links this guide&rsquo;s own pages for each kind of care, what each costs in Illinois and the programs that may help pay, and a one-page tour checklist. Licenses, ratings and availability change; verify each place directly.
+  <div class="box"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(LINK_LINE)}<br>
+  <b>What this is.</b> Every count is from the public list named with it, read on the date it gives. No sign-up needed.
+  ${esc(DISCLOSURE)} Educational only, not medical, legal or financial advice.</div>
 </div>
 </body></html>`;
 }

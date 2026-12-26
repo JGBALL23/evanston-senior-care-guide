@@ -2397,6 +2397,22 @@ WHO_TO_CALL_SHEET = (
     '<span class="dl-cta__note">A one-page PDF of the public offices and '
     'numbers above, with their sources. No email or sign-up.</span></p>')
 
+# The one-page printable of the inspection-records guide (ESCG worker
+# ACQ-1826, 26 Dec 2026): built by tools/check_a_place_sheet.mjs from this
+# guide's own sentences, so that its desk card's code (tools/desk_cards.mjs)
+# opens a page that carries the current sheet. Names no place. No email, no
+# sign-up.
+CHECK_A_PLACE_SHEET = (
+    '<p class="dl-cta"><a class="dl-link" '
+    'href="/downloads/check-a-place-yourself.pdf" '
+    'download="Check-a-Place-Yourself.pdf">'
+    '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" '
+    'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+    'stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/>'
+    '<path d="M5 20h14"/></svg>Print these steps on one page</a>'
+    '<span class="dl-cta__note">A one-page PDF of where each record is and '
+    'how to read it, from this page. No email or sign-up.</span></p>')
+
 # The one-page printable of the holiday-visit guide (project PJ15, step 3,
 # 12 Dec 2026): the same quiet download link as the who-to-call sheet, for a
 # family that wants to note what it saw and take it to the doctor, or an
@@ -3164,7 +3180,8 @@ GUIDES = [
 
     {
         "slug": "check-illinois-inspection-records",
-        "after_section": {"Check every community, including ours": TOUR_CHECKLIST + TOUR_ASK},
+        "after_section": {"Check every community, including ours":
+                          TOUR_CHECKLIST + CHECK_A_PLACE_SHEET + TOUR_ASK},
         "bridge": ("An inspection record tells you how well a community does its job. "
                "It cannot tell you whether that is the job your parent needs doing "
                "in the first place."),
@@ -38243,6 +38260,11 @@ FOR_ORGS_SITUATIONS = [
     ("The hospital says Mom can go home, and we don&rsquo;t think she&rsquo;s "
      "safe.", ["hospital-discharge-not-safe-to-go-home"],
      "hospital-discharge-questions.pdf", None),
+    # 26 Dec 2026 (ESCG worker ACQ-1826): the question of the family the
+    # sheet "How to check a nursing home or assisted living yourself" is for,
+    # as its entry on this page puts it; it is what its desk card prints.
+    ("Which place is good?", ["check-illinois-inspection-records"],
+     "check-a-place-yourself.pdf", None),
     ("Will Medicare pay for rehab, and for how long?",
      ["nursing-homes-evanston"], None, None),
     ("Medicare is paying and the family thinks the hospital or rehab stay is "
@@ -38393,8 +38415,10 @@ def build_for_orgs():
         "sheet, so nobody has to "
         "keep a stack printed. Each says when it was checked and when to "
         'fetch a new one: <a href="/downloads/desk-card-who-to-call.pdf">Who '
-        'to call in Evanston</a> and <a href="/downloads/desk-card-discharge-'
-        'questions.pdf">Before the discharge day</a> (one small PDF each).</p>',
+        'to call in Evanston</a>, <a href="/downloads/desk-card-discharge-'
+        'questions.pdf">Before the discharge day</a> and <a href="/downloads/'
+        'desk-card-check-a-place.pdf">How to check a place yourself</a> (one '
+        'small PDF each).</p>',
     ]))
 
     items = []
