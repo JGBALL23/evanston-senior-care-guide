@@ -60,6 +60,18 @@ def agg(queries, test):
     pos = (sum(x.get("impressions", 0) * x.get("position", 0) for x in q) / imp) if imp else None
     return {"queries": len(q), "impressions": imp, "clicks": clk, "position": round(pos, 1) if pos else None}
 
+def steps_tied(sb):
+    """A step on file is a person's, not necessarily a family's (audit, 26 Dec 2026: three tour-form views fell on the
+    day after a round of emails to offices). scoreboard.steps_read says, through which day it was read, how many of
+    the steps on file the day's own note puts on a visitor from a public group or from search. Absent: says nothing."""
+    sr = sb.get("steps_read")
+    if not isinstance(sr, dict) or not isinstance(sr.get("tied_to_a_family_source"), dict): return ""
+    t = sr["tied_to_a_family_source"]; f = sr.get("on_file") or {}
+    part = lambda k, name: "%s %s of %s" % (name, "unread" if t.get(k) is None else t[k], "unread" if f.get(k) is None else f[k])
+    return (" Whose steps (read through %s from each day's note; later days not yet read this way): tied to a family's source, %s, %s, %s."
+            % (sr.get("through", "an unstated day"), part("checklist_opens", "checklist opens"), part("assessment_starts", "assessment starts"), part("tour_form_views", "tour-form views")))
+
+
 def main():
     cloud = load("cloud.json", {}); sb = cloud.get("scoreboard") or {}
     traj = load("strategy/trajectory.json", {})
@@ -197,8 +209,8 @@ def main():
          lv(local, "impressions"), lv(local, "clicks"), lv(local, "position"), lv(local, "queries"),
          ("; all search clicks: %s in the last 7 days against %s the week before" % (l7.get("clicks"), p7.get("clicks"))) if l7 and p7 else "",
          "; sent by other organisations: %s visits from other sites in 28 days, %s pages that list the guide" % (j.get("visits_from_other_sites", "unread"), listings)),
-     "B. Are those families exploring and taking a next step? Loads of /senior-living-evanston/: %s; assessment starts %s, completions %s; tour-form views %s; clicks on to a community's own site: %s; inquiries %s. Handed on by others, week by week: %s." % (
-         page_loads, rd("assessment_starts"), "%s (read on %s of %s days)" % (rd("assessment_completions"), w["assessment_completions_days_read"], w["days"]), rd("tour_form_views"), site_clicks, inquiries_total, handed_on),
+     "B. Are those families exploring and taking a next step? Loads of /senior-living-evanston/: %s; assessment starts %s, completions %s; tour-form views %s; clicks on to a community's own site: %s; inquiries %s. Handed on by others, week by week: %s.%s" % (
+         page_loads, rd("assessment_starts"), "%s (read on %s of %s days)" % (rd("assessment_completions"), w["assessment_completions_days_read"], w["days"]), rd("tour_form_views"), site_clicks, inquiries_total, handed_on, steps_tied(sb)),
      "C. Can that demand become sustainable revenue? " + money + ".",
      "Reading (an aid, not a verdict): " + reading,
      milestones,

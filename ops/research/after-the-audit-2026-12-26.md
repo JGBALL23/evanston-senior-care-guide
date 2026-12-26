@@ -52,7 +52,7 @@ Eight statewide guides were shown 312 times at place 6 to 10 and not clicked onc
 
 | Issue | State |
 |---|---|
-| Make's weekly Search Console read stopped at searches beginning with "n" (proposal of 17 Dec, never decided): the request asked for 500 rows and the source sorts by clicks, then by name | FIXED 26 Dec 18:36Z: the request asks for 5,000 (scenario 7147062, module 22, one number). The start message stays far under its limit of 65,536 characters. Check at the next read (about 30 Dec): searches from o to z present. Undo: 500 |
+| Make's weekly Search Console read stopped at searches beginning with "n" (proposal of 17 Dec, never decided): the request asked for 500 rows and the source sorts by clicks, then by name | FIXED 26 Dec 18:36Z: the request asks for 5,000 (scenario 7147062, module 22, one number). The start message stays far under its limit of 65,536 characters. Check at the next read (about 30 Dec): searches from o to z present; the audit session has a check of its own set for 30 Dec 19:10Z. Undo: 500 |
 | The scoreboard's list of searches was the first 40 of another period | FIXED: the audit's read of all 700; the scorecard prints "at least" for any list that does not say how much its source held |
 | A tag no record gave out (tue-gvnb-1222) | FIXED: it is in the operator's posts record (declined, 22 Dec); the tag record now reads that record |
 | A tag's history left the record after 35 days | FIXED: ops/tag_ledger.json |
@@ -92,5 +92,5 @@ The audit said: tour-form views, 3 certain, up to 5 in the window. "Certain" mea
 
 FACT: 6 tour-form views are on file and none can be tied to a family. FACT: the two steps that can be tied to a family's source are the checklist opens of 26 and 29 Nov, both from Facebook posts. UNKNOWN, and it stays unknown under the visitors' privacy rule: who the direct visitor of 8 Dec was.
 
-What follows: the owner's reviews of the tour form (at 25, 50 and 100 genuine views) are further off than "6 on file" reads, and nothing about the form should be concluded from these six. The tour checklist's place at the front of the Facebook plan rests on firmer ground than the audit gave it. No decision changes.
+What follows: the owner's reviews of the tour form (at 25, 50 and 100 genuine views) are further off than "6 on file" reads, and nothing about the form should be concluded from these six. The tour checklist's place at the front of the Facebook plan rests on firmer ground than the audit gave it. No decision changes. The scorecard's answer to the owner's second question now says whose steps these are (ops/cloud.json, scoreboard.steps_read: read through 25 Dec; the monitoring passes do not keep it up, and it says so).
 
