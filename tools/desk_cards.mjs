@@ -46,18 +46,20 @@ export const CARDS = [
   {
     name: "who-to-call",
     question: "Who do we call first?",
-    what: "Evanston\u2019s public offices and the statewide hotlines, on one free page.",
+    what: "The offices, local services and statewide hotlines for an Evanston address, on one free page.",
     slug: "evanston-who-to-call",
     ref: "card-wtc",
     sheet: "evanston-who-to-call.pdf",
     checked: wtc.CHECKED,
     good: wtc.GOOD_THROUGH,
-    basis: "Every number is read on the office\u2019s own public page, and the sheet gives each date.",
+    basis: "Every number is read on an official public page, the office\u2019s own or the Illinois Department on Aging\u2019s, and the sheet gives each date.",
   },
   {
     name: "discharge-questions",
     question: "The hospital says Mom can go home, and we don\u2019t think she\u2019s safe.",
-    what: "The questions to ask before the discharge day, on one free page.",
+    what: "Questions for an Illinois family whose parent may go from the hospital to a nursing home or rehab, to ask before the discharge day, on one free page.",
+    // Reader review 26 Dec 2026 (ops/reviews/desk-cards.md, R1): Medicare.gov, Fast appeals.
+    extra: "On Medicare in the hospital and think it is too soon? Follow the Important Message from Medicare no later than the scheduled discharge day. In a Medicare Advantage plan, different rules apply.",
     slug: "hospital-discharge-who-to-call-evanston",
     ref: "card-dc",
     sheet: "hospital-discharge-questions.pdf",
@@ -95,6 +97,8 @@ body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 8.6pt; line-
 a { color: inherit; text-decoration: none; }
 .brand { font-weight: 600; font-size: 8pt; letter-spacing: .06em; color: #8a5a12; text-transform: uppercase; margin: 0 0 6pt; }
 h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 17pt; line-height: 1.15; margin: 0 0 5pt; color: #12324a; }
+.long h1 { font-size: 14.5pt; } .long .what { font-size: 8.6pt; margin-bottom: 6pt; } .long .code svg { width: 1.3in; height: 1.3in; } .long .code { margin-bottom: 6pt; }
+.extra { margin: -4pt 0 8pt; font-size: 8pt; color: #3c4a55; }
 .what { margin: 0 0 8pt; color: #3c4a55; font-size: 9.4pt; }
 .code { display: flex; gap: 10pt; align-items: center; margin: 0 0 8pt; }
 .code svg { width: 1.45in; height: 1.45in; flex: none; }
@@ -105,12 +109,13 @@ h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 17pt; line-hei
 .box { border: 1px solid #d9d2c3; border-radius: 4pt; padding: 5pt 7pt; font-size: 7.6pt; color: #44525c; }
 .box h2 { font-size: 7.6pt; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 2pt; color: #8a5a12; }
 .box p { margin: 0 0 2pt; }
-</style></head><body>
+</style></head><body${c.extra ? ' class="long"' : ""}>
 <p class="brand">Evanston Senior Care Guide</p>
 <h1>${esc(c.question)}</h1>
-<p class="what">${esc(c.what)}</p>
+<p class="what">${esc(c.what)}</p>${c.extra ? `
+<p class="extra">${esc(c.extra)}</p>` : ""}
 <div class="code"><a href="${url}">${qrSvg(url)}</a>
-<div class="t">Scan to open it, or type<br><a class="site" href="${url}">${esc(shown).replace(/\//g, "/<wbr>")}</a></div></div>
+<div class="t">Scan to open the guide and its current one-page sheet, or type<br><a class="site" href="${url}">${esc(shown).replace(/\//g, "/<wbr>")}</a></div></div>
 <p class="dates"><b>Checked on</b> ${esc(c.checked)}. <b>Good through</b> ${esc(c.good)}. ${esc(LINK_LINE)}</p>
 <div class="box"><h2>What this is</h2>
 <p>${esc(c.basis)} No sign-up, no form, nothing sold. Educational only, not legal or medical advice.</p>

@@ -6,8 +6,8 @@ the Python package zxingcpp and Pillow are installed (pdftoppm renders the
 card), and says SKIP for that one check otherwise. Checks, for each card in
 tools/desk_cards.mjs: one 4.25 x 5.5 inch page under 200 KB that poppler
 reads with no warnings; it prints the question /for-organizations/ prints,
-Checked on and Good through (the sheet's own dates), the line "The link
-always opens the current one.", a "What this is" box with "No sign-up, no
+Checked on and Good through (the sheet's own dates), the LINK_LINE of
+tools/sheet_dates.mjs, a "What this is" box with "No sign-up, no
 form, nothing sold." and the default disclosure word for word; it names no
 community and prints no phone number; its link and its QR code open the
 guide page with the card's own ref tag, and that page offers the sheet;
@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "_dist")
 DEFAULT_LINE = ("Evanston Senior Care Guide is an independent educational resource "
                 "and currently receives no referral fees or commissions.")
-LINK_LINE = "The link always opens the current one."
+LINK_LINE = "The link opens the guide page, which always carries the current sheet."
 fails = 0
 
 
@@ -115,7 +115,7 @@ for f, checked, good in M["sheets"]:
     check(f + ": Good through is the oldest check plus %d days" % M["good_days"], good == want, (good, want))
     check(f + ": prints Checked on and Good through", ("Checked on %s." % fmt(oldest)) in t and ("Good through %s." % good) in t)
     check(f + ": the line on the current one", LINK_LINE in t)
-    check(f + ": a What this is box", "What this is." in t and "No sign-up, no form, nothing sold." in t)
+    check(f + ": a What this is box", "What this is." in t and "No sign-up needed and nothing sold on this sheet; the tour line below is the only link to a form, and it is optional." in t)
 
 print(("PASS" if not fails else "FAIL") + " test_desk_cards_pdf: %d failure(s)" % fails)
 sys.exit(1 if fails else 0)

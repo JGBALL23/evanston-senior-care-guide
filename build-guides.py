@@ -38389,7 +38389,8 @@ def build_for_orgs():
         # card per sheet for a desk or a folder's pocket; its code opens the
         # page that always carries the current sheet.
         "<p>Desk cards: a small card to stand at a desk or slip into a "
-        "folder, with a code that opens the current sheet, so nobody has to "
+        "folder, with a code that opens the guide page carrying the current "
+        "sheet, so nobody has to "
         "keep a stack printed. Each says when it was checked and when to "
         'fetch a new one: <a href="/downloads/desk-card-who-to-call.pdf">Who '
         'to call in Evanston</a> and <a href="/downloads/desk-card-discharge-'

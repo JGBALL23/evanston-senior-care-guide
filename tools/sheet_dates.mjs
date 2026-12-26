@@ -11,7 +11,7 @@
 // pull request: the owner may set another number here; nothing else moves.
 
 export const GOOD_DAYS = 90;
-export const LINK_LINE = "The link always opens the current one.";
+export const LINK_LINE = "The link opens the guide page, which always carries the current sheet.";
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July",
   "August", "September", "October", "November", "December"];
