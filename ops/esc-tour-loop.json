@@ -751,6 +751,21 @@
    "found_utc": "2026-12-26T15:17Z",
    "not_before_utc": "2026-12-27T15:30Z",
    "waiting_for": "#559 on main and the two card PDFs live"
+  },
+  {
+   "id": "ACQ-1828",
+   "task": "Verify the corrections to desk-cards (PR #559, branch claude/desk-cards-20261226, commit dfab19b)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:desk-cards:dfab19b",
+   "priority": 1,
+   "evidence": "ops/reviews/desk-cards.md; correction commit dfab19b",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-26T15:24Z"
   }
  ],
  "completed": [
@@ -48515,7 +48530,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmWHWCG5ty9DP5rBH",
-   "utc": "2026-12-26T15:21Z",
+   "utc": "2026-12-26T15:24Z",
    "since_utc": "2026-12-26T15:02Z",
    "stock_ready_start": 62,
    "productive_min": 13,
@@ -48529,8 +48544,8 @@
    },
    "mark_utc": "2026-12-26T15:21:35Z",
    "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-26T15:17Z"
+    "what": "ACQ-1828",
+    "since_utc": "2026-12-26T15:24Z"
    }
   },
   "monitor": {

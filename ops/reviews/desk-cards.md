@@ -59,3 +59,5 @@ Quotations checked: 0. Claims scope-checked: 20. Scope defects: 1. Corrections r
 Verdict: publish-ready after corrections
 
 Reader: agent in cse_014eaiSbmWHWCG5ty9DP5rBH
+
+Corrections applied: claude/desk-cards-20261226 dfab19b, 2026-12-26, cse_014eaiSbmWHWCG5ty9DP5rBH (C1-C8 and R1)
