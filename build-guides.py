@@ -186,6 +186,8 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K20.htm'),
     "ilcs_visit_25": ('Illinois General Assembly \u2014 750 ILCS 95/25 (Frail Elderly Individual Family Visitation Protection Act, Sec. 25, Applicability)',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K25.htm'),
+    "ilcs_poa_2_10": ('Illinois General Assembly \u2014 755 ILCS 45/2-10 (Illinois Power of Attorney Act, Agency-court relationship)',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500450K2-10.htm'),
     "ilcs_probate_11a_17": ('Illinois General Assembly \u2014 755 ILCS 5/11a-17 (Probate Act, Duties of personal guardian)',
                             'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K11a-17.htm'),
     "dph_complaints": ('Illinois Department of Public Health \u2014 File a Health Care Complaint',
@@ -33566,22 +33568,25 @@ GUIDES = [
         "reviewed": "2026-12-26",
         "title": "Someone Won't Let You Visit Your Elderly Parent? Illinois Law",
         "h1": "Someone won't let me visit my elderly parent. What can I do in Illinois?",
-        "desc": ("Illinois lets a family member ask a court for visits when a family caregiver "
-                 "or a guardian unreasonably blocks them. Who can ask, what the court weighs."),
+        "desc": ("When a relative caring for a parent over 60 at home, or a private guardian, "
+                 "blocks visits, Illinois lets close family ask a court. Who can ask, what it weighs."),
         "intent": "illinois cannot visit elderly parent caregiver blocking visitation petition court guardian kasem law family member",
         "bridge": ("Getting to see your parent again is a different question from knowing what "
                    "kind of care your parent needs now."),
         "answer": ("<strong>Illinois lets you ask a court, in two cases.</strong> If the person "
                    "keeping you away is a family member who provides in-home care to your "
-                   "parent, the Frail Elderly Individual Family Visitation Protection Act lets a "
-                   "family member file a verified petition, and the court may order the visits "
-                   "it deems reasonable. If your parent has a court-appointed guardian, the "
-                   "Probate Act lets an adult child, spouse, adult grandchild, parent or adult "
-                   "sibling petition the court the same way. In both cases the court will not "
+                   "parent, your parent is over 60 and a court finds them functionally impaired, "
+                   "the Frail Elderly Individual Family Visitation Protection Act lets a family "
+                   "member file a verified petition, and the court may order the visits it deems "
+                   "reasonable; that Act does not apply if your parent has a guardian or the "
+                   "relative is acting under a power of attorney. If your parent has a "
+                   "court-appointed guardian other than a public guardian or the State&rsquo;s own "
+                   "guardian office, the Probate Act lets an adult child, spouse, adult grandchild, "
+                   "parent or adult sibling petition the court the same way. In both cases the court will not "
                    "order visits if your parent has capacity to decide about visits and says they "
                    "do not want them. This guide reports the statutes; it is not legal advice."),
         "sources": srcs("ilcs_visit_1", "ilcs_visit_5", "ilcs_visit_10", "ilcs_visit_15",
-                        "ilcs_visit_20", "ilcs_visit_25", "ilcs_probate_11a_17"),
+                        "ilcs_visit_20", "ilcs_visit_25", "ilcs_probate_11a_17", "ilcs_poa_2_10"),
         "body": [
             ("When a family caregiver keeps you away", [
                 "<p>The Frail Elderly Individual Family Visitation Protection Act, which the "
@@ -33645,9 +33650,21 @@ GUIDES = [
                 "expresses a desire not to have visits with you. That subsection does not "
                 "apply to duly appointed public guardians or the State&rsquo;s own guardian "
                 "office.</p>",
-                "<p><strong>An agent under a power of attorney.</strong> This guide does not "
-                "cover that case; the visitation Act says only that it does not apply "
-                "there.</p>",
+                "<p><strong>An agent under a power of attorney.</strong> The Illinois Power of "
+                "Attorney Act, Section 2-10, lets any interested person, which includes the "
+                "principal&rsquo;s spouse, parent or descendant, petition the court; with a "
+                "finding that the principal lacks either the capacity to control or the capacity "
+                "to revoke the agency, the court may review the agent&rsquo;s conduct. If it finds "
+                "that the agent&rsquo;s action or inaction, &ldquo;including restricting or not "
+                "allowing an interested person to have reasonable visitation with the "
+                "principal&rdquo;, has caused or threatens substantial harm to the "
+                "principal&rsquo;s person or property in a manner not authorized or intended by "
+                "the principal, it may order a guardian to exercise the principal&rsquo;s powers "
+                "under the agency, including revoking it, or enter other orders in the "
+                "principal&rsquo;s best interests.</p>",
+                "<p><strong>Anyone else.</strong> These provisions are about a family caregiver, "
+                "a guardian and an agent under a power of attorney. This guide does not cover "
+                "visits blocked by anyone else, such as a care facility.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>If you believe your parent is being abused, neglected or exploited, see "
