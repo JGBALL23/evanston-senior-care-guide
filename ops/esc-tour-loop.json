@@ -656,7 +656,7 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-26T15:10Z",
    "not_before_utc": "2026-12-26T20:30Z",
-   "progress": "26 Dec 14:4xZ (cse_014eaiSbXzCWoejHYrktHVvX): checked ops/operator/scorecard.py: it already reads row.tags_active (line 131) and prints the two counts. What remains is writing tags_active into the daily row, which belongs to the monitoring pass (cloud.json conventions, ANNEX monitor); the monitor is not due before 20:28Z (last 08:28Z). Work it at that pass: add tags_active to the row it writes (tags with one or more genuine visits or sheet fetches that day, with the count, from the totals it already reads), then run scorecard.py and finish this task with its two lines."
+   "progress": "26 Dec 14:4xZ (cse_014eaiSbXzCWoejHYrktHVvX): checked ops/operator/scorecard.py: it already reads row.tags_active (line 131) and prints the two counts. What remains is writing tags_active into the daily row, which belongs to the monitoring pass (cloud.json conventions, ANNEX monitor). Work it at that pass: add tags_active to the row it writes (tags with one or more genuine visits or sheet fetches that day, with the count, from the totals it already reads), then run scorecard.py and finish this task with its two lines. | 26 Dec 17:5xZ (cse_014eaiSbyAGH61nqh5ySWa3T, ACQ-1837): the same pass closes the check 'unwatched-tags' (18 tags with a landing in the notes, e.g. em-1208p21, em-1208r2, em-1209vag, are not in per_tag): count every ref tag present in the window's totals, not only the 29 already in per_tag, and write each with its count into tags_active. Days before the pass cannot be re-read (24 hours kept); their tags stay as the notes name them."
   },
   {
    "id": "ACQ-1826",
@@ -699,21 +699,6 @@
    "found_utc": "2026-12-26T15:17Z",
    "not_before_utc": "2026-12-27T15:30Z",
    "waiting_for": "#559 on main and the two card PDFs live"
-  },
-  {
-   "id": "ACQ-1837",
-   "task": "CLOSE THE GAPS THE MEASUREMENT CHECKS NAME. The owner, 26 Dec: 'Missing data must never silently become zero.' ops/operator/metrics_check.py now runs with every scorecard. Its warnings of 26 Dec, each with what would clear it: (1) unwatched-tags: 18 tags with a landing in the daily rows are not among the 29 the monitor reads: read every tag that has been given out, and write tags_active into each daily row (ACQ-1820) so the record no longer lives in prose. (2) search-period: the lists of pages and of searches carry no period: store the period with each list when it is read. (3) outreach-total: the scoreboard's totals say 593 emails and 56 answers, the record of actions says 592 and 61: find which is right and make one follow from the other. (4) two-reports: verify_funnel.py and the scorecard mean different windows by '28 days': one definition. (5) mixed-methods: the daily visits series changed its way of counting on 16 and 24 Dec, and 5 of the 8 days from 16 to 23 Dec were never read; those days cannot be recovered from the host (24 hours kept): mark them lost in the scoreboard's note rather than leaving a gap that sums as nothing, and keep one method from here on. (6) When a new report is written, it reads the daily rows, never metrics.per_tag, which is the current window only; say so beside per_tag in cloud.json. Run the checks before a number is used to decide anything; an ERROR means the number is not to be used as printed.",
-   "workstream": "monitor",
-   "lane": "measurement",
-   "source": "audit",
-   "key": "close-measurement-gaps-20261226",
-   "priority": 1,
-   "evidence": "python3 ops/operator/metrics_check.py, 26 Dec: 0 errors, 11 warnings. ops/research/metrics-audit-2026-12-26.md.",
-   "expected_tour_acquisition_value": "Decisions rest on what was read. The report of 24 Dec that said no organisation had brought a visit was wrong, and a strategy was being built on it.",
-   "executor": "worker (the monitor and the scoreboard) and the supervising session (its own reports)",
-   "done_when": "The checks print no warning that has a fix, and the note says which gaps are permanent.",
-   "status": "ready",
-   "found_utc": "2026-12-26T18:10Z"
   },
   {
    "id": "ACQ-1838",
@@ -47679,6 +47664,38 @@
    },
    "lesson": "IDHS pages on dhs.state.il.us answered plain curl on 26 Dec after refusing on 25 Dec: retry a refused host on a later day before treating a row as blocked. IDHS's main SNAP page and its own DHS 124 card disagreed on the income table (Oct 2025 vs Oct 2026): read the dated card, not only the landing page.",
    "done_utc": "2026-12-26T16:47Z"
+  },
+  {
+   "id": "ACQ-1837",
+   "task": "CLOSE THE GAPS THE MEASUREMENT CHECKS NAME. The owner, 26 Dec: 'Missing data must never silently become zero.' ops/operator/metrics_check.py now runs with every scorecard. Its warnings of 26 Dec, each with what would clear it: (1) unwatched-tags: 18 tags with a landing in the daily rows are not among the 29 the monitor reads: read every tag that has been given out, and write tags_active into each daily row (ACQ-1820) so the record no longer lives in prose. (2) search-period: the lists of pages and of searches carry no period: store the period with each list when it is read. (3) outreach-total: the scoreboard's totals say 593 emails and 56 answers, the record of actions says 592 and 61: find which is right and make one follow from the other. (4) two-reports: verify_funnel.py and the scorecard mean different windows by '28 days': one definition. (5) mixed-methods: the daily visits series changed its way of counting on 16 and 24 Dec, and 5 of the 8 days from 16 to 23 Dec were never read; those days cannot be recovered from the host (24 hours kept): mark them lost in the scoreboard's note rather than leaving a gap that sums as nothing, and keep one method from here on. (6) When a new report is written, it reads the daily rows, never metrics.per_tag, which is the current window only; say so beside per_tag in cloud.json. Run the checks before a number is used to decide anything; an ERROR means the number is not to be used as printed.",
+   "workstream": "monitor",
+   "lane": "measurement",
+   "source": "audit",
+   "key": "close-measurement-gaps-20261226",
+   "priority": 1,
+   "evidence": "python3 ops/operator/metrics_check.py, 26 Dec: 0 errors, 11 warnings. ops/research/metrics-audit-2026-12-26.md.",
+   "expected_tour_acquisition_value": "Decisions rest on what was read. The report of 24 Dec that said no organisation had brought a visit was wrong, and a strategy was being built on it.",
+   "executor": "worker (the monitor and the scoreboard) and the supervising session (its own reports)",
+   "done_when": "The checks print no warning that has a fix, and the note says which gaps are permanent.",
+   "status": "done",
+   "found_utc": "2026-12-26T18:10Z",
+   "result": "Checks went from 11 warnings to 6, 0 errors. Fixed: (2) both search lists now carry their period (2026-11-23..2026-12-20, the Make read of 23 Dec that gave them; the total is 2026-11-25..2026-12-22 and the note says so). (3) emails: 593 is right (593 completed in the record; P-G4 has no time, verify_funnel now counts it unless --since). Answers: the record holds 61 messages from a person in 58 threads; the hand tally 56 is kept as org_replies_hand_tally and org_replies now follows the record (61, unit stated). (4) one 28-day window in both scripts: 28 Chicago days ending on the newest row (both now say 109). (5) 19-23 Dec rows marked lost: true; scoreboard note names the permanent gaps and the one method kept from 24 Dec. (6) metrics.per_tag_note says per_tag is the current window only. Left, with why: mixed-methods is permanent (named in the note); search-partial is the source's own limit; three-counts is definitional; unwatched-tags and window-only clear only when the monitor writes tags_active (ACQ-1820, progress updated to read every ref tag in the totals).",
+   "verdicts": {
+    "emails_593": "STANDS",
+    "org_replies_56": "REPLACED by the record (61 messages, 58 threads)"
+   },
+   "sources": [
+    "ops/operator/metrics_check.py run before and after",
+    "ops/state.json actions",
+    "routine-fire payload of this session (period 2026-11-23..2026-12-20)"
+   ],
+   "lesson": "A total kept by hand beside a record of actions drifts (56 against 61 in three weeks); a total that can be counted from the record is counted from it, with its unit named.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/cloud.json scoreboard, ops/operator/verify_funnel.py, ops/operator/metrics_check.py"
+   },
+   "done_utc": "2026-12-26T17:44Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -47689,7 +47706,7 @@
   "picked": "none worked (angle demand-questions +0; lab sprint model, empty)",
   "why": "Worked: demand sweep +0, one model look (private table), every play waits on a read, a date or the owner; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, an owner answer, or ACQ-1820 at 20:30Z"
  },
- "last_verified_action": "ACQ-1834 done 2026-12-26T16:47Z: Built senior-parent-snap-illinois (demand study 2, row 11) on claude/senior-parent-snap-20261226 from main (6a9faa3, corrected 0a1fa36) from eight IDHS pages a…",
+ "last_verified_action": "ACQ-1837 done 2026-12-26T17:44Z: Checks went from 11 warnings to 6, 0 errors. Fixed: (2) both search lists now carry their period (2026-11-23..2026-12-20, the Make read of 23 Dec that gave the…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48787,9 +48804,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbyAGH61nqh5ySWa3T",
-   "utc": "2026-12-26T17:42Z",
+   "utc": "2026-12-26T17:44Z",
    "since_utc": "2026-12-26T17:42Z",
-   "stock_ready_start": 63
+   "stock_ready_start": 63,
+   "time_s": {
+    "tasks": 160
+   },
+   "mark_utc": "2026-12-26T17:44:40Z",
+   "productive_min": 3,
+   "deliverables": [
+    "data:ops/cloud.json scoreboard, ops/operator/verify_funnel.py, ops/operator/metrics_check.py"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"

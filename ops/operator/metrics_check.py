@@ -57,7 +57,14 @@ def check(cloud, journey, by_org):
         add("ERROR", "no-scoreboard", "ops/cloud.json has no scoreboard. Every figure taken from it is unread; none of them is zero.")
         return F
     daily = sorted([r for r in (sb.get("daily") or []) if isinstance(r, dict) and r.get("date_chicago")], key=lambda r: r["date_chicago"])
-    last = daily[-28:]
+    # One definition of '28 days' (ACQ-1837, 26 Dec 2026): the 28 Chicago days ending on the newest daily row, as
+    # verify_funnel.py counts them. A missing row inside that span is a day with no row, not a day of 0.
+    if daily:
+        import datetime as _d
+        _cut = (_d.date.fromisoformat(daily[-1]["date_chicago"]) - _d.timedelta(days=27)).isoformat()
+        last = [r for r in daily if r["date_chicago"] >= _cut]
+    else:
+        last = []
     if not last:
         add("ERROR", "no-daily-rows", "The scoreboard has no daily rows: traffic and conversions are unread, not zero.")
     # 1. Missing fields and unread days.

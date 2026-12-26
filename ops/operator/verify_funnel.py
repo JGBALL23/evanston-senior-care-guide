@@ -81,8 +81,10 @@ def main():
     for x in g.get('ready', []):
         if isinstance(x, dict) and x.get('tag'): cls[x['tag']] = x.get('class')
     A = st['actions']
-    E = [x for x in A if x.get('type') == 'email' and x.get('status') == 'completed' and x.get('utc') and (not a.since or x['utc'] >= a.since)]
-    for e in E: e['_ap'] = approach(e.get('kind')); e['_t'] = t(e['utc']); e['_cls'] = cls.get(e.get('tag'))
+    # 26 Dec 2026 (ACQ-1837): a completed email without a time in the record (P-G4) is still an email sent; it is left
+    # out only when --since asks for a date, which it cannot be shown to meet.
+    E = [x for x in A if x.get('type') == 'email' and x.get('status') == 'completed' and ((x.get('utc') and x['utc'] >= a.since) if a.since else True)]
+    for e in E: e['_ap'] = approach(e.get('kind')); e['_t'] = t(e.get('utc')); e['_cls'] = cls.get(e.get('tag'))
     bounced = {x.get('tag') for x in A if x.get('type') == 'bounce'}
     P = [x for x in A if x.get('type') == 'reply' and x.get('utc') and (not a.since or x['utc'] >= a.since)]
     AUTO = [x for x in A if x.get('type') == 'auto_reply']
@@ -122,7 +124,11 @@ def main():
                       tags_with_visits_on_file=r['tagged'], tagged_visits=r['visits'], tour_path_steps=r['steps'])
     def journey(days=28):
         sb = cloud.get('scoreboard') or {}; rows = sb.get('daily') or []
-        cut = (dt.date.today() - dt.timedelta(days=days - 1)).isoformat()
+        # 26 Dec 2026 (ACQ-1837): one definition of '28 days' for every report: the 28 Chicago days ending on the newest
+        # daily row (ops/operator/metrics_check.py uses the same). It was the 28 UTC days ending today, which left a day out.
+        newest = max((str(r.get('date_chicago', '')) for r in rows if isinstance(r, dict)), default='')
+        end = dt.date.fromisoformat(newest) if newest else dt.date.today()
+        cut = (end - dt.timedelta(days=days - 1)).isoformat()
         tot = collections.Counter()
         for r in rows if isinstance(rows, list) else []:
             if str(r.get('date_chicago', '')) < cut: continue
