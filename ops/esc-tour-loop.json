@@ -588,22 +588,6 @@
    "note": "26 Dec 00:2xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov is readable through ops/tools/ilga.sh (ftp.ilga.gov). 755 ILCS 5/25-1, the small estate affidavit this page rests on, is amended by P.A. 104-624 effective 1 Jan 2027 (the compiled text carries both versions); build on the amended text from 1 Jan, as a review pull request against main (ilga.gov is not allowed on drafts)."
   },
   {
-   "id": "ACQ-1807",
-   "task": "READER CHECK OF PULL REQUEST #554, THEN THE PACKAGE. The owner approved it on 25 Dec (owner_decisions 2026-12-26T03:22Z): 'Proceed with the homepage, navigation, guide improvements and assessment result link.' WHAT IT IS: the homepage headline 'Find senior living in Evanston.' with a first choice by kind of care; 'Find a community' first in the navigation; the new page /senior-living-evanston/ in its HELD state (by kind of care: the public list, the count on it, this guide's own Evanston page; it names no community); on every guide the strap, a next step under the short answer and a closing step; on the assessment result a link to that level's section above the unchanged Westminster Place card. It is built on #548's commit: if #548 is merged first, #554 merges on top; if #554 is merged, #548 is contained in it. CHECK: (1) every sentence of the Evanston page against its source today (the State's lookup for the 4 establishments and the 3 Alzheimer's programs; Medicare's data for the 8 nursing homes, read again 25 Dec); (2) that no sentence on the homepage, the page, a guide or the result promises a list of communities, a match or an arranged tour; (3) the hero and the page at 320 to 390 wide; (4) the browser gate; note that browser-test.mjs fails in the same two places on the unchanged live build (it predates the audience step) and needs repair before it can gate anything. NOT PART OF THIS: draft #546, the named page, which the owner holds.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "audit",
-   "key": "front-door-part1-554-20261226",
-   "priority": 1,
-   "evidence": "Scorecard of 25 Dec: families choosing a place near Evanston, 271 impressions, 0 clicks, position 76.5; 5 assessment starts in 28 days, 6 tour-form views, 0 inquiries. Branch checks on 25 Dec: test.js 840/840, check-guides 12,141/0, a browser walk of the journey at four widths.",
-   "expected_tour_acquisition_value": "The site says what it is for on the homepage and on every guide, and gives a family choosing a place in Evanston one page to start from. Read afterwards under question B of the scorecard: loads of /senior-living-evanston/, assessment starts, tour-form views.",
-   "executor": "worker (two readers and any fix on the branch), then the supervising session's package",
-   "done_when": "#554 has passed two readers and the browser gate and is in a package, or a reader's fault is recorded with the reason it stays out.",
-   "status": "ready",
-   "found_utc": "2026-12-26T05:10Z",
-   "note": " 26 Dec 06:30Z (audit): #554 has a second commit, head c968948f1. The first failed tools/simple_first_check.mjs (935 words on the homepage against 860; 314 on the way to the six questions against 225; the gate looked for the old headline and button). The second shortens the first screen inside the unchanged budgets and brings the gate to the first screen the owner approved. On c968948f1: test.js 840/840, check-guides 12,141/0, simple_first_check 383/383, the nine tools/test_*.mjs, direct_inquiry_consistency and the ten tools/test_*.py pass; check-mobile-nav 14,168/0 was run on the first commit."
-  },
-  {
    "id": "ACQ-1808",
    "task": "THE EVANSTON PAGE ON THE SCOREBOARD. The owner, 25 Dec: 'Are those families exploring communities and taking meaningful next steps?' Once #554 is live, each daily row of the scoreboard carries evanston_page_loads: the day's page loads of /senior-living-evanston/ from the totals already read from the host (no new counting on the site, nothing about a person). ops/operator/scorecard.py already prints it under question B and says 'not on the scoreboard yet' until a row has it. Later, when the owner releases the named page with its approved counting, the row also carries community_site_clicks (the day's total of clicks on to communities' own sites), which the scorecard also already prints.",
    "workstream": "monitor",
@@ -47125,6 +47109,28 @@
    },
    "done_utc": "2026-12-26T12:27Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1807",
+   "task": "READER CHECK OF PULL REQUEST #554, THEN THE PACKAGE. The owner approved it on 25 Dec (owner_decisions 2026-12-26T03:22Z): 'Proceed with the homepage, navigation, guide improvements and assessment result link.' WHAT IT IS: the homepage headline 'Find senior living in Evanston.' with a first choice by kind of care; 'Find a community' first in the navigation; the new page /senior-living-evanston/ in its HELD state (by kind of care: the public list, the count on it, this guide's own Evanston page; it names no community); on every guide the strap, a next step under the short answer and a closing step; on the assessment result a link to that level's section above the unchanged Westminster Place card. It is built on #548's commit: if #548 is merged first, #554 merges on top; if #554 is merged, #548 is contained in it. CHECK: (1) every sentence of the Evanston page against its source today (the State's lookup for the 4 establishments and the 3 Alzheimer's programs; Medicare's data for the 8 nursing homes, read again 25 Dec); (2) that no sentence on the homepage, the page, a guide or the result promises a list of communities, a match or an arranged tour; (3) the hero and the page at 320 to 390 wide; (4) the browser gate; note that browser-test.mjs fails in the same two places on the unchanged live build (it predates the audience step) and needs repair before it can gate anything. NOT PART OF THIS: draft #546, the named page, which the owner holds.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "audit",
+   "key": "front-door-part1-554-20261226",
+   "priority": 1,
+   "evidence": "Scorecard of 25 Dec: families choosing a place near Evanston, 271 impressions, 0 clicks, position 76.5; 5 assessment starts in 28 days, 6 tour-form views, 0 inquiries. Branch checks on 25 Dec: test.js 840/840, check-guides 12,141/0, a browser walk of the journey at four widths.",
+   "expected_tour_acquisition_value": "The site says what it is for on the homepage and on every guide, and gives a family choosing a place in Evanston one page to start from. Read afterwards under question B of the scorecard: loads of /senior-living-evanston/, assessment starts, tour-form views.",
+   "executor": "worker (two readers and any fix on the branch), then the supervising session's package",
+   "done_when": "#554 has passed two readers and the browser gate and is in a package, or a reader's fault is recorded with the reason it stays out.",
+   "status": "done",
+   "found_utc": "2026-12-26T05:10Z",
+   "note": " 26 Dec 06:30Z (audit): #554 has a second commit, head c968948f1. The first failed tools/simple_first_check.mjs (935 words on the homepage against 860; 314 on the way to the six questions against 225; the gate looked for the old headline and button). The second shortens the first screen inside the unchanged budgets and brings the gate to the first screen the owner approved. On c968948f1: test.js 840/840, check-guides 12,141/0, simple_first_check 383/383, the nine tools/test_*.mjs, direct_inquiry_consistency and the ten tools/test_*.py pass; check-mobile-nav 14,168/0 was run on the first commit.",
+   "result": "#554: two readers done. Agent reader (fresh context) on c968948: counts re-read 26 Dec hold (4 assisted living on the State's lookup, 3 with an Alzheimer's Special Care Program, 8 nursing homes on Medicare's data, no Evanston Supportive Living setting); links hold; ONE SCOPE DEFECT: 'Illinois keeps no record of independent living.' is too broad (IDPH permits life care contracts); verdict publish-ready after corrections; 2 recommended additions. Second reader (this session): no promise of a list, a match or an arranged tour; 320-390 wide clean on three page types; test.js 840/840, check-guides 12141/0; check-mobile-nav fails the same on main here; browser-test.mjs see ACQ-1813. #554 stays out of the package until the author applies the one correction on its branch (not this session's branch) and a reader checks it. Packet ops/reviews/senior-living-evanston.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/senior-living-evanston.md"
+   },
+   "done_utc": "2026-12-26T12:52Z"
   }
  ],
  "blocked": [],
@@ -47135,7 +47141,7 @@
   "picked": "none (outside operating window)",
   "why": "Worked: night watch ok (site 4/4, 0 tour requests, 0 org replies, PRs unchanged); stopped: time (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1810 done 2026-12-26T12:27Z: The self-description sentence changed in 15 prepared, unsent texts (verification, question and follow-up emails and two form messages): it now says first that …",
+ "last_verified_action": "ACQ-1807 done 2026-12-26T12:52Z: #554: two readers done. Agent reader (fresh context) on c968948: counts re-read 26 Dec hold (4 assisted living on the State's lookup, 3 with an Alzheimer's Spe…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48223,21 +48229,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwLQZz6cy1GwqXWcC",
-   "utc": "2026-12-26T12:31Z",
+   "utc": "2026-12-26T12:52Z",
    "since_utc": "2026-12-26T12:12Z",
    "stock_ready_start": 57,
    "productive_min": 10,
    "deliverables": [
     "email_draft:ops/proposals/answerers-to-listings-2026-12-28.md",
     "pr:555",
-    "email_draft:ops/growth.json positioning_edit (15 items)"
+    "email_draft:ops/growth.json positioning_edit (15 items)",
+    "review_packet:ops/reviews/senior-living-evanston.md"
    ],
    "time_s": {
-    "tasks": 1024,
+    "tasks": 2268,
     "planning": 65,
     "lab: nothing found": 90
    },
-   "mark_utc": "2026-12-26T12:31:39Z"
+   "mark_utc": "2026-12-26T12:52:23Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
