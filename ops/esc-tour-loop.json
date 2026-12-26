@@ -622,27 +622,6 @@
    "note": "26 Dec 00:2xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov is readable through ops/tools/ilga.sh (ftp.ilga.gov). 755 ILCS 5/25-1, the small estate affidavit this page rests on, is amended by P.A. 104-624 effective 1 Jan 2027 (the compiled text carries both versions); build on the amended text from 1 Jan, as a review pull request against main (ilga.gov is not allowed on drafts)."
   },
   {
-   "id": "ACQ-1788",
-   "task": "BUILD (demand study 2, row 4): 'Can I be named Mom's caregiver at the hospital so they tell me things?' (Illinois, from 1 January 2026). Read the Public Act on ilga.gov before any sentence (ILAO a lead only); if ilga.gov refuses this environment, record that and stop. Statewide guide on drafts under ROUTINE.md, one independent reader.",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:hospital-caregiver-designation-illinois",
-   "evidence": "ops/research/demand-study-2-2026-12-25.md row 4 (ILAO 'your rights in the hospital' page, 25 Dec, as a lead)",
-   "expected_tour_acquisition_value": "Search: a family's own Illinois question with no good answer today; measured as impressions, place and clicks at 28 days (ILLINOIS-RULE-QUESTIONS). By itself it brings no local inquiry.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the page (or the review pull request) passes the five checks and the quotation checker, an independent reader's packet with counts and verdict exists, and its corrections are verified",
-   "score": 4.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-25T23:27Z",
-   "not_before_utc": "2026-12-26T14:00Z",
-   "note": "26 Dec 00:0xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov readable through the repository route (ops/tools/ilga.sh, ftp.ilga.gov with the Sectigo intermediate, full TLS validation); built as a review pull request against main."
-  },
-  {
    "id": "ACQ-1798",
    "task": "BUILD (demand study 2, row 6): 'Someone won't let me visit my elderly parent: what can I do in Illinois?' A statewide guide from the Frail Elderly Individual Family Visitation Protection Act (750 ILCS 95) and, for a parent under guardianship, 755 ILCS 5/11a-17(g)(2), read on ftp.ilga.gov through ops/tools/ilga.sh. Review pull request against main (ilga.gov is not allowed on drafts), one independent reader, corrections verified.",
    "workstream": "demand",
@@ -660,21 +639,6 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-26T00:17Z"
-  },
-  {
-   "id": "ACQ-1800",
-   "task": "Verify the corrections to hospital-caregiver-designation-illinois (PR #552)",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "followup",
-   "key": "verify:hospital-caregiver-designation-illinois:aa63258",
-   "priority": 1,
-   "evidence": "claude/hospital-caregiver-designation-20261226 aa63258 (reopened description and blurb, Sec. 30 addition per ops/reviews/hospital-caregiver-designation-illinois.md)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-26T00:24Z"
   },
   {
    "id": "ACQ-1801",
@@ -46800,6 +46764,55 @@
    },
    "done_utc": "2026-12-26T00:24Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1800",
+   "task": "Verify the corrections to hospital-caregiver-designation-illinois (PR #552)",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "followup",
+   "key": "verify:hospital-caregiver-designation-illinois:aa63258",
+   "priority": 1,
+   "evidence": "claude/hospital-caregiver-designation-20261226 aa63258 (reopened description and blurb, Sec. 30 addition per ops/reviews/hospital-caregiver-designation-illinois.md)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-26T00:24Z",
+   "result": "Reader check (agent in cse_014eaiSeCos6dvEsELUES7K3) of aa63258: description, blurb and Sec. 30 liability quotation all same scope as 210 ILCS 91/5, 91/30 and 85/3(A)(3); quotecheck 12/12, 8 pages read. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/hospital-caregiver-designation-illinois.md"
+   },
+   "done_utc": "2026-12-26T00:26Z"
+  },
+  {
+   "id": "ACQ-1788",
+   "task": "BUILD (demand study 2, row 4): 'Can I be named Mom's caregiver at the hospital so they tell me things?' (Illinois, from 1 January 2026). Read the Public Act on ilga.gov before any sentence (ILAO a lead only); if ilga.gov refuses this environment, record that and stop. Statewide guide on drafts under ROUTINE.md, one independent reader.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:hospital-caregiver-designation-illinois",
+   "evidence": "ops/research/demand-study-2-2026-12-25.md row 4 (ILAO 'your rights in the hospital' page, 25 Dec, as a lead)",
+   "expected_tour_acquisition_value": "Search: a family's own Illinois question with no good answer today; measured as impressions, place and clicks at 28 days (ILLINOIS-RULE-QUESTIONS). By itself it brings no local inquiry.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the page (or the review pull request) passes the five checks and the quotation checker, an independent reader's packet with counts and verdict exists, and its corrections are verified",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-25T23:27Z",
+   "not_before_utc": "2026-12-26T14:00Z",
+   "note": "26 Dec 00:0xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov readable through the repository route (ops/tools/ilga.sh, ftp.ilga.gov with the Sectigo intermediate, full TLS validation); built as a review pull request against main.",
+   "result": "PR #552: new statewide guide hospital-caregiver-designation-illinois from 210 ILCS 91 as amended by P.A. 104-46 (eff. 1 Jan 2026) and 85/3, read on ftp.ilga.gov through ops/tools/ilga.sh (the route ACQ-1787/1788 lacked). Covers the emergency contact and caregiver an inpatient can name, incapacity, the discharge notice, the discharge plan for a discharge home, the death notice, no duty of care, federal hospitals outside the Act. Suites green (840/840, 12206/0), quotecheck 12/12. Reader: 2 scope defects; corrections and 4 additions in two rounds (6a5a397 reopened, aa63258 verified).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #552"
+   },
+   "lesson": "ilga.gov statutes are readable from a worker session through ops/tools/ilga.sh (ftp.ilga.gov plus the Sectigo intermediate); a scope word fixed in the body must be fixed in the description and the card blurb too.",
+   "done_utc": "2026-12-26T00:26Z"
   }
  ],
  "blocked": [],
@@ -46810,7 +46823,7 @@
   "picked": "ACQ-1775 blocked (privacy notice outside worker limits; procedure page prepared); ACQ-1776 done; ACQ-1777 done; ACQ-1778 done; ACQ-1779 done; ACQ-1780 done; ACQ-1781 waiting_on_data (two readers passed; package cut 26 Dec); ACQ-1782 done; ACQ-1783 done; ACQ-1784 done; ACQ-1785 done; ACQ-1786 done; ACQ-1787 waiting_on_data (ilga.gov unreachable); ACQ-1788 waiting_on_data (ilga.gov unreachable); ACQ-1789 done; ACQ-1790 done; ACQ-1791 done; ACQ-1792 done; ACQ-1793 done",
   "why": "Worked: legal-help page PR #547 + 6 verify items; demand study 2; 4 statewide guides reviewed, verified, in publish batch #549; live improvements #550, #551; #548 two readers pass; stopped: context-full; resume: next session continues"
  },
- "last_verified_action": "ACQ-1799 done 2026-12-26T00:24Z: Reader check (agent in cse_014eaiSeCos6dvEsELUES7K3) of 6a5a397: three body sentences hold (federal hospitals outside the Act, Sec. 10(d) record, Sec. 30); reo…",
+ "last_verified_action": "ACQ-1788 done 2026-12-26T00:26Z: PR #552: new statewide guide hospital-caregiver-designation-illinois from 210 ILCS 91 as amended by P.A. 104-46 (eff. 1 Jan 2026) and 85/3, read on ftp.ilga.go…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47898,22 +47911,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCos6dvEsELUES7K3",
-   "utc": "2026-12-26T00:25Z",
+   "utc": "2026-12-26T00:26Z",
    "since_utc": "2026-12-25T23:42Z",
    "stock_ready_start": 56,
    "time_s": {
     "planning": 152,
     "lab: nothing found": 426,
-    "tasks": 1946
+    "tasks": 2083
    },
-   "mark_utc": "2026-12-26T00:24:04Z",
+   "mark_utc": "2026-12-26T00:26:21Z",
    "productive_min": 7,
    "deliverables": [
     "review_packet:ops/reviews/parent-medical-bill-or-insurance-denial-free-help-illinois.md",
     "verification:ops/reviews/parent-medical-bill-or-insurance-denial-free-help-illinois.md",
     "guide:drafts b34ed07",
     "review_packet:ops/reviews/hospital-caregiver-designation-illinois.md",
-    "verification:ops/reviews/hospital-caregiver-designation-illinois.md"
+    "verification:ops/reviews/hospital-caregiver-designation-illinois.md",
+    "verification:ops/reviews/hospital-caregiver-designation-illinois.md",
+    "pr:PR #552"
    ],
    "current": {
     "what": "ACQ-1801",
