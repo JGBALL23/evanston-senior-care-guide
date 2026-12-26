@@ -727,8 +727,15 @@
    "expected_tour_acquisition_value": "About 376 showings a month go to families searching for a place near Evanston and none reaches the site. These are the families the owner asked to be put first on 25 Dec.",
    "executor": "worker (the pages) and supervising session (merging, the indexing request)",
    "done_when": "Each of the five groups has a live page whose title and first screen answer it and that the front door and /assisted-living-evanston/ link to in those words; the pages are named for indexing; the next Search Console read is on file.",
-   "status": "ready",
-   "found_utc": "2026-12-26T18:05Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-26T18:05Z",
+   "waiting_for": "Merge of review PR #564 in the daily package (supervising session, about 15:10Z); then the indexing request for the pages named in result, and the next two Search Console reads measure the five groups.",
+   "result": "(1) Live /assisted-living-evanston/ linked memory care and skilled nursing to the generic levels guide and never linked /guides/memory-care-evanston/ or /guides/nursing-homes-evanston/; PR #564 links both (in 'memory care in Evanston', 'nursing homes and short-term rehab in Evanston') and renames the cost link 'what assisted living costs in Evanston'. /senior-living-evanston/ already links memory care, nursing homes, independent living and the licensed list in those words; it has no cost link of its own (cost is the home page's #cost), left as is (#562 open on it). (2) Titles: memory-care-evanston, nursing-homes-evanston, independent-living-evanston and assisted-living-cost-illinois each say the kind of care and Evanston; no title change needed. Life care / CCRC (4 searches, 26 showings): no live page names it in its title; the candidates are held PRs #438 and #10, owner's decision. (3) Cost: /guides/assisted-living-cost-illinois/ (title 'Assisted Living Cost in Evanston, IL and Across Illinois') states the CareScout 2025 Illinois median $6,219 a month with its source in the short answer; /assisted-living-evanston/#cost does the same. No new page built. (4) For indexing at the next read: /guides/memory-care-evanston/, /guides/nursing-homes-evanston/, /guides/assisted-living-cost-illinois/, /guides/independent-living-evanston/, /senior-living-evanston/, and /assisted-living-evanston/ after #564 merges. Checks: test.js 840/840, check-guides.js 12750/0, citations 16 dead all pre-existing on other pages.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #564"
+   },
+   "not_before_utc": "2026-12-27T15:30Z"
   }
  ],
  "completed": [
@@ -48854,9 +48861,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbyCzXE34jK31bofhk",
-   "utc": "2026-12-26T18:12Z",
+   "utc": "2026-12-26T18:20Z",
    "since_utc": "2026-12-26T18:12Z",
-   "stock_ready_start": 63
+   "stock_ready_start": 63,
+   "time_s": {
+    "tasks": 536
+   },
+   "mark_utc": "2026-12-26T18:20:56Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T08:28Z"
@@ -60379,9 +60390,10 @@
      435,
      436,
      437,
-     438
+     438,
+     564
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-26T16:50Z",
     "last_plan_result": "26 Dec 17:0xZ: crawled all 166 sitemap URLs live: every one 200, self-canonical, one h1, a description, structured data, no noindex, no duplicate titles; 165 of 166 link to /senior-living-evanston/ (the one without is privacy.html, which has no description and is off-limits to the worker). No verif…",
