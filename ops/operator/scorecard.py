@@ -126,9 +126,10 @@ def main():
         reading = "choosing families arrive (%s clicks) and some take a next step (%s assessment starts and tour-form views in 28 days); compare each with last week and look at where they stop." % (lc, steps)
     three = [
      "THE THREE QUESTIONS (owner, 25 Dec 2026), read every week:",
-     "A. Are we attracting families actively looking for senior living? Searches of a family choosing a place near Evanston: %s impressions, %s clicks, position %s (%s searches on file)%s." % (
+     "A. Are we attracting families actively looking for senior living? Searches of a family choosing a place near Evanston: %s impressions, %s clicks, position %s (%s searches on file)%s%s." % (
          local["impressions"], local["clicks"], local["position"], local["queries"],
-         ("; all search clicks: %s in the last 7 days against %s the week before" % (l7.get("clicks"), p7.get("clicks"))) if l7 and p7 else ""),
+         ("; all search clicks: %s in the last 7 days against %s the week before" % (l7.get("clicks"), p7.get("clicks"))) if l7 and p7 else "",
+         "; sent by other organisations: %s visits from other sites in 28 days, %s pages that list the guide" % (j.get("visits_from_other_sites", "unread"), listings)),
      "B. Are those families exploring and taking a next step? Loads of /senior-living-evanston/: %s; assessment starts %s, completions %s; tour-form views %s; clicks on to a community's own site: %s; inquiries %s." % (
          page_loads, w["assessment_starts"], w["assessment_completions"], w["tour_form_views"], site_clicks, inquiries_total),
      "C. Can that demand become sustainable revenue? " + money + ".",

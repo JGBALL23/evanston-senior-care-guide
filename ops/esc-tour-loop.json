@@ -617,7 +617,8 @@
    "executor": "worker (two readers and any fix on the branch), then the supervising session's package",
    "done_when": "#554 has passed two readers and the browser gate and is in a package, or a reader's fault is recorded with the reason it stays out.",
    "status": "ready",
-   "found_utc": "2026-12-26T05:10Z"
+   "found_utc": "2026-12-26T05:10Z",
+   "note": " 26 Dec 06:30Z (audit): #554 has a second commit, head c968948f1. The first failed tools/simple_first_check.mjs (935 words on the homepage against 860; 314 on the way to the six questions against 225; the gate looked for the old headline and button). The second shortens the first screen inside the unchanged budgets and brings the gate to the first screen the owner approved. On c968948f1: test.js 840/840, check-guides 12,141/0, simple_first_check 383/383, the nine tools/test_*.mjs, direct_inquiry_consistency and the ten tools/test_*.py pass; check-mobile-nav 14,168/0 was run on the first commit."
   },
   {
    "id": "ACQ-1808",
@@ -663,6 +664,51 @@
    "done_when": "The texts in use lead with what the guide helps a family do, and the ledger says which texts changed.",
    "status": "ready",
    "found_utc": "2026-12-26T05:10Z"
+  },
+  {
+   "id": "ACQ-1811",
+   "task": "THE EVANSTON PAGE TO THE PEOPLE WHO MEET A FAMILY THE WEEK IT DECIDES. The owner, 25 Dec (22:15): 'Now prioritize acquiring families actively searching for facilities.' and 'Continue improving our existing outreach relationships and distribution.' WHY THESE PEOPLE: the industry's own figures put unpaid referrals first among the sources of assisted living and memory care move-ins, and communities name discharge planners and family referrals as their best leads (ops/research/choosing-families-where-they-look-2026-12-26.md). The guide's list of them is ops/research/high-intent-referrers-2026-12-03.md (22 organisations), and the ledger holds every organisation that has answered. WHAT TO DO, once #554 is live: for each of them where his rules allow a message, offer /senior-living-evanston/ and the one-page tour checklist as something to hand a family, in one line that says what the guide helps a family do. His rules stand: one relevant follow-up to an organisation that has not answered; a decline or an opt-out is kept for good; a verification request only where there is a line of theirs to check; no implied endorsement; who sends is unchanged. Start with the organisations that have already answered. WHAT TO COUNT, from records that exist: visits from other sites, pages of other organisations that list the guide, loads of the Evanston page, tour-form views.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "audit",
+   "key": "evanston-page-to-referrers-20261226",
+   "priority": 1,
+   "evidence": "Scorecard, 25 Dec: families choosing a place near Evanston 271 impressions, 0 clicks; visits from other sites in 28 days 11; 2 pages of other organisations list the guide; 52 organisations have answered an email. Enquire's benchmarks (Senior Housing News, 2017 and 2018): unpaid referrals produce the largest share of assisted living and memory care move-ins.",
+   "expected_tour_acquisition_value": "A family that is deciding this month is handed the page by the person already advising it. This is the route to a qualified inquiry that does not depend on outranking the directories.",
+   "executor": "worker (the list, the texts, the records) and the supervising session (what is sent)",
+   "done_when": "Each organisation on the two lists has the offer, a recorded reason it cannot be sent, or a recorded decline; and the scorecard's question A shows what they sent.",
+   "status": "ready",
+   "found_utc": "2026-12-26T06:30Z"
+  },
+  {
+   "id": "ACQ-1812",
+   "task": "A ONE-PAGE PRINTABLE OF THE EVANSTON PAGE, for a referrer to hand a family: 'Senior living in Evanston: where to look, by kind of care'. On one side of a sheet: the four kinds of care in a line each; for each, the public list and where to find it, with the count and the date read; the three things to ask before a visit; the guide's address. It names no community while names_published is false (the same switch as the page; the same check). Built like the other sheets (a tools/*_sheet.mjs with its PDF test), linked from the Evanston page beside the tour checklist. A referrer prints what a family can hold; a link in an email is read once.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "audit",
+   "key": "evanston-page-printable-20261226",
+   "priority": 2,
+   "evidence": "The site's other one-page sheets (tour checklist, who to call, discharge questions) are what organisations have asked for and listed; ops/research/high-intent-referrers-2026-12-03.md names the asset that fits each referrer.",
+   "expected_tour_acquisition_value": "Gives the referrers' task its strongest thing to offer, and a second way from a referrer's desk to the Evanston page.",
+   "executor": "worker (review pull request under the routine)",
+   "done_when": "The sheet is built with its test, linked from the page, and in a review pull request.",
+   "status": "ready",
+   "found_utc": "2026-12-26T06:30Z"
+  },
+  {
+   "id": "ACQ-1813",
+   "task": "REPAIR OR RETIRE browser-test.mjs. Pointed at Chrome on 25 Dec, it fails in the same two places on the unchanged live build and on #554: 'assessment renders question 1' and 'question 1 has four options (got 2)'. It predates the step that asks who the questions are for, and its browser path is fixed to Edge on Windows. Either teach it the audience step and let it find a browser the way tools/simple_first_check.mjs does, or remove it and say in the package notes which gate replaced it. Until then it proves nothing about a branch.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "audit",
+   "key": "browser-test-mjs-stale-20261226",
+   "priority": 3,
+   "evidence": "Runs of 25 Dec against the live build and against #554, both served locally.",
+   "expected_tour_acquisition_value": "None directly. A test that fails on the live site hides a real failure the day one happens.",
+   "executor": "worker",
+   "done_when": "The script passes on the live build or is removed, and the package notes name the browser gates that are run.",
+   "status": "ready",
+   "found_utc": "2026-12-26T06:30Z"
   }
  ],
  "completed": [
@@ -86393,6 +86439,24 @@
     "Execute everything already authorized without repeatedly asking me."
    ],
    "means": "The audit session's reading, not his words. It adds no rule, limit or quota. (1) THE POSITIONING, STANDING: finding senior living in Evanston is the primary purpose of the business; the guides support it. It applies to search work, Facebook posts, outreach and verification emails, conversations with organisations, the site's design and decisions about what to build next. In one line, wherever the guide describes itself: what it helps a family do first, then the page that fits. It changes none of his rules on honesty: nothing ranked or recommended, no promise of a match, no implied arranging of tours, the approved disclosure wording, verification emails only with genuine editorial value. (2) BUILT ON HIS APPROVAL, FOR THE PACKAGE: #554 (branch claude/front-door-part1-20261226): the homepage headline and first choice, 'Find a community' first in the navigation, the page /senior-living-evanston/ in its HELD state, the guides' strap, next step and closing step, and the link on the assessment result. #554 is built on #548's commit, so the strap exists once; #548 needs no merge of its own after #554. (3) HELD, in his words 'employer-related publication': the audit reads this as the page that names communities, because that page is what shows his employer beside other communities and sends families to them; he named the homepage, navigation, guides and result link to proceed and left the communities page out. The switch is names_published in data/evanston-communities.json. While it is false the page names no community (the build and check-guides.js fail if a name appears). Only he sets it. Draft #546 is #554 plus the named state; it stays a draft and out of every package. If he meant something narrower, one sentence from him says so. (4) COUNTING, APPROVED: clicks on to a community's own site, in totals, with a line in the privacy notice, no additional personal information. There is no such link to count before the named page, so it is built on the #546 branch and ships with it (task in the queue). (5) THE THREE QUESTIONS, WEEKLY: ops/operator/scorecard.py now prints them above the nine lines, from the same numbers, with one reading of whether this week's limit is traffic or conversion. 'Eight weeks' was the audit's proposal of 25 Dec; he replaced it with a weekly review, and it is withdrawn. (6) READ AGAIN on 25 Dec (Chicago): Medicare's data for the eight Evanston nursing homes; the count and each rating, bed count and certification match the register. Not read again by the audit: the State's four records and the eleven independent living and affordable entries (task in the queue). (7) BROWSER TESTS: the journey was walked in Chrome at 320, 390, 1024 and 1280 wide. browser-test.mjs fails in the same two places on the unchanged live build and on the branch (it predates the step that asks who the questions are for), so it cannot serve as a gate until it is repaired."
+  },
+  {
+   "utc": "2026-12-26T04:15Z",
+   "source": "the owner, in the audit chat (Fri 25 Dec 2026, 22:15 Chicago), answering the audit's report on what it had executed",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "His sentences as he wrote them, all of them.",
+   "words": [
+    "Good.",
+    "Continue with publication of the approved changes.",
+    "Don't wait for my employer-policy review to advance independent work.",
+    "Now prioritize acquiring families actively searching for facilities.",
+    "Apply the new positioning across every acquisition channel and investigate where these families are already looking for help.",
+    "Continue improving our existing outreach relationships and distribution.",
+    "I want measurable progress toward qualified family inquiries, tours and sustainable revenue.",
+    "Keep executing autonomously within existing authorization."
+   ],
+   "means": "The audit session's reading, not his words. It adds no rule, limit or quota, and no new authorization: who sends, posts, merges and approves is unchanged. (1) PUBLICATION: #554 goes the usual way, two readers (ACQ-1807) and the package. The same night the audit found that tools/simple_first_check.mjs, the real-browser gate, failed on #554 (935 words on the homepage against 860; 314 on the way to the six questions against 225; the gate still looked for the old headline and button) and fixed it in a second commit, head c968948f1: a shorter first screen inside the unchanged budgets, and the gate checking the first screen he approved. The held draft #546 carries the same fix (head 8be8bd68a). (2) THE PRIORITY: families who are choosing a place now. ops/research/choosing-families-where-they-look-2026-12-26.md puts the records and four outside sources together: such a family looks in a search engine (where directories hold the head terms and the guide stands near place 76), on the referral sites, to a person who meets it the week it decides (discharge planner, care manager, elder-law office, home care agency, congregation) or a friend, and at a community's own phone and site once it knows a name. Independent of what he holds, the guide can act on the first and the third: the Evanston page with a link from every guide, and that page with the tour checklist as the thing a referrer hands a family. The fourth is the named page, which he holds. (3) OUTREACH AND DISTRIBUTION continue under his rules of 22 and 24 Dec (one relevant follow-up, declines and opt-outs kept for good, a verification request only with genuine editorial value, no implied endorsement); what changes is what the guide offers a referrer and how it describes itself (ACQ-1810 and the two tasks added today). (4) MEASURED where it already is: the scorecard's three questions; question A now also shows what other organisations send."
   }
  ],
  "strategy": {
