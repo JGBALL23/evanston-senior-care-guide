@@ -676,23 +676,6 @@
    "found_utc": "2026-12-26T15:10Z"
   },
   {
-   "id": "ACQ-1818",
-   "task": "THE SHEET FOR THE QUESTION A PROFESSIONAL MAY NOT ANSWER: 'Which place is good?' A discharge planner, a helpline or a service coordinator is asked it daily and must not recommend. Published research (Health Affairs, 2017) found that most patients leaving hospital were handed only a list of nursing homes and that staff held back quality information because they believed choice rules forbade it; 42 CFR 482.43(a)(8) tells hospitals to share quality data. One page, in a family's words: 'How to check a nursing home or assisted living yourself, in ten minutes, from public records': Medicare's Care Compare (what the stars are and are not), the State's lookup for a license and its status, the inspection reports and where to read them, and the six things to see on a visit. It names no community and recommends none. Check first which guides and sheets already hold each part, and build the sheet from them rather than writing anew. Every sentence against its source, two readers.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "audit",
-   "key": "sheet-check-a-place-yourself-20261226",
-   "priority": 2,
-   "evidence": "Tyler et al., Health Affairs 36(8), 2017 (https://pmc.ncbi.nlm.nih.gov/articles/PMC5583521); 42 CFR 482.43 (https://www.law.cornell.edu/cfr/text/42/482.43). The lesson of 24 Dec, section 5, item 3: the helpers at the moment of choosing.",
-   "expected_tour_acquisition_value": "The one page a professional can hand over at the moment a family chooses, without recommending anyone. It is also the page a family takes to the Evanston page.",
-   "executor": "worker (review pull request under the routine)",
-   "done_when": "The sheet is built with its test and two readers, linked from the Evanston page and the page for organisations, in a review pull request.",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-26T15:10Z",
-   "not_before_utc": "2026-12-26T16:30Z",
-   "progress": "26 Dec (cse_014eaiSbXzCWoejHYrktHVvX): built. PR #558 (branch claude/check-a-place-sheet-20261226, fc66592): /downloads/check-a-place-yourself.pdf, one Letter page, every sentence word for word from check-illinois-inspection-records (25) and nursing-homes-evanston (1, the hotline), each checked by tools/test_check_a_place_pdf.py; names no community; default disclosure; ref=sheet-check; listed on /for-organizations/. Suites green. Reader 1 (agent) started as ACQ-1822. Remaining: its verdict and any correction, the second reader, and the link from /senior-living-evanston/ once #557 is on main; then the package."
-  },
-  {
    "id": "ACQ-1819",
    "task": "ONE FITTED QUESTION IN EACH ANSWER ALREADY PLANNED, AND THE ANSWERS KEPT AS EVIDENCE. The owner, 26 Dec: 'Leverage our existing 52 relationships. Investigate their workflows, unmet needs and reasons they might hesitate to recommend us.' Nothing extra is sent: the next message already prepared for each organisation that answered (ops/operator/answerers.md, the prepared steps of 29 Dec to 11 Jan) carries one question, chosen by what the organisation keeps. A DESK: 'When a family asks you where to start with senior living, what do you hand them or tell them today?' A BUSINESS THAT MEETS FAMILIES (home care, elder law, a move manager): 'Is there anything that would keep you from putting a page like this in a client's folder?' A RESOURCE PAGE OR A NEWSLETTER: the question the lesson of 24 Dec already gives it. Never two questions in one message; his rules of 22 and 24 Dec stand (one relevant follow-up, declines and opt-outs for good, no implied endorsement). Keep each answer in a table in ops/research/professionals-hand-it-on-unprompted-2026-12-26.md under 'What they told us': kind of organisation, what it hands a family today, what it lacks, what would stop it, in a few of its own words, no person named. Five answers are enough to change the sheets; do not wait for more.",
    "workstream": "distribution",
@@ -725,21 +708,6 @@
    "found_utc": "2026-12-26T15:10Z",
    "not_before_utc": "2026-12-26T20:30Z",
    "progress": "26 Dec 14:4xZ (cse_014eaiSbXzCWoejHYrktHVvX): checked ops/operator/scorecard.py: it already reads row.tags_active (line 131) and prints the two counts. What remains is writing tags_active into the daily row, which belongs to the monitoring pass (cloud.json conventions, ANNEX monitor); the monitor is not due before 20:28Z (last 08:28Z). Work it at that pass: add tags_active to the row it writes (tags with one or more genuine visits or sheet fetches that day, with the count, from the totals it already reads), then run scorecard.py and finish this task with its two lines."
-  },
-  {
-   "id": "ACQ-1823",
-   "task": "Verify the corrections to check-a-place-yourself and check-illinois-inspection-records (PR #558, commit 368b315)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:check-a-place-yourself:368b315",
-   "priority": 1,
-   "evidence": "ops/reviews/check-a-place-yourself.md corrections 1-3; commit 368b315",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-26T14:52Z"
   }
  ],
  "completed": [
@@ -47306,6 +47274,51 @@
    },
    "done_utc": "2026-12-26T14:52Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1823",
+   "task": "Verify the corrections to check-a-place-yourself and check-illinois-inspection-records (PR #558, commit 368b315)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:check-a-place-yourself:368b315",
+   "priority": 1,
+   "evidence": "ops/reviews/check-a-place-yourself.md corrections 1-3; commit 368b315",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-26T14:52Z",
+   "result": "Second independent reader (agent, fresh context) checked the three corrected sentences of 368b315 (sheet and source guide): supportive living outside 210 ILCS 9/10 and the IDPH list (HFS source added); 'Illinois rules require it to make these available for review.' restored (77 Ill. Adm. Code 295.1020(d)); the quarterly report sentence scoped to nursing homes. 'Corrections verified'. #558 in the fourth cut of package #556 (head f735cc4).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/check-a-place-yourself.md"
+   },
+   "done_utc": "2026-12-26T15:00Z",
+   "minutes": 8
+  },
+  {
+   "id": "ACQ-1818",
+   "task": "THE SHEET FOR THE QUESTION A PROFESSIONAL MAY NOT ANSWER: 'Which place is good?' A discharge planner, a helpline or a service coordinator is asked it daily and must not recommend. Published research (Health Affairs, 2017) found that most patients leaving hospital were handed only a list of nursing homes and that staff held back quality information because they believed choice rules forbade it; 42 CFR 482.43(a)(8) tells hospitals to share quality data. One page, in a family's words: 'How to check a nursing home or assisted living yourself, in ten minutes, from public records': Medicare's Care Compare (what the stars are and are not), the State's lookup for a license and its status, the inspection reports and where to read them, and the six things to see on a visit. It names no community and recommends none. Check first which guides and sheets already hold each part, and build the sheet from them rather than writing anew. Every sentence against its source, two readers.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "audit",
+   "key": "sheet-check-a-place-yourself-20261226",
+   "priority": 2,
+   "evidence": "Tyler et al., Health Affairs 36(8), 2017 (https://pmc.ncbi.nlm.nih.gov/articles/PMC5583521); 42 CFR 482.43 (https://www.law.cornell.edu/cfr/text/42/482.43). The lesson of 24 Dec, section 5, item 3: the helpers at the moment of choosing.",
+   "expected_tour_acquisition_value": "The one page a professional can hand over at the moment a family chooses, without recommending anyone. It is also the page a family takes to the Evanston page.",
+   "executor": "worker (review pull request under the routine)",
+   "done_when": "The sheet is built with its test and two readers, linked from the Evanston page and the page for organisations, in a review pull request.",
+   "status": "done",
+   "found_utc": "2026-12-26T15:10Z",
+   "not_before_utc": "2026-12-26T16:30Z",
+   "progress": "26 Dec (cse_014eaiSbXzCWoejHYrktHVvX): built. PR #558 (branch claude/check-a-place-sheet-20261226, fc66592): /downloads/check-a-place-yourself.pdf, one Letter page, every sentence word for word from check-illinois-inspection-records (25) and nursing-homes-evanston (1, the hotline), each checked by tools/test_check_a_place_pdf.py; names no community; default disclosure; ref=sheet-check; listed on /for-organizations/. Suites green. Reader 1 (agent) started as ACQ-1822. Remaining: its verdict and any correction, the second reader, and the link from /senior-living-evanston/ once #557 is on main; then the package.",
+   "result": "Built and through two readers: PR #558, /downloads/check-a-place-yourself.pdf ('How to check a nursing home or assisted living yourself, from public records'), every sentence word for word from check-illinois-inspection-records (plus the hotline line of nursing-homes-evanston), with the guide itself corrected for supportive living and the quarterly report's scope; test tools/test_check_a_place_pdf.py; listed on /for-organizations/. In the fourth cut of package #556. Not yet done: the link from /senior-living-evanston/, which is in the same package (#557) and can be added once both are on main.",
+   "deliverable": {
+    "type": "resource",
+    "ref": "PR #558"
+   },
+   "done_utc": "2026-12-26T15:00Z"
   }
  ],
  "blocked": [],
@@ -47316,7 +47329,7 @@
   "picked": "ACQ-1652 done, ACQ-1807 done, ACQ-1810 done, ACQ-1812 done, ACQ-1808 waiting_on_data, ACQ-1811 waiting_on_data, ACQ-1809 waiting_on_owner, ACQ-1813 waiting_on_owner, ACQ-1814 added waiting_on_data",
   "why": "Worked: 15 answerer notes, #555 Evanston sheet, #554 two readers (1 correction needed), 15 texts repositioned; stopped: no-worthwhile-work; resume: #554 merged or 28 Dec round"
  },
- "last_verified_action": "ACQ-1822 done 2026-12-26T14:52Z: Independent reader agent reviewed PR #558's sheet at fc66592: quotations 1, claims 18, scope defects 2, corrections 3; verdict publish-ready after corrections.…",
+ "last_verified_action": "ACQ-1818 done 2026-12-26T15:00Z: Built and through two readers: PR #558, /downloads/check-a-place-yourself.pdf ('How to check a nursing home or assisted living yourself, from public records'),…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -47351,7 +47364,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 26 Dec (one merge, 3 minutes): merge #556. It holds the Evanston front door you approved on 25 Dec (#557 = #554 with its one reader correction: homepage 'Find senior living in Evanston.', 'Find a community' first in the menu, the page /senior-living-evanston/ by kind of care, naming no community), seven new guides (batch #549's five, free legal help in Cook County #547, naming a caregiver at a hospital #552, when someone blocks visits #553), two additions to live guides (#550 hospital/hospice/dialysis complaints, #551 free VA application help) the line on every guide (#548) and a one-page Evanston sheet for referrers to hand a family (#555). LOOK AT: the end of the six questions gains a link to that level's Evanston section above the unchanged Westminster Place card (your words of 25 Dec); leave it out with 'package without #557'. First offered today. After the merge nothing else is needed: the publish task deploys it and notifies you.",
+  "PACKAGE 26 Dec (one merge, 3 minutes): merge #556. It holds the Evanston front door you approved on 25 Dec (#557 = #554 with its one reader correction: homepage 'Find senior living in Evanston.', 'Find a community' first in the menu, the page /senior-living-evanston/ by kind of care, naming no community), seven new guides (batch #549's five, free legal help in Cook County #547, naming a caregiver at a hospital #552, when someone blocks visits #553), two additions to live guides (#550 hospital/hospice/dialysis complaints, #551 free VA application help) the line on every guide (#548) a one-page Evanston sheet for referrers (#555) and a sheet on checking a nursing home or assisted living yourself from public records, for the family that asks a professional which place is good (#558). LOOK AT: the end of the six questions gains a link to that level's Evanston section above the unchanged Westminster Place card (your words of 25 Dec); leave it out with 'package without #557'. First offered today. After the merge nothing else is needed: the publish task deploys it and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "D. THE COMMUNITY PAGES, PREPARED FOR YOUR REVIEW (your words of 19 Dec: 'Prepare the widened Line D community comparison pages for my review before publication.'). All are drafts, none is published, and each stays out of every package until you say yes to it by name: #432 the four licensed Evanston establishments side by side on /assisted-living-evanston/; #433 memory care in Evanston; #434 the eight Evanston nursing homes with Medicare's record; #435 and #436 a record page by community name (Highlands at Westminster Place; Trulee Evanston); #437 what each community publishes about price; #438 life plan communities in Evanston; and the two older ones, #418 and #384. #439 (prepared by another assistant under your account) is held the same way: nobody merges, closes or edits it without your word. Each draft has a one-screen note with your choices in ops/reviews/owner/. The page of all communities (ACQ-1435) waits for your answers: its design (#439's cards built from the verified register, or #439 as it is); what a page says where it names Ten Twenty Grove; whether clicks to each community's own site are counted (one new line in the privacy notice); the referrer header; approval once per template instead of once per page; a community's name in a page's address and heading. One fact for #433 and #435: Westminster Place's own page (read 20 Dec) places its memory care in the Foster Pavilion of the McGaw Care Center; with your word the pages can say that instead of 'ask which license covers it'. CHECKED 20 Dec by the supervising session: every record cell of #432, #433, #435, #436, #418 and #384 against the State's lookup, #434's eight nursing homes against CMS's own data, and every quotation and dollar figure of #432, #437 and #438 against the communities' own pages: all match, nothing to correct. Recommendation: yes page by page, the license-status row left out of the first set. About 20 minutes for the set. The audit's question that goes with it: do record and comparison pages count against your daily limit on new pages once you have approved their template? Recommendation: no; each still passes the daily review before it publishes, every State-record cell matched by the supervising session's own read. Stopped by: what your site says about your employer and its neighbours is yours. ADDED 25 DEC BY THE AUDIT, ON YOUR REQUEST OF THAT DAY: #546 is the page of all communities, built: sixteen places from the verified register on /senior-living-evanston/, in the site's own design, with a homepage whose headline and first choice are about finding senior living in Evanston, Communities first in the navigation, one line on every guide and a link to the level's communities on the assessment result. It would stand in place of #439's page. It is a draft, out of every package, and waits for your yes by name; the preview with before-and-after screens is in the audit chat. YOUR ANSWER OF 25 DEC (21:22 Chicago): you approved the direction and told us to proceed with the homepage, the navigation, the guides' lines and the result link; those are #554, which goes through the usual package and names no community. You held 'employer-related publication' until you have checked your outside-activity rules: we read that as the page that names communities (#546, now #554 plus the names), which stays a draft. WAITING FOR YOU, NOTHING ELSE: your check of those rules. One sentence from you then releases the named page, or says what it may show.",
@@ -48415,24 +48428,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXzCWoejHYrktHVvX",
-   "utc": "2026-12-26T14:52Z",
+   "utc": "2026-12-26T15:00Z",
    "since_utc": "2026-12-26T13:12Z",
    "stock_ready_start": 62,
    "time_s": {
     "planning": 203,
     "lab: nothing found": 53,
-    "tasks": 5726,
+    "tasks": 6186,
     "projects": 53
    },
-   "mark_utc": "2026-12-26T14:52:35Z",
-   "productive_min": 40,
+   "mark_utc": "2026-12-26T15:00:15Z",
+   "productive_min": 48,
    "deliverables": [
     "publish_pr:PR #556",
     "publish_pr:PR #556",
     "project:PJ13 measure",
     "verification:PR #557, ops/reviews/senior-living-evanston.md",
     "review_packet:ops/reviews/evanston-where-to-look-sheet.md",
-    "review_packet:ops/reviews/check-a-place-yourself.md"
+    "review_packet:ops/reviews/check-a-place-yourself.md",
+    "verification:ops/reviews/check-a-place-yourself.md",
+    "resource:PR #558"
    ]
   },
   "monitor": {
@@ -59573,8 +59588,8 @@
   "package": {
    "pr": 556,
    "branch": "claude/package-20261226",
-   "head": "98efed8ef8bba5c2707b5d4483a3c873f4c99b4d",
-   "cut_utc": "2026-12-26T14:40Z",
+   "head": "f735cc4d1f7fcebed5adb0dc3e43ee9ee16f9af2",
+   "cut_utc": "2026-12-26T14:59Z",
    "contains": [
     549,
     547,
@@ -59584,7 +59599,8 @@
     552,
     553,
     557,
-    555
+    555,
+    558
    ],
    "batch": 549,
    "accuracy": null,
@@ -59611,7 +59627,7 @@
     }
    ],
    "cut_by": "cse_014eaiSbXzCWoejHYrktHVvX",
-   "checks": "third cut 14:40Z (#555 added; test_evanston_where_to_look_pdf PASS): build 166 URLs + build_hub, second run git status empty; test.js 840/840; check-guides 12750/0; simple_first 383/383; test_paying_nav 1046494/0; direct_inquiry 29/29; tools tests 10 mjs + 11 py pass; Playwright 320/375/390 home, hub, a new guide: 200, no sideways scroll, no page error, menu present; check-mobile-nav.py fails identically on main in this environment (harness); not run here: browser-test.mjs (ACQ-1813). Merge resolution: build-guides.py sources and lists unioned; elderly-parent-scammed-illinois related list keeps #547's and #553's guides.",
+   "checks": "fourth cut 14:59Z (#555 and #558 added; test_evanston_where_to_look_pdf and test_check_a_place_pdf PASS): build 166 URLs + build_hub, second run git status empty; test.js 840/840; check-guides 12750/0; simple_first 383/383; test_paying_nav 1046494/0; direct_inquiry 29/29; tools tests 10 mjs + 11 py pass; Playwright 320/375/390 home, hub, a new guide: 200, no sideways scroll, no page error, menu present; check-mobile-nav.py fails identically on main in this environment (harness); not run here: browser-test.mjs (ACQ-1813). Merge resolution: build-guides.py sources and lists unioned; elderly-parent-scammed-illinois related list keeps #547's and #553's guides.",
    "excluded": [
     307,
     384,
