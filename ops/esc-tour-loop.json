@@ -529,23 +529,6 @@
    "progress": "25 Dec 2026 (cse_014eaiScrJYie3ruGcqUqrth): not started. Every note points to /for-organizations/, which is PR #489 inside package #495 and not live (checked 25 Dec). A note that names a page that is not live cannot be stocked as ready. Re-check after the next package cut (26 Dec 14:00Z): if #495 is merged, write the notes for 28 Dec; if not, write them with not_before set to the day after the page is live."
   },
   {
-   "id": "ACQ-1662",
-   "task": "YOUR METHOD FOR THE DAILY ROW IS ADOPTED: USE IT AT EVERY MONITORING PASS, THEN FINISH PART (3). The supervising session read ops/improve/proposals/scoreboard-daily-row-2026-12-24.md and adopts it as the way step b of ANNEX monitor is done under the privacy rule (the method line in STATUS.methods says so; the annex itself does not change, because step b already asks for these counts and 'null' stays for what truly could not be read). At each pass, for its own window, add to the row of the Chicago day: visits = browser-class requests for /styles.css; sources = the referrer shares of browser-class HTML requests scaled to that number; steps = the /t/ totals. Each is written as an estimate, never as clicks and never as a person. Add one sentence to scoreboard.note in ops/cloud.json: from 24 Dec 2026 the visits figure is the stylesheet-load estimate and the series breaks there (cached repeat loads are missed; a crawler that loads the stylesheet is counted). The rows of 19 to 23 Dec stay null: Netlify keeps 24 hours. THEN part (3) of ACQ-1651, which this task takes over: read the /t/ totals for 24 and 25 Dec by URL filter, one URL at a time (results shown, community clicks, direct tour-form views, assessment completions), enter them, and say which counts the scoreboard now carries so that line 4 of ops/operator/scorecard.py can print completions. Nothing new is collected; no client, country or user-agent list is read.",
-   "workstream": "monitor",
-   "lane": "measurement",
-   "source": "supervisor",
-   "key": "scoreboard-row-from-totals-20261225",
-   "priority": 1,
-   "evidence": "ops/improve/proposals/scoreboard-daily-row-2026-12-24.md (your read of 24 Dec: browser-class requests 204, of them /styles.css 8; Search Console 2 to 3 clicks a day). ACQ-1651's blocked reason. python3 ops/operator/scorecard.py prints '21 of 28 days read'. The owner, 24 Dec: 'Continuously compare actual performance against that trajectory.'",
-   "expected_tour_acquisition_value": "Every later decision reads this row: a day that is not read inside 24 hours is lost for good.",
-   "executor": "worker",
-   "done_when": "The rows of 24 and 25 Dec carry a visits estimate with its sources and the step totals, each labelled as an estimate; scoreboard.note names the break; the scorecard prints completions or the task's result says why it cannot; ACQ-1651 is closed as taken over.",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-25T00:30Z",
-   "not_before_utc": "2026-12-26T03:30Z",
-   "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): the 24 Dec row carries the method's estimates for 06:00Z 24 Dec to 00:40Z 25 Dec: visits 8 (browser /styles.css), sources search 2, other 6, facebook 0 (scaled referrer shares of 126 browser HTML requests), steps from /t/ totals of browser-class requests (landed 1, viewed-costs 1, every other step 0 incl. assessment-completed, plan-visit-form-view, direct-inquiry-form-view, inquiry-submitted); each labelled ESTIMATE. Non-browser agents hit every beacon about 5 times (automated checks), not counted. scoreboard.note names the 24 Dec break. scorecard.py line 4 now prints completions (new row field assessment_completions). ACQ-1651 closed as taken over. Left: the 25 Dec Chicago row, which starts at 06:00Z 25 Dec and cannot be read before; the monitoring passes of 25 Dec add their windows by the method, and this task is finished once that row carries them (read it late on 25 Dec Chicago, before Netlify's 24-hour retention passes)."
-  },
-  {
    "id": "ACQ-1759",
    "task": "Improve assisted-living-come-and-go-illinois with the three recommended additions of the d212820 review (representative per 295.200; financial records 295.7000(e); closed records off-site), after #534 is merged",
    "workstream": "technical",
@@ -46922,6 +46905,35 @@
    },
    "lesson": "When two official pages of one agency disagree on a number, quote the one the organisation itself also publishes and name the other; a reader catches a sentence that says 'the one' where the page has more.",
    "done_utc": "2026-12-26T00:53Z"
+  },
+  {
+   "id": "ACQ-1662",
+   "task": "YOUR METHOD FOR THE DAILY ROW IS ADOPTED: USE IT AT EVERY MONITORING PASS, THEN FINISH PART (3). The supervising session read ops/improve/proposals/scoreboard-daily-row-2026-12-24.md and adopts it as the way step b of ANNEX monitor is done under the privacy rule (the method line in STATUS.methods says so; the annex itself does not change, because step b already asks for these counts and 'null' stays for what truly could not be read). At each pass, for its own window, add to the row of the Chicago day: visits = browser-class requests for /styles.css; sources = the referrer shares of browser-class HTML requests scaled to that number; steps = the /t/ totals. Each is written as an estimate, never as clicks and never as a person. Add one sentence to scoreboard.note in ops/cloud.json: from 24 Dec 2026 the visits figure is the stylesheet-load estimate and the series breaks there (cached repeat loads are missed; a crawler that loads the stylesheet is counted). The rows of 19 to 23 Dec stay null: Netlify keeps 24 hours. THEN part (3) of ACQ-1651, which this task takes over: read the /t/ totals for 24 and 25 Dec by URL filter, one URL at a time (results shown, community clicks, direct tour-form views, assessment completions), enter them, and say which counts the scoreboard now carries so that line 4 of ops/operator/scorecard.py can print completions. Nothing new is collected; no client, country or user-agent list is read.",
+   "workstream": "monitor",
+   "lane": "measurement",
+   "source": "supervisor",
+   "key": "scoreboard-row-from-totals-20261225",
+   "priority": 1,
+   "evidence": "ops/improve/proposals/scoreboard-daily-row-2026-12-24.md (your read of 24 Dec: browser-class requests 204, of them /styles.css 8; Search Console 2 to 3 clicks a day). ACQ-1651's blocked reason. python3 ops/operator/scorecard.py prints '21 of 28 days read'. The owner, 24 Dec: 'Continuously compare actual performance against that trajectory.'",
+   "expected_tour_acquisition_value": "Every later decision reads this row: a day that is not read inside 24 hours is lost for good.",
+   "executor": "worker",
+   "done_when": "The rows of 24 and 25 Dec carry a visits estimate with its sources and the step totals, each labelled as an estimate; scoreboard.note names the break; the scorecard prints completions or the task's result says why it cannot; ACQ-1651 is closed as taken over.",
+   "status": "done",
+   "found_utc": "2026-12-25T00:30Z",
+   "not_before_utc": "2026-12-26T03:30Z",
+   "progress": "25 Dec (cse_014eaiScb9jN1NTRKnTTZEb8): the 24 Dec row carries the method's estimates for 06:00Z 24 Dec to 00:40Z 25 Dec: visits 8 (browser /styles.css), sources search 2, other 6, facebook 0 (scaled referrer shares of 126 browser HTML requests), steps from /t/ totals of browser-class requests (landed 1, viewed-costs 1, every other step 0 incl. assessment-completed, plan-visit-form-view, direct-inquiry-form-view, inquiry-submitted); each labelled ESTIMATE. Non-browser agents hit every beacon about 5 times (automated checks), not counted. scoreboard.note names the 24 Dec break. scorecard.py line 4 now prints completions (new row field assessment_completions). ACQ-1651 closed as taken over. Left: the 25 Dec Chicago row, which starts at 06:00Z 25 Dec and cannot be read before; the monitoring passes of 25 Dec add their windows by the method, and this task is finished once that row carries them (read it late on 25 Dec Chicago, before Netlify's 24-hour retention passes).",
+   "note": "26 Dec 02:4xZ: the 25 Dec Chicago day (from 06:00Z 25 Dec) is readable now; started by cse_014eaiSdDiA6uBtc7jgMQnBS.",
+   "result": "The 25 Dec Chicago row now carries the adopted method's estimates for 06:00Z 25 Dec to 02:38Z 26 Dec (Netlify totals only): visits 15 (browser /styles.css), sources other 15, search 0 (9 google browser HTML requests of 290 non-own = 0.47 rounded down), facebook 0, referral 0; steps landed 1, every other tour-path beacon 0; no request at all to /api/plan-visit. Each labelled ESTIMATE in the row's estimate field, with the window end so the 04:00Z night watch adds only later requests. The 24 Dec row, scoreboard.note's break sentence, scorecard line 4 and the closing of ACQ-1651 were done on 25 Dec (progress field). FACT: no tour-form view and no submission on 25 Dec to 02:38Z.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/cloud.json scoreboard.daily[2026-12-25]"
+   },
+   "sources": [
+    "Netlify observability get-counts/get-topk, site evanstonseniorcareguide.com, 06:00Z 25 Dec-02:38Z 26 Dec"
+   ],
+   "lesson": "A Christmas-day read: 15 stylesheet loads against 416 browser-class requests; Google sent 9 browser HTML requests, about half a visit by the method.",
+   "done_utc": "2026-12-26T02:39Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -46932,7 +46944,7 @@
   "picked": "none",
   "why": "Worked: plan publish +0, conversion +0; lab markets empty; stopped: no-worthwhile-work; resume: 26 Dec package and merge, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1803 done 2026-12-26T00:53Z: The packet's open item ('check which is current') settled from HFS's own pages read 26 Dec: the HBIS page prints 1-855-437-7669, the Health Benefits for Immigr…",
+ "last_verified_action": "ACQ-1662 done 2026-12-26T02:39Z: The 25 Dec Chicago row now carries the adopted method's estimates for 06:00Z 25 Dec to 02:38Z 26 Dec (Netlify totals only): visits 15 (browser /styles.css), so…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48020,9 +48032,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDiA6uBtc7jgMQnBS",
-   "utc": "2026-12-26T02:27Z",
+   "utc": "2026-12-26T02:39Z",
    "since_utc": "2026-12-26T02:27Z",
-   "stock_ready_start": 57
+   "stock_ready_start": 57,
+   "time_s": {
+    "tasks": 758
+   },
+   "mark_utc": "2026-12-26T02:39:38Z",
+   "productive_min": 2,
+   "deliverables": [
+    "data:ops/cloud.json scoreboard.daily[2026-12-25]"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-25T19:43Z"
