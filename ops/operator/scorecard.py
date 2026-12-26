@@ -87,7 +87,10 @@ def main():
     methods = [d for d in ("2026-12-16", "2026-12-24") if w["from"] and w["from"] < d <= (w["to"] or "")]
     mixed = (" (counted %d different ways in this window, so not one series: see the measurement checks)" % (len(methods) + 1)) if methods else ""
     lists_read = bool(qs.get("queries"))
-    lv = lambda d, k: d[k] if lists_read else "unread"
+    # 26 Dec 2026: a list of searches that does not say how much the source held, or that covers other days than the
+    # total, is the top of a longer list (the list of 23 Dec held 40 of 700 searches). Its counts are floors.
+    partial = lists_read and (not isinstance(qs.get("in_source"), dict) or qs.get("period") != sc.get("period"))
+    lv = lambda d, k: (("at least %s" % d[k]) if partial and k in ("impressions", "queries") else d[k]) if lists_read else "unread"
     money = sb.get("money_note") or "kept in the private table (row BUSINESS SCORECARD, PRIVATE LINES)"
     today = datetime.datetime.now(datetime.timezone.utc)
     # the path: the current month if it has a row, otherwise the next one that has
@@ -180,6 +183,9 @@ def main():
         errs = [f for f in found if f["level"] == "ERROR"]
         checks = "MEASUREMENT CHECKS: %d errors, %d to put right, %d standing limits (python3 ops/operator/metrics_check.py)%s" % (
             cnt["errors"], cnt["warnings"], cnt["notes"], (". DO NOT DECIDE ON: " + errs[0]["text"]) if errs else ".")
+        ew = mc.get("evidence_watch") or {}
+        checks += "\nEVIDENCE WATCH (owner, 26 Dec 2026: new evidence re-opens the decisions that rested on the old): %s decisions watched; %s" % (
+            ew.get("watched", "unread"), ("RE-READ NOW: " + "; ".join("%s (%s)" % (w["id"], ", ".join(w["moved"])) for w in ew["moved"])) if ew.get("moved") else "none of their figures has moved.")
     except Exception:
         kinds, active, checks = "KEPT APART: unread (the measurement checks did not run).", "unread of 5", "MEASUREMENT CHECKS: DID NOT RUN. Treat every figure above as unchecked."
     milestones = ("MILESTONES (owner, 26 Dec 2026; markers, not limits): active distributors %s (confirmed distribution whose family-facing link brought visits in two or more weeks); "

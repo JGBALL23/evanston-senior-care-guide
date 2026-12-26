@@ -451,3 +451,16 @@ What follows from them, and who set what:
 - **His:** the positioning; the four parts to proceed with (#554); the hold; counting clicks on to communities' own sites in totals, with a privacy line and no additional personal information; three questions measured separately and read weekly; no implied tours or services.
 - **The audit's reading, his to correct:** "employer-related publication" is the page that names communities. The switch is `names_published` in `data/evanston-communities.json`; only he sets it. Draft #546 is #554 plus the named state.
 - **Nobody's rule:** the "eight weeks" in the audit's report of 25 Dec was a proposal. He replaced it with the weekly review. No number in the scorecard's reading is a target or a limit.
+
+## 26 December 2026 (18:17Z): new evidence re-opens the decisions that rested on the old
+
+The owner, after the audit of the figures (owner_decisions 2026-12-26T17:20Z and 18:17Z): "Apply these lessons permanently across both sessions. Whenever new evidence changes our understanding, automatically reconsider affected decisions and execute the appropriate authorized changes."
+
+What that means in practice, for the supervising session and the worker alike. It is his instruction, written once; it adds no limit, and "authorized" is exactly what it was: his holds, his approvals and the one designated operator stand.
+
+- A figure that was not read is printed "unread". It is never 0, and nothing is decided on it. `python3 ops/operator/metrics_check.py` runs with every scorecard and says where a figure is missing, where two records disagree and where a 0 stands for "not read". ERROR: do not decide on the figure.
+- A tag's visits are read from the tag record (`python3 -I ops/operator/tagrecord.py TAG`), never from `metrics.per_tag`. Link activity (an email's tag, which may be the office itself), confirmed distribution (our link on their page or record) and family visits (a listed link, a sheet, a card, a family link) are three different things and are counted apart.
+- The session that finds a figure wrong, or sees one move, re-reads the decisions that rested on it in the same sitting and makes the changes it is authorized to make. `ops/decisions_evidence.json` holds the standing decisions with the figures they rest on; the scorecard prints EVIDENCE WATCH and names a decision to re-read when its figure has moved. After re-reading: `python3 ops/operator/metrics_check.py --reread ID "what changed and what was done"`.
+- A check of a live page that a session opens in a browser carries `?ref=test-do-not-count`, so our own visits stay out of the counts; the monitoring pass writes each day's landings per tag and its marked loads with `python3 -I ops/operator/tagrecord.py --row DAY --tags '{...}' --own-checks N`.
+
+His order of priority, the same day: "Prioritize measurable customer acquisition, distribution, inquiries and revenue." Each is counted from a record; none is assumed.

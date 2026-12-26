@@ -12,6 +12,8 @@ figure is missing, where two records disagree, and where a 0 stands for "not rea
   python3 ops/operator/metrics_check.py            findings as text; exit 1 when one is an ERROR
   python3 ops/operator/metrics_check.py --json     the same as JSON, with the three kinds of visit kept apart
   python3 ops/operator/metrics_check.py --selftest the checks run against made-up faulty records
+  python3 ops/operator/metrics_check.py --reread ID "what changed and what was done"
+                                                   after re-reading a decision the evidence watch named (below)
 
 It writes nothing and uses no network. Three levels:
   ERROR  a figure a report prints cannot be trusted as printed. Do not decide on it.
@@ -76,11 +78,15 @@ def check(cloud, journey, by_org, state=None, growth=None, ledger=None):
         add("NOTE", "mixed-methods", "Visits in the last %d days were counted %d different ways (%s). The parts: %s. Their sum is not one series, and a daily average or a trend across them means nothing. Search Console's clicks are the one series counted the same way throughout."
             % (len(last), len(crossed) + 1, "; ".join("from %s, %s" % c for c in crossed), "; ".join(parts)))
     est = [r for r in last if r["date_chicago"] >= ESTIMATE_FROM and num(r.get("genuine_visitors"))]
-    unmarked = [r for r in est if not num(r.get("own_checks"))]
+    unmarked = [r for r in est if "own_checks" not in r]
+    lost = [r for r in est if "own_checks" in r and not num(r.get("own_checks"))]
     if unmarked:
-        add("WARN", "own-checks", "%d daily rows since %s count every browser-class load of the stylesheet as a visit and carry no own_checks figure, so our own live checks and the owner's visits are in the %d visits they hold. "
-            "Mark our checks (the address already has ?s=test-do-not-count) and write the day's marked loads into the row as own_checks (ops/research/metrics-audit-2026-12-26.md)."
+        add("WARN", "own-checks", "%d daily rows since %s count every browser-class load of the stylesheet as a visit and say nothing of our own checks, so our live checks and the owner's visits are in the %d visits they hold. "
+            "A check a session opens in a browser carries ?ref=test-do-not-count (the site then marks its beacons s=test-do-not-count); the monitoring pass writes the day's marked loads with: python3 -I ops/operator/tagrecord.py --row DAY --own-checks N."
             % (len(unmarked), ESTIMATE_FROM, sum(r["genuine_visitors"] for r in unmarked)))
+    if lost:
+        add("NOTE", "own-checks-lost", "On %d days since %s our own checks could not be told from visitors (%s): the %d visits of those days include them."
+            % (len(lost), ESTIMATE_FROM, ", ".join(r["date_chicago"] for r in lost), sum(r["genuine_visitors"] for r in lost)))
     steps = [(r["date_chicago"], k, r[k]) for r in last if r["date_chicago"] >= TOTALS_ONLY_FROM for k in ("assessment_starts", "tour_form_views") if num(r.get(k)) and r[k] > 0 and not r.get(k + "_checked")]
     if steps:
         add("NOTE", "steps-unconfirmed", "Tour-path steps counted since %s (%s) come from totals, which cannot tell a family from a machine with a browser's name; on 15 Dec such a machine fired the same beacons and was left out by hand. Count them as 'up to'."
@@ -203,6 +209,67 @@ def three_kinds(cloud, by_org, state=None, growth=None, ledger=None):
     }
 
 
+WATCH = os.path.join(OPS, "decisions_evidence.json")
+
+
+def figures(cloud, funnel, kinds):
+    """The figures standing decisions rest on, each read from its record. None means unread, never 0."""
+    import scorecard as S                      # the scorecard's own test of a 'choosing' search, so there is one
+    sb = (cloud.get("scoreboard") or {}) if isinstance(cloud, dict) else {}
+    daily = [r for r in (sb.get("daily") or []) if isinstance(r, dict)]
+    qs = ((sb.get("search_console_queries") or {}).get("queries")) or None
+    pages = ((sb.get("search_console_pages") or {}).get("pages")) or None
+    sc = ([x for x in (sb.get("search_console") or []) if isinstance(x, dict)] or [{}])[0]
+    ch = [q for q in qs or [] if S.LOCAL.search(str(q.get("query", "")).lower()) and S.PLACE.search(str(q.get("query", "")).lower())]
+    total = lambda rows, k: sum(r[k] for r in rows if num(r.get(k))) if any(num(r.get(k)) for r in rows) else None
+    fam = sb.get("family_inquiries")
+    reqs = total(daily, "tour_requests")
+    ver = [v for k, v in ((funnel or {}).get("by_approach") or {}).items() if k.startswith("VERIFY") and v.get("delivered")]
+    def path(u): return str(u).split("evanstonseniorcareguide.com")[-1]
+    out = {
+        "choosing_clicks": sum(q["clicks"] for q in ch if num(q.get("clicks"))) if qs else None,
+        "choosing_showings": sum(q["impressions"] for q in ch if num(q.get("impressions"))) if qs else None,
+        "search_clicks_28d": sc.get("clicks") if num(sc.get("clicks")) else None,
+        "clicks_on_pages_about_evanston": (sum(p["clicks"] for p in pages if num(p.get("clicks")) and "evanston" in path(p.get("page", "")) and path(p.get("page", "")) != "/") if pages else None),
+        "tour_form_views_on_file": total(daily, "tour_form_views"),
+        "inquiries_total": (reqs + len(fam)) if reqs is not None and isinstance(fam, list) else None,
+        "placements": (kinds.get("confirmed_distribution") or {}).get("placements_read_on_the_organisation_s_own_page"),
+        "family_links_with_visits_in_two_weeks": (kinds.get("family_visits") or {}).get("in_two_or_more_weeks"),
+        "family_facing_tags_with_a_landing": (kinds.get("family_visits") or {}).get("family_facing_tags_with_a_landing"),
+        "post_tags_with_a_landing": (kinds.get("our_own_posts") or {}).get("post_tags_with_a_landing"),
+        "verify_answers_per_100": round(100.0 * sum(v["answered"] for v in ver) / sum(v["delivered"] for v in ver), 1) if ver else None,
+    }
+    return out
+
+
+def moved(was, now, how, by):
+    if how == "above": return now > was + (by or 0)
+    if how == "changes": return now != was
+    if how == "reaches": return now >= by
+    if how == "by_share": return abs(now - was) >= (by or 0.3) * max(abs(was), 1)
+    return False
+
+
+def watch(figs, doc):
+    """Owner, 26 Dec 2026: "Whenever new evidence changes our understanding, automatically reconsider affected
+    decisions and execute the appropriate authorized changes." Each standing decision names the figures it rests on
+    and what they were. When one moves, every scorecard says so until a session has re-read the decision."""
+    F, state = [], []
+    for d in (doc or {}).get("decisions") or []:
+        hits = []
+        for r in d.get("rests_on") or []:
+            now = figs.get(r.get("figure"))
+            if now is None:
+                hits.append("%s is unread now (it was %s)" % (r.get("figure"), r.get("was")))
+            elif num(r.get("was")) and moved(r["was"], now, r.get("moves"), r.get("by")):
+                hits.append("%s was %s and is %s" % (r.get("figure"), r["was"], now))
+        state.append({"id": d.get("id"), "moved": hits})
+        if hits:
+            F.append({"level": "WARN", "code": "evidence-moved", "text": "RE-READ THE DECISION '%s' (%s): %s. Re-read it against the new figure, make the authorized changes, then: python3 ops/operator/metrics_check.py --reread %s \"what changed and what was done\"."
+                      % (d.get("id"), str(d.get("decision"))[:150], "; ".join(hits), d.get("id"))})
+    return F, state
+
+
 def run(script, *args):
     try:
         out = subprocess.run([sys.executable, "-I", os.path.join(HERE, script)] + list(args), capture_output=True, text=True, timeout=180).stdout
@@ -236,6 +303,13 @@ def selftest():
     k = three_kinds({"scoreboard": {"daily": [row("2026-12-07", note="1 landed sheet-a"), row("2026-12-16", note="mail scanner fetched em-c; em-b landed")]}}, None, None, None, led)
     assert k["family_visits"]["tags"] == {"ls-b": ["2026-11-03", "2026-11-12"]} and k["family_visits"]["in_two_or_more_weeks"] == 1 and list(k["family_visits"]["in_doubt"]) == ["sheet-a"]
     assert k["link_activity"]["organisations_with_a_landing"] is None
+    doc = {"decisions": [{"id": "a", "decision": "x", "rests_on": [{"figure": "f", "was": 0, "moves": "above"}]}, {"id": "b", "decision": "y", "rests_on": [{"figure": "g", "was": 100, "moves": "by_share", "by": 0.3}]},
+                         {"id": "c", "decision": "z", "rests_on": [{"figure": "h", "was": 2, "moves": "changes"}, {"figure": "v", "was": 6, "moves": "reaches", "by": 25}]}]}
+    WF, ws = watch({"f": 0, "g": 120, "h": 2, "v": 24}, doc); assert not WF, WF
+    WF, ws = watch({"f": 1, "g": 131, "h": 3, "v": 25}, doc); assert [w["id"] for w in ws if w["moved"]] == ["a", "b", "c"] and len(ws[2]["moved"]) == 2
+    WF, ws = watch({"f": None, "g": 100, "h": 2, "v": 6}, doc); assert "unread" in WF[0]["text"] and len(WF) == 1
+    lostrow = {"scoreboard": {"daily": [row("2026-12-24", own_checks=None), row("2026-12-25", own_checks=0), row("2026-12-26")], "family_inquiries": []}}
+    cs = codes(check(lostrow, None, None)); assert {"own-checks", "own-checks-lost"} <= cs, cs
     print("selftest ok: %d kinds of fault found in the made-up records" % (len(want) + 3))
 
 
@@ -243,15 +317,36 @@ def main():
     if "--selftest" in sys.argv: return selftest()
     cloud = tagrecord.load("cloud.json", None)
     state = tagrecord.load("state.json", None); growth = tagrecord.load("growth.json", None); ledger = tagrecord.read_ledger()
-    journey = (run("verify_funnel.py", "--json") or {}).get("journey")
+    funnel = run("verify_funnel.py", "--json") or {}
+    journey = funnel.get("journey")
     by_org = run("verify_funnel.py", "--by-organisation", "--json")
     C = cloud if isinstance(cloud, dict) else {}
     F = check(C, journey, by_org, state if isinstance(state, dict) else {"actions": []}, growth, ledger)
     if growth is None: F.append({"level": "ERROR", "code": "growth-unread", "text": "ops/growth.json could not be read: which tags were given out is unread."})
     kinds = three_kinds(C, by_org, state, growth, ledger)
+    figs = figures(C, funnel, kinds); doc = tagrecord.load("decisions_evidence.json", None)
+    if "--reread" in sys.argv:
+        i = sys.argv.index("--reread"); did = sys.argv[i + 1] if i + 1 < len(sys.argv) else None; said = sys.argv[i + 2] if i + 2 < len(sys.argv) else ""
+        d = next((x for x in (doc or {}).get("decisions") or [] if x.get("id") == did), None)
+        if not d or len(said) < 20:
+            print("usage: --reread ID \"what changed and what was done\" (ids: %s)" % ", ".join(x.get("id") for x in (doc or {}).get("decisions") or [])); sys.exit(2)
+        import datetime as _d
+        before = {r["figure"]: r.get("was") for r in d.get("rests_on") or []}
+        for r in d.get("rests_on") or []:
+            if figs.get(r["figure"]) is not None: r["was"] = figs[r["figure"]]
+        d.setdefault("readings", []).append({"utc": _d.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ"), "was": before,
+                                             "now": {r["figure"]: r.get("was") for r in d.get("rests_on") or []}, "note": said})
+        with open(WATCH, "w", encoding="utf-8", newline="\n") as fh: fh.write(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
+        print("re-read recorded for %s: %s" % (did, json.dumps(d["readings"][-1]["now"]))); return
+    if doc is None:
+        F.append({"level": "WARN", "code": "evidence-watch-unread", "text": "ops/decisions_evidence.json could not be read: no decision is being watched against its evidence."}); WF, wstate = [], []
+    else:
+        WF, wstate = watch(figs, doc)
+    F += WF
     n = lambda lv: sum(1 for f in F if f["level"] == lv)
     if "--json" in sys.argv:
-        print(json.dumps({"findings": F, "counts": {"errors": n("ERROR"), "warnings": n("WARN"), "notes": n("NOTE")}, "three_kinds": kinds}, indent=1, ensure_ascii=False))
+        print(json.dumps({"findings": F, "counts": {"errors": n("ERROR"), "warnings": n("WARN"), "notes": n("NOTE")}, "three_kinds": kinds, "figures": figs,
+                          "evidence_watch": {"watched": len(wstate), "moved": [w for w in wstate if w["moved"]]}}, indent=1, ensure_ascii=False))
     else:
         print("MEASUREMENT CHECKS: %d errors, %d to put right, %d standing limits." % (n("ERROR"), n("WARN"), n("NOTE")))
         for lv in ("ERROR", "WARN", "NOTE"):

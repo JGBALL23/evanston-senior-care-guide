@@ -14,6 +14,11 @@ only adds to ops/tag_ledger.json.
   python3 -I ops/operator/tagrecord.py                every tag with a landing on record, by kind
   python3 -I ops/operator/tagrecord.py fb-lkf-1129    one tag: its kind and its days
   python3 -I ops/operator/tagrecord.py --fold         copy the daily rows' landings into ops/tag_ledger.json
+  python3 -I ops/operator/tagrecord.py --row 2026-12-26 --tags '{"hol-fm-1226": 2}' --own-checks 0
+                                                      write a monitoring pass's figures into that day's row: tags_active
+                                                      (landings per tag) and own_checks (browser loads that carried our own
+                                                      marker, ?ref=test-do-not-count). Each call ADDS its window to the row,
+                                                      as the passes do; --set replaces instead. Then it folds the ledger.
   python3 -I ops/operator/tagrecord.py --selftest
 
 What a tag can prove depends on who can follow the link it is on (KINDS below). A landing is a page load that
@@ -74,6 +79,8 @@ def registry(growth, state, cloud):
         put(x.get("tag"), GROWTH_KIND.get(x.get("type")) or PREFIX_KIND.get(prefix(str(x.get("tag") or "-"))))
     for x in (state or {}).get("actions") or []:
         if isinstance(x, dict): put(x.get("tag"), STATE_KIND.get(x.get("type")))
+    for x in (state or {}).get("posts") or []:           # the operator's record of every post, with its outcome
+        if isinstance(x, dict): put(x.get("tag"), "post")
     for tag in list(((cloud or {}).get("metrics") or {}).get("per_tag") or {}) + list((cloud or {}).get("campaigns") or {}):
         put(tag, PREFIX_KIND.get(prefix(tag)))
     return found
@@ -108,24 +115,25 @@ def landings(daily, known, ledger=None):
     for row in daily or []:
         if not isinstance(row, dict) or not row.get("date_chicago"): continue
         day = row["date_chicago"]; ta = row.get("tags_active")
+        read_none = set()
         if isinstance(ta, dict):
             for tg, n in ta.items():
-                if n == 0: continue                                   # read and none: not a landing
+                if n == 0: read_none.add(tg); continue               # read and none: not a landing
                 cur = out.setdefault(tg, {}).get(day)
                 out[tg][day] = n if isinstance(n, (int, float)) and not isinstance(n, bool) else cur
         elif isinstance(ta, list):
             for tg in ta: out.setdefault(tg, {}).setdefault(day, None)
-        else:
-            for tg in _note_tags(str(row.get("note") or ""), known)[0]:
-                if kind_of(tg, known) in ("own", "internal"): continue
-                out.setdefault(tg, {}).setdefault(day, None)
+        # The note is read as well, so a row whose tags_active covers one pass only loses nothing the note holds.
+        for tg in _note_tags(str(row.get("note") or ""), known)[0]:
+            if tg in read_none or kind_of(tg, known) in ("own", "internal"): continue
+            out.setdefault(tg, {}).setdefault(day, None)
     return out
 
 
 def unknown_tags(daily, known):
     out = set()
     for row in daily or []:
-        if isinstance(row, dict) and row.get("tags_active") is None: out |= _note_tags(str(row.get("note") or ""), known)[1]
+        if isinstance(row, dict): out |= _note_tags(str(row.get("note") or ""), known)[1]
     return sorted(out)
 
 
@@ -180,6 +188,9 @@ def selftest():
             {"date_chicago": "2026-12-10", "note": "hol-x-1 post: 3 landed"}]
     L = landings(rows, known)
     assert L == {"fd-0107": {"2026-12-01": None, "2026-12-09": 2}, "tue-gvnb-1222": {"2026-12-01": None}, "hol-x-1": {"2026-12-10": None}}, L
+    assert registry({}, {"posts": [{"tag": "tue-gvnb-1222", "status": "declined"}]}, {}) == {"tue-gvnb-1222": "post"}
+    both = landings([{"date_chicago": "2026-12-11", "tags_active": {"fd-0107": 1, "em-1": 0}, "note": "hol-x-1 landed; em-1 landed"}], known)
+    assert both == {"fd-0107": {"2026-12-11": 1}, "hol-x-1": {"2026-12-11": None}}, both
     assert unknown_tags(rows, known) == ["tue-gvnb-1222"] and weeks(L["fd-0107"]) == 2
     kn = {"fb-wnk-1": "post", "fb-rp-2": "post", "fb-ev-3": "post", "em-4": "email"}
     assert _note_tags("fb-wnk-1 6 landed (2 possibly the poster's own check); fb-rp-2 drew 9 fetches from one link-checker, not counted; "
@@ -198,6 +209,27 @@ def main():
     daily = ((cloud.get("scoreboard") or {}).get("daily") or [])
     known = registry(load("growth.json", {}), load("state.json", {}), cloud)
     ledger = read_ledger()
+    if "--row" in sys.argv:
+        arg = lambda name: sys.argv[sys.argv.index(name) + 1] if name in sys.argv and sys.argv.index(name) + 1 < len(sys.argv) else None
+        day, replace = arg("--row"), "--set" in sys.argv
+        row = next((r for r in daily if isinstance(r, dict) and r.get("date_chicago") == day), None)
+        if row is None:
+            print("no daily row for %s: the monitoring pass creates the row; run this after it" % day); sys.exit(2)
+        tags = json.loads(arg("--tags") or "{}")
+        if not isinstance(tags, dict) or any(not SHAPE.fullmatch(str(k)) or not isinstance(v, int) or isinstance(v, bool) or v < 0 for k, v in tags.items()):
+            print('--tags takes {"tag": whole number of landings}'); sys.exit(2)
+        ta = row.get("tags_active") if isinstance(row.get("tags_active"), dict) else {}
+        for tg, n in tags.items(): ta[tg] = n if replace else (ta.get(tg) or 0) + n
+        row["tags_active"] = ta
+        if arg("--own-checks") is not None:
+            own = int(arg("--own-checks"))
+            row["own_checks"] = own if replace else (row.get("own_checks") or 0) + own
+        with open(os.path.join(OPS, "cloud.json"), "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(json.dumps(cloud, indent=1, ensure_ascii=True) + "\n")      # the file's own formatting
+        new = sorted(tg for tg in tags if tg not in known)
+        print("row %s: tags_active %s, own_checks %s%s" % (day, json.dumps(ta, sort_keys=True), row.get("own_checks", "not given"),
+                                                           ("; no record gave out: " + ", ".join(new)) if new else ""))
+        sys.argv.append("--fold")
     if "--fold" in sys.argv:
         if not ledger:
             ledger = {"about": "Every day on which a link tag had a landing, kept for good: the scoreboard keeps 35 daily rows. Written only by "

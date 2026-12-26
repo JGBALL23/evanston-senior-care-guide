@@ -1,0 +1,122 @@
+{
+ "about": "The owner, 26 Dec 2026: \"Whenever new evidence changes our understanding, automatically reconsider affected decisions and execute the appropriate authorized changes.\" Each standing decision below names the figures it rests on and what they were when it was last read. ops/operator/metrics_check.py reads the figures from the records with every scorecard; when one has moved, the scorecard says RE-READ NOW until a session has re-read the decision, made the authorized changes and run: python3 ops/operator/metrics_check.py --reread ID \"what changed and what was done\". moves: above (now > was + by), changes (now != was), reaches (now >= by), by_share (moved by that share of was). A figure that cannot be read counts as moved. This file gives nobody a new rule and takes no decision: it says when to look again. Add a decision when one is taken on a number; private figures never go here.",
+ "figures_read_utc": null,
+ "decisions": [
+  {
+   "id": "limit-is-traffic",
+   "decided": "2026-12-25",
+   "decision": "The limit is traffic, not conversion: families choosing a place near Evanston do not reach the site, so reach comes before any change argued from conversion.",
+   "where": "scorecard, 'Reading'; owner_decisions 2026-12-26T03:22Z (his three questions)",
+   "rests_on": [
+    {
+     "figure": "choosing_clicks",
+     "was": 0,
+     "moves": "above",
+     "by": 0
+    },
+    {
+     "figure": "choosing_showings",
+     "was": 375,
+     "moves": "by_share",
+     "by": 0.3
+    }
+   ],
+   "if_it_moves": "A first click from a choosing search is the first sign of reach: say which search and which page, and read what that visitor could do next. A third more or fewer showings: say which group of searches moved."
+  },
+  {
+   "id": "search-brings-readers",
+   "decided": "2026-12-25",
+   "decision": "Search brings readers of statewide guides, not families choosing a place: 2 of 39 clicks landed on a page about Evanston.",
+   "where": "ops/research/metrics-audit-2026-12-26.md; ACQ-1840",
+   "rests_on": [
+    {
+     "figure": "clicks_on_pages_about_evanston",
+     "was": 2,
+     "moves": "above",
+     "by": 2
+    }
+   ],
+   "if_it_moves": "The pages about Evanston have started to win clicks: read which pages and which searches, and move work toward what is winning."
+  },
+  {
+   "id": "tour-form-reviews",
+   "decided": "2026-12-16",
+   "decision": "No redesign of the tour form or the assessment from conversion numbers; the owner reviews at 25, 50 and 100 genuine tour-form views.",
+   "where": "owner_decisions 2026-12-16T22:50Z",
+   "rests_on": [
+    {
+     "figure": "tour_form_views_on_file",
+     "was": 6,
+     "moves": "reaches",
+     "by": 25
+    }
+   ],
+   "if_it_moves": "His first review point: tell him the same day, with how many of the views are certain and how many are 'up to'."
+  },
+  {
+   "id": "first-family-inquiry",
+   "decided": "2026-12-19",
+   "decision": "The first major milestone is a genuine family inquiry; ten are the first objective.",
+   "where": "owner_decisions 2026-12-19; scorecard MILESTONES",
+   "rests_on": [
+    {
+     "figure": "inquiries_total",
+     "was": 0,
+     "moves": "above",
+     "by": 0
+    }
+   ],
+   "if_it_moves": "Tell him the same hour (it is his to answer), and record where the family came from."
+  },
+  {
+   "id": "five-active-distributors",
+   "decided": "2026-12-26",
+   "decision": "First five active distributors: confirmed distribution whose family-facing link brings visits in two or more weeks. Today none; two placements; link activity is not distribution.",
+   "where": "owner_decisions 2026-12-26T15:38Z and 17:20Z; scorecard KEPT APART",
+   "rests_on": [
+    {
+     "figure": "family_links_with_visits_in_two_weeks",
+     "was": 0,
+     "moves": "above",
+     "by": 0
+    },
+    {
+     "figure": "placements",
+     "was": 2,
+     "moves": "changes"
+    }
+   ],
+   "if_it_moves": "A placement gained or lost, or a family link that brought visits in a second week: read what that organisation was given and give the same to the organisations like it."
+  },
+  {
+   "id": "checklist-and-six-questions-lead",
+   "decided": "2026-12-26",
+   "decision": "On Facebook the tour checklist and the six questions lead and a post that links a guide follows (visits per post by the tag record: 7, 4, 2, 1 and 7, 5, 4, 3, 3 against 1 to 3).",
+   "where": "ops/operator/NEXT.md section 1, RE-ORDERED 26 Dec",
+   "rests_on": [
+    {
+     "figure": "post_tags_with_a_landing",
+     "was": 17,
+     "moves": "above",
+     "by": 2
+    }
+   ],
+   "if_it_moves": "Three more posts have a landing on record: rank the kinds of post again from the tag record and re-order the coming fortnight if the ranking has changed."
+  },
+  {
+   "id": "verification-led-outreach",
+   "decided": "2026-12-24",
+   "decision": "Outreach is built on genuine verification emails, because offices answer a question about one line of ours far more often than an offer.",
+   "where": "ops/strategy/lessons/2026-12-24-verification-led-acquisition.md",
+   "rests_on": [
+    {
+     "figure": "verify_answers_per_100",
+     "was": 48.9,
+     "moves": "by_share",
+     "by": 0.3
+    }
+   ],
+   "if_it_moves": "The answer rate of verification emails has moved by a third: read by approach (python3 -I ops/operator/verify_funnel.py) before the next round is staged."
+  }
+ ]
+}
