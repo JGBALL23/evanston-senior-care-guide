@@ -30307,6 +30307,14 @@ GUIDES = [
                 "non-medication approaches as a first attempt to respond to "
                 "behavioral symptoms.</li>"
                 "</ul>",
+                # 26 Dec 2026 (ESCG worker ACQ-1841): the questions above, with the
+                # Illinois rule behind each, as a one-page printable
+                # (tools/memory_care_visit_sheet.mjs; test tools/test_memory_care_visit_pdf.py).
+                "<p>To take these questions on a visit, with the Illinois rule "
+                "behind each one and room for the answers, "
+                '<a href="/downloads/memory-care-visit-questions.pdf" '
+                'download="Memory-Care-Visit-Questions.pdf">print the one-page '
+                "memory care visit questions</a> (PDF, no email or sign-up).</p>",
                 "<p>For a fuller list of what to ask about price and contract terms, "
                 "see "
                 '<a href="/guides/assisted-living-quote-checklist-illinois/">the '
