@@ -33604,7 +33604,7 @@ HEAD = """<!DOCTYPE html>
       </span>
     </a>
     <div class="nav__links">
-      <a href="/senior-living-evanston/">Communities</a>
+      <a href="/senior-living-evanston/">Find a community</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav"><span class="nav__long">Paying for care</span><span class="nav__short">How to pay</span></a>
       <a href="/#tour">Tour questions</a>
@@ -33620,7 +33620,7 @@ HEAD = """<!DOCTYPE html>
   <div class="nav__menu" id="navMenu" hidden>
     <div class="wrap">
       <a href="/">Home</a>
-      <a href="/senior-living-evanston/">Evanston communities</a>
+      <a href="/senior-living-evanston/">Senior living in Evanston</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav">Paying for care</a>
       <a href="/#tour">Tour questions</a>
@@ -35081,23 +35081,23 @@ def bridge_block(g):
 HUB_HREF = "/senior-living-evanston/"
 FIND_BY_CATEGORY = {
     "Medicare": ("Need a nursing home or rehab in Evanston?",
-                 "The eight on Medicare&rsquo;s list, with their ratings",
+                 "Where Medicare lists the eight in town, and what to check",
                  "#nursing-homes"),
     "Costs": ("Pricing a place in Evanston?",
-              "See the communities, then ask each for its own price sheet", ""),
+              "Start with the kind of care, then ask each place for its own price sheet", ""),
     "Staying at home": ("If home stops being enough:",
-                        "the senior living communities in Evanston, by kind of care", ""),
+                        "senior living in Evanston, by kind of care", ""),
     "Checking a community": ("Checking a place in Evanston?",
-                             "See the communities, with what the public record says", ""),
+                             "Where the public lists are, by kind of care", ""),
 }
 FIND_DEFAULT = ("Looking for a place in Evanston?",
-                "See the communities, by kind of care", "")
+                "Start with the kind of care", "")
 
 
 MAIN_OPEN = '<main class="band" id="main">'
 STRAP = ('<aside class="strap" aria-label="What this site is for">'
          '<a href="%s"><strong>Find senior living in Evanston.</strong> '
-         'See the communities, by kind of care '
+         'Start with the kind of care '
          '<span aria-hidden="true">&rarr;</span></a></aside>\n' % HUB_HREF)
 
 
@@ -35110,10 +35110,10 @@ def find_line(g):
 def closing_find_block(g):
     return ('<section class="res__block">\n'
             '<h2 class="res__h">Looking at senior living in Evanston?</h2>\n'
-            '<p>One page lists Evanston&rsquo;s senior living communities by kind of care: the '
-            'same public facts for each, in alphabetical order, with a link '
-            'to each one&rsquo;s own contact page. No sign-up.</p>\n'
-            '<p><a href="%s">See the Evanston communities</a></p>\n'
+            '<p>One page sorts senior living in Evanston by kind of care: where '
+            'the public list is for each, this guide&rsquo;s own page on it, '
+            'and what to check before a visit. No sign-up.</p>\n'
+            '<p><a href="%s">Senior living in Evanston, by kind of care</a></p>\n'
             '</section>\n' % HUB_HREF)
 
 
@@ -36929,7 +36929,7 @@ def build_sitemap():
     urls.append((SITE + "/assisted-living-evanston/", "0.8", "monthly", "2026-11-21"))
     # 25 Dec 2026, front-door proposal: the page of every Evanston community.
     # Its date is the day its records were last read (data/evanston-communities.json).
-    urls.append((SITE + "/senior-living-evanston/", "0.9", "monthly", "2026-12-20"))
+    urls.append((SITE + "/senior-living-evanston/", "0.9", "monthly", "2026-12-25"))
     # 24 Dec 2026 (ACQ-1626): the page for organizations; its date is the day
     # it was written, and it does not move with the newest guide.
     urls.append((FOR_ORGS_URL, "0.5", "yearly", "2026-12-24"))

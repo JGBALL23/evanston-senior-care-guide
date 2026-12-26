@@ -22,7 +22,8 @@ What the page is, and what it is not:
 Run from the repository root:  python3 tools/build_hub.py
 Then python3 build-guides.py copies it to _dist (SHARED_ASSETS).
 """
-import io, json, os, sys
+import io
+import re, json, os, sys
 
 SITE = "https://evanstonseniorcareguide.com"
 SLUG = "senior-living-evanston"
@@ -74,7 +75,7 @@ NAV = """<nav class="nav" aria-label="Primary">
       </span>
     </a>
     <div class="nav__links">
-      <a href="/senior-living-evanston/" aria-current="page">Communities</a>
+      <a href="/senior-living-evanston/" aria-current="page">Find a community</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav"><span class="nav__long">Paying for care</span><span class="nav__short">How to pay</span></a>
       <a href="/#tour">Tour questions</a>
@@ -90,7 +91,7 @@ NAV = """<nav class="nav" aria-label="Primary">
   <div class="nav__menu" id="navMenu" hidden>
     <div class="wrap">
       <a href="/">Home</a>
-      <a href="/senior-living-evanston/">Evanston communities</a>
+      <a href="/senior-living-evanston/">Senior living in Evanston</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav">Paying for care</a>
       <a href="/#tour">Tour questions</a>
@@ -167,17 +168,80 @@ INTRO = {
 }
 
 
+# ---- HELD MODE (owner, 25 Dec 2026). While data["names_published"] is not
+# true the page names no community. For each kind of care it gives the public
+# list, the count on that list, and this guide's own Evanston page.
+TITLE_HELD = "Senior Living in Evanston, IL: Where to Look, by Kind of Care"
+DESC_HELD = ("Assisted living, memory care, independent living and nursing homes in "
+             "Evanston, IL: where the public lists are, what to check and what to ask. No sign-up.")
+HELD_KINDS = ("assisted", "memory", "independent", "nursing")
+HELD_N = {"assisted": "on the State&rsquo;s list", "memory": "state-listed programs",
+          "nursing": "on Medicare&rsquo;s list"}
+INTRO_HELD = {
+    "assisted": ("Illinois licenses assisted living. The State&rsquo;s list shows %(n)d licensed establishments with an "
+                 "Evanston address (read %(idph)s). Look each one up there before a visit: the record shows its license and its status."),
+    "memory": ("On the State&rsquo;s assisted living record, memory care shows as an Alzheimer&rsquo;s Special Care Program. "
+               "The record lists one at %(n)d Evanston establishments (read %(idph)s). A nursing home can also have a dementia "
+               "unit: ask each place which license its memory care is under."),
+    "independent": ("Housing with services, not care. It has no state care license that this guide could find, so there is no "
+                    "public list to check. What a community says about itself, and what its contract says, is what there is."),
+    "nursing": ("Medicare&rsquo;s list shows %(n)d nursing homes with an Evanston address (read %(cms)s). Each has Medicare&rsquo;s "
+                "own overall rating, from one to five stars; it changes, so read each record on Care Compare before you decide."),
+}
+HELD_OWN = {"assisted": [("/guides/licensed-assisted-living-evanston-idph-list/",
+                          "guides/licensed-assisted-living-evanston-idph-list/index.html",
+                          "Licensed assisted living in Evanston: the State&rsquo;s list")]}
+HELD_PUBLIC = {"assisted": ("idph", "The State&rsquo;s facility lookup (Illinois Department of Public Health)"),
+               "memory": ("idph", "The State&rsquo;s facility lookup (Illinois Department of Public Health)"),
+               "nursing": ("care_compare", "Medicare Care Compare (search Evanston, IL, and choose nursing homes)")}
+
+
+def held_once(page, pattern, repl):
+    out, n = re.subn(pattern, lambda m: repl, page, flags=re.S)
+    assert n == 1, pattern[:60]
+    return out
+
+
 def build():
     d = json.load(io.open(DATA, encoding="utf-8"))
     read = d["read"]
+    held = d.get("names_published") is not True
     comms = sorted(d["communities"], key=lambda c: c["name"].lower().replace("the ", "", 1) if c["name"].lower().startswith("the ") else c["name"].lower())
     n = len(comms)
     count = {k: sum(1 for c in comms if k in c["kinds"]) for k, _, _, _ in KINDS}
 
     chips = "\n".join('      <a class="kinds__chip" href="#%s">%s <span>%d</span></a>' % (anchor, short, count[k])
                       for k, anchor, _, short in KINDS)
+    if held:
+        chips = "\n".join('      <a class="kinds__chip" href="#%s">%s%s</a>'
+                          % (anchor, short, (" <span>%d</span>" % count[k]) if k in HELD_N else "")
+                          for k, anchor, _, short in KINDS if k in HELD_KINDS)
     sections = []
     for k, anchor, heading, _ in KINDS:
+        if held:
+            if k not in HELD_KINDS:
+                continue
+            links = []
+            if k in HELD_PUBLIC:
+                key, label = HELD_PUBLIC[k]
+                links.append('<a href="%s" target="_blank" rel="noopener">%s</a>' % (d["sources"][key]["url"], label))
+            for href, path, label in HELD_OWN.get(k, []):
+                assert os.path.isfile(os.path.join("_dist", path)), path
+                links.append('<a href="%s">%s</a>' % (href, label))
+            for path, href, label in DEEPER[k]:
+                if os.path.isfile(os.path.join("_dist", path)):
+                    links.append('<a href="%s">%s</a>' % (href, label))
+            assert links, k
+            sections.append(
+                '  <section class="kind" id="%s" aria-labelledby="%s-h">\n'
+                '    <h2 class="kind__h" id="%s-h">%s%s</h2>\n'
+                '    <p class="kind__intro">%s</p>\n'
+                '    <ul class="res__list kind__lists">\n%s\n    </ul>\n'
+                '  </section>' % (anchor, anchor, anchor, heading,
+                                  (' <span class="kind__n">%d %s</span>' % (count[k], HELD_N[k])) if k in HELD_N else "",
+                                  INTRO_HELD[k] % {"n": count[k], "idph": read["idph"], "cms": read["cms"]},
+                                  "\n".join("      <li>%s</li>" % l for l in links)))
+            continue
         deeper = [(href, label) for path, href, label in DEEPER[k] if os.path.isfile(os.path.join("_dist", path))]
         if k == "assisted" and os.path.isfile(os.path.join("_dist", PRICES[0])):
             deeper.append((PRICES[1], PRICES[2]))
@@ -210,9 +274,10 @@ def build():
                        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c["name"].replace("&rsquo;", "'")}
                                            for i, c in enumerate(comms)]},
     }
+    held_sources = ("idph", "cms", "care_compare", "hfs")
     src_items = "\n".join(
         '        <li>%s</li>' % (('<a href="%s" target="_blank" rel="noopener">%s</a>' % (s["url"], s["label"])) if s.get("url") else s["label"])
-        for key, s in d["sources"].items())
+        for key, s in d["sources"].items() if not held or key in held_sources)
 
     page = """<!DOCTYPE html>
 <html lang="en">
@@ -312,6 +377,34 @@ def build():
         "sections": "\n\n".join(sections), "src_items": src_items,
         "idph": read["idph"], "cms": read["cms"], "own": read["own_sites"],
     }
+    if held:
+        page = page.replace(TITLE, TITLE_HELD).replace(DESC, DESC_HELD)
+        page = held_once(page, r'<h1 class="h2">.*?</h1>',
+                         '<h1 class="h2">Senior living in Evanston, Illinois: where to look, by kind of care</h1>')
+        page = held_once(page, r'(?<=&middot; )Evanston communities(?=</p>)', 'Senior living in Evanston')
+        page = held_once(page, r'<p class="hub__dek">.*?</p>',
+                         '<p class="hub__dek">Four kinds of senior living. For each one: where the public list is, this '
+                         'guide&rsquo;s own page on it for Evanston, and what to check before a visit. Nothing here is ranked.</p>')
+        page = held_once(page, r'    <p class="hub__key">\* I work at Westminster Place.*?</p>\n', '')
+        approved = re.search(r'<p><strong>Disclosure:</strong>.*?</p>', page, re.S).group(0)
+        page = held_once(page, r'<section class="res__block" id="independent-disclosure">.*?</section>',
+                         '<section class="res__block" id="independent-disclosure">\n'
+                         '    <h2 class="res__h">Who made this</h2>\n    ' + approved + '\n  </section>')
+        page = held_once(page, r'<h2 class="res__h">How this list was made, and what is not on it</h2>.*?(?=\n    <ul class="res__list">\n        <li>)',
+                         '<h2 class="res__h">How this page was made</h2>\n'
+                         '    <p>The counts come from two public lists: the State&rsquo;s licensing lookup for assisted living, and '
+                         'Medicare&rsquo;s own data for nursing homes. Illinois keeps no record of independent living. The '
+                         'State&rsquo;s Supportive Living list for Cook County names no Evanston setting.</p>\n'
+                         '    <p>This page does not judge, score or recommend any place. If something here is wrong, write to '
+                         '<a href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>.</p>')
+        page = held_once(page, r'State and Medicare records read [^;<]*; communities&rsquo; own sites read [^.<]*\.',
+                         'The State&rsquo;s record read %s; Medicare&rsquo;s data read %s.' % (read["idph"], read["cms"]))
+        page = held_once(page, r'\s*"mainEntity": \{.*?\]\s*\}(?=\s*\})', '')
+        page = held_once(page, r'("publishingPrinciples": "[^"]*"),', '"publishingPrinciples": "%s/sourcing/"' % SITE)
+        for c in comms:
+            name = c["name"]
+            body = page[page.index("<main"):page.index('id="independent-disclosure"')]
+            assert name not in body, "held page names " + name
     os.makedirs(SLUG, exist_ok=True)
     io.open(OUT, "w", encoding="utf-8", newline="\n").write(page)
     print("wrote %s: %d communities; %s" % (OUT, n, ", ".join("%s %d" % (k, count[k]) for k, _, _, _ in KINDS)))
