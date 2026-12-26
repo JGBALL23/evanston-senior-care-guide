@@ -30212,7 +30212,15 @@ GUIDES = [
                 "of initial dementia training and three hours of annual dementia "
                 "training thereafter&rdquo;, and Alzheimer&rsquo;s services "
                 "supervisors in assisted living facilities must take &ldquo;12 "
-                "hours of annual dementia training&rdquo;. And Illinois has an "
+                "hours of annual dementia training&rdquo;. "
+                # 26 Dec 2026 (ESCG worker, recommended addition of
+                # ops/reviews/memory-care-visit-questions.md): the plan sets the same
+                # hours in skilled nursing facilities.
+                "The plan sets the same training for staff serving people with "
+                "dementia in a skilled nursing facility that provides "
+                "Alzheimer&rsquo;s or dementia services, and the same 12 hours for "
+                "Alzheimer&rsquo;s services supervisors in skilled nursing "
+                "facilities. And Illinois has an "
                 "Alzheimer&rsquo;s Disease and Related Dementias Special Care "
                 "Disclosure Act that &ldquo;requires licensed residential care "
                 "settings that provide specialized care to individuals with dementia "
