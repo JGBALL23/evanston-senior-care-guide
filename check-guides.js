@@ -2717,8 +2717,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     const i = h.indexOf(ASK_OPEN);
     return i === -1 ? "" : h.slice(i, h.indexOf("</aside>", i) + 8);
   };
-  const ASK_TEXT = "Have a question this page did not answer? Email it to hello@evanstonseniorcareguide.com " +
-    "for a free answer that points you to the page of this guide, or the public office, that answers it. " +
+  const ASK_TEXT = "Have a question this page did not answer? Email it to hello@evanstonseniorcareguide.com . " +
+    "You get a free answer by email that points you to the page of this guide or the public office that answers it. " +
     "No name, medical details or account numbers are needed. An answer is not a decision on eligibility, " +
     "coverage or savings, and not a diagnosis. The aim is to reply within one working day, so this is not " +
     "for emergencies. How an emailed question is handled .";

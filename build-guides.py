@@ -36476,9 +36476,9 @@ def ask_line(g):
     subj = quote("Question about: " + unescape(strip_tags(g["h1"])), safe="")
     return ('<aside class="bridge bridge--ask">\n'
             '<p class="bridge__go">Have a question this page did not answer? '
-            '<a href="mailto:%s?subject=%s">Email it to %s</a> for a free '
-            'answer that points you to the page of this guide, or the public '
-            'office, that answers it.</p>\n'
+            '<a href="mailto:%s?subject=%s">Email it to %s</a>. You get a '
+            'free answer by email that points you to the page of this guide '
+            'or the public office that answers it.</p>\n'
             '<p class="bridge__go">No name, medical details or account numbers '
             'are needed. An answer is not a decision on eligibility, coverage '
             'or savings, and not a diagnosis. The aim is to reply within one '

@@ -2273,6 +2273,9 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 /* The question line above a guide's sources: the invitation, then its
    fine print on a line of its own. */
 .bridge--ask .bridge__go + .bridge__go { margin-top: 10px; }
+/* A heading of the privacy notice that a link jumps to (its section on
+   emailed questions) lands with a little room above it. */
+.h3[id] { scroll-margin-top: 20px; }
 @media (max-width: 560px) {
   .bridge { margin: 24px -4px; padding: 18px 16px 16px; border-radius: 0 10px 10px 0; }
   .bridge__p { font-size: 17px; }
