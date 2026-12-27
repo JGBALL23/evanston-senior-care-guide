@@ -16725,6 +16725,74 @@ GUIDES = [
                 "rights in Illinois</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "nursing-home-resident-refuses-shower-bath",
+        "reviewed": "2026-12-27",
+        "title": "Parent Refuses Showers in the Nursing Home: Can They Make Them?",
+        "h1": "My parent refuses showers in the nursing home. Can staff make them, and what should happen next?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, a resident may refuse care and "
+                 "choose bathing times and methods. What the home must still do."),
+        "intent": "nursing home resident refuses shower bath refuse care force bathing schedule preference right to refuse treatment care plan parent dementia illinois",
+        "bridge": ("Sorting out bathing is a daily-care question; whether the setting still fits your "
+                   "parent's needs is a bigger one."),
+        "answer": ("<strong>Staff may not simply override a refusal, but the home is not off the "
+                   "hook.</strong> The federal rule for nursing homes that take Medicare or Medicaid "
+                   "gives residents &ldquo;The right to request, refuse, and/or discontinue "
+                   "treatment&rdquo;, and CMS&rsquo;s guidance to state surveyors says residents have "
+                   "the right to choose their schedules, including bathing, and that if a resident "
+                   "refuses a bath because they prefer a shower or another method, a different time or "
+                   "day, feel unwell, are uneasy about the aide or are worried about falling, "
+                   "&ldquo;the resident&rsquo;s preferences must be accommodated.&rdquo; CMS also says "
+                   "staff should try to find the reason for a refusal and address it, and that refused "
+                   "services must be described in the care plan. This page sets out the federal rule; "
+                   "it does not cover assisted living or Illinois law."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rules, and which homes they cover", [
+                "<p>These are 42 CFR 483.10(c)(6) and 483.10(f)(1) to (3), as CMS prints them in its "
+                "guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, issued 23 "
+                "July 2025). They apply to nursing homes that take Medicare or Medicaid. They are not "
+                "the rules for assisted living, and this page does not set out what applies "
+                "there.</p>",
+            ]),
+            ("Choice about when and how", [
+                "<p>CMS: &ldquo;Residents have the right to choose their schedules, consistent with "
+                "their interests, assessments, and care plans.&rdquo; It names bathing among those "
+                "schedules and says: &ldquo;Facilities must not develop a schedule for care, such as "
+                "waking or bathing schedules, for staff convenience and without the input of the "
+                "residents.&rdquo; Among its examples of noncompliance: &ldquo;Facility staff have a "
+                "practice of showering all residents when a bath is available and preferred by a "
+                "resident.&rdquo;</p>",
+            ]),
+            ("Refusing, and what the home must still do", [
+                "<p>CMS says that while the resident has the right to refuse any treatment or "
+                "services, the refusal does not absolve staff from providing other care that allows "
+                "the resident to attain or maintain their highest practicable well-being. It says "
+                "staff should attempt to determine the reason for a refusal, including whether a "
+                "resident who cannot put their needs into words is refusing for another reason, such "
+                "as pain or fear of a staff member, and address the concern if possible. &ldquo;Any "
+                "services that would otherwise be required, but are refused, must be described in "
+                "the comprehensive care plan.&rdquo;</p>",
+                "<p>If a resident cannot make a health care decision, CMS says a decision by the "
+                "resident&rsquo;s legal representative to forgo treatment may, subject to State "
+                "requirements, be equally binding on the facility. It adds that a resident may not be "
+                "transferred or discharged for refusing treatment unless the criteria for transfer or "
+                "discharge are otherwise met.</p>",
+            ]),
+            ("What to ask", [
+                "<p>Ask the nurse or social worker what your parent says when they refuse, and whether "
+                "a different time, a bath instead of a shower, in-bed bathing or a different aide has "
+                "been offered. Ask for your parent&rsquo;s bathing preferences and the refusals to be "
+                "written into the care plan. Whether and when the home must tell you about refusals "
+                "is a separate question this page does not cover; ask to be told. If the home will not "
+                "accommodate your parent&rsquo;s preferences, IDPH says: &ldquo;The Department&rsquo;s "
+                "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
+                "a result, staff respond to more than 5,000 complaints.&rdquo; See also "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
+                "rights in Illinois</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -17545,6 +17613,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "nursing-home-resident-refuses-shower-bath": (
+        "Checking a community",
+        "Parent refusing showers in the nursing home?",
+        "In a nursing home that takes Medicare or Medicaid: the right to refuse, choice of time "
+        "and method, and what the home must still do."),
     "nursing-home-visiting-hours-family-rights": (
         "Checking a community",
         "Can the home limit when you visit?",
