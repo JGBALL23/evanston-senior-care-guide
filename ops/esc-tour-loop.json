@@ -50844,9 +50844,9 @@
      "question": "Is a nursing home, assisted living, memory care or supportive living setting within about 10 miles of Evanston closing, closing a unit, or changing hands with resident moves?",
      "evidence": "Method in ops/research/closure-watch-2026-12-13.md: local news pass (sub-agent) and python3 -I ops/research/closure_watch.py --since <last file date> (CMS SNF change-of-ownership joined to Care Compare by CCN).",
      "interval_days": 14,
-     "last_run_utc": "2026-12-13T22:01Z",
-     "next_due_utc": "2026-12-27T22:01Z",
-     "last_result": "13 Dec 2026: none found (news Sep-Dec 2026; CMS file to 1 Sep 2026: one Park Ridge change of ownership effective 1 Oct 2025, no resident moves). Verdict watch."
+     "last_run_utc": "2026-12-27T23:5xZ",
+     "next_due_utc": "2027-01-10T23:55Z",
+     "last_result": "27 Dec 2026: none found. CMS SNF change-of-ownership file (to 1 Sep 2026, modified 19 Oct 2026): 0 rows near Evanston since 13 Dec. Two news searches (north suburbs and North Side, closures and forced moves): only older items (a Lake View community, CBS 20 Aug 2025; Woodstock 2025; downstate). Verdict watch."
     }
    ],
    "gate": "A candidate becomes a map item only if all five hold. 1 New: it is not on the map and is not a variation of a dropped class (the same audience by the same route). 2 Observed: a source URL or a row in the site's own data shows it exists; no source, no candidate; never add something because it sounds plausible. 3 A path to families: it names how Evanston or North Shore families at or near a senior-living decision would come to see the guide. 4 Legitimate and free: inside the platform's or organization's own rules, disclosed, $0, no unsolicited private messages, nothing in bulk. 5 A first step exists: for the loop (research and preparation), for the designated operator (inside its existing authority) or for Joseph (an owner item with the minutes it takes). A run that finds nothing passes nothing: record the run and its next due date and stop; that record is its result.",
@@ -51008,7 +51008,14 @@
     "2026-12-22T21:18Z SC1 ACQ-1540: 0 added, 0 reopened; second empty run in a row, interval 30 -> 60 days",
     "2026-12-24T01:15Z SC3 ACQ-1587: 4 candidates, 1 passed (S11 local next step on page-one decision guides); Medicare explainer drop dropped (national); local and PJ30 pages already in hand. Interval 7->3.5.",
     "2026-12-27T13:17Z SC3: daily rows 24-27 Dec, outside_links, payload Search Console rows: no new referrer, tag or query; 0 candidates. Interval 3.5 kept.",
-    "2026-12-27T17:40Z SC5: 0 of 7 testable reopen conditions met (S2, R1, R8, R12, D9, D-griefshare, F191a); interval 7 kept (first empty run after a productive one)."
+    "2026-12-27T17:40Z SC5: 0 of 7 testable reopen conditions met (S2, R1, R8, R12, D9, D-griefshare, F191a); interval 7 kept (first empty run after a productive one).",
+    {
+     "utc": "2026-12-27T23:5xZ",
+     "run": "cse_014eaiSbCEZCXtdGonSz9XaM",
+     "scout": "SC7",
+     "added": 0,
+     "result": "27 Dec 2026: none found. CMS SNF change-of-ownership file (to 1 Sep 2026, modified 19 Oct 2026): 0 rows near Evanston since 13 Dec. Two news searches (north suburbs and North Side, closures and forced moves): only older items (a Lake View community, CBS 20 Aug 2025; Woodstock 2025; downstate). Verdict watch."
+    }
    ]
   }
  },
@@ -51078,10 +51085,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbCEZCXtdGonSz9XaM",
-   "utc": "2026-12-27T23:55Z",
+   "utc": "2026-12-27T23:58Z",
    "since_utc": "2026-12-27T22:42Z",
    "stock_ready_start": 65,
-   "productive_min": 31,
+   "productive_min": 33,
    "deliverables": [
     "review_packet:ops/reviews/social-security-payment-after-parent-died.md",
     "review_packet:ops/reviews/nursing-home-social-security-payee-family.md",
@@ -51095,9 +51102,10 @@
    ],
    "time_s": {
     "tasks": 4255,
-    "planning": 171
+    "planning": 302,
+    "lab: nothing found": 46
    },
-   "mark_utc": "2026-12-27T23:55:46Z"
+   "mark_utc": "2026-12-27T23:58:43Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
@@ -63154,9 +63162,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-27T12:27Z",
-    "next_check_utc": "2026-12-28T00:27Z",
-    "last_result": "27 Dec 12:3xZ: the fire payload carries the same Search Console read as the 00:0xZ pass (period 23 Nov-20 Dec, read 23 Dec); no new query evidence, drafts unchanged. Nothing to add.",
+    "last_checked_utc": "2026-12-27T23:58Z",
+    "next_check_utc": "2026-12-28T11:58Z",
+    "last_result": "27 Dec 23:5xZ: the fire payload carries the 23 Dec Search Console read already used; build order 4 (private row recf3RYxLGrB3tuNa) checked the choosing questions today: 9 of 12 answered live, the rest need ilga.gov text. Nothing new to add.",
     "last_added": 0
    },
    {
@@ -63169,9 +63177,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-27T12:27Z",
-    "next_check_utc": "2026-12-28T00:27Z",
-    "last_result": "27 Dec 12:3xZ: drafts unchanged (fcb04ab); the one draft not on main stays in #384 under the owner's line D. Nothing to package.",
+    "last_checked_utc": "2026-12-27T23:58Z",
+    "next_check_utc": "2026-12-28T11:58Z",
+    "last_result": "27 Dec 23:5xZ: of the 20 drafts not on main, 19 are on the publish batch branch (ACQ-1890, head ab6dfcf, 26 pages with the two built there today); the 20th stays in #384 under line D. Nothing new to package before the 28 Dec cut.",
     "last_added": 0
    },
    {
@@ -63184,9 +63192,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-27T12:27Z",
-    "next_check_utc": "2026-12-28T00:27Z",
-    "last_result": "27 Dec 12:3xZ: drafts head still fcb04ab (26 Dec 00:44Z); no new draft slug since the 00:0xZ pass. Nothing to review.",
+    "last_checked_utc": "2026-12-27T23:58Z",
+    "next_check_utc": "2026-12-28T11:58Z",
+    "last_result": "27 Dec 23:5xZ: drafts head 522b3ef; 20 guides on drafts not on main, every one with a packet in ops/reviews/. Nothing to review.",
     "last_added": 0
    },
    {
@@ -63199,9 +63207,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-27T12:27Z",
-    "next_check_utc": "2026-12-28T00:27Z",
-    "last_result": "27 Dec 12:3xZ: main moved 3be5d41 -> 5bf4b33 (#569). Its build-guides.py diff (16+/41-) removes the tour line from 24 guides and rewrites one section heading and paragraph of check-illinois-inspection-records; no figure, deadline, quotation or eligibility rule changed. Nothing to audit anew.",
+    "last_checked_utc": "2026-12-27T23:58Z",
+    "next_check_utc": "2026-12-28T11:58Z",
+    "last_result": "27 Dec 23:5xZ: main moved 5bf4b33 -> 9bf983b (#576): build-guides.py diff (56 changed lines) adds the emailed-question line and its privacy wording; no figure, deadline, quotation or eligibility rule changed. Nothing to audit anew.",
     "last_added": 0
    },
    {
@@ -63358,6 +63366,10 @@
    }
   ],
   "sweep_log": [
+   "2026-12-27T23:58Z asset-gaps +0: 27 Dec 23:5xZ: the fire payload carries the 23 Dec Search Console read already used; build order 4 (private row recf3RYxLGrB3tuNa) checked the choosing questio…",
+   "2026-12-27T23:58Z live-accuracy +0: 27 Dec 23:5xZ: main moved 5bf4b33 -> 9bf983b (#576): build-guides.py diff (56 changed lines) adds the emailed-question line and its privacy wording; no figure,…",
+   "2026-12-27T23:58Z publish-ready +0: 27 Dec 23:5xZ: of the 20 drafts not on main, 19 are on the publish batch branch (ACQ-1890, head ab6dfcf, 26 pages with the two built there today); the 20th sta…",
+   "2026-12-27T23:58Z draft-review +0: 27 Dec 23:5xZ: drafts head 522b3ef; 20 guides on drafts not on main, every one with a packet in ops/reviews/. Nothing to review.",
    "2026-12-27T23:05Z channel-yield +0: 27 Dec 23:1xZ: outcomes 21-27 Dec: 64 qualified visitors (search 11, facebook 6, referral 0, other 47), 0 tour-form views, 0 assessment starts, 0 inquiries; 3 …",
    "2026-12-27T18:56Z demand-questions +0: 27 Dec: answered by build order 3 (ACQ-1869; research/rule-question-build-order-3.md on drafts). 46 web searches on the questions families ask next after the p…",
    "2026-12-27T18:27Z search-console +0: 27 Dec 18:3xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read used on 25 and 26 Dec; the newest on fi…",
@@ -63413,11 +63425,7 @@
    "2026-12-23T00:49Z publish-ready +0: 23 Dec: the only drafts page with a publish-ready packet not on main is licensed-assisted-living-near-evanston-idph-list (PR #384, held for the owner's line D)…",
    "2026-12-23T00:49Z draft-review +0: 23 Dec: drafts holds one guide not on main, licensed-assisted-living-near-evanston-idph-list, with a packet on file (held for owner line D); memory-care-evanst…",
    "2026-12-23T00:49Z asset-gaps +0: 23 Dec 00:5xZ: no Search Console read newer than 19 Dec; the payload's 16 Dec queries with 5+ impressions each have an answering page on main (141 slugs), the …",
-   "2026-12-22T18:10Z search-console +0: 22 Dec 18:1xZ: newest reads are 19 Dec (20 Nov-17 Dec) and the 20 Dec totals note (12-18 Dec), both already used; the launch payload's read is 16 Dec (16 Nov-1…",
-   "2026-12-22T14:57Z demand-questions +0: 22 Dec 15:0xZ: three public-question searches in family wording (Illinois parent assisted living Dec 2026; spouse at home and nursing-home Medicaid; Q&A forum …",
-   "2026-12-22T13:31Z live-accuracy +1: 22 Dec 13:3xZ: quotecheck --all on main da6ff65 (main moved since 19 Dec): 35 rows not FOUND across 17 guides. Checked in a headless browser: Niles Township (6…",
-   "2026-12-22T13:18Z asset-gaps +0: 22 Dec 13:3xZ: local decision queries in the Search Console read on file (16 Dec payload and 19 Dec read): 'assisted living cost evanston il' (assisted-living-…",
-   "2026-12-22T13:18Z publish-ready +0: 22 Dec 13:2xZ: drafts pages with publish-ready packets not on main: memory-care-evanston (in today's package as #455) and licensed-assisted-living-near-evansto…"
+   "2026-12-22T18:10Z search-console +0: 22 Dec 18:1xZ: newest reads are 19 Dec (20 Nov-17 Dec) and the 20 Dec totals note (12-18 Dec), both already used; the launch payload's read is 16 Dec (16 Nov-1…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -84025,10 +84033,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-27T00:00Z",
-     "run": "cse_014eaiSdbki4th9wezL3tLtG",
+     "last_utc": "2026-12-27T23:56Z",
+     "run": "cse_014eaiSbCEZCXtdGonSz9XaM",
      "project": null,
-     "result": "Lab look, lens markets, 27 Dec 2026 (cse_014eaiSdbki4th9wezL3tLtG). Own narrowing, not tested before on this lens: families of an older parent who is a Holocaust survivor (Skokie, West Rogers Park, Evanston) at the point of moving to assisted living or a nursing home, with the question of what reparations do to Medicaid. Sources read today: cje.net/holocaustcommunityservices (Holocaust Community Services, CJE SeniorLife with the Jewish Federation: about 1,700 Chicagoland survivors aged 79 to 103, more than 90% from the former Soviet Union; financial help for food, medication and home care aft…",
+     "result": "Lens markets, 27 Dec 23:5xZ. Groups the lens names, checked against the 148 live guides on main: far away (senior-living-no-family-nearby-illinois), a couple with different needs (couple-different-care-needs-assisted-living-illinois), a veteran (va-aid-and-attendance-benefit, va-home-based-primary-care-and-aide, parent-losing-sight-medicare-va-illinois), another language (parent-limited-english-interpreter-illinois), a short stay (evanston-respite-care; a trial stay in assisted living has no official source found today, recorded as row 3 of build order 4), younger-onset and LGBTQ parents (pag…",
      "marker": null
     },
     "experiments": {
@@ -84089,6 +84097,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-27T23:56Z",
+     "run": "cse_014eaiSbCEZCXtdGonSz9XaM",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens markets, 27 Dec 23:5xZ. Groups the lens names, checked against the 148 live guides on main: far away (senior-living-no-family-nearby-illinois), a couple with different needs (couple-different-care-needs-assisted-living-illinois), a veteran (va-aid-and-attendance-benefit, va-home-based-primary-care-and-aide, parent-losing-sight-medicare-va-illinois), another language (parent-limited-english-interpreter-illinois), a short stay (evanston-respite-care; a trial stay in assisted living has no official source found today, recorded as row 3 of build order 4), younger-onset and LGBTQ parents (pages live): each has a page. Against the service area of 27 Dec: who-to-call pages exist for 17 towns; Glencoe and Kenilworth stay walled (403, ledger TOWN-PAGES); Lake Bluff, not screened before, is covered by the live lake-forest-who-to-call page (Shields Township, Dickinson Hall's lending for Lake Bluff residents), and Bannockburn is named on deerfield-who-to-call, so pages for them would be near-duplicates (as Highwood, dropped 25 Dec). Today's 68 local results pages show this guide in none of the first ten for '<kind> <town> il' in 17 towns: the unserved group is not a kind of family but every family searching a town's name with a kind of care, and that is the TOWN-PAGES and EASIER-LOCAL-SEARCHES plays already running and waiting on a Search Console read. Empty sprint: nothing new to build this week."
+    },
     {
      "utc": "2026-12-27T22:18Z",
      "run": "cse_014eaiSbZ8Q3oTBooDGhNwdH",
@@ -84818,22 +84838,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens experiments, 24 Dec 2026: read every row of ops/experiments.md for a read date that has come. Only X10 (one follow-up to resource-page offices) was due today: 4 follow-ups sent of 9 planned, 2 answers from a person, 0 placements among them (placement_watch.py today: 16 pages, 2 placements, both outside this test), 0 tagged visits. Verdict written in the row: answer rule met, placement rule not; method kept under EMAIL-VERIFY-LINE; no more of this test (pool used). The rest wait for their dates: X04 about 30 Dec, X03 31 Dec, X06 4 Jan, X13 28 days after live, X07 by 28 Feb. Nothing to build from this read."
-    },
-    {
-     "utc": "2026-12-24T16:19Z",
-     "run": "cse_014eaiSaf26GXTnB7VsfGHoi",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:482",
-      "pr:483",
-      "pr:484"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lens search-demand, 24 Dec 2026, on Make's Search Console read of 23 Dec (23 Nov-20 Dec, ops/research/gsc-2026-12-23-make.md) and the built pages on main dff9dff. Looked at clusters no live project covers: (1) facility complaints and abuse (complaint page 244 impressions, position 28; elder abuse 132, 34.8): the decision-stage part is 'idph complaint lookup' (13, 20.6), a family checking a facility; the complaint page linked the record-checking guide only three quarters down. Built: PR #484, a first-screen pointer (reader-verified). (2) Rides when a parent stops driving: no Search Console query yet, but none of the 16 who-to-call pages links the live transportation guide and Evanston's page had no rides section; the State agency's verify answer of 24 Dec added the missing prior-approval step. Built: PR #482 (three guides) and PR #483 (Evanston section). Left: Medicare-and-assisted-living (969 impressions, position 45.7) and VA caregiver (510, 51.0) sit with PJ01 and earlier passes; nothing new to add from this read. Read again at the first Search Console read whose period ends after 27 Dec: clicks on the complaint page and impressions of the record guide; visits to the transportation guide from the Evanston page."
     }
    ],
    "lenses": [
@@ -84984,9 +84988,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
+    "empty_streak": 3,
     "empty_minutes": 1,
-    "last_utc": "2026-12-27T22:18Z",
+    "last_utc": "2026-12-27T23:56Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
