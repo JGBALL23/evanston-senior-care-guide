@@ -671,6 +671,22 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-28T14:00Z",
    "found_utc": "2026-12-27T20:00Z"
+  },
+  {
+   "id": "ACQ-1917",
+   "title": "AFTER MERGE OF PACKAGE #572 (27 Dec): sort out what it contained. #572 with #570 and #571 merged 27 Dec 15:19Z; live.json shows main 205e64c published 15:32Z after merge. Confirm each contained change is live on the site (curl one page each changed against main's _dist), update any waiting task or owner_review_needed line tied to these merges with a dated read, and note the result in the package record.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:572",
+   "priority": 1,
+   "done_when": "Every PR in contains is confirmed merged and live or named; waiting tasks tied to these merges are updated with dated reads.",
+   "task": "AFTER MERGE OF PACKAGE #572 (27 Dec): sort out what it contained. #572 with #570 and #571 merged 27 Dec 15:19Z; live.json shows main 205e64c published 15:32Z after merge. Confirm each contained change is live on the site (curl one page each changed against main's _dist), update any waiting task or owner_review_needed line tied to these merges with a dated read, and note the result in the package record.",
+   "evidence": "gh api pulls/572, /570, /571: merged 2026-12-27T15:19Z; ops/live.json main 205e64c published 15:32Z with merges [572].",
+   "expected_tour_acquisition_value": "Low directly; keeps the record of what is live true so later pages and the package build on the right state.",
+   "executor": "worker",
+   "status": "ready",
+   "found_utc": "2026-12-27T21:37Z"
   }
  ],
  "completed": [
@@ -50689,12 +50705,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdzYvW9x7Knqvx7joa",
-   "utc": "2026-12-27T21:34Z",
+   "utc": "2026-12-27T21:37Z",
    "since_utc": "2026-12-27T21:34Z",
-   "stock_ready_start": 65
+   "stock_ready_start": 65,
+   "time_s": {
+    "monitor": 187
+   },
+   "mark_utc": "2026-12-27T21:37:07Z"
   },
   "monitor": {
-   "last_utc": "2026-12-27T08:14Z"
+   "last_utc": "2026-12-27T21:37Z"
   },
   "sessions": [
    {
@@ -61885,7 +61905,8 @@
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
-   "supervisor_note": "2026-12-24T15:17Z merged by the supervising session at the cut's own head 2ea44485 (main 9a1335e0; merge commit dff9dffd; tree fad23c84 = the tree its suites, browser gate, quotation and number checks ran on); live by 15:36Z. It carried #479, #474, #475, #476, #477 and #478. PACKAGES ARE MERGED BY THE SUPERVISING SESSION under the owner's standing yes, at the day block or whenever a verified cut stands; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same."
+   "supervisor_note": "2026-12-24T15:17Z merged by the supervising session at the cut's own head 2ea44485 (main 9a1335e0; merge commit dff9dffd; tree fad23c84 = the tree its suites, browser gate, quotation and number checks ran on); live by 15:36Z. It carried #479, #474, #475, #476, #477 and #478. PACKAGES ARE MERGED BY THE SUPERVISING SESSION under the owner's standing yes, at the day block or whenever a verified cut stands; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same.",
+   "merged_utc": "2026-12-27T15:19Z"
   },
   "next_discovery": "Next: the sweeps from 22:30Z, the rest of build order 3 (ACQ-1869; ILGA rows by the main-branch route on the batch branch), and at the 28 Dec 14:00Z cut the batch PR question for 23 verified pages (ACQ-1890). Waiting on Joseph: lines C and D (#384 and the line D PRs), line F, the ACQ-1851 desk card, and the holds in the private table.",
   "addenda": [
@@ -62088,11 +62109,10 @@
     "open_prs": [
      518,
      560,
-     571,
      574,
      575
     ],
-    "owner_open": 14,
+    "owner_open": 13,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-27T20:54Z",
     "last_plan_result": "Looked at the build lane against the open play ILLINOIS-RULE-QUESTIONS. Its remaining work is the unbuilt rows of research/rule-question-build-order-3.md, which ACQ-1869 (ready) already holds; 10 pages were built and read from it this session. Rows still open and buildable from allowed hosts: 26 (M…",
@@ -62109,9 +62129,7 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     572
-    ],
+    "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-27T20:54Z",
@@ -62233,6 +62251,24 @@
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-12-27",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 70,
+    "by_source": {
+     "facebook": 12,
+     "referral": 0,
+     "search": 11,
+     "other": 47
+    },
+    "inquiries": 0,
+    "tour_form_views": 0,
+    "org_replies_total": 61,
+    "placements_live_total": 2,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-12-27T21:37Z"
+   },
    {
     "to": "2026-12-26",
     "days": 7,
@@ -62669,24 +62705,6 @@
     "placements_live_total": 0,
     "tours_confirmed": "unverified",
     "recorded_utc": "2026-11-26T17:33Z"
-   },
-   {
-    "to": "2026-11-25",
-    "days": 7,
-    "days_with_rows": 4,
-    "qualified_visitors": 19,
-    "by_source": {
-     "facebook": 11,
-     "referral": 0,
-     "search": 2,
-     "other": 6
-    },
-    "inquiries": 0,
-    "tour_form_views": 0,
-    "org_replies_total": 0,
-    "placements_live_total": 0,
-    "tours_confirmed": "unverified",
-    "recorded_utc": "2026-11-26T00:26Z"
    }
   ],
   "log": [
