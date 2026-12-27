@@ -16818,7 +16818,8 @@ GUIDES = [
         "bridge": ("Knowing the hospice rules settles the paperwork; it does not settle what care and "
                    "setting your parent needs once hospice ends."),
         "answer": ("<strong>Your parent can stop at any time, switch once each benefit period, and "
-                   "challenge a discharge.</strong> Medicare&rsquo;s hospice booklet (March 2026) says: "
+                   "ask for a fast review if the hospice says they no longer qualify because their "
+                   "condition has improved.</strong> Medicare&rsquo;s hospice booklet (March 2026) says: "
                    "&ldquo;You always have the right to stop hospice care at any time.&rdquo; and "
                    "&ldquo;You have the right to change your hospice provider once during each benefit "
                    "period.&rdquo; If the hospice provider or doctor believes your parent is no longer "
@@ -16851,7 +16852,9 @@ GUIDES = [
                 "<li><strong>In a Medicare Advantage Plan:</strong> the booklet says a person who was "
                 "in a plan when hospice started can stay in it while getting hospice care as long as "
                 "they keep paying its premiums, and can continue to get Medicare coverage from the "
-                "plan after stopping hospice care.</li>"
+                "plan after stopping hospice care. Medicare.gov adds: &ldquo;If you decide to leave "
+                "hospice care, your plan will start again the first day of the following "
+                "month.&rdquo;</li>"
                 "</ul>",
             ]),
             ("Switching to another hospice", [
@@ -16865,6 +16868,10 @@ GUIDES = [
                 "enough to end eligibility, ask the hospice for the notice that explains the right to "
                 "an expedited review by a BFCC-QIO; the booklet says that if you don&rsquo;t get this "
                 "notice, ask for it, and that it lists the BFCC-QIO&rsquo;s contact information. The "
+                "Medicare.gov&rsquo;s hospice page also says: &ldquo;If your doctor determines your life "
+                "expectancy is no longer 6 months or less, the hospice may discharge you until your "
+                "doctor certifies again that you&rsquo;re terminally ill (with a life expectancy of 6 "
+                "months or less).&rdquo; The "
                 "booklet says the BFCC-QIO is administered for Medicare by Livanta or Acentra "
                 "depending on the state, so check the notice for the right one. You can also call "
                 "1-800-MEDICARE (1-800-633-4227); TTY users can call 1-877-486-2048.</p>",
