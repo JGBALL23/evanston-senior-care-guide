@@ -1476,10 +1476,32 @@ check("the notice says what a host request log records",
   /IP address/.test(priv) && /kind of browser/.test(priv));
 check("the notice names Google Fonts as the typeface provider",
   priv.indexOf("Google Fonts") !== -1);
+/* 27 Dec 2026, disclosure only: the list also names the provider of the mailbox
+   the notification email arrives in and the maker of the AI assistant that keeps
+   watch on that mailbox, so the count is four. The notice describes what is
+   done; nothing in the handling changed. */
 check("the outside-companies count includes Google",
-  priv.indexOf("Three outside companies are involved") !== -1 &&
+  priv.indexOf("Four outside companies are involved") !== -1 &&
+  priv.indexOf("Three outside companies") === -1 &&
   priv.indexOf("Two outside companies") === -1 &&
   /<li><strong>Google Fonts<\/strong> serves the typeface/.test(priv));
+{
+  const flatM = priv.replace(/<!--[\s\S]*?-->/g, " ").replace(/\s+/g, " ");
+  const list = (flatM.match(/Four outside companies are involved, and no others:<\/p> <ul class="res__list">[\s\S]*?<\/ul>/) || [""])[0];
+  check("the list of outside companies has one entry each for the host, the email provider, the mailbox and its watch, the request log and the typeface",
+    (list.match(/<li>/g) || []).length === 5 &&
+    ["<strong>Netlify</strong>", "<strong>Resend</strong>", "<strong>Google</strong>", "<strong>Anthropic</strong>", "<strong>Google Fonts</strong>"]
+      .every((w) => list.indexOf(w) !== -1));
+  check("the notice says who provides the mailbox of the notification and what watches it",
+    list.indexOf("<strong>Google</strong> provides the mailbox that notification email arrives in") !== -1 &&
+    list.indexOf("<strong>Anthropic</strong> makes the AI assistant (Claude) that the person who runs this guide uses to run it") !== -1 &&
+    list.indexOf("The assistant keeps watch on that mailbox so that he is told when a notification has arrived, which means it can see that email.") !== -1);
+  check("the notice says what the watch does not do, and whose terms apply",
+    list.indexOf("It notes only that one arrived and when. It does not contact you and does not pass your details to anyone.") !== -1 &&
+    list.indexOf("Google and Anthropic process the email under their own terms, which this site does not control.") !== -1);
+  check("the retention paragraph names the mailbox provider",
+    flatM.indexOf("That message sits in his mailbox, which Google provides, and with the email provider, Resend") !== -1);
+}
 check("the notice handles a visitor who reached the form without the assessment",
   (priv.match(/if you took the six questions/g) || []).length >= 2 &&
   /reached directly from a guide/.test(priv) &&
