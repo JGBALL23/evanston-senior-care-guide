@@ -656,46 +656,6 @@
    "found_utc": "2026-12-27T17:55Z"
   },
   {
-   "id": "ACQ-1867",
-   "task": "THE QUESTION LINE IN THE SENDS OF 28 DEC AND AFTER, WHERE IT FITS. From the deploy of site pull request #576 a family can email the guide a question and get an answer that points to the page or the public office that answers it. The ready items that go to organisations whose staff are asked such questions say nothing about it. (a) ADD ONE SENTENCE to each ready text of the classes 'answerer to listing', 'organisations with an audience of families', 'congregation', 'newsletter_item' and to the desk-card messages, where it fits the reader, and to no other class: 'A family with a question the guide's pages do not answer can email it to hello@evanstonseniorcareguide.com and gets an answer that points to the page or the public office that answers it.' Nothing else in a text changes; a verification request stays a verification request and gets no such sentence. Keep each item's text of today in the item (text_before) and mark it: the changed text goes out only if #576 is live on the item's day; otherwise the text of today goes out. Run disclosure_check on every changed text and stock_check over the stock, and write the results into the items. (b) /for-organizations/ tells an organisation what it can hand a family; one sentence there with the same content, as a review pull request against main for the next package, with the reader's check. Do (a) before the send pass of 28 Dec (14:30Z); (b) follows.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "audit",
-   "key": "question-line-in-sends-20261228",
-   "priority": 1,
-   "evidence": "ops/growth.json ready: 65 items, 48 for 28 Dec; by class: answerer to listing 15, congregation 5, newsletter_item 2, organisations with an audience of families 2. Helper outcomes: 592 referral emails, 61 replies, 2 live placements, 0 inquiries. owner_decisions 2026-12-27T17:13Z (row id there).",
-   "expected_tour_acquisition_value": "These sends reach people whom families ask every week. A sentence they can repeat at a desk gives them something to hand on besides a link, and each question that follows is an inquiry.",
-   "executor": "worker (texts, checks, the review pull request) and supervising session (sending, merging)",
-   "done_when": "Every ready item of the named classes dated 28 Dec or later carries the sentence with a fresh check result and its text_before, or a one-line reason why it does not fit; the review pull request for /for-organizations/ is open with its reader's check.",
-   "status": "ready",
-   "found_utc": "2026-12-27T17:55Z"
-  },
-  {
-   "id": "ACQ-1868",
-   "task": "ORGANISATIONS THAT ALREADY ANSWERED: ONE NOTE ABOUT THE QUESTION LINE, IN THEIR OWN THREAD. 61 organisations have replied to the guide and two list it. SELECT from the reply record only those whose reply shows that they pass information to families or listed or handed on the guide, and that did not decline or opt out; an organisation of a held class (hospital and rehabilitation discharge staff, other senior living communities) is left out, and so is any organisation for which one more message would break the outreach annex's rules. For each, prepare ONE short reply in its thread as a reply_draft item (plain text in ops/proposals/, checked with disclosure_check --kind reply): thanks for what they did, by its fact; then that a family with a question the pages do not answer can now email hello@evanstonseniorcareguide.com and gets an answer that points to the page or the public office that answers it; that the desk card for their kind of question stands at /for-organizations/. No ask, no second topic. Date the items for the first working days of January (4 and 5 Jan), when offices are open again. AT MOST 15; fewer if fewer fit. Write the list of those left out with the reason in one line each (no names of persons).",
-   "workstream": "acquisition",
-   "lane": "partnerships",
-   "source": "audit",
-   "key": "question-line-warm-notes-20270104",
-   "priority": 2,
-   "evidence": "Helper outcomes: 61 organisation replies to 592 emails, 2 live placements, 0 inquiries. The operator's reply record in ops/growth.json and ops/operator/answerers.md. owner_decisions 2026-12-27T17:13Z (row id there).",
-   "expected_tour_acquisition_value": "An organisation that already answered is the likeliest to repeat one sentence to a family. The aim is the first organisations that send families on without being reminded.",
-   "executor": "worker (selection, texts, checks) and supervising session (sending)",
-   "done_when": "Up to 15 checked reply_draft items dated 4 or 5 Jan 2027 with their thread subjects, and the list of those left out with reasons; nothing is sent by the worker.",
-   "not_before_utc": "2026-12-27T17:00Z",
-   "experiment": {
-    "hypothesis": "An organisation that has already answered passes on a sentence a family can act on (email a question) more readily than a link to a guide.",
-    "evidence": "2 placements from 592 first emails; 61 replies. No note of this kind has gone out; the question line did not exist.",
-    "test": "One in-thread note to at most 15 organisations that answered and pass information to families, on 4 and 5 Jan 2027.",
-    "metric": "Questions from families that name the organisation or arrive through its tagged link, and replies that say the sentence or the card is in use; today 0.",
-    "read_when": "21 days after the sends (26 Jan 2027).",
-    "stop_rule": "No question and no such reply from any of them by the read: the note is not repeated to other pools.",
-    "scale_rule": "Two or more organisations in use, or one question through them: the same note to the rest of the organisations that answered, in their threads; what holds the volume is one note per organisation."
-   },
-   "status": "ready",
-   "found_utc": "2026-12-27T17:55Z"
-  },
-  {
    "id": "ACQ-1869",
    "task": "BUILD ORDER 3 FOR THE RULE-QUESTION PAGES, NOW, AND THE PAGES FROM IT. The series ILLINOIS-RULE-QUESTIONS has worked through its two build orders (40 rows of 24 Dec, 12 rows of study 2) in three days and now waits for a Search Console read on or after 23 Jan. That wait rests on an unknown the site's own record has answered: about forty pages of this kind, published on this young domain, stood in the first ten in the week to 22 Dec and brought 14 of the week's 16 clicks (ops/research/gsc-2026-12-24-chrome.md). The play's scale rule is rewritten in the ledger (27 Dec): the series continues while new rows exist. STEP 1, THE ORDER (ops/research/build-order-3-2026-12-27.md): 40 rows or more, found by two lenses the earlier orders did not use. (A) SIBLINGS OF THE PAGES THAT ALREADY WIN: for each page that stood in the first ten in the read of 24 Dec, the related questions and searches a results page shows for its own query (read that day, the query and date kept; no names, no posts): a question a family asks next that no page answers in its own words. (B) SUBJECTS THAT HAVE ONLY A SECTION: subjects the earlier studies dropped as 'covered' because a long guide mentions them (for example observation status and the three-day rule, what the spouse at home keeps under Medicaid, the personal needs allowance, an arbitration clause in a nursing home contract, the senior exemption and freeze), where families search the subject in its own words and the first results page has no Illinois page that answers it from the rule. For those a page of its own, with the long guide linking to it, is not a duplicate: say for each row what the new page holds that the section does not. EACH ROW: the question in a family's words; the official source opened that day; the nearest live page and why it does not answer; the lens and its evidence; the stage of the family. Drop a row that has no official source to read or that would only repeat a live page, and say so. STEP 2, THE PAGES: in the order's sequence, each through the usual route (build, an independent reader, the scope check, the publish batch). No number a day is asked for: as many as pass their reader. Every page carries the question line from the template once site pull request #576 is merged. STEP 3: at the read of 23 Jan the rows of 24 to 26 Dec are judged as planned and the order is re-sorted by what they show; the stop rule of the play is unchanged.",
    "workstream": "acquisition",
@@ -48555,6 +48515,61 @@
    "lesson": "Every group day to 9 Jan was already planned, so an experiment needs a displacement for each post. Making each one conditional on the deploy keeps the earlier plan as the fallback.",
    "done_utc": "2026-12-27T18:15Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1867",
+   "task": "THE QUESTION LINE IN THE SENDS OF 28 DEC AND AFTER, WHERE IT FITS. From the deploy of site pull request #576 a family can email the guide a question and get an answer that points to the page or the public office that answers it. The ready items that go to organisations whose staff are asked such questions say nothing about it. (a) ADD ONE SENTENCE to each ready text of the classes 'answerer to listing', 'organisations with an audience of families', 'congregation', 'newsletter_item' and to the desk-card messages, where it fits the reader, and to no other class: 'A family with a question the guide's pages do not answer can email it to hello@evanstonseniorcareguide.com and gets an answer that points to the page or the public office that answers it.' Nothing else in a text changes; a verification request stays a verification request and gets no such sentence. Keep each item's text of today in the item (text_before) and mark it: the changed text goes out only if #576 is live on the item's day; otherwise the text of today goes out. Run disclosure_check on every changed text and stock_check over the stock, and write the results into the items. (b) /for-organizations/ tells an organisation what it can hand a family; one sentence there with the same content, as a review pull request against main for the next package, with the reader's check. Do (a) before the send pass of 28 Dec (14:30Z); (b) follows.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "audit",
+   "key": "question-line-in-sends-20261228",
+   "priority": 1,
+   "evidence": "ops/growth.json ready: 65 items, 48 for 28 Dec; by class: answerer to listing 15, congregation 5, newsletter_item 2, organisations with an audience of families 2. Helper outcomes: 592 referral emails, 61 replies, 2 live placements, 0 inquiries. owner_decisions 2026-12-27T17:13Z (row id there).",
+   "expected_tour_acquisition_value": "These sends reach people whom families ask every week. A sentence they can repeat at a desk gives them something to hand on besides a link, and each question that follows is an inquiry.",
+   "executor": "worker (texts, checks, the review pull request) and supervising session (sending, merging)",
+   "done_when": "Every ready item of the named classes dated 28 Dec or later carries the sentence with a fresh check result and its text_before, or a one-line reason why it does not fit; the review pull request for /for-organizations/ is open with its reader's check.",
+   "status": "done",
+   "found_utc": "2026-12-27T17:55Z",
+   "result": "(a) 22 ready items sent from 28 Dec on now carry question_line: ans-0101 to ans-0115 (both variants where a note has two), the five congregation emails em-1216g06 and em-1224cg01/02/06/07, and the dementia-programme emails em-1228icrn01 and em-1228cpledg01. Each item holds text_before (today's text) and text_with_question_line (one added sentence before 'Nothing is needed back.', or before the default line where there is none). The rule: send the changed text only if #576 is live on the send day. disclosure_check passes on every changed text. stock_check: 25 checked, 0 problems. Not changed, with reasons: nl-host (no text found) and np-1209a (a city-desk tip whose text already fails the opt-out check). NEXT.md section 2 tells the operator. (b) Review PR #578 adds one plain-text sentence to /for-organizations/, stacked on #576 and linking /privacy.html#questions. On that head: test.js 866/866, check-guides.js 12820/0, and the tour, ref and printable suites pass. The independent reader (an agent in this session) found 0 faults: 'Corrections verified' (ops/reviews/for-orgs-question-line-578.md).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #578 (head 8770d3a4); ops/growth.json question_line on 22 items, commit 5e27a54"
+   },
+   "lesson": "Each answerer section in the proposal file holds two fenced texts under ### headings. stock_check.section() only splits at '## ', so for a ### file it returns the rest of the file; split at any heading to get one item's texts.",
+   "done_utc": "2026-12-27T18:26Z"
+  },
+  {
+   "id": "ACQ-1868",
+   "task": "ORGANISATIONS THAT ALREADY ANSWERED: ONE NOTE ABOUT THE QUESTION LINE, IN THEIR OWN THREAD. 61 organisations have replied to the guide and two list it. SELECT from the reply record only those whose reply shows that they pass information to families or listed or handed on the guide, and that did not decline or opt out; an organisation of a held class (hospital and rehabilitation discharge staff, other senior living communities) is left out, and so is any organisation for which one more message would break the outreach annex's rules. For each, prepare ONE short reply in its thread as a reply_draft item (plain text in ops/proposals/, checked with disclosure_check --kind reply): thanks for what they did, by its fact; then that a family with a question the pages do not answer can now email hello@evanstonseniorcareguide.com and gets an answer that points to the page or the public office that answers it; that the desk card for their kind of question stands at /for-organizations/. No ask, no second topic. Date the items for the first working days of January (4 and 5 Jan), when offices are open again. AT MOST 15; fewer if fewer fit. Write the list of those left out with the reason in one line each (no names of persons).",
+   "workstream": "acquisition",
+   "lane": "partnerships",
+   "source": "audit",
+   "key": "question-line-warm-notes-20270104",
+   "priority": 2,
+   "evidence": "Helper outcomes: 61 organisation replies to 592 emails, 2 live placements, 0 inquiries. The operator's reply record in ops/growth.json and ops/operator/answerers.md. owner_decisions 2026-12-27T17:13Z (row id there).",
+   "expected_tour_acquisition_value": "An organisation that already answered is the likeliest to repeat one sentence to a family. The aim is the first organisations that send families on without being reminded.",
+   "executor": "worker (selection, texts, checks) and supervising session (sending)",
+   "done_when": "Up to 15 checked reply_draft items dated 4 or 5 Jan 2027 with their thread subjects, and the list of those left out with reasons; nothing is sent by the worker.",
+   "not_before_utc": "2026-12-27T17:00Z",
+   "experiment": {
+    "hypothesis": "An organisation that has already answered passes on a sentence a family can act on (email a question) more readily than a link to a guide.",
+    "evidence": "2 placements from 592 first emails; 61 replies. No note of this kind has gone out; the question line did not exist.",
+    "test": "One in-thread note to at most 15 organisations that answered and pass information to families, on 4 and 5 Jan 2027.",
+    "metric": "Questions from families that name the organisation or arrive through its tagged link, and replies that say the sentence or the card is in use; today 0.",
+    "read_when": "21 days after the sends (26 Jan 2027).",
+    "stop_rule": "No question and no such reply from any of them by the read: the note is not repeated to other pools.",
+    "scale_rule": "Two or more organisations in use, or one question through them: the same note to the rest of the organisations that answered, in their threads; what holds the volume is one note per organisation."
+   },
+   "status": "done",
+   "found_utc": "2026-12-27T17:55Z",
+   "result": "Three in-thread reply_draft items are ready for 4 and 5 Jan 2027 (ops/proposals/question-line-answerers-2027-01.md): q-0104hco (Home Care Ombudsman Program), q-0105ltco (Office of the State Long-Term Care Ombudsman) and q-0105dhh (Deaf and Hard of Hearing Commission). Each one thanks the office for what it did in December, checked on the live page on 27 Dec; tells it a family can now email a question to hello@; and names the desk card on /for-organizations/ with a tagged link. There is no ask. disclosure_check --kind reply PASS, 133 to 162 words. Each is sent only if #576 is live. Fewer than 15, because the 15 ans recipients already get the sentence in their notes of 28 to 30 Dec (ACQ-1867). Of the rest, the others were left out with a one-line reason each: an unanswered earlier message of ours, a reply still pending from them, a declined, no email thread, a State program or regulator, a business with no sign that it passes information on, or a note already due in the same week. No held class was considered. Nothing sent.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/question-line-answerers-2027-01.md; growth.json q-0104hco, q-0105ltco, q-0105dhh"
+   },
+   "lesson": "The pool of repliers who pass information on overlaps almost entirely with the ans notes of 28 Dec. The note's value depends on the sentence being new to the reader.",
+   "done_utc": "2026-12-27T18:26Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -48565,7 +48580,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1866 done 2026-12-27T18:15Z: Three question-offer post texts (no link) and the public comment-reply shape are ready in ops/growth.json: fb-wil-1228-q (Wilmette, Mon 28 Dec after 16:10Z, a …",
+ "last_verified_action": "ACQ-1868 done 2026-12-27T18:26Z: Three in-thread reply_draft items are ready for 4 and 5 Jan 2027 (ops/proposals/question-line-answerers-2027-01.md): q-0104hco (Home Care Ombudsman Program), q…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49663,17 +49678,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T18:23Z",
+   "utc": "2026-12-27T18:26Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
-   "productive_min": 3,
+   "productive_min": 4,
    "deliverables": [
-    "post_text:ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1"
+    "post_text:ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1",
+    "pr:PR #578 (head 8770d3a4); ops/growth.json question_line on 22 items, commit 5e27a54",
+    "email_draft:ops/proposals/question-line-answerers-2027-01.md; growth.json q-0104hco, q-0105ltco, q-0105dhh"
    ],
    "time_s": {
-    "tasks": 235
+    "tasks": 877
    },
-   "mark_utc": "2026-12-27T18:15:55Z"
+   "mark_utc": "2026-12-27T18:26:37Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
