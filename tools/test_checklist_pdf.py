@@ -8,8 +8,8 @@ Needs poppler-utils (pdfinfo, pdftotext). Checks: one US Letter page; exactly th
 Care Compare, IDPH assisted living page), none with a query string; each link box covers its printed words and
 no others; the official URLs match the ones the guides cite; the footer is the default line and the sentence
 that the checklist ranks no community; no community named, nothing about the author and no tour request anywhere;
-nothing is printed below the footer; every word outside the footer paragraph stands where it stood in the file
-published before the change; no font was added; the link script leaves the file as it is. Exit 0 on pass.
+nothing is printed below the footer; the contract box names its law (210 ILCS 9/90) word for word; every
+other word outside the footer paragraph stands where it stood in the file published before the change; no font was added; the link script leaves the file as it is. Exit 0 on pass.
 """
 import html, os, re, shutil, subprocess, sys, tempfile
 
@@ -29,6 +29,13 @@ FOOTER = DEFAULT + " It ranks no community: use it on every tour. Educational on
 # Words that may not be printed anywhere on a general printable.
 GONE = re.compile(r"westminster|presbyterian|employee|employ|where the author works|where i work|want a tour|ask online", re.I)
 FOOT_LEFT, FOOT_TOP = 260.0, 700.0   # the footer paragraph is the text right of and below this point (pt, from the top)
+# 27 Dec 2026 (ACQ-1859, reader check C1 in ops/reviews/desk-card-tour-checklist.md on the loop branch): the
+# contract box of the bottom band (right of x 355 pt, between 640 and 690 pt from the top) now names the law it
+# rests on, 210 ILCS 9/90, the Assisted Living and Shared Housing Act (tools/checklist_contract_line_pdf.py).
+# It is checked word for word on its own below; every other word is still compared with the old file.
+BOX = lambda w: w[0] >= 355.0 and 640.0 <= w[1] <= 690.0
+CONTRACT = ("Illinois assisted living law: the contract must state the base rate, extra-service fees and "
+            "whether the community fee is refundable.")
 fails = 0
 
 
@@ -102,6 +109,11 @@ foot = [(t, w) for t, w in words if w[0] >= FOOT_LEFT and w[1] >= FOOT_TOP]
 foot_text = " ".join(t for t, w in sorted(foot, key=lambda x: (round(x[1][1]), x[1][0])))
 check("the footer is the default line, then that the checklist ranks no community, then the advice line",
       foot_text == FOOTER, foot_text)
+box = " ".join(t for t, w in sorted([(t, w) for t, w in words if BOX(w)], key=lambda x: (round(x[1][1]), x[1][0])))
+check("the contract box names the law it rests on, word for word", box == CONTRACT, box)
+check("the unscoped contract line is gone", "Illinois law: the contract" not in " ".join(text.split()))
+check("the contract box keeps its three lines inside the band",
+      len({round(w[1]) for t, w in words if BOX(w)}) == 3 and max(w[2] for t, w in words if BOX(w)) <= 570)
 check("no community named, nothing about the author and no tour request anywhere on the page",
       GONE.search(" ".join(t for t, w in words)) is None, GONE.findall(" ".join(t for t, w in words)))
 check("the same holds for the text a search engine reads", GONE.search(" ".join(text.split())) is None)
@@ -122,7 +134,8 @@ with tempfile.TemporaryDirectory() as t:
     if src.returncode == 0:
         op = os.path.join(t, "old.pdf")
         open(op, "wb").write(src.stdout)
-        outside = lambda ws: [(tx, tuple(round(v, 1) for v in w)) for tx, w in ws if not (w[0] >= FOOT_LEFT and w[1] >= FOOT_TOP)]
+        outside = lambda ws: [(tx, tuple(round(v, 1) for v in w)) for tx, w in ws
+                              if not (w[0] >= FOOT_LEFT and w[1] >= FOOT_TOP) and not BOX(w)]
         old = words_of(op)
         check("every word outside the footer paragraph stands where it stood", outside(words) == outside(old),
               "%d words now, %d before" % (len(outside(words)), len(outside(old))))
@@ -131,6 +144,9 @@ with tempfile.TemporaryDirectory() as t:
     try:
         import pikepdf  # noqa: F401
         r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "checklist_footer_pdf.py"), cp], capture_output=True, text=True)
+        r2 = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "checklist_contract_line_pdf.py"), cp], capture_output=True, text=True,
+                            cwd=os.path.join(ROOT, "tools"))
+        check("the contract script leaves the committed file as it is", open(cp, "rb").read() == raw and "already rewritten" in r2.stdout, r2.stdout + r2.stderr)
         check("the footer script leaves the committed file as it is", open(cp, "rb").read() == raw and "already rewritten" in r.stdout, r.stdout + r.stderr)
     except ImportError:
         print("  --    the footer script was not re-run here (pikepdf is not installed)")
