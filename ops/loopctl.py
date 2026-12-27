@@ -863,7 +863,16 @@ def outcome_for_make(text, a, seen=None):
     characters the procedure allows for an outcome, so that nobody shortens it afterwards and cuts the ending
     off; the full text is in the session record."""
     m_ = operator_mark(a, seen)
-    return short(text or "", 250 - len(m_)) + m_
+    room_ = 250 - len(m_)
+    t_ = " ".join(str(text or "").split())
+    if len(t_) <= room_:
+        return t_ + m_
+    # Too long: the first clause is shortened and "; stopped: <reason>; resume: <condition>" is kept whole where it
+    # fits, because Make's usage-limit watch looks for the stop reason in this text.
+    i_ = t_.rfind("; stopped:")
+    if i_ > 0 and len(t_) - i_ <= room_ - 20:
+        return short(t_[:i_], room_ - (len(t_) - i_)) + t_[i_:] + m_
+    return short(t_, room_) + m_
 
 
 def title_of(task):
