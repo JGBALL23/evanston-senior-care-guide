@@ -20638,7 +20638,7 @@
   },
   {
    "type": "form_message",
-   "status": "hold",
+   "status": "ready",
    "source": "ACQ-1628 (verify-our-line, never-asked pool; cse_014eaiSf3scpLm3ecZUYqzhj)",
    "class": "verify-our-line",
    "version": "verify",
@@ -20661,8 +20661,9 @@
    "note": "Fields read 24 Dec: first and last name, email, identity (choose Other), department (choose PBV Moves & Wait list), telephone optional (leave empty), message. Our line re-read against the property page 24 Dec (holds; 'No Available Units'). Gmail both mailboxes, state.json, growth.json: no earlier contact. disclosure_check PASS; similarity_guard PASS.",
    "chars": 0,
    "positioning_edit": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC, ACQ-1810): the sentence describing the guide now says first what it helps a family do (owner, 25 Dec). Nothing else in the text changed.",
-   "hold_reason": "27 Dec 2026 05:30Z (audit session; replaces the note of 02:41Z): on hold until site pull request #570 is live. This request has to link the page its line stands on (line_on), and #570 removes the button under that page's short answer. Once #570 answers live, the supervising session sets this to ready in the same block; from then the check accepts a plain link to the line_on page for this item (python3 ops/operator/disclosure_check.py, --line-on; python3 ops/tools/stock_check.py reads line_on). The message's own text is unchanged.",
-   "line_on": "/guides/independent-living-evanston/"
+   "line_on": "/guides/independent-living-evanston/",
+   "released_utc": "2026-12-27T16:45Z",
+   "release_note": "27 Dec 2026 16:45Z (audit session, which had set the hold at 05:30Z): site pull request #570 is live since 15:31Z (deploy 6b312f590273f5949c081f6b, main 205e64c). Read on the live page between 16:41Z and 16:45Z: the button under the short answer is gone, the quoted line stands word for word. The text is unchanged; python3 ops/operator/disclosure_check.py check --kind form --line-on /guides/independent-living-evanston/ passes, and without --line-on it fails as it should. Not before 28 Dec 14:30Z, as set."
   },
   {
    "type": "email_draft",
