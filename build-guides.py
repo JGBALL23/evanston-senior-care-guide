@@ -15916,8 +15916,9 @@ GUIDES = [
                    "grievance&rdquo;, names a Grievance Official, and gives &ldquo;a reasonable expected "
                    "time frame for completing the review of the grievance&rdquo;. A grievance may be "
                    "filed orally or in writing, or anonymously, and the resident has the right to voice it "
-                   "&ldquo;without discrimination or reprisal&rdquo;. Outside the home, the state&rsquo;s "
-                   "24-hour Nursing Home Hotline is 800-252-4343."),
+                   "&ldquo;without discrimination or reprisal&rdquo;. Outside the home, the Illinois "
+                   "Department of Public Health&rsquo;s 24-hour Nursing Home Hotline, for nursing homes "
+                   "in Illinois, is 800-252-4343."),
         "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
         "body": [
             ("The rule, and which homes it covers", [
