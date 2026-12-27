@@ -51,3 +51,16 @@ Quotations checked: 7. Claims scope-checked: 20. Scope defects: 2. Corrections r
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections applied: drafts 6d10a3f, 2026-12-27, cse_014eaiSc2qXwuceBnybbNvx2 (corrections 1 and 2 in scope; the Illinois figure and IDHS citation were left out because dhs.state.il.us is not an allowed citation host on drafts; the page now says the federal rule does not give Illinois Medicaid's own limit; heading renamed as suggested).
+
+## Reader check 2026-12-27
+
+Checked drafts 6d10a3f in /tmp/reader-nursing-home-resident-trust-account-rules. quotecheck.py: 7 quotations, 7 found, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable. I downloaded the CMS PDF again (header "(Rev. 232; Issued: 07-23-25)") and reread F569. The internal link /guides/illinois-medicaid-long-term-care/ exists on origin/main.
+
+- Short answer: "…warn a Medicaid resident when the balance comes within $200 of the federal SSI resource limit for one person (a federal figure, not Illinois Medicaid's own limit), and hold a surety bond…". Source: CMS Appendix PP, F569, "§483.10(f)(10)(iv) Notice of certain balances": "The facility must notify each resident that receives Medicaid benefits— (A) When the amount in the resident's account reaches $200 less than the SSI resource limit for one person, specified in section 1611(a)(3)(B) of the Act". The page the guide links to on main says Illinois's own limit is different: the HFS rule 89 Ill. Adm. Code 120.382 leaves "$17,500 for a single person or married couple, along with any dependents" uncounted. Same scope (Medicaid residents of certified homes, a federal SSI figure, stated as not Illinois's limit).
+- Heading: "The warning near the SSI limit". Source: the same F569 heading, keyed to "the SSI resource limit for one person". Same scope.
+- "That threshold is the federal SSI limit, and the federal rule does not give Illinois Medicaid's own asset limit." Source: F569 (iv)(A)-(B) names only "the SSI resource limit for one person, specified in section 1611(a)(3)(B) of the Act". It gives no state figure, so the statement that the rule does not give one holds when checked against the rule as it reads today. Same scope. The sentence says plainly what the source leaves out, as rule (b) requires.
+- "So the notice is a warning about the SSI limit and does not by itself mark the Illinois Medicaid limit." Source: F569 (iv)(B): "reaches the SSI resource limit for one person, the resident may lose eligibility for Medicaid or SSI". On main, the linked Illinois Medicaid guide gives Illinois's separate $17,500 disregard (89 Ill. Adm. Code 120.382). Same scope.
+- Unchanged in this commit but rechecked: the first sentence of that section, with the quotation "may lose eligibility for Medicaid or SSI." It was FOUND, and the word for word text is at F569 (iv)(B). It is now followed in the same paragraph by the scope statement, so the earlier SCOPE DEFECT (Q7) is closed. No figure or source was added, so "read from the source listed above" is still accurate.
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (6d10a3f corrections 1 and 2, heading)
