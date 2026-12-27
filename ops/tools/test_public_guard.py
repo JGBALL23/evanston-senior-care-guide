@@ -226,6 +226,123 @@ for m in re.finditer(r'"((?:[^"\\\n]|\\.){12,})"', src):
             bad.append(m.group(1)[:80])
 expect("no fixed phrase of the helper is of the first tier", len(bad) <= 2, bad[:4])
 
+# ---- 9. the check at the moment of a push: the mode --push, and the hook the helper puts into a session's clone
+import argparse
+import importlib.util
+spec_ = importlib.util.spec_from_file_location("loopctl_for_test", os.path.join(ROOT, "ops", "loopctl.py"))
+L = importlib.util.module_from_spec(spec_)
+spec_.loader.exec_module(L)
+L.public_is_open = lambda: True          # the test does not depend on what this repository's own flag says
+far = tempfile.mkdtemp(prefix="guardremote-")
+near = tempfile.mkdtemp(prefix="guardclone-")
+try:
+    subprocess.run(["git", "init", "-q", "--bare", far], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+
+    def ngit(*a):
+        return subprocess.run(["git"] + list(a), cwd=near, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+
+    def nput(rel, text):
+        full = os.path.join(near, rel)
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        with io.open(full, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(text)
+
+    def remote_head():
+        return subprocess.run(["git", "rev-parse", "-q", "--verify", "refs/heads/work"], cwd=far, stdout=subprocess.PIPE).stdout.decode().strip()
+
+    def push():
+        before_ = remote_head()
+        r_ = ngit("push", "-q", "origin", "HEAD:refs/heads/work")
+        went_ = r_.returncode == 0 and remote_head() != before_
+        ngit("fetch", "-q", "origin")
+        return went_, r_
+
+    def push_mode():
+        r_ = subprocess.run([sys.executable, "-I", "-B", os.path.join(near, "ops", "tools", "public_guard.py"), "--push"],
+                            cwd=near, stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=dict(os.environ))
+        return r_.returncode, json.loads(r_.stdout.decode("utf-8"))
+
+    ngit("init", "-q"); ngit("config", "user.email", "t@example.org"); ngit("config", "user.name", "t")
+    ngit("remote", "add", "origin", far)
+    os.makedirs(os.path.join(near, "ops", "tools"))
+    shutil.copy(os.path.join(HERE, "public_guard.py"), os.path.join(near, "ops", "tools", "public_guard.py"))
+    nput("ops/public.json", '{"public": true}\n')
+    nput("ops/esc-tour-loop.json", "{}\n")
+    nput("ops/reviews/a.md", "# Review\n\nLinks checked 16:02Z, all 200.\n")
+    ngit("add", "-A"); ngit("commit", "-q", "-m", "base")
+    went, r = push()
+    expect("push: before the hook is there a push goes through", went, r.stderr[:200])
+
+    a_ = argparse.Namespace(loop=os.path.join(near, "ops", "esc-tour-loop.json"))
+    note = L.install_push_check(a_)
+    hook = os.path.join(near, ".git", "hooks", "pre-push")
+    expect("hook: put into the clone and executable", os.path.isfile(hook) and os.access(hook, os.X_OK) and "stops a push" in str(note), note)
+    expect("hook: a second call finds it in place", L.install_push_check(a_) == "in place")
+    expect("hook: no clone, nothing to say", L.install_push_check(argparse.Namespace(loop=os.path.join(tempfile.gettempdir(), "no-such-dir", "ops", "x.json"))) is None)
+
+    nput("ops/reviews/a.md", "# Review\n\nLinks checked 16:02Z, all 200.\nPDF date read: 11 Nov 2026.\n")
+    ngit("add", "-A"); ngit("commit", "-q", "-m", "review: the file's date")
+    went, r = push()
+    expect("hook: a plain commit is pushed", went, r.stderr[:300])
+
+    nput("ops/reviews/a.md", "# Review\n\nLinks checked 16:02Z, all 200.\nPDF date read: 11 Nov 2026.\nHeld as the owner decided on Tuesday.\n")
+    ngit("add", "-A"); ngit("commit", "-q", "-m", "review: one more line")
+    code, res = push_mode()
+    expect("--push: the commit that is not pushed yet is read, and nothing else",
+           code == 3 and res["checked"]["commits_read"] == 1 and res["checked"]["and"].startswith("nothing else"), res)
+    went, r = push()
+    expect("hook: a push that carries a retelling is stopped and nothing reaches the remote",
+           not went and r.returncode != 0 and b"PUSH STOPPED" in r.stderr and b"private table" in r.stderr, r.stderr[:300])
+
+    nput("ops/reviews/a.md", "# Review\n\nLinks checked 16:02Z, all 200.\nPDF date read: 11 Nov 2026.\nHeld: see row recAAAAAAAAAAAAAA.\n")
+    ngit("add", "-A"); ngit("commit", "-q", "--amend", "-m", "review: one more line")
+    went, r = push()
+    expect("hook: once the line is reworded and the commit amended, the push goes through", went, r.stderr[:300])
+
+    # the line is corrected in a later commit while the earlier one is not pushed: still stopped until the two are one
+    base_ = io.open(os.path.join(near, "ops", "reviews", "a.md"), encoding="utf-8").read()
+    nput("ops/reviews/a.md", base_ + 'build-guides.py: "The checklist (owner-approved PDF, 2026-11-11)".\n')
+    ngit("add", "-A"); ngit("commit", "-q", "-m", "review: row 5")
+    nput("ops/reviews/a.md", base_ + "build-guides.py dates the checklist PDF 2026-11-11.\n")
+    ngit("add", "-A"); ngit("commit", "-q", "-m", "review: row 5 cites the file date only")
+    went, r = push()
+    expect("hook: a later correcting commit is not enough while the earlier one is unpushed", not went and b"git reset --soft" in r.stderr, r.stderr[:300])
+    ngit("reset", "-q", "--soft", "origin/work"); ngit("commit", "-q", "-m", "review: row 5 cites the file date only")
+    went, r = push()
+    expect("hook: the two commits made one, the push goes through", went, r.stderr[:300])
+
+    nput("scratch.txt", 'The owner: "please keep every guide to one page from now on"\n')
+    code, res = push_mode()
+    expect("--push: a file that is not committed is not read", code == 0 and res["checked"]["commits_read"] == 0, res)
+    nput("ops/reviews/a.md", io.open(os.path.join(near, "ops", "reviews", "a.md"), encoding="utf-8").read() + "Checked again 17:10Z.\n")
+    ngit("add", "ops/reviews/a.md"); ngit("commit", "-q", "-m", "review: checked again")
+    went, r = push()
+    expect("hook: a scratch file that is not committed does not stop a push", went, r.stderr[:300])
+    os.remove(os.path.join(near, "scratch.txt"))
+
+    good = io.open(os.path.join(near, "ops", "tools", "public_guard.py"), encoding="utf-8").read()
+    nput("ops/tools/public_guard.py", "raise SystemExit(1)\n")
+    nput("ops/reviews/b.md", "Held as the owner decided on Tuesday.\n")
+    ngit("add", "ops/reviews/b.md"); ngit("commit", "-q", "-m", "second review")
+    went, r = push()
+    expect("hook: when the check itself fails, the push goes through", went, r.stderr[:300])
+    nput("ops/tools/public_guard.py", good)
+
+    nput("ops/public.json", '{"public": false}\n')
+    nput("ops/reviews/c.md", "Held as the owner decided on Tuesday.\n")
+    ngit("add", "ops/reviews/c.md", "ops/public.json"); ngit("commit", "-q", "-m", "third review")
+    went, r = push()
+    expect("hook: in a private repository nothing is stopped", went, r.stderr[:300])
+
+    with io.open(hook, "w", encoding="utf-8") as fh:
+        fh.write("#!/bin/sh\nexit 0\n")
+    note = L.install_push_check(a_)
+    expect("hook: a pre-push hook of another kind is left as it is",
+           "left as it is" in str(note) and "public_guard" not in io.open(hook, encoding="utf-8").read(), note)
+finally:
+    shutil.rmtree(far, ignore_errors=True)
+    shutil.rmtree(near, ignore_errors=True)
+
 print("FAILS:", FAILS)
 print("%d ok" % (0 if FAILS else 1) if False else ("all passed" if not FAILS else "%d failed" % len(FAILS)))
 sys.exit(1 if FAILS else 0)

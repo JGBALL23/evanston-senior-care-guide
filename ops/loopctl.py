@@ -732,7 +732,8 @@ def fail(message, code=2):
 # their words are in ops/tools/public_guard.py; this is the same list applied at the moment a command is given, so
 # that nothing has to be taken out of a state file afterwards. A refused command writes nothing: say it again
 # without the private part. While ops/public.json says the repository is private, nothing is refused.
-# UNDO: remove this block, the call in main() and the two notes in status and close.
+# UNDO: remove this block, the call in main() and the two notes in status and close; for the push check remove
+# install_push_check and its call in lock (the hook is the file .git/hooks/pre-push of a session's clone).
 PUBLIC_READ_ONLY = ("status", "show", "dupes", "validate", "plan", "outcomes", "research", "annex", "efficiency",
                     "lessons", "ledger", "constraint", "report", "metrics", "unshipped", "pool-check")
 PUBLIC_REFUSAL = ("This repository can be read by anyone, and the text you gave carries something that is not written "
@@ -815,6 +816,56 @@ def public_is_open():
         return g is None or g.repo_state(probe=False)[0] != "private"
     except Exception:
         return True
+
+
+# 27 Dec 2026: a session pushed a review file and ran the check 42 seconds later; the line was reworded in the next
+# commit, and its first wording stays in the history. The check has to come before the push, so the clone itself asks
+# for it. Exit 3 of the check stops the push; every other result lets it through, a fault of the check included, so
+# that the check can never hold the work up by failing.
+PRE_PUSH_HOOK = """#!/bin/sh
+# Put here by ops/loopctl.py (lock) while the repository can be read by anyone.
+# Stops a push that carries something of a private kind: ops/tools/public_guard.py --push, exit 3.
+# Any other result lets the push through, a fault of the check included.
+root=$(git rev-parse --show-toplevel 2>/dev/null) || exit 0
+[ -f "$root/ops/tools/public_guard.py" ] || exit 0
+out=$(cd "$root" && ESCG_GUARD_NO_PROBE=1 timeout 90 python3 -I -B ops/tools/public_guard.py --push 2>/dev/null)
+[ "$?" = "3" ] || exit 0
+echo "PUSH STOPPED: what would be pushed carries something that is not written in this repository while anyone can read it." >&2
+printf '%s\\n' "$out" | head -c 4000 >&2
+echo "" >&2
+echo "Do what each finding says, amend the commits that are not pushed yet, then push again." >&2
+echo "A later commit that corrects the line is not enough while an earlier unpushed commit still adds it:" >&2
+echo "git reset --soft @{u}, commit once more, push. Commits that are already on GitHub are never rewritten." >&2
+exit 1
+"""
+
+
+def install_push_check(a):
+    """Puts the pre-push hook into the clone that holds the loop file, while the repository is public. Returns a
+    short note for the lock's answer, or None where there is nothing to say (private repository, no clone)."""
+    try:
+        if not public_is_open():
+            return None
+        root_ = os.path.dirname(os.path.dirname(os.path.abspath(a.loop)))
+        hooks_ = os.path.join(root_, ".git", "hooks")
+        if not os.path.isdir(os.path.join(root_, ".git")) or not os.path.isfile(os.path.join(root_, "ops", "tools", "public_guard.py")):
+            return None
+        hook_ = os.path.join(hooks_, "pre-push")
+        if os.path.isfile(hook_):
+            with open(hook_, encoding="utf-8", errors="replace") as fh:
+                have_ = fh.read()
+            if have_ == PRE_PUSH_HOOK:
+                return "in place"
+            if "public_guard.py" not in have_:
+                return "another pre-push hook is in this clone and was left as it is: run python3 ops/tools/public_guard.py --push before every push"
+        os.makedirs(hooks_, exist_ok=True)
+        with open(hook_, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(PRE_PUSH_HOOK)
+        os.chmod(hook_, 0o755)
+        return ("this clone now runs the check at every push and stops a push that carries something of a private kind; "
+                "it prints what to change")
+    except Exception as e_:
+        return "the push check could not be put in place (%s): run python3 ops/tools/public_guard.py --push before every push" % short(str(e_), 80)
 
 
 # What "$0", "$1,200" or "$5.50" leave behind inside a double-quoted shell argument.
@@ -3376,7 +3427,7 @@ def main():
             c["lock"] = {"holder": run, "utc": fmt(now), "since_utc": fmt(now),
                          "stock_ready_start": stock_view(d, now)["ready"]}
         save(target, d)
-        out({"locked": False, "holder": run, "took_over": took_over})
+        out({"locked": False, "holder": run, "took_over": took_over, "push_check": install_push_check(a)})
 
     if cmd in ("add", "update", "finish"):
         if not a.src:

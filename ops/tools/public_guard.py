@@ -7,6 +7,8 @@ Run it before every push, and on every text before it is posted here
 
     python3 ops/tools/public_guard.py                     the commits of this clone that are on no remote branch yet
                                                           (their messages and what they add), and uncommitted work
+    python3 ops/tools/public_guard.py --push              only what a push would send: those commits, without
+                                                          uncommitted work (the mode of the pre-push hook)
     python3 ops/tools/public_guard.py --repo DIR          the same for another clone (a site branch)
     python3 ops/tools/public_guard.py --base REF          every commit after REF instead (for a look back; what is
                                                           already on GitHub cannot be taken back)
@@ -218,8 +220,9 @@ def commits_to_read(base):
     return found
 
 
-def outgoing(base):
-    """[(where, path, added text)] for the messages and additions of the commits to read, and for uncommitted work."""
+def outgoing(base, commits_only=False):
+    """[(where, path, added text)] for the messages and additions of the commits to read, and for uncommitted work
+    (left out with commits_only: a push sends commits, not the working folder)."""
     parts = []
     for h in commits_to_read(base):
         code, msg = sh(["log", "-1", "--format=%B", h])
@@ -230,6 +233,8 @@ def outgoing(base):
         code, diff = sh(["show", "--unified=0", "--no-color", "--no-ext-diff", "--format=", h])
         if code == 0:
             parts += added_by_file(diff, "commit " + h[:10], h + "^", merge)
+    if commits_only:
+        return parts
     code, diff = sh(["diff", "--unified=0", "--no-color", "--no-ext-diff", "HEAD"])
     parts += added_by_file(diff, "not yet committed", "HEAD") if code == 0 else []
     code, others = sh(["ls-files", "--others", "--exclude-standard"])
@@ -325,11 +330,13 @@ def main(argv):
         checked = {"text_lines": lines}
     else:
         base = argv[argv.index("--base") + 1] if "--base" in argv else None
-        parts = outgoing(base)
+        only = "--push" in argv
+        parts = outgoing(base, only)
         found, lines, noted = check_parts(parts)
         checked = {"commits_read": sum(1 for w, _, _ in parts if w.startswith("message of commit ")),
                    "which": ("every commit after " + base) if base else "the commits that are on no remote branch yet",
-                   "and": "uncommitted changes and new files", "pieces": len(parts), "added_lines": lines}
+                   "and": "nothing else (what a push would send)" if only else "uncommitted changes and new files",
+                   "pieces": len(parts), "added_lines": lines}
         if TOO_MANY:
             checked["note"] = ("%d commits here are on no remote branch this clone knows of, so it cannot tell which are new: "
                                "only the newest %d were read. Run git fetch origin, or pass --base REF." % (TOO_MANY[0], NEWEST))

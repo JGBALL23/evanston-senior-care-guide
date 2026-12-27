@@ -26,9 +26,10 @@ This repository can be read by anyone. Written here: what was done and what was 
 - Before every push: `python3 ops/tools/public_guard.py` (exit 0 to push; exit 3: each finding says what to change; amend a commit only while it is not pushed).
 - Before a pull request, a comment or a commit message is posted: `python3 ops/tools/public_guard.py --text FILE`.
 - The helper refuses a command whose text is of a private kind (exit 6, nothing written).
+- In a worker session's clone the helper puts a pre-push hook in place when it takes the lock (since 27 Dec 13:35Z): every `git push` there runs `python3 ops/tools/public_guard.py --push` (the commits about to be sent, without uncommitted work) and is stopped on exit 3. Any other result, a fault of the check included, lets the push through. In every other clone the check is run by hand before the push.
 - For a site branch in another clone: `python3 ops/tools/public_guard.py --repo DIR` (commit messages and comments are read; a page's own public text is not).
 - It reads the commits that are on no remote branch yet, and uncommitted work. What is already on GitHub is not read again.
-- `python3 -I -B ops/tools/test_public_guard.py` is the check's own test (54 cases).
+- `python3 -I -B ops/tools/test_public_guard.py` is the check's own test (69 cases).
 - While `ops/public.json` says `"public": false`, or GitHub reports the repository as private, the check passes everything.
 
 ## Files
