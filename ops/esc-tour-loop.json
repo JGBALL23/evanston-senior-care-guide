@@ -49975,10 +49975,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-27T22:18Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload with GSC read of 23 Dec)",
-  "picked": "ACQ-1918 done, ACQ-1919 done, ACQ-1920 done, ACQ-1869 ready (rows blocked by unreachable hosts)",
-  "why": "Worked: #576 reader confirmation done (ready at cd6abc9e5f); rule-question row 38 page built, reviewed, corrected and verified in the batch; stopped: no-worthwhile-work; resume: ilga.gov reachable, new GSC read or 28 Dec package cut"
+  "utc": "2026-12-27T23:58Z",
+  "event": "Make controller: API fire: timer start (recovery, waiting work, wake time or pickup), with a Search Console summary read 23 Dec",
+  "picked": "ACQ-1869 ready (rows 36, 27 built); ACQ-1921 done; ACQ-1922 done; ACQ-1923 done (reopened, fixed); ACQ-1924 done; ACQ-1925 done; ACQ-1926 waiting_on_data; ACQ-1927 done; ACQ-1928 blocked; ACQ-1929 blocked; ACQ-1930 done; ACQ-1931 done (reopened, fixed); ACQ-1932 done",
+  "why": "Worked: 2 SSA rule pages built and reader-verified on the publish batch (26 pages), build order 4 first pass, outreach sort with 3 verification requests, brief C read; stopped: no-worthwhile-work; resume: Search Console read, ilga.gov, Airtable scope"
  },
  "last_verified_action": "ACQ-1932 done 2026-12-27T23:55Z: Reader agent checked the two sentences ab6dfcf changed (joint-account section): Treasury reclamation and the bank's death notice now match GN 02408.615 C.1 and…",
  "last_stop": {
@@ -51084,33 +51084,175 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbCEZCXtdGonSz9XaM",
-   "utc": "2026-12-27T23:58Z",
-   "since_utc": "2026-12-27T22:42Z",
-   "stock_ready_start": 65,
-   "productive_min": 33,
-   "deliverables": [
-    "review_packet:ops/reviews/social-security-payment-after-parent-died.md",
-    "review_packet:ops/reviews/nursing-home-social-security-payee-family.md",
-    "verification:ops/reviews/nursing-home-social-security-payee-family.md",
-    "verification:ops/reviews/social-security-payment-after-parent-died.md",
-    "verification:ops/reviews/social-security-payment-after-parent-died.md",
-    "email_draft:ops/proposals/choosing-verify-2026-12-27.md",
-    "data:private row recH37azG6rcaxw5j",
-    "verification:ops/reviews/social-security-payment-after-parent-died.md",
-    "verification:ops/reviews/social-security-payment-after-parent-died.md"
-   ],
-   "time_s": {
-    "tasks": 4255,
-    "planning": 302,
-    "lab: nothing found": 46
-   },
-   "mark_utc": "2026-12-27T23:58:43Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbCEZCXtdGonSz9XaM",
+    "start_utc": "2026-12-27T22:42Z",
+    "end_utc": "2026-12-27T23:58Z",
+    "launch": "API fire: timer start (recovery, waiting work, wake time or pickup), with a Search Console summary read 23 Dec",
+    "time_by_kind": {
+     "tasks": 71,
+     "planning": 5,
+     "lab: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 144,
+     "chars": 266585,
+     "status_calls": 5,
+     "status_chars": 78678,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 6
+    },
+    "refused_by": {
+     "close: LOOK BEFORE YOU SAY THERE IS NOTHING": 1,
+     "close: THE STOP STANDARD owner 18 Dec 2026": 4,
+     "close: This repository can be read by anyone": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: 2 SSA rule pages built and reader-verified on the publish batch (26 pages), build order 4 first pass, outreach sort with 3 verification requests, brief C read; stopped: no-worthwhile-work; resume: Search Console read, ilga.gov, Airtable scope",
+    "done": 12,
+    "changed": 16,
+    "tasks": "ACQ-1869 ready (rows 36, 27 built); ACQ-1921 done; ACQ-1922 done; ACQ-1923 done (reopened, fixed); ACQ-1924 done; ACQ-1925 done; ACQ-1926 waiting_on_data; ACQ-1927 done; ACQ-1928 blocked; ACQ-1929 blocked; ACQ-1930 done; ACQ-1931 done (reopened, fixed); ACQ-1932 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-28T04:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 7.6,
+    "budget_used_hours_7d": 31.1,
+    "productive_min": 33,
+    "deliverables": [
+     "review_packet:ops/reviews/social-security-payment-after-parent-died.md",
+     "review_packet:ops/reviews/nursing-home-social-security-payee-family.md",
+     "verification:ops/reviews/nursing-home-social-security-payee-family.md",
+     "verification:ops/reviews/social-security-payment-after-parent-died.md",
+     "verification:ops/reviews/social-security-payment-after-parent-died.md",
+     "email_draft:ops/proposals/choosing-verify-2026-12-27.md",
+     "data:private row recH37azG6rcaxw5j",
+     "verification:ops/reviews/social-security-payment-after-parent-died.md",
+     "verification:ops/reviews/social-security-payment-after-parent-died.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "By the numbers (outcomes 21-27 Dec): 64 qualified visitors, 11 from search, 0 tour-form views, 0 inquiries. Today's 68 local results pages show this guide in none of the first ten for '<kind> <town> il' in 17 service-area towns; referral sites hold 80% of those places. The ledger plays that can move this (rule-question and payer pages, town pages, easier local searches) all wait on a Search Console read after 27 Dec or on ilga.gov text. This session built and verified two more rule pages (SSA payment after a death, Social Security payee) on the batch, a first pass of build order 4, the class sort and 3 verification requests, and brief C point 1. Other approaches weighed: more first emails (…",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE and PAYER-PAGES wait on Search Console reads after 27 Dec / 4 Jan / merge+28 days; HOME-CARE-STATE-LIST waits for 1 Jan 2027; ILLINOIS-RULE-QUESTIONS' remaining rows n…"
+      },
+      "ready tasks": {
+       "basis": "needs-evidence",
+       "why": "ACQ-1869's open rows (29-31, 40) need ILGA statute text that cannot be opened here today; rows 36 and 27 were built and verified this session."
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Screened today: of about 100 first-tier organisations near Evanston about 60 were already written to and 17 print no address; 3 good items were added. Padding the stock with weaker fits would not reach families who are …"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "Lens markets looked at this session: every group it names has a live page; the unserved case is the town-name search, which existing plays cover. local-seo would ask the same question the 68 reads just answered."
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "search, build, demand and conversion planned this session with 0 passing; publish has one batch waiting for the 28 Dec cut (ACQ-1890); technical, distribution and partnerships hold only items waiting on dates, holds or …"
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The backlog candidates found today (contract terms, fee refunds, independent-to-assisted moves) all rest on ilga.gov text; briefs A and B rest on an Airtable table outside this worker's scope."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the family-reaching volume needs search presence for town-and-care searches, which referral sites hold; it is read at the next Search Console read, and the batch of 26 rule pages must be merged first (supervising session, 28 Dec cut).",
+      "next_best": "When ilga.gov opens from a session: build order 4 rows 1, 2 and 4 and order 3's rows 29-31 and 40; with a wider Airtable scope for the worker: briefs A and B.",
+      "worthwhile_when": "A Search Console read dated after 27 Dec; the 28 Dec package cut and merge of the batch; an ilga.gov host reachable; a change of the worker's Airtable scope; 1 Jan 2027 for the IDPH home-care flyer."
+     }
+    },
+    "considered": "plays: all six worker plays wait on a Search Console read, 1 Jan or ilga.gov; sweeps channel-yield, draft-review, publish-ready, live-accuracy, asset-gaps +0; plan search, build, demand, conversion +0; lab markets empty; scout SC7 none found; ACQ-1928/1929 skipped: their Airtable table tbl2inIGdptTfqUND is outside the worker's Airtable scope; event waits ACQ-1073, 1435, 1851 and ACQ-1809 unchanged",
+    "resume_when": "a Search Console read dated after 27 Dec; the 28 Dec package cut; ilga.gov reachable; a wider Airtable scope for the worker",
+    "sweep_due_left": [],
+    "sessions_24h": 22,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-27T23:58Z",
+      "run": "cse_014eaiSbCEZCXtdGonSz9XaM",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 65,
+     "ready_end": 68,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 1,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: build the ILGA-only rows still open (29, 30, 31, 39, 40) by the main-branch route when ilga.gov or ftp.ilga.gov opens from a session (both give no connection on …",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "ready tasks: ACQ-1869",
+     "operator stock: short by 143 (first day to fill: 2026-12-28)",
+     "project discovery: lens local-seo",
+     "planning: publish, technical, distribution, partnerships",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbZ8Q3oTBooDGhNwdH",
     "start_utc": "2026-12-27T21:57Z",
@@ -62024,176 +62166,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdvLALJnzDzPdjth9g",
-    "start_utc": "2026-12-24T16:42Z",
-    "end_utc": "2026-12-24T16:47Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (Search Console payload, read 23 Dec)",
-    "time_by_kind": {
-     "planning": 2,
-     "tasks": 1,
-     "lab": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 25,
-     "chars": 118300,
-     "status_calls": 2,
-     "status_chars": 60429,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 3
-    },
-    "refused_by": {
-     "close: OPERATOR STOCK is short by 174 the": 1,
-     "close: LOOK BEFORE YOU SAY THERE IS NOTHING": 1,
-     "project-discover: True": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep"
-     ],
-     "annex_chars": 18590
-    },
-    "outcome": "Worked: demand topic (Illinois assisted living contract, responsible party) added to drafts DEMAND.md; lab built ops/tools/ilga.sh; stopped: no-worthwhile-work; resume: new Search Console read or reply",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-1608 done",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-24T17:57Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.1,
-    "budget_used_hours_7d": 16.3,
-    "productive_min": 2,
-    "deliverables": [
-     "demand_topic:drafts 98d78fa",
-     "lab:operations built packet:ops/tools/ilga.sh"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "The constraint stands as recorded: too few families at a decision reach the guide (85 qualified visitors in 28 days to 24 Dec, 6 tour-form views, 0 inquiries; Search Console 23 Dec read 36 clicks, 5,607 impressions, position 31.8). The fire payload carried that same 23 Dec read, already weighed by the 16:12Z search pass. I weighed: a further search or build plan (both planned within the last hour on the same read), a guide built here on the new contract topic (it now sits under DEMAND.md Open, which belongs to the 6 AM routine for 30 hours), follow-ups from the 165-organisation pool, and the operations lab. This session found one real gap with a primary source (210 ILCS 9/90; Part 295 has n…",
-     "open": {
-      "play": {
-       "basis": "external-event",
-       "why": "Every play the worker can execute (TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, HOME-CARE-STATE-LIST) names as its next step a Search Console read whose period ends after 27 Dec 2026 or a re-read on or after 1 J…"
-      },
-      "operator stock": {
-       "basis": "low-value",
-       "why": "Nothing is sent before 28 Dec (holiday week); 28 and 29 Dec already hold 33 ready items and 30 Dec can be filled by sessions on 25 to 27 Dec with no loss. Measured yield is about one visitor per 50 to 100 sends and 33 c…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "This session ran the operations sprint and built ops/tools/ilga.sh (tested). The next lens, local-seo, rests on Search Console data; the only read on file (23 Dec) was weighed at 16:12Z by the search pass, so a local-se…"
-      },
-      "planning": {
-       "basis": "low-value",
-       "why": "Demand was planned here with new evidence (+1, done). Search and build were planned at 16:12Z and 16:07Z on the same read; distribution and partnerships at 14:58Z with +0 and no organisation reply since; a second pass o…"
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "The frontier has 991 questions explored and none open; the next new evidence is a Search Console read after 27 Dec, an organisation reply, or the routine's draft of the contract topic, none of which exists yet."
-      }
-     },
-     "constraint": {
-      "ten_times": "Town Facebook posts brought the most visitors per attempt (34 of the first 57 qualified visits); ten times as many posts would need more groups and the owner's account and voice, a ceiling he holds through the supervising session and the operator, not the worker.",
-      "next_best": "Building the assisted living contract guide myself under ANNEX build: it now belongs to the 6 AM routine for 30 hours, and building it twice would waste the routine's run; if it is still open after 30 hours a worker may build it.",
-      "worthwhile_when": "A Search Console read whose period ends after 27 Dec; a reply from an organisation; a new tour request; the drafts routine writing or skipping the contract topic (after 25 Dec 12:00Z); the daily package cut on 25 Dec 14:00Z; an owner decision recorded in owner_decisions."
-     }
-    },
-    "considered": "plan demand +1 (210 ILCS 9/90 read on ftp.ilga.gov; Part 295 scanned); search and build skipped: planned 16:12Z and 16:07Z on the same 23 Dec read; distribution, partnerships: planned 14:58Z +0, no new reply; plays: each waits on a read after 27 Dec or 1 Jan; stock: nothing sent before 28 Dec, 33 items ready for 28-29 Dec; lab operations: built ilga.sh; local-seo lens: same 23 Dec read already weighed",
-    "resume_when": "a Search Console read whose period ends after 27 Dec, an organisation reply, a tour request, the drafts routine's handling of the contract topic, or the package cut 25 Dec 14:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-24T16:47Z",
-      "run": "cse_014eaiSdvLALJnzDzPdjth9g",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "operations",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 36,
-     "ready_end": 36,
-     "target": 207,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/tools/ilga.sh"
-     ]
-    },
-    "next_work": [
-     "play: TOWN-PAGES, next step: Worker: the Search Console read of 30 Dec (or the first one whose period ends after 27 Dec) decides the next town: compare impressions and position of the eight pages li…",
-     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
-     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "operator stock: short by 174 (first day to fill: 2026-12-28)",
-     "project discovery: lens local-seo",
-     "planning: build, publish, search, technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-27T22:18Z",
-   "eligible_now": 7,
+   "written_utc": "2026-12-27T23:58Z",
+   "eligible_now": 5,
    "next_due": [
-    {
-     "utc": "2026-12-28T00:27Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-28T00:27Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-28T00:27Z",
-     "what": "sweep angle live-accuracy"
-    },
-    {
-     "utc": "2026-12-28T00:27Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-12-28T04:00Z",
      "what": "night watch: monitoring pass"
@@ -62201,6 +62179,22 @@
     {
      "utc": "2026-12-28T08:27Z",
      "what": "sweep angle operator-next"
+    },
+    {
+     "utc": "2026-12-28T09:37Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-28T11:58Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-28T11:58Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-28T11:58Z",
+     "what": "sweep angle live-accuracy"
     }
    ]
   },
@@ -91391,5 +91385,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next due: the package cut at 2026-12-28T14:00Z, which puts the publish batch claude/publish-batch-20261227-1 (24 pages, head a37af17, ACQ-1890) and the #576 confirmation before the supervising session; the remaining rule-question rows wait for a session that can open ilga.gov. Waiting on Joseph: the desk card (ACQ-1851), the held plays and the way of earning (MODEL)."
+ "next_discovery": "Next due: the 28 Dec package cut (batch claude/publish-batch-20261227-1 at ab6dfcf, 26 pages, ACQ-1890) and a Search Console read dated after 27 Dec for the waiting plays. Blocked: build order 3/4 rule rows need ilga.gov (unreachable from sessions); ACQ-1928/1929 need a wider worker Airtable scope."
 }
