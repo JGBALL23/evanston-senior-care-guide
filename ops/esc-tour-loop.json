@@ -50494,7 +50494,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScboASAMpJ8PTKB1Qe",
-   "utc": "2026-12-27T20:53Z",
+   "utc": "2026-12-27T20:54Z",
    "since_utc": "2026-12-27T19:35Z",
    "stock_ready_start": 65,
    "productive_min": 22,
@@ -50520,9 +50520,14 @@
     "verification:ops/reviews/medicare-hospice-stop-switch-discharge.md; drafts 30096b5, 270eca9"
    ],
    "time_s": {
-    "tasks": 4566
+    "tasks": 4566,
+    "planning": 193
    },
-   "mark_utc": "2026-12-27T20:51:06Z"
+   "mark_utc": "2026-12-27T20:54:19Z",
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-27T20:54Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -61939,10 +61944,10 @@
     ],
     "owner_open": 14,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T17:37Z",
-    "last_plan_result": "27 Dec 17:4xZ: this session built two review PRs (#574 served script comments, #575 served stylesheet comments, both reader-verified). No new demand evidence since the 15:28Z demand plan (no new Search Console read, DEMAND.md unchanged); line F and the channel tag are being built by the audit sessi…",
+    "last_planned_utc": "2026-12-27T20:54Z",
+    "last_plan_result": "Looked at the build lane against the open play ILLINOIS-RULE-QUESTIONS. Its remaining work is the unbuilt rows of research/rule-question-build-order-3.md, which ACQ-1869 (ready) already holds; 10 pages were built and read from it this session. Rows still open and buildable from allowed hosts: 26 (M…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSaYYeVoSfcHphYF8sS"
+    "last_plan_run": "cse_014eaiScboASAMpJ8PTKB1Qe"
    },
    {
     "id": "publish",
@@ -61959,11 +61964,11 @@
     ],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T02:58Z",
-    "last_plan_result": "27 Dec 02:5xZ: compared every ops/reviews packet with verdict publish-ready against main's and drafts' sitemaps. 22 are not on main; 21 of them are not drafts guides (sheets, cards, root pages, PR-522 packets, Line D record pages). The one drafts guide, licensed-assisted-living-near-evanston-idph-l…",
+    "last_planned_utc": "2026-12-27T20:54Z",
+    "last_plan_result": "Publish lane: the 18 reader-passed pages are on branch claude/publish-batch-20261227-1 (e7755df). ACQ-1890 (waiting until the 28 Dec cut) holds the one decision, a new batch PR versus #384 (line D, excluded). A second publish task would duplicate it, so 0 added.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSbWnFzc73U8wmVXmFm"
+    "last_plan_run": "cse_014eaiScboASAMpJ8PTKB1Qe"
    },
    {
     "id": "demand",
@@ -62535,6 +62540,8 @@
    }
   ],
   "log": [
+   "2026-12-27T20:54Z publish +0: Publish lane: the 18 reader-passed pages are on branch claude/publish-batch-20261227-1 (e7755df). ACQ-1890 (waiting until the 28 Dec cut) holds the one decisio…",
+   "2026-12-27T20:54Z build +0: Looked at the build lane against the open play ILLINOIS-RULE-QUESTIONS. Its remaining work is the unbuilt rows of research/rule-question-build-order-3.md, whic…",
    "2026-12-27T17:37Z build +0: 27 Dec 17:4xZ: this session built two review PRs (#574 served script comments, #575 served stylesheet comments, both reader-verified). No new demand evidence s…",
    "2026-12-27T17:37Z search +0: 27 Dec 17:4xZ: the fire payload's Search Console read (period to 20 Dec) checked again for queries with impressions and no click: the Medicare and assisted liv…",
    "2026-12-27T15:57Z search +0: Looked at the fire payload's Search Console rows (read 23 Dec, period 23 Nov-20 Dec: older than the 24 Dec read on file) against the queue and completed tasks.…",
@@ -62572,9 +62579,7 @@
    "2026-12-26T18:21Z search +0: Search Console 23 Nov-20 Dec (fire payload) checked against live titles: the local choosing searches are ACQ-1840/PR #564; the largest statewide cluster (Medic…",
    "2026-12-26T17:47Z technical +0: 26 Dec 17:5xZ, after today's 14:06Z package merge (#556): live sitemap 166 URLs all 200; 19 linked non-sitemap internal targets all 200; robots ok; sitemap equ…",
    "2026-12-26T16:51Z publish +0: 26 Dec 17:1xZ: matched every ops/reviews packet marked publish-ready against the live sitemap (166 URLs) and the 38 open pull requests. 18 not in the sitemap: …",
-   "2026-12-26T16:50Z search +0: 26 Dec 17:0xZ: crawled all 166 sitemap URLs live: every one 200, self-canonical, one h1, a description, structured data, no noindex, no duplicate titles; 165 o…",
-   "2026-12-26T16:34Z demand +1: 26 Dec 16:4xZ: read demand study 2's build order against main and the queue: rows 1,3,4,5,6,7,8,9,10 are built or live; row 2 waits for 1 Jan 2027 (ACQ-1787); …",
-   "2026-12-26T16:29Z partnerships +0: Ranked first (56 organisation replies in 28 days). Its open work was ACQ-1811's second half, whose condition (the Evanston page live) came true at 15:17Z, so i…"
+   "2026-12-26T16:50Z search +0: 26 Dec 17:0xZ: crawled all 166 sitemap URLs live: every one 200, self-canonical, one h1, a description, structured data, no noindex, no duplicate titles; 165 o…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
