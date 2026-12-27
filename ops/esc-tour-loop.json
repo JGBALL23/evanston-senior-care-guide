@@ -49143,9 +49143,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeXbxa6yapJHvoEJ7f",
-   "utc": "2026-12-27T00:57Z",
+   "utc": "2026-12-27T01:00Z",
    "since_utc": "2026-12-27T00:57Z",
-   "stock_ready_start": 65
+   "stock_ready_start": 65,
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-27T01:00Z"
+   },
+   "time_s": {
+    "planning": 187
+   },
+   "mark_utc": "2026-12-27T01:00:07Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T20:31Z"
@@ -60581,9 +60589,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T16:34Z",
-    "last_plan_result": "26 Dec 16:4xZ: read demand study 2's build order against main and the queue: rows 1,3,4,5,6,7,8,9,10 are built or live; row 2 waits for 1 Jan 2027 (ACQ-1787); row 12 still fails (ilsos.gov returns no connection); row 11 (SNAP for a senior parent) became buildable because IDHS's SNAP page answers ag…",
-    "last_plan_run": "cse_014eaiSet51zkZB92xTZexhq"
+    "last_planned_utc": "2026-12-27T01:00Z",
+    "last_plan_result": "27 Dec 01:1xZ: checked the launch payload's Search Console queries (read 23 Dec, older than the 24 Dec read on file) for topics without a guide: complaint lookup, benefit access, Medicare and assisted living, power of attorney, stair lifts, preadmission screening, penalty period, leaving assisted l…",
+    "last_plan_run": "cse_014eaiSeXbxa6yapJHvoEJ7f"
    },
    {
     "id": "search",
@@ -60626,9 +60634,9 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T17:47Z",
-    "last_plan_result": "26 Dec 17:5xZ, after today's 14:06Z package merge (#556): live sitemap 166 URLs all 200; 19 linked non-sitemap internal targets all 200; robots ok; sitemap equals main's _dist except /sourcing/ (left out by design, build-guides.py SOURCING PAGE) and /privacy.html (not built in _dist, by design); ma…",
-    "last_plan_run": "cse_014eaiSbyAGH61nqh5ySWa3T"
+    "last_planned_utc": "2026-12-27T01:00Z",
+    "last_plan_result": "27 Dec 01:0xZ: live crawl of all 167 sitemap URLs and 186 unique internal links: every one 200, robots.txt 200. No defect on a page visitors reach, so no pull request; a clean crawl is a complete result.",
+    "last_plan_run": "cse_014eaiSeXbxa6yapJHvoEJ7f"
    },
    {
     "id": "conversion",
@@ -61141,6 +61149,8 @@
    }
   ],
   "log": [
+   "2026-12-27T01:00Z demand +0: 27 Dec 01:1xZ: checked the launch payload's Search Console queries (read 23 Dec, older than the 24 Dec read on file) for topics without a guide: complaint look…",
+   "2026-12-27T01:00Z technical +0: 27 Dec 01:0xZ: live crawl of all 167 sitemap URLs and 186 unique internal links: every one 200, robots.txt 200. No defect on a page visitors reach, so no pull …",
    "2026-12-27T00:28Z search +0: 27 Dec 00:4xZ: this launch's payload carries the Search Console read of 23 Dec (23 Nov-20 Dec), older than the 25 Nov-22 Dec read on file that ACQ-1840/1842 wo…",
    "2026-12-27T00:28Z distribution +0: 27 Dec 00:4xZ: ranked first by lane_visitors (22). Evidence unchanged since the 23:13Z pass: last monitor 20:31Z, no new visitor rows or org replies; desk card…",
    "2026-12-26T23:13Z search +0: The fire payload's Search Console read (23 Nov to 20 Dec, read 23 Dec) adds no period beyond the 25 Nov to 22 Dec read that ACQ-1840 and ACQ-1842 already work;…",
@@ -61178,9 +61188,7 @@
    "2026-12-25T21:58Z search +0: 25 Dec 22:0xZ: this launch carries the same Search Console read (23 Dec, 23 Nov-20 Dec) worked at 12:52Z, 17:28Z and 20:28Z; the newer chrome read of 24 Dec (t…",
    "2026-12-25T21:58Z distribution +0: 25 Dec 22:0xZ: ranked first by lane_visitors (17). Evidence named by the lane unchanged since the 20:28Z pass: last monitor 19:43Z, no new visitor rows, no new…",
    "2026-12-25T20:28Z search +0: 25 Dec 20:4xZ: this launch's payload carries the same Search Console read (23 Dec, 23 Nov-20 Dec) already worked at 17:28Z and 12:52Z today. Rechecked its non-…",
-   "2026-12-25T20:28Z distribution +0: 25 Dec 20:4xZ: ranked first by lane_visitors (17, Facebook). Evidence unchanged since the 16:59Z and 13:25Z passes today: monitor pass 19:43Z added no new visi…",
-   "2026-12-25T19:45Z technical +0: After the 15:33-15:40Z merge of #532/#540 (live 16:31Z): crawl of the live sitemap 155 URLs all 200, sitemap equals main's _dist, robots ok, 15 linked non-site…",
-   "2026-12-25T18:46Z build +0: Screened the last named town-page candidates on their own sources (Highwood: no senior page, Moraine Township and Highland Park fire already on the live Highla…"
+   "2026-12-25T20:28Z distribution +0: 25 Dec 20:4xZ: ranked first by lane_visitors (17, Facebook). Evidence unchanged since the 16:59Z and 13:25Z passes today: monitor pass 19:43Z added no new visi…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
