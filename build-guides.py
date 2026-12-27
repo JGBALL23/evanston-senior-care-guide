@@ -172,6 +172,11 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Cook County senior exemption after a parent dies (ESCG worker ACQ-1869, 27 Dec 2026).
+    "ccao_senior_exemption": ("Cook County Assessor\u2019s Office \u2014 Senior Exemption",
+                              "https://www.cookcountyassessoril.gov/senior-citizen-exemption"),
+    "ccao_senior_freeze": ("Cook County Assessor\u2019s Office \u2014 Senior Freeze Exemption",
+                           "https://www.cookcountyassessoril.gov/senior-freeze-exemption"),
     # A deceased parent's medical records (ESCG worker ACQ-1869, 27 Dec 2026).
     "ilcs_735_5_8_2001_5": ('735 ILCS 5/8-2001.5 \u2014 Authorization for release of a deceased patient\u2019s records',
                             'https://ftp.ilga.gov/ILCS/Ch%200735/Act%200005/073500050K8-2001.5.html'),
@@ -36931,6 +36936,80 @@ GUIDES = [
                 "your parent&rsquo;s nursing home chart</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "cook-county-senior-exemption-parent-died",
+        "reviewed": "2026-12-27",
+        "title": "Parent Died This Year: The Cook County Senior Exemption on Their Home",
+        "h1": "Mom died this year. Does her house still get the senior exemption, and how do we file for her?",
+        "desc": ("The Cook County Assessor on the Senior Exemption and Senior Freeze after a parent dies: "
+                 "the January 1 test, how a child signs and what to attach."),
+        "intent": "parent died senior exemption cook county still eligible deceased parent property tax senior freeze how to file son daughter sign deceased death certificate january 1 evanston",
+        "bridge": ("If the parent who died was caring for the other, the next question is often where that "
+                   "parent will live."),
+        "answer": ("<strong>For the year your parent died, usually yes, if they were living there on January 1.</strong> "
+                   "The Cook County Assessor&rsquo;s Office answers the question &ldquo;My parent passed away in 2025, "
+                   "is the property still eligible for the Senior Exemption?&rdquo; with: &ldquo;Yes, as long as your "
+                   "parent was alive and resided in the home on January 1, 2025, and used the home as their principal "
+                   "place of residence, the property would be eligible.&rdquo; You sign your parent&rsquo;s name with "
+                   "&ldquo;deceased&rdquo; beside it, add your own name, and attach a copy of the death certificate. "
+                   "This page covers homes in Cook County, including Evanston, as the Assessor&rsquo;s pages read on "
+                   "27 December 2026, when they described tax year 2025. It is not tax or legal advice."),
+        "sources": srcs("ccao_senior_exemption", "ccao_senior_freeze"),
+        "body": [
+            ("What the Assessor says counts", [
+                "<p>On its Senior Exemption page the Assessor lists who qualifies: born in 1960 or earlier, owning "
+                "the property or holding a lease or contract that makes them responsible for the real estate taxes, "
+                "and living there as their principal place of residence in 2025. For a parent who died during the "
+                "year, the Assessor&rsquo;s answer turns on January 1: the parent was alive, lived in the home on "
+                "January 1, 2025, and used it as their principal place of residence.</p>",
+                "<p>The Senior Freeze Exemption page gives the same rule for a deceased homeowner: &ldquo;If a "
+                "homeowner passes away, a spouse or child of the deceased may be eligible to receive the "
+                "exemption.&rdquo; The Senior Freeze has its own limits as well, including total household income "
+                "of no more than $65,000 for 2024, and it must be applied for every year.</p>",
+                "<p>The Assessor&rsquo;s pages answer this for 2025. They do not say on this page how the rule reads "
+                "for a later year; ask the Assessor&rsquo;s Office for the year you are filing.</p>",
+            ]),
+            ("How a son or daughter files", [
+                "<p>The Assessor&rsquo;s instructions for the Senior Exemption:</p>"
+                "<ul>"
+                "<li>sign your parent&rsquo;s name on the application, write &ldquo;deceased&rdquo; in parentheses, "
+                "and underneath write your own name with &ldquo;son/daughter&rdquo; in parentheses;</li>"
+                "<li>provide a copy of the death certificate;</li>"
+                "<li>submit a copy of your parent&rsquo;s driver&rsquo;s license or state ID and a copy of your "
+                "own;</li>"
+                "<li>provide letters of office, successor trustee paperwork, or power of attorney paperwork, if "
+                "applicable.</li>"
+                "</ul>",
+                "<p>For the Senior Freeze the Assessor adds one form: an &ldquo;Affidavit of Person Claiming Senior "
+                "Citizens Freeze Exemption Due to a Deceased Taxpayer&rdquo;.</p>",
+                "<p>When the pages were read, the normal filing period had ended and applications were being "
+                "processed as Certificates of Error. If your parent was eligible in an earlier year and the exemption "
+                "was not on the bill, the Assessor says you can apply for a refund or corrected bill by filing for a "
+                "certificate of error. A complete application needs the home&rsquo;s PIN.</p>",
+            ]),
+            ("When the surviving parent is the owner", [
+                "<p>The Assessor also answers the case where the home is in the name of a spouse who died. If the "
+                "surviving spouse is 65 or over, they qualify for the Senior Exemption in their own name and can "
+                "apply online. Otherwise the property receives the exemption for the remainder of the year of the "
+                "spouse&rsquo;s death, and the surviving spouse applies when they turn 65.</p>",
+                "<p>If your parent had moved out before they died, for example into a care home, the Assessor says "
+                "a homeowner who has moved may be entitled to a prorated Senior Exemption based on the time of "
+                "occupancy; it asks for the Senior Exemption application form, the closing or settlement statement "
+                "and proof of age and residency.</p>",
+            ]),
+            ("What the exemption is worth", [
+                "<p>The Assessor says the Senior Exemption reduces the equalized assessed value of a property by "
+                "$8,000, and that &ldquo;the exemption amount is not the dollar amount by which a tax bill is "
+                "lowered.&rdquo; The saving is that amount multiplied by the local tax rate, which the Cook County "
+                "Clerk sets each year and which appears on the second-installment tax bill. Exemptions appear on the "
+                "second installment bill.</p>",
+                "<p>If your parent had put off their taxes under the state&rsquo;s deferral program, that is a "
+                "separate rule with its own deadline after a death; see "
+                "<a href=\"/guides/illinois-senior-property-tax-deferral-moving/\">the senior property tax "
+                "deferral</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -37313,16 +37392,21 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # cook-county-senior-exemption-parent-died (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "cook-county-senior-exemption-parent-died": [
+        "illinois-senior-property-tax-deferral-moving",
+        "illinois-deceased-parent-medical-records",
+        "nursing-home-charges-notice-refund-after-death"],
     # illinois-deceased-parent-medical-records (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "illinois-deceased-parent-medical-records": [
         "nursing-home-records-copy-family-illinois",
         "illinois-who-decides-burial-cremation-family",
-        "illinois-advance-directive-power-of-attorney"],
+        "cook-county-senior-exemption-parent-died"],
     # illinois-who-decides-burial-cremation-family (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "illinois-who-decides-burial-cremation-family": [
         "illinois-medicaid-prepaid-funeral",
         "illinois-deceased-parent-medical-records",
-        "medicare-hospice-stop-switch-discharge"],
+        "cook-county-senior-exemption-parent-died"],
     # illinois-senior-property-tax-deferral-moving (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "illinois-senior-property-tax-deferral-moving": [
         "independent-living-evanston",
@@ -40058,6 +40142,11 @@ CARDS = {
         "A deceased parent's medical records",
         "Who may get them in Illinois, in order, the Authorized Relative Certification, and the "
         "handling fee."),
+    "cook-county-senior-exemption-parent-died": (
+        "Costs",
+        "Senior exemption after a parent dies",
+        "What the Cook County Assessor says about the year of death, how a son or daughter signs, "
+        "and what to attach."),
 }
 
 
@@ -40268,7 +40357,7 @@ SOURCING_BODY = [
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
-        "services, the Village of Northfield for its own services, the Illinois Attorney General for its own senior helpline, the Winnetka-Northfield Public Library District for its own "
+        "services, the Village of Northfield for its own services, the Illinois Attorney General for its own senior helpline, the Cook County Assessor for its own property tax exemptions, the Winnetka-Northfield Public Library District for its own "
         "home delivery, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
         "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "
