@@ -145,7 +145,7 @@ async function fillAndSend(page) {
       shown: Array.from(document.querySelectorAll("#quiz *")).filter((e) => vis(e) && e.children.length === 0).map((e) => e.textContent).join(" ") };
   });
   check("the result has one row for the tour, closed", row0.has && !row0.open, JSON.stringify({ has: row0.has, open: row0.open }));
-  check("the row says what it is before it is opened", row0.summary === "Ask about a tour at the community where I work", String(row0.summary));
+  check("the row's label is 'Ask about a tour' and nothing more", row0.summary === "Ask about a tour", String(row0.summary));
   check("the card and the form are inside that row, and nowhere else in the result", row0.cardIn && row0.formIn && row0.cardOut === 0);
   check("neither the card nor the form is shown until the visitor asks", !row0.cardSeen && !row0.formSeen);
   check("the result as shown names no community", !/westminster|presbyterian/i.test(row0.shown), (row0.shown.match(/.{0,40}westminster.{0,40}/i) || [""])[0]);
@@ -165,6 +165,25 @@ async function fillAndSend(page) {
   check("pressing it opens the row, and the card states the disclosure",
     await page.evaluate(() => { const d = document.querySelector("#ask-tour-row"); const c = document.querySelector("#quiz .wp");
       return !!d && d.open && !!c && c.checkVisibility() && /Full disclosure:\s+I work at Westminster Place/.test(c.innerText.replace(/\s+/g, " ")); }));
+  /* 27 Dec 2026: the label names no community, so what opens under it has to:
+     the community by name and the author's employment, both shown, both
+     before the button that sends anything. */
+  const opened = await page.evaluate(() => {
+    const row = document.querySelector("#ask-tour-row"); const send = row.querySelector("#plan-form .plan__submit");
+    const flat = (e) => (e ? e.innerText.replace(/\s+/g, " ").trim() : "");
+    const before = (e) => !!e && !!send && !!(e.compareDocumentPosition(send) & Node.DOCUMENT_POSITION_FOLLOWING);
+    const seen = (e) => !!e && e.checkVisibility();
+    const name = row.querySelector(".wp__name"), disc = row.querySelector(".wp__disclosure");
+    const h = row.querySelector("#plan-visit .plan__h"), fd = row.querySelector("#plan-visit .plan__disclose");
+    return { name: flat(name), nameOk: seen(name) && before(name), disc: flat(disc), discOk: seen(disc) && before(disc),
+      h: flat(h), hOk: seen(h) && before(h), fd: flat(fd), fdOk: seen(fd) && before(fd), send: seen(send) };
+  });
+  check("opened: the community is named before the send button, in the card and in the form's heading",
+    opened.send && opened.nameOk && opened.name === "Westminster Place" && opened.hOk && opened.h === "Ask Westminster Place about a tour",
+    JSON.stringify([opened.name, opened.h]));
+  check("opened: the author's employment is disclosed before the send button, in the card and in the form",
+    opened.discOk && /I work at Westminster Place/.test(opened.disc) && opened.fdOk && /I work at Westminster Place/.test(opened.fd),
+    JSON.stringify([opened.disc.slice(0, 50), opened.fd.slice(0, 60)]));
   check("a form view is counted exactly when the first field is half on screen",
     count(marks, "plan-visit-form-view") === (s.firstHalfSeen ? 1 : 0),
     `first field ${s.firstHalfSeen ? "on" : "not yet on"} screen, ${count(marks, "plan-visit-form-view")} mark(s)`);
@@ -299,6 +318,16 @@ for (const [label, device] of [["phone", PHONE], ["desktop", DESKTOP]]) {
   await page.waitForSelector("#plan-form"); await settle(page, 700);
   check("a visitor who came by a tour link gets the form with no row around it",
     await page.evaluate(() => !document.querySelector("#ask-tour-row") && document.querySelector("#plan-form").checkVisibility()));
+  const direct = await page.evaluate(() => {
+    const send = document.querySelector("#plan-form .plan__submit");
+    const flat = (e) => (e ? e.innerText.replace(/\s+/g, " ").trim() : "");
+    const ok = (e) => !!e && e.checkVisibility() && !!send && !!(e.compareDocumentPosition(send) & Node.DOCUMENT_POSITION_FOLLOWING);
+    const h = document.querySelector("#plan-visit .plan__h"), fd = document.querySelector("#plan-visit .plan__disclose");
+    return { h: flat(h), hOk: ok(h), fd: flat(fd), fdOk: ok(fd) };
+  });
+  check("the form standing alone names the community and discloses the author's employment before the send button",
+    direct.hOk && direct.h === "Ask Westminster Place about a tour" && direct.fdOk && /I work at Westminster Place/.test(direct.fd),
+    JSON.stringify([direct.h, direct.fd.slice(0, 60)]));
   await ctx.close();
 }
 

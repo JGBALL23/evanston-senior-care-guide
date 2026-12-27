@@ -1287,8 +1287,58 @@ SLUGS.forEach((s) => {
   check("no guide carries the old tour line", SLUGS.every((s) => page[s].indexOf("tour-ask") === -1 && !/where I work\?/.test(page[s])));
   check("general guides (no Westminster Place outside the footer) were found", SLUGS.length - named.length >= 40,
     String(SLUGS.length - named.length));
-  check("the footer links to who made the guide, on every guide",
-    SLUGS.every((s) => page[s].indexOf('href="/#about">Who made this guide</a>') !== -1));
+  check("the footer links to the About section, on every guide",
+    SLUGS.every((s) => page[s].indexOf('href="/#about">About this guide</a>') !== -1));
+  /* 27 Dec 2026. A LABEL NEVER CARRIES THE AUTHOR'S EMPLOYMENT, on any built
+     page: a link, a button, a heading, a row's label, a page title or a
+     description says what it opens or describes. Where the author works is
+     said in a sentence of its own, as a disclosure, at the place it bears on
+     (a tour prompt, the list that includes that community, the About
+     section). One such sentence sits inside a link on purpose: the second
+     line of the independent living guide's tour option (fork__p), which a
+     reader sees before choosing it; the option's own label (fork__h) is held
+     like every other label. Do not move a disclosure into a label to make a
+     page pass, and do not delete a disclosure to make this pass. */
+  (function labelsCarryNoEmployment() {
+    const EMPLOY = /\bi work\b|where i work|where (?:he|she|the author|the person who runs this guide) works|(?:author|guide|\bhe|\bshe|\bi) works? (?:at|there)|my employer|employee of westminster|employment relationship/i;
+    const pages = [];
+    (function walk(dir) {
+      fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => {
+        const p = path.join(dir, e.name);
+        if (e.isDirectory()) walk(p); else if (e.name.endsWith(".html")) pages.push(p);
+      });
+    })(DIST);
+    const bad = [];
+    pages.forEach((p) => {
+      const t = read(p).replace(/<!--[\s\S]*?-->/g, "").replace(/<script[\s\S]*?<\/script>/g, "")
+        .replace(/<span class="fork__p">[\s\S]*?<\/span>/g, "");
+      const re = /<(a|button|summary|h1|h2|h3|h4|title|label)\b[^>]*>([\s\S]*?)<\/\1>/gi;
+      let m;
+      while ((m = re.exec(t))) {
+        const words = m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+        if (EMPLOY.test(words)) bad.push(path.relative(DIST, p) + " <" + m[1] + "> " + words.slice(0, 60));
+      }
+      (t.match(/<meta[^>]+content="[^"]*"/gi) || []).forEach((x) => {
+        if (EMPLOY.test(x)) bad.push(path.relative(DIST, p) + " meta " + x.slice(0, 60));
+      });
+    });
+    check("every built page was read for labels", pages.length >= SLUGS.length + 4, String(pages.length));
+    check("no link, button, heading, row label, title or description on any built page carries the author's employment",
+      bad.length === 0, bad.slice(0, 4).join(" | "));
+    check("that check can fail", EMPLOY.test("One of these is where I work") &&
+      EMPLOY.test("Visiting Westminster Place, where I work?") && !EMPLOY.test("About this guide") &&
+      !EMPLOY.test("Ask about a Westminster Place tour"));
+  })();
+  /* The page that sorts senior living in Evanston by kind of care heads its
+     disclosure "About this guide", in both of its states. */
+  (function hubHeading() {
+    const hub = read(path.join(DIST, "senior-living-evanston", "index.html"));
+    const builder = read(path.join(__dirname, "tools", "build_hub.py"));
+    check("the Evanston page heads its disclosure 'About this guide'",
+      /<section class="res__block" id="independent-disclosure">\s*<h2 class="res__h">About this guide<\/h2>\s*<p><strong>Disclosure:<\/strong>/.test(hub));
+    check("neither state of that page uses the older headings",
+      builder.indexOf("One of these is where I work") === -1 && builder.indexOf(">Who made this<") === -1);
+  })();
   /* The guide index and the sourcing page are general pages too. */
   ["guides/index.html", "sourcing/index.html"].forEach((f) => {
     const h = read(path.join(DIST, f));

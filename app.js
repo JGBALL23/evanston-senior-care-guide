@@ -558,12 +558,15 @@ function interestFor(levelId, variant, override) {
    opens every row a jump lands in), so "Ask about a tour" above the fold
    still arrives at the form in one tap. The card and the form themselves
    are unchanged. A visitor who came by a tour link (?tour=...) asked
-   already, and gets the form with no row around it. */
+   already, and gets the form with no row around it.
+   The label names no community. What opens under it does, before anything
+   can be sent: the card (name, address, the disclosure) and then the form,
+   whose own heading and disclosure say the same when it stands alone. */
 function tourRow(inner) {
   return `
       <section class="res__block res__block--more ask" id="ask-tour">
         <details class="more" id="ask-tour-row">
-          <summary><h4 class="res__h">Ask about a tour at the community where I work</h4></summary>
+          <summary><h4 class="res__h">Ask about a tour</h4></summary>
           <div class="more-body ask__body">${inner}
           </div>
         </details>

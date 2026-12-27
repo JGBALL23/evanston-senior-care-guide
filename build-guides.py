@@ -35031,7 +35031,7 @@ FOOT = """  </div>
       permission box on the tour form.</p>
     <p class="foot__fine">Questions or a correction? Write to
       <a class="foot__link" href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>
-      &middot; <a class="foot__link" href="/#about">Who made this guide</a>
+      &middot; <a class="foot__link" href="/#about">About this guide</a>
       &middot; <a class="foot__link" href="/sourcing/">How these guides are
       researched, written and checked</a></p>
     <p class="foot__fine">These guides are educational and are not medical,
@@ -35063,8 +35063,8 @@ FOOT = """  </div>
 #   the sentence it refers to ("them" is Westminster Place); the tour form
 #   and its own consent sentence live on the home page and are unchanged.
 #
-# "Who made this guide" in every guide footer leads to the section of the
-# home page that says who is behind the guide. Next to it, since 9 Dec 2026,
+# "About this guide" in every guide footer leads to the section of the
+# home page that says how the guide is run and funded and carries its disclosure. Next to it, since 9 Dec 2026,
 # the footer of every generated page links the methodology page, where the
 # use of AI tools is stated.
 FOOT_FULL = ("    <p>Evanston Senior Care Guide is an independent educational resource\n"
@@ -38421,7 +38421,7 @@ def build_for_orgs():
 
     sec.append(("Who makes the guide", [
         "<p>Joseph Gonzales is the author and publisher of Evanston Senior "
-        "Care Guide. <a href=\"/#about\">Who made this guide</a> &middot; %s</p>"
+        "Care Guide. <a href=\"/#about\">About this guide</a> &middot; %s</p>"
         % METHOD_LINK,
     ]))
 
