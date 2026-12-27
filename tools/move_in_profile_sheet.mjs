@@ -9,7 +9,7 @@
 // is asked the same things at each one before anyone can say whether the
 // community can serve the parent: daily help, treatments, medicines, who
 // does the assessment. The sheet lets the family write it once, bring a copy
-// to every tour (Westminster Place's included) and note each community's
+// to every tour and note each community's
 // answer to the same four questions side by side. It travels with the family
 // to the tours they are already booking, where a link does not.
 //
@@ -23,8 +23,7 @@
 // What it is: a US Letter, one-page PDF, built from the HTML below by
 // Chromium (as tools/holiday_visit_sheet.mjs). No form, no script, no
 // tracking pixel; what a family writes on it stays on paper. Its link to the
-// guide carries the ref tag REF; the tour line is the tour checklist's own
-// sentence, tagged with REF (15 Dec 2026, ACQ-1085).
+// guide carries the ref tag REF; it is the sheet's only link to the site.
 //
 // Usage: node tools/move_in_profile_sheet.mjs [--html out.html]
 // Writes _dist/downloads/about-my-parent-tour-sheet.pdf.
@@ -42,12 +41,7 @@ export const REF = "sheet-prof";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_SLUG = "how-long-to-move-into-assisted-living-illinois";
 export const GUIDE_URL = `${SITE}/guides/${GUIDE_SLUG}/?ref=${REF}`;
-// 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries
-// this sheet's own tag, so a tour request that starts from the printed sheet is
-// counted under REF instead of "direct". Same form address otherwise.
-export const TOUR_URI = `${SITE}/?ref=${REF}&tour=form#plan-visit`;
-// The tour checklist's own line (tools/tour_line_checklist_pdf.py), word for word.
-export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
+// 27 Dec 2026. This sheet carries the general footer: no tour line, no community named. Its test holds that.
 
 // The guide's own citations behind the rules on the sheet.
 export const SRC = [
@@ -121,7 +115,6 @@ td.q { width: 40%; } tr { height: 19pt; }
 .foot ol { list-style: none; padding: 0; margin: 2pt 0 0; }
 .foot li { display: block; margin: 0; }
 .site { color: #12324a; font-size: 9pt; font-weight: 600; }
-.tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>About my parent: the page to bring to every assisted living tour</h1>
 <p class="lead">Each community you tour will need much the same facts before it can say whether it can serve your parent. Write them once, take a copy to every tour, and note each community&rsquo;s answers in the table. The Illinois rules here apply to assisted living and shared housing establishments licensed under the Assisted Living and Shared Housing Act (Supportive Living and nursing homes follow other rules) and come from this site&rsquo;s guide on the steps before a move into assisted living; checked ${CHECKED}. This sheet stays with you: nothing on it is sent anywhere.</p>
@@ -155,8 +148,7 @@ td.q { width: 40%; } tr { height: 19pt; }
   <div class="l"><div>Sources (the guide&rsquo;s citations, checked ${CHECKED}):</div><ol>${sources}</ol></div>
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
   The full guide explains each step, the service plan and the contract.<br>
-  Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Independently developed by an employee of Westminster Place in Evanston; not a Westminster Place publication. It ranks no community: use it on every tour, Westminster Place included. Educational only, not legal or medical advice.<br>
-  <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
+  Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. It ranks no community: use it on every tour. Educational only, not legal or medical advice.</div>
 </div>
 </body></html>`;
 }

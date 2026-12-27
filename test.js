@@ -2545,8 +2545,11 @@ check("the two notification tails are mutually exclusive",
   const guideTexts = guidePages.map((f) => [f, flatLc(fsD.readFileSync(f, "utf8"))]);
   const relatedGuides = guideTexts.filter(([, page]) => namesWp(page));
   const generalGuides = guideTexts.filter(([, page]) => !namesWp(page));
-  check("inquiry copy: guide pages that name Westminster Place were found", relatedGuides.length >= 8,
-    String(relatedGuides.length));
+  /* 27 Dec 2026: the tour line left the 24 general guides, so the guide pages
+     that name Westminster Place or link the tour request are the two that
+     check-guides.js lists. */
+  check("inquiry copy: the guide pages that name Westminster Place are the two listed ones", relatedGuides.length === 2,
+    relatedGuides.map(([f]) => f).join(" "));
   check("inquiry copy: general guide pages were found", generalGuides.length >= 40,
     String(generalGuides.length));
   const badGuides = relatedGuides.filter(([, page]) =>

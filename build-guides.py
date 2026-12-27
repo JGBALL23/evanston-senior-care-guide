@@ -2448,14 +2448,10 @@ PROFILE_SHEET = (
     'treatments and assessment written once, and the same four questions for '
     'each community. No email or sign-up.</span></p>')
 
-# For a reader already planning visits, one quiet sentence under the
-# checklist on the cost, inspection-record, complaint, Medicare and estate-recovery guides: the homepage's own
-# "Ask about a tour" shortcut, with the affiliation stated in the sentence.
-# A plain link, never a button; same form, same consent, nothing new counted.
-# (The independent-living guide has its own tour block and does not use it.)
-TOUR_ASK = ('<p class="narrow-p tour-ask">Visiting Westminster Place in Evanston, '
-            'where I work? <a href="/?tour=form#plan-visit">Ask about a tour '
-            'here</a>.</p>')
+# 27 Dec 2026: TOUR_ASK (one sentence with a tour link, under the checklist on 24
+# guides) is removed and does not come back. A guide is general educational
+# content: no tour line, no link to the tour request. check-guides.js holds the
+# short list of pages that may carry one, and fails when another page does.
 
 
 # The care cost calculator (ESCG worker, project PJ09, 2026-11-30;
@@ -2543,7 +2539,7 @@ GUIDES = [
         "figures_except": ("Trulee Evanston’s advertised prices, read on 12 November 2026, "
                            "and the Chicago-area median from CareScout’s online "
                            "cost tool, read on 15 December 2026"),
-        "after_section": {"The four costs that surprise families": TOUR_CHECKLIST + TOUR_ASK},
+        "after_section": {"The four costs that surprise families": TOUR_CHECKLIST},
         "bridge": ("A price only means something once you know which kind of care "
                "you are pricing. The same parent can be quoted wildly different "
                "monthly figures depending on the level of care a community "
@@ -2714,7 +2710,7 @@ GUIDES = [
         "slug": "does-medicare-pay-for-senior-care",
         "reviewed": "2026-12-25",
         "listed": "2026-10-18",
-        "after_section": {"Who pays for assisted living instead of Medicare?": TOUR_CHECKLIST + TOUR_ASK},
+        "after_section": {"Who pays for assisted living instead of Medicare?": TOUR_CHECKLIST},
         "bridge": ("Knowing what Medicare covers is a different question from knowing "
                "what kind of care your parent actually needs. Coverage follows the "
                "care; it does not decide it."),
@@ -3181,8 +3177,8 @@ GUIDES = [
 
     {
         "slug": "check-illinois-inspection-records",
-        "after_section": {"Check every community, including ours":
-                          TOUR_CHECKLIST + CHECK_A_PLACE_SHEET + TOUR_ASK},
+        "after_section": {"Check every community the same way":
+                          TOUR_CHECKLIST + CHECK_A_PLACE_SHEET},
         "bridge": ("An inspection record tells you how well a community does its job. "
                "It cannot tell you whether that is the job your parent needs doing "
                "in the first place."),
@@ -3411,14 +3407,10 @@ GUIDES = [
                 "community about a specific finding on your visit. How they answer tells "
                 "you as much as the finding did.</li></ul>",
             ]),
-            ("Check every community, including ours", [
-                "<p>This guide is written by someone who works at Westminster Place. "
-                "That is exactly why this page exists and why it names the tools plainly: "
-                "<strong>look Westminster Place up too.</strong> Run the same searches, "
-                "read the same records, and ask the same questions there that you would "
-                "ask anywhere else.</p>",
-                "<p>A resource that tells you how to check everyone except the author's "
-                "own employer would not be worth reading.</p>",
+            ("Check every community the same way", [
+                "<p>Run the same searches, read the same records and ask the same "
+                "questions at every place on your list, <strong>including the one you "
+                "already like best</strong>.</p>",
                 "<p>For what to look at with your own eyes once you are inside a "
                 'building, the <a href="/">free six-question assessment</a> ends with '
                 "observations and questions specific to the level of care your parent may "
@@ -4025,7 +4017,7 @@ GUIDES = [
 
     {
         "slug": "illinois-care-facility-complaint",
-        "after_section": {"Where this fits with the rest of this site": TOUR_CHECKLIST + TOUR_ASK},
+        "after_section": {"Where this fits with the rest of this site": TOUR_CHECKLIST},
         "bridge": ("Some concerns are a problem with the care being given. Others are a "
                "sign the setting itself no longer matches what your parent needs. "
                "Those two look alike from the outside."),
@@ -4303,7 +4295,7 @@ GUIDES = [
 
     {
         "slug": "illinois-medicaid-estate-recovery",
-        "after_section": {"Where this fits with the rest of this site": TOUR_CHECKLIST + TOUR_ASK},
+        "after_section": {"Where this fits with the rest of this site": TOUR_CHECKLIST},
         "bridge": ("Estate recovery is a question about money after the fact. It sits "
                "downstream of a more immediate one: what level of care your parent "
                "needs now."),
@@ -12819,7 +12811,6 @@ GUIDES = [
                 "facility.</p>"
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     # ----------------------------------------------------------------------
     # Who to call in Evanston, 2026-11-29 (ESCG worker, task ACQ-247). One
@@ -13168,7 +13159,7 @@ GUIDES = [
                 "sources below link to each page.</p>"
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": WHO_TO_CALL_SHEET + TOUR_ASK},
+        "after_section": {"Where this fits with the rest of this site": WHO_TO_CALL_SHEET},
     },
     # ----------------------------------------------------------------------
     # Respite care in Evanston, 2026-11-29 (ESCG worker, task ACQ-256).
@@ -13431,7 +13422,6 @@ GUIDES = [
                 "not rate or recommend any provider.</p>"
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "parent-keeps-falling-at-home-illinois",
@@ -14560,7 +14550,7 @@ GUIDES = [
         "slug": "senior-care-cost-calculator",
         "reviewed": "2026-11-30",
         "script": "calc.js",
-        "after_section": {"Before you compare a quote with these figures": TOUR_CHECKLIST + TOUR_ASK},
+        "after_section": {"Before you compare a quote with these figures": TOUR_CHECKLIST},
         "bridge": ("An estimate is only as good as the kind of care it prices, and "
                    "working out which kind your parent needs is the one thing this "
                    "calculator cannot do."),
@@ -26116,7 +26106,6 @@ GUIDES = [
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     # Long-term care ombudsman by region, 16 Dec 2026 (ESCG worker ACQ-1215).
     # Sources read that day: the Illinois Department on Aging's Long-Term Care
@@ -26327,7 +26316,6 @@ GUIDES = [
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     # Who to call in Wilmette, 18 Dec 2026 (ESCG worker ACQ-1303), on the
     # pattern of the Skokie page. Sources read that day: the Village of
@@ -26546,7 +26534,6 @@ GUIDES = [
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "illinois-long-term-care-ombudsman",
@@ -28712,7 +28699,6 @@ GUIDES = [
                 "page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "rogers-park-west-ridge-who-to-call",
@@ -28885,7 +28871,6 @@ GUIDES = [
                 "change them, so the sources below link to each page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "lincolnwood-who-to-call",
@@ -29066,7 +29051,6 @@ GUIDES = [
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "new-year-changes-older-parents-illinois",
@@ -30201,7 +30185,6 @@ GUIDES = [
                 "page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "memory-care-evanston",
@@ -30694,7 +30677,6 @@ GUIDES = [
                 "page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "park-ridge-who-to-call",
@@ -30899,7 +30881,6 @@ GUIDES = [
                 "page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "des-plaines-who-to-call",
@@ -31107,7 +31088,6 @@ GUIDES = [
                 "page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "highland-park-who-to-call",
@@ -31308,7 +31288,6 @@ GUIDES = [
                 "page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "lake-forest-who-to-call",
@@ -31484,7 +31463,6 @@ GUIDES = [
                 "page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "caregiver-support-groups-evanston",
@@ -31830,7 +31808,6 @@ GUIDES = [
                 "page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     # Who to call in Winnetka, 22 Dec 2026 (ESCG worker play TOWN-PAGES,
     # cse_014eaiSciTkjo8HcNsc3RXAZ), on the pattern of the Wilmette page.
@@ -32044,7 +32021,6 @@ GUIDES = [
                 "them, so the sources below link to each page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     # Who to call in Northfield, 25 Dec 2026 (ESCG worker play TOWN-PAGES,
     # cse_014eaiScNRWCLRvVGwz2obsK), on the pattern of the Winnetka page.
@@ -32286,7 +32262,6 @@ GUIDES = [
                 "change them, so the sources below link to each page.</p>",
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
     {
         "slug": "parent-on-dialysis-assisted-living-or-nursing-home-illinois",

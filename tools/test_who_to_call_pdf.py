@@ -6,9 +6,9 @@ poppler parses with no warnings; every phone number printed on the sheet
 is printed on the built guide page /guides/evanston-who-to-call/, and the
 guide's own numbers are all on the sheet; each tel: link matches a printed
 number; every source link is one the guide cites; the link to the site is
-the guide with the ref tag sheet-wtc; the tour line is the tour
-checklist's own sentence, links to the homepage's tour-request address
-with no tag, and sits under the disclosure; the guide page offers the PDF.
+the guide with the ref tag sheet-wtc, and nothing else on the site; the
+footer is the default line, with no tour line and no word naming a community;
+the guide page offers the PDF.
 Exit 0 on pass.
 """
 import os, re, subprocess, sys
@@ -17,9 +17,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PDF = os.path.join(ROOT, "_dist", "downloads", "evanston-who-to-call.pdf")
 GUIDE = os.path.join(ROOT, "_dist", "guides", "evanston-who-to-call", "index.html")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-from tour_line_checklist_pdf import LINE  # noqa: E402
-# 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries the sheet's own tag; re-pinned from the untagged checklist address.
-TOUR_URI = "https://evanstonseniorcareguide.com/?ref=sheet-wtc&tour=form#plan-visit"
 
 GUIDE_URL = "https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=sheet-wtc"
 PHONE = re.compile(r"(?:1-)?\d{3}-\d{3}-\d{4}")
@@ -111,17 +108,15 @@ sources = [u for u in web if "evanstonseniorcareguide.com" not in u]
 check("every source link is one the guide cites",
       all(norm(u) in {norm(c) for c in cited} for u in sources), [u for u in sources if norm(u) not in {norm(c) for c in cited}])
 own = {u for u in web if "evanstonseniorcareguide.com" in u}
-check("site links are only the tagged guide and the tour request", own == {GUIDE_URL, TOUR_URI}, sorted(own))
-check("the tour request carries the sheet's own tag", "ref=sheet-wtc&" in TOUR_URI and "utm_" not in TOUR_URI)
+check("the only site link is the tagged guide", own == {GUIDE_URL}, sorted(own))
 
-check("the tour line is the checklist's own sentence", LINE in flat)
-# 7 Dec 2026 (owner's disclosure rule, ops/operator/disclosure-policy.md on the
-# loop branch): the footer opens with the guide's own default line; the
-# employment sentence stays at the tour line ("where the author works").
-check("the disclosure is the guide's own line, and the tour line names the employment",
-      "Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication." in flat
-      and "where the author works" in LINE and "no referral fees" in flat)
-check("the tour line comes after the disclosure", flat.find(LINE) > flat.find("no referral fees") > 0)
+# 27 Dec 2026. Until then this test REQUIRED a tour line; it now holds the opposite. A failure here is not repaired by
+# putting the line back or by adding an affiliation sentence.
+check("the disclosure is the default line, word for word",
+      "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions." in flat)
+check("no tour line and no community named on the sheet",
+      not re.search(r"westminster|presbyterian|where the author works|employee of|want a tour|ask online", flat, re.I))
+check("no link leads to the tour request", not [u for u in urls if re.search(r"tour=|plan-visit", u)], urls)
 check("it says when the numbers were checked", re.search(r"checked \d{1,2} \w+ 20\d\d", flat) is not None)
 check("the guide page offers the PDF", 'href="/downloads/evanston-who-to-call.pdf"' in guide)
 

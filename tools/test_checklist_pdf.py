@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
-"""Offline test: the tour checklist PDF's printed address, source names and tour line are working links.
+"""Offline test: the tour checklist PDF has the general footer (no community named, no tour line), and its links work.
 
-Needs poppler-utils (pdfinfo, pdftotext). Checks: one US Letter page;
-exactly four links (homepage, Medicare Care Compare, IDPH assisted
-living page, the optional tour request), in that order; only the tour
-request has a query string, and it is the homepage's own tour-request
-address with no tracking tag; each link box covers its printed words
-and no other words; the official URLs match the ones the guides cite;
-the earlier printed text is unchanged; the tour line names the
-employment link, sits under the disclosure and stays inside the page;
-the original page content stream is untouched; both scripts are
-idempotent; poppler parses it with no warnings. Exit 0 on pass.
+Until 27 Dec 2026 this test REQUIRED a tour line in the footer; it now holds the opposite. A failure here is not
+repaired by putting the words back or by adding an affiliation sentence.
+
+Needs poppler-utils (pdfinfo, pdftotext). Checks: one US Letter page; exactly three links (homepage, Medicare
+Care Compare, IDPH assisted living page), none with a query string; each link box covers its printed words and
+no others; the official URLs match the ones the guides cite; the footer is the default line and the sentence
+that the checklist ranks no community; no community named, nothing about the author and no tour request anywhere;
+nothing is printed below the footer; every word outside the footer paragraph stands where it stood in the file
+published before the change; no font was added; the link script leaves the file as it is. Exit 0 on pass.
 """
 import html, os, re, shutil, subprocess, sys, tempfile
 
@@ -18,15 +17,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PDF = os.path.join(ROOT, "_dist", "downloads", "senior-living-tour-checklist.pdf")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from link_checklist_pdf import LINKS  # noqa: E402
-from tour_line_checklist_pdf import LINE, TOUR_URI, UNDERLINED  # noqa: E402
 URI = "https://evanstonseniorcareguide.com/"
 CARE_COMPARE = "https://www.medicare.gov/care-compare/"
 IDPH_AL = "https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html"
 # printed words each link must cover (and nothing else)
 COVERS = {URI: ["evanstonseniorcareguide.com"],
           CARE_COMPARE: ["Medicare", "Care", "Compare."],
-          IDPH_AL: ["IDPH's", "online", "list."],
-          TOUR_URI: LINE.split()}
+          IDPH_AL: ["IDPH's", "online", "list."]}
+DEFAULT = "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions."
+FOOTER = DEFAULT + " It ranks no community: use it on every tour. Educational only, not legal or financial advice. Checked November 2026."
+# Words that may not be printed anywhere on a general printable.
+GONE = re.compile(r"westminster|presbyterian|employee|employ|where the author works|where i work|want a tour|ask online", re.I)
+FOOT_LEFT, FOOT_TOP = 260.0, 700.0   # the footer paragraph is the text right of and below this point (pt, from the top)
 fails = 0
 
 
@@ -42,25 +44,27 @@ def run(*a):
     return p.stdout, p.stderr
 
 
+def words_of(path):
+    bbox, _ = run("pdftotext", "-bbox", path, "-")
+    return [(html.unescape(t), tuple(map(float, b)))
+            for *b, t in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)<', bbox)]
+
+
 info, err = run("pdfinfo", PDF)
 check("pdfinfo parses it without warnings", err.strip() == "", err)
 check("exactly one page", re.search(r"^Pages:\s+1$", info, re.M) is not None)
 check("US Letter", "612 x 792 pts" in info)
+check("the document's own description names no community", GONE.search(info) is None, info)
 urls, _ = run("pdfinfo", "-url", PDF)
 rows = [l.split() for l in urls.splitlines()[1:] if l.strip()]
-check("exactly four links: homepage, Care Compare, IDPH, tour request",
-      rows == [["1", "Annotation", u] for u in (URI, CARE_COMPARE, IDPH_AL, TOUR_URI)], rows)
+check("exactly three links: homepage, Care Compare, IDPH",
+      rows == [["1", "Annotation", u] for u in (URI, CARE_COMPARE, IDPH_AL)], rows)
 check("link script targets the same three URLs", [l[0] for l in LINKS] == [URI, CARE_COMPARE, IDPH_AL])
 raw = open(PDF, "rb").read()
 uris = [u.decode() for u in re.findall(rb"/URI \(([^)]*)\)", raw)]
-check("no query string or fragment on any link but the tour request",
-      [u for u in uris if re.search(r"[?#]", u)] == [TOUR_URI], uris)
-home = open(os.path.join(ROOT, "_dist", "index.html"), encoding="utf-8").read()
-check("the tour request is the homepage's own tour-request address",
-      TOUR_URI.startswith(URI) and 'href="/' + TOUR_URI[len(URI):] + '"' in home, TOUR_URI)
-check("the tour request carries no tracking tag",
-      re.search(r"[?&](ref|utm_[a-z]+|s|src|source)=", TOUR_URI) is None and TOUR_URI == URI + "?tour=form#plan-visit")
-check("every link is borderless", raw.count(b"/Subtype /Link") == raw.count(b"/Border [0 0 0]") == 4)
+check("no query string or fragment on any link", [u for u in uris if re.search(r"[?#]", u)] == [], uris)
+check("no link leads to the tour request", not [u for u in uris if re.search(r"tour=|plan-visit", u)], uris)
+check("every link is borderless", raw.count(b"/Subtype /Link") == len(re.findall(rb"/Border \[ ?0 0 0 ?\]", raw)) == 3)
 check("one /Type /Page object (not an incremental update)",
       len(re.findall(rb"/Type\s*/Page(?![a-zA-Z])", raw)) == 1)
 # Official destinations must be ones the built guides already cite.
@@ -71,10 +75,13 @@ for dp, _, fs in os.walk(os.path.join(ROOT, "_dist", "guides")):
             cited |= set(re.findall(r'href="(https://[^"]+)"', open(os.path.join(dp, f), encoding="utf-8").read()))
 for u in (CARE_COMPARE, IDPH_AL):
     check("guides already cite " + u, u in cited)
-bbox, _ = run("pdftotext", "-bbox", PDF, "-")
-words = [(html.unescape(t), tuple(map(float, b)))
-         for *b, t in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)<', bbox)]
-annots = re.findall(rb"/Subtype /Link\s*/Rect \[([\d. ]+)\][^>]*?/URI \(([^)]*)\)", raw, re.S)
+words = words_of(PDF)
+annots = []
+for d in re.findall(rb"<<(?:[^<>]|<<[^<>]*>>)*/Subtype /Link(?:[^<>]|<<[^<>]*>>)*>>", raw):
+    r = re.search(rb"/Rect \[ ?([\d. ]+?) ?\]", d)
+    u = re.search(rb"/URI \(([^)]*)\)", d)
+    if r and u:
+        annots.append((r.group(1), u.group(1)))
 for uri, want in COVERS.items():
     m = [r for r, u in annots if u.decode() == uri]
     if len(m) != 1:
@@ -88,65 +95,44 @@ for uri, want in COVERS.items():
           all(any(t == x and inside(w) for t, w in words) for x in want), hit)
     check("link box for %s touches no other words" % uri, sorted(hit) == sorted(want), hit)
 text, _ = run("pdftotext", "-layout", PDF, "-")
-for s in ["Senior Living Tour Checklist", "evanstonseniorcareguide.com",
-          "Independently developed by an employee of Westminster Place",
-          "no referral fees", "Educational only, not legal or financial advice.", LINE]:
+for s in ["Senior Living Tour Checklist", "evanstonseniorcareguide.com", "Ask two residents"]:
     check("still prints: " + s, s in text)
-# The tour line (owner's request, 22 Nov 2026): disclosed, optional in tone,
-# the last line of the disclosure paragraph, and inside the page.
-check("tour line names the employment link", "where the author works" in LINE and "Westminster Place" in LINE)
-check("tour line is a question, not an instruction", LINE.startswith("Want ") and "?" in LINE)
-check("tour line ends with the underlined link words", LINE.endswith(UNDERLINED))
-flat = " ".join(text.split())
-check("tour line is the last line of the disclosure paragraph",
-      flat.endswith("Checked November 2026. " + LINE), flat[-140:])
-tour_words = [w for t, w in words if w[1] > 755.5]
-check("tour line is the only text below the disclosure",
-      [t for t, w in words if w[1] > 755.5] == LINE.split())
-check("tour line starts at the disclosure's left edge and ends inside the table width",
-      bool(tour_words) and abs(min(w[0] for w in tour_words) - 265.5) < 0.2 and max(w[2] for w in tour_words) <= 579)
-check("tour line keeps at least 0.3in of bottom margin",
-      bool(tour_words) and max(w[3] for w in tour_words) <= 792 - 21.6)
-contents = re.search(rb"/Contents \[(\d+) 0 R (\d+) 0 R (\d+) 0 R\]", raw)
-check("page content is [q, original stream, tour line]", contents is not None)
-
-
-def obj(data, n):
-    m = re.search(rb"(?m)^%d 0 obj\b.*?endobj" % n, data, re.S)
-    return m.group(0) if m else None
-
-
-if contents:
-    a, orig, b = (int(x) for x in contents.groups())
-    check("the opening stream is a bare q", b"stream\nq\nendstream" in (obj(raw, a) or b""))
-    new = obj(raw, b) or b""
-    check("the tour line stream restores the page state, draws one text run and one hairline",
-          b"stream\nQ\nq\n" in new and new.count(b" Tj") == 1 and new.count(b"\nS\n") == 1 and new.rstrip().endswith(b"Q\nendstream\nendobj"))
-    check("the tour line uses the embedded regular font at the disclosure's size and grey",
-          b"/F6 9 Tf" in new and b".2745 .3373 .3569 rg" in new)
-    check("no font was added", len(re.findall(rb"/Type /Font\b", raw)) == 8 and raw.count(b"/FontFile2") == 4)
+# The footer paragraph, read as the reader does: the words right of and below the address block, in order.
+foot = [(t, w) for t, w in words if w[0] >= FOOT_LEFT and w[1] >= FOOT_TOP]
+foot_text = " ".join(t for t, w in sorted(foot, key=lambda x: (round(x[1][1]), x[1][0])))
+check("the footer is the default line, then that the checklist ranks no community, then the advice line",
+      foot_text == FOOTER, foot_text)
+check("no community named, nothing about the author and no tour request anywhere on the page",
+      GONE.search(" ".join(t for t, w in words)) is None, GONE.findall(" ".join(t for t, w in words)))
+check("the same holds for the text a search engine reads", GONE.search(" ".join(text.split())) is None)
+check("nothing is printed below the footer (where the tour line stood)", [t for t, w in words if w[1] > 755.5] == [],
+      [t for t, w in words if w[1] > 755.5])
+check("the footer keeps its left edge and stays inside the table width",
+      bool(foot) and abs(min(w[0] for t, w in foot) - 265.5) < 0.2 and max(w[2] for t, w in foot) <= 579)
+check("the page content is one stream", len(re.findall(rb"/Contents \d+ 0 R", raw)) == 1 and b"/Contents [" not in raw)
+check("no font was added", len(re.findall(rb"/Type /Font\b", raw)) == 8 and raw.count(b"/FontFile2") == 4)
 with tempfile.TemporaryDirectory() as t:
     cp = os.path.join(t, "c.pdf")
     shutil.copy(PDF, cp)
     subprocess.run([sys.executable, os.path.join(ROOT, "tools", "link_checklist_pdf.py"), cp], capture_output=True)
-    check("link script is idempotent on the committed file", open(cp, "rb").read() == raw)
-    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "tour_line_checklist_pdf.py"), cp], capture_output=True)
-    check("tour line script is idempotent on the committed file", open(cp, "rb").read() == raw)
-    # The committed file is exactly what the two scripts make, in order,
-    # from the pre-link original (single address link, or none) and from
-    # the three-link file that was published before the tour line
-    # (fd99d55), if git has them.
-    for rev in ("e90ef77", "6970ce9", "fd99d55"):
-        src = subprocess.run(["git", "-C", ROOT, "show", rev + ":_dist/downloads/senior-living-tour-checklist.pdf"],
-                             capture_output=True)
-        if src.returncode == 0:
-            op = os.path.join(t, rev + ".pdf")
-            open(op, "wb").write(src.stdout)
-            for script in ("link_checklist_pdf.py", "tour_line_checklist_pdf.py"):
-                subprocess.run([sys.executable, os.path.join(ROOT, "tools", script), op], capture_output=True)
-            check("scripts' output from %s equals the committed file" % rev, open(op, "rb").read() == raw)
-            if rev == "fd99d55" and contents:
-                check("the original page content stream is byte-for-byte the published one",
-                      obj(src.stdout, int(contents.group(2))) == obj(raw, int(contents.group(2))))
+    check("link script leaves the committed file as it is", open(cp, "rb").read() == raw)
+    # Everything outside the footer paragraph stands where it stood in the last file published with the old
+    # footer (main 3be5d41, 26 Dec 2026), if git has it.
+    src = subprocess.run(["git", "-C", ROOT, "show", "3be5d41:_dist/downloads/senior-living-tour-checklist.pdf"], capture_output=True)
+    if src.returncode == 0:
+        op = os.path.join(t, "old.pdf")
+        open(op, "wb").write(src.stdout)
+        outside = lambda ws: [(tx, tuple(round(v, 1) for v in w)) for tx, w in ws if not (w[0] >= FOOT_LEFT and w[1] >= FOOT_TOP)]
+        old = words_of(op)
+        check("every word outside the footer paragraph stands where it stood", outside(words) == outside(old),
+              "%d words now, %d before" % (len(outside(words)), len(outside(old))))
+        check("the old file is the one this test was written against",
+              "Westminster" in " ".join(tx for tx, w in old) and len(outside(old)) > 200)
+    try:
+        import pikepdf  # noqa: F401
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "checklist_footer_pdf.py"), cp], capture_output=True, text=True)
+        check("the footer script leaves the committed file as it is", open(cp, "rb").read() == raw and "already rewritten" in r.stdout, r.stdout + r.stderr)
+    except ImportError:
+        print("  --    the footer script was not re-run here (pikepdf is not installed)")
 print("\n  %d failed" % fails)
 sys.exit(1 if fails else 0)

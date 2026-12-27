@@ -1287,7 +1287,18 @@ SLUGS.forEach((s) => {
      did not. */
   const named = SLUGS.filter((s) =>
     /westminster/i.test(page[s].replace(/<footer class="foot">[\s\S]*?<\/footer>/, "")));
-  check("guides that name Westminster Place outside the footer were found", named.length >= 8, String(named.length));
+  /* 27 Dec 2026. A guide is general educational content: it does not name
+     Westminster Place and does not link the tour request. Two guides may: the
+     state's list of licensed establishments in Evanston (it is one of the four
+     on the record) and the independent living guide (it carries a tour block).
+     Do not add a third name to this list, and do not add an affiliation
+     sentence to a guide to make this pass: change the guide. */
+  const MAY_NAME_WP = ["independent-living-evanston", "licensed-assisted-living-evanston-idph-list"];
+  const linksTour = SLUGS.filter((s) => /href="[^"]*(?:tour=|#plan-visit)/.test(page[s]));
+  check("only the two listed guides name Westminster Place", JSON.stringify(named.slice().sort()) === JSON.stringify(MAY_NAME_WP),
+    named.join(", "));
+  check("no guide outside the list links the tour request", linksTour.every((s) => MAY_NAME_WP.indexOf(s) !== -1), linksTour.join(", "));
+  check("no guide carries the old tour line", SLUGS.every((s) => page[s].indexOf("tour-ask") === -1 && !/where I work\?/.test(page[s])));
   check("general guides (no Westminster Place outside the footer) were found", SLUGS.length - named.length >= 40,
     String(SLUGS.length - named.length));
   check("the footer links to who made the guide, on every guide",
@@ -1312,8 +1323,30 @@ SLUGS.forEach((s) => {
       said.test(flat(read(f))));
   });
 })();
-check("the inspection guide tells families to check Westminster too",
-  lc(page["check-illinois-inspection-records"]).indexOf("westminster place up too") !== -1);
+/* 27 Dec 2026: the inspection guide tells families to check every place the
+   same way, and names none. */
+check("the inspection guide tells families to check every place the same way, and names no community",
+  page["check-illinois-inspection-records"].indexOf("Check every community the same way") !== -1 &&
+  !/westminster|where i work|works at/i.test(page["check-illinois-inspection-records"]));
+(function namedOnlyOnTheListedPages() {
+  /* The whole published site, not only the guides: the listed pages and
+     scripts are the ones that carry the tour request, its form or a list of
+     Evanston's communities. Everything else is general content. The printables
+     are held by their own tests (tools/test_*_pdf.py). */
+  const MAY = ["app.js", "assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
+    "guides/licensed-assisted-living-evanston-idph-list/index.html", "index.html", "privacy.html",
+    "senior-living-evanston/index.html", "styles.css"];
+  const walkAll = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walkAll(path.join(d, e.name)) : (/\.(html|js|css|json|txt|xml|webmanifest)$/.test(e.name) ? [path.join(d, e.name)] : []));
+  const naming = walkAll(DIST).filter((f) => /westminster|presbyterian/i.test(read(f))).map((f) => path.relative(DIST, f).split(path.sep).join("/")).sort();
+  check("Westminster Place is named only on the listed pages of the published site",
+    naming.every((f) => MAY.indexOf(f) !== -1), naming.filter((f) => MAY.indexOf(f) === -1).join(", "));
+  const TOUR_PAGES = ["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html", "index.html"];
+  const touring = walkAll(DIST).filter((f) => f.endsWith(".html") && /href="[^"]*(?:tour=|#plan-visit)/.test(read(f)))
+    .map((f) => path.relative(DIST, f).split(path.sep).join("/")).sort();
+  check("the tour request is linked only from the three pages that carry it today",
+    JSON.stringify(touring) === JSON.stringify(TOUR_PAGES), touring.join(", "));
+})();
 
 /* ---- OWNER FINDING 8, 2026-10-18: the index read as a list of links ----
    Every article title on /guides/ was <h2 class="res__h">, and .res__h is a

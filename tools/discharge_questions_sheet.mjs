@@ -39,12 +39,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "hospital-discharge-questions.pdf");
 export const REF = "sheet-dc";
 const SITE = "https://evanstonseniorcareguide.com";
-// 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries
-// this sheet's own tag, so a tour request that starts from the printed sheet is
-// counted under REF instead of "direct". Same form address otherwise.
-export const TOUR_URI = `${SITE}/?ref=${REF}&tour=form#plan-visit`;
-// The tour checklist's own line (tools/tour_line_checklist_pdf.py), word for word.
-export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
+// 27 Dec 2026. This sheet carries the general footer: no tour line, no community named. Its test holds that.
 
 // The live guides the sheet draws on: key, slug, short title, reviewed date
 // as the guide prints it.
@@ -117,7 +112,6 @@ p { margin: 0 0 2.5pt; }
 .site { color: #12324a; font-size: 9pt; font-weight: 600; }
 .dates { display: block; margin: 0 0 3pt; } .dates b, .box b { color: #12324a; }
 .box { border: 1px solid #d9d2c3; border-radius: 3pt; padding: 3pt 5pt; margin: 0 0 3pt; }
-.tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>Before the discharge day: questions for an Illinois family whose parent may go to a nursing home or rehab</h1>
 <p class="lead">A checklist to use during the hospital stay. Each line is taken from one of this site&rsquo;s free guides; the letter beside it names the guide, listed at the foot of the page. Plain-language explanation, not legal or medical advice.</p>
@@ -150,8 +144,8 @@ p { margin: 0 0 2.5pt; }
   Free, sourced guides on senior care for families in Evanston and the North Shore.<br>
   <span class="dates"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(ORGS_LINE)}</span>
   <div class="box"><b>What this is.</b> Every line is from one of the site&rsquo;s dated guides, each citing its official sources. No sign-up needed.
-  Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.</div>
-  <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
+  Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. It ranks no community. Educational only, not legal or medical advice.</div>
+  </div>
 </div>
 </body></html>`;
 }
