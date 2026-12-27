@@ -58,3 +58,5 @@ Links against main: /guides/illinois-care-facility-complaint/, /guides/illinois-
 
 Quotations checked: 8. Claims scope-checked: 26. Scope defects: 3. Corrections required: 3.
 Verdict: publish-ready after corrections
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections applied: drafts 3d65258, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (corrections 1 to 3; all five recommended additions).
