@@ -15977,6 +15977,91 @@ GUIDES = [
                 "rights</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "nursing-home-resident-trust-account-rules",
+        "reviewed": "2026-12-27",
+        "title": "Is Your Parent's Money Safe in the Nursing Home's Resident Account? The Federal Rules",
+        "h1": "Is my parent's money safe in the nursing home's resident account?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, a resident never has to deposit money "
+                 "with the home. If they do, the federal rules require a separate account, quarterly "
+                 "statements, quick access to cash, a warning near the Medicaid limit, and a surety bond."),
+        "intent": "nursing home resident trust account personal funds quarterly statement interest petty cash access medicaid ssi limit warning surety bond death 30 days refund parent illinois",
+        "bridge": ("Knowing the account rules protects your parent's money; it does not answer how the "
+                   "rest of their care will be paid for over time."),
+        "answer": ("<strong>A resident never has to hand money to the home, and if they do, the home "
+                   "acts as a fiduciary.</strong> The federal rule for nursing homes that take Medicare or "
+                   "Medicaid says the facility &ldquo;must not require residents to deposit their personal "
+                   "funds with the facility.&rdquo; If your parent authorizes it in writing, the home must "
+                   "keep the money apart from its own, give quarterly statements, hand over cash on request "
+                   "(CMS&rsquo;s guidance: the same day for small amounts, within three banking days for "
+                   "larger ones), warn a Medicaid resident before the balance threatens eligibility, and "
+                   "hold a surety bond or another assurance approved by the federal government."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rules, and which homes they cover", [
+                "<p>These are 42 CFR 483.10(f)(10), as CMS prints them in its guidance to state surveyors "
+                "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tags surveyors "
+                "cite are F567 to F570). They apply to nursing homes that take Medicare or Medicaid. They "
+                "are not the rules for assisted living or for a nursing home that takes neither program, "
+                "and this page does not set out the rules for those. IDPH says: &ldquo;The "
+                "Department&rsquo;s Bureau of Long-term Care is responsible for making sure nursing homes "
+                "comply with the provisions of the state Nursing Home Care Act.&rdquo; This page does not "
+                "cover that Act.</p>",
+            ]),
+            ("Depositing is your parent's choice", [
+                "<p>The rule says the resident has the right to manage their own financial affairs, "
+                "&ldquo;This includes the right to know, in advance, what charges a facility may impose "
+                "against a resident&rsquo;s personal funds.&rdquo; If a resident chooses to deposit funds, "
+                "on their written authorization the facility must &ldquo;hold, safeguard, manage, and "
+                "account for&rdquo; them as a fiduciary. CMS adds that if the resident or the resident "
+                "representative chooses to have the facility manage the funds, &ldquo;facility staff may "
+                "not refuse to handle these funds.&rdquo; Facilities may not charge residents for managing "
+                "their funds, CMS says, although a bank may charge its own fee and pass it on.</p>",
+            ]),
+            ("Where the money must be kept", [
+                "<ul>"
+                "<li>For a resident whose care is funded by Medicaid, personal funds over $50 must be in an "
+                "interest-bearing account separate from the facility&rsquo;s operating accounts, with all "
+                "interest credited to that account; for other residents the threshold is $100.</li>"
+                "<li>The accounting must be full, complete and separate for each resident, and the system "
+                "must preclude any commingling of resident funds with facility funds or with the funds of "
+                "anyone other than another resident.</li>"
+                "<li>The individual record must be available through quarterly statements and on request. "
+                "CMS&rsquo;s guidance: &ldquo;Quarterly statements must be provided in writing to the "
+                "resident or the resident&rsquo;s representative within 30 days after the end of the "
+                "quarter, and upon request.&rdquo; Each transaction should come with a receipt.</li>"
+                "</ul>",
+            ]),
+            ("Getting cash out", [
+                "<p>CMS&rsquo;s guidance says requests should be honored as soon as possible but no later "
+                "than the same day for amounts under $100 ($50 for Medicaid residents), and three banking "
+                "days for that amount or more.</p>",
+            ]),
+            ("The warning before Medicaid is at risk", [
+                "<p>For a resident who receives Medicaid, the facility must give notice when the account "
+                "reaches $200 less than the SSI resource limit for one person, and that if the account, "
+                "together with the resident&rsquo;s other nonexempt resources, reaches that limit, the "
+                "resident &ldquo;may lose eligibility for Medicaid or SSI.&rdquo; For how Illinois Medicaid "
+                "counts resources, see "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois Medicaid for long-term "
+                "care</a>.</p>",
+            ]),
+            ("After a discharge or a death, and the bond", [
+                "<p>On the discharge, eviction or death of a resident with funds on deposit, the facility "
+                "must convey the funds and a final accounting within 30 days, to the resident or, after a "
+                "death, to the individual or probate jurisdiction administering the estate, in accordance "
+                "with State law. The facility must also buy a surety bond, or otherwise provide assurance "
+                "satisfactory to the federal Secretary of Health and Human Services, to assure the "
+                "security of all residents&rsquo; funds on deposit.</p>",
+                "<p>If a statement is missing or does not add up, ask the business office in writing for the "
+                "individual record. A concern can go to the state&rsquo;s inspectors: see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a care "
+                "facility in Illinois</a>; for suspected financial exploitation, see "
+                "<a href=\"/guides/illinois-elder-abuse-reporting/\">reporting elder abuse in "
+                "Illinois</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -16797,6 +16882,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "nursing-home-resident-trust-account-rules": (
+        "Checking a community",
+        "Your parent's money in the resident account",
+        "In a nursing home that takes Medicare or Medicaid: deposits are optional, statements, "
+        "cash on request, the Medicaid warning, and the bond."),
     "nursing-home-grievance-written-decision": (
         "Checking a community",
         "Complained and nothing happened?",
