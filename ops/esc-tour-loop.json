@@ -49470,9 +49470,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSatG4JT69td9RhtXGP",
-   "utc": "2026-12-27T15:27Z",
+   "utc": "2026-12-27T15:28Z",
    "since_utc": "2026-12-27T15:27Z",
-   "stock_ready_start": 64
+   "stock_ready_start": 64,
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-27T15:28Z"
+   },
+   "time_s": {
+    "planning": 111
+   },
+   "mark_utc": "2026-12-27T15:28:51Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -60822,9 +60830,9 @@
     "open_prs": [],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T01:00Z",
-    "last_plan_result": "27 Dec 01:1xZ: checked the launch payload's Search Console queries (read 23 Dec, older than the 24 Dec read on file) for topics without a guide: complaint lookup, benefit access, Medicare and assisted living, power of attorney, stair lifts, preadmission screening, penalty period, leaving assisted l…",
-    "last_plan_run": "cse_014eaiSeXbxa6yapJHvoEJ7f"
+    "last_planned_utc": "2026-12-27T15:28Z",
+    "last_plan_result": "27 Dec 15:5xZ: DEMAND.md Open holds 2 (room 1). Checked every query of the payload's Search Console read (23 Nov-20 Dec) against live slugs and build-guides.py on drafts: each has a page (caregiver support evanston -> caregiver-support-groups-evanston; home care agency reporting -> report-illinois-…",
+    "last_plan_run": "cse_014eaiSatG4JT69td9RhtXGP"
    },
    {
     "id": "search",
@@ -60865,9 +60873,9 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T01:00Z",
-    "last_plan_result": "27 Dec 01:0xZ: live crawl of all 167 sitemap URLs and 186 unique internal links: every one 200, robots.txt 200. No defect on a page visitors reach, so no pull request; a clean crawl is a complete result.",
-    "last_plan_run": "cse_014eaiSeXbxa6yapJHvoEJ7f"
+    "last_planned_utc": "2026-12-27T15:28Z",
+    "last_plan_result": "27 Dec 15:4xZ: crawl of live sitemap (167 URLs) and every internal href on them (20 extra targets): all 200, robots.txt 200; no defect on a page visitors reach, so no PR. Clean crawl is a complete result.",
+    "last_plan_run": "cse_014eaiSatG4JT69td9RhtXGP"
    },
    {
     "id": "conversion",
@@ -61377,6 +61385,8 @@
    }
   ],
   "log": [
+   "2026-12-27T15:28Z demand +0: 27 Dec 15:5xZ: DEMAND.md Open holds 2 (room 1). Checked every query of the payload's Search Console read (23 Nov-20 Dec) against live slugs and build-guides.py…",
+   "2026-12-27T15:28Z technical +0: 27 Dec 15:4xZ: crawl of live sitemap (167 URLs) and every internal href on them (20 extra targets): all 200, robots.txt 200; no defect on a page visitors reach…",
    "2026-12-27T15:00Z search +0: 27 Dec 15:0xZ: second by lane_visitors (17). The payload's Search Console read is the 23 Dec read (23 Nov to 20 Dec), already on file and planned on 25-27 Dec;…",
    "2026-12-27T15:00Z distribution +0: 27 Dec 15:0xZ: first by 28-day lane_visitors (18). Evidence since the 12:27Z pass: no new organisation reply (inbox and state.json, 4 days), no new visit tags,…",
    "2026-12-27T14:31Z search +0: 27 Dec 14:4xZ: new fact since the last plan was /senior-living-evanston/ live (#554, 26 Dec 15:17Z). Live check: in sitemap, self-canonical, indexable, title a…",
@@ -61414,9 +61424,7 @@
    "2026-12-26T16:29Z partnerships +0: Ranked first (56 organisation replies in 28 days). Its open work was ACQ-1811's second half, whose condition (the Evanston page live) came true at 15:17Z, so i…",
    "2026-12-26T16:18Z distribution +1: Looked at the next step of the first-five play (ACQ-1830): 13 answerer notes for 28 Dec onward still offer the Evanston page only on the email's tag. One task …",
    "2026-12-26T15:17Z distribution +1: 26 Dec 15:2xZ: read ACQ-1811, 1819, 1820 and the stock (every class used up; 9 desks among the answerers, 0 visits on their tags). Passed: the desk card in the…",
-   "2026-12-26T15:16Z build +1: 26 Dec 15:2xZ: looked at what #559 left out (sheets of #555 and #558 not on main, so not stacked; tour checklist card needs the employment sentence: decision n…",
-   "2026-12-26T13:13Z build +0: 26 Dec 13:3xZ: 0 lane visitors. Payload Search Console read is the 23 Dec read (23 Nov-20 Dec) planned five times already. The local decision searches with imp…",
-   "2026-12-26T13:13Z partnerships +0: 26 Dec 13:3xZ: third by 28-day lane_visitors (11). Map ACT items in referral classes read: D-weak-ties (em-1208c sent, kill 8 Jan stands), D-estate-sales (clas…"
+   "2026-12-26T15:16Z build +1: 26 Dec 15:2xZ: looked at what #559 left out (sheets of #555 and #558 not on main, so not stacked; tour checklist card needs the employment sentence: decision n…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
