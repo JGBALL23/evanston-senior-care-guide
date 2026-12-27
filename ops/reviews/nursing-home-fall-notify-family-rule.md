@@ -51,3 +51,20 @@ Quotations checked: 9. Claims scope-checked: 20. Scope defects: 2. Corrections r
 Verdict: publish-ready after corrections. Apply Corrections 1 and 2, which scope the bold short-answer sentence to nursing homes that take Medicare or Medicaid and say plainly that the sources do not cover assisted living or licensed-only Illinois homes. All 9 quotations are FOUND, the figures and dates match today's sources, and all links resolve on main.
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections applied: drafts 3379a4f, 2026-12-27, cse_014eaiSc2qXwuceBnybbNvx2 (corrections 1 and 2, and the card's scope from the recommended additions; the other additions are not applied yet).
+
+## Reader check 2026-12-27
+
+Checked drafts 3379a4f (clone in /tmp/reader-nursing-home-fall-notify-family-rule-v), no repository file changed. quotecheck: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 cited pages, 0 unreadable. I downloaded both cited pages myself today (CMS Appendix PP still "(Rev. 232; Issued: 07-23-25)"; IDPH "Nursing Homes" page unchanged). The commit changes no link.
+
+- Short answer, bold: "After a fall with an injury that may need a doctor, a nursing home that takes Medicare or Medicaid must tell your parent, consult their doctor and notify their representative at once." Source: "(i) A facility must immediately inform the resident; consult with the resident's physician; and notify, consistent with his or her authority, the resident representative(s) when there is- (A) An accident involving the resident which results in injury and has the potential for requiring physician intervention" (Appendix PP, F580, §483.10(g)(14) Notification of Changes), with "facility means a skilled nursing facility (SNF) that meets the requirements of section s1819(a), (b), (c), and (d) of the Act, or a nursing facility (NF) that meets the requirements of sections 1919(a), (b), (c), and (d) of the Act" (§483.5 Definitions, "Facility defined"). Same scope.
+- "It is not the rule for assisted living, and it does not cover an Illinois nursing home that takes neither Medicare nor Medicaid." Source: §483.5 "Facility defined" (above). Same scope.
+- "The sources on this page do not say what those homes must do after a fall." Source: neither the CMS manual (federal, certified SNF/NF only) nor the IDPH "Nursing Homes" page (which names the Nursing Home Care Act but gives no fall or notification rule; searched for "fall" and "notif") says what a licensed-only home must do. True as it reads today; same scope.
+- "IDPH says: "The Department's Bureau of Long-term Care is responsible for making sure nursing homes comply with the provisions of the state Nursing Home Care Act."" Source: the same sentence, character for character, IDPH heading "Nursing Homes" (scope: Illinois nursing homes). FOUND; same scope.
+- "This page does not cover that Act." A statement about the page itself; true (no other sentence describes the Act). Same scope.
+- Guides-index card: "Whom a nursing home that takes Medicare or Medicaid must tell after an injury or a significant change, and who counts as your parent's representative." Source: §483.10(g)(14) and §483.5 "Facility defined" (above). Same scope.
+
+Recommended additions 1 and 2 (online complaint form; rule applies whatever the resident pays) remain unapplied; they are not defects and do not reopen the page.
+
+Corrections verified
+Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (3379a4f corrections 1 and 2, card)
