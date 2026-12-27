@@ -49174,14 +49174,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd5zp1gKSy66u8bByN",
-   "utc": "2026-12-27T02:30Z",
+   "utc": "2026-12-27T02:32Z",
    "since_utc": "2026-12-27T02:27Z",
    "stock_ready_start": 65,
    "time_s": {
     "planning": 101,
-    "lab: nothing found": 127
+    "lab: nothing found": 127,
+    "stock: nothing found": 90
    },
-   "mark_utc": "2026-12-27T02:30:48Z",
+   "mark_utc": "2026-12-27T02:32:18Z",
    "productive_min": 2
   },
   "monitor": {
@@ -83086,15 +83087,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-13T04:09Z",
-     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
-     "class": "independent pharmacy",
-     "added": 0,
-     "empty": true,
-     "ready": 241,
-     "note": "13 Dec: a research agent screened about 20 independent and long-term-care pharmacies in Evanston, the North Shore and the North Side; only two show a tie to older adults on their own site and both are already in the stock (em-1215x01, em-1215x03); eight have no site of their own (phone only); one C…"
-    },
-    {
      "utc": "2026-12-13T04:15Z",
      "run": "cse_014eaiSezGLa5UyZXFocJKSa",
      "class": "congregation",
@@ -83767,6 +83759,15 @@
      "added": 2,
      "ready": 65,
      "note": "26 Dec 2026: 12 dementia-family organisations near Evanston, the North Shore, Edgewater and statewide read today (memory cafés, Dementia Friendly initiatives, caregiver groups, Parkinson's support); 10 were already written to (state.json hashes); 2 new items for 28 Dec, both to /guides/memory-care-…"
+    },
+    {
+     "utc": "2026-12-27T02:32Z",
+     "run": "cse_014eaiSd5zp1gKSy66u8bByN",
+     "class": "verify-our-line",
+     "added": 0,
+     "empty": true,
+     "ready": 65,
+     "note": "Rescreened for a new reason: eight guides went live on 26 Dec (main 3be5d41) and only one had a verify-our-line item (em-1228ic01). Read the outbound links and printed numbers of the other seven: they cite only statute pages and state agencies. gac.illinois.gov (ready, em-1228lh05), illinois.gov, i…"
     }
    ],
    "rest_max_hours": 3,
@@ -85256,6 +85257,11 @@
      "v": "no route",
      "c": "verify-our-line",
      "utc": "2026-12-26"
+    },
+    "fe22b48651407baf": {
+     "v": "no route",
+     "c": "verify-our-line",
+     "utc": "2026-12-27"
     }
    },
    "classes": {
@@ -85411,9 +85417,9 @@
     },
     "verify-our-line": {
      "class": "verify-our-line",
-     "used_up_utc": "2026-12-25T18:49Z",
-     "tries": 7,
-     "note": "25 Dec 19:1xZ: named_orgs.py on main (155 pages, 32 never-asked domains): the one new local organisation, City of Park Ridge Police Social Services, prints no role address or general form (phone and one named staff member); the rest are fe…"
+     "used_up_utc": "2026-12-27T02:32Z",
+     "tries": 8,
+     "note": "Rescreened for a new reason: eight guides went live on 26 Dec (main 3be5d41) and only one had a verify-our-line item (em-1228ic01). Read the outbound links and printed numbers of the other seven: they cite only statute pages and state agen…"
     },
     "north-side-older-adult-programme": {
      "class": "north-side older-adult programme",
