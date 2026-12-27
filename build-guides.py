@@ -36947,7 +36947,9 @@ GUIDES = [
         "intent": "parent died senior exemption cook county still eligible deceased parent property tax senior freeze how to file son daughter sign deceased death certificate january 1 evanston",
         "bridge": ("If the parent who died was caring for the other, the next question is often where that "
                    "parent will live."),
-        "answer": ("<strong>For the year your parent died, usually yes, if they were living there on January 1.</strong> "
+        "answer": ("<strong>If your parent died in 2025, yes, as long as they were alive and living in the home as "
+                   "their principal residence on January 1, 2025; the Assessor&rsquo;s pages do not yet say how this "
+                   "reads for a parent who died in 2026.</strong> "
                    "The Cook County Assessor&rsquo;s Office answers the question &ldquo;My parent passed away in 2025, "
                    "is the property still eligible for the Senior Exemption?&rdquo; with: &ldquo;Yes, as long as your "
                    "parent was alive and resided in the home on January 1, 2025, and used the home as their principal "
@@ -36983,20 +36985,29 @@ GUIDES = [
                 "</ul>",
                 "<p>For the Senior Freeze the Assessor adds one form: an &ldquo;Affidavit of Person Claiming Senior "
                 "Citizens Freeze Exemption Due to a Deceased Taxpayer&rdquo;.</p>",
-                "<p>When the pages were read, the normal filing period had ended and applications were being "
-                "processed as Certificates of Error. If your parent was eligible in an earlier year and the exemption "
-                "was not on the bill, the Assessor says you can apply for a refund or corrected bill by filing for a "
-                "certificate of error. A complete application needs the home&rsquo;s PIN.</p>",
+                "<p>When the pages were read, the normal filing period for tax year 2025 had ended and applications "
+                "for 2025 were being processed as Certificates of Error; the Senior Freeze is filed every year during "
+                "the normal filing period in spring. If your parent&rsquo;s home was eligible in an earlier year, "
+                "including 2024, 2023 or 2022, and the exemption was not on the bill, the Assessor says it can help "
+                "obtain a refund through a Certificate of Error. A complete application needs the home&rsquo;s "
+                "PIN.</p>",
+                "<p>Paper forms can be mailed to the Assessor&rsquo;s Office at 118 North Clark St., Room 320, "
+                "Chicago, IL 60602. Its phone number is (312) 443-7550.</p>",
             ]),
-            ("When the surviving parent is the owner", [
+            ("When the home is in the name of the parent who died", [
                 "<p>The Assessor also answers the case where the home is in the name of a spouse who died. If the "
                 "surviving spouse is 65 or over, they qualify for the Senior Exemption in their own name and can "
                 "apply online. Otherwise the property receives the exemption for the remainder of the year of the "
                 "spouse&rsquo;s death, and the surviving spouse applies when they turn 65.</p>",
-                "<p>If your parent had moved out before they died, for example into a care home, the Assessor says "
-                "a homeowner who has moved may be entitled to a prorated Senior Exemption based on the time of "
-                "occupancy; it asks for the Senior Exemption application form, the closing or settlement statement "
-                "and proof of age and residency.</p>",
+                "<p>For tax year 2025 the Assessor&rsquo;s Senior Exemption page says a homeowner who has moved or "
+                "plans to move may be entitled to a prorated Senior Exemption based on the time of occupancy, and asks "
+                "for the application form, the closing or settlement statement and proof of age and residency. It "
+                "does not say how this applies to a parent who moved into a care home without selling, or who has "
+                "since died, so ask the Assessor&rsquo;s Office at (312) 443-7550.</p>",
+                "<p>The Senior Exemption renews by itself: &ldquo;Once this exemption is applied, the "
+                "Assessor&rsquo;s Office automatically renews it for you each year.&rdquo; For a homeowner who is "
+                "no longer eligible, the Assessor points to its Exemption Removal Waiver. The page does not say who "
+                "signs that waiver for an owner who has died; ask the Assessor&rsquo;s Office.</p>",
             ]),
             ("What the exemption is worth", [
                 "<p>The Assessor says the Senior Exemption reduces the equalized assessed value of a property by "
