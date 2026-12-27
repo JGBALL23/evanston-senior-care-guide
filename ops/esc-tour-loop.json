@@ -656,30 +656,6 @@
    "found_utc": "2026-12-27T17:55Z"
   },
   {
-   "id": "ACQ-1866",
-   "task": "QUESTION POSTS FOR FACEBOOK, READY FOR THE FIRST OPEN SLOTS AFTER THE QUESTION LINE IS LIVE. From the deploy of site pull request #576 every guide invites an emailed question and the privacy notice says how such a message is handled (ops/proposals/line-f-question-answering-procedure-2026-12-25.md is the answering procedure). PREPARE three post_text items in ops/growth.json, one each for three groups that are open to a post in the next days by the operator's table (ops/operator/NEXT.md, section 1) and by each group's own rules as recorded. THE FORM is the one thing varied against every post before it: an offer to answer one question, by email or in a comment, with no link. The first sentence names the town and one concrete moment (a parent who needed more help over the holidays; a hospital stay; a first look at assisted living or memory care; a bill nobody expected). Then what a family gets: a free answer that points to the official page or the office that decides, from a guide that lists its sources; no name or details needed; not for emergencies; not a decision on eligibility or coverage. The address hello@evanstonseniorcareguide.com written out. The default line; #affiliated before it where a group's rule asks for a tag. No community named, no link to the tour request, no figure, no word that a person answers. A DIFFERENT text for each group. Each passes python3 ops/operator/disclosure_check.py check --kind fb. ALSO write for the operator the shape of the public reply to a question asked in a comment: two to four sentences from the sourced guide that fits, the office to call, one link to that guide, the default line; a comment that names a community or asks which to choose is not answered about that. Each item carries not_before the deploy of #576. PUT THE FIRST OF THEM IN THE FIRST OPEN SLOT of the table and move what stood there back by one slot; say in the table which and why. NUMBER TO BEAT: no post has brought a question; the question-form posts of 6 to 8 Dec brought two to three answers from members and no visit. READ at +24 h and +48 h: questions by email, questions in comments, reactions.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "audit",
-   "key": "fb-question-posts-20261227",
-   "priority": 1,
-   "evidence": "ops/operator/facebook-operator.md, RESULTS and FACEBOOK TESTS: 17 link posts with 0 reactions and 0 comments; the first question-form post (6 Dec) 3 likes and 2 answers from members. Helper outcomes 21 to 27 Dec: 6 visitors from Facebook, 0 inquiries. owner_decisions 2026-12-27T17:13Z (row id there).",
-   "expected_tour_acquisition_value": "A family that writes or comments with its own question is an inquiry. A group post is the one place where several thousand local readers see the offer on one day. Expected 0 to 2 questions a post; the first would be the first inquiry on record.",
-   "executor": "worker (texts and checks) and supervising session (posting, public replies, readings)",
-   "done_when": "Three checked post texts and the comment-reply shape are ready items in ops/growth.json, each with its group, its earliest day and its readings; the operator's table shows where they go. Nothing is posted by the worker.",
-   "experiment": {
-    "hypothesis": "A post that offers to answer one question brings a family's own question (by email or in a comment), where a post with a link brought neither reactions nor visits.",
-    "evidence": "17 link posts: 0 reactions, 0 comments; question-form posts of 6 to 8 Dec: 2 to 3 answers from members each. No post has offered an answer before.",
-    "test": "Three posts in three groups, one a day in the first open slots after the question line is live, each a different text of the same form.",
-    "metric": "Questions from families by email or comment per post; today 0 on every post.",
-    "read_when": "+24 h and +48 h after each post; the three together 48 h after the third.",
-    "stop_rule": "Two posts in a row with no question and fewer reactions than the question-form posts of 6 to 8 Dec: stop the form and say so in one line.",
-    "scale_rule": "One question or more from two of the three posts: one such post a week in each open group, a different moment each time; what holds that volume is the operator's posting pace and each group's own rule."
-   },
-   "status": "ready",
-   "found_utc": "2026-12-27T17:55Z"
-  },
-  {
    "id": "ACQ-1867",
    "task": "THE QUESTION LINE IN THE SENDS OF 28 DEC AND AFTER, WHERE IT FITS. From the deploy of site pull request #576 a family can email the guide a question and get an answer that points to the page or the public office that answers it. The ready items that go to organisations whose staff are asked such questions say nothing about it. (a) ADD ONE SENTENCE to each ready text of the classes 'answerer to listing', 'organisations with an audience of families', 'congregation', 'newsletter_item' and to the desk-card messages, where it fits the reader, and to no other class: 'A family with a question the guide's pages do not answer can email it to hello@evanstonseniorcareguide.com and gets an answer that points to the page or the public office that answers it.' Nothing else in a text changes; a verification request stays a verification request and gets no such sentence. Keep each item's text of today in the item (text_before) and mark it: the changed text goes out only if #576 is live on the item's day; otherwise the text of today goes out. Run disclosure_check on every changed text and stock_check over the stock, and write the results into the items. (b) /for-organizations/ tells an organisation what it can hand a family; one sentence there with the same content, as a review pull request against main for the next package, with the reader's check. Do (a) before the send pass of 28 Dec (14:30Z); (b) follows.",
    "workstream": "acquisition",
@@ -48547,6 +48523,38 @@
     "ref": "PR #576"
    },
    "done_utc": "2026-12-27T17:55Z"
+  },
+  {
+   "id": "ACQ-1866",
+   "task": "QUESTION POSTS FOR FACEBOOK, READY FOR THE FIRST OPEN SLOTS AFTER THE QUESTION LINE IS LIVE. From the deploy of site pull request #576 every guide invites an emailed question and the privacy notice says how such a message is handled (ops/proposals/line-f-question-answering-procedure-2026-12-25.md is the answering procedure). PREPARE three post_text items in ops/growth.json, one each for three groups that are open to a post in the next days by the operator's table (ops/operator/NEXT.md, section 1) and by each group's own rules as recorded. THE FORM is the one thing varied against every post before it: an offer to answer one question, by email or in a comment, with no link. The first sentence names the town and one concrete moment (a parent who needed more help over the holidays; a hospital stay; a first look at assisted living or memory care; a bill nobody expected). Then what a family gets: a free answer that points to the official page or the office that decides, from a guide that lists its sources; no name or details needed; not for emergencies; not a decision on eligibility or coverage. The address hello@evanstonseniorcareguide.com written out. The default line; #affiliated before it where a group's rule asks for a tag. No community named, no link to the tour request, no figure, no word that a person answers. A DIFFERENT text for each group. Each passes python3 ops/operator/disclosure_check.py check --kind fb. ALSO write for the operator the shape of the public reply to a question asked in a comment: two to four sentences from the sourced guide that fits, the office to call, one link to that guide, the default line; a comment that names a community or asks which to choose is not answered about that. Each item carries not_before the deploy of #576. PUT THE FIRST OF THEM IN THE FIRST OPEN SLOT of the table and move what stood there back by one slot; say in the table which and why. NUMBER TO BEAT: no post has brought a question; the question-form posts of 6 to 8 Dec brought two to three answers from members and no visit. READ at +24 h and +48 h: questions by email, questions in comments, reactions.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "audit",
+   "key": "fb-question-posts-20261227",
+   "priority": 1,
+   "evidence": "ops/operator/facebook-operator.md, RESULTS and FACEBOOK TESTS: 17 link posts with 0 reactions and 0 comments; the first question-form post (6 Dec) 3 likes and 2 answers from members. Helper outcomes 21 to 27 Dec: 6 visitors from Facebook, 0 inquiries. owner_decisions 2026-12-27T17:13Z (row id there).",
+   "expected_tour_acquisition_value": "A family that writes or comments with its own question is an inquiry. A group post is the one place where several thousand local readers see the offer on one day. Expected 0 to 2 questions a post; the first would be the first inquiry on record.",
+   "executor": "worker (texts and checks) and supervising session (posting, public replies, readings)",
+   "done_when": "Three checked post texts and the comment-reply shape are ready items in ops/growth.json, each with its group, its earliest day and its readings; the operator's table shows where they go. Nothing is posted by the worker.",
+   "experiment": {
+    "hypothesis": "A post that offers to answer one question brings a family's own question (by email or in a comment), where a post with a link brought neither reactions nor visits.",
+    "evidence": "17 link posts: 0 reactions, 0 comments; question-form posts of 6 to 8 Dec: 2 to 3 answers from members each. No post has offered an answer before.",
+    "test": "Three posts in three groups, one a day in the first open slots after the question line is live, each a different text of the same form.",
+    "metric": "Questions from families by email or comment per post; today 0 on every post.",
+    "read_when": "+24 h and +48 h after each post; the three together 48 h after the third.",
+    "stop_rule": "Two posts in a row with no question and fewer reactions than the question-form posts of 6 to 8 Dec: stop the form and say so in one line.",
+    "scale_rule": "One question or more from two of the three posts: one such post a week in each open group, a different moment each time; what holds that volume is the operator's posting pace and each group's own rule."
+   },
+   "status": "done",
+   "found_utc": "2026-12-27T17:55Z",
+   "result": "Three question-offer post texts (no link) and the public comment-reply shape are ready in ops/growth.json: fb-wil-1228-q (Wilmette, Mon 28 Dec after 16:10Z, a parent who needed more help over the holidays), hol-lf-0103-q (tag fb-lf-0103-q, Lake Forest, Sun 3 Jan, a hospital stay), fb-nsh-0109-q (North Shore, Sat 9 Jan, a first look at assisted living or memory care or an unexpected bill; only if the stop rule has not fired) and q-reply-shape. Each: town and moment first; free emailed answer that points to the official page or office that decides; no name or details needed; not for emergencies; not a decision on eligibility or coverage; hello@ written out; #affiliated plus the default line; no community, tour link, figure or word that a person answers. disclosure_check --kind fb PASS on all four. Every post is conditional on #576 being live that hour; otherwise the post that stood in the slot goes as planned. NEXT.md section 1 rows of 28 Dec, 3, 4 and 9 Jan say which post moves where and why. Nothing posted.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1"
+   },
+   "lesson": "Every group day to 9 Jan was already planned, so an experiment needs a displacement for each post. Making each one conditional on the deploy keeps the earlier plan as the fallback.",
+   "done_utc": "2026-12-27T18:15Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -48557,7 +48565,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1009 done 2026-12-27T17:55Z: Built by the audit session in site pull request #576: plan-visit-form-view and direct-inquiry-form-view carry the arrival note, and with them the payment navig…",
+ "last_verified_action": "ACQ-1866 done 2026-12-27T18:15Z: Three question-offer post texts (no link) and the public comment-reply shape are ready in ops/growth.json: fb-wil-1228-q (Wilmette, Mon 28 Dec after 16:10Z, a …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49655,9 +49663,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T18:13Z",
+   "utc": "2026-12-27T18:15Z",
    "since_utc": "2026-12-27T18:12Z",
-   "stock_ready_start": 65
+   "stock_ready_start": 65,
+   "productive_min": 3,
+   "deliverables": [
+    "post_text:ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1"
+   ],
+   "time_s": {
+    "tasks": 235
+   },
+   "mark_utc": "2026-12-27T18:15:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
