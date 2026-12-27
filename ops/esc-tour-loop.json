@@ -49470,9 +49470,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSchnqMp4vmoYdLVbqC",
-   "utc": "2026-12-27T15:57Z",
+   "utc": "2026-12-27T16:00Z",
    "since_utc": "2026-12-27T15:57Z",
-   "stock_ready_start": 64
+   "stock_ready_start": 64,
+   "time_s": {
+    "planning": 51,
+    "lab: nothing found": 112
+   },
+   "mark_utc": "2026-12-27T15:59:43Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -60833,9 +60839,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T15:00Z",
-    "last_plan_result": "27 Dec 15:0xZ: second by lane_visitors (17). The payload's Search Console read is the 23 Dec read (23 Nov to 20 Dec), already on file and planned on 25-27 Dec; the newest read on file is 24 Dec; live sitemap crawl of 26 Dec found no gap; ACQ-1840 waits for the 30 Dec read. Nothing new to plan from.",
-    "last_plan_run": "cse_014eaiSfC1X9VhPUZKTVHMEB"
+    "last_planned_utc": "2026-12-27T15:57Z",
+    "last_plan_result": "Looked at the fire payload's Search Console rows (read 23 Dec, period 23 Nov-20 Dec: older than the 24 Dec read on file) against the queue and completed tasks. Largest rows: does-medicare-pay-for-senior-care 969 impr pos 45.7 (reworked in #452/#474/#522 since 21 Dec: measure, no new evidence), va-c…",
+    "last_plan_run": "cse_014eaiSchnqMp4vmoYdLVbqC"
    },
    {
     "id": "technical",
@@ -61363,6 +61369,7 @@
    }
   ],
   "log": [
+   "2026-12-27T15:57Z search +0: Looked at the fire payload's Search Console rows (read 23 Dec, period 23 Nov-20 Dec: older than the 24 Dec read on file) against the queue and completed tasks.…",
    "2026-12-27T15:28Z demand +0: 27 Dec 15:5xZ: DEMAND.md Open holds 2 (room 1). Checked every query of the payload's Search Console read (23 Nov-20 Dec) against live slugs and build-guides.py…",
    "2026-12-27T15:28Z technical +0: 27 Dec 15:4xZ: crawl of live sitemap (167 URLs) and every internal href on them (20 extra targets): all 200, robots.txt 200; no defect on a page visitors reach…",
    "2026-12-27T15:00Z search +0: 27 Dec 15:0xZ: second by lane_visitors (17). The payload's Search Console read is the 23 Dec read (23 Nov to 20 Dec), already on file and planned on 25-27 Dec;…",
@@ -61401,8 +61408,7 @@
    "2026-12-26T16:34Z demand +1: 26 Dec 16:4xZ: read demand study 2's build order against main and the queue: rows 1,3,4,5,6,7,8,9,10 are built or live; row 2 waits for 1 Jan 2027 (ACQ-1787); …",
    "2026-12-26T16:29Z partnerships +0: Ranked first (56 organisation replies in 28 days). Its open work was ACQ-1811's second half, whose condition (the Evanston page live) came true at 15:17Z, so i…",
    "2026-12-26T16:18Z distribution +1: Looked at the next step of the first-five play (ACQ-1830): 13 answerer notes for 28 Dec onward still offer the Evanston page only on the email's tag. One task …",
-   "2026-12-26T15:17Z distribution +1: 26 Dec 15:2xZ: read ACQ-1811, 1819, 1820 and the stock (every class used up; 9 desks among the answerers, 0 visits on their tags). Passed: the desk card in the…",
-   "2026-12-26T15:16Z build +1: 26 Dec 15:2xZ: looked at what #559 left out (sheets of #555 and #558 not on main, so not stacked; tour checklist card needs the employment sentence: decision n…"
+   "2026-12-26T15:17Z distribution +1: 26 Dec 15:2xZ: read ACQ-1811, 1819, 1820 and the stock (every class used up; 9 desks among the answerers, 0 visits on their tags). Passed: the desk card in the…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -82274,10 +82280,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-26T21:00Z",
-     "run": "cse_014eaiScSUq8z3Vw3SKPk53o",
+     "last_utc": "2026-12-27T15:59Z",
+     "run": "cse_014eaiSchnqMp4vmoYdLVbqC",
      "project": null,
-     "result": "LENS conversion, 26 Dec 2026 21:1xZ (cse_014eaiScSUq8z3Vw3SKPk53o). New ground: the earlier walks (23 Dec x2, 24 Dec, 25 Dec) covered search landings, home, the holiday page and the six town pages; this one walked the three landings of the Facebook tour-checklist and memory care posts that the 26 Dec re-order put next (owner, 26 Dec 12:17: \"Revisit previously underestimated channels, particularly Facebook tour checklists and memory care searches.\"): /?ref=hol-lf-1227-chk#tour (27 Dec), /guides/memory-care-evanston/ (29 Dec), the tour checklist PDF (2 Jan), live, Playwright at 390 px and 1280 …",
+     "result": "LENS conversion, 27 Dec 2026 (fact unless marked). Walked the live site today in Playwright on an iPhone 13 profile and a 1366x800 laptop from the three commonest landings in the Search Console rows on file (/guides/illinois-benefit-access-program/, /guides/illinois-nursing-home-preadmission-screening/, /): all 200, no horizontal overflow, no page errors on the home page. On both guides the visible asks are the six-question assessment (header button plus in-body links at about 1,300 and 2,400-3,300 px on a phone, and again near the end); the \"Tour questions\" link sits in the closed menu. Home…",
      "marker": null
     },
     "competitors": {
@@ -82352,6 +82358,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-27T15:59Z",
+     "run": "cse_014eaiSchnqMp4vmoYdLVbqC",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS conversion, 27 Dec 2026 (fact unless marked). Walked the live site today in Playwright on an iPhone 13 profile and a 1366x800 laptop from the three commonest landings in the Search Console rows on file (/guides/illinois-benefit-access-program/, /guides/illinois-nursing-home-preadmission-screening/, /): all 200, no horizontal overflow, no page errors on the home page. On both guides the visible asks are the six-question assessment (header button plus in-body links at about 1,300 and 2,400-3,300 px on a phone, and again near the end); the \"Tour questions\" link sits in the closed menu. Home: assessment at about 1,100 px, tour checklist section at about 7,300 px, the tour form only at /?tour=form#plan-visit, which lands with its heading 73-81 px from the top on both screens; 7 fields, submit \"Request a tour\". No defect found to fix. Which number moves if one source doubles: search is the source that brings readers to these pages, and its largest pages answer statewide benefit questions (not choosing families), so doubling it moves qualified visitors and assessment starts, not tour-form views; the choosing searches (Evanston + care type) stay at positions 54-90 (decision-search map gaps 1-4, owner lines and ACQ-1840/1842). Enough views to judge the ask: 25 genuine tour-form views (ops/cloud.json metrics.conversion_reviews) (5 in the last 28 days: at that rate about five months). No project: the path works; the constraint is reach at the decision stage, not the ask."
+    },
     {
      "utc": "2026-12-27T15:30Z",
      "run": "cse_014eaiSatG4JT69td9RhtXGP",
@@ -83087,18 +83105,6 @@
      "minutes": 0,
      "quick": true,
      "result": "24 Dec 2026 02:3xZ, lens model. Read today: the ledger entry MODEL (needs-owner since 18 Dec; reopen only on the owner's answers), the private table's 22 rows (every earning row is either 'Recommendation ready for the owner' with 'nothing until he answers', or 'Researching' with a stated reopen condition: statewide product pages near 1,000 visits a month, first genuine inquiries, or an attorney's answer), and the owner's direction of 19 Dec recorded there (acquisition for the guide first; earning research only when no acquisition work stands). The scoreboard of 28 days (93 qualified visitors, 0 inquiries) meets none of the reopen conditions. Nothing new to read at source moves a way of earning without his answer, so no project: a further web pass would repeat the 18, 19, 21 and 22 Dec looks. Reopens on: his answer to the board's top lines, the first genuine inquiry, or the product pages reaching the traffic named in the private row."
-    },
-    {
-     "utc": "2026-12-24T01:45Z",
-     "run": "cse_014eaiSbSW3JqD7BKWTcB3fP",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LENS assumptions. Assumption taken: the low positions of the local decision searches (Search Console read of 23 Dec 18:56Z, 23 Nov-20 Dec: 'memory care evanston il' 24 impressions at 78.1, 'assisted living cost evanston il' 47 at 72.9, 'dementia care evanston il' 20 at 90.7, /assisted-living-evanston/ 313 at 72.7) are not caused by a technical fault. What would show it false: a sitemap URL not answering 200, a redirect, a canonical pointing elsewhere, a noindex, a broken internal link, dead outbound sources. Records and sources read today: https://evanstonseniorcareguide.com/sitemap.xml and robots.txt; all 146 sitemap pages fetched; 13 further internal links; 654 outbound links on those pages (hosts incl. medicare.gov, cms.gov, illinois.gov, dph.illinois.gov, va.gov); ops/research/decision-search-map.md rows 11, 12, 25; completed tasks on does-medicare-pay-for-senior-care (PR #474 pending) and assisted-living-evanston (#407, #432 pending). Candidates weighed: (1) technical fix for indexability: none needed, every check passed; (2) a live-page change to /assisted-living-evanston/ for the cost query: already in #407 in the package, a second change to the same element is barred until it ships; (3) another change to does-medicare-pay-for-senior-care (969 impressions, position 45.7, 0 clicks): #474 reorder pending, measure first; (4) privacy.html lacks a meta description: cosmetic, fails gate (4). Verdict: assumption holds (keep). Nothing built; the gap is content and authority, held at owner line D and the directories play. Added as assumption 17 in ops/GROWTH-LOOP.md."
     }
    ],
    "lenses": [
@@ -83249,9 +83255,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 17,
+    "empty_streak": 18,
     "empty_minutes": 3,
-    "last_utc": "2026-12-27T15:30Z",
+    "last_utc": "2026-12-27T15:59Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
