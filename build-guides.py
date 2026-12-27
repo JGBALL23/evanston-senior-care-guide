@@ -16089,10 +16089,10 @@ GUIDES = [
                    "sign, the agreement itself must give &ldquo;the right to rescind the agreement within "
                    "30 calendar days of signing it&rdquo;. This page sets out the federal rule only; it "
                    "does not cover Illinois law or assisted living."),
-        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes", "idoa_ombudsman"),
         "body": [
             ("The rule, and which homes it covers", [
-                "<p>The rule is 42 CFR 483.70(n), as CMS prints it in its guidance to state surveyors "
+                "<p>The rule is the binding arbitration paragraph of 42 CFR 483.70, as CMS prints it in its guidance to state surveyors "
                 "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tags surveyors "
                 "cite are F847 and F848). CMS describes these terms as ones that must be stated in any "
                 "arbitration agreement between a resident or their representative and a Medicare and/or "
@@ -16112,7 +16112,9 @@ GUIDES = [
                 "to sign it as a condition of admission or of continued care, and must explicitly state "
                 "that neither of them is required to sign it. CMS&rsquo;s guidance adds that "
                 "&ldquo;facilities must not discharge any resident for failure to use arbitration to "
-                "settle a dispute.&rdquo;</p>",
+                "settle a dispute.&rdquo; CMS also says a home may offer an arbitration agreement "
+                "&ldquo;at any time during a resident&rsquo;s stay&rdquo;, including after a dispute "
+                "has arisen, but must not require it as a condition of receiving continued care.</p>",
                 "<p>The clause may sit inside the admission agreement rather than on its own page. CMS "
                 "says all the requirements still apply then, and that &ldquo;residents must be allowed "
                 "to sign an admissions agreement without consenting to the facility&rsquo;s arbitration "
@@ -16126,7 +16128,8 @@ GUIDES = [
                 "giving up his or her right to have a dispute decided in a court proceeding.&rdquo;</li>"
                 "<li>It must give the right to rescind within 30 calendar days of signing. CMS says the "
                 "facility should have a process for passing a wish to withdraw to the right staff in "
-                "time; put a withdrawal in writing, dated, and keep a copy.</li>"
+                "time; put a withdrawal in writing, dated, and keep a copy. CMS says the 30 days also "
+                "allow &ldquo;time for them to seek legal advice, if he or she chooses to do so.&rdquo;</li>"
                 "<li>It must provide for &ldquo;the selection of a neutral arbitrator agreed upon by "
                 "both parties&rdquo; and for &ldquo;the selection of a venue that is convenient to both "
                 "parties&rdquo;.</li>"
@@ -16150,7 +16153,10 @@ GUIDES = [
                 "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
                 "a result, staff respond to more than 5,000 complaints.&rdquo; See also "
                 "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
-                "care facility in Illinois</a>, and for the rest of the admission papers, "
+                "care facility in Illinois</a>. The Long-Term Care Ombudsman can help too: the "
+                "Department on Aging says &ldquo;Ombudsmen work to resolve problems of individual "
+                "residents&rdquo;, and its Senior HelpLine is 1-800-252-8966 (711 TRS). For the rest of "
+                "the admission papers, see "
                 "<a href=\"/guides/illinois-nursing-home-responsible-party/\">what signing as the "
                 "responsible party means</a>.</p>",
             ]),
