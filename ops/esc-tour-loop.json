@@ -717,28 +717,6 @@
    "waiting_for": "His choice (a) or (b) for a desk card to /senior-living-evanston/, in the next package cut."
   },
   {
-   "id": "ACQ-1854",
-   "task": "DESK CARD FOR THE TOUR CHECKLIST, once #569 is on main. A review PR against main that adds one CARDS entry to tools/desk_cards.mjs (the pattern of #559 and #568): the family's question in the words of the checklist's own heading ('Touring senior living? Ask the same questions everywhere.' or the closest wording a live page prints), a QR code to a GENERAL guide page that offers the tour checklist block (for example /guides/assisted-living-cost-illinois/?ref=card-tour; never the home page's tour section, ?tour=, #tour or #plan-visit, and never a page on the owner's review list), Checked on / Good through dates as the other cards, and the What this is box with the default line word for word. Regenerate, extend tools/test_desk_cards_pdf.py (QR decodes to the general page; no 'Westminster', no tour-request link), run the PDF tests, test.js and check-guides.js, then the independent reader. Add the card to /for-organizations/ only as the other cards are listed.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:desk-card-tour-checklist",
-   "evidence": "ACQ-1853 (owner_decisions 2026-12-27T01:56Z): 'A desk card for the tour checklist was left out on 26 Dec because the checklist needs the employment sentence; from the day #569 is live it does not.' Reader's check of #569 (ops/reviews/independent-brand-569.md, 27 Dec): the tour checklist PDF now carries the default line and no tour link. The audit of 26 Dec (owner_decisions 2026-12-26T18:17Z): tour checklist posts brought 7, 4, 2 and 1 visits, the only hook with a tour-path step. Desk cards #559 and #568 are live on main 3be5d41.",
-   "expected_tour_acquisition_value": "Desks that meet families in the week they choose (discharge, senior services, libraries) are being offered cards; the tour checklist is the sheet with the best record and the one a family uses on tours. A card puts it in their hands without a word about the owner's employer.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "One review PR on main adds the tour checklist desk card, its tests pass, the QR leads to a general page, the independent reader holds, and the PR number is in planner/lanes[id=build]/open_prs.",
-   "not_before_utc": null,
-   "status": "ready",
-   "waiting_for": null,
-   "score": 4.5,
-   "priority": 2,
-   "found_utc": "2026-12-27T02:38Z",
-   "note": "27 Dec 13:0xZ: gh api shows #569 merged 2026-12-27T09:51:38Z; the event this task waited for has happened."
-  },
-  {
    "id": "ACQ-1856",
    "task": "COMMENTS IN THE FILES THE SITE SERVES. The scripts in the repository root that are copied to _dist (app.js, assessment.js, calc.js, nav.js, paying-nav.js, pay-plan.js, pay-plan-data.js) are served with their comments, so anyone can read them in a browser, whatever the repository's visibility. A count on 27 Dec 2026 found 17 comments in those seven files that say who decided or reviewed something, or that name a session, a task id, a project id, a pull request or a file of the ops branch; the home page had four such comments (reworded in #570). ONE REVIEW PR against main: (1) reword each such comment so that it says what the code does and why in technical terms, and nothing about who asked, decided or reviewed, no session name, no ACQ-, PJ or PR number, no ops/ path; do not change a line of code; (2) copy the root files to _dist and run every suite (test.js, check-guides.js, the browser suites, test_publish.py: the live fingerprint must still match after publication); (3) add one check to check-guides.js that reads every .html and .js file under _dist and fails on a comment that carries such wording, with a self-test that it can fail; (4) privacy.html carries one long change-log comment in its source: leave privacy.html out of this PR, and write into the review file whether a comment-only change to it would pass test.js, the consent checks and tools/test_publish.py, so that it can be decided separately. Run python3 ops/tools/public_guard.py --repo DIR before the push and --text FILE on the pull request's description. Then the independent reader.",
    "workstream": "acquisition",
@@ -754,21 +732,6 @@
    "not_before_utc": "2026-12-28T12:00Z",
    "expected_tour_acquisition_value": "None directly: it keeps internal notes out of what every visitor's browser downloads. Not acquisition work; it follows owner_decisions 2026-12-27T05:50Z (row id there).",
    "found_utc": "2026-12-27T06:42Z"
-  },
-  {
-   "id": "ACQ-1860",
-   "task": "Verify the corrections to desk-card-tour-checklist (PR #571, commit 0435e94 on claude/desk-card-tour-checklist)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:desk-card-tour-checklist:0435e94",
-   "priority": 1,
-   "evidence": "ops/reviews/desk-card-tour-checklist.md, Corrections applied 0435e94",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-27T13:16Z"
   }
  ],
  "completed": [
@@ -48277,6 +48240,58 @@
     "ref": "0435e94 (PR #571)"
    },
    "done_utc": "2026-12-27T13:16Z"
+  },
+  {
+   "id": "ACQ-1860",
+   "task": "Verify the corrections to desk-card-tour-checklist (PR #571, commit 0435e94 on claude/desk-card-tour-checklist)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:desk-card-tour-checklist:0435e94",
+   "priority": 1,
+   "evidence": "ops/reviews/desk-card-tour-checklist.md, Corrections applied 0435e94",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-27T13:16Z",
+   "result": "Independent reader (agent in this session) checked 0435e94 on PR #571: the one changed sentence (the checklist's contract box, now 'Illinois assisted living law: the contract must state the base rate, extra-service fees and whether the community fee is refundable.') matches 210 ILCS 9/90 (opening sentence, items 7, 8, 20; P.A. 104-191) in scope; page renders on one page, three lines inside the band, no overlap; no link changed. R1 stays a recommended addition (box full). Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/desk-card-tour-checklist.md"
+   },
+   "done_utc": "2026-12-27T13:19Z"
+  },
+  {
+   "id": "ACQ-1854",
+   "task": "DESK CARD FOR THE TOUR CHECKLIST, once #569 is on main. A review PR against main that adds one CARDS entry to tools/desk_cards.mjs (the pattern of #559 and #568): the family's question in the words of the checklist's own heading ('Touring senior living? Ask the same questions everywhere.' or the closest wording a live page prints), a QR code to a GENERAL guide page that offers the tour checklist block (for example /guides/assisted-living-cost-illinois/?ref=card-tour; never the home page's tour section, ?tour=, #tour or #plan-visit, and never a page on the owner's review list), Checked on / Good through dates as the other cards, and the What this is box with the default line word for word. Regenerate, extend tools/test_desk_cards_pdf.py (QR decodes to the general page; no 'Westminster', no tour-request link), run the PDF tests, test.js and check-guides.js, then the independent reader. Add the card to /for-organizations/ only as the other cards are listed.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:desk-card-tour-checklist",
+   "evidence": "ACQ-1853 (owner_decisions 2026-12-27T01:56Z): 'A desk card for the tour checklist was left out on 26 Dec because the checklist needs the employment sentence; from the day #569 is live it does not.' Reader's check of #569 (ops/reviews/independent-brand-569.md, 27 Dec): the tour checklist PDF now carries the default line and no tour link. The audit of 26 Dec (owner_decisions 2026-12-26T18:17Z): tour checklist posts brought 7, 4, 2 and 1 visits, the only hook with a tour-path step. Desk cards #559 and #568 are live on main 3be5d41.",
+   "expected_tour_acquisition_value": "Desks that meet families in the week they choose (discharge, senior services, libraries) are being offered cards; the tour checklist is the sheet with the best record and the one a family uses on tours. A card puts it in their hands without a word about the owner's employer.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One review PR on main adds the tour checklist desk card, its tests pass, the QR leads to a general page, the independent reader holds, and the PR number is in planner/lanes[id=build]/open_prs.",
+   "not_before_utc": null,
+   "status": "done",
+   "waiting_for": null,
+   "score": 4.5,
+   "priority": 2,
+   "found_utc": "2026-12-27T02:38Z",
+   "note": "27 Dec 13:0xZ: gh api shows #569 merged 2026-12-27T09:51:38Z; the event this task waited for has happened.",
+   "result": "Review PR #571 (claude/desk-card-tour-checklist, head 0435e94): a fourth desk card, 'We're touring senior living. What do we ask?', QR to /guides/assisted-living-cost-illinois/?ref=card-tour (a general guide that offers the checklist; no tour link, no community named), Checked on 11 November 2026, Good through 9 February 2027; the question and the card on /for-organizations/ (the checklist PDF itself stays unlinked there, as check-guides.js requires). The reader's C1 also scoped the checklist's own contract line to Illinois assisted living law (210 ILCS 9/90). Reader: publish-ready after corrections, corrections verified. All suites pass. In build open_prs.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "571"
+   },
+   "done_utc": "2026-12-27T13:19Z"
   }
  ],
  "blocked": [],
@@ -48287,7 +48302,7 @@
   "picked": "ACQ-1855 done, ACQ-1857 done, ACQ-1827 done, ACQ-1013 done, ACQ-1073 waiting_on_owner",
   "why": "Worked: reader check of #570 (0 corrections), #560 conflict named, desk cards confirmed in 4 messages; stopped: no-worthwhile-work; resume: 14:00Z package cut or next SC read"
  },
- "last_verified_action": "ACQ-1859 done 2026-12-27T13:16Z: C1 applied on PR #571 in 0435e94: the tour checklist's contract box now reads 'Illinois assisted living law: the contract must state the base rate, extra-servi…",
+ "last_verified_action": "ACQ-1854 done 2026-12-27T13:19Z: Review PR #571 (claude/desk-card-tour-checklist, head 0435e94): a fourth desk card, 'We're touring senior living. What do we ask?', QR to /guides/assisted-livi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49386,18 +49401,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeGx9fkgA79Pr5YMAe",
-   "utc": "2026-12-27T13:17Z",
+   "utc": "2026-12-27T13:19Z",
    "since_utc": "2026-12-27T12:57Z",
    "stock_ready_start": 64,
    "time_s": {
-    "tasks": 1167,
+    "tasks": 1358,
     "planning": 0
    },
-   "mark_utc": "2026-12-27T13:16:27Z",
+   "mark_utc": "2026-12-27T13:19:38Z",
    "productive_min": 5,
    "deliverables": [
     "review_packet:ops/reviews/desk-card-tour-checklist.md",
-    "correction:0435e94 (PR #571)"
+    "correction:0435e94 (PR #571)",
+    "verification:ops/reviews/desk-card-tour-checklist.md",
+    "pr:571"
    ],
    "current": {
     "what": "scout:SC3",

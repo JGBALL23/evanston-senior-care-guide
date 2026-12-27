@@ -65,3 +65,11 @@ Reader: agent in cse_014eaiSeGx9fkgA79Pr5YMAe
 
 Corrections applied: claude/desk-card-tour-checklist 0435e94, 27 December 2026, cse_014eaiSeGx9fkgA79Pr5YMAe (C1 applied; R1 not applied: the band's box holds three lines and is full)
 Note (cse_014eaiSeGx9fkgA79Pr5YMAe, 27 December 2026): row 5's citation of a build-guides.py comment was reworded to its date only, for the public-repository check (ops/tools/public_guard.py); the row's finding is unchanged.
+
+## Reader check 27 December 2026
+
+Independent reader, clone of claude/desk-card-tour-checklist at 0435e94 in /tmp/reader-desk-card-tour-checklist; no repository file changed. quotecheck printed only "no built page ... ?/? found" (the change is in a PDF; no quotation marks in it). pdftotext diff of the checklist against 0435e94^ shows one changed sentence and nothing else; the page renders as one page with the box inside the band, three lines, no overlap. The commit changes no link. 210 ILCS 9/90 read from the checker's ILGA cache fetched today 13:09 (direct ilga.gov fetch now returns 403/404 to this client).
+
+- Checklist, bottom band, third box: "Illinois assisted living law: the contract must state the base rate, extra-service fees and whether the community fee is refundable." Source: 210 ILCS 9/90, "Contents of service delivery contract" (Assisted Living and Shared Housing Act): "A contract between an establishment and a resident must be entitled "assisted living establishment contract" or "shared housing establishment contract" as applicable ... (7) the base rate to be paid by the resident and a description of the services to be provided as part of this rate; (8) a description of any additional services to be provided for an additional fee ...; (20) a statement outlining whether the establishment charges a community fee and, if so, the amount of the fee and whether it is refundable" (Source: P.A. 104-191, eff. 1-1-26). Same scope: the sentence now names the assisted living law, so it no longer reads as a rule for independent living or nursing contracts; leaving out shared housing narrows it and makes nothing wrong. R1 (refund conditions) remains a recommended addition, not applied for lack of space; no bar.
+Corrections verified
+Reader: agent in cse_014eaiSeGx9fkgA79Pr5YMAe
