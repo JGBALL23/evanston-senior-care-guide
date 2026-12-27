@@ -15283,7 +15283,9 @@ GUIDES = [
         "answer": ("<strong>Only days as an admitted inpatient count.</strong> Original Medicare covers "
                    "skilled nursing facility care only after a &ldquo;qualifying inpatient hospital "
                    "stay&rdquo;, which Medicare.gov defines as at least 3 days in a row as an inpatient, "
-                   "counted from the day of admission and not including the day of discharge. It says: "
+                   "counted from the day of admission and not including the day of discharge, unless your "
+                   "parent&rsquo;s doctor participates in an Accountable Care Organization (ACO) approved for a "
+                   "3-day rule waiver. It says: "
                    "&ldquo;Time you spend at the hospital under observation or in the emergency room "
                    "before you're admitted doesn't count toward the 3-day qualifying inpatient hospital "
                    "stay, even if you're there overnight.&rdquo; So ask each day whether your parent is "
@@ -15313,7 +15315,9 @@ GUIDES = [
                 "arrived at the hospital. The other conditions Medicare.gov lists still apply as well: Part A with days left "
                 "in the benefit period, entering the SNF within a short time (generally 30 days) of "
                 "leaving the hospital, a doctor&rsquo;s decision that daily skilled care is needed, "
-                "and a Medicare-certified SNF. Medicare.gov adds: &ldquo;Always ask your doctor or "
+                "a Medicare-certified SNF, and a need for skilled care for a condition that was also "
+                "treated during the qualifying hospital stay, or a new condition that started while "
+                "getting SNF care for it. Medicare.gov adds: &ldquo;Always ask your doctor or "
                 "hospital staff if Medicare will cover your SNF stay.&rdquo;</p>",
             ]),
             ("Ask every day, and read the MOON", [
@@ -15329,8 +15333,9 @@ GUIDES = [
                 "they pay in the hospital and for care after they leave.</p>",
             ]),
             ("If the hospital changes inpatient to observation", [
-                "<p>That is a different situation from never being admitted. Medicare.gov says that "
-                "if your parent was hospitalized on or after February 14, 2025, was admitted as an "
+                "<p>That is a different situation from never being admitted. On its page for appeals "
+                "in Original Medicare, Medicare.gov says that if your parent has Original Medicare, "
+                "was hospitalized on or after February 14, 2025, was admitted as an "
                 "inpatient, and the status was changed to &ldquo;outpatient getting observation "
                 "services&rdquo; during the stay, they have the right to ask for a fast appeal, and "
                 "should get a &ldquo;Medicare Change of Status Notice (CMS-10868)&rdquo; before "
@@ -15338,11 +15343,14 @@ GUIDES = [
                 "the Beneficiary and Family Centered Care Quality Improvement Organization "
                 "(BFCC-QIO) named on the notice, which Medicare.gov says decides about 2 days after "
                 "the appeal is filed. It says it is best to appeal while still in the hospital, and "
-                "that appeal rights remain after leaving. Medicare.gov describes this appeal under "
-                "Original Medicare. The steps are in "
+                "that appeal rights remain after leaving. Medicare.gov does not say this appeal applies "
+                "to a Medicare Advantage or other Medicare health plan; if your parent is in one, ask "
+                "the plan how to appeal the change. The steps are in "
                 "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the Medicare "
                 "fast appeal guide</a>.</p>",
-                "<p>For older stays, Medicare.gov says the 365-day period for filing new "
+                "<p>For older stays in Original Medicare, where your parent was admitted as an inpatient "
+                "between January 1, 2009 and February 13, 2025, the status was changed to outpatient, "
+                "and the other conditions Medicare.gov lists are met, Medicare.gov says the 365-day period for filing new "
                 "retrospective appeals ended on January 2, 2026, and that later requests are denied "
                 "unless good cause for filing late is shown.</p>",
             ]),
