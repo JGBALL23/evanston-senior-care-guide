@@ -720,6 +720,21 @@
    "status": "blocked",
    "found_utc": "2026-12-27T23:33Z",
    "note": "27 Dec 23:4xZ, cse_014eaiSbCEZCXtdGonSz9XaM: brief B is read row by row from Airtable table tbl2inIGdptTfqUND and fills a column there; this worker may read and write only the Control row and the rows of tblWsg0lSHNqcqxTL. Skipped, not routed around. Unblocks with the same scope change as ACQ-1928 (or a list of the rows placed in a row of tblWsg0lSHNqcqxTL, with results kept there). Count: 0."
+  },
+  {
+   "id": "ACQ-1932",
+   "task": "Verify the corrections to social-security-payment-after-parent-died",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:social-security-payment-after-parent-died:ab6dfcf",
+   "priority": 1,
+   "evidence": "correction commit ab6dfcf on claude/publish-batch-20261227-1",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-27T23:54Z"
   }
  ],
  "completed": [
@@ -49920,6 +49935,31 @@
    },
    "done_utc": "2026-12-27T23:44Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1931",
+   "task": "Verify the corrections to social-security-payment-after-parent-died",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:social-security-payment-after-parent-died:1a95825",
+   "priority": 1,
+   "evidence": "correction commit 1a95825 on claude/publish-batch-20261227-1",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-27T23:49Z",
+   "result": "Reader agent checked the joint-account section 1a95825 added: reopened (the automated reclamation goes to the Treasury, and the bank's death notice is what is withheld; 'month before the month of death'; payments plural; GN 02408.615 C.1, D.2). Fixed in the reader's wording at ab6dfcf; a new verify task checks it.",
+   "verdicts": [
+    "reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/social-security-payment-after-parent-died.md"
+   },
+   "done_utc": "2026-12-27T23:54Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -49930,7 +49970,7 @@
   "picked": "ACQ-1918 done, ACQ-1919 done, ACQ-1920 done, ACQ-1869 ready (rows blocked by unreachable hosts)",
   "why": "Worked: #576 reader confirmation done (ready at cd6abc9e5f); rule-question row 38 page built, reviewed, corrected and verified in the batch; stopped: no-worthwhile-work; resume: ilga.gov reachable, new GSC read or 28 Dec package cut"
  },
- "last_verified_action": "ACQ-1930 done 2026-12-27T23:44Z: Brief of private row recH37azG6rcaxw5j: point 1 done (68 searches read, 680 places classified, 1 search re-read by a second reader and matched); point 2 is the…",
+ "last_verified_action": "ACQ-1931 done 2026-12-27T23:54Z: Reader agent checked the joint-account section 1a95825 added: reopened (the automated reclamation goes to the Treasury, and the bank's death notice is what is …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51028,10 +51068,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbCEZCXtdGonSz9XaM",
-   "utc": "2026-12-27T23:45Z",
+   "utc": "2026-12-27T23:54Z",
    "since_utc": "2026-12-27T22:42Z",
    "stock_ready_start": 65,
-   "productive_min": 25,
+   "productive_min": 29,
    "deliverables": [
     "review_packet:ops/reviews/social-security-payment-after-parent-died.md",
     "review_packet:ops/reviews/nursing-home-social-security-payee-family.md",
@@ -51039,16 +51079,17 @@
     "verification:ops/reviews/social-security-payment-after-parent-died.md",
     "verification:ops/reviews/social-security-payment-after-parent-died.md",
     "email_draft:ops/proposals/choosing-verify-2026-12-27.md",
-    "data:private row recH37azG6rcaxw5j"
+    "data:private row recH37azG6rcaxw5j",
+    "verification:ops/reviews/social-security-payment-after-parent-died.md"
    ],
    "time_s": {
-    "tasks": 3637,
+    "tasks": 4161,
     "planning": 171
    },
-   "mark_utc": "2026-12-27T23:45:28Z",
+   "mark_utc": "2026-12-27T23:54:12Z",
    "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-27T23:45Z"
+    "what": "ACQ-1932",
+    "since_utc": "2026-12-27T23:54Z"
    }
   },
   "monitor": {
