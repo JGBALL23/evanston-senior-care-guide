@@ -486,15 +486,14 @@ function visitBlock(levelId, line) {
           <summary><h4 class="res__h">What a visit would tell you</h4></summary>
           <div class="more-body">
             <p class="visit__lead">Some things no website can answer. These are
-              what an hour in the building shows you &mdash; at Westminster Place
-              or anywhere else you look.</p>
+              what an hour in the building shows you, wherever you look.</p>
 
             <p class="visit__sub">Worth watching for</p>
             <ul class="res__list">
               ${g.see.map((l) => `<li>${esc(l)}</li>`).join("")}
             </ul>
 
-            <p class="visit__sub">Worth asking the ${esc(line.label)} team</p>
+            <p class="visit__sub">Worth asking on the visit</p>
             <ul class="res__list">
               ${g.ask.map((l) => `<li>${esc(l)}</li>`).join("")}
             </ul>
@@ -550,6 +549,25 @@ function interestFor(levelId, variant, override) {
   if (levelId === "memory") return "memory";
   if (levelId === "skilled" || levelId === "rehab") return "skilled";
   return "unsure";
+}
+
+/* ---------- THE TOUR ROW: SHOWN WHEN ASKED FOR ----------------
+   After a result, the card for the one community this guide can pass a
+   request to, and the form under it, sit in a row that is closed until
+   the visitor opens it. A link to #plan-visit opens it too (openMoreFor
+   opens every row a jump lands in), so "Ask about a tour" above the fold
+   still arrives at the form in one tap. The card and the form themselves
+   are unchanged. A visitor who came by a tour link (?tour=...) asked
+   already, and gets the form with no row around it. */
+function tourRow(inner) {
+  return `
+      <section class="res__block res__block--more ask" id="ask-tour">
+        <details class="more" id="ask-tour-row">
+          <summary><h4 class="res__h">Ask about a tour at the community where I work</h4></summary>
+          <div class="more-body ask__body">${inner}
+          </div>
+        </details>
+      </section>`;
 }
 
 function planFormBlock(levelId, variant, interestOverride) {
@@ -720,7 +738,7 @@ function planFormBlock(levelId, variant, interestOverride) {
    space — CareScout does not report an Illinois memory-care
    median, so this site does not print one.
 
-   The Westminster line is here rather than in assessment.js: the
+   The line under the figure is here rather than in assessment.js: the
    engine names no community, and that gate still holds. */
 function costBlock(cost) {
   if (!cost) return "";
@@ -734,7 +752,7 @@ function costBlock(cost) {
 
   /* Simple first: the figure and what it measures stay in view; the
      survey, the link and the caveats sit behind one tap row. The
-     Westminster line stays in view with the figure it qualifies. */
+     statewide line stays in view with the figure it qualifies. */
   return `
     <div class="res__cost${sourced ? "" : " res__cost--nofig"}">
       <p class="res__cost-label">${esc(cost.label)}</p>
@@ -748,7 +766,7 @@ function costBlock(cost) {
         </div>
       </details>
       ${sourced ? `<p class="res__cost-wp">Statewide estimates are provided for
-        general comparison and do not represent Westminster Place&rsquo;s actual
+        general comparison and do not represent any community&rsquo;s actual
         rates.</p>` : ""}
     </div>`;
 }
@@ -842,8 +860,7 @@ function renderResult() {
         ${paymentEntry("unsure")}
       </section>
 
-      ${COLLECTING ? `
-      <section class="res__block local">
+      ${COLLECTING ? tourRow(`
         <div class="wp">
           <p class="wp__name">Westminster Place</p>
           <p class="wp__meta">3200 Grant Street, Evanston, IL 60201</p>
@@ -860,8 +877,7 @@ function renderResult() {
             permission box on the form below.
           </p>
         </div>
-      </section>` : ""}
-      ${COLLECTING ? planFormBlock(resultLevelId, null) : ""}
+        ${COLLECTING ? planFormBlock(resultLevelId, null) : ""}`) : ""}
 
       <div class="res__actions">
         <a class="btn btn--dark" href="#tour" data-beacon="tour">See the tour questions</a>
@@ -964,14 +980,14 @@ function renderResult() {
 
       <section class="res__block local">
         <h4 class="res__h">Considering ${esc(level.name.toLowerCase())} in Evanston?</h4>
-        ${/* Owner's approval of 25 Dec 2026 (evening): the result also
-             points to this level's section of the page that sorts senior
-             living in Evanston by kind of care. The Westminster Place card
-             below and its wording are unchanged. */ ""}
+        ${/* The result points to this level's section of the page that
+             sorts senior living in Evanston by kind of care. */ ""}
         <p class="local__all"><a href="/senior-living-evanston/#${HUB_ANCHOR[level.id] || ""}">Looking
           for ${esc(level.name.toLowerCase())} in Evanston? Start here</a>: where
           the public list is, and what to check before a visit.</p>
+      </section>
 
+      ${tourRow(`
         <div class="wp">
           <p class="wp__name">Westminster Place</p>
           <p class="wp__meta">3200 Grant Street, Evanston, IL 60201</p>
@@ -1018,7 +1034,6 @@ function renderResult() {
             </div>
           </details>
         </div>
-      </section>
 
       ${COLLECTING ? planFormBlock(level.id, result.variant) : `
       <section class="res__block plan" id="plan-visit">
@@ -1035,7 +1050,7 @@ function renderResult() {
           ${esc(level.name.toLowerCase())}.</p>
         <p class="plan__paused">Everything above is unaffected. Your assessment
           answers never left this device either way.</p>
-      </section>`}
+      </section>`}`)}
 
       <section class="res__block res__block--more" id="evaluating">
         <details class="more" data-open-on-jump>
@@ -1055,7 +1070,7 @@ function renderResult() {
              href="/guides/check-illinois-inspection-records/">How to check any
           community&rsquo;s inspection record</a> &mdash; where each kind of
           record is kept, and what to ask to see on a visit. Use it on
-          Westminster Place too.
+          every community you consider.
         </p>
       </section>
 
@@ -1080,8 +1095,15 @@ function wireResult() {
   /* "Seeing the Westminster Place card" is what the privacy notice says
      is counted, so it is counted when the card is on screen. It used to
      be marked as each matched result rendered, with the card a long
-     scroll below. */
+     scroll below. Since the card sits in a row that opens when asked
+     for, the mark is made only for a visitor who opened it. */
   whenSeen(quizEl.querySelector(".wp"), () => beacon(FUNNEL.wpView));
+  /* A result drawn again while the address still points at the form
+     (Back or Forward after "Ask about a tour") shows the form. */
+  if (window.location.hash === "#plan-visit" || window.location.hash === "#ask-tour") {
+    const tourRowEl = quizEl.querySelector("#ask-tour-row");
+    if (tourRowEl) tourRowEl.open = true;
+  }
   wireSiblingShare();
   const restart = document.getElementById("restart");
   if (restart) {
@@ -1401,6 +1423,9 @@ function keepTourValues() {
 
 function restoreTourValues() {
   if (!keptTourValues || !quizEl.querySelector("#plan-form")) return;
+  /* What was typed is put back into a form the visitor can see. */
+  const tourRowEl = quizEl.querySelector("#ask-tour-row");
+  if (tourRowEl) tourRowEl.open = true;
   document.querySelectorAll('#plan-form input, #plan-form select, #plan-form textarea, [form="plan-form"]').forEach((el) => {
     if (!el.name || el.type === "checkbox" || el.type === "radio" ||
         el.type === "hidden" || el.type === "submit" || el.type === "button") return;
@@ -1498,8 +1523,8 @@ if (TOUR_PARAM) {
    inquiry then reached the owner marked "assessment not taken" -- from a
    person who had taken it (found 2026-12-09).
 
-   When a result with its form is on this page, the link scrolls to that
-   form instead of reloading. The result, the care level that travels
+   When a result with its form is on this page, the link opens the row
+   the form sits in and scrolls to that form instead of reloading. The result, the care level that travels
    with the inquiry and the pre-filled interest all stay as they are.
    A modified click (new tab, new window) is left to the browser. */
 document.addEventListener("click", (event) => {
@@ -1511,6 +1536,7 @@ document.addEventListener("click", (event) => {
   const target = document.getElementById("plan-visit");
   if (!target || !quizEl.contains(target)) return;
   event.preventDefault();
+  openMoreFor("plan-visit");
   target.scrollIntoView({ block: "start" });
 });
 

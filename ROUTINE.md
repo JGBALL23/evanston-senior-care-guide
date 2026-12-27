@@ -123,6 +123,10 @@ read off a government page, not absorbed from a search result.
   `check-guides.js` holds the short list of pages that may; do not add a page to it,
   and do not add an affiliation sentence to make a check pass: change the guide, not
   the check. The same holds for every printable (`tools/test_printables_general.py`).
+- After a result, the card for the one community this guide can pass a request to and
+  the tour form sit in one row that opens when the visitor asks (`tourRow` in `app.js`).
+  Nothing outside that row names a community. `tools/test_tour_reach.mjs` and section 6b
+  of `test.js` hold it; do not move the card or the form out of the row.
 - No claims about Westminster Place. No invented local figures. No marketing
   language. Plain British-English prose, matching the existing guides.
 

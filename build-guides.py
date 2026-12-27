@@ -4710,20 +4710,9 @@ GUIDES = [
         "desc": ("Independent living in Evanston, IL is housing with services, not "
                  "care: how it differs from licensed assisted living, what the "
                  "fee covers, and what to ask."),
-        # Owner, 2026-11-06 (D-024): a clear button under the short answer,
-        # with a concise employment disclosure. It uses the existing dark
-        # button; the gold "one action colour" stays with the assessment, and
-        # the link is the existing tour pathway, so consent is unchanged.
-        "after_answer": (
-            '<div class="tour-cta">'
-            '<p><a class="btn btn--dark" href="/?tour=independent#plan-visit">'
-            # Non-breaking spaces keep the name together if the label wraps
-            # on a narrow phone: "Request a / Westminster Place Tour".
-            'Request a Westminster&nbsp;Place&nbsp;Tour</a></p>'
-            '<p class="tour-cta__note">No assessment needed. The person who runs '
-            'this guide works at Westminster Place. <a href="#two-ways">How a '
-            'request is handled</a>.</p>'
-            '</div>'),
+        # 27 Dec 2026: the button under the short answer is removed. The tour
+        # pathway stays lower on the page ("Two ways to go from here" and the
+        # sentence after the visit questions), with its wording unchanged.
         # The listing-website figures in "Looking in Evanston" were read from
         # those websites, which this guide deliberately does not link to, so
         # the sources footnote says so rather than claim every figure came

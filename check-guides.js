@@ -928,14 +928,13 @@ check("IL guide: Evanston section names no listing site",
   !/(caring|carescout|seniorly|place for mom|seniorhousingnet|senior housing net|livingpath)/i.test(ilEv));
 const ilArt = ilPage.slice(ilPage.indexOf("<h1"), ilPage.indexOf("<footer") === -1 ? ilPage.length : ilPage.indexOf("<footer"));
 const tourLinks = ilArt.match(/href="\/\?tour=independent#plan-visit"/g) || [];
-check("IL guide: exactly three tour links in the article", tourLinks.length === 3, String(tourLinks.length));
-/* Owner, 2026-11-06 (D-024): the link under the short answer becomes a
-   clear button, using the existing dark button so the gold "one action
-   colour" stays with the assessment. The visiting link stays plain text and
-   the fork is unchanged. */
+check("IL guide: exactly two tour links in the article", tourLinks.length === 2, String(tourLinks.length));
+/* 27 Dec 2026: the button under the short answer is gone (it stood there
+   from 6 Nov 2026). The tour pathway is the fork lower on the page and the
+   plain link after the visit questions; both are unchanged. */
 const tourTags = ilArt.match(/<a [^>]*href="\/\?tour=independent#plan-visit"[^>]*>/g) || [];
-check("IL guide: one tour button (existing dark style), one plain link, one fork option",
-  tourTags.filter((t) => t === '<a class="btn btn--dark" href="/?tour=independent#plan-visit">').length === 1 &&
+check("IL guide: no tour button, one plain link, one fork option",
+  tourTags.filter((t) => t === '<a class="btn btn--dark" href="/?tour=independent#plan-visit">').length === 0 &&
   tourTags.filter((t) => t === '<a href="/?tour=independent#plan-visit">').length === 1 &&
   tourTags.filter((t) => t === '<a class="fork__opt" href="/?tour=independent#plan-visit">').length === 1,
   tourTags.join(" "));
@@ -945,19 +944,8 @@ check("IL guide: the gold button is still the assessment's alone",
 check("no other guide gains a button",
   SLUGS.filter((s) => s !== "independent-living-evanston" &&
     (page[s].match(/class="btn[ "]/g) || []).length !== 1).length === 0);
-const iAnswerEnd = ilArt.indexOf("</div>", ilArt.indexOf('class="res__why"'));
-const iFirstSection = ilArt.indexOf('<section class="res__block">');
-const iTourTop = ilArt.indexOf('<div class="tour-cta">');
-check("IL guide: the tour button sits between the short answer and the first section",
-  iTourTop > iAnswerEnd && iTourTop < iFirstSection);
-const tourTop = flat(ilArt.slice(iTourTop, ilArt.indexOf("</div>", iTourTop) + 6));
-check("IL guide: the button says exactly what the owner asked for",
-  tourTop.indexOf('<a class="btn btn--dark" href="/?tour=independent#plan-visit">Request a Westminster&nbsp;Place&nbsp;Tour</a>') !== -1);
-check("IL guide: the employment disclosure sits with the button, in body text, not fine print",
-  tourTop.indexOf('<p class="tour-cta__note">No assessment needed. The person who runs this guide works at Westminster Place. <a href="#two-ways">How a request is handled</a>.</p>') !== -1 &&
-  tourTop.indexOf("visit__fine") === -1);
-check("IL guide: the tour button block holds nothing else",
-  (tourTop.match(/<a /g) || []).length === 2 && (tourTop.match(/<p/g) || []).length === 2);
+check("IL guide: nothing stands between the short answer and the first section",
+  ilArt.indexOf("tour-cta") === -1 && ilArt.indexOf("Request a Westminster") === -1);
 check("IL guide: the #two-ways anchor is the fork's own section, which keeps both choices",
   /<section class="res__block" id="two-ways">\s*<h2 class="res__h">Two ways to go from here<\/h2>\s*<p>Neither is required[^<]*<\/p>\s*<div class="fork">/.test(ilArt) &&
   ilArt.indexOf('href="/?from=il-guide#assessment"') !== -1 &&
@@ -987,12 +975,10 @@ check("no other guide gives a section an id",
   SLUGS.filter((s) => s !== "independent-living-evanston" &&
     /<section class="res__block" id=/.test(page[s])).length === 0);
 const ilCss = read(path.join(DIST, "styles.css"));
-check("only the IL guide renders an after-answer block",
-  SLUGS.filter((s) => page[s].indexOf('class="tour-cta"') !== -1).join(",") === "independent-living-evanston" &&
-  indexPage.indexOf("tour-cta") === -1 && read(path.join(DIST, "index.html")).indexOf("tour-cta") === -1);
-check("styles.css: the tour button's one rule is scoped and only centres its label",
-  /\.tour-cta \.btn \{ text-align: center; \}/.test(ilCss) &&
-  (ilCss.match(/tour-cta[^{]*\{[^}]*\}/g) || []).length === 1);
+check("no guide renders an after-answer tour block, and no rule for one is left",
+  SLUGS.filter((s) => page[s].indexOf('class="tour-cta"') !== -1).length === 0 &&
+  indexPage.indexOf("tour-cta") === -1 && read(path.join(DIST, "index.html")).indexOf("tour-cta") === -1 &&
+  ilCss.indexOf("tour-cta") === -1);
 
 /* ---- OWNER FINDING 3, 2026-10-18: skilled coverage is not custodial ---- */
 /* 25 Dec 2026 (ESCG worker ACQ-1659): the skilled-stay sections moved, word for word,

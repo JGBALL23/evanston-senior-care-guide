@@ -790,11 +790,38 @@ check("the operator-blog cost source is retired",
   check('retired cost figure absent: "' + stale + '"', COSTS_JSON.indexOf(stale) === -1);
 });
 
-/* 6. STATEWIDE COSTS ARE NEVER PRESENTED AS WESTMINSTER PRICES. */
-check("result cost block carries the Westminster disclaimer",
-  appShown.indexOf("do not represent westminster place&rsquo;s actual") !== -1);
+/* 6. STATEWIDE COSTS ARE NEVER PRESENTED AS A COMMUNITY'S PRICES.
+   27 Dec 2026: the line says "any community" where it named one; what it
+   guards is unchanged. */
+check("result cost block carries the statewide disclaimer",
+  appShown.indexOf("do not represent any community&rsquo;s actual") !== -1);
 check("cost section on the page carries the same disclaimer",
-  pageSrc.indexOf("do not represent westminster place&rsquo;s actual rates") !== -1);
+  pageSrc.indexOf("do not represent any community&rsquo;s actual rates") !== -1);
+check("neither cost line names a community",
+  !/do not represent westminster/.test(appShown) && !/do not represent westminster/.test(pageSrc));
+
+/* 6b. 27 Dec 2026: WHERE THE HOME PAGE AND THE RESULT NAME A COMMUNITY.
+   The home page names Westminster Place in three places and no more: once
+   under "Who made this", in the methodology's note on what the tour form
+   does with a visitor's details, and in the footer. After a result the
+   card and the form sit in one row that opens when asked for
+   (tools/test_tour_reach.mjs checks what a visitor sees). */
+check("the home page names Westminster Place five times, in the three places that need it",
+  (pageSrc.match(/westminster/g) || []).length === 5, String((pageSrc.match(/westminster/g) || []).length));
+check("who made this says it once",
+  (pageSrc.match(/i work at westminster place/g) || []).length === 1);
+check("the tour-questions section carries no tour line",
+  pageSrc.indexOf("tour-ask") === -1 && pageSrc.indexOf("ask about a tour here") === -1);
+check("the card is drawn only inside the tour row, in both results",
+  (appSrcRaw.match(/<div class="wp">/g) || []).length === 2 &&
+  (appSrcRaw.match(/tourRow\(`\s*<div class="wp">/g) || []).length === 2,
+  String((appSrcRaw.match(/<div class="wp">/g) || []).length));
+check("the tour row is closed until it is opened",
+  appSrcRaw.indexOf('<details class="more" id="ask-tour-row">') !== -1 &&
+  !/<details[^>]*id="ask-tour-row"[^>]*\bopen\b/.test(appSrcRaw));
+check("the general parts of a result name no community",
+  appSrcRaw.indexOf("at Westminster Place\n              or anywhere else") === -1 &&
+  appSrcRaw.indexOf("Westminster Place too") === -1);
 /* The engine must still name no community: the disclaimer lives in the
    templates, never in assessment.js. */
 check("the cost data itself names no community",
@@ -1855,12 +1882,16 @@ check("the one live consent is required on the server",
     check('visit guidance makes no claim: "' + claim + '"',
       vgLower.indexOf(claim) === -1);
   });
+  /* 27 Dec 2026: the visit guidance names no community and no team; the team
+     for each level is named in the card, which opens when asked for. */
   check("the guidance is framed as true anywhere, not only here",
-  src.indexOf("or anywhere else you look") !== -1);
+  src.indexOf("shows you, wherever you look") !== -1 && src.indexOf("at Westminster Place\n              or anywhere") === -1);
   check("the guidance tells families to reuse it elsewhere",
   src.indexOf("just as well somewhere else") !== -1);
-  check("every level routes its questions to a named team",
-    src.indexOf("Worth asking the ${esc(line.label)} team") !== -1);
+  check("the visit guidance names no team; the card routes each level to its named team",
+    src.indexOf("Worth asking on the visit") !== -1 &&
+    src.indexOf("Worth asking the ${esc(line.label)} team") === -1 &&
+    src.indexOf("Yours would be <strong>${esc(line.label)}</strong>") !== -1);
 
   /* The consent sentence and the checkbox must still be identical, and
      the version must have moved with the wording. */

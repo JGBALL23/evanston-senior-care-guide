@@ -6,6 +6,15 @@
    desktop, and asserts the funnel beacons genuinely fired.
    Nothing here is simulated. */
 
+/* 27 Dec 2026: after a result, the card and the tour form sit in one row
+   that opens on request (tourRow in app.js, id ask-tour-row). The checks
+   below from "Westminster heading names the care level" through the
+   plan-visit section were written for the layout before that: open the
+   row first (click "#ask-tour-row > summary"), or they report the card,
+   the form and their view beacons as missing. tools/test_tour_reach.mjs
+   covers the current layout. This script needs Edge on Windows and was
+   not run for that change. */
+
 const URL_UNDER_TEST = process.argv[2] || "https://evanston-senior-care-guide.netlify.app/";
 const WIDTH = Number(process.argv[3]) || 390;
 const PORT = 9333 + (WIDTH % 7);
