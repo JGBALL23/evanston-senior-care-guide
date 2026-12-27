@@ -198,7 +198,8 @@ for (const [query, want] of ARRIVALS) {
   await v.ctx.close();
 }
 
-/* 8. The tour-request click keeps the arrival tag. "Ask about a tour here"
+/* 8. The tour-request click keeps the arrival tag. "Ask about a tour" (the
+      hero's link since 27 Dec 2026; the line in the tour section is gone)
       is /?tour=form#plan-visit, a full reload; the second load must still
       count under the arrival channel, not "direct". The exact P-1120-01
       landing URL is used. Nothing is submitted. */
@@ -210,7 +211,7 @@ async function clickTourAsk(query, opts) {
     if (u.pathname === "/t/landed.txt") landings.push(u.searchParams.get("s"));
   });
   await settle(v.page);
-  await v.page.click("#tour .tour-ask a");
+  await v.page.click('.hero__skip a[href^="/?tour="]');
   await v.page.waitForLoadState("load");
   await settle(v.page);
   const url = new URL(v.page.url());

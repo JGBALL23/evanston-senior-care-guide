@@ -928,14 +928,13 @@ check("IL guide: Evanston section names no listing site",
   !/(caring|carescout|seniorly|place for mom|seniorhousingnet|senior housing net|livingpath)/i.test(ilEv));
 const ilArt = ilPage.slice(ilPage.indexOf("<h1"), ilPage.indexOf("<footer") === -1 ? ilPage.length : ilPage.indexOf("<footer"));
 const tourLinks = ilArt.match(/href="\/\?tour=independent#plan-visit"/g) || [];
-check("IL guide: exactly three tour links in the article", tourLinks.length === 3, String(tourLinks.length));
-/* Owner, 2026-11-06 (D-024): the link under the short answer becomes a
-   clear button, using the existing dark button so the gold "one action
-   colour" stays with the assessment. The visiting link stays plain text and
-   the fork is unchanged. */
+check("IL guide: exactly two tour links in the article", tourLinks.length === 2, String(tourLinks.length));
+/* 27 Dec 2026: the button under the short answer is gone (it stood there
+   from 6 Nov 2026). The tour pathway is the fork lower on the page and the
+   plain link after the visit questions; both are unchanged. */
 const tourTags = ilArt.match(/<a [^>]*href="\/\?tour=independent#plan-visit"[^>]*>/g) || [];
-check("IL guide: one tour button (existing dark style), one plain link, one fork option",
-  tourTags.filter((t) => t === '<a class="btn btn--dark" href="/?tour=independent#plan-visit">').length === 1 &&
+check("IL guide: no tour button, one plain link, one fork option",
+  tourTags.filter((t) => t === '<a class="btn btn--dark" href="/?tour=independent#plan-visit">').length === 0 &&
   tourTags.filter((t) => t === '<a href="/?tour=independent#plan-visit">').length === 1 &&
   tourTags.filter((t) => t === '<a class="fork__opt" href="/?tour=independent#plan-visit">').length === 1,
   tourTags.join(" "));
@@ -945,19 +944,8 @@ check("IL guide: the gold button is still the assessment's alone",
 check("no other guide gains a button",
   SLUGS.filter((s) => s !== "independent-living-evanston" &&
     (page[s].match(/class="btn[ "]/g) || []).length !== 1).length === 0);
-const iAnswerEnd = ilArt.indexOf("</div>", ilArt.indexOf('class="res__why"'));
-const iFirstSection = ilArt.indexOf('<section class="res__block">');
-const iTourTop = ilArt.indexOf('<div class="tour-cta">');
-check("IL guide: the tour button sits between the short answer and the first section",
-  iTourTop > iAnswerEnd && iTourTop < iFirstSection);
-const tourTop = flat(ilArt.slice(iTourTop, ilArt.indexOf("</div>", iTourTop) + 6));
-check("IL guide: the button says exactly what the owner asked for",
-  tourTop.indexOf('<a class="btn btn--dark" href="/?tour=independent#plan-visit">Request a Westminster&nbsp;Place&nbsp;Tour</a>') !== -1);
-check("IL guide: the employment disclosure sits with the button, in body text, not fine print",
-  tourTop.indexOf('<p class="tour-cta__note">No assessment needed. The person who runs this guide works at Westminster Place. <a href="#two-ways">How a request is handled</a>.</p>') !== -1 &&
-  tourTop.indexOf("visit__fine") === -1);
-check("IL guide: the tour button block holds nothing else",
-  (tourTop.match(/<a /g) || []).length === 2 && (tourTop.match(/<p/g) || []).length === 2);
+check("IL guide: nothing stands between the short answer and the first section",
+  ilArt.indexOf("tour-cta") === -1 && ilArt.indexOf("Request a Westminster") === -1);
 check("IL guide: the #two-ways anchor is the fork's own section, which keeps both choices",
   /<section class="res__block" id="two-ways">\s*<h2 class="res__h">Two ways to go from here<\/h2>\s*<p>Neither is required[^<]*<\/p>\s*<div class="fork">/.test(ilArt) &&
   ilArt.indexOf('href="/?from=il-guide#assessment"') !== -1 &&
@@ -987,12 +975,10 @@ check("no other guide gives a section an id",
   SLUGS.filter((s) => s !== "independent-living-evanston" &&
     /<section class="res__block" id=/.test(page[s])).length === 0);
 const ilCss = read(path.join(DIST, "styles.css"));
-check("only the IL guide renders an after-answer block",
-  SLUGS.filter((s) => page[s].indexOf('class="tour-cta"') !== -1).join(",") === "independent-living-evanston" &&
-  indexPage.indexOf("tour-cta") === -1 && read(path.join(DIST, "index.html")).indexOf("tour-cta") === -1);
-check("styles.css: the tour button's one rule is scoped and only centres its label",
-  /\.tour-cta \.btn \{ text-align: center; \}/.test(ilCss) &&
-  (ilCss.match(/tour-cta[^{]*\{[^}]*\}/g) || []).length === 1);
+check("no guide renders an after-answer tour block, and no rule for one is left",
+  SLUGS.filter((s) => page[s].indexOf('class="tour-cta"') !== -1).length === 0 &&
+  indexPage.indexOf("tour-cta") === -1 && read(path.join(DIST, "index.html")).indexOf("tour-cta") === -1 &&
+  ilCss.indexOf("tour-cta") === -1);
 
 /* ---- OWNER FINDING 3, 2026-10-18: skilled coverage is not custodial ---- */
 /* 25 Dec 2026 (ESCG worker ACQ-1659): the skilled-stay sections moved, word for word,
@@ -1301,8 +1287,58 @@ SLUGS.forEach((s) => {
   check("no guide carries the old tour line", SLUGS.every((s) => page[s].indexOf("tour-ask") === -1 && !/where I work\?/.test(page[s])));
   check("general guides (no Westminster Place outside the footer) were found", SLUGS.length - named.length >= 40,
     String(SLUGS.length - named.length));
-  check("the footer links to who made the guide, on every guide",
-    SLUGS.every((s) => page[s].indexOf('href="/#about">Who made this guide</a>') !== -1));
+  check("the footer links to the About section, on every guide",
+    SLUGS.every((s) => page[s].indexOf('href="/#about">About this guide</a>') !== -1));
+  /* 27 Dec 2026. A LABEL NEVER CARRIES THE AUTHOR'S EMPLOYMENT, on any built
+     page: a link, a button, a heading, a row's label, a page title or a
+     description says what it opens or describes. Where the author works is
+     said in a sentence of its own, as a disclosure, at the place it bears on
+     (a tour prompt, the list that includes that community, the About
+     section). One such sentence sits inside a link on purpose: the second
+     line of the independent living guide's tour option (fork__p), which a
+     reader sees before choosing it; the option's own label (fork__h) is held
+     like every other label. Do not move a disclosure into a label to make a
+     page pass, and do not delete a disclosure to make this pass. */
+  (function labelsCarryNoEmployment() {
+    const EMPLOY = /\bi work\b|where i work|where (?:he|she|the author|the person who runs this guide) works|(?:author|guide|\bhe|\bshe|\bi) works? (?:at|there)|my employer|employee of westminster|employment relationship/i;
+    const pages = [];
+    (function walk(dir) {
+      fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => {
+        const p = path.join(dir, e.name);
+        if (e.isDirectory()) walk(p); else if (e.name.endsWith(".html")) pages.push(p);
+      });
+    })(DIST);
+    const bad = [];
+    pages.forEach((p) => {
+      const t = read(p).replace(/<!--[\s\S]*?-->/g, "").replace(/<script[\s\S]*?<\/script>/g, "")
+        .replace(/<span class="fork__p">[\s\S]*?<\/span>/g, "");
+      const re = /<(a|button|summary|h1|h2|h3|h4|title|label)\b[^>]*>([\s\S]*?)<\/\1>/gi;
+      let m;
+      while ((m = re.exec(t))) {
+        const words = m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+        if (EMPLOY.test(words)) bad.push(path.relative(DIST, p) + " <" + m[1] + "> " + words.slice(0, 60));
+      }
+      (t.match(/<meta[^>]+content="[^"]*"/gi) || []).forEach((x) => {
+        if (EMPLOY.test(x)) bad.push(path.relative(DIST, p) + " meta " + x.slice(0, 60));
+      });
+    });
+    check("every built page was read for labels", pages.length >= SLUGS.length + 4, String(pages.length));
+    check("no link, button, heading, row label, title or description on any built page carries the author's employment",
+      bad.length === 0, bad.slice(0, 4).join(" | "));
+    check("that check can fail", EMPLOY.test("One of these is where I work") &&
+      EMPLOY.test("Visiting Westminster Place, where I work?") && !EMPLOY.test("About this guide") &&
+      !EMPLOY.test("Ask about a Westminster Place tour"));
+  })();
+  /* The page that sorts senior living in Evanston by kind of care heads its
+     disclosure "About this guide", in both of its states. */
+  (function hubHeading() {
+    const hub = read(path.join(DIST, "senior-living-evanston", "index.html"));
+    const builder = read(path.join(__dirname, "tools", "build_hub.py"));
+    check("the Evanston page heads its disclosure 'About this guide'",
+      /<section class="res__block" id="independent-disclosure">\s*<h2 class="res__h">About this guide<\/h2>\s*<p><strong>Disclosure:<\/strong>/.test(hub));
+    check("neither state of that page uses the older headings",
+      builder.indexOf("One of these is where I work") === -1 && builder.indexOf(">Who made this<") === -1);
+  })();
   /* The guide index and the sourcing page are general pages too. */
   ["guides/index.html", "sourcing/index.html"].forEach((f) => {
     const h = read(path.join(DIST, f));

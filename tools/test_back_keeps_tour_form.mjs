@@ -86,8 +86,10 @@ await page.fill('#plan-form [name="firstName"]', "Testname");
 await page.goBack(); await settle(page);
 check("A: Back from #plan-visit keeps the typed first name", (await firstName(page)) === "Testname", await firstName(page));
 
-/* B */
+/* B. 27 Dec 2026: the form sits in a row the visitor opens; a redraw that puts typed values back opens it again. */
 await freshResult(page);
+check("B: the tour row is closed on a fresh result", !(await page.$eval("#ask-tour-row", (d) => d.open)));
+await page.click("#ask-tour-row > summary"); await settle(page);
 await page.fill('#plan-form [name="firstName"]', "Testname");
 await page.fill('#plan-form [name="email"]', "test@example.com");
 await page.check("#plan-consent");
@@ -96,11 +98,13 @@ check("B: Back from the result shows question 6",
   (await page.textContent("#quiz")).indexOf("Question 6 of 6") !== -1);
 await page.goForward(); await settle(page);
 check("B: Forward shows the result with the first name", (await firstName(page)) === "Testname", await firstName(page));
+check("B: Forward shows the form the values went back into", await page.$eval("#ask-tour-row", (d) => d.open) && await page.isVisible('#plan-form [name="firstName"]'));
 check("B: Forward keeps the email", (await page.$eval('#plan-form [name="email"]', (el) => el.value)) === "test@example.com");
 check("B: the consent box is unticked after the redraw", !(await page.isChecked("#plan-consent")));
 
 /* C */
 await freshResult(page);
+await page.click("#ask-tour-row > summary"); await settle(page);
 await page.fill('#plan-form [name="firstName"]', "Testname");
 await page.evaluate(() => { location.hash = "tour"; });
 await settle(page);

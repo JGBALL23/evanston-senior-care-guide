@@ -261,6 +261,12 @@ async function main() {
           if (!was) closedAtStart++;
           const h = await ev(`Math.round(document.querySelectorAll('details.more')[${i}].querySelector('summary').getBoundingClientRect().height)`);
           if (h >= 48) tall++;
+          /* 27 Dec 2026: a row inside another row (the card's and the form's own rows sit inside the tour row) is
+             operated with its parent open, as a visitor would meet it; the parent is closed again afterwards. */
+          await ev(`(() => { const d = document.querySelectorAll('details.more')[${i}]; const opened = [];
+            let p = d.parentElement ? d.parentElement.closest('details') : null;
+            while (p) { if (!p.open) { p.open = true; opened.push(p); } p = p.parentElement ? p.parentElement.closest('details') : null; }
+            window.__rowParents = opened; })()`);
           await ev(`document.querySelectorAll('details.more')[${i}].querySelector('summary').focus()`);
           await send("Input.dispatchKeyEvent", { type: "keyDown", key: "Enter", code: "Enter", windowsVirtualKeyCode: 13, text: "\r" });
           await send("Input.dispatchKeyEvent", { type: "keyUp", key: "Enter", code: "Enter", windowsVirtualKeyCode: 13 });
@@ -271,6 +277,7 @@ async function main() {
           await sleep(60);
           const closed = await ev(`document.querySelectorAll('details.more')[${i}].open`);
           if (opened === !was && closed === was) operable++;
+          await ev(`(window.__rowParents || []).forEach((p) => { p.open = false; }); window.__rowParents = [];`);
           void sel;
         }
         check(`${label}: every More row opens and closes with Enter`, n > 0 && operable === n, `${operable}/${n}`);

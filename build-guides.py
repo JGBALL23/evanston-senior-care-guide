@@ -4710,20 +4710,9 @@ GUIDES = [
         "desc": ("Independent living in Evanston, IL is housing with services, not "
                  "care: how it differs from licensed assisted living, what the "
                  "fee covers, and what to ask."),
-        # Owner, 2026-11-06 (D-024): a clear button under the short answer,
-        # with a concise employment disclosure. It uses the existing dark
-        # button; the gold "one action colour" stays with the assessment, and
-        # the link is the existing tour pathway, so consent is unchanged.
-        "after_answer": (
-            '<div class="tour-cta">'
-            '<p><a class="btn btn--dark" href="/?tour=independent#plan-visit">'
-            # Non-breaking spaces keep the name together if the label wraps
-            # on a narrow phone: "Request a / Westminster Place Tour".
-            'Request a Westminster&nbsp;Place&nbsp;Tour</a></p>'
-            '<p class="tour-cta__note">No assessment needed. The person who runs '
-            'this guide works at Westminster Place. <a href="#two-ways">How a '
-            'request is handled</a>.</p>'
-            '</div>'),
+        # 27 Dec 2026: the button under the short answer is removed. The tour
+        # pathway stays lower on the page ("Two ways to go from here" and the
+        # sentence after the visit questions), with its wording unchanged.
         # The listing-website figures in "Looking in Evanston" were read from
         # those websites, which this guide deliberately does not link to, so
         # the sources footnote says so rather than claim every figure came
@@ -35042,7 +35031,7 @@ FOOT = """  </div>
       permission box on the tour form.</p>
     <p class="foot__fine">Questions or a correction? Write to
       <a class="foot__link" href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>
-      &middot; <a class="foot__link" href="/#about">Who made this guide</a>
+      &middot; <a class="foot__link" href="/#about">About this guide</a>
       &middot; <a class="foot__link" href="/sourcing/">How these guides are
       researched, written and checked</a></p>
     <p class="foot__fine">These guides are educational and are not medical,
@@ -35074,8 +35063,8 @@ FOOT = """  </div>
 #   the sentence it refers to ("them" is Westminster Place); the tour form
 #   and its own consent sentence live on the home page and are unchanged.
 #
-# "Who made this guide" in every guide footer leads to the section of the
-# home page that says who is behind the guide. Next to it, since 9 Dec 2026,
+# "About this guide" in every guide footer leads to the section of the
+# home page that says how the guide is run and funded and carries its disclosure. Next to it, since 9 Dec 2026,
 # the footer of every generated page links the methodology page, where the
 # use of AI tools is stated.
 FOOT_FULL = ("    <p>Evanston Senior Care Guide is an independent educational resource\n"
@@ -38432,7 +38421,7 @@ def build_for_orgs():
 
     sec.append(("Who makes the guide", [
         "<p>Joseph Gonzales is the author and publisher of Evanston Senior "
-        "Care Guide. <a href=\"/#about\">Who made this guide</a> &middot; %s</p>"
+        "Care Guide. <a href=\"/#about\">About this guide</a> &middot; %s</p>"
         % METHOD_LINK,
     ]))
 
