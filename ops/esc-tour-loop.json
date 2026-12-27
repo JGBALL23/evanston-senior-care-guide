@@ -49739,7 +49739,7 @@
    "utc": "2026-12-27T18:56Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
-   "productive_min": 14,
+   "productive_min": 15,
    "deliverables": [
     "post_text:ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1",
     "pr:PR #578 (head 8770d3a4); ops/growth.json question_line on 22 items, commit 5e27a54",
@@ -49750,10 +49750,10 @@
    ],
    "time_s": {
     "tasks": 2507,
-    "planning": 55,
+    "planning": 86,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T18:56:05Z"
+   "mark_utc": "2026-12-27T18:56:36Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -61899,9 +61899,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-26T17:13Z",
-    "next_check_utc": "2026-12-27T17:13Z",
-    "last_result": "26 Dec 17:1xZ: checked the Search Console queries in this launch's payload (read 23 Dec, period 23 Nov-20 Dec) and two new public-question searches (SLP resident's personal needs allowance; spouse at home when the other enters a nursing home on Medicaid) against the 166 live sitemap URLs and DEMAND…",
+    "last_checked_utc": "2026-12-27T18:56Z",
+    "next_check_utc": "2026-12-28T18:56Z",
+    "last_result": "27 Dec: answered by build order 3 (ACQ-1869; research/rule-question-build-order-3.md on drafts). 46 web searches on the questions families ask next after the pages that stand in the first ten, plus subjects that so far had only a section. 40 rows kept, each with an official source opened today; 13 …",
     "last_added": 0,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
@@ -62043,6 +62043,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-27T18:56Z demand-questions +0: 27 Dec: answered by build order 3 (ACQ-1869; research/rule-question-build-order-3.md on drafts). 46 web searches on the questions families ask next after the p…",
    "2026-12-27T18:27Z search-console +0: 27 Dec 18:3xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read used on 25 and 26 Dec; the newest on fi…",
    "2026-12-27T12:27Z asset-gaps +0: 27 Dec 12:3xZ: the fire payload carries the same Search Console read as the 00:0xZ pass (period 23 Nov-20 Dec, read 23 Dec); no new query evidence, drafts unch…",
    "2026-12-27T12:27Z live-accuracy +0: 27 Dec 12:3xZ: main moved 3be5d41 -> 5bf4b33 (#569). Its build-guides.py diff (16+/41-) removes the tour line from 24 guides and rewrites one section heading a…",
@@ -62101,8 +62102,7 @@
    "2026-12-22T13:31Z live-accuracy +1: 22 Dec 13:3xZ: quotecheck --all on main da6ff65 (main moved since 19 Dec): 35 rows not FOUND across 17 guides. Checked in a headless browser: Niles Township (6…",
    "2026-12-22T13:18Z asset-gaps +0: 22 Dec 13:3xZ: local decision queries in the Search Console read on file (16 Dec payload and 19 Dec read): 'assisted living cost evanston il' (assisted-living-…",
    "2026-12-22T13:18Z publish-ready +0: 22 Dec 13:2xZ: drafts pages with publish-ready packets not on main: memory-care-evanston (in today's package as #455) and licensed-assisted-living-near-evansto…",
-   "2026-12-22T13:18Z draft-review +0: 22 Dec 13:2xZ: drafts holds two guides not on main: memory-care-evanston (packet ops/reviews/memory-care-evanston-local.md; in today's package via #455) and li…",
-   "2026-12-22T12:14Z operator-next +0: 22 Dec 12:1xZ: re-read growth/state changes since 21 Dec 12:3xZ. Two posts were ready for Tuesday's one slot; P-TUE-GVNB-1222 (Glenview-Northbrook, 66K, never …"
+   "2026-12-22T13:18Z draft-review +0: 22 Dec 13:2xZ: drafts holds two guides not on main: memory-care-evanston (packet ops/reviews/memory-care-evanston-local.md; in today's package via #455) and li…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
