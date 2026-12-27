@@ -49317,10 +49317,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScKbqTMi9BK6SxkY6J",
-   "utc": "2026-12-27T12:25Z",
+   "utc": "2026-12-27T12:27Z",
    "since_utc": "2026-12-27T12:12Z",
    "stock_ready_start": 64,
-   "productive_min": 13,
+   "productive_min": 18,
    "deliverables": [
     "verification:ops/reviews/result-on-request-570.md",
     "pr:#560",
@@ -49328,9 +49328,14 @@
     "data:ACQ-1013"
    ],
    "time_s": {
-    "tasks": 819
+    "tasks": 819,
+    "planning": 137
    },
-   "mark_utc": "2026-12-27T12:25:39Z"
+   "mark_utc": "2026-12-27T12:27:56Z",
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-27T12:27Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -60708,9 +60713,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T02:28Z",
-    "last_plan_result": "Read the Search Console read in this start's payload (read 23 Dec 18:56Z, 23 Nov to 20 Dec; already superseded on file by the read of 24 Dec 23:36Z). Candidates: (1) Medicare-and-assisted-living searches (~600 showings, no click, the Medicare page at place 46): page re-cut on 25 Dec (#522), the rea…",
-    "last_plan_run": "cse_014eaiSd5zp1gKSy66u8bByN"
+    "last_planned_utc": "2026-12-27T12:26Z",
+    "last_plan_result": "Read the Search Console rows of the payload (period 23 Nov-20 Dec, read 23 Dec): the local decision queries (memory care/dementia/assisted living cost + Evanston, 16-47 impressions each) sit at positions 65-90 and the local pages built for them (memory-care-evanston, town pages, groups page) went l…",
+    "last_plan_run": "cse_014eaiScKbqTMi9BK6SxkY6J"
    },
    {
     "id": "technical",
@@ -60759,9 +60764,9 @@
     "open_prs": [],
     "owner_open": 24,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T02:28Z",
-    "last_plan_result": "Read the lane's live tasks (ACQ-1073, 1811, 1819, 1827, 1841), the operator stock (65 ready, short 146; 25 classes used up) and growth.json ready items against the owner's direction of 26 Dec 19:56 Chicago: 17 ready items name the employer (10 with 'I work at'), among them hol-lf-1227-chk for today…",
-    "last_plan_run": "cse_014eaiSd5zp1gKSy66u8bByN"
+    "last_planned_utc": "2026-12-27T12:27Z",
+    "last_plan_result": "27 Dec 12:3xZ: stock holds 64 ready items (47 for 28 Dec), all checked today; 24 classes are recorded as having given nothing, the newest verify-our-line on 27 Dec; the hospital and rehab class reopened today but is held (private row reclrKtKCPQDEom7D, HOLDS); the desk-card step is done (ACQ-1827).…",
+    "last_plan_run": "cse_014eaiScKbqTMi9BK6SxkY6J"
    },
    {
     "id": "partnerships",
@@ -61238,6 +61243,8 @@
    }
   ],
   "log": [
+   "2026-12-27T12:27Z distribution +0: 27 Dec 12:3xZ: stock holds 64 ready items (47 for 28 Dec), all checked today; 24 classes are recorded as having given nothing, the newest verify-our-line on 27…",
+   "2026-12-27T12:26Z search +0: Read the Search Console rows of the payload (period 23 Nov-20 Dec, read 23 Dec): the local decision queries (memory care/dementia/assisted living cost + Evanst…",
    "2026-12-27T02:58Z conversion +0: 27 Dec 02:5xZ: 28-day outcomes: 130 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; 2 genuine views on the owner's 25/50/100 review ru…",
    "2026-12-27T02:58Z publish +0: 27 Dec 02:5xZ: compared every ops/reviews packet with verdict publish-ready against main's and drafts' sitemaps. 22 are not on main; 21 of them are not drafts …",
    "2026-12-27T02:38Z partnerships +0: Read the lane's ACT map items: four, all from 3-4 Dec (CAI chapter, estate-sale firm, Medicare home health list, Stephen Ministry), each already worked in its …",
@@ -61275,9 +61282,7 @@
    "2026-12-26T12:29Z search +0: 26 Dec 12:3xZ: second by lane_visitors (12). The payload's Search Console read is the same one (read 23 Dec, 23 Nov-20 Dec) planned five times on 25-26 Dec wit…",
    "2026-12-26T12:29Z distribution +1: 26 Dec 12:3xZ: first by 28-day lane_visitors (17). New since 01:29Z: /for-organizations/ live, 15 answerer notes prepared this session, #555 sheet. Passed: pos…",
    "2026-12-26T03:12Z search +0: 26 Dec 03:2xZ: this launch carries the same Search Console read (read 23 Dec, 23 Nov-20 Dec) already planned at 12:52Z, 17:28Z, 20:28Z and 21:58Z on 25 Dec; th…",
-   "2026-12-26T01:58Z conversion +0: outcomes 28d to 25 Dec: 92 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries (unchanged since 15:52Z pass); owner's 25 Dec 22:22Z positioning word…",
-   "2026-12-26T01:58Z publish +0: drafts (fcb04ab, 26 Dec 00:44Z) vs main: 6 guide pages not on main; 5 are in open publish batch #549 (incl. the 00:44Z IFRP correction), the licensed-list page…",
-   "2026-12-26T01:29Z partnerships +0: 26 Dec 01:4xZ: second (11). No organisation reply since the 22:01Z mail read (supervising block). New live since the last pass: package #545 (22:31Z). Northfie…"
+   "2026-12-26T01:58Z conversion +0: outcomes 28d to 25 Dec: 92 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries (unchanged since 15:52Z pass); owner's 25 Dec 22:22Z positioning word…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -61292,9 +61297,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-27T00:01Z",
-    "next_check_utc": "2026-12-27T12:01Z",
-    "last_result": "27 Dec 00:0xZ: same Search Console read (23 Nov-20 Dec, read 23 Dec) as the 26 Dec 12:5xZ pass; no new query evidence. Lab look of this session tested survivor families: served by a dedicated office, no search, Illinois rule unreadable; not a gap with evidence.",
+    "last_checked_utc": "2026-12-27T12:27Z",
+    "next_check_utc": "2026-12-28T00:27Z",
+    "last_result": "27 Dec 12:3xZ: the fire payload carries the same Search Console read as the 00:0xZ pass (period 23 Nov-20 Dec, read 23 Dec); no new query evidence, drafts unchanged. Nothing to add.",
     "last_added": 0
    },
    {
@@ -61307,9 +61312,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-27T00:01Z",
-    "next_check_utc": "2026-12-27T12:01Z",
-    "last_result": "27 Dec 00:0xZ: #549 merged (5 guides live); the only draft not on main is licensed-assisted-living-near-evanston-idph-list in open #384, held for owner line D. Nothing to package.",
+    "last_checked_utc": "2026-12-27T12:27Z",
+    "next_check_utc": "2026-12-28T00:27Z",
+    "last_result": "27 Dec 12:3xZ: drafts unchanged (fcb04ab); the one draft not on main stays in #384 under the owner's line D. Nothing to package.",
     "last_added": 0
    },
    {
@@ -61322,9 +61327,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-27T00:01Z",
-    "next_check_utc": "2026-12-27T12:01Z",
-    "last_result": "27 Dec 00:0xZ: drafts unchanged since fcb04ab (26 Dec 00:44Z); one guide slug on drafts not on main (licensed-assisted-living-near-evanston-idph-list), which has a packet. Nothing to review.",
+    "last_checked_utc": "2026-12-27T12:27Z",
+    "next_check_utc": "2026-12-28T00:27Z",
+    "last_result": "27 Dec 12:3xZ: drafts head still fcb04ab (26 Dec 00:44Z); no new draft slug since the 00:0xZ pass. Nothing to review.",
     "last_added": 0
    },
    {
@@ -61337,9 +61342,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-27T00:01Z",
-    "next_check_utc": "2026-12-27T12:01Z",
-    "last_result": "27 Dec 00:0xZ: quotecheck on main (3be5d41) for five guides live since #549: immigrant-parent-care 10/10, tax-on-retirement-income 8/8, new-guardian 9/9, nursing-home-discharge-next-place 13/13, medical-bill-denial-free-help 12/12 found; all have packets. Nothing to correct.",
+    "last_checked_utc": "2026-12-27T12:27Z",
+    "next_check_utc": "2026-12-28T00:27Z",
+    "last_result": "27 Dec 12:3xZ: main moved 3be5d41 -> 5bf4b33 (#569). Its build-guides.py diff (16+/41-) removes the tour line from 24 guides and rewrites one section heading and paragraph of check-illinois-inspection-records; no figure, deadline, quotation or eligibility rule changed. Nothing to audit anew.",
     "last_added": 0
    },
    {
@@ -61489,13 +61494,18 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-26T13:15Z",
-    "next_check_utc": "2026-12-27T09:15Z",
+    "last_checked_utc": "2026-12-27T12:27Z",
+    "next_check_utc": "2026-12-28T08:27Z",
     "last_added": 0,
-    "last_result": "26 Dec 13:2xZ: NEXT.md UPDATE written for 26-28 Dec. Post links of hol-fm-1226, fb-lf-1227, fb-wil-1228 answer 200. Mon 28 Dec order set: verify-our-line checks and follow-ups first, then the 13 answerer notes (variant without /senior-living-evanston/, which answers 404 until #554 merges; /for-orga…"
+    "last_result": "27 Dec 12:3xZ: 65 items ready for 28-29 Dec (52 email, 9 posts/other, 1 form, 3 by page address). Inline texts re-checked under the 27 Dec disclosure rule with the right kind (fb, email, reply): all PASS. stock_check: 91 texts read, 1 problem fixed (em-1216g06 lacked address_sha256 on a shared mail…"
    }
   ],
   "sweep_log": [
+   "2026-12-27T12:27Z asset-gaps +0: 27 Dec 12:3xZ: the fire payload carries the same Search Console read as the 00:0xZ pass (period 23 Nov-20 Dec, read 23 Dec); no new query evidence, drafts unch…",
+   "2026-12-27T12:27Z live-accuracy +0: 27 Dec 12:3xZ: main moved 3be5d41 -> 5bf4b33 (#569). Its build-guides.py diff (16+/41-) removes the tour line from 24 guides and rewrites one section heading a…",
+   "2026-12-27T12:27Z publish-ready +0: 27 Dec 12:3xZ: drafts unchanged (fcb04ab); the one draft not on main stays in #384 under the owner's line D. Nothing to package.",
+   "2026-12-27T12:27Z draft-review +0: 27 Dec 12:3xZ: drafts head still fcb04ab (26 Dec 00:44Z); no new draft slug since the 00:0xZ pass. Nothing to review.",
+   "2026-12-27T12:27Z operator-next +0: 27 Dec 12:3xZ: 65 items ready for 28-29 Dec (52 email, 9 posts/other, 1 form, 3 by page address). Inline texts re-checked under the 27 Dec disclosure rule with…",
    "2026-12-27T00:01Z asset-gaps +0: 27 Dec 00:0xZ: same Search Console read (23 Nov-20 Dec, read 23 Dec) as the 26 Dec 12:5xZ pass; no new query evidence. Lab look of this session tested survivor…",
    "2026-12-27T00:01Z publish-ready +0: 27 Dec 00:0xZ: #549 merged (5 guides live); the only draft not on main is licensed-assisted-living-near-evanston-idph-list in open #384, held for owner line D.…",
    "2026-12-27T00:01Z draft-review +0: 27 Dec 00:0xZ: drafts unchanged since fcb04ab (26 Dec 00:44Z); one guide slug on drafts not on main (licensed-assisted-living-near-evanston-idph-list), which h…",
@@ -61550,12 +61560,7 @@
    "2026-12-22T13:18Z publish-ready +0: 22 Dec 13:2xZ: drafts pages with publish-ready packets not on main: memory-care-evanston (in today's package as #455) and licensed-assisted-living-near-evansto…",
    "2026-12-22T13:18Z draft-review +0: 22 Dec 13:2xZ: drafts holds two guides not on main: memory-care-evanston (packet ops/reviews/memory-care-evanston-local.md; in today's package via #455) and li…",
    "2026-12-22T12:14Z operator-next +0: 22 Dec 12:1xZ: re-read growth/state changes since 21 Dec 12:3xZ. Two posts were ready for Tuesday's one slot; P-TUE-GVNB-1222 (Glenview-Northbrook, 66K, never …",
-   "2026-12-22T01:28Z asset-gaps +0: No new evidence since 13:44Z: the fire payload carries the 16 Dec Search Console read (swept); DEMAND.md Open on drafts 2822b19 empty. Local decision queries i…",
-   "2026-12-22T01:28Z live-accuracy +0: main moved d8b03b67 -> da6ff655 (package 21 Dec #449 and #445 merged 15:16-15:21Z). 134 files changed; 129 guides only the footer mail address. Content changed…",
-   "2026-12-22T00:57Z publish-ready +0: memory-care-evanston is in open batch #455, cut 00:53Z from drafts 2822b19 (current drafts head; no change since); idph-list stays in #384 for line D. No batch…",
-   "2026-12-22T00:57Z draft-review +0: drafts 2822b19 vs main: only new guide is memory-care-evanston (packet ops/reviews/memory-care-evanston-local.md, corrections ACQ-1501/1507); idph-list in #384…",
-   "2026-12-21T23:12Z channel-yield +0: Read cloud.json metrics.per_tag (29 tags) and outcomes for 15-21 Dec: 50 qualified visitors, 2 tour-form views, 0 inquiries. Best tag: hol-wil-1221 (holiday gr…",
-   "2026-12-21T18:27Z search-console +0: 21 Dec 18:3xZ: newest Search Console read is still 19 Dec (period 20 Nov-17 Dec), already used (ACQ-1403). The launch payload's read is dated 16 Dec (period 16…"
+   "2026-12-22T01:28Z asset-gaps +0: No new evidence since 13:44Z: the fire payload carries the 16 Dec Search Console read (swept); DEMAND.md Open on drafts 2822b19 empty. Local decision queries i…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
