@@ -49470,7 +49470,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfC1X9VhPUZKTVHMEB",
-   "utc": "2026-12-27T14:59Z",
+   "utc": "2026-12-27T15:00Z",
    "since_utc": "2026-12-27T14:57Z",
    "stock_ready_start": 64,
    "productive_min": 2,
@@ -49480,9 +49480,14 @@
    ],
    "time_s": {
     "projects": 112,
-    "tasks": 54
+    "tasks": 54,
+    "planning": 16
    },
-   "mark_utc": "2026-12-27T14:59:46Z"
+   "mark_utc": "2026-12-27T15:00:02Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-27T15:00Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -60848,9 +60853,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T14:31Z",
-    "last_plan_result": "27 Dec 14:4xZ: new fact since the last plan was /senior-living-evanston/ live (#554, 26 Dec 15:17Z). Live check: in sitemap, self-canonical, indexable, title and description set, linked from 167 built pages; no gap. Largest local decision query in the payload read (assisted living cost evanston il,…",
-    "last_plan_run": "cse_014eaiSaidP9BLGxkn9Q74Hm"
+    "last_planned_utc": "2026-12-27T15:00Z",
+    "last_plan_result": "27 Dec 15:0xZ: second by lane_visitors (17). The payload's Search Console read is the 23 Dec read (23 Nov to 20 Dec), already on file and planned on 25-27 Dec; the newest read on file is 24 Dec; live sitemap crawl of 26 Dec found no gap; ACQ-1840 waits for the 30 Dec read. Nothing new to plan from.",
+    "last_plan_run": "cse_014eaiSfC1X9VhPUZKTVHMEB"
    },
    {
     "id": "technical",
@@ -60899,9 +60904,9 @@
     "open_prs": [],
     "owner_open": 24,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T12:27Z",
-    "last_plan_result": "27 Dec 12:3xZ: stock holds 64 ready items (47 for 28 Dec), all checked today; 24 classes are recorded as having given nothing, the newest verify-our-line on 27 Dec; the hospital and rehab class reopened today but is held (private row reclrKtKCPQDEom7D, HOLDS); the desk-card step is done (ACQ-1827).…",
-    "last_plan_run": "cse_014eaiScKbqTMi9BK6SxkY6J"
+    "last_planned_utc": "2026-12-27T15:00Z",
+    "last_plan_result": "27 Dec 15:0xZ: first by 28-day lane_visitors (18). Evidence since the 12:27Z pass: no new organisation reply (inbox and state.json, 4 days), no new visit tags, posts and stock unchanged (64 ready, classes used up), desk card #571 not live until package #572 merges. No candidate with new evidence; 0…",
+    "last_plan_run": "cse_014eaiSfC1X9VhPUZKTVHMEB"
    },
    {
     "id": "partnerships",
@@ -61378,6 +61383,8 @@
    }
   ],
   "log": [
+   "2026-12-27T15:00Z search +0: 27 Dec 15:0xZ: second by lane_visitors (17). The payload's Search Console read is the 23 Dec read (23 Nov to 20 Dec), already on file and planned on 25-27 Dec;…",
+   "2026-12-27T15:00Z distribution +0: 27 Dec 15:0xZ: first by 28-day lane_visitors (18). Evidence since the 12:27Z pass: no new organisation reply (inbox and state.json, 4 days), no new visit tags,…",
    "2026-12-27T14:31Z search +0: 27 Dec 14:4xZ: new fact since the last plan was /senior-living-evanston/ live (#554, 26 Dec 15:17Z). Live check: in sitemap, self-canonical, indexable, title a…",
    "2026-12-27T12:58Z partnerships +0: 27 Dec 13:0xZ: re-read the lane's ACT map items (S3, W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14): all from 1-17 Dec a…",
    "2026-12-27T12:27Z distribution +0: 27 Dec 12:3xZ: stock holds 64 ready items (47 for 28 Dec), all checked today; 24 classes are recorded as having given nothing, the newest verify-our-line on 27…",
@@ -61415,9 +61422,7 @@
    "2026-12-26T15:17Z distribution +1: 26 Dec 15:2xZ: read ACQ-1811, 1819, 1820 and the stock (every class used up; 9 desks among the answerers, 0 visits on their tags). Passed: the desk card in the…",
    "2026-12-26T15:16Z build +1: 26 Dec 15:2xZ: looked at what #559 left out (sheets of #555 and #558 not on main, so not stacked; tour checklist card needs the employment sentence: decision n…",
    "2026-12-26T13:13Z build +0: 26 Dec 13:3xZ: 0 lane visitors. Payload Search Console read is the 23 Dec read (23 Nov-20 Dec) planned five times already. The local decision searches with imp…",
-   "2026-12-26T13:13Z partnerships +0: 26 Dec 13:3xZ: third by 28-day lane_visitors (11). Map ACT items in referral classes read: D-weak-ties (em-1208c sent, kill 8 Jan stands), D-estate-sales (clas…",
-   "2026-12-26T12:29Z search +0: 26 Dec 12:3xZ: second by lane_visitors (12). The payload's Search Console read is the same one (read 23 Dec, 23 Nov-20 Dec) planned five times on 25-26 Dec wit…",
-   "2026-12-26T12:29Z distribution +1: 26 Dec 12:3xZ: first by 28-day lane_visitors (17). New since 01:29Z: /for-organizations/ live, 15 answerer notes prepared this session, #555 sheet. Passed: pos…"
+   "2026-12-26T13:13Z partnerships +0: 26 Dec 13:3xZ: third by 28-day lane_visitors (11). Map ACT items in referral classes read: D-weak-ties (em-1208c sent, kill 8 Jan stands), D-estate-sales (clas…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
