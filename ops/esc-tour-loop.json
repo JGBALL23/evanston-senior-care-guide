@@ -656,21 +656,6 @@
    "found_utc": "2026-12-27T18:03Z"
   },
   {
-   "id": "ACQ-1879",
-   "task": "Review nursing-home-fall-notify-family-rule under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:nursing-home-fall-notify-family-rule",
-   "priority": 1,
-   "evidence": "drafts 3cff207 (build commit, ACQ-1869 row 19 of research/rule-question-build-order-3.md on drafts)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/nursing-home-fall-notify-family-rule.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-27T19:11Z"
-  },
-  {
    "id": "ACQ-1880",
    "task": "Review nursing-home-records-copy-family-illinois under the review rules",
    "workstream": "build",
@@ -684,6 +669,21 @@
    "done_when": "packet at ops/reviews/nursing-home-records-copy-family-illinois.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-27T19:15Z"
+  },
+  {
+   "id": "ACQ-1881",
+   "task": "Verify the corrections to nursing-home-fall-notify-family-rule",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:nursing-home-fall-notify-family-rule:3379a4f",
+   "priority": 1,
+   "evidence": "drafts 3379a4f, per ops/reviews/nursing-home-fall-notify-family-rule.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-27T19:16Z"
   }
  ],
  "completed": [
@@ -48797,6 +48797,28 @@
     "ref": "ops/reviews/long-term-care-hospital-ltch-medicare.md"
    },
    "done_utc": "2026-12-27T19:15Z"
+  },
+  {
+   "id": "ACQ-1879",
+   "task": "Review nursing-home-fall-notify-family-rule under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-fall-notify-family-rule",
+   "priority": 1,
+   "evidence": "drafts 3cff207 (build commit, ACQ-1869 row 19 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-fall-notify-family-rule.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T19:11Z",
+   "result": "An independent reader (an agent in this session) reviewed nursing-home-fall-notify-family-rule at drafts 3cff207: 9 quotations found, 20 claims scope-checked, 2 scope defects, 2 corrections. Verdict: publish-ready after corrections. Applied as drafts 3379a4f: the short answer is scoped to nursing homes that take Medicare or Medicaid; the page says it does not cover assisted living or licensed-only homes, with IDPH's Nursing Home Care Act sentence; the guides-index card is scoped the same way. Suites pass and quotecheck finds 7 of 7. A verify task is queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/nursing-home-fall-notify-family-rule.md; correction drafts 3379a4f"
+   },
+   "done_utc": "2026-12-27T19:16Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -48807,7 +48829,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1878 done 2026-12-27T19:15Z: An independent reader (an agent in this session) checked the sentences that drafts ee2e05a changed in long-term-care-hospital-ltch-medicare. The SNF qualifying…",
+ "last_verified_action": "ACQ-1879 done 2026-12-27T19:16Z: An independent reader (an agent in this session) reviewed nursing-home-fall-notify-family-rule at drafts 3cff207: 9 quotations found, 20 claims scope-checked, …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49905,10 +49927,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T19:15Z",
+   "utc": "2026-12-27T19:16Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
-   "productive_min": 18,
+   "productive_min": 20,
    "deliverables": [
     "post_text:ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1",
     "pr:PR #578 (head 8770d3a4); ops/growth.json question_line on 22 items, commit 5e27a54",
@@ -49923,14 +49945,15 @@
     "verification:ops/reviews/question-line-576.md, section 'Confirmation of be6674b579'",
     "review_packet:ops/reviews/long-term-care-hospital-ltch-medicare.md; correction drafts ee2e05a",
     "verification:ops/reviews/nursing-home-snf-abn-medicare-notice.md",
-    "verification:ops/reviews/long-term-care-hospital-ltch-medicare.md"
+    "verification:ops/reviews/long-term-care-hospital-ltch-medicare.md",
+    "review_packet:ops/reviews/nursing-home-fall-notify-family-rule.md; correction drafts 3379a4f"
    ],
    "time_s": {
-    "tasks": 3647,
+    "tasks": 3702,
     "planning": 86,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T19:15:36Z"
+   "mark_utc": "2026-12-27T19:16:31Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"

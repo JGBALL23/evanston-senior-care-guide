@@ -49,3 +49,5 @@ Source sentences: the CMS "Facility defined" sentence quoted under Correction 1,
 
 Quotations checked: 9. Claims scope-checked: 20. Scope defects: 2. Corrections required: 2.
 Verdict: publish-ready after corrections. Apply Corrections 1 and 2, which scope the bold short-answer sentence to nursing homes that take Medicare or Medicaid and say plainly that the sources do not cover assisted living or licensed-only Illinois homes. All 9 quotations are FOUND, the figures and dates match today's sources, and all links resolve on main.
+Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+Corrections applied: drafts 3379a4f, 2026-12-27, cse_014eaiSc2qXwuceBnybbNvx2 (corrections 1 and 2, and the card's scope from the recommended additions; the other additions are not applied yet).
