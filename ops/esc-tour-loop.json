@@ -264,28 +264,6 @@
    "note_1214": "In the 14 Dec package list as decision C (#316 cut, cse_014eaiSarrV48UZWQixsk73m)."
   },
   {
-   "id": "ACQ-1013",
-   "task": "For the supervising session: the site is absent from an independent web index (this worker's search tool returns no page even for the site's own name); check Brave Search for the site and, if absent, request re-fetch of six key pages",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:independent-index-brave-presence",
-   "priority": 3,
-   "evidence": "Read 13 Dec 2026 (ops/research/independent-search-index-absence-2026-12-13.md): the worker's web search tool returned no page of evanstonseniorcareguide.com for its domain, its quoted name, or five family queries; Brave's crawler help page (curl, 13 Dec) offers a URL re-fetch submission and no webmaster console; Brave and DuckDuckGo result pages and the submit page answered 429 here, so Brave's own index was not confirmed; robots.txt allows all. No record names Brave; Bing has the pages since IndexNow on 11 Dec (PJ13).",
-   "expected_tour_acquisition_value": "answer tools on an independent index can cite the guide's local pages to families asking about care near Evanston",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the supervising session records whether Brave shows site:evanstonseniorcareguide.com and, if not, that six pages were submitted (home, /assisted-living-evanston/, /guides/, holiday visit, who-to-call, hospital discharge); the worker re-reads its web search for the site's name on 27 Dec",
-   "score": 4.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-13T23:20Z",
-   "waiting_for": "27 Dec 2026: the worker's own re-read (see supervisor_note)",
-   "supervisor_note": "16 Dec 2026, about 09:50Z, supervising session (his Chrome): Brave Search shows the site. site:evanstonseniorcareguide.com returns five pages (home, /guides/, /assisted-living-evanston/, the home-delivered meals guide, the advance directive guide) and no second page of results. Of the six key pages three are there; the holiday-visit, who-to-call and hospital-discharge guides are not. Brave's re-fetch form (search.brave.com/submit-url) runs a captcha at Submit, so nothing was submitted: a bot check is never completed. Nothing more for the supervising session. Yours on 27 Dec: re-read your web search for the site's name and those three guides; Brave's crawler finds pages by itself, so the count should grow without a submission. If it has not grown, say so in the search lens; do not queue a submission.",
-   "not_before_utc": "2026-12-27T12:00Z"
-  },
-  {
    "id": "ACQ-1018",
    "task": "2027 Medicare Savings Program limits on the live guide illinois-medicare-savings-program: when the Illinois Department on Aging posts its 2027 chart (or Medicare.gov shows 'Monthly income and resource limits for 2027'), prepare one small tested review PR against main (claude/msp-2027-limits) that adds the 2027 QMB, SLMB and QI monthly income limits and the asset limits beside the 2026 ones (as PR #236 did for Medicare costs), each with its source sentence in the PR body; keep the library date (listed); then an independent reader verifies the changed sentences (verify-live).",
    "workstream": "technical",
@@ -341,10 +319,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "items for the reopened class written and entered in ops/growth.json with tags naming these pages, each address and fact read that day, disclosure_check PASS; or a recorded verdict that the class's organisations near Evanston were already all written to",
    "score": 4.5,
-   "status": "waiting_on_data",
+   "status": "waiting_on_owner",
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
-   "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+   "note": "27 Dec 2026, cse_014eaiScKbqTMi9BK6SxkY6J: class date reached; held per row reclrKtKCPQDEom7D; nothing written.",
+   "waiting_for": "Held: see private table row reclrKtKCPQDEom7D, section HOLDS. Resume when that row shows the hold on this class lifted."
   },
   {
    "id": "ACQ-1399",
@@ -48126,7 +48105,7 @@
     "PR #570 diff vs main 5bf4b336",
     "local Playwright walk over _dist"
    ],
-   "lesson": "A one-tap jump to the form scrolls past the card's disclosure box; the form repeats it, so the rule holds, but the owner may want to know when deciding whether the card comes back into view.",
+   "lesson": "A one-tap jump to the form scrolls past the card's disclosure box; the form repeats it, so the rule holds; relevant to the open layout decision on whether the card comes back into view.",
    "deliverable": {
     "type": "verification",
     "ref": "ops/reviews/result-on-request-570.md"
@@ -48196,6 +48175,40 @@
    },
    "done_utc": "2026-12-27T12:24Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1013",
+   "task": "For the supervising session: the site is absent from an independent web index (this worker's search tool returns no page even for the site's own name); check Brave Search for the site and, if absent, request re-fetch of six key pages",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:independent-index-brave-presence",
+   "priority": 3,
+   "evidence": "Read 13 Dec 2026 (ops/research/independent-search-index-absence-2026-12-13.md): the worker's web search tool returned no page of evanstonseniorcareguide.com for its domain, its quoted name, or five family queries; Brave's crawler help page (curl, 13 Dec) offers a URL re-fetch submission and no webmaster console; Brave and DuckDuckGo result pages and the submit page answered 429 here, so Brave's own index was not confirmed; robots.txt allows all. No record names Brave; Bing has the pages since IndexNow on 11 Dec (PJ13).",
+   "expected_tour_acquisition_value": "answer tools on an independent index can cite the guide's local pages to families asking about care near Evanston",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the supervising session records whether Brave shows site:evanstonseniorcareguide.com and, if not, that six pages were submitted (home, /assisted-living-evanston/, /guides/, holiday visit, who-to-call, hospital discharge); the worker re-reads its web search for the site's name on 27 Dec",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-13T23:20Z",
+   "waiting_for": "27 Dec 2026: the worker's own re-read (see supervisor_note)",
+   "supervisor_note": "16 Dec 2026, about 09:50Z, supervising session (his Chrome): Brave Search shows the site. site:evanstonseniorcareguide.com returns five pages (home, /guides/, /assisted-living-evanston/, the home-delivered meals guide, the advance directive guide) and no second page of results. Of the six key pages three are there; the holiday-visit, who-to-call and hospital-discharge guides are not. Brave's re-fetch form (search.brave.com/submit-url) runs a captcha at Submit, so nothing was submitted: a bot check is never completed. Nothing more for the supervising session. Yours on 27 Dec: re-read your web search for the site's name and those three guides; Brave's crawler finds pages by itself, so the count should grow without a submission. If it has not grown, say so in the search lens; do not queue a submission.",
+   "not_before_utc": "2026-12-27T12:00Z",
+   "result": "Re-read 27 Dec 2026 12:3xZ: the worker's web search tool still returns no page of evanstonseniorcareguide.com, for the quoted site name (results: caring.com, seniorliving.org, care.com, epl.org, cityofevanston.org) or for the site's domain with 'who to call in Evanston' (city, library and findhelp pages only). Unchanged since 13 Dec. The supervising session's 16 Dec Brave read (5 pages indexed) stands; whether the three missing guides were added cannot be seen from this tool. No submission queued, as the note says; recorded for the search lens.",
+   "verdicts": {
+    "independent_index": "still absent from this tool's index on 27 Dec"
+   },
+   "sources": [
+    "WebSearch, 2026-12-27, two queries"
+   ],
+   "deliverable": {
+    "type": "data",
+    "ref": "ACQ-1013"
+   },
+   "done_utc": "2026-12-27T12:25Z"
   }
  ],
  "blocked": [],
@@ -48206,7 +48219,7 @@
   "picked": "ACQ-1857 added (ready at window)",
   "why": "Worked: night monitor (site 4/4 ok, 0 tour requests, 0 org replies, PRs 561-568 merged and live, #560 dirty: ACQ-1857 queued); stopped: time (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1827 done 2026-12-27T12:24Z: Cards live and the desk messages carry them. curl 27 Dec 12:24Z: /downloads/desk-card-who-to-call.pdf and /downloads/desk-card-discharge-questions.pdf both HTT…",
+ "last_verified_action": "ACQ-1013 done 2026-12-27T12:25Z: Re-read 27 Dec 2026 12:3xZ: the worker's web search tool still returns no page of evanstonseniorcareguide.com, for the quoted site name (results: caring.com, s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49304,19 +49317,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScKbqTMi9BK6SxkY6J",
-   "utc": "2026-12-27T12:24Z",
+   "utc": "2026-12-27T12:25Z",
    "since_utc": "2026-12-27T12:12Z",
    "stock_ready_start": 64,
    "productive_min": 13,
    "deliverables": [
     "verification:ops/reviews/result-on-request-570.md",
     "pr:#560",
-    "email_draft:ops/proposals/answerers-to-listings-2026-12-28.md"
+    "email_draft:ops/proposals/answerers-to-listings-2026-12-28.md",
+    "data:ACQ-1013"
    ],
    "time_s": {
-    "tasks": 732
+    "tasks": 819
    },
-   "mark_utc": "2026-12-27T12:24:12Z"
+   "mark_utc": "2026-12-27T12:25:39Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
