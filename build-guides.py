@@ -172,6 +172,17 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # A nursing home as Social Security payee (ESCG worker ACQ-1869, row 27, 27 Dec 2026).
+    "ssa_poms_gn_00502_001": ('SSA POMS GN 00502.001 \u2014 Capability determination and representative payee payment overview',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502001'),
+    "ssa_poms_gn_00502_105": ('SSA POMS GN 00502.105 \u2014 Preferred representative payee order of selection charts',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502105'),
+    "ssa_poms_gn_00502_135": ('SSA POMS GN 00502.135 \u2014 Representative payee applicant is a creditor',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502135'),
+    "ssa_poms_gn_00502_114": ('SSA POMS GN 00502.114 \u2014 Representative payee responsibilities and duties',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502114'),
+    "ssa_poms_gn_00502_113": ('SSA POMS GN 00502.113 \u2014 Interviewing the payee applicant',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502113'),
     # Social Security payment after a parent died (ESCG worker ACQ-1869, row 36, 27 Dec 2026).
     "ssa_poms_gn_02408_650": ('SSA POMS GN 02408.650 \u2014 Title II beneficiary receiving EFT payments dies after the end of the month but before the payment date',
                               'https://secure.ssa.gov/poms.nsf/lnx/0202408650'),
@@ -37090,6 +37101,72 @@ GUIDES = [
                 "nursing home charges and the refund after a death</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "nursing-home-social-security-payee-family",
+        "reviewed": "2026-12-27",
+        "title": "Nursing Home as Social Security Payee, or a Family Member?",
+        "h1": "The nursing home says it can be Mom's Social Security payee. Should we let it, or can one of us?",
+        "desc": ("Social Security's rules on who becomes a parent's payee: a relative comes first, a private nursing home fourth, and the agency, not the home, decides."),
+        "intent": "nursing home social security representative payee family member become payee for parent instead of nursing home creditor payee order of selection",
+        "bridge": ("Who manages your parent's benefit is a separate question from whether the care "
+                   "setting is the right one."),
+        "answer": ("<strong>Often one of you can, and Social Security, not the nursing home, decides.</strong> "
+                   "Social Security names a payee when it finds that your parent cannot manage the "
+                   "benefit; its manual tells staff: &ldquo;Presume that a legally competent adult beneficiary "
+                   "is capable of managing, or directing someone else to manage, the benefits to which they are "
+                   "entitled, unless there are indicators or evidence to the contrary.&rdquo; When a payee is "
+                   "needed for an adult, the manual&rsquo;s preferred order puts first a &ldquo;Spouse or other "
+                   "relative (e.g. parent, adult child) who has custody of the beneficiary or demonstrates strong "
+                   "concern for the beneficiary&rsquo;s well-being.&rdquo; A private nursing home licensed under "
+                   "State law comes fourth. This page covers Social Security&rsquo;s rules as its Program "
+                   "Operations Manual System reads on 27 December 2026; Illinois law adds its own rules for "
+                   "nursing homes, which this page does not set out."),
+        "sources": srcs("ssa_poms_gn_00502_001", "ssa_poms_gn_00502_105", "ssa_poms_gn_00502_135",
+                        "ssa_poms_gn_00502_114", "ssa_poms_gn_00502_113"),
+        "body": [
+            ("The order Social Security prefers for an adult", [
+                "<p>Section GN 00502.105 sets out the order for an adult without a substance abuse "
+                "condition:</p>"
+                "<ul>"
+                "<li>first, a spouse or other relative, or a legal guardian or conservator, who has custody "
+                "of your parent or shows strong concern for their well-being;</li>"
+                "<li>second, a friend who has custody or shows strong concern;</li>"
+                "<li>third, a public institution or a nonprofit agency that has custody;</li>"
+                "<li>fourth, a private facility operated for profit and licensed under State law that has "
+                "custody (the manual&rsquo;s examples are private nursing homes and private assisted living "
+                "facilities);</li>"
+                "<li>then others who show strong concern, and last an organization that charges a fee for "
+                "payee services.</li>"
+                "</ul>",
+                "<p>The order is a preference, not an automatic result: staff must evaluate each application "
+                "to find the most suitable payee and must document why they chose an applicant lower on the "
+                "list.</p>",
+            ]),
+            ("A nursing home is a creditor payee", [
+                "<p>Section GN 00502.135 lists nursing homes and assisted living facilities among its examples "
+                "of a creditor: an organization that provides the beneficiary with goods or services for "
+                "money. Staff are told not to select a creditor applicant unless it is the most suitable and "
+                "falls into one of the groups the section lists, which include a facility licensed or certified "
+                "as a care facility under state law. When staff select a creditor, they must record why, and why "
+                "it is the most suitable. Among the factors the manual lists for every applicant is whether "
+                "there is a creditor relationship with the beneficiary.</p>",
+            ]),
+            ("What a payee must do", [
+                "<p>Whoever becomes payee takes on duties that Section GN 00502.114 lists, among them: use "
+                "the funds in your parent&rsquo;s best interest, save what is not needed for current needs, keep "
+                "detailed records, complete the yearly accounting form, report events such as a move or a death, "
+                "and return any benefits your parent was not entitled to. Section GN 00502.113 says Social "
+                "Security interviews each applicant and explains that serving as payee is voluntary and that a "
+                "payee may not charge a fee for the service except as its rules provide, and that the payee is "
+                "liable for an overpayment for which the payee may be at fault.</p>",
+                "<p>To offer yourself as payee, contact Social Security. For your parent&rsquo;s rights as a "
+                "nursing home resident under Illinois rules, see <a href=\"/guides/illinois-nursing-home-resident-rights/\">"
+                "Illinois nursing home resident rights</a>; for help with bills from a volunteer, see "
+                "<a href=\"/guides/illinois-money-management-program/\">the Illinois Money Management "
+                "Program</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -37472,10 +37549,15 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # nursing-home-social-security-payee-family (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "nursing-home-social-security-payee-family": [
+        "illinois-nursing-home-resident-rights",
+        "illinois-money-management-program",
+        "nursing-home-resident-trust-account-rules"],
     # social-security-payment-after-parent-died (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "social-security-payment-after-parent-died": [
         "nursing-home-charges-notice-refund-after-death",
-        "illinois-medicaid-prepaid-funeral",
+        "nursing-home-social-security-payee-family",
         "illinois-who-decides-burial-cremation-family"],
     # cook-county-senior-exemption-parent-died (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "cook-county-senior-exemption-parent-died": [
@@ -37574,7 +37656,7 @@ RELATED = {
         "illinois-nursing-home-staffing-hours-night-nurse"],
     # nursing-home-resident-trust-account-rules (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-resident-trust-account-rules": [
-        "nursing-home-medicaid-what-they-can-charge-illinois",
+        "nursing-home-social-security-payee-family",
         "nursing-home-grievance-written-decision",
         "illinois-medicaid-spouse-at-home-ask-for-more"],
     # nursing-home-medicaid-what-they-can-charge-illinois (ported 27 Dec 2026, ESCG worker ACQ-1885).
@@ -40237,6 +40319,11 @@ CARDS = {
         "The Social Security payment after a death",
         "Why the payment that arrives the month after a parent dies goes back, when it was due, "
         "and what the bank and a payee do."),
+    "nursing-home-social-security-payee-family": (
+        "Legal and planning",
+        "Nursing home or family as Social Security payee",
+        "Social Security's preferred order of payees, why a nursing home is a creditor payee, "
+        "and what a payee must do."),
 }
 
 
