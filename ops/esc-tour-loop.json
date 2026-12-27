@@ -669,6 +669,24 @@
    "done_when": "packet at ops/reviews/nursing-home-grievance-written-decision.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-27T19:24Z"
+  },
+  {
+   "id": "ACQ-1885",
+   "task": "PUBLISH BATCH FOR THE BUILD ORDER 3 PAGES THAT PASSED THEIR READERS (ANNEX build, Publish package). On drafts at 27 Dec 19:3xZ: hospital-observation-status-medicare-nursing-home (verified 39ad2f2), nursing-home-medicaid-what-they-can-charge-illinois (publish-ready, 954515b), nursing-home-snf-abn-medicare-notice (verified 4433088), long-term-care-hospital-ltch-medicare (verified ee2e05a), nursing-home-fall-notify-family-rule (verified 3379a4f), nursing-home-records-copy-family-illinois (verified 6a28ac1), nursing-home-care-plan-meeting-family (publish-ready, da728c7); and nursing-home-grievance-written-decision once its reader passes it (ACQ-1884). THE QUESTION BEFORE THE PORT: the annex says to add to an open 'Publish batch' PR that is not superseded, and the only one is #384, which stands in controller/package/excluded (held for the owner). Ported there, these pages would wait for that hold. The package cut decides: a new batch from main, or #384 marked superseded or kept apart. Then port each page as main's 'Publish guide' commits do, run the build, the five checks and quotecheck on every page, and open or extend the batch.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "publish:build-order-3-20261227",
+   "priority": 1,
+   "evidence": "ops/reviews/<slug>.md for each page (counts line, verdict, Corrections verified); drafts DEMAND.md Done lines of 27 Dec",
+   "expected_tour_acquisition_value": "Eight decision-stage pages answering hospital discharge, nursing home billing and nursing home rights questions from the rule. Pages of this kind brought 14 of the site's 16 clicks in the week to 22 Dec.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one publish batch PR against main holds the qualifying pages with their check lines, or the package cut records why it waits",
+   "status": "ready",
+   "found_utc": "2026-12-27T19:25Z"
   }
  ],
  "completed": [
@@ -49998,7 +50016,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T19:24Z",
+   "utc": "2026-12-27T19:25Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
    "productive_min": 22,
