@@ -35134,7 +35134,7 @@ GUIDES = [
         "reviewed": "2026-12-27",
         "title": "Long-Term Care Hospital, Not a Nursing Home: What Medicare Pays",
         "h1": "The hospital says my parent should go to a 'long-term care hospital', not a nursing home. What is that, and what does Medicare pay?",
-        "desc": ("A hospital for patients with more than one serious condition. What Original Medicare Part A covers, the 2026 and 2027 costs, and what usually comes after."),
+        "desc": ("A hospital that typically treats more than one serious condition. What Original Medicare Part A covers, the 2026 and 2027 costs, and what usually comes after."),
         "intent": "long-term care hospital ltch long-term acute care hospital ltach medicare part a cost deductible days 61 90 lifetime reserve after icu ventilator weaning nursing home difference parent",
         "bridge": ("Knowing what a long-term care hospital costs is a different question from knowing "
                    "where your parent can live and get care once the hospital stay is over."),
@@ -35307,7 +35307,7 @@ GUIDES = [
         "reviewed": "2026-12-27",
         "title": "Is Your Parent's Money Safe in the Nursing Home's Resident Account?",
         "h1": "Is my parent's money safe in the nursing home's resident account?",
-        "desc": ("In a home that takes Medicare or Medicaid, no resident has to deposit money. If one does: a separate account, statements, a warning near the SSI limit, a bond."),
+        "desc": ("In a home taking Medicare or Medicaid, no resident must deposit money. If one does: a separate account, statements, a bond; on Medicaid, an SSI-limit warning."),
         "intent": "nursing home resident trust account personal funds quarterly statement interest petty cash access medicaid ssi limit warning surety bond death 30 days refund parent illinois",
         "bridge": ("Knowing the account rules protects your parent's money; it does not answer how the "
                    "rest of their care will be paid for over time."),
@@ -35395,7 +35395,7 @@ GUIDES = [
         "reviewed": "2026-12-27",
         "title": "Parent Fell in the Nursing Home: Did They Have to Tell You?",
         "h1": "My parent fell in the nursing home. Did they have to call us?",
-        "desc": ("The federal rule for nursing homes that take Medicare or Medicaid: whom the home must inform after an injury or a significant change, and if no one called."),
+        "desc": ("Nursing homes taking Medicare or Medicaid: whom they must tell after an injury that may need a doctor or a significant change, and what to do if no one called."),
         "intent": "nursing home fall did not notify family must call family change in condition injury notification rule resident representative power of attorney f580 illinois parent",
         "bridge": ("Knowing who must be told after a fall is a different question from knowing whether "
                    "your parent now needs a different level of care."),
