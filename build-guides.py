@@ -37102,10 +37102,11 @@ GUIDES = [
             ]),
             ("If a surviving parent shares the account", [
                 "<p>If your other parent was paid on the same Social Security record and had direct deposit "
-                "to the same account, Section GN 02408.615 says Social Security does not send the bank an "
-                "automated request to return the payment. Instead, when that parent holds the account jointly "
-                "and was entitled on the same record for the month before the death, it sends them an "
-                "overpayment notice, with due process, for the payment that was not due, and &ldquo;If the spouse or parent does "
+                "to the same account, Section GN 02408.615 says Social Security does not send the Treasury its "
+                "automated request to reclaim the payment, and when a spouse shares the account it does not "
+                "send the bank its notice of the death either. Instead, when that parent holds the account "
+                "jointly and was entitled on the same record for the month before the month of death, it sends "
+                "them an overpayment notice, with due process, for the payments that were not due, and &ldquo;If the spouse or parent does "
                 "not return the funds, the PC takes the money out of benefit payments to the spouse or "
                 "parent.&rdquo; (PC is the Social Security processing center.)</p>",
             ]),
