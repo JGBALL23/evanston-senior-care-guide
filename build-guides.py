@@ -16664,8 +16664,8 @@ GUIDES = [
         "intent": "nursing home visiting hours family visit anytime 24 hours restrict visitors refuse visit immediate access parent illinois medicare medicaid",
         "bridge": ("Knowing when you may visit keeps you close; it does not tell you whether this home "
                    "is still the right place for your parent's care."),
-        "answer": ("<strong>For family, generally no, but your parent decides.</strong> The federal rule "
-                   "for nursing homes that take Medicare or Medicaid says the facility &ldquo;must "
+        "answer": ("<strong>In a nursing home that takes Medicare or Medicaid, generally no for "
+                   "family, but your parent decides.</strong> The federal rule says the facility &ldquo;must "
                    "provide immediate access to a resident by immediate family and other relatives of "
                    "the resident, subject to the resident&rsquo;s right to deny or withdraw consent at "
                    "any time&rdquo;. CMS&rsquo;s guidance to state surveyors adds that family members "
@@ -16711,14 +16711,21 @@ GUIDES = [
                 "and the reasons, and must tell each resident, or the representative where "
                 "appropriate, of their visitation rights and those policies. If a late visit would "
                 "disturb a roommate, CMS says staff must find a place other than the room for the "
-                "visit. CMS gives as an example of noncompliance: &ldquo;Facility staff restrict "
-                "visitors according to the facility&rsquo;s convenience.&rdquo;</p>",
+                "visit. CMS&rsquo;s examples of noncompliance include: &ldquo;Facility staff restrict "
+                "visitors according to the facility&rsquo;s convenience.&rdquo; They also include "
+                "staff restricting visitors at the wishes of a health care power of attorney who does "
+                "not have the authority to restrict visitation, and posted or handbook visiting hours "
+                "that do not comply with the rule. If limitations are placed on visits, CMS says the "
+                "clinical or safety reasons and the specific individuals the restriction applies to "
+                "must be communicated to the resident or resident representative in a manner they "
+                "understand.</p>",
             ]),
             ("If you are kept out", [
                 "<p>Ask to see the home&rsquo;s written visitation policy and the reason for the "
                 "restriction in writing. If that does not settle it, IDPH says: &ldquo;The "
                 "Department&rsquo;s 24-hour a day Nursing Home Hotline (800-252-4343) receives nearly "
-                "19,000 calls and, as a result, staff respond to more than 5,000 complaints.&rdquo; See "
+                "19,000 calls and, as a result, staff respond to more than 5,000 complaints.&rdquo; The "
+                "same page also offers a complaint form online and one to download. See "
                 "also <a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint "
                 "about a care facility in Illinois</a> and "
                 "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
