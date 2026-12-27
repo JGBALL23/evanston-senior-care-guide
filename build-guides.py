@@ -38241,6 +38241,12 @@ FOR_ORGS_SITUATIONS = [
     # as its entry on this page puts it; it is what its desk card prints.
     ("Which place is good?", ["check-illinois-inspection-records"],
      "check-a-place-yourself.pdf", None),
+    # 27 Dec 2026 (ESCG worker ACQ-1854): the family the tour checklist is
+    # for; it is what the checklist's desk card prints. The checklist itself
+    # is not linked here (check-guides.js: no tour checklist link on this
+    # page); the guide offers it.
+    ("We&rsquo;re touring senior living. What do we ask?",
+     ["assisted-living-cost-illinois"], None, None),
     ("Will Medicare pay for rehab, and for how long?",
      ["nursing-homes-evanston"], None, None),
     ("Medicare is paying and the family thinks the hospital or rehab stay is "
@@ -38392,9 +38398,10 @@ def build_for_orgs():
         "keep a stack printed. Each says when it was checked and when to "
         'fetch a new one: <a href="/downloads/desk-card-who-to-call.pdf">Who '
         'to call in Evanston</a>, <a href="/downloads/desk-card-discharge-'
-        'questions.pdf">Before the discharge day</a> and <a href="/downloads/'
-        'desk-card-check-a-place.pdf">How to check a place yourself</a> (one '
-        'small PDF each).</p>',
+        'questions.pdf">Before the discharge day</a>, <a href="/downloads/'
+        'desk-card-check-a-place.pdf">How to check a place yourself</a> and '
+        '<a href="/downloads/desk-card-tour-checklist.pdf">Senior living tour '
+        'checklist</a> (one small PDF each).</p>',
     ]))
 
     items = []
