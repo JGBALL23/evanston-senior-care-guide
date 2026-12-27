@@ -658,7 +658,7 @@
   },
   {
    "id": "ACQ-1890",
-   "task": "AT THE PACKAGE CUT OF 28 DEC: the publish batch branch claude/publish-batch-20261227-1 (head d59b689, from main 205e64c; nine pages, every one through its readers, check lines in ACQ-1885) has no PR, because the only open 'Publish batch' PR, #384, is line D and stands in controller/package/excluded. Decide per ANNEX package: (a) open this branch as its own review PR 'Publish batch: 9 guides' against main and include it in the cut (recommended: #384 is a held owner-review page, not a batch for merging, and porting there would hold these pages behind his line D decision), or (b) another route the package annex gives. Before opening, merge current main into the branch if main moved, rebuild and rerun the suites and quotecheck on all nine pages.",
+   "task": "AT THE PACKAGE CUT OF 28 DEC: the publish batch branch claude/publish-batch-20261227-1 (head e7755df, from main 205e64c) holds EIGHTEEN reader-passed pages and has no PR, because the only open 'Publish batch' PR, #384, is line D and stands in controller/package/excluded. The pages: observation status, SNF ABN, LTCH, what Medicaid homes can charge, resident trust account, fall notification, records copy, care plan meeting, grievance, arbitration agreement, charges notice and refund, doctor visits, visiting hours, room changes, POLST, Illinois Veterans' Homes, refusing showers, and stopping or switching hospice. Each was ported in its own 'Publish guide' commit from its verified drafts commit. RELATED is set within the batch, so no live page changes. One word differs from drafts ('summarize', for main's US-spelling gate). Checks at the head: test.js 853/853, check-guides 14175/0, simple_first 383/383, quotecheck 164/164 found on all 18, and check-citations 17 dead, none on a batch page. Decide per ANNEX package: (a) open this branch as its own review PR 'Publish batch: 18 guides' against main and include it in the cut (recommended: #384 is a held owner-review page, not a batch for merging), or (b) another route the annex gives. Before opening, merge current main into the branch if main moved, rebuild, and rerun the suites and quotecheck on all 18.",
    "workstream": "publish",
    "lane": "publish",
    "source": "followup",
@@ -50479,7 +50479,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScboASAMpJ8PTKB1Qe",
-   "utc": "2026-12-27T20:42Z",
+   "utc": "2026-12-27T20:51Z",
    "since_utc": "2026-12-27T19:35Z",
    "stock_ready_start": 65,
    "productive_min": 22,
@@ -50505,9 +50505,9 @@
     "verification:ops/reviews/medicare-hospice-stop-switch-discharge.md; drafts 30096b5, 270eca9"
    ],
    "time_s": {
-    "tasks": 4077
+    "tasks": 4566
    },
-   "mark_utc": "2026-12-27T20:42:57Z"
+   "mark_utc": "2026-12-27T20:51:06Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
