@@ -754,6 +754,21 @@
    "not_before_utc": "2026-12-28T12:00Z",
    "expected_tour_acquisition_value": "None directly: it keeps internal notes out of what every visitor's browser downloads. Not acquisition work; it follows owner_decisions 2026-12-27T05:50Z (row id there).",
    "found_utc": "2026-12-27T06:42Z"
+  },
+  {
+   "id": "ACQ-1858",
+   "task": "Review desk-card-tour-checklist under the review rules (PR #571, branch claude/desk-card-tour-checklist, commit 3902818)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:desk-card-tour-checklist",
+   "priority": 1,
+   "evidence": "build commit 3902818 on claude/desk-card-tour-checklist (PR #571)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/desk-card-tour-checklist.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-27T13:06Z"
   }
  ],
  "completed": [
@@ -49318,12 +49333,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeGx9fkgA79Pr5YMAe",
-   "utc": "2026-12-27T12:58Z",
+   "utc": "2026-12-27T13:06Z",
    "since_utc": "2026-12-27T12:57Z",
    "stock_ready_start": 64,
    "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-27T12:58Z"
+    "what": "ACQ-1858",
+    "since_utc": "2026-12-27T13:06Z"
    },
    "time_s": {
     "tasks": 110,
@@ -60652,9 +60667,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      518,
-     560
+     560,
+     571
     ],
-    "owner_open": 11,
+    "owner_open": 12,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-27T02:38Z",
     "last_plan_result": "Second pass. Candidate from ACQ-1853 and the reader's check of #569: a desk card for the tour checklist, left out on 26 Dec only because the sheet needed the employment sentence; the checklist is the hook with the best record (audit of 26 Dec). Passed the gate as ACQ-1854 (3x3/2), waiting on #569's…",
