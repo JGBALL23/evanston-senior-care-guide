@@ -172,6 +172,13 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Social Security payment after a parent died (ESCG worker ACQ-1869, row 36, 27 Dec 2026).
+    "ssa_poms_gn_02408_650": ('SSA POMS GN 02408.650 \u2014 Title II beneficiary receiving EFT payments dies after the end of the month but before the payment date',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0202408650'),
+    "ssa_poms_nl_00711_115": ('SSA POMS NL 00711.115 \u2014 Underpayment paragraphs (no payment due for month of death)',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0900711115'),
+    "ssa_poms_gn_02408_005": ('SSA POMS GN 02408.005 \u2014 Check stop-payments in non-entitlement due to death situations',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0202408005'),
     # Cook County senior exemption after a parent dies (ESCG worker ACQ-1869, 27 Dec 2026).
     "ccao_senior_exemption": ("Cook County Assessor\u2019s Office \u2014 Senior Exemption",
                               "https://www.cookcountyassessoril.gov/senior-citizen-exemption"),
@@ -37021,6 +37028,68 @@ GUIDES = [
                 "deferral</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "social-security-payment-after-parent-died",
+        "reviewed": "2026-12-27",
+        "title": "Parent Died: Must the Family Return the Next Social Security Payment?",
+        "h1": "Mom died on the 20th. Do we have to give back the Social Security that came the next month?",
+        "desc": ("Social Security's manual on the payment after a parent dies: why the one that arrives next month goes back, when it was due, and what the bank does."),
+        "intent": "social security payment after death return month of death parent died give back social security next month direct deposit bank returned underpayment",
+        "bridge": ("Settling a parent's last payments is a different question from what help the parent "
+                   "who is still living may now need."),
+        "answer": ("<strong>Usually yes.</strong> Social Security is paid for the month before: in the "
+                   "examples of Social Security&rsquo;s own manual, a payment of 3 March is the payment "
+                   "for February. The manual&rsquo;s rule is: &ldquo;A beneficiary must be alive the entire "
+                   "month to be eligible for a benefit for that month.&rdquo; So if your mother died on 20 "
+                   "June, the payment that arrives in July pays for June, the month she died, and it was "
+                   "not due: it goes back. The payment that arrived in June paid for May, a month she lived "
+                   "through, and it was due. This page covers Social Security retirement, survivor and "
+                   "disability benefits (Title II) as the Social Security Administration&rsquo;s Program "
+                   "Operations Manual System reads on 27 December 2026. It does not cover SSI; ask Social "
+                   "Security about an SSI payment."),
+        "sources": srcs("ssa_poms_nl_00711_115", "ssa_poms_gn_02408_650", "ssa_poms_gn_02408_005"),
+        "body": [
+            ("Which payment was due and which was not", [
+                "<p>Section GN 02408.650 of the manual lists when a payment after death is not due. One "
+                "case is when &ldquo;The beneficiary died before the end of the month for which the payment "
+                "was made&rdquo;. Its examples show both sides: a beneficiary who died on 29 February was not "
+                "due the payment of 3 March for February; a beneficiary who died on 1 June was due the "
+                "payment of 25 June for May.</p>",
+                "<p>There is one exception the manual names, for payments normally made on the 3rd. When "
+                "the third, second and first of the next month all fall on a Saturday, Sunday or federal "
+                "holiday, the payment is made early, in the month it pays for. If your parent died on or "
+                "after that early payment date and was otherwise entitled, the payment was due.</p>",
+            ]),
+            ("What the bank does with a direct deposit", [
+                "<p>The manual says the Treasury rules for banks state that the bank "
+                "&ldquo;must return all direct deposit payments that arrive after the FI learns of the death "
+                "of a beneficiary&rdquo; (FI means the financial institution). The bank does this even when the "
+                "payment was in fact due, because the agency, not the bank, decides whether it was. From the "
+                "time the bank learns of the death, it may not allow further withdrawals of payments that "
+                "came after the death.</p>",
+                "<p>If a payment that was due went back, the manual treats it as an underpayment: money "
+                "Social Security still owes. It can be paid to survivors in an order set by law, starting with "
+                "a surviving spouse who lived with your parent or was entitled to benefits on the same "
+                "record, then children and parents entitled on that record, and last the legal "
+                "representative of the estate. The form is the SSA-1724, Claim for Amounts Due in the Case "
+                "of a Deceased Beneficiary, sent with proof of death and of your relationship.</p>",
+            ]),
+            ("If the payment came by check, or to a payee", [
+                "<p>For a check issued after the death, the manual says Social Security&rsquo;s system stops "
+                "it once the date of death is posted, and the Treasury reclaims it if it was cashed. The "
+                "manual adds that the Treasury can reclaim check payments going back 12 months from the date "
+                "Social Security learns of the death.</p>",
+                "<p>If someone was your parent&rsquo;s representative payee (a person or an organization "
+                "that received the benefit on your parent&rsquo;s behalf), the rule is different: &ldquo;A payment sent to a "
+                "representative payee after the Title II beneficiary or Title XVI recipient&rsquo;s death is a "
+                "legally defined overpayment.&rdquo; Social Security collects it from the payee as an "
+                "overpayment, with the due process that an overpayment requires.</p>",
+                "<p>Social Security answers questions about a particular payment. For what a nursing home "
+                "must refund after a resident dies, see <a href=\"/guides/nursing-home-charges-notice-refund-after-death/\">"
+                "nursing home charges and the refund after a death</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -37403,11 +37472,16 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # social-security-payment-after-parent-died (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "social-security-payment-after-parent-died": [
+        "nursing-home-charges-notice-refund-after-death",
+        "illinois-medicaid-prepaid-funeral",
+        "illinois-who-decides-burial-cremation-family"],
     # cook-county-senior-exemption-parent-died (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "cook-county-senior-exemption-parent-died": [
         "illinois-senior-property-tax-deferral-moving",
         "illinois-deceased-parent-medical-records",
-        "nursing-home-charges-notice-refund-after-death"],
+        "social-security-payment-after-parent-died"],
     # illinois-deceased-parent-medical-records (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "illinois-deceased-parent-medical-records": [
         "nursing-home-records-copy-family-illinois",
@@ -37415,7 +37489,7 @@ RELATED = {
         "cook-county-senior-exemption-parent-died"],
     # illinois-who-decides-burial-cremation-family (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "illinois-who-decides-burial-cremation-family": [
-        "illinois-medicaid-prepaid-funeral",
+        "social-security-payment-after-parent-died",
         "illinois-deceased-parent-medical-records",
         "cook-county-senior-exemption-parent-died"],
     # illinois-senior-property-tax-deferral-moving (ported 27 Dec 2026, ESCG worker ACQ-1890).
@@ -40158,6 +40232,11 @@ CARDS = {
         "Senior exemption after a parent dies",
         "What the Cook County Assessor says about the year of death, how a son or daughter signs, "
         "and what to attach."),
+    "social-security-payment-after-parent-died": (
+        "Legal and planning",
+        "The Social Security payment after a death",
+        "Why the payment that arrives the month after a parent dies goes back, when it was due, "
+        "and what the bank and a payee do."),
 }
 
 
@@ -40368,7 +40447,7 @@ SOURCING_BODY = [
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
-        "services, the Village of Northfield for its own services, the Illinois Attorney General for its own senior helpline, the Cook County Assessor for its own property tax exemptions, the Winnetka-Northfield Public Library District for its own "
+        "services, the Village of Northfield for its own services, the Illinois Attorney General for its own senior helpline, the Cook County Assessor for its own property tax exemptions, the Social Security Administration for its own payment rules, the Winnetka-Northfield Public Library District for its own "
         "home delivery, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
         "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "
