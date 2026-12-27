@@ -15659,8 +15659,9 @@ GUIDES = [
         "intent": "nursing home fall did not notify family must call family change in condition injury notification rule resident representative power of attorney f580 illinois parent",
         "bridge": ("Knowing who must be told after a fall is a different question from knowing whether "
                    "your parent now needs a different level of care."),
-        "answer": ("<strong>After a fall with an injury that may need a doctor, the home must tell your "
-                   "parent and their representative at once.</strong> The federal rule for nursing homes "
+        "answer": ("<strong>After a fall with an injury that may need a doctor, a nursing home that "
+                   "takes Medicare or Medicaid must tell your parent, consult their doctor and notify "
+                   "their representative at once.</strong> The federal rule for nursing homes "
                    "that take Medicare or Medicaid says the facility &ldquo;must immediately inform the "
                    "resident; consult with the resident&rsquo;s physician; and notify, consistent with "
                    "his or her authority, the resident representative(s)&rdquo; when there is an accident "
@@ -15675,7 +15676,11 @@ GUIDES = [
                 "in its guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, "
                 "issued 23 July 2025; the tag surveyors cite is F580). It applies to nursing homes that "
                 "take Medicare or Medicaid, which is what Appendix PP covers. It is not the rule for "
-                "assisted living.</p>",
+                "assisted living, and it does not cover an Illinois nursing home that takes neither "
+                "Medicare nor Medicaid. The sources on this page do not say what those homes must do "
+                "after a fall. IDPH says: &ldquo;The Department&rsquo;s Bureau of Long-term Care is "
+                "responsible for making sure nursing homes comply with the provisions of the state "
+                "Nursing Home Care Act.&rdquo; This page does not cover that Act.</p>",
                 "<p>The facility must immediately inform the resident, consult the resident&rsquo;s "
                 "physician and notify the resident representative when there is:</p>",
                 "<ul>"
@@ -16633,8 +16638,8 @@ CARDS = {
     "nursing-home-fall-notify-family-rule": (
         "Checking a community",
         "A fall in the nursing home: did they have to call?",
-        "Whom a nursing home must tell after an injury or a significant change, and who "
-        "counts as your parent's representative."),
+        "Whom a nursing home that takes Medicare or Medicaid must tell after an injury or a "
+        "significant change, and who counts as your parent's representative."),
     "long-term-care-hospital-ltch-medicare": (
         "Medicare",
         "Told 'long-term care hospital'?",
