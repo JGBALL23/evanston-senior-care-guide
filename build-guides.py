@@ -36555,14 +36555,24 @@ GUIDES = [
             ("Who this rule is for", [
                 "<p>The rule says the provisions &ldquo;apply only to an institutionalized person (as "
                 "defined in Section 120.388(c)) whose spouse resides in the community.&rdquo; It calls "
-                "them the institutionalized spouse and the community spouse. The yearly standards are "
-                "set by HFS: its notice of 7 December 2026 says that from 1 January 2027 &ldquo;The "
-                "CSRA standard will change from $143,172.00 to $152,016.00.&rdquo; For the standards and "
+                "them the institutionalized spouse and the community spouse. HFS publishes the yearly "
+                "standards: its notice of 7 December 2026 says that from 1 January 2027 &ldquo;The "
+                "CSRA standard will change from $143,172.00 to $152,016.00.&rdquo; and that the income "
+                "standard (CSMNA) changes from $4,066.50 to $4,218.00. It adds a reminder: &ldquo;The "
+                "CSRA determination only occurs once.&rdquo; If the CSRA was already determined at "
+                "application, the earlier amount is not updated. For the standards and "
                 "how the amounts are worked out, see "
                 "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois Medicaid for long-term "
                 "care</a>.</p>",
             ]),
             ("What a hearing can be asked for", [
+                "<p>The rule also lets the institutionalized spouse, the community spouse or a "
+                "representative of either ask, at the beginning of a continuous period of "
+                "institutionalization, for an assessment of the couple&rsquo;s resources; the person "
+                "asking provides the documentation. And it says resources not transferred to the "
+                "community spouse by the first scheduled redetermination, with no petition for a "
+                "support order pending, are considered available to the institutionalized "
+                "spouse.</p>",
                 "<p>Under subsection (f), either spouse may request a hearing if either is dissatisfied "
                 "with a determination of:</p>",
                 "<ul>"
@@ -36599,9 +36609,11 @@ GUIDES = [
                 "annuity&rdquo;. It adds that the Department will not require the actual purchase of an "
                 "annuity.</p>",
                 "<p>An amount set at a fair hearing, or by a court order for support of the community "
-                "spouse, is also one of the amounts the rule counts. For how to appeal an HFS "
-                "decision, see <a href=\"/guides/illinois-medicaid-denied-appeal/\">appealing an "
-                "Illinois Medicaid decision</a>. Because the hearing turns on documents and "
+                "spouse, is also one of the amounts the rule counts. To appeal, follow the instructions "
+                "on the decision notice; for the deadline and the ways to ask for a hearing when the "
+                "decision was made by the Illinois Department of Human Services, see "
+                "<a href=\"/guides/illinois-medicaid-denied-appeal/\">appealing an Illinois Medicaid "
+                "decision</a>. Because the hearing turns on documents and "
                 "figures, legal aid or an elder law attorney can help.</p>",
             ]),
         ],
