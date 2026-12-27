@@ -103,6 +103,12 @@ for c in M["cards"]:
           c["url"].endswith("/?ref=" + c["ref"]) and c["ref"].startswith("card-"))
     check("no other link", set(re.findall(rb"https?://[^)\s>]+", raw)) <= {c["url"].encode()},
           set(re.findall(rb"https?://[^)\s>]+", raw)))
+    # 27 Dec 2026 (ACQ-1854, the tour checklist card): every card opens a
+    # general guide page, never the home page's tour section or a tour link,
+    # and never a page whose wording is the owner's to change.
+    check("opens a general guide, never a tour link",
+          not re.search(r"tour=|#tour|#plan-visit|senior-living-evanston|assisted-living-evanston|licensed-assisted-living-evanston",
+                        c["url"]), c["url"])
     page = os.path.join(DIST, "guides", c["slug"], "index.html")
     check("the guide it opens offers the sheet", os.path.exists(page) and
           ('href="/downloads/%s"' % c["sheet"]) in open(page, encoding="utf-8").read())
@@ -124,6 +130,18 @@ for slug, d in M["reviewed"].items():
     m = re.search(r'"reviewed":\s*"(\d{4}-\d{2}-\d{2})"', src[i:]) if i >= 0 else None
     check("check-a-place: %s reviewed %s as build-guides.py gives it" % (slug, d),
           m is not None and fmt(datetime.strptime(m.group(1), "%Y-%m-%d")) == d, m and m.group(1))
+# 27 Dec 2026 (ACQ-1854): the tour checklist's card. Its date is the one the
+# checklist's own footer gives ("Checked November 2026").
+tc = [c for c in M["cards"] if c["name"] == "tour-checklist"]
+check("a card for the tour checklist", len(tc) == 1)
+if tc:
+    ft = flat(run("pdftotext", os.path.join(DIST, "downloads", "senior-living-tour-checklist.pdf"), "-")[0])
+    check("tour checklist: the month of Checked on is the one its footer gives",
+          "Checked %s." % tc[0]["checked"].split(" ", 1)[1] in ft, tc[0]["checked"])
+    check("tour checklist: Good through is Checked on plus %d days" % M["good_days"],
+          tc[0]["good"] == fmt(day(tc[0]["checked"]) + timedelta(days=M["good_days"])), tc[0]["good"])
+    check("tour checklist: its sheet carries no tour link and no employer",
+          not re.search(r"westminster|tour=|plan-visit", ft + open(os.path.join(DIST, "downloads", "senior-living-tour-checklist.pdf"), "rb").read().decode("latin-1"), re.I))
 # The Evanston page's card is the owner's decision (26 Dec 2026): none is built.
 check("no desk card for /senior-living-evanston/", not any("senior-living-evanston" in c["url"] for c in M["cards"]))
 
