@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-27T15:58Z",
-  "last_run_utc": "2026-12-27T15:58Z",
+  "updated_utc": "2026-12-27T22:58Z",
+  "last_run_utc": "2026-12-27T22:58Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -45,8 +45,8 @@
       "content": "assisted living costs",
       "status": "pending",
       "submitted_utc": "2026-11-13T21:53Z",
-      "checked_utc": "2026-12-26T22:08Z",
-      "check_note": "still with the group's admins (my pending list shows 1), read 2026-12-12T22:03Z | 13 Dec 22:08Z: still Pending 1. | 16 Dec 22:2xZ: still Pending 1. | 17 Dec 22:1xZ: still Pending 1. | 18 Dec 22:1xZ: still Pending 1. | 25 Dec, between 22:01Z and 22:09Z: still Pending 1 | 26 Dec, between 22:01Z and 22:08Z: still Pending 1"
+      "checked_utc": "2026-12-27T22:33Z",
+      "check_note": "still with the group's admins (my pending list shows 1), read 2026-12-12T22:03Z | 13 Dec 22:08Z: still Pending 1. | 16 Dec 22:2xZ: still Pending 1. | 17 Dec 22:1xZ: still Pending 1. | 18 Dec 22:1xZ: still Pending 1. | 25 Dec, between 22:01Z and 22:09Z: still Pending 1 | 26 Dec, between 22:01Z and 22:08Z: still Pending 1 | 27 Dec 22:33Z: NOT edited. The Edit control on the pending post is disabled (two tries by script; the page's own tree marks it disabled). Still pending."
     },
     {
       "tag": "north-shore-checklist",
@@ -73,9 +73,10 @@
       "visible_utc": "2026-11-17T00:41Z",
       "reactions": 0,
       "comments": 0,
-      "checked_utc": "2026-11-18T04:30Z",
+      "checked_utc": "2026-12-27T22:37Z",
       "note": "first 50 minutes: all site requests automated (Facebook link previews while composing, then a Chrome 139 link scanner from a data center at 00:42Z that also fired the one landed beacon); 0 genuine",
-      "shares": 0
+      "shares": 0,
+      "check_note": "27 Dec 22:37Z: not found by two searches of the profile's posts (they list the group posts); not opened further; left for the next block."
     },
     {
       "tag": "fb-evsk-1117",
@@ -88,9 +89,10 @@
       "reactions": 0,
       "comments": 0,
       "shares": 0,
-      "checked_utc": "2026-11-18T21:16Z",
+      "checked_utc": "2026-12-27T22:29Z",
       "note": "published without approval; requests in the first 5 minutes are automated",
-      "site_visits": "2 visits from the post, both in the Facebook app: 1 opened the checklist PDF, 1 viewed the tour questions and costs; no assessment or tour form; automated requests excluded"
+      "site_visits": "2 visits from the post, both in the Facebook app: 1 opened the checklist PDF, 1 viewed the tour questions and costs; no assessment or tour form; automated requests excluded",
+      "check_note": "27 Dec 22:29Z: NOT edited. disclosure_check.py --kind fb refuses the new text because the post's own link ends in #tour, and the order leaves links as they are (private table, row recPJ1yI1dDCIwwXf). 1 comment by another member, not a question."
     },
     {
       "tag": "fb-wil-1118",
@@ -109,10 +111,15 @@
     {
       "tag": "fb-wnk-1120",
       "venue_name": "What's Happening in Winnetka illinois",
-      "status": "live",
+      "status": "pending admin approval",
       "submitted_utc": "2026-11-22T15:08Z",
-      "visible_utc": "2026-11-22T15:08Z",
-      "template": "A (checklist, Winnetka hook)"
+      "template": "A (checklist, Winnetka hook)",
+      "closing_edited_by_utc": "2026-12-27T22:25Z",
+      "edit_record": "private table, row recPJ1yI1dDCIwwXf (the closing lines only; body, links and link card as they were). A text of this post kept on file is the text before the edit.",
+      "visible_from_utc_was": "2026-11-22T15:08Z",
+      "visible_until_utc": "2026-12-27T22:25Z",
+      "check_note": "27 Dec: its closing was edited between 22:23Z and 22:25Z (private table, row recPJ1yI1dDCIwwXf). After the save the group lists it under Pending (22:24Z: Pending 2 with fb-wnk-1213, Published 2). It was visible from 22 Nov until then. Nothing is resubmitted or withdrawn. 1 comment by another member, not a question.",
+      "checked_utc": "2026-12-27T22:25Z"
     },
     {
       "tag": "fb-rp-1122",
@@ -121,7 +128,9 @@
       "utc": "2026-11-23T15:14Z",
       "template": "A + sources (group rule)",
       "preview": "site card selected",
-      "approved_utc": "~2026-11-23T20:30Z (notification \"2h\" at 22:33Z)"
+      "approved_utc": "~2026-11-23T20:30Z (notification \"2h\" at 22:33Z)",
+      "check_note": "27 Dec 22:36Z: NOT edited, for the same reason as fb-evsk-1117: its own link ends in #tour (private table, row recPJ1yI1dDCIwwXf). 1 comment by another member, not a question.",
+      "checked_utc": "2026-12-27T22:36Z"
     },
     {
       "tag": "fb-glv-1124",
@@ -138,7 +147,11 @@
       "status": "live",
       "utc": "2026-11-25T15:05Z",
       "template": "C (assessment)",
-      "preview": "site card"
+      "preview": "site card",
+      "closing_edited_by_utc": "2026-12-27T22:31Z",
+      "edit_record": "private table, row recPJ1yI1dDCIwwXf (the closing lines only; body, links and link card as they were). A text of this post kept on file is the text before the edit.",
+      "check_note": "27 Dec 22:31Z: after the edit of its closing the group lists Published 2 and Pending 1 (fb-evsk-1202): it stayed published. No comment.",
+      "checked_utc": "2026-12-27T22:31Z"
     },
     {
       "tag": "fb-nsh-1126",
@@ -181,7 +194,8 @@
       "visible_utc": "2026-12-01T15:21Z",
       "template": "C (assessment, Winnetka hook, #employed)",
       "note": "rules re-read 1 Dec: licensed/insured, disclose with #employed, ads 2-3/week; posted after 15:20Z so 7-day count stays at 5",
-      "checked_utc": "2026-12-07T15:15Z"
+      "checked_utc": "2026-12-27T22:25Z",
+      "check_note": "27 Dec 22:25Z: NOT edited. An edit of another post of this group went back to its admins, and the order stops in such a group (private table, row recPJ1yI1dDCIwwXf). It stays published."
     },
     {
       "tag": "fb-evsk-1202",
@@ -189,9 +203,11 @@
       "status": "pending admin approval",
       "utc": "2026-12-02T15:14Z",
       "template": "B (costs; first line 'Evanston and Skokie families')",
-      "checked_utc": "2026-12-26T22:08Z",
+      "checked_utc": "2026-12-27T22:27Z",
       "note": "CORRECTION 6 Dec 2026: recorded as live on 2 Dec, but the group's pending list still shows it on 6 Dec 15:35Z (two posts are published there: 17 Nov and 25 Nov). It has never been visible to members, so it has no reactions or comments to read. Leave it; never resubmit.",
-      "check_note": "still with the group's admins (my pending list shows 1), read 2026-12-12T22:03Z | 13 Dec 15:37Z: still pending with the group's admins (Pending 1); left as it is: a post of his is never withdrawn or resubmitted. | 13 Dec 22:08Z: still Pending 1. | 16 Dec 22:2xZ: still Pending 1. | 17 Dec 22:1xZ: still Pending 1. | 18 Dec 22:1xZ: still Pending 1. | 25 Dec, between 22:01Z and 22:09Z: still Pending 1 | 26 Dec, between 22:01Z and 22:08Z: still Pending 1"
+      "check_note": "still with the group's admins (my pending list shows 1), read 2026-12-12T22:03Z | 13 Dec 15:37Z: still pending with the group's admins (Pending 1); left as it is: a post of his is never withdrawn or resubmitted. | 13 Dec 22:08Z: still Pending 1. | 16 Dec 22:2xZ: still Pending 1. | 17 Dec 22:1xZ: still Pending 1. | 18 Dec 22:1xZ: still Pending 1. | 25 Dec, between 22:01Z and 22:09Z: still Pending 1 | 26 Dec, between 22:01Z and 22:08Z: still Pending 1 | 27 Dec: its closing was edited in the pending list between 22:25Z and 22:27Z (private table, row recPJ1yI1dDCIwwXf); it stays pending, as before.",
+      "closing_edited_by_utc": "2026-12-27T22:27Z",
+      "edit_record": "private table, row recPJ1yI1dDCIwwXf (the closing lines only; body, links and link card as they were). A text of this post kept on file is the text before the edit."
     },
     {
       "tag": "fb-nsh-1203",
@@ -238,9 +254,12 @@
       "reactions": 0,
       "comments": 0,
       "shares": 0,
-      "checked_utc": "2026-12-09T01:36Z",
+      "checked_utc": "2026-12-27T22:14Z",
       "note": "published at once, no admin review; the group's ten rules were read again first and nothing of his was pending, posted or declined there; at +10.7 h: 0 reactions, 0 comments, still published, nothing pending or declined; at +24.2 h: 0 reactions, 0 comments, still published; at +34.6 h: 0 reactions, 0 comments, still published",
-      "own_replies": 0
+      "own_replies": 0,
+      "closing_edited_by_utc": "2026-12-27T22:14Z",
+      "edit_record": "private table, row recPJ1yI1dDCIwwXf (the closing lines only; body, links and link card as they were). A text of this post kept on file is the text before the edit.",
+      "check_note": "27 Dec 22:13Z: after the edit of its closing the group lists Published 3 and nothing pending: it stayed published. 1 comment by another member, not a question."
     },
     {
       "tag": "fb-win-1208",
@@ -254,9 +273,10 @@
       "reactions": 0,
       "comments": 0,
       "shares": 0,
-      "checked_utc": "2026-12-09T01:35Z",
+      "checked_utc": "2026-12-27T22:25Z",
       "note": "published at once, no admin review; the group's rules were read again first (the disclosure rule and the advertising limit are unchanged) and nothing of his was pending or declined there; Westminster Place is not named in the post; at +10.2 h: 0 reactions, 0 comments, still published",
-      "own_replies": 0
+      "own_replies": 0,
+      "check_note": "27 Dec 22:25Z: read on the group's page: its closing is the default line with '#affiliated' and names no community. Left as it is."
     },
     {
       "tag": "fb-nsh-1210",
@@ -291,18 +311,22 @@
     {
       "tag": "fb-wil-1208",
       "venue": "group:1086282042874547",
-      "status": "live",
+      "status": "pending admin approval",
       "submitted_utc": "2026-12-14T15:25Z",
-      "visible_utc": "2026-12-14T15:25Z",
       "template": "Medicare and assisted living (PJ03; the largest demand in Search Console): what Medicare does not pay, the skilled nursing days and their 2026 figures, the three-day hospital rule; #employed with the default line and the employment sentence; link last with its tag; the guide's own link card",
       "project": "PJ03",
       "members_on_post_day": 3814,
       "read_at": "tagged visitors and tour-path steps at +48 h and +7 days (not reactions)",
       "read_due_utc": "2026-12-16T15:25Z",
-      "note": "published at once, no admin review; listed in his posted content, nothing pending. The group's rules were read again first, word for word: rule 6 asks that employment and business relationships with a referred business be disclosed and names #affiliated, #employed and #sponsored. The text went out exactly as prepared, with #employed, the default line and the employment sentence: the linked Medicare guide carries the tour-checklist block that names his employer and links the tour request, so under the policy's Facebook rule the sentence stays (yesterday's holiday page has no such block, which is why that post had none). The disclosure tool flags the sentence because it reads only the text. Facts re-read on the live guide before posting ($1,736, $217 a day from day 21, day 101, three days in a row as an inpatient, Medicare Advantage copayments); the landing page answered 200. The item's sources comment was NOT posted: this session writes no comments except public replies.",
-      "checked_utc": "2026-12-20T22:09Z",
+      "note": "live on its day (14 Dec) without admin review; listed in the posted content that day, nothing pending. The group's rules were read again first, word for word. The text went out exactly as prepared. Facts re-read on the live guide before posting ($1,736, $217 a day from day 21, day 101, three days in a row as an inpatient, Medicare Advantage copayments); the landing page answered 200. The item's sources comment was NOT posted: this session writes no comments except public replies. What this note said until 27 Dec about the post's closing lines is in the private table, row recPJ1yI1dDCIwwXf.",
+      "checked_utc": "2026-12-27T22:17Z",
       "reactions": 0,
-      "comments": "0"
+      "comments": "0",
+      "closing_edited_by_utc": "2026-12-27T22:17Z",
+      "edit_record": "private table, row recPJ1yI1dDCIwwXf (the closing lines only; body, links and link card as they were). A text of this post kept on file is the text before the edit.",
+      "visible_from_utc_was": "2026-12-14T15:25Z",
+      "visible_until_utc": "2026-12-27T22:17Z",
+      "check_note": "27 Dec: its closing was edited between 22:16Z and 22:17Z (private table, row recPJ1yI1dDCIwwXf). After the save the group lists it under Pending (22:17Z: Pending 1, Published 2). It was visible from 14 Dec until then. Nothing is resubmitted or withdrawn. 1 comment by another member, not a question."
     },
     {
       "tag": "fb-wnk-1213",
@@ -315,9 +339,11 @@
       "read_at": "tagged visitors and tour-path steps at +48 h and +7 days (not reactions)",
       "read_due_utc": "2026-12-17T15:26Z",
       "note": "SUBMITTED 15 Dec 15:26Z AND PENDING SINCE THEN (the operator's looks of 16, 17, 18, 25 and 26 Dec: Pending 1). It has never been visible to members, so the landing on its tag on 15 Dec was not a member's. Left as it is: a post of his is never withdrawn or resubmitted. The group's ten rules were read word for word before it was submitted (rule 6: a relationship with a business that is referred to should be disclosed, for example with #affiliated, #employed or #sponsored; advertising two to three times a week at most). While it is pending the operator posts nothing else in this group (the operator's practice).",
-      "check_note": "16 Dec 22:2xZ: still Pending 1. | 17 Dec 22:1xZ: still Pending 1. | 18 Dec 22:1xZ: still Pending 1. | 25 Dec, between 22:01Z and 22:09Z: still Pending 1 | 26 Dec, between 22:01Z and 22:08Z: STILL PENDING: my_pending_content shows Pending 1 with this post's first words (the VA post); Published 3 holds the three other posts. The earlier note ('published at once') belonged to another post and is replaced.",
-      "checked_utc": "2026-12-26T22:08Z",
-      "visible_utc_was": "2026-12-15T15:26Z (written on 15 Dec when the post was taken for published; it never was: see note)"
+      "check_note": "16 Dec 22:2xZ: still Pending 1. | 17 Dec 22:1xZ: still Pending 1. | 18 Dec 22:1xZ: still Pending 1. | 25 Dec, between 22:01Z and 22:09Z: still Pending 1 | 26 Dec, between 22:01Z and 22:08Z: STILL PENDING: my_pending_content shows Pending 1 with this post's first words (the VA post); Published 3 holds the three other posts. The earlier note ('published at once') belonged to another post and is replaced. | 27 Dec: its closing was edited in the pending list between 22:18Z and 22:22Z (private table, row recPJ1yI1dDCIwwXf); it stays pending, as before.",
+      "checked_utc": "2026-12-27T22:22Z",
+      "visible_utc_was": "2026-12-15T15:26Z (written on 15 Dec when the post was taken for published; it never was: see note)",
+      "closing_edited_by_utc": "2026-12-27T22:22Z",
+      "edit_record": "private table, row recPJ1yI1dDCIwwXf (the closing lines only; body, links and link card as they were). A text of this post kept on file is the text before the edit."
     },
     {
       "tag": "hol-nsh-1218b",
@@ -345,9 +371,9 @@
       "read_at": "tagged visits, assessment starts and tour-path steps at +48 h and +14 days (not reactions)",
       "read_due_utc": "2026-12-22T15:37Z",
       "note": "on 20 Dec it went live without admin review; listed first in his posted content (Published 4), nothing pending. The group's ten rules were read again first, word for word (rule 6: a relationship with a business that is referred to should be disclosed, for example with #affiliated, #employed or #sponsored; rule 7: advertising at most 2-3 times a week; rule 10: no content from competitors of the group's publisher). Seven days and one minute after hol-lf-1213. Every statement of the text was re-read on the live home page the same hour (the button 'Start the 6 questions', the three steps, 'returns a level of care', 'Your answers are not sent anywhere'); the composer held the text exactly, with no list formatting, before it was posted.",
-      "checked_utc": "2026-12-27T15:45Z",
+      "checked_utc": "2026-12-27T22:11Z",
       "comments": "0",
-      "check_note": "25 Dec, between 22:01Z and 22:09Z: no comment | 26 Dec, between 22:01Z and 22:08Z: Published 4 in the group; no comment; the group is open for the checklist post of 27 Dec from 15:37Z | 27 Dec: its closing was edited between 15:41Z and 15:43Z (the default line with '#affiliated'; private table, row recPJ1yI1dDCIwwXf). After the save the group listed it under Pending (15:45Z: Pending 2 with the day's new post, Published 3). It was visible to members from 20 Dec 15:37Z until then, so the visits on its tag in that week count as members'. Nothing is resubmitted or withdrawn; the evening look reads whether the admins acted.",
+      "check_note": "25 Dec, between 22:01Z and 22:09Z: no comment | 26 Dec, between 22:01Z and 22:08Z: Published 4 in the group; no comment; the group is open for the checklist post of 27 Dec from 15:37Z | 27 Dec: its closing was edited between 15:41Z and 15:43Z (the default line with '#affiliated'; private table, row recPJ1yI1dDCIwwXf). After the save the group listed it under Pending (15:45Z: Pending 2 with the day's new post, Published 3). It was visible to members from 20 Dec 15:37Z until then, so the visits on its tag in that week count as members'. Nothing is resubmitted or withdrawn; the evening look reads whether the admins acted. | 27 Dec 22:11Z: still pending.",
       "visible_from_utc_was": "2026-12-20T15:37Z",
       "visible_until_utc": "2026-12-27T15:43Z",
       "closing_edited_by_utc": "2026-12-27T15:43Z",
@@ -365,9 +391,9 @@
       "read_at": "tagged visits, assessment starts and tour-path steps at +48 h and +7 days (not reactions)",
       "read_due_utc": "2026-12-23T16:07Z",
       "note": "published at once, no admin review; shown first in his posted content, nothing pending. The group's ten rules were read again first, word for word, and are unchanged (rule 6: a relationship with a business that is referred to should be disclosed, for example with #affiliated, #employed or #sponsored; rule 7: advertising two to three times a week at most; rule 10: no content from competitors of the group's publisher). The worker's text of 11 Dec, posted word for word (839 characters, held against its checksum in the composer before the Post button).",
-      "checked_utc": "2026-12-26T22:08Z",
+      "checked_utc": "2026-12-27T22:18Z",
       "comments": "0",
-      "check_note": "25 Dec, between 22:01Z and 22:09Z: no comment | 26 Dec, between 22:01Z and 22:08Z: Published 3 in the group; no comment"
+      "check_note": "25 Dec, between 22:01Z and 22:09Z: no comment | 26 Dec, between 22:01Z and 22:08Z: Published 3 in the group; no comment | 27 Dec 22:18Z: NOT edited. An edit of another post of this group went back to its admins, and the order stops in such a group (private table, row recPJ1yI1dDCIwwXf). It stays published (Published 2). No comment."
     },
     {
       "tag": "tue-gvnb-1222",
@@ -392,9 +418,9 @@
       "template": "A with sources (the group's rule 3): five numbered steps for touring assisted living in one holiday week, the guide's link with its tag, three official source links (the Illinois rule on the assessment, Medicare.gov on long-term care, the Illinois Department on Aging's HelpLine page), the default line last; no community named, the employer not named",
       "project": "PJ15",
       "checks": "the group's nine rules read at 16:21Z (unchanged in substance: visible to all, verifiable information with source links, on topic, nearby-neighborhood business posts accepted, no spam); identity ok, one earlier post of his still published, nothing pending before; the landing page answers 200 and names no community and no tour request (0 and 0 in the built page); each claim of the post found on the guide page that hour; the Illinois rule read on the State's own page in the owner's browser ('No more than 120 days prior to admission'), Medicare.gov and the HelpLine page by fetch; the three source lines were added by the supervising session to the worker's text because rule 3 asks for source links; the text in the composer equal to the text line for line (16 of 16), the guide's card shown",
-      "check_note": "25 Dec, between 22:01Z and 22:09Z: one comment by a member (the thanks of 23 Dec, no question mark in it), none new; no reply | 26 Dec, between 22:01Z and 22:08Z: Published 2 in the group; one comment by a member (the thanks of 23 Dec), none new; no reply",
+      "check_note": "25 Dec, between 22:01Z and 22:09Z: one comment by a member (the thanks of 23 Dec, no question mark in it), none new; no reply | 26 Dec, between 22:01Z and 22:08Z: Published 2 in the group; one comment by a member (the thanks of 23 Dec), none new; no reply | 27 Dec 22:12Z: 1 comment by another member (a thank-you, 4 days old), no question; no reply.",
       "visible_utc": "approved by the admins between 16:23Z and 21:42Z on 23 Dec (seen in Published at 22:05Z: Published 2, nothing pending)",
-      "checked_utc": "2026-12-26T22:08Z",
+      "checked_utc": "2026-12-27T22:12Z",
       "comments": "1"
     },
     {
@@ -419,10 +445,10 @@
       "project": "PJ21",
       "checks": "identity ok on my_posted_content (his name, no login page, no warning; Published 6); the group's three rules read word for word at 15:20Z (rule 3: 'Promote your business or someone else's'; no tag asked); nothing pending there before; eight days after hol-nsh-1218b; both quotations and the HelpLine number matched on cms.gov and ilaging.illinois.gov at 15:18Z; the landing page on the new main has no 'Westminster' and no tour link, so the default line alone; the added sentence read against the live Evanston page; the text pasted and read back equal (15 paragraphs, 1,371 bytes, checksum held), the anonymous switch off",
       "read_at": "tagged visits and tour-path steps at +48 h and +7 days after it becomes visible (not reactions)",
-      "check_note": "26 Dec 15:35Z: Pending 1 on my_pending_content with its first words; Published still 6; no warning | 26 Dec, between 22:01Z and 22:08Z: still Pending 1 on my_pending_content, Published 6; no warning. The monitor's row of the day shows four arrivals from Facebook on the family-meeting guide, two with this tag: they came while the post was pending, so they are the group's admins looking at it, not members. The +48 h read starts from the hour it becomes visible. | 27 Dec, between 15:21Z and 15:24Z: listed first in his posted content (Published 7); 15:29Z: nothing pending in the group. The hour of the approval is not known: between 26 Dec 22:08Z and 27 Dec 15:22Z. The +48 h read runs from the look (29 Dec 15:22Z); arrivals before the approval were the admins'.",
-      "checked_utc": "2026-12-27T15:29Z",
+      "check_note": "26 Dec 15:35Z: Pending 1 on my_pending_content with its first words; Published still 6; no warning | 26 Dec, between 22:01Z and 22:08Z: still Pending 1 on my_pending_content, Published 6; no warning. The monitor's row of the day shows four arrivals from Facebook on the family-meeting guide, two with this tag: they came while the post was pending, so they are the group's admins looking at it, not members. The +48 h read starts from the hour it becomes visible. | 27 Dec, between 15:21Z and 15:24Z: listed first in his posted content (Published 7); 15:29Z: nothing pending in the group. The hour of the approval is not known: between 26 Dec 22:08Z and 27 Dec 15:22Z. The +48 h read runs from the look (29 Dec 15:22Z); arrivals before the approval were the admins'. | 27 Dec 22:33Z: the platform's own notice dates the approval about 23 hours earlier (about 23:30Z on 26 Dec), so the +48 h read falls at the evening block of 28 Dec. Tagged loads (Netlify totals, short windows): 1 between 22:50Z on 26 Dec and 06:00Z on 27 Dec, the hours of the approval (a member's or the platform's own: not told apart), none from then to 22:49Z on 27 Dec. No comment at 22:12Z.",
+      "checked_utc": "2026-12-27T22:33Z",
       "visible_seen_utc": "2026-12-27T15:22Z",
-      "read_due_utc": "2026-12-29T15:22Z"
+      "read_due_utc": "2026-12-28T23:30Z"
     },
     {
       "tag": "hol-lf-1227-chk",
@@ -434,8 +460,8 @@
       "project": "PJ15",
       "checks": "identity ok (his name on the composer and on his posted content, no login page, no warning); the group's ten rules read word for word between 15:14Z and 15:16Z; nothing pending there before; seven days after fb-lf-1215; post_only_if met (package 569 live 12:31Z; the live PDF's footer read 15:11Z); each statement found on the live PDF; the text pasted and read back equal (841 bytes, checksum held), the anonymous switch off; disclosure_check fb pass",
       "read_at": "requests for the checklist PDF with this tag and tagged visits at +48 h and +7 days after it becomes visible (not reactions)",
-      "check_note": "27 Dec 15:41Z: Pending 1 on my_pending_content with its first words; the group held it for its admins although the four earlier posts there went live at once. 27 Dec 15:45Z: Pending 2 (this post and fb-lf-1215), Published 3; no warning.",
-      "checked_utc": "2026-12-27T15:45Z"
+      "check_note": "27 Dec 15:41Z: Pending 1 on my_pending_content with its first words; the group held it for its admins although the four earlier posts there went live at once. 27 Dec 15:45Z: Pending 2 (this post and fb-lf-1215), Published 3; no warning. | 27 Dec 22:11Z: Pending 2 (with fb-lf-1215), Published 3: unchanged since 15:45Z. 1 request for the PDF with this tag in the half hour after it was submitted, none later to 22:49Z: the platform's or the admins', not members'.",
+      "checked_utc": "2026-12-27T22:11Z"
     }
   ],
   "venues": [
@@ -872,7 +898,6 @@
     ]
   },
   "log": [
-    "2026-12-21T09:47Z supervising session, DAILY CHECK 21 Dec: tour requests 0 (no POST to the tour form's endpoint in the host's totals, no notification in either mailbox); host totals 20 Dec 09:55Z to 21 Dec 09:45Z, browser class: 5 tagged landings, 0 tour-form views (2 on record toward the review at 25), 0 assessment starts, payment tool 0 started and 0 completed; page loads that came from search engines 42 (Google 17, DuckDuckGo 15, Bing 10) and from Facebook 11 (page loads, not visits). Worker: 26 sessions since 20 Dec 12:00Z, 6.9 h in sessions in 24 h, 42 deliverables recorded, two guide drafts built overnight (#446, #447); every close for lack of work carries a stop statement (two read: reasoned, with numbers that check); no fault; no start was paused under Make's ceiling in its first four hours. Make 6,690 of 10,000 operations (281 in 24 h; reset 27 Dec). The citation is live. Inbox, both mailboxes: nothing from a person. THE OWNER'S WORDS OF 21 Dec 04:20Z (he signed in to the domain account; the audit's live check passed, nothing sent): the gradual move is active from today's round. THE SUPERVISING SESSION'S WORKSPACE WAS REPLACED before 09:40Z: its state checkout and push script are rebuilt, the Gmail-account send scripts it kept locally are gone, so today's round is built with ops/operator/mkbatch_send.py for both addresses after a dry run; its private notes are being rewritten from the conversation and the state branch.",
     "2026-12-21T16:15Z supervising session, DAY BLOCK 21 Dec (15:10-16:15Z). PACKAGE #449 merged 15:16Z (main d9804044) after every suite and the browser gate on its exact tree (381 of 381) and my own match of every quotation, telephone number and dollar figure of its four new guides; #445 (the privacy notice's removal address) merged 15:21Z as its own pull request on the tested tree package + #445 (main da6ff655); LIVE 15:34Z; live check 15:39Z: 269 of 269 files equal main; IndexNow 15 addresses 200; Search Console: indexing requested for the four new pages, sitemap read with 137 pages. EMAIL: THE FIRST 9 FROM THE GUIDE'S DOMAIN ADDRESS (15:34-15:54Z, step 1; the name 'Joseph Gonzales', no signature, the first sent copy read back; 0 returned; 1 automatic reply) and 12 from the Gmail address (15:57-16:02Z): 21 first contacts. TWO DELIVERY-FAILURE NOTICES in the Gmail round (16:01Z an address its mail service does not know; 16:02Z a message blocked by the recipient's server): STOPPED FOR THE DAY at the second (the stop rule); both routes closed. NOT SENT, still ready: 12 first contacts (read against the organisations' pages today) and the 16 holiday follow-ups of 21 Dec (open until 23 Dec). em-1217s01 was a DUPLICATE of em-1218r06 (the same club): not sent; task for the worker. Before sending: every statement the 33 prepared emails make about an organisation was read on its own site today; four sentences that stated a guess about the reader as fact were reworded and one quotation that was not on the site became a paraphrase. REPLIES: a no within seven minutes (em-1217r02; closed for good); the housing-guidance not-for-profit sent its own description and its number (14:48Z; not answered yet, #428 waits for the owner's yes). POST hol-wil-1221 live in the Wilmette group 16:07Z (rules read again word for word, unchanged; nothing pending; published at once). msg_sha256 on today's email actions = the first 16 hex characters of sha256(subject, a line break, the text as sent).",
     "2026-12-21T22:26Z supervising session, EVENING BLOCK 21 Dec (22:00-22:26Z). HIS WORDS of 21 Dec 21:11Z (owner_decisions: the constraint, volume, his list of areas) read in full with the audit's reading; nothing of the audit's is changed; pins: helper 5.2, core v5.4 (36,807 characters, check 933e2fa20ffa), strategy v3. WORKER: no fault; every close carries a stop statement; sessions every 30 minutes through 21:56Z. Weekly usage read on the session page at 22:15Z: 11 percent of all models, resets Mon 28 Dec 10:00Z. INBOX, both mailboxes through their own tools, read only: two messages from people in the Gmail account since 16:18Z. (1) The state insurance regulator's life-complaints staff, 17:27Z, in the thread of the verify email em-1218v01: asks for a PDF copy of the guide for review (P-em-1218v01). Not answered: the day's sending was stopped, and the answer was put to the owner in his chat at 22:24Z with its exact text and the recommendation to send it on 22 Dec (the worker's 9-page PDF holds the live page's main text, read 22:20Z; the page names no insurance company and links only Illinois government hosts). (2) A neighbourhood association's program staff, 18:46Z (P-em-1215n13): nothing to add; not answered. No delivery notice since 16:02Z; no answer yet to any of the nine emails from the domain address; no tour-request notice. FACEBOOK: identity ok on the four joined groups, no warning; Published 6, 4, 3, 3; still pending: Winnetka 1, Evanston/Skokie 1, Everything Evanston 1; no comment by anyone else under his posts of the last 7 days. WEEKLY KEYWORD SEARCH (four keywords, six groups, newest first): his own posts and businesses' advertisements; two family questions surfaced, about 14 months and more than three years old by their own date labels, so neither is a lead under the 14-day rule and no public reply was written. LEDGER (ledger-set): FB-LINK-POSTS and ANSWER-TO-PLACEMENT carry what 21 Dec brought. CORRECTED in ops/growth.json: the worker's reply draft of 21:40Z greeted a staff member by surname; the name is removed from the current file (the repository is public: organisations may be named, persons never). Nothing was posted, sent or changed on any site in this block.",
     "2026-12-21T22:39Z supervising session, EVENING BLOCK 21 Dec, part 2 (22:27-22:39Z). THE BOARD (private table) written 22:30Z and read back equal: a block TOP at its head with what one word settles, and a new line 22 for the state insurance regulator's request; the same decision is line G of the owner's list here. MY FOUR REMINDERS carry his words of 21 Dec, the audit's pins (helper 5.2; core v5.4, 36,807 characters, check 933e2fa20ffa; strategy v3), `loopctl.py constraint` before a block and ledger-set after it. LEDGER: new entry FB-FAMILY-QUESTIONS (a public reply to a family's own question in a local group): 24 scans from 17 Nov to 21 Dec, about 6,500 posts and results read, 2 requests, both for a private in-home caregiver in a group that allows promotion only as a weekly ad, so no reply was possible; status failed-hypothesis for these six groups, the weekly keyword search stays as the watch. The worker's session of 22:27Z rewrote the volume of FB-LINK-POSTS and ANSWER-TO-PLACEMENT in its own play steps at 22:29Z and 22:30Z; my additions of 22:26Z are not in them and are not written again (the worker's texts are newer and carry the yield). Nothing was posted, sent or changed on any site.",
@@ -911,7 +936,8 @@
     "2026-12-26T22:45Z supervising session, EVENING BLOCK 2026-12-26. THE OWNER SPOKE TWICE MORE IN THE AUDIT'S CHAT (11:20 and 12:17 Chicago; owner_decisions 82): audit every figure, never let missing data become zero, keep link activity, confirmed distribution and family visits apart; then capitalize on what the audit found, tour checklists and memory care searches first. DONE FOR MY PART: the two measurement lines that were mine put right (the Evanston sheet's public day and doubt; the Winnetka post's record says pending only), so the measurement checks read 0 errors, 0 to put right; the count toward the form reviews says 'up to 2, none certain'. PUBLISHED: the evening package #566 (merged 22:17Z, live 22:31Z, 302 of 302 files equal main): the memory care guide in the words families type with its own one-page visit questions, the new SNAP guide, the Evanston pages' links; announced (IndexNow 200, Search Console: two requests accepted, sitemap 167). #559 (desk cards) reviewed: two phrases are the owner's to word ('nothing sold'; a sentence about the tour line); the worker re-cut it within the hour as #567, merged 22:44Z, live with the 23:27Z publish. MAIL: both mailboxes read, nothing from a person, no tour request. FACEBOOK (22:01Z-22:08Z): hol-fm-1226 still pending in the North Shore group (so the day's Facebook arrivals on its page were the admins'); fb-wnk-1213 still pending in Winnetka; no new comment anywhere; no reply made. THE BOARD rewritten at 22:19Z with his answers of 26 Dec (line 32 new: offers to hospital and rehabilitation discharge staff, behind his employer review; the TOP's line (a) now releases four things) and the private scorecard row with the corrected figures (about 375 showings at place 75, no click; three kinds apart). A FIGURE I GAVE HIM IN THE MORNING WAS WRONG (271 showings, position 76.5: a list cut short); corrected to him in the evening message. Weekend: no cold outreach, no forms (the operator's practice). Usage 30% of the week, read between 22:01Z and 22:08Z.",
     "2026-12-26T23:53Z supervising session, EVENING BLOCK 2026-12-26, PART 3. THE PUBLISH TASK HELD THE DESK CARDS. #567 (merged 22:44Z) passed the task's check at its 23:27Z run; its session then held the publication because the supervising session's note says the supervising session merged it, and the task's text of 26 Nov publishes only the owner's own merges. #568 (the third card and the dates on two more sheets; reviewed and merged 23:49Z, before the hold was seen) stands on it. Live: main 330cc454 (package 566). The owner's later words (28 Nov) and the governance page say the supervising session's merge publishes; the task's text was never brought in line. NOT DONE, ON PURPOSE: no deploy by hand, no change to the task, its script or the note. TOLD THE OWNER AT ONCE in the chat and asked for one sentence; the question is in owner_review_needed and on the board. ALSO: Search Console's daily quota was reached with the day's twelfth request, so four pages on the choosing path are due first at the day block of 27 Dec; the worker's tasks ACQ-1826 (done: #568) and ACQ-1840 were brought up to date; ACQ-1813 was started (the script reproduces 76 passes and 22 failures on a local build; the rewriting follows on 27 Dec).",
     "2026-12-27T09:54Z supervising session, DAILY CHECK 2026-12-27. READ FIRST: the three rows named in NEXT.md's first note. RESULTS, host totals, browser class, 26 Dec 09:50Z to 27 Dec 09:50Z, the complete address list read: 276 html page loads (no referrer 208, own site 55, google 7, facebook 6); stylesheet loads 27; landed 11; assessment-started 1 (origin not known); plan-visit-form-view none; no POST on /api/plan-visit (1 GET); tagged landings sheet-evanston 4 and sheet-memory 2 (the pattern of our own sessions), g-memcare 2, g-aide 1; PDF loads: where-to-look 2, memory care visit questions 1, who-to-call 1. Tour requests 0. MAIL: both mailboxes, nothing from a person. CITATION live 09:46Z. WORKER: 26 sessions since 26 Dec 12:00Z, all closed, 20 closes for lack of work each with a stop statement, no fault. LIVE: main 3be5d41f since 00:31Z (the three desk cards answer 200); live check 09:44Z 305 of 305; IndexNow 200 for 9 addresses. MERGED: site pull request #569 at 09:51Z by the merge rule (main 5bf4b336). RULE TEXTS: 153 sentences new or changed since the baseline of 26 Dec, 7 shaped like a restriction, all written by the audit session; read; baseline accepted. MAKE: 8,398 of 10,000 operations, reset 27 Dec 18:39Z. USAGE: 39% of the week at 09:47Z. This session's push tool now runs ops/tools/public_guard.py before every push.",
-    "2026-12-27T15:49Z supervising session, DAY BLOCK 2026-12-27 (weekend: no cold outreach, no forms). READ FIRST: the three rows named in NEXT.md's first note, with their next steps; owner entries: none new since 05:50Z. MAIL (15:11Z): both mailboxes, nothing from a person, no tour request. LIVE: main 5bf4b336 (#569) since 12:31Z, live check 305 of 305 and IndexNow at 15:11Z. MERGED 15:19Z by the merge rule: site pull request #572 (#570 at f0bc70c385 and #571), main 205e64ce; LIVE 15:32Z (published by the publish task, held none); live check 306 of 306, IndexNow 200 for 7 addresses at 15:33Z; Search Console: five indexing requests accepted (ACQ-1840). From 15:32Z the card view and form view are counted anew (cloud.json, conversion_reviews). FACEBOOK: hol-lf-1227-chk submitted in the Lake Forest group at 15:41Z, held for the admins (the first post there that did not go live at once). hol-fm-1226 is published in the North Shore group. Closing lines of seven posts edited, four in the North Shore group and three in the Lake Forest group (private table, row recPJ1yI1dDCIwwXf); one of them, fb-lf-1215, went back to the admins' queue after its edit, the other six stayed published. WORKER: no task ready in the queue at 15:46Z (23 waiting on data, 5 blocked, 5 waiting on a decision); its package of the day is merged."
+    "2026-12-27T15:49Z supervising session, DAY BLOCK 2026-12-27 (weekend: no cold outreach, no forms). READ FIRST: the three rows named in NEXT.md's first note, with their next steps; owner entries: none new since 05:50Z. MAIL (15:11Z): both mailboxes, nothing from a person, no tour request. LIVE: main 5bf4b336 (#569) since 12:31Z, live check 305 of 305 and IndexNow at 15:11Z. MERGED 15:19Z by the merge rule: site pull request #572 (#570 at f0bc70c385 and #571), main 205e64ce; LIVE 15:32Z (published by the publish task, held none); live check 306 of 306, IndexNow 200 for 7 addresses at 15:33Z; Search Console: five indexing requests accepted (ACQ-1840). From 15:32Z the card view and form view are counted anew (cloud.json, conversion_reviews). FACEBOOK: hol-lf-1227-chk submitted in the Lake Forest group at 15:41Z, held for the admins (the first post there that did not go live at once). hol-fm-1226 is published in the North Shore group. Closing lines of seven posts edited, four in the North Shore group and three in the Lake Forest group (private table, row recPJ1yI1dDCIwwXf); one of them, fb-lf-1215, went back to the admins' queue after its edit, the other six stayed published. WORKER: no task ready in the queue at 15:46Z (23 waiting on data, 5 blocked, 5 waiting on a decision); its package of the day is merged.",
+    "2026-12-27T22:58Z supervising session, EVENING BLOCK 2026-12-27. READ FIRST: the newest owner entry (2026-12-27T17:13Z) and its private row, then the rows of the earlier entries with their next steps. MAIL (22:08Z and 22:39Z, both mailboxes): nothing from a person, no tour request; two notices that need the account holder (private table, the board). MERGED 22:10Z by the merge rule: site pull request #576 at cd6abc9e5f with the reader's confirmation of that head; main 9bf983b4; LIVE 22:32Z (publish task, held none); live check 306 of 306; IndexNow 200 for 164 addresses. The record of emailed questions is open (state.json, questions): 0 at 22:39Z. COUNTS since the row of 15:32Z: card view 0, form view 0 in browser class (read 22:49Z, counts filtered on each mark's path). FOUND (Netlify totals, short windows): on 27 Dec every request with a post's tag fell within minutes of an edit of that post or of the day's submission (19 tagged page requests on nine posts' tags, landed 10), none at any other hour: the platform loads a post's link itself, with a browser's name and running the page's scripts. The day's scoreboard row is corrected (6 such loads had been counted as visitors), the decision that rests on visits per post is re-read (ops/decisions_evidence.json) and the play's entry says how a post is read from now (ops/strategy/LEDGER.json, FB-LINK-POSTS). FACEBOOK: closing lines of six more posts edited (Wilmette 2, Winnetka 2, Evanston/Skokie 2; private table, row recPJ1yI1dDCIwwXf); two of them went back to their admins (fb-wil-1208, fb-wnk-1120), and the order stopped in those groups; five posts were not edited and are listed there (two by that stop, two because the text check refuses their own link, one whose Edit control is disabled). Lake Forest: both posts still with the admins. WORKER: seven sessions since 15:57Z, each closed with a stop statement, no fault; #573 passed its reader (ACQ-1813 done); 23 pages wait for the package cut of 28 Dec."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -1116,8 +1142,8 @@
     "last_scan_utc": "2026-12-08T01:46Z"
   },
   "due": {
-    "post_next": "DONE 27 Dec: hol-lf-1227-chk submitted in the Lake Forest group at 15:41Z; the group holds it for its admins (Pending). NEXT: 28 Dec Wilmette (fb-wil-1228); 29 Dec the memory care post, in Winnetka only if its admins have acted on fb-wnk-1213, otherwise the next open group; 30 Dec Rogers Park News; 2 Jan the checklist in the North Shore group (hol-fm-1226 is published there, so the group is open). Nothing new in Lake Forest while a post waits there. The pace is the operator's own, not a limit.",
-    "fb_checks": "2026-12-27T22:00Z (evening block): Lake Forest: hol-lf-1227-chk (submitted 15:41Z) and fb-lf-1215 (back in the queue after the edit of its closing): approved, pending or declined; North Shore: comments under hol-fm-1226 (published; first seen 27 Dec 15:22Z); fb-edg-1212 in Edgewater (the admins' review of a new participant); fb-wnk-1213 in Winnetka (pending since 15 Dec); comments under hol-rp-1223 and hol-wil-1221; the two posts pending since November and 2 Dec (Everything Evanston, Evanston/Skokie). The second group of edits of closing lines (private table, row recPJ1yI1dDCIwwXf). The first read of the card view and form view counted from 15:32Z. Monday 28 Dec: the weekly keyword search, with the words senior living, nursing home and rehab added.",
+    "post_next": "DONE 27 Dec: hol-lf-1227-chk submitted in the Lake Forest group at 15:41Z; still with its admins at 22:11Z. NEXT, 28 Dec: the first question post (ACQ-1866) was planned for Wilmette, where fb-wil-1208 waits with the admins since 22:17Z after an edit of its closing; Lake Forest and Winnetka have posts waiting too. The day block picks a group with nothing waiting (Chicago North Shore, Rogers Park News), reads its rules the same hour and posts only if #576 is live that hour (it is since 27 Dec 22:32Z). 29 Dec the memory care post in the next open group; 2 Jan the checklist in the North Shore group. The pace is the operator's own, not a limit.",
+    "fb_checks": "2026-12-28T15:10Z (day block): the pending lists of Lake Forest (hol-lf-1227-chk, fb-lf-1215), Wilmette (fb-wil-1208), Winnetka (fb-wnk-1213, fb-wnk-1120), Evanston/Skokie (fb-evsk-1202) and Everything Evanston (ee-costs): approved, pending or declined; a declined post is recorded and never resubmitted. Comments under hol-fm-1226 (its +48 h read: evening block of 28 Dec). fb-profile-1116: one more look for it (private table, row recPJ1yI1dDCIwwXf). The weekly keyword search, with the words senior living, nursing home and rehab added. A post's read keeps the half hour after a submission, an approval or an edit apart from later loads (ops/strategy/LEDGER.json, FB-LINK-POSTS; cloud.json, scoreboard row 2026-12-27).",
     "lead_scan": "weekly from Mon 14 Dec 2026: a keyword search inside each group (assisted living, memory care, senior living), newest first; the daily scan of the feeds is ended",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-12T15:45Z done (the re-scan PJ03 asked for): no new group to post in; records in venues and venue_discovery.verdicts_1212. Scan again only when the owner changes the area or a group changes its rules",
@@ -1130,7 +1156,7 @@
     "citation_reading": "every day: in the daily check (09:40Z) and before the first send of a day that carries the credibility line; in his Chrome",
     "announce": "2026-12-24T15:37Z done for package #480: IndexNow 200 for 10 addresses (the new dialysis guide, the rides, caregiver, move-out and Medicare guides, four guides with a new sentence, the guide list). Next: the next merged package.",
     "directory_read": "2026-12-18T15:10Z and weekly: 2-1-1 Metro Chicago record 98001918 still live with ref=ls-1205a; ls-1205a genuine visitors, assessment starts, tour-form views, tour requests and visits referred by 211metrochicago.org. Rescore at 30 and 90 days on audience, credibility, upkeep, long-term referral potential and tracking limits (owner, 11 Dec 17:45Z): zero tracked visitors alone never ends a listing or the directory work, because phone and print referrals arrive untagged.",
-    "live_check": "2026-12-27T15:33Z done for main 205e64ce (#572 = #570 and #571, live since 15:32Z): 306 of 306 files equal main, 168 pages, sitemap 167; IndexNow 200 for 7 addresses. 2026-12-27T15:11Z done for main 5bf4b336 (#569, live since 12:31Z): 305 of 305, IndexNow 200 for 32 addresses, the checklist PDF's footer read. At every block: read ops/live.json first.",
+    "live_check": "2026-12-27T22:33Z done for main 9bf983b4 (#576, live since 22:32Z): 306 of 306 files equal main, 168 pages, sitemap 167; IndexNow 200 for 164 addresses. Earlier that day: main 205e64ce (#572) at 15:33Z and main 5bf4b336 (#569) at 15:11Z. At every block: read ops/live.json first.",
     "post_read": "fb-lf-1215 at +48 h: 22 Dec 15:37Z; hol-wil-1221 at +48 h: 23 Dec 16:07Z (tagged visits, assessment starts and tour-path steps); F678 read 29 Dec",
     "sender_transition": "READ AT EVERY RUN (the owner's words of 20 Dec 15:53Z to 20:54Z and of 21 Dec 04:20Z; ops/operator/sender-transition.md is the procedure). ALL SIX GATES HAVE PASSED: 1 the operator reads the domain mailbox (20 Dec 19:27Z); 2 the worker reads it (19:42Z); 3 the domain account is signed in in the operator's Chrome profile (the owner, 21 Dec 04:20Z; at /mail/u/8/ then, and the index can change: the window's title is checked at every run); 4 the name 'Joseph Gonzales' read back; 5 hello@ delivers (20 Dec 17:35:47Z); 6 the live check (the audit, 21 Dec 04:20Z to 05:05Z, nothing sent; outreach.domain_live_check). THE GRADUAL MOVE IS ACTIVE FROM THE WEEKDAY ROUND OF 21 DEC: at most 10 of a day's first emails leave from the domain address until 50 have gone from it, then 20 until 150, 35 until 300, then all (a step only with not more than 3 in 100 returned and no Gmail warning); the rest of the day's list leaves from the Gmail account as before; existing threads, follow-ups and answers stay with the Gmail account; one email per organisation counts both mailboxes and duplicates are checked in both Sent folders; an action at a domain address carries \"sender\": \"domain\"; the first sent copy of each round is read back (the name, plain links, no signature). His signature is taken out before the guard; an error that starts with SIGNATURE blocks that send (no retry by hand, no switch of address, no loosening). Both accounts' Gmail tools are used to read only. No test email without his yes. #444 and #445 are live since 21 Dec 15:34Z: hello@ is the contact address on every page and in the privacy notice. COUNT ON THE DOMAIN ADDRESS, 21 Dec: 9 first emails sent in step 1 (15:34-15:54Z), 0 returned, 1 automatic reply, no Gmail warning; 41 more before step 2. THE ROUND KIT SINCE 21 DEC (the supervising session's own, private): each email goes through the checks ops/operator/mkbatch_send.py generates (its guard, the signature step for the domain address, the focus step, ctrl+Return, the sent check); the round's texts are stored once in the mail page and held against a checksum; a thrown check stops the batch before the send key (proved on 21 Dec). COUNT ON THE DOMAIN ADDRESS, 22 Dec: 10 more first emails (18:32-18:37Z), 19 in all, 0 returned, no Gmail warning, sender name Joseph Gonzales on every sent copy, no signature in any; 31 more before step 2. The ten were organisations on mail domains of their own, the classes nearest a family's decision first. SINCE 22 DEC the round kit also takes, for the domain address, an email whose only link is the approved credibility line (the builder's own guard with that one exception; proved by a dry run before the first send), and loads the round from a file handed to the mail page. COUNT, 23 and 24 Dec: 10 more on 23 Dec (29 in all) and 5 on 24 Dec (34 in all), none returned, no Gmail warning; 16 more before step 2.",
     "inbound_watch": "at each of the operator's four daily checks both mailboxes are read (read only) and python3 ops/operator/inbound_watch.py is run; an answer inside the standing permission goes out at that check from Gmail's own window, also on a day when cold outreach has stopped; what needs the owner goes to him at that check. An hourly check between them (6 AM to 10 PM Chicago, 'ESCG incoming mail watch') is prepared and NOT running: its recurring schedule needs the owner's approval in the app (asked 22 Dec); the operator does not build it out of single reminders (owner_decisions 2026-12-21T23:19Z)",
@@ -1193,14 +1219,14 @@
       "live_check": "ten pages fetched: the five that name Westminster Place carry the full footer and state the employment; the general pages carry the default line alone and do not mention Westminster Place; the three printables are byte-identical to main"
     },
     "last_package": {
-      "pr": 572,
-      "merged_utc": "2026-12-27T15:19Z",
-      "main": "205e64ce",
-      "head": "091daaad",
-      "tree": "3232cfc6",
-      "contains": "#570 at f0bc70c385 (after a result the card and the tour form sit in one closed row 'Ask about a tour'; general wording around it; the home page's About section; footer and heading labels) and #571 at 0435e94601 (a fourth desk card, for the tour checklist, opening the cost guide with the tag card-tour; the checklist's contract line names the law it rests on).",
-      "checks": "suites ALL GREEN 15:16Z on the exact tree (31 lines: build reproduces the tree, test.js 853, check-guides 12,807, tour reach 65, Back keeps the tour form 11, desk cards and checklist PDF tests, gate 383/383); logic hunks and every file outside _dist read; built pages compared with main as text (161 guides: one footer label; one guide loses its after-answer block; /for-organizations/ gains the card; the home page as described in #570); the result read in a browser at 390x844 from the built files, two results: row present and closed, nothing outside it names a community, opened it shows the card and then the form before the send button; the card's text, the form's texts, the consent sentence and privacy.html unchanged from main; the card view mark not sent while the row is closed; the new card's code decoded (the cost guide with ?ref=card-tour, the file's only link); the contract line matched by this session's own fetch against 210 ILCS 9/90, items (7), (8) and (20); built files naming a community: the same 8 as on main; held heads not ancestors; review comment 8123638969 passed the publishing check before it was posted",
-      "live": "live since 2026-12-27T15:32Z (ops/live.json: main 205e64ce, merge 572, held none); live check 15:33Z: 306 of 306 files equal main, 168 pages, sitemap 167; IndexNow 200 for 7 addresses at 15:33Z; Search Console: five indexing requests accepted between 15:31Z and 15:40Z (see ACQ-1840)"
+      "pr": 576,
+      "merged_utc": "2026-12-27T22:10Z",
+      "main": "9bf983b4",
+      "head": "cd6abc9e5f",
+      "tree": "07a90dac",
+      "contains": "the question line on every guide (a mail link with the guide's title as subject and a link to the privacy notice's new section), that section and two changed sentences in the privacy notice (dated 27 December 2026), one paragraph on /sourcing/, the arrival note on the two tour-form view marks and on the payment navigator's start and finish marks, and #574 and #575 (comments in served scripts and the stylesheet).",
+      "checks": "suites ALL GREEN 22:07Z on the exact tree (31 lines: build reproduces the tree, test.js 867, check-guides 12,820, tour source 35, tour reach 65, payment navigator screens, gate 383/383); the base was an ancestor; logic hunks and every file outside _dist read; built pages compared with main as text (161 guides gain the same two paragraphs and lose nothing; /sourcing/ one paragraph; privacy.html the section, two sentences, the date); the mail link read in the markup of three guides (a subject, no tag, no field, no script hook); the notice's sentence on restoring a deleted message matched against the mailbox provider's administrator help page read the same hour; the automation platform's scenarios read module by module at 22:10Z (none reads a mailbox); the reader's confirmation of the head on the operations branch; built files naming a community: the same 8, same counts; held heads not ancestors (the held draft #577 among them); review comment 8131700038 passed the publishing check before it was posted",
+      "live": "live since 2026-12-27T22:32Z (ops/live.json: main 9bf983b4, merge 576, held none); live check 22:33Z: 306 of 306 files equal main, 168 pages, sitemap 167; the line and the notice's section read on the live site; IndexNow 200 for 164 addresses at 22:33Z"
     },
     "corrections_1208": {
       "pr": 240,
@@ -1900,6 +1926,16 @@
       "contains": "24 guide pages without the tour line and with the general footer; the inspection-records guide's section reworded; 8 printables regenerated with the default line as footer; checks that hold both (check-guides.js, test.js, tools/test_printables_general.py); ROUTINE.md.",
       "checks": "suites ALL GREEN 09:49Z on the exact tree (31 suites, build reproduces the tree, test.js 840, check-guides 12,806, gate 383/383, printables test passes); the 24 pages compared with main line by line and the 8 PDFs sentence by sentence; index.html, privacy.html, app.js, /assisted-living-evanston/, /senior-living-evanston/, the independent living guide and the licensed-list guide byte for byte unchanged; built files naming the community 33 before, 8 after (the eight check-guides.js lists); held heads not ancestors; no new source host; review comment 8117331830.",
       "live": "live since 2026-12-27T12:31Z (ops/live.json: main 5bf4b336, merge 569); live check 15:11Z: 305 of 305 files equal main, 168 pages, sitemap 167; IndexNow 200 for 32 addresses at 15:12Z; the live tour checklist PDF read at 15:11Z: one page, the default line as footer, no community named, no tour line, three links (the state's assisted living page, the guide, Care Compare)"
+    },
+    "last_package_572": {
+      "pr": 572,
+      "merged_utc": "2026-12-27T15:19Z",
+      "main": "205e64ce",
+      "head": "091daaad",
+      "tree": "3232cfc6",
+      "contains": "#570 at f0bc70c385 (after a result the card and the tour form sit in one closed row 'Ask about a tour'; general wording around it; the home page's About section; footer and heading labels) and #571 at 0435e94601 (a fourth desk card, for the tour checklist, opening the cost guide with the tag card-tour; the checklist's contract line names the law it rests on).",
+      "checks": "suites ALL GREEN 15:16Z on the exact tree (31 lines: build reproduces the tree, test.js 853, check-guides 12,807, tour reach 65, Back keeps the tour form 11, desk cards and checklist PDF tests, gate 383/383); logic hunks and every file outside _dist read; built pages compared with main as text (161 guides: one footer label; one guide loses its after-answer block; /for-organizations/ gains the card; the home page as described in #570); the result read in a browser at 390x844 from the built files, two results: row present and closed, nothing outside it names a community, opened it shows the card and then the form before the send button; the card's text, the form's texts, the consent sentence and privacy.html unchanged from main; the card view mark not sent while the row is closed; the new card's code decoded (the cost guide with ?ref=card-tour, the file's only link); the contract line matched by this session's own fetch against 210 ILCS 9/90, items (7), (8) and (20); built files naming a community: the same 8 as on main; held heads not ancestors; review comment 8123638969 passed the publishing check before it was posted",
+      "live": "live since 2026-12-27T15:32Z (ops/live.json: main 205e64ce, merge 572, held none); live check 15:33Z: 306 of 306 files equal main, 168 pages, sitemap 167; IndexNow 200 for 7 addresses at 15:33Z; Search Console: five indexing requests accepted between 15:31Z and 15:40Z (see ACQ-1840)"
     }
   },
   "automation": {
@@ -11888,5 +11924,32 @@
     "niles_township": "not sent: no email address published on its own site found this session; core services are general assistance and food pantry (low fit)",
     "niles_senior_center": "already contacted E-1120-01 (vniles.com, 20 Nov); no reply; follow-up only with new useful content",
     "skokie_human_services": "still blocked B-SKOKIE-HS: phone only, Joseph's call list"
+  },
+  "questions": {
+    "about": "Emailed questions from the line on the guides. Numbers only (ops/proposals/line-f-question-answering-procedure-2026-12-25.md, point 15). A topic is one of the fixed headings, never words from a message. A day is a Chicago date. mailbox_read_utc says when the mailbox was read, so that a 0 is a read and not a gap.",
+    "line_live_utc": "2026-12-27T22:32Z",
+    "topics": [
+      "paying for care",
+      "Medicaid",
+      "Medicare",
+      "veterans' benefits",
+      "kinds of care",
+      "memory care",
+      "rights and complaints",
+      "other"
+    ],
+    "days": {
+      "2026-12-27": {
+        "arrived": 0,
+        "by_topic": {},
+        "answered": 0,
+        "answered_within_one_working_day": 0,
+        "passed_to_owner": 0,
+        "deleted_on_request": 0,
+        "mailbox_read_utc": [
+          "2026-12-27T22:39Z"
+        ]
+      }
+    }
   }
 }

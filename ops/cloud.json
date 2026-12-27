@@ -323,8 +323,9 @@
    "note_1226": "26 Dec 2026, after the audit of the figures (ops/research/metrics-audit-2026-12-26.md): the 2 on record are the two views of 16 Dec, which repeat the pattern of an automated client that was left out by hand on 15 Dec. They are counted as 'up to 2', none certain, until our own checks carry the marker ?ref=test-do-not-count. The audit's wider reading: 6 tour-form views are on file since 22 Nov (3 on 8 Dec, before this count starts) and none can be tied to a family. views_on_record stays the plain sum; a report says 'up to'.",
    "note_1227": "Window 26 Dec 09:50Z to 27 Dec 09:50Z, the complete list of addresses read: no plan-visit-form-view, no westminster-card-view; 11 landed, 1 assessment-started (its origin is not known; sessions tested pages that night). How the views are read from the deploy of site pull request #570: private table, row reclrKtKCPQDEom7D, point 9.",
    "row_deploy_utc": "2026-12-27T15:32Z",
-   "views_since_row_deploy": "not read yet",
-   "note_1227_row": "From 2026-12-27T15:32Z (main 205e64ce live; site pull request #570 inside #572) the card view and the tour-form view are marked only after a visitor opens the row 'Ask about a tour' or arrives by a tour link. Counts from before that hour are a different measure: never added to the new ones and never compared with them. The marks 25, 50 and 100 count from that hour. views_on_record, views_certain and views_up_to above belong to the time before it. The first read of the new count is the evening block of 27 Dec; until a read is entered it is 'not read', not 0."
+   "views_since_row_deploy": 0,
+   "note_1227_row": "From 2026-12-27T15:32Z (main 205e64ce live; site pull request #570 inside #572) the card view and the tour-form view are marked only after a visitor opens the row 'Ask about a tour' or arrives by a tour link. Counts from before that hour are a different measure: never added to the new ones and never compared with them. The marks 25, 50 and 100 count from that hour. views_on_record, views_certain and views_up_to above belong to the time before it. The first read of the new count is the evening block of 27 Dec; until a read is entered it is 'not read', not 0.",
+   "views_since_row_deploy_read": "READ 2026-12-27T22:49Z (Netlify totals, counts filtered on each mark's own path, from 15:32Z): browser class 0 for the card-view mark and 0 for the form-view mark. Other classes, which are sessions' checks and tools: 2 and 3. /?tour=form was requested 3 times by browser-class agents in that time without a form-view mark (2 of them in the half hour after the deploy). No POST on /api/plan-visit in the 24 hours to 22:49Z (GET 2). So 0 is a read, not a gap. Next read: the daily check of 28 Dec."
   },
   "genuine_detail_note_1218": "supervising session, 18 Dec 2026 22:1xZ: one clause of today's text followed one reader across three pages; it now gives the totals only. The owner's rule of 16 Dec: aggregate-only monitoring, no path, place, device or clock time of a single visit in any file. Counts by tag and by page are totals and stay.",
   "payment_tool": {
@@ -1759,9 +1760,9 @@
    },
    {
     "date_chicago": "2026-12-27",
-    "genuine_visitors": 18,
+    "genuine_visitors": 12,
     "by_source": {
-     "facebook": 6,
+     "facebook": 0,
      "referral": 0,
      "search": 4,
      "other": 8
@@ -1771,8 +1772,21 @@
     "tour_form_views": 0,
     "tour_requests": 0,
     "assessment_completions": 0,
-    "note": "00:00-02:15 Chicago (cse_014eaiSbdxd15nqKYZxxTi9J, Netlify totals): browser-class /styles.css 0 (stylesheet estimate 0); about 10 browser HTML loads without the stylesheet (town who-to-call pages, likely previews or text clients: not counted); 0 tour requests. A later pass adds only requests after 2026-12-27T08:15Z. | evanston_page_loads 1 to 14:40Z (cse_014eaiSaidP9BLGxkn9Q74Hm, Netlify totals: browser-class requests for /senior-living-evanston/; crawler 2, tooling 2, other 1 not counted); a later pass adds requests after 14:40Z. | 02:15-15:36 Chicago (cse_014eaiSdzYvW9x7Knqvx7joa, Netlify totals): stylesheet estimate +18 (browser /styles.css 18); facebook +6 (tagged landings fb-nsh-1126 3, fb-lf-1215 2, fb-lkf-1129 1; ESTIMATE), search +4 (google.com browser HTML referrers, ESTIMATE), other +8 (remainder); every funnel beacon in this window was automated (other/tooling class), so checklist, assessment, tour-form and request counts stay 0; 0 tour requests, 0 org replies (both inboxes: notices only).",
-    "evanston_page_loads": 1
+    "note": "00:00-02:15 Chicago (cse_014eaiSbdxd15nqKYZxxTi9J, Netlify totals): browser-class /styles.css 0 (stylesheet estimate 0); about 10 browser HTML loads without the stylesheet (town who-to-call pages, likely previews or text clients: not counted); 0 tour requests. A later pass adds only requests after 2026-12-27T08:15Z. | evanston_page_loads 1 to 14:40Z (cse_014eaiSaidP9BLGxkn9Q74Hm, Netlify totals: browser-class requests for /senior-living-evanston/; crawler 2, tooling 2, other 1 not counted); a later pass adds requests after 14:40Z. | 02:15-15:36 Chicago (cse_014eaiSdzYvW9x7Knqvx7joa, Netlify totals): stylesheet estimate +18 (browser /styles.css 18); facebook +6 (CORRECTED BELOW, automated loads after edits: tagged landings fb-nsh-1126 3, fb-lf-1215 2, fb-lkf-1129 1; ESTIMATE), search +4 (google.com browser HTML referrers, ESTIMATE), other +8 (remainder); every funnel beacon in this window was automated (other/tooling class), so checklist, assessment, tour-form and request counts stay 0; 0 tour requests, 0 org replies (both inboxes: notices only). | CORRECTION (supervising session, 2026-12-27T22:58Z): automated loads, not members' visits: the 6 landings counted above under facebook (fb-nsh-1126 3, fb-lf-1215 2, fb-lkf-1129 1) came within minutes of an edit of each post's closing lines that day. | READ (Netlify totals, browser class, short windows, each list complete on one page): on 27 Dec Chicago time every request that carried a post's tag fell into three windows around the operator's edits and the day's submission, 15:20Z to 15:32Z, 15:32Z to 16:00Z and 22:10Z to 22:49Z, and none from 06:00Z to 15:20Z or from 16:00Z to 22:10Z. | In those windows, automated loads on nine edited posts' tags: 19 tagged page requests (north-shore-happening 4 of them 2 over http, fb-nsh-1126 3, fb-lf-1215 3, fb-evsk-1125 3, north-shore-checklist 2, fb-nsh-1203 1, fb-lkf-1129 1, fb-wnk-1120 1, fb-evsk-1202 1), landed 10, viewed-tour-questions 2, and 4 more requests for the same pages in the link card's form (fbclid without a tag). | Why automated: the same link was requested several times within minutes in its typed form and its card form, over http and https, on posts that had no load for weeks, and one of the nine (fb-evsk-1202) is still waiting with its admins and has never been visible to members. | So facebook is set from 6 to 0 and genuine_visitors from 18 to 12, still an upper bound: 5 home page loads marked direct in the half hour after the deploy of 15:32Z (2 of them /?tour=form) carry no test mark and may be a session's own check. | A LATER PASS adds nothing for automated loads on these nine tags on 27 Dec (those of 22:10Z to 22:49Z on fb-wnk-1120, fb-evsk-1125 and fb-evsk-1202 are read here). | hol-fm-1226: none on 27 Dec to 22:49Z, automated or other (its one tagged page load of the first day fell between 22:50Z on 26 Dec and 06:00Z, the hours of its approval). | hol-lf-1227-chk: 1 tagged PDF request in the half hour after it was submitted, automated or the admins' own look, while the post waits with the admins.",
+    "evanston_page_loads": 1,
+    "tags_active": {
+     "fb-nsh-1126": 0,
+     "fb-nsh-1203": 0,
+     "north-shore-checklist": 0,
+     "north-shore-happening": 0,
+     "fb-lf-1215": 0,
+     "fb-lkf-1129": 0,
+     "fb-evsk-1125": 0,
+     "fb-evsk-1202": 0,
+     "fb-wnk-1120": 0,
+     "hol-fm-1226": 0,
+     "hol-lf-1227-chk": 0
+    }
    }
   ],
   "totals": {
