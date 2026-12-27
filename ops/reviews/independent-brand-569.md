@@ -24,4 +24,4 @@ python3 build-guides.py: exit 0, rebuild leaves no diff. node test.js: 840/840. 
 
 Corrections required: 0.
 Verdict: #569 matches the owner's direction as the task describes it; it can go into the morning package.
-Reader: agent in cse_014eaiSd5zp1gKSy66u8bByN (the worker session itself, which wrote no part of #569)
+Reader: session cse_014eaiSd5zp1gKSy66u8bByN (it wrote no part of #569)
