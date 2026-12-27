@@ -771,8 +771,11 @@
    "expected_tour_acquisition_value": "These sheets are what other organisations are asked to hand out. A line advertising a tour at one community, with 'where the author works', is the first thing a desk that worries about independence would see; the owner has now said it goes.",
    "executor": "worker (the PR, the PDFs, the reader) and supervising session (merging)",
    "done_when": "One review PR holds the seven generators, their PDFs and their tests; the PDF tests and check-guides.js pass; no published PDF other than the tour checklist names the employer.",
-   "status": "ready",
-   "found_utc": "2026-12-27T02:11Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-27T02:11Z",
+   "not_before_utc": "2026-12-27T03:30Z",
+   "progress": "27 Dec 2026 02:17Z (audit session): CHANGED. The generators run in the audit session's own workspace, so it builds this itself tonight, in ONE review PR together with the tour line off the 24 guides and the tour checklist's footer; the worker does NOT build it. From 03:30Z this task is the independent reader's check of that PR (its number is written here when it is open): every changed printable read against the owner's words, and that no disclosure on the pages he reviews himself was touched.",
+   "waiting_for": "the audit session's review PR (employment references off general content)"
   }
  ],
  "completed": [
