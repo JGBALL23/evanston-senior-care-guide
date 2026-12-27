@@ -2070,8 +2070,8 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
    narrow 881px to 1019px band that still is not enough, so the wordmark
    goes the way it already does under 480px: the logo and the brand link's
    aria-label stay, Start keeps its place, and nothing scrolls sideways.
-   Since 11 Dec 2026 every page carries the same six items (the owner
-   asked for one navigation on every page), so these bands apply to the
+   Since 11 Dec 2026 every page carries the same six items (one
+   navigation on every page), so these bands apply to the
    guides, the library and the search landing page exactly as to home. */
 .nav__short { display: none; }
 @media (min-width: 881px) and (max-width: 1139px) {
@@ -2085,7 +2085,7 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 }
 
 /* ============================================================
-   EDUCATIONAL DIAGRAMS  (approved 2026-10-19)
+   EDUCATIONAL DIAGRAMS  (since 2026-10-19)
    HTML/CSS, never SVG. A 760-wide SVG scales its own text down
    with the viewport — five tiles become 60px wide on a 375px
    phone. CSS reflows instead. Real text stays selectable,
@@ -2355,8 +2355,8 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 
 /* ---------- INDEPENDENT LIVING ON A NO-CARE RESULT ----------
    Rewritten 2026-10-26. The first version was accurate and buried: three
-   paragraphs of explanation below a "worth doing anyway" block, so the
-   owner finished the live assessment and never saw it.
+   paragraphs of explanation below a "worth doing anyway" block, so a
+   visitor could finish the assessment and never see it.
 
    It now sits directly under the conclusion with its own eyebrow, a
    heading at result weight, three short lines and two real buttons. The
@@ -2395,7 +2395,7 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 }
 
 /* ---------- TWO WAYS TO GO FROM HERE ----------
-   Workflow #4. Two plain anchors, server-rendered, no JavaScript -- guide
+   Two plain anchors, server-rendered, no JavaScript -- guide
    pages load nav.js only, and shipping the assessment engine to twelve SEO
    pages just to show two links would not be a small fix. Each carries its
    pathway in the query string so the beacon fires on arrival. */
@@ -2422,7 +2422,7 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 }
 
 /* ---------- INQUIRY FORM: REACH ----------
-   Workflow #4 refinement. The introduction block used to sit between the
+   The introduction block used to sit between the
    interest dropdown and the first contact field, where it measured about
    675px on a 390px viewport and pushed First name to 1199px down an 844px
    screen. The disclosures that change what happens to someone's data stay
@@ -2453,7 +2453,7 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 }
 
 
-/* ---------- WORKFLOW #5: PAYMENT NAVIGATOR ----------
+/* ---------- PAYMENT NAVIGATOR ----------
    Optional and separate from the care assessment. Built for a reader in
    their seventies on a phone: one question at a time, full-width choices
    at least 50px tall, the chosen answer visibly marked, real buttons for
@@ -2731,7 +2731,7 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 }
 
 
-/* Free tour checklist download (owner, 2026-11-11): the homepage's tour
+/* Free tour checklist download (since 2026-11-11): the homepage's tour
    section and three guides. A plain link drawn as an outlined row, never a
    .btn, so the gold assessment button stays the only primary action. 44px
    tall to tap; the note sits under it on every screen width. */
@@ -2808,7 +2808,7 @@ main { overflow-wrap: break-word; }
   body.paynav-printing #paying-nav-widget a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 10pt; }
 }
 .paynav__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-/* Pay plan, supervising review round 1 (13 Dec 2026): short names and gists, later calls as rows, smaller print. */
+/* Pay plan (13 Dec 2026): short names and gists, later calls as rows, smaller print. */
 .paynav__gist { font-size: 17px; line-height: 1.45; color: var(--ink-soft); font-weight: 400; }
 .paynav__checks { font-size: 18px; }
 .paynav__ask-for { padding-left: 22px; }
@@ -2880,7 +2880,7 @@ main { overflow-wrap: break-word; }
   .paynav__block h4, .paynav__worksheet h4 { font-size: 20px; line-height: 1.3; }
 }
 @media (max-width: 420px) {
-  /* The six part labels run in with their text on a phone (M2: a shorter plan). */
+  /* The six part labels run in with their text on a phone (a shorter plan). */
   .paynav__part h5 { display: inline; margin: 0 6px 0 0; }
   .paynav__part p { display: inline; }
 }
@@ -2894,14 +2894,14 @@ main { overflow-wrap: break-word; }
   .paynav__group h4 { margin: 10px 0 2px; }
   .paynav__list li { margin: 2px 0; }
 }
-/* Pay plan, supervising review round 2 (13 Dec 2026), R3: the printed plan
+/* Pay plan (13 Dec 2026): the printed plan
    stands on its own. A closed option prints its "How to start" under its
    row; "Set aside for now" is left off the printout. */
 .paynav__print-start { display: none; }
 @media print {
   body.paynav-printing details.paynav__res:not([open]) + .paynav__print-start { display: block; font-size: 9.5pt; line-height: 1.3; margin: 0 0 4pt; padding: 0 4px; }
   body.paynav-printing [data-block="set-aside"] { display: none !important; }
-  /* Four letter pages at most (R3(d)): the worksheet stays whole on the
+  /* Four letter pages at most: the worksheet stays whole on the
      first page, and the links print on one line. */
   body.paynav-printing .paynav__worksheet { break-inside: avoid; margin-top: 6pt; }
   body.paynav-printing .paynav__worksheet h4 { font-size: 11pt; margin: 0 0 2pt; }
@@ -2911,14 +2911,14 @@ main { overflow-wrap: break-word; }
   body.paynav-printing .paynav__links a { display: inline; margin: 0 8pt 0 0; padding: 0; min-height: 0; }
   body.paynav-printing .paynav__call { margin: 0 0 4pt; padding: 4pt 6pt; }
 }
-/* Reader check of e71b74f (13 Dec 2026), P1: on paper a guide link prints
+/* 13 Dec 2026: on paper a guide link prints
    its full address, and the site's address prints once at the end. */
 .paynav__print-site { display: none; }
 @media print {
   body.paynav-printing #paying-nav-widget a[href^="/"]::after { content: " (evanstonseniorcareguide.com" attr(href) ")"; font-size: 9pt; }
   body.paynav-printing .paynav__print-site { display: block; font-size: 8.5pt; margin-top: 4pt; }
 }
-/* Supervising review, round 3 (13 Dec 2026): on a phone a closed call row put
+/* 13 Dec 2026: on a phone a closed call row put
    its chevron on a line of its own above the name. The call row now lays out
    like the option rows: the chevron floats, the name runs beside it, and the
    number follows without being split. */
@@ -2928,7 +2928,7 @@ main { overflow-wrap: break-word; }
 .paynav__call-row > summary .paynav__phone { display: inline-block; }
 
 /* ==========================================================================
-   FRONT DOOR: proposal of 25 Dec 2026, for the owner's review.
+   FRONT DOOR (25 Dec 2026).
    The home page opens on the family's task (find senior living in Evanston)
    and one choice, the kind of care. /senior-living-evanston/ is the page the
    choice leads to: every community with an Evanston address, by kind of

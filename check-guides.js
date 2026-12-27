@@ -2846,7 +2846,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
 })();
 
 (function servedCommentsSayWhatTheCodeDoes() {
-  /* Every comment in a served .html or .js file reaches every visitor's
+  /* Every comment in a served .html, .js or .css file reaches every visitor's
      browser. A comment there says what the code does and why, in technical
      terms. It does not say who asked for, decided or reviewed something, and
      it carries no work-tracking reference: no session id, no task or project
@@ -2901,6 +2901,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     return out;
   };
   const htmlComments = (src) => (src.match(/<!--[\s\S]*?-->/g) || []);
+  const cssComments = (src) => (src.match(/\/\*[\s\S]*?\*\//g) || []);
   const offending = (comments) => comments.filter((t) => WORDING.some((re) => re.test(t)));
   /* The check must be able to fail. */
   check("served comments: the wording check catches what it is meant to catch",
@@ -2913,18 +2914,20 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     offending(jsComments("/* Brief: version 2 of the plan */")).length === 1 &&
     offending(jsComments("/* specification on the drafts branch */")).length === 1 &&
     offending(jsComments("const u = \"https://x.org/ops/a\"; const r = /ACQ-1/; /* plain note */")).length === 0 &&
+    offending(cssComments(".a { color: red; } /* Pay plan, supervising review round 1 */")).length === 1 &&
+    offending(cssComments(".a { color: red; } /* the bar stays above the fold */")).length === 0 &&
     offending(htmlComments("<!-- ============ NAV ============ -->")).length === 0);
   const walkServed = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
-    e.isDirectory() ? walkServed(path.join(d, e.name)) : (/\.(html|js)$/.test(e.name) ? [path.join(d, e.name)] : []));
+    e.isDirectory() ? walkServed(path.join(d, e.name)) : (/\.(html|js|css)$/.test(e.name) ? [path.join(d, e.name)] : []));
   const files = walkServed(DIST).map((f) => path.relative(DIST, f).split(path.sep).join("/"))
     .filter((f) => HELD_OUT.indexOf(f) === -1);
   const found = [];
   files.forEach((f) => {
     const src = read(path.join(DIST, f));
-    const comments = /\.js$/.test(f) ? jsComments(src) : htmlComments(src);
+    const comments = /\.js$/.test(f) ? jsComments(src) : /\.css$/.test(f) ? cssComments(src) : htmlComments(src);
     offending(comments).forEach((t) => found.push(f + ": " + t.slice(0, 80).replace(/\s+/g, " ")));
   });
-  check("served comments: no comment in a served .html or .js file says who asked, decided or reviewed, or carries a work-tracking reference",
+  check("served comments: no comment in a served .html, .js or .css file says who asked, decided or reviewed, or carries a work-tracking reference",
     files.length > 100 && found.length === 0, found.slice(0, 5).join(" | ") + (found.length > 5 ? " | +" + (found.length - 5) : ""));
 })();
 
