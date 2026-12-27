@@ -920,7 +920,8 @@ def outcome_for_make(text, a, seen=None):
         return t_ + m_
     # Too long: the first clause is shortened and "; stopped: <reason>; resume: <condition>" is kept whole where it
     # fits, because Make's usage-limit watch looks for the stop reason in this text.
-    i_ = t_.rfind("; stopped:")
+    ends_ = [m2_.start() for m2_ in re.finditer(r"[;.]\s*stopped:", t_, re.I)]      # "; stopped:" and ". Stopped:" alike
+    i_ = ends_[-1] if ends_ else -1
     if i_ > 0 and len(t_) - i_ <= room_ - 20:
         return short(t_[:i_], room_ - (len(t_) - i_)) + t_[i_:] + m_
     return short(t_, room_) + m_
