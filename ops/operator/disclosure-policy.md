@@ -38,7 +38,7 @@ What was sent or posted before 27 Dec 01:56 UTC stays as it is: an email cannot 
 | 24 general guides | a tour line with "where I work"; a footer naming the employer | no tour line; the default line alone |
 | Inspection-records guide | a passage saying who wrote it and where he works | "Check every community the same way" |
 | Tour checklist and seven sheets | footers naming the employer; a tour line with a link | the default line; no tour line, no tour link |
-| Prepared posts | 8 ready with the employment sentence | 4 rewritten to the default line; 4 on hold for a rewrite |
+| Prepared posts | 8 ready with the employment sentence | all 8 rewritten the same night (4 by the audit session, 4 by the worker): the default line, #affiliated where a group's rule asks for a tag, the checklist PDF instead of the tour section |
 | The operator's recipes (send-pass.txt, form-pass.txt, facebook-operator.md, README.md) | the sentence "MUST stand" at a tour path; Facebook templates with the sentence and #employed | no sentence; a text that names the employer or links the tour request is not sent; #affiliated |
 | disclosure_check.py | asked for the sentence wherever a text linked a tour path, the home page and the checklist included | fails a general text that names the employer or links the tour request; the home page and the checklist are general links |
 
