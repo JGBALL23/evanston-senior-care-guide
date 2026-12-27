@@ -35568,6 +35568,89 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "nursing-home-care-plan-meeting-family",
+        "reviewed": "2026-12-27",
+        "title": "The Nursing Home Care Plan Meeting: Can the Family Be There and Ask for Changes?",
+        "h1": "Can we be at our parent's care plan meeting at the nursing home and ask for changes?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, the resident has the right to take "
+                 "part in the care plan, to say who should be included, to ask for meetings and to ask "
+                 "for revisions. When the plan is made and reviewed, and what the home must do."),
+        "intent": "nursing home care plan meeting family attend request changes care conference resident representative interdisciplinary team 7 days 21 days quarterly review illinois parent",
+        "bridge": ("A better care plan improves the care where your parent lives now; it does not "
+                   "answer whether a different setting would suit them better."),
+        "answer": ("<strong>Yes, if your parent wants you there or you act as their "
+                   "representative.</strong> The federal rule for nursing homes that take Medicare or "
+                   "Medicaid gives the resident the right to participate in the planning process, "
+                   "&ldquo;including the right to identify individuals or roles to be included in the "
+                   "planning process, the right to request meetings and the right to request revisions "
+                   "to the person-centered plan of care.&rdquo; The plan must be developed within 7 days "
+                   "after the comprehensive assessment and, for a new resident, no more than 21 days "
+                   "after admission, and reviewed after each later assessment."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>These are 42 CFR 483.10(c)(2) and (3) and 483.21(b)(2), as CMS prints them in its "
+                "guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, issued "
+                "23 July 2025; the tags surveyors cite are F553 and F657). They apply to nursing homes "
+                "that take Medicare or Medicaid. They are not the rules for assisted living, and they "
+                "do not cover an Illinois nursing home that takes neither Medicare nor Medicaid; the "
+                "sources on this page do not say what those homes must do. IDPH says: &ldquo;The "
+                "Department&rsquo;s Bureau of Long-term Care is responsible for making sure nursing homes "
+                "comply with the provisions of the state Nursing Home Care Act.&rdquo; This page does not "
+                "cover that Act.</p>",
+            ]),
+            ("What the resident has the right to", [
+                "<p>The rule lists the right to participate in the development and implementation of the "
+                "person-centered plan of care, including:</p>",
+                "<ul>"
+                "<li>to take part in the planning process, to name the people or roles to be included, "
+                "to ask for meetings and to ask for revisions;</li>"
+                "<li>to take part in setting the goals and the type, amount, frequency and duration of "
+                "care;</li>"
+                "<li>&ldquo;The right to be informed, in advance, of changes to the plan of "
+                "care.&rdquo;;</li>"
+                "<li>to receive the services and items in the plan;</li>"
+                "<li>&ldquo;The right to see the care plan, including the right to sign after "
+                "significant changes to the plan of care.&rdquo;</li>"
+                "</ul>",
+                "<p>The facility must tell the resident of the right to participate and support it, and "
+                "the planning process must &ldquo;Facilitate the inclusion of the resident and/or "
+                "resident representative.&rdquo;</p>",
+            ]),
+            ("When the plan is made, and who makes it", [
+                "<p>The comprehensive care plan must be developed within 7 days after the comprehensive "
+                "assessment is completed; CMS&rsquo;s guidance adds that for a newly admitted resident it "
+                "must be completed &ldquo;no more than 21 days after admission.&rdquo; It is prepared by "
+                "an interdisciplinary team that includes the attending physician, a registered nurse and "
+                "a nurse aide responsible for the resident, a member of the food and nutrition staff, "
+                "and, to the extent practicable, the resident and the resident representative. If their "
+                "participation is found not practicable, an explanation must be put in the medical "
+                "record. The team reviews and revises the plan after each assessment, including the "
+                "quarterly reviews.</p>",
+            ]),
+            ("What the home should do to include you", [
+                "<p>CMS tells surveyors that staff must support and encourage participation, and that this "
+                "may include &ldquo;providing sufficient notice in advance of the meeting&rdquo;, holding "
+                "meetings when the resident is functioning best, and scheduling them to accommodate a "
+                "representative, &ldquo;such as conducting the meeting in-person, via a conference call, "
+                "or video conferencing&rdquo;. It also says the rules do not require the facility to "
+                "provide a treatment the resident or family asks for that the resident&rsquo;s physician "
+                "deems inappropriate for the resident&rsquo;s medical condition.</p>",
+                "<p>Whether you take part for your parent depends on what they want or on the authority "
+                "you hold: a resident who has not been found incompetent by a court can name a "
+                "representative, and the representative exercises the rights delegated to them. For a "
+                "power of attorney for health care, see "
+                "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">the Illinois advance "
+                "directive and power of attorney guide</a>. If the home does not include you or answer "
+                "your requests, see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a> and "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">Illinois nursing home "
+                "resident rights</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -35949,6 +36032,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # nursing-home-care-plan-meeting-family (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "nursing-home-care-plan-meeting-family": [
+        "nursing-home-fall-notify-family-rule",
+        "nursing-home-grievance-written-decision",
+        "nursing-home-records-copy-family-illinois"],
     # nursing-home-records-copy-family-illinois (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-records-copy-family-illinois": [
         "nursing-home-fall-notify-family-rule",
@@ -38534,6 +38622,11 @@ CARDS = {
         "A copy of your parent's nursing home chart?",
         "How fast a nursing home must let the resident see and copy records, what it may "
         "charge, and asking as a representative."),
+    "nursing-home-care-plan-meeting-family": (
+        "Checking a community",
+        "The care plan meeting: can the family be there?",
+        "In a nursing home that takes Medicare or Medicaid: the right to take part, ask for "
+        "meetings and revisions, and when the plan is made."),
 }
 
 
