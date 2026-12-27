@@ -35400,6 +35400,88 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "nursing-home-fall-notify-family-rule",
+        "reviewed": "2026-12-27",
+        "title": "Parent Fell in the Nursing Home: Did They Have to Tell You? The Federal Notification Rule",
+        "h1": "My parent fell in the nursing home. Did they have to call us?",
+        "desc": ("The federal rule for nursing homes that take Medicare or Medicaid: whom the home must "
+                 "inform after an injury or a significant change, who counts as the resident's "
+                 "representative, and what to do if no one called."),
+        "intent": "nursing home fall did not notify family must call family change in condition injury notification rule resident representative power of attorney f580 illinois parent",
+        "bridge": ("Knowing who must be told after a fall is a different question from knowing whether "
+                   "your parent now needs a different level of care."),
+        "answer": ("<strong>After a fall with an injury that may need a doctor, a nursing home that "
+                   "takes Medicare or Medicaid must tell your parent, consult their doctor and notify "
+                   "their representative at once.</strong> The federal rule for nursing homes "
+                   "that take Medicare or Medicaid says the facility &ldquo;must immediately inform the "
+                   "resident; consult with the resident&rsquo;s physician; and notify, consistent with "
+                   "his or her authority, the resident representative(s)&rdquo; when there is an accident "
+                   "that results in injury and has the potential for requiring physician intervention, a "
+                   "significant change in condition, a need to alter treatment significantly, or a "
+                   "decision to transfer or discharge. Whether you are the person to be called depends "
+                   "on whether you are your parent&rsquo;s resident representative."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and where it comes from", [
+                "<p>This is 42 CFR 483.10(g)(14), &ldquo;Notification of Changes&rdquo;, as CMS prints it "
+                "in its guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, "
+                "issued 23 July 2025; the tag surveyors cite is F580). It applies to nursing homes that "
+                "take Medicare or Medicaid, which is what Appendix PP covers. It is not the rule for "
+                "assisted living, and it does not cover an Illinois nursing home that takes neither "
+                "Medicare nor Medicaid. The sources on this page do not say what those homes must do "
+                "after a fall. IDPH says: &ldquo;The Department&rsquo;s Bureau of Long-term Care is "
+                "responsible for making sure nursing homes comply with the provisions of the state "
+                "Nursing Home Care Act.&rdquo; This page does not cover that Act.</p>",
+                "<p>The facility must immediately inform the resident, consult the resident&rsquo;s "
+                "physician and notify the resident representative when there is:</p>",
+                "<ul>"
+                "<li>&ldquo;An accident involving the resident which results in injury and has the "
+                "potential for requiring physician intervention&rdquo;;</li>"
+                "<li>a significant change in the resident&rsquo;s physical, mental, or psychosocial "
+                "status, which the rule describes as a deterioration in either life-threatening "
+                "conditions or clinical complications;</li>"
+                "<li>a need to alter treatment significantly, which means stopping a treatment because "
+                "of adverse consequences or starting a new one;</li>"
+                "<li>a decision to transfer or discharge the resident from the facility.</li>"
+                "</ul>",
+                "<p>The rule also says the facility must &ldquo;promptly notify&rdquo; the resident and "
+                "the representative of a change in room or roommate, and must record and periodically "
+                "update the representative&rsquo;s mailing and email address and phone number.</p>",
+            ]),
+            ("Are you the person who must be called?", [
+                "<p>The rule names the &ldquo;resident representative(s)&rdquo;, &ldquo;consistent with "
+                "his or her authority&rdquo;. The federal definition includes a person your parent chose "
+                "to act for them or to receive notifications; a person authorized by law, &ldquo;including "
+                "but not limited to agents under power of attorney, representative payees, and other "
+                "fiduciaries&rdquo;; and a court-appointed guardian or conservator. It adds that nothing in "
+                "it expands a representative&rsquo;s authority beyond what your parent, the law or a "
+                "court gave.</p>",
+                "<p>CMS&rsquo;s guidance goes further than the bare rule: &ldquo;Even when a resident is "
+                "mentally competent, his or her designated resident representative or family, as "
+                "appropriate, should be notified of significant changes in the resident&rsquo;s health "
+                "status because the resident may not be able to notify them personally, especially in the "
+                "case of sudden illness or accident.&rdquo; So ask the nursing home, in writing, whom it "
+                "has on file as your parent&rsquo;s representative and which phone number and email it "
+                "will use. If your parent can still choose, they can name you; for a power of attorney for "
+                "health care in Illinois, see "
+                "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">the Illinois advance "
+                "directive and power of attorney guide</a>.</p>",
+            ]),
+            ("If a fall happened and no one called", [
+                "<p>Ask the nursing home what happened, when it was found, whether the doctor was "
+                "consulted and when the representative was told, and write down the answers. If the "
+                "answer does not satisfy you, a complaint can go to the state&rsquo;s inspectors. The "
+                "Illinois Department of Public Health says its &ldquo;24-hour a day Nursing Home "
+                "Hotline (800-252-4343)&rdquo; takes calls, and that its surveyors carry out complaint "
+                "investigations. See also "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>. For your parent&rsquo;s other rights in the home, see "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">Illinois nursing home "
+                "resident rights</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -35781,6 +35863,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # nursing-home-fall-notify-family-rule (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "nursing-home-fall-notify-family-rule": [
+        "nursing-home-records-copy-family-illinois",
+        "nursing-home-care-plan-meeting-family",
+        "illinois-nursing-home-resident-rights"],
     # nursing-home-resident-trust-account-rules (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-resident-trust-account-rules": [
         "nursing-home-medicaid-what-they-can-charge-illinois",
@@ -38346,6 +38433,11 @@ CARDS = {
         "Your parent's money in the resident account",
         "In a nursing home that takes Medicare or Medicaid: deposits are optional, statements, "
         "cash on request, the Medicaid warning, and the bond."),
+    "nursing-home-fall-notify-family-rule": (
+        "Checking a community",
+        "A fall in the nursing home: did they have to call?",
+        "Whom a nursing home that takes Medicare or Medicaid must tell after an injury or a "
+        "significant change, and who counts as your parent's representative."),
 }
 
 
