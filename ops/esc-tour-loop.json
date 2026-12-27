@@ -51028,7 +51028,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbCEZCXtdGonSz9XaM",
-   "utc": "2026-12-27T23:44Z",
+   "utc": "2026-12-27T23:45Z",
    "since_utc": "2026-12-27T22:42Z",
    "stock_ready_start": 65,
    "productive_min": 25,
@@ -51043,9 +51043,13 @@
    ],
    "time_s": {
     "tasks": 3637,
-    "planning": 138
+    "planning": 171
    },
-   "mark_utc": "2026-12-27T23:44:55Z"
+   "mark_utc": "2026-12-27T23:45:28Z",
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-27T23:45Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
@@ -62491,9 +62495,9 @@
     "open_prs": [],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T15:28Z",
-    "last_plan_result": "27 Dec 15:5xZ: DEMAND.md Open holds 2 (room 1). Checked every query of the payload's Search Console read (23 Nov-20 Dec) against live slugs and build-guides.py on drafts: each has a page (caregiver support evanston -> caregiver-support-groups-evanston; home care agency reporting -> report-illinois-…",
-    "last_plan_run": "cse_014eaiSatG4JT69td9RhtXGP"
+    "last_planned_utc": "2026-12-27T23:45Z",
+    "last_plan_result": "27 Dec 23:4xZ: DEMAND.md Open holds 2 (assisted living contract and responsible party, 24 Dec; senior exemption when the house is empty, 25 Dec); the choosing questions read today (build order 4, 68 local results pages) map to live pages, to those open topics or to rows that need ilga.gov text, whi…",
+    "last_plan_run": "cse_014eaiSbCEZCXtdGonSz9XaM"
    },
    {
     "id": "search",
@@ -62550,9 +62554,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T02:58Z",
-    "last_plan_result": "27 Dec 02:5xZ: 28-day outcomes: 130 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; 2 genuine views on the owner's 25/50/100 review rule, so no step is redesigned from conversion numbers (16 Dec). The one measured gap, arrival channel on the tour-form view, is owner line C …",
-    "last_plan_run": "cse_014eaiSbWnFzc73U8wmVXmFm",
+    "last_planned_utc": "2026-12-27T23:45Z",
+    "last_plan_result": "27 Dec 23:4xZ: outcomes 21-27 Dec: 0 tour-form views, 0 assessment starts, 0 inquiries, so no measured step to repair; the emailed-question line from #576 went live today and has no reading yet; the tour form and assessment are held until the owner's reviews at 25 genuine views. Queued conversion i…",
+    "last_plan_run": "cse_014eaiSbCEZCXtdGonSz9XaM",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -63048,6 +63052,8 @@
    }
   ],
   "log": [
+   "2026-12-27T23:45Z conversion +0: 27 Dec 23:4xZ: outcomes 21-27 Dec: 0 tour-form views, 0 assessment starts, 0 inquiries, so no measured step to repair; the emailed-question line from #576 went…",
+   "2026-12-27T23:45Z demand +0: 27 Dec 23:4xZ: DEMAND.md Open holds 2 (assisted living contract and responsible party, 24 Dec; senior exemption when the house is empty, 25 Dec); the choosing …",
    "2026-12-27T23:12Z build +0: 27 Dec 23:2xZ: candidates from Search Console queries on file and the build order: every query with impressions maps to a live guide or a queued task; build or…",
    "2026-12-27T23:12Z search +0: 27 Dec 23:2xZ: crawl of the live sitemap (167 URLs, all 200): one h1 each, canonical matches, no noindex, no duplicate titles; only /guides/ (desc 167 chars) a…",
    "2026-12-27T20:54Z publish +0: Publish lane: the 18 reader-passed pages are on branch claude/publish-batch-20261227-1 (e7755df). ACQ-1890 (waiting until the 28 Dec cut) holds the one decisio…",
@@ -63085,9 +63091,7 @@
    "2026-12-26T21:00Z conversion +0: Walked the three landings of the next Facebook checklist and memory care posts (27 Dec /#tour, 29 Dec memory-care-evanston, 2 Jan checklist PDF) live at 390/12…",
    "2026-12-26T19:58Z distribution +0: Read opportunity_map (8 act items, all with prepared handoffs or owner lines: W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, …",
    "2026-12-26T19:58Z search +0: Read the Make Search Console payload (read 23 Dec, 23 Nov-20 Dec; already on file as search_console row of 23 Dec) and the live titles/descriptions of the thre…",
-   "2026-12-26T18:21Z distribution +0: Distribution map: 6 act items are all old handoffs already prepared (W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry); no new m…",
-   "2026-12-26T18:21Z search +0: Search Console 23 Nov-20 Dec (fire payload) checked against live titles: the local choosing searches are ACQ-1840/PR #564; the largest statewide cluster (Medic…",
-   "2026-12-26T17:47Z technical +0: 26 Dec 17:5xZ, after today's 14:06Z package merge (#556): live sitemap 166 URLs all 200; 19 linked non-sitemap internal targets all 200; robots ok; sitemap equ…"
+   "2026-12-26T18:21Z distribution +0: Distribution map: 6 act items are all old handoffs already prepared (W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry); no new m…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
