@@ -49522,7 +49522,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaYYeVoSfcHphYF8sS",
-   "utc": "2026-12-27T17:35Z",
+   "utc": "2026-12-27T17:37Z",
    "since_utc": "2026-12-27T16:57Z",
    "stock_ready_start": 65,
    "productive_min": 36,
@@ -49531,9 +49531,14 @@
     "pr:#575"
    ],
    "time_s": {
-    "tasks": 2302
+    "tasks": 2302,
+    "planning": 135
    },
-   "mark_utc": "2026-12-27T17:35:22Z"
+   "mark_utc": "2026-12-27T17:37:37Z",
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-27T17:37Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -60894,10 +60899,10 @@
     ],
     "owner_open": 14,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T02:38Z",
-    "last_plan_result": "Second pass. Candidate from ACQ-1853 and the reader's check of #569: a desk card for the tour checklist, left out on 26 Dec only because the sheet needed the employment sentence; the checklist is the hook with the best record (audit of 26 Dec). Passed the gate as ACQ-1854 (3x3/2), waiting on #569's…",
+    "last_planned_utc": "2026-12-27T17:37Z",
+    "last_plan_result": "27 Dec 17:4xZ: this session built two review PRs (#574 served script comments, #575 served stylesheet comments, both reader-verified). No new demand evidence since the 15:28Z demand plan (no new Search Console read, DEMAND.md unchanged); line F and the channel tag are being built by the audit sessi…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSd5zp1gKSy66u8bByN"
+    "last_plan_run": "cse_014eaiSaYYeVoSfcHphYF8sS"
    },
    {
     "id": "publish",
@@ -60958,9 +60963,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T15:57Z",
-    "last_plan_result": "Looked at the fire payload's Search Console rows (read 23 Dec, period 23 Nov-20 Dec: older than the 24 Dec read on file) against the queue and completed tasks. Largest rows: does-medicare-pay-for-senior-care 969 impr pos 45.7 (reworked in #452/#474/#522 since 21 Dec: measure, no new evidence), va-c…",
-    "last_plan_run": "cse_014eaiSchnqMp4vmoYdLVbqC"
+    "last_planned_utc": "2026-12-27T17:37Z",
+    "last_plan_result": "27 Dec 17:4xZ: the fire payload's Search Console read (period to 20 Dec) checked again for queries with impressions and no click: the Medicare and assisted living family (does-medicare-pay-for-senior-care 969 impressions, 0 clicks, position 45.7) is covered by the split pages of #522 (play PAYER-PA…",
+    "last_plan_run": "cse_014eaiSaYYeVoSfcHphYF8sS"
    },
    {
     "id": "technical",
@@ -61488,6 +61493,8 @@
    }
   ],
   "log": [
+   "2026-12-27T17:37Z build +0: 27 Dec 17:4xZ: this session built two review PRs (#574 served script comments, #575 served stylesheet comments, both reader-verified). No new demand evidence s…",
+   "2026-12-27T17:37Z search +0: 27 Dec 17:4xZ: the fire payload's Search Console read (period to 20 Dec) checked again for queries with impressions and no click: the Medicare and assisted liv…",
    "2026-12-27T15:57Z search +0: Looked at the fire payload's Search Console rows (read 23 Dec, period 23 Nov-20 Dec: older than the 24 Dec read on file) against the queue and completed tasks.…",
    "2026-12-27T15:28Z demand +0: 27 Dec 15:5xZ: DEMAND.md Open holds 2 (room 1). Checked every query of the payload's Search Console read (23 Nov-20 Dec) against live slugs and build-guides.py…",
    "2026-12-27T15:28Z technical +0: 27 Dec 15:4xZ: crawl of live sitemap (167 URLs) and every internal href on them (20 extra targets): all 200, robots.txt 200; no defect on a page visitors reach…",
@@ -61525,9 +61532,7 @@
    "2026-12-26T16:51Z publish +0: 26 Dec 17:1xZ: matched every ops/reviews packet marked publish-ready against the live sitemap (166 URLs) and the 38 open pull requests. 18 not in the sitemap: …",
    "2026-12-26T16:50Z search +0: 26 Dec 17:0xZ: crawled all 166 sitemap URLs live: every one 200, self-canonical, one h1, a description, structured data, no noindex, no duplicate titles; 165 o…",
    "2026-12-26T16:34Z demand +1: 26 Dec 16:4xZ: read demand study 2's build order against main and the queue: rows 1,3,4,5,6,7,8,9,10 are built or live; row 2 waits for 1 Jan 2027 (ACQ-1787); …",
-   "2026-12-26T16:29Z partnerships +0: Ranked first (56 organisation replies in 28 days). Its open work was ACQ-1811's second half, whose condition (the Evanston page live) came true at 15:17Z, so i…",
-   "2026-12-26T16:18Z distribution +1: Looked at the next step of the first-five play (ACQ-1830): 13 answerer notes for 28 Dec onward still offer the Evanston page only on the email's tag. One task …",
-   "2026-12-26T15:17Z distribution +1: 26 Dec 15:2xZ: read ACQ-1811, 1819, 1820 and the stock (every class used up; 9 desks among the answerers, 0 visits on their tags). Passed: the desk card in the…"
+   "2026-12-26T16:29Z partnerships +0: Ranked first (56 organisation replies in 28 days). Its open work was ACQ-1811's second half, whose condition (the Evanston page live) came true at 15:17Z, so i…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
