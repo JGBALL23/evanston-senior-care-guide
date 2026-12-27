@@ -49681,21 +49681,19 @@
    "utc": "2026-12-27T18:28Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
     "post_text:ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1",
     "pr:PR #578 (head 8770d3a4); ops/growth.json question_line on 22 items, commit 5e27a54",
-    "email_draft:ops/proposals/question-line-answerers-2027-01.md; growth.json q-0104hco, q-0105ltco, q-0105dhh"
+    "email_draft:ops/proposals/question-line-answerers-2027-01.md; growth.json q-0104hco, q-0105ltco, q-0105dhh",
+    "lab:operations built packet:ops/tools/stock_check.py"
    ],
    "time_s": {
     "tasks": 877,
-    "planning": 55
+    "planning": 55,
+    "lab": 83
    },
-   "mark_utc": "2026-12-27T18:27:32Z",
-   "current": {
-    "what": "discover:operations",
-    "since_utc": "2026-12-27T18:28Z"
-   }
+   "mark_utc": "2026-12-27T18:28:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -82701,10 +82699,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-26T17:49Z",
-     "run": "cse_014eaiSbyAGH61nqh5ySWa3T",
+     "last_utc": "2026-12-27T18:28Z",
+     "run": "cse_014eaiSc2qXwuceBnybbNvx2",
      "project": null,
-     "result": "Lab look, lens operations, 26 Dec 2026 17:5x-18:1xZ, cse_014eaiSbyAGH61nqh5ySWa3T. Yesterday's change judged: none in planner/improve/log under test since 23 Dec. Costliest habit of the last day found in this session's own work: four reports gave '28 days' three meanings (helper and verify_funnel 108, metrics_check and scorecard 109), so every number in a report had to be reconciled by hand before use (ACQ-1837 itself spent a third of its time on it). Fixed: verify_funnel, metrics_check and scorecard now use the helper's window (28 Chicago days ending today, a date without a row counted unrea…",
+     "result": "Lab, lens operations, 27 Dec 2026 (cse_014eaiSc2qXwuceBnybbNvx2). Judging yesterday's change: planner/improve/log was not read for a specific change; no judgment is made of it here (unknown). The costliest defect found this session: ops/tools/stock_check.py section() ended a section only at the next '## ' heading. For a proposal file whose items sit under '### <tag>' headings (14 files in ops/proposals use ###), it returned everything from the item's heading to the end of the file. So outgoing() joined every later item's texts into that item's text. For answerers-to-listings-2026-12-28.md, an…",
      "marker": null
     },
     "model": {
@@ -82716,6 +82714,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-27T18:28Z",
+     "run": "cse_014eaiSc2qXwuceBnybbNvx2",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/tools/stock_check.py"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lab, lens operations, 27 Dec 2026 (cse_014eaiSc2qXwuceBnybbNvx2). Judging yesterday's change: planner/improve/log was not read for a specific change; no judgment is made of it here (unknown). The costliest defect found this session: ops/tools/stock_check.py section() ended a section only at the next '## ' heading. For a proposal file whose items sit under '### <tag>' headings (14 files in ops/proposals use ###), it returned everything from the item's heading to the end of the file. So outgoing() joined every later item's texts into that item's text. For answerers-to-listings-2026-12-28.md, ans-0101 read 28 texts instead of 2. Effect: the employment-rule check read other items' texts as this item's, so a failure in one could be charged to another, and any script that reuses section() to get an item's text gets the wrong text. This session lost about 10 minutes and one wrong write (reverted before commit) to it while adding the question line to 22 items (ACQ-1867). Fix built: section() now ends at the next heading of the same or a higher level. Check: ans-0101 2 texts, ans-0111 1, q-0105dhh 1, em-1216g06 1, fu-1228c01 1; stock_check over the stock: 25 checked, 0 problems, 97 texts read (unchanged), nl-host not found (unchanged). The checks read the same texts or fewer, and never another item's text; no check was loosened. Undo: git revert of this commit."
+    },
     {
      "utc": "2026-12-27T17:39Z",
      "run": "cse_014eaiSaYYeVoSfcHphYF8sS",
@@ -83447,20 +83459,6 @@
      "minutes": 3,
      "quick": true,
      "result": "Lab look 24 Dec 2026, lens channels, own question: are there families near Evanston who must choose care now because a home is closing (closure watch, last read 14 Dec)? Sources read today: patch.com (8 town editions), evanstonnow.com, evanstonroundtable.com, journal-topics.com, getstarpro.com deactivated-homes list (updated 2 Dec 2026), data.cms.gov (429). Candidates weighed: (1) an operator packet sending the live closing guide to the ombudsman and township serving a closing home: no closing found, so nothing to send; (2) a correction if a live guide named the Evanston mental-health drop-in service that closes 29 Dec: no page on main or drafts names it, so no defect; (3) a home sold and rebranded in Mar 2026: no resident moves reported, snippet only. Verdict: empty sprint. Nothing passes; WATCH kept, recorded in ops/research/closure-watch-2026-12-13.md. Reopens on the CMS change-of-ownership file of about mid-Jan 2027 or news of a closing."
-    },
-    {
-     "utc": "2026-12-24T12:45Z",
-     "run": "cse_014eaiScj9CBPhYxwBZkbBuf",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/congregation-care-questions-2026-12-24.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lab look, 24 Dec 2026 (cse_014eaiScj9CBPhYxwBZkbBuf), lens partners. Own question: with congregations the only class that answered on 23 Dec (4 of about 15 first contacts the same day), which congregations around Evanston keep a care ministry that meets families at the decision and have never been written to? And for each answer of 23 Dec, what single next step puts the guide where that organisation's families will see it? Sources read today. A research agent of this session opened the own sites of about 45 congregations: Evanston, Skokie, Lincolnwood, Glenview, Northbrook, Highland Park, Deerfield, Wilmette, Niles and Rogers Park. This session re-read two of those sites itself, with curl (holycrossparish.net) and a page fetch (villagechurchnorthbrook.org). Three more (sukkatshalom.org, svaj.org, mymakom.org) refuse this environment with HTTP 406. Records read: ops/state.json actions from 23 Dec (14 messages), ledger ANSWER-TO-PLACEMENT and EMAIL-VERIFY-LINE, and growth.json congregation items (38 shipped). Found. Five congregations not yet in the record each run a care or homebound ministry and print a role address on their own site. About 40 were rejected: same name in another state, no care ministry, only personal addresses or forms, or a page that could not be read. Built: one stock batch, em-1224cg01 to cg05 (ops/proposals/congregation-care-questions-2026-12-24.md). It passed disclosure_check and similarity_guard (three texts were rewritten once to pass). It is entered in NEXT.md and growth.json. The three sites that refuse this environment are marked to be read in the browser at send time. Answers of 23 Dec and their next step. Every one has a step or is complete: - Library liaison: will write when the library's page for older adults is ready. That is a placement in waiting; check her thread at the PJ31 read on 26 Dec, then in January. - Residents' association officer: has the question on his list for later in January; answered with links on 23 Dec. - Church that takes the question to its pastoral team after the holidays: one follow-up in early January if nothing arrives. - Church that keeps the information, the rehab-visit leader and the placement organisation: complete. - Transit desk: handled by ACQ-1574 and ACQ-1576. - One no: closed for good. Read: replies to cg01 to cg05 within 7 days of sending. The class's yield to compare against is 4 of about 15 on 23 Dec. Stop rule: if none of the five answers within 14 days and the 23 Dec batch's late answers stay under 2, write congregations a different first message, not more of the same."
     }
    ],
    "lenses": [
@@ -83611,9 +83609,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 20,
-    "empty_minutes": 5,
-    "last_utc": "2026-12-27T17:39Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-27T18:28Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
