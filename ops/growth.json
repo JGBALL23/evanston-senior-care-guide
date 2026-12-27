@@ -1366,7 +1366,8 @@
    "released_utc": "2026-12-05T05:16Z",
    "release_note": "5 Dec 2026 (supervising session): the hold was for the Gmail connector's link defect; every email is now composed in Gmail's own window, so this goes with the next weekday batch. The Gmail draft, if one exists, is not used.",
    "credibility": false,
-   "credibility_rule": "follow-up, not a first contact"
+   "credibility_rule": "follow-up, not a first contact",
+   "draft_removed": "27 Dec 2026 05:07Z (audit session): the Gmail draft of this item in the old mailbox no longer exists. It was read in full first; the organisation has a later thread (em-1207vb, 6 Dec note above). Nothing is sent from this item."
   },
   {
    "type": "post_text",
@@ -20657,7 +20658,8 @@
    "note": "Fields read 24 Dec: first and last name, email, identity (choose Other), department (choose PBV Moves & Wait list), telephone optional (leave empty), message. Our line re-read against the property page 24 Dec (holds; 'No Available Units'). Gmail both mailboxes, state.json, growth.json: no earlier contact. disclosure_check PASS; similarity_guard PASS.",
    "chars": 0,
    "positioning_edit": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC, ACQ-1810): the sentence describing the guide now says first what it helps a family do (owner, 25 Dec). Nothing else in the text changed.",
-   "hold_reason": "27 Dec 2026 02:41Z (audit session), on the owner's direction of 26 Dec 2026 (\"Stop unnecessarily publicizing where I work.\"): this verification request has to link the independent living guide, where the organisation's line stands, and that page opens with a button for a tour at his employer and says where he works. The page is one of those whose disclosures he reviews himself; this message waits for his word on that page (asked in the audit chat on 26 Dec, evening). Nothing in the message's own text is wrong, and it is not to be repaired by adding the employment sentence."
+   "hold_reason": "27 Dec 2026 05:30Z (audit session; replaces the note of 02:41Z): on hold until site pull request #570 is live. This request has to link the page its line stands on (line_on), and #570 removes the button under that page's short answer. Once #570 answers live, the supervising session sets this to ready in the same block; from then the check accepts a plain link to the line_on page for this item (python3 ops/operator/disclosure_check.py, --line-on; python3 ops/tools/stock_check.py reads line_on). The message's own text is unchanged.",
+   "line_on": "/guides/independent-living-evanston/"
   },
   {
    "type": "email_draft",

@@ -29,7 +29,7 @@ Section 2 below was carried out as "the employment sentence stands wherever a te
 
 10. **A verification request about a line on one of the pages in point 4** has to link that page, so it waits for his review of that page. On 27 Dec one such message (to a housing authority, about its line on the independent living guide) went on hold for this reason. A request about a line on any other page goes as before.
 
-What was sent or posted before 27 Dec 01:56 UTC stays as it is: an email cannot be taken back, and a post of his is never edited or withdrawn by a session (his standing rule); whether a post comes down is his decision. The default line (section 1) is unchanged.
+What was sent or posted before 27 Dec 01:56 UTC stays as it is: an email cannot be taken back. For posts already up or pending, the private table row recPJ1yI1dDCIwwXf (27 Dec 2026) replaces the sentence that stood here; a post is never withdrawn, deleted or resubmitted by a session. The default line (section 1) is unchanged.
 
 ### What changed on 27 Dec (the audit session)
 

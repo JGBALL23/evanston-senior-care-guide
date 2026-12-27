@@ -2704,7 +2704,7 @@
       "adjusted_utc": "2026-12-07T22:47Z",
       "general_texts_and_pages": "do not name his employer, do not say where he works, carry no #employed and do not link the tour request (#tour, ?tour=, #plan-visit) or a page that offers it (/assisted-living-evanston/, the independent living guide, the licensed-list page); the home page and the tour checklist are general links; a tag a group's rule asks for is #affiliated",
       "corrected_utc": "2026-12-27T01:56Z",
-      "sent_before_the_correction": "posts and emails that went out before 27 Dec 01:56Z stay as they are; a post of his is never edited or withdrawn by a session, and whether one comes down is his decision"
+      "sent_before_the_correction": "emails that went out before 27 Dec 01:56Z stay as sent. Posts that are up or pending: the private table, row recPJ1yI1dDCIwwXf (27 Dec 2026), replaces the earlier sentence here. A post is never withdrawn, deleted or resubmitted by a session."
     },
     "escalations": {
       "about": "what the owner has been told needs his decision, by key (first 12 hex characters of the sha256 of the line's first 80 characters); python3 ops/operator/inbound_watch.py lists lines that are not here yet; the operator tells him at the check that finds one and adds its key (owner_decisions 2026-12-21T23:19Z); keep the newest 150",
@@ -11817,7 +11817,8 @@
     }
   ],
   "measurement_notes": [
-    "Email outreach: landings with an em- tag within 15 minutes of the send are mail-security link scanners (seen 18 Nov 19:41Z); count only later visits as genuine."
+    "Email outreach: landings with an em- tag within 15 minutes of the send are mail-security link scanners (seen 18 Nov 19:41Z); count only later visits as genuine.",
+    "Tour card and tour form (27 Dec 2026, site pull request #570): after a result both sit in one row that opens when the visitor asks. From the deploy of #570, /t/westminster-card-view.txt and /t/plan-visit-form-view.txt count visitors who opened the row (before: every visitor whose result scrolled that far). Counts before and after the deploy are two different measures and are never added or compared; the review points for the tour form (25, 50 and 100 genuine form views) count from the deploy. Deploy time: to be written here by the session that merges #570."
   ],
   "outreach_review_1130": {
     "cje.net": "not sent: provider of its own senior living and nursing care (worker verdict low fit, 29 Nov); a pitch from a Westminster Place employee to a competing provider adds no referral value",

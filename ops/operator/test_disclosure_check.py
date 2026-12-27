@@ -74,6 +74,14 @@ t, ch = D.fix(fb2, 'fb'); expect('fb: tag on the same line moved', t.endswith(D.
 fb3 = "Here: https://evanstonseniorcareguide.com/?ref=fb-re-1208#tour\n\n" + OLD_FB
 t, ch = D.fix(fb3, 'fb'); expect('fb: a tour link in a general post is flagged, the sentence not added', 'Westminster' not in t and any('links its tour request' in p for p in D.check(t, 'fb')))
 t, ch = D.fix(fb3, 'fb', material=True); expect('fb: a material reply keeps the sentence', D.EMPLOY_TOUR in t and D.check(t, 'fb', None, True) == [])
+# a verification request may link the page its line stands on, and only that page
+IL = "/guides/independent-living-evanston/"
+vr = email("https://evanstonseniorcareguide.com" + IL + "?ref=fm-x", closing=D.DEFAULT, sign="Joseph Gonzales\nEvanston Senior Care Guide")
+expect('a general text that links a page with a tour request is flagged', D.check(vr, 'form') != [])
+expect('a verification request about a line on that page may link it', D.check(vr, 'form', None, False, IL) == [])
+expect('but not the tour request on it', D.check(vr.replace("?ref=fm-x", "?tour=independent#plan-visit"), 'form', None, False, IL) != [])
+expect('and not another such page', D.check(vr.replace(IL, "/assisted-living-evanston/"), 'form', None, False, IL) != [])
+expect('and a text that names the community is still flagged', D.check(vr.replace("https://", "Westminster Place: https://", 1), 'form', None, False, IL) != [])
 fb4 = "A free one-page checklist to print.\n\n#affiliated " + D.DEFAULT_FB + "\n\nhttps://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf?ref=hol-lf-1227-chk"
 expect('fb: a checklist post with the default line and #affiliated passes', D.check(fb4, 'fb') == [])
 # 9 form message: closes like an email (semicolon variant of the old line)

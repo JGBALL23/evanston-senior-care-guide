@@ -23,7 +23,7 @@ line, read: in a material text.
         section 10) or 'fb' (a Facebook post or public reply)
 
 Command line:
-  python3 ops/operator/disclosure_check.py check [--kind email|form|reply|fb] [--material] FILE     (FILE '-' reads the text from standard input)
+  python3 ops/operator/disclosure_check.py check [--kind email|form|reply|fb] [--material] [--line-on /guides/NAME/] FILE     (FILE '-' reads the text from standard input)
   python3 ops/operator/disclosure_check.py fix   [--kind email|form|reply|fb] [--material] FILE     (prints the corrected text)
   python3 ops/operator/disclosure_check.py items ITEMS.json [--fix OUT.json]     (a list of objects with "tag" and "body"; one line each;
                                                                                  an item may say "credibility": true or false, see below)
@@ -131,15 +131,22 @@ def lone_not_wp(text):
     return [m.group(0).strip() for m in LONE_NOT_WP.finditer(_WORK_LINE.sub("", _norm(text)))]
 
 
-def needs_employment(text):
-    """(needed?, reasons): does the rule call for the employment sentence in this text?"""
+def needs_employment(text, line_on=None):
+    """(needed?, reasons): does the rule call for the employment sentence in this text?
+    line_on: the path of one page of the guide that this text has to link because it asks an organisation to
+    check its own line on that page (a verification request). A plain link to exactly that page is not counted;
+    a link to the tour request on it still is."""
     rest = _strip_disclosures(_norm(text))
     reasons = []
     if re.search(r"Westminster", rest):
         reasons.append("names Westminster Place")
+    own = re.compile(SITE + re.escape(line_on) + r"$") if line_on else None
     for u in LINK.findall(rest):
         u = u.rstrip(".,;:")
-        if TOUR_PATH.match(u) or re.search(r"#tour\b|[?&]tour=|#plan-visit", u):
+        tour = re.search(r"#tour\b|[?&]tour=|#plan-visit", u)
+        if own and not tour and own.match(re.sub(r"[?#].*$", "", u)):
+            continue
+        if TOUR_PATH.match(u) or tour:
             reasons.append("links a tour path: " + re.sub(r"\?[^#]*", "", u))
     return bool(reasons), reasons
 
@@ -201,10 +208,11 @@ def check_credibility(t, kind, cred):
     return problems
 
 
-def check(text, kind="email", cred=None, material=False):
+def check(text, kind="email", cred=None, material=False, line_on=None):
     """material=False (every prepared text, unless the sender says otherwise): a general text.
     material=True: a reply to someone who asks who runs the guide, which community to choose, or about the
-    employer; it carries the policy's employment sentence."""
+    employer; it carries the policy's employment sentence.
+    line_on: see needs_employment (a verification request may link the page its line stands on)."""
     t = _norm(text)
     problems = []
     default = DEFAULT_FB if kind == "fb" else DEFAULT
@@ -215,7 +223,7 @@ def check(text, kind="email", cred=None, material=False):
     for mark in OLD_MARKS:
         if mark in t:
             problems.append("old wording still present: " + mark)
-    need, reasons = needs_employment(t)
+    need, reasons = needs_employment(t, line_on)
     has = "I work at Westminster Place" in t
     if material:
         if not has:
@@ -333,6 +341,7 @@ def _main(argv):
     if "--kind" in argv:
         kind = argv[argv.index("--kind") + 1]
     material = "--material" in argv
+    line_on = argv[argv.index("--line-on") + 1] if "--line-on" in argv else None
     if argv[1] == "items":
         items = json.load(open(argv[2], encoding="utf-8"))
         out = argv[argv.index("--fix") + 1] if "--fix" in argv else None
@@ -351,7 +360,7 @@ def _main(argv):
                     ch += c2
             else:
                 ch = []
-            pr = check(it["body"], k, cred, mat)
+            pr = check(it["body"], k, cred, mat, it.get("line_on"))
             bad += bool(pr)
             print("%-12s %s%s" % (it.get("tag", "?"), "PASS" if not pr else "FAIL: " + " | ".join(pr),
                                   (" [" + "; ".join(ch) + "]") if ch else ""))
@@ -362,7 +371,7 @@ def _main(argv):
     path = argv[-1]
     text = sys.stdin.read() if path == "-" else open(path, encoding="utf-8").read()
     if argv[1] == "check":
-        pr = check(text, kind, None, material)
+        pr = check(text, kind, None, material, line_on)
         print("PASS" if not pr else "FAIL\n- " + "\n- ".join(pr))
         return 1 if pr else 0
     new, ch = fix(text, kind, material)

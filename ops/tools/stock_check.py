@@ -106,7 +106,7 @@ def main():
             unread.append(i.get('tag'))          # said in the output: a text that was not read has not passed
         elif not i.get('material'):
             read += 1
-            probs = [p for p in D.check(body, KIND[i['type']], i.get('credibility'))
+            probs = [p for p in D.check(body, KIND[i['type']], i.get('credibility'), False, i.get('line_on'))
                      if 'employ' in p or 'tour request' in p or 'Westminster' in p]
         if i.get('class') == 'senior living community':
             probs.append("a message to another senior living community is ready: his employment bears on it, so it is his decision and stays on hold")
