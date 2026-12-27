@@ -49424,26 +49424,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeGx9fkgA79Pr5YMAe",
-   "utc": "2026-12-27T14:02Z",
+   "utc": "2026-12-27T14:03Z",
    "since_utc": "2026-12-27T12:57Z",
    "stock_ready_start": 64,
    "time_s": {
     "tasks": 3827,
-    "planning": 0
+    "planning": 0,
+    "lab: nothing found": 130
    },
-   "mark_utc": "2026-12-27T14:00:47Z",
-   "productive_min": 6,
+   "mark_utc": "2026-12-27T14:02:57Z",
+   "productive_min": 7,
    "deliverables": [
     "review_packet:ops/reviews/desk-card-tour-checklist.md",
     "correction:0435e94 (PR #571)",
     "verification:ops/reviews/desk-card-tour-checklist.md",
     "pr:571",
     "publish_pr:572"
-   ],
-   "current": {
-    "what": "discover:model",
-    "since_utc": "2026-12-27T14:02Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -82279,14 +82276,26 @@
      "marker": null
     },
     "model": {
-     "last_utc": "2026-12-26T17:17Z",
-     "run": "cse_014eaiSaYdN7qKUmFcvCoYaa",
+     "last_utc": "2026-12-27T14:02Z",
+     "run": "cse_014eaiSeGx9fkgA79Pr5YMAe",
      "project": null,
-     "result": "Lens model, 26 Dec 2026 17:1xZ. Question of the lens, narrowed to one gap: did one way of earning on the private table's first map lack an outside benchmark? Sources read today: seniorsbluebook.com (About page), prweb.com (a nonprofit directory's 2025/2026 release), search results from issuu.com, epl.org (category page 404 today) and cityofevanston.org; the private table's 33 rows (records). Candidates weighed: (1) a benchmark for one line of the map: done, recorded in the private table (row of 26 Dec, by RUN) with what is fact, hypothesis and unknown; (2) a new model look on referral fees: n…",
+     "result": "Lens model, 27 Dec 2026. Read: the private table's rows on this lens (all titles; row rec0yUn3FHwiwZ0Tc in full), the Search Console rows carried by today's Make start (23 Nov to 20 Dec, read 23 Dec), and the cloud.json scoreboard (28 days to 27 Dec). Compared: (1) the reopen condition of row rec0yUn3FHwiwZ0Tc, a visit threshold on six statewide product pages: today 101 impressions and 0 clicks in 28 days, so not met and rejected; (2) a new pass on the other rows of the lens: each ends in a decision recorded in rows recsr89bUNCtV2g4X and recNht0UKbSazcXhk, so rejected as a repeat. Nothing bui…",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-27T14:02Z",
+     "run": "cse_014eaiSeGx9fkgA79Pr5YMAe",
+     "lens": "model",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens model, 27 Dec 2026. Read: the private table's rows on this lens (all titles; row rec0yUn3FHwiwZ0Tc in full), the Search Console rows carried by today's Make start (23 Nov to 20 Dec, read 23 Dec), and the cloud.json scoreboard (28 days to 27 Dec). Compared: (1) the reopen condition of row rec0yUn3FHwiwZ0Tc, a visit threshold on six statewide product pages: today 101 impressions and 0 clicks in 28 days, so not met and rejected; (2) a new pass on the other rows of the lens: each ends in a decision recorded in rows recsr89bUNCtV2g4X and recNht0UKbSazcXhk, so rejected as a repeat. Nothing built; the check is in row rec0yUn3FHwiwZ0Tc. Empty sprint."
+    },
     {
      "utc": "2026-12-27T12:29Z",
      "run": "cse_014eaiScKbqTMi9BK6SxkY6J",
@@ -83022,18 +83031,6 @@
      "minutes": 0,
      "quick": true,
      "result": "# Retrospective, 24 Dec 2026 (00:1x UTC), lens retrospective Worker cse_014eaiSdMjMrkHKyTPxqiqjr. A records lens: read today `loopctl status --full`, `ledger`, `outcomes --days 28`, planner/projects (20 live), ops/state.json outreach.replies_by_version, ops/research/gsc-2026-12-16-make.md and gsc-2026-12-23-make.md, high-intent-local-searches-2026-12-21.md, retrospective-2026-12-14.md and -17.md. ## FACT - Local decision searches (a care type, a community kind or cost with \"evanston\"), computed the same way from both Make reads: 16 Dec read (16 Nov to 13 Dec): 14 queries, 144 impressions, 0 clicks, position 72.5. 23 Dec read (23 Nov to 20 Dec): 21 queries, 324 impressions, 0 clicks, position 74.6. Memory, dementia and Alzheimer's care: 80 impressions at 75.8, then 139 at 79.5. - The two periods overlap by three weeks, so the rise belongs mostly to 14 to 20 Dec. Positions did not improve. - 28 days to 23 Dec: 93 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries. 20 projects live (no parking needed at 20). - Every play the worker can run has its next read after today: TOWN-PAGES and EASIER-LOCAL-SEARCHES at the first Search Console read ending after 27 Dec; HOME-CARE-STATE-LIST from 1 Jan; WHO-HELPS-CHOOSE after 4 Jan; EMAIL-VERIFY-LINE when a new town page or line goes live; ANSWER-TO-PLACEMENT at the reads of 24 and 26 Dec. ## HYPOTHESIS - The local decision demand the guide can see is growing about as fast as total impressions, and it lands on one general page at position about 75. The pages built for it (#433 memory care, #437 price, #432 side by side) are where any of it could convert. Each week line D waits, more of these searches go to directories. ## Candidates weighed - A further change to /assisted-living-evanston/: no. Its cost-first title and sentence (#332, #407) are being read now; a second change would muddy that read with no new defect. - A new town or statewide page: no. TOWN-PAGES names the 30 Dec read as the deciding evidence, and SEARCH-STATEWIDE failed as a hypothesis for decision-stage families. - More operator stock: no. 33 items are ready for the next three sending days, and the classes have either just been written to or gave nothing. - The updated number for the owner's line D card: yes, recorded in the ledger (LOCAL-INTENT unknown). The daily package carries it to him. Nothing is built. Verdict: an empty sprint. The look was real, but what can move the constraint tonight is held by the owner (line D, the way of earning) or waits for reads dated 24 Dec to 4 Jan."
-    },
-    {
-     "utc": "2026-12-23T23:45Z",
-     "run": "cse_014eaiSdMBcNk7dS5mGDmvq8",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "Lab look, lens markets, 23 Dec 2026 (cse_014eaiSdMBcNk7dS5mGDmvq8). Family: parents in their 70s and 80s near Evanston who still care at home for an adult son or daughter with a developmental disability, and who cannot settle their own move to senior living until the child has a plan. Read today: web results for the family question (University of Illinois news bureau study: fewer than half of such parents have a long-term plan and over 39 percent named getting information as the main obstacle; Daily Herald 2020 feature; ICI Minnesota futures-planning article; Lurie Children's future-planning sheet; Justia and FindLaw copies of 320 ILCS 65, which lets the Department on Aging serve caregivers 60+ of adult children with developmental disabilities subject to appropriation); IDHS PUNS FAQ (HTTP 503 today, unknown); Center for Independent Futures home page (Evanston; life skills, housing, families; no ISC or PUNS role stated); DHS and CPS lists naming ISC agencies for north Cook (dated, unverified). Site: main's live guide illinois-family-caregiver-support-program already has a full section for this family (ACL's 55+ parent clause, North Shore Senior Center's respite age rule, PUNS through the ISC agency with 1-888-DD-PLANS, and the senior-living tie); 5 impressions in the Make read to 20 Dec. Pool-check: five disability-service domains near Evanston never written to. Candidates weighed: (1) a dedicated guide for this family: FACT the need is real and no local page serves the senior-living side of it; but it would largely repeat the live section and no Search Console query or public question from a family near here shows demand yet (Build needs that evidence): not built. (2) an email to the five disability organisations offering the live section: that is the offer frame (EMAIL-OFFER, failed-hypothesis, about 1 in 20 answered) to organisations whose clients are the adult children, not the senior-living decision: not prepared. (3) naming the local ISC agency in the live section, to open a verify-our-line email: the agency for Evanston could not be verified today (DHS page 503; lists dated): not done. Verdict: no project. HYPOTHESIS, untested: this family is a small, under-served group close to a senior-living decision. Reopens when a Search Console query about an aging parent and an adult child with a disability appears, a family near Evanston asks it in public, or the IDHS locator names the ISC agency for 60201 so the live section can name it and a verify-our-line email can follow."
     }
    ],
    "lenses": [
@@ -83184,9 +83181,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 13,
+    "empty_streak": 14,
     "empty_minutes": 3,
-    "last_utc": "2026-12-27T12:29Z",
+    "last_utc": "2026-12-27T14:02Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
