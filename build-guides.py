@@ -177,6 +177,10 @@ SRC = {
                       'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K5.html'),
     "ilcs_755_65_20": ('755 ILCS 65/20 \u2014 Disposition of Remains Act: duties of authorized agent',
                        'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K20.html'),
+    "ilcs_755_65_40": ('755 ILCS 65/40 \u2014 Disposition of Remains Act: directions by decedent',
+                       'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K40.html'),
+    "ilcs_755_65_50": ('755 ILCS 65/50 \u2014 Disposition of Remains Act: disputes',
+                       'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K50.html'),
     "ilcs_755_65_30": ('755 ILCS 65/30 \u2014 Disposition of Remains Act: prohibition of cremation; written instructions',
                        'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K30.html'),
     # Ported from drafts with illinois-senior-property-tax-deferral-moving (ESCG worker ACQ-1890, 27 Dec 2026).
@@ -36786,10 +36790,12 @@ GUIDES = [
         "intent": "who decides funeral burial cremation illinois family disagrees siblings disposition of remains act priority adult children majority who pays parent died",
         "bridge": ("These are decisions after a death; if your other parent now lives alone, the next "
                    "question is what help they need."),
-        "answer": ("<strong>The Act sets an order, and the adult children decide by majority when "
-                   "there is no spouse or written designation.</strong> 755 ILCS 65/5 says that, "
-                   "unless the person left directions in writing or designated an agent, the persons it "
-                   "lists, &ldquo;in the priority listed, have the right to control the disposition, "
+        "answer": ("<strong>The Act sets an order. With no valid written directions, no designated "
+                   "person or executor acting on the will&rsquo;s written instructions, and no spouse, "
+                   "the sole surviving competent adult child decides, or the majority of the surviving "
+                   "competent adult children.</strong> 755 ILCS 65/5 says that, unless the person left "
+                   "written directions or designated an agent in one of the forms the Act recognizes, the "
+                   "persons it lists, &ldquo;in the priority listed, have the right to control the disposition, "
                    "including cremation, of the decedent&rsquo;s remains and are liable for the "
                    "reasonable costs of the disposition&rdquo;. After a person named in a valid written "
                    "instrument and an executor acting on written instructions in the will, the order "
@@ -36798,7 +36804,7 @@ GUIDES = [
                    "competent parents; then the next degrees of kindred. This page sets out the statute; "
                    "it is not legal advice, and a dispute that the family cannot settle is a matter for "
                    "a lawyer."),
-        "sources": srcs("ilcs_755_65_5", "ilcs_755_65_20", "ilcs_755_65_30"),
+        "sources": srcs("ilcs_755_65_5", "ilcs_755_65_20", "ilcs_755_65_30", "ilcs_755_65_40", "ilcs_755_65_50"),
         "body": [
             ("The order, in full", [
                 "<p>Section 5 lists, in priority:</p>",
@@ -36812,8 +36818,8 @@ GUIDES = [
                 "competent adult children;</li>"
                 "<li>the surviving competent parents;</li>"
                 "<li>the surviving competent adults in the next degrees of kindred, by majority;</li>"
-                "<li>then, in turn, a religious, civic, community or fraternal organization willing to "
-                "assume responsibility, a public official for those whose disposition falls to the "
+                "<li>then, in turn, any recognized religious, civic, community or fraternal organization "
+                "willing to assume legal and financial responsibility, a public official for those whose disposition falls to the "
                 "State, an institution in the cases the section names, and any other person or "
                 "organization willing to assume legal and financial responsibility.</li>"
                 "</ul>",
@@ -36828,15 +36834,29 @@ GUIDES = [
                 "record of how each brother or sister was told.</p>",
             ]),
             ("Written wishes come first", [
-                "<p>If your parent left directions in writing for the disposition, or designated an "
-                "agent to direct it, the order above does not apply. And Section 30 says: &ldquo;No "
+                "<p>Section 40 says a person may give written directions, or designate an agent, in a "
+                "will, a prepaid funeral or burial contract, a health care power of attorney that "
+                "contains a power to direct the disposition of remains, a cremation authorization form "
+                "that complies with the Crematory Regulation Act, or a written instrument that meets "
+                "the Act&rsquo;s requirements and is signed and notarized. The person otherwise "
+                "entitled to control the disposition &ldquo;shall faithfully carry out the directions of "
+                "the decedent to the extent that the decedent&rsquo;s estate or the person controlling "
+                "the disposition are financially able to do so.&rdquo; Directions in a will are carried "
+                "out immediately, without waiting for probate. And Section 30 says: &ldquo;No "
                 "person shall be allowed to authorize cremation when a decedent has left written "
-                "instructions that he or she does not wish to be cremated.&rdquo; Look for a written "
-                "designation, the will and any prepaid funeral contract before deciding; for how a "
+                "instructions that he or she does not wish to be cremated.&rdquo; Look for each of those "
+                "documents before deciding; for how a "
                 "prepaid funeral works with Medicaid, see "
                 "<a href=\"/guides/illinois-medicaid-prepaid-funeral/\">prepaying a funeral on "
-                "Illinois Medicaid</a>. The funeral home will also ask who has the right to "
-                "decide.</p>",
+                "Illinois Medicaid</a>.</p>",
+            ]),
+            ("If the family still cannot agree", [
+                "<p>Section 50 says a dispute among the persons listed in Section 5 over the right to "
+                "control the disposition &ldquo;shall be resolved by a court of competent jurisdiction "
+                "within 30 days of the dispute being filed with the court.&rdquo; It adds that a "
+                "cemetery organization or funeral establishment is not liable for refusing to proceed "
+                "until it receives a court order or other suitable confirmation that the dispute has "
+                "been resolved or settled. A lawyer can advise on filing.</p>",
             ]),
         ],
     }
