@@ -570,24 +570,6 @@
    "progress_1226": "26 Dec 2026 16:2xZ (cse_014eaiScHteNNaCw6nFC8pZ9): #554 merged 15:17Z, the page answers 200. THE 22 HIGH-INTENT REFERRERS, each against state.json actions (domain hashes), growth.json and Gmail: OFFER WRITTEN (1): row 10 Northshore Eldercare Management, never written (site down 3 Dec, up 26 Dec; general address on its Contact page): em-1228nem01 ready for 28 Dec, with the fitted question of ACQ-1819. ONE FOLLOW-UP ALREADY USED, no answer, so no further message (10): rows 3 Residential Home Health (em-1205a, em-1207r), 6 Pestinger (em-1204a, em-1207p), 7 Heartland/ElderSmart (em-1204b, em-1207e), 9 CDEL (em-1204c, em-1207c), 11 Options for Aging (em-1210r02, hol-fu-options-wil), 12 ACE (em-1210r01, hol-fu-ace-glv), 13 Dwelling Spaces (em-1210r25, em-1214m02), 17 Meals on Wheels NEI (em-1202w, em-1207m), 20 Evanston Church of God (2 sends), 21 St. Philip Lutheran (em-1211q12, hol-fu-stphilip-glv). ANSWERED, so ACQ-1652's one note per organisation covers it (2): 16 Cornerstone Caregiving, 18 Mesulam Institute. HELD BY THE OWNER'S WORD OF 26 DEC 15:38Z (hospital and rehabilitation discharge staff) and no email route (3): rows 1, 2 (Endeavor hospitals; form fm-1222e01 already used), 4 (Endeavor hospice, phone). NO EMAIL ROUTE (4): 15 Amada (phone and form), 14 Caring Transitions (form), 22 Jeffrey P. Story (phone; site did not answer 3 Dec), 19 CJE (em-1215s01 answered by an auto-reply: mailbox not monitored). FIRST EMAIL 22 DEC, FOLLOW-UP NOT DUE AND NOT WRITTEN HERE (2): 8 Peck Ritchey (em-1217m06, sent to a named person's address, so a follow-up is the operator's own call), 5 JourneyCare (em-1222h01 to its grief-support desk: offering a page for choosing a place to a grief desk is not relevant, recorded as no offer). Left: question A of the scorecard after the sends of 28 Dec to 8 Jan."
   },
   {
-   "id": "ACQ-1813",
-   "task": "READER CHECK OF PULL REQUEST #573, THEN THE PACKAGE. It removes browser-test.mjs (it needs Edge on Windows, its default address is a deployed site and it presses the tour form's button, which by VISIT-ATTRIBUTION.md stores one real record per run; its checks describe a result layout that is gone), takes the name out of the two file lists in test.js (the control-byte scan and the known root entries; test.js goes from 853 to 852, the one check that scanned that file), makes shoot-plan.mjs stop unless its address is local (it presses the same button and had the same default), rewrites the Tests section of VISIT-ATTRIBUTION.md and changes one comment in tools/wf5_browser_walk.mjs. Nothing under _dist changes. READ: (1) that no other file names browser-test.mjs or depends on it; (2) that every script the Tests section names exists and does what its line says, and that none sends anything to a deployed endpoint; (3) that shoot-plan.mjs stops on a missing or a non-local address before a browser starts; (4) that the built site is byte for byte main's. A fault is fixed on the branch claude/retire-browser-test-20261227 or recorded with the reason. Then the pull request goes into the day's package like any verified one.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "audit",
-   "key": "browser-test-mjs-stale-20261226",
-   "priority": 3,
-   "evidence": "Runs of 25 Dec against the live build and against #554, both served locally.",
-   "expected_tour_acquisition_value": "None directly. A test that fails on the live site hides a real failure the day one happens.",
-   "executor": "worker (reader check and any fix on the branch), then the supervising session's package",
-   "done_when": "#573 has passed a reader and is in a package, or a reader's fault is recorded with the reason it stays out.",
-   "status": "ready",
-   "found_utc": "2026-12-26T06:30Z",
-   "progress": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC): branch claude/browser-test-audience-20261226 (commit c516400, no pull request opened) makes the script find a browser on any platform and answer the who-is-this-for step; no assertion changed. Run against a local build of main at 390 wide: 76 pass, 22 fail (was 3 pass, then a harness error). The 22 are assertions about the result page's Westminster Place card and its links, the disclosure, the tracking beacons, the trust statement and the plan-visit form: they describe the result page before its current layout. The worker may not change or delete an assertion about the tour form, consent, tracking, the assessment or how Westminster Place is presented, so the rest is a decision for the owner: (a) rewrite those 22 to the result page as it is now, by the supervising session, or (b) retire the script and name tools/simple_first_check.mjs and check-guides.js as the browser gates. CAUTION for whoever runs it: its step 16 submits the real tour form, so run it only against a local build or a deploy preview, never the live site. Until then the gates that run are test.js, check-guides.js and a Playwright walk of the pages at 320 to 390 wide. || 2026-12-27T15:58Z, supervising session: pull request #573 (branch claude/retire-browser-test-20261227, head dadf9f46): the suites are ALL GREEN on its tree at 15:57Z (31 lines; the build reproduces the tree; test.js 852/852; check-guides 12,807/0; Simple First 383/383); nothing under _dist differs from main; shoot-plan.mjs stops with exit 2 on no address and on a remote one.",
-   "decision": "26 Dec 2026, the supervising session: this is not a decision for the owner. Bringing 22 stale assertions of a test script into line with the result page as it is live changes nothing a visitor sees, and no rule of his reserves test maintenance. THE SUPERVISING SESSION TAKES (a): it rewrites the 22 assertions to the live result page from the worker's branch claude/browser-test-audience-20261226 (commit c516400), each one held against the page as built and against the words he approved (the disclosure, the consent sentence, the Westminster Place card), opens a review pull request and has it read before it goes into a package. Until then tools/simple_first_check.mjs and check-guides.js are the gates, as now. || 27 Dec 2026, the supervising session: (b) INSTEAD OF (a). Since 26 Dec the result's layout changed again (#570), tools/test_tour_reach.mjs covers the new layout in a browser from the built files, and VISIT-ATTRIBUTION.md says every run of browser-test.mjs stores a real record on a deployed site. A rewrite would repeat test_tour_reach.mjs and keep a script whose default run writes to the live store. Pull request #573 removes it and names the browser checks that run.",
-   "task_was": "REPAIR OR RETIRE browser-test.mjs. Pointed at Chrome on 25 Dec, it fails in the same two places on the unchanged live build and on #554: 'assessment renders question 1' and 'question 1 has four options (got 2)'. It predates the step that asks who the questions are for, and its browser path is fixed to Edge on Windows. Either teach it the audience step and let it find a browser the way tools/simple_first_check.mjs does, or remove it and say in the package notes which gate replaced it. Until then it proves nothing about a branch."
-  },
-  {
    "id": "ACQ-1819",
    "task": "ONE FITTED QUESTION IN EACH ANSWER ALREADY PLANNED, AND THE ANSWERS KEPT AS EVIDENCE. The owner, 26 Dec: 'Leverage our existing 52 relationships. Investigate their workflows, unmet needs and reasons they might hesitate to recommend us.' Nothing extra is sent: the next message already prepared for each organisation that answered (ops/operator/answerers.md, the prepared steps of 29 Dec to 11 Jan) carries one question, chosen by what the organisation keeps. A DESK: 'When a family asks you where to start with senior living, what do you hand them or tell them today?' A BUSINESS THAT MEETS FAMILIES (home care, elder law, a move manager): 'Is there anything that would keep you from putting a page like this in a client's folder?' A RESOURCE PAGE OR A NEWSLETTER: the question the lesson of 24 Dec already gives it. Never two questions in one message; his rules of 22 and 24 Dec stand (one relevant follow-up, declines and opt-outs for good, no implied endorsement). Keep each answer in a table in ops/research/professionals-hand-it-on-unprompted-2026-12-26.md under 'What they told us': kind of organisation, what it hands a family today, what it lacks, what would stop it, in a few of its own words, no person named. Five answers are enough to change the sheets; do not wait for more.",
    "workstream": "distribution",
@@ -48361,6 +48343,32 @@
    "lesson": "A test that bans a word on the whole page collides with any later footer text; a check scoped to what the request supplies would not.",
    "done_utc": "2026-12-27T14:30Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1813",
+   "task": "READER CHECK OF PULL REQUEST #573, THEN THE PACKAGE. It removes browser-test.mjs (it needs Edge on Windows, its default address is a deployed site and it presses the tour form's button, which by VISIT-ATTRIBUTION.md stores one real record per run; its checks describe a result layout that is gone), takes the name out of the two file lists in test.js (the control-byte scan and the known root entries; test.js goes from 853 to 852, the one check that scanned that file), makes shoot-plan.mjs stop unless its address is local (it presses the same button and had the same default), rewrites the Tests section of VISIT-ATTRIBUTION.md and changes one comment in tools/wf5_browser_walk.mjs. Nothing under _dist changes. READ: (1) that no other file names browser-test.mjs or depends on it; (2) that every script the Tests section names exists and does what its line says, and that none sends anything to a deployed endpoint; (3) that shoot-plan.mjs stops on a missing or a non-local address before a browser starts; (4) that the built site is byte for byte main's. A fault is fixed on the branch claude/retire-browser-test-20261227 or recorded with the reason. Then the pull request goes into the day's package like any verified one.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "audit",
+   "key": "browser-test-mjs-stale-20261226",
+   "priority": 3,
+   "evidence": "Runs of 25 Dec against the live build and against #554, both served locally.",
+   "expected_tour_acquisition_value": "None directly. A test that fails on the live site hides a real failure the day one happens.",
+   "executor": "worker (reader check and any fix on the branch), then the supervising session's package",
+   "done_when": "#573 has passed a reader and is in a package, or a reader's fault is recorded with the reason it stays out.",
+   "status": "done",
+   "found_utc": "2026-12-26T06:30Z",
+   "progress": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC): branch claude/browser-test-audience-20261226 (commit c516400, no pull request opened) makes the script find a browser on any platform and answer the who-is-this-for step; no assertion changed. Run against a local build of main at 390 wide: 76 pass, 22 fail (was 3 pass, then a harness error). The 22 are assertions about the result page's Westminster Place card and its links, the disclosure, the tracking beacons, the trust statement and the plan-visit form: they describe the result page before its current layout. The worker may not change or delete an assertion about the tour form, consent, tracking, the assessment or how Westminster Place is presented, so the rest is a decision for the owner: (a) rewrite those 22 to the result page as it is now, by the supervising session, or (b) retire the script and name tools/simple_first_check.mjs and check-guides.js as the browser gates. CAUTION for whoever runs it: its step 16 submits the real tour form, so run it only against a local build or a deploy preview, never the live site. Until then the gates that run are test.js, check-guides.js and a Playwright walk of the pages at 320 to 390 wide. || 2026-12-27T15:58Z, supervising session: pull request #573 (branch claude/retire-browser-test-20261227, head dadf9f46): the suites are ALL GREEN on its tree at 15:57Z (31 lines; the build reproduces the tree; test.js 852/852; check-guides 12,807/0; Simple First 383/383); nothing under _dist differs from main; shoot-plan.mjs stops with exit 2 on no address and on a remote one.",
+   "decision": "26 Dec 2026, the supervising session: this is not a decision for the owner. Bringing 22 stale assertions of a test script into line with the result page as it is live changes nothing a visitor sees, and no rule of his reserves test maintenance. THE SUPERVISING SESSION TAKES (a): it rewrites the 22 assertions to the live result page from the worker's branch claude/browser-test-audience-20261226 (commit c516400), each one held against the page as built and against the words he approved (the disclosure, the consent sentence, the Westminster Place card), opens a review pull request and has it read before it goes into a package. Until then tools/simple_first_check.mjs and check-guides.js are the gates, as now. || 27 Dec 2026, the supervising session: (b) INSTEAD OF (a). Since 26 Dec the result's layout changed again (#570), tools/test_tour_reach.mjs covers the new layout in a browser from the built files, and VISIT-ATTRIBUTION.md says every run of browser-test.mjs stores a real record on a deployed site. A rewrite would repeat test_tour_reach.mjs and keep a script whose default run writes to the live store. Pull request #573 removes it and names the browser checks that run.",
+   "task_was": "REPAIR OR RETIRE browser-test.mjs. Pointed at Chrome on 25 Dec, it fails in the same two places on the unchanged live build and on #554: 'assessment renders question 1' and 'question 1 has four options (got 2)'. It predates the step that asks who the questions are for, and its browser path is fixed to Edge on Windows. Either teach it the audience step and let it find a browser the way tools/simple_first_check.mjs does, or remove it and say in the package notes which gate replaced it. Until then it proves nothing about a branch.",
+   "result": "Reader check of PR #573 (branch claude/retire-browser-test-20261227, commit dadf9f4 on main 205e64c), 27 Dec. (1) No other file depends on browser-test.mjs: a repository grep finds only the explanatory comment in test.js and the history line in VISIT-ATTRIBUTION.md. (2) All 8 scripts the new Tests section names exist; the browser ones serve _dist on 127.0.0.1, fulfil **/api/plan-visit inside the test (page.route) and fetch no outside address. (3) shoot-plan.mjs exits 2 before Edge is spawned for no address, the live site, http://127.0.0.1.evil.com/ and a non-URL. (4) git diff of _dist against main is empty. Suites on the branch: test.js 852/852, test_tour_reach 65/65, test_inquiry_validation 36/36, test_back_keeps_tour_form 11/11. No fault found: ready for the next package cut.",
+   "verdicts": "pass",
+   "sources": "PR #573 branch read in a fresh clone this session",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #573"
+   },
+   "done_utc": "2026-12-27T16:02Z"
   }
  ],
  "blocked": [],
@@ -48371,7 +48379,7 @@
   "picked": "none (0 ready)",
   "why": "Worked: planned technical (clean crawl, 167 pages) and demand (+0), one lab look on channels (empty); stopped: no-worthwhile-work; resume: Search Console read past 27 Dec or 1 Jan 2027"
  },
- "last_verified_action": "ACQ-1862 done 2026-12-27T14:30Z: VERDICT: #560 cannot be cut again on main word for word. ACQ-1857 says #560 was not cut before, so I re-applied it on origin/main in a clone (claude/personaliz…",
+ "last_verified_action": "ACQ-1813 done 2026-12-27T16:02Z: Reader check of PR #573 (branch claude/retire-browser-test-20261227, commit dadf9f4 on main 205e64c), 27 Dec. (1) No other file depends on browser-test.mjs: a …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49470,15 +49478,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSchnqMp4vmoYdLVbqC",
-   "utc": "2026-12-27T16:00Z",
+   "utc": "2026-12-27T16:02Z",
    "since_utc": "2026-12-27T15:57Z",
    "stock_ready_start": 64,
    "time_s": {
     "planning": 51,
-    "lab: nothing found": 112
+    "lab: nothing found": 112,
+    "tasks": 158
    },
-   "mark_utc": "2026-12-27T15:59:43Z",
-   "productive_min": 1
+   "mark_utc": "2026-12-27T16:02:21Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verification:PR #573"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
