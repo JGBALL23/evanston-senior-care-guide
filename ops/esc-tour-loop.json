@@ -48413,6 +48413,38 @@
    },
    "done_utc": "2026-12-27T17:35Z",
    "minutes": 12
+  },
+  {
+   "id": "ACQ-1864",
+   "task": "Scout SC5 (Recheck), due 27 Dec 17:10Z: test only the reopen condition written in each watch, waiting, owner or drop item's note; reopen an item whose condition came true; update the scout and the discovery log.",
+   "workstream": "acquisition",
+   "scout": "SC5",
+   "lane": "technical",
+   "source": "scout",
+   "key": "scout:SC5:20261227",
+   "priority": 2,
+   "evidence": "opportunity_map/discovery/scouts SC5 next_due_utc 2026-12-27T17:10Z",
+   "expected_tour_acquisition_value": "Reopens any channel whose blocking event has happened, so no route to families stays parked by mistake.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "Each testable condition checked with its evidence; items whose condition holds are reopened; scout fields and discovery log updated.",
+   "status": "done",
+   "found_utc": "2026-12-27T17:40Z",
+   "result": "SC5 Recheck: 0 of 7 testable reopen conditions met. S2: Search Console reads of 23 Dec (Make, period to 20 Dec) and 24 Dec (Chrome, period to 22 Dec) are on file; it waits for the next weekly read, about 30 Dec. R1, R8, R12, D9: no reply recorded in state.json for em-1128c, the village network, em-1129a or em-1201n. D-griefshare: griefshare.org/findagroup answers 403. F191a: mindhaven.org gives no connection. Date-bound items unchanged (C1/C2 10 Jan, D11 15 Feb). Owner-word items untouched. Interval 7 days kept.",
+   "verdicts": [
+    "S2 waiting",
+    "R1 waiting",
+    "R8 waiting",
+    "R12 waiting",
+    "D9 drop",
+    "D-griefshare-hosts watch",
+    "F191a watch"
+   ],
+   "deliverable": {
+    "type": "map_item",
+    "ref": "opportunity_map/discovery/scouts SC5"
+   },
+   "done_utc": "2026-12-27T17:40Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -48423,7 +48455,7 @@
   "picked": "none",
   "why": "Worked: rechecked waits and holds, experiments lens read (no test due); nothing new since 16:02Z; stopped: no-worthwhile-work; resume: SC5 at 17:10Z"
  },
- "last_verified_action": "ACQ-1863 done 2026-12-27T17:35Z: Review PR #575 (branch claude/served-comments-css-20261227, head d4da772, stacked on #574). Comments only, in styles.css and _dist/styles.css: review-round, re…",
+ "last_verified_action": "ACQ-1864 done 2026-12-27T17:40Z: SC5 Recheck: 0 of 7 testable reopen conditions met. S2: Search Console reads of 23 Dec (Make, period to 20 Dec) and 24 Dec (Chrome, period to 22 Dec) are on fi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -48587,8 +48619,8 @@
     "lane": "distribution",
     "class": "employers' elder-care resource pages for their staff (largest Evanston and North Shore employers: university, hospital systems, others)",
     "status": "drop",
-    "note": "ACQ-020 (22 Nov): 5 employers examined, 0 ACT. Staff caregiver pages are vendor/EAP/intranet based with no local guide lists. Endeavor Health WATCH (reopen only if the university HR email gets a positive reply); Ascension, City staff and D65/D202 DROP; university excluded (E-1118-03). Its only local link is NSSC, already emailed.",
-    "checked_utc": "2026-11-22T17:33Z"
+    "note": "ACQ-020 (22 Nov): 5 employers examined, 0 ACT. Staff caregiver pages are vendor/EAP/intranet based with no local guide lists. Endeavor Health WATCH (reopen only if the university HR email gets a positive reply); Ascension, City staff and D65/D202 DROP; university excluded (E-1118-03). Its only local link is NSSC, already emailed. | 2026-12-27 (SC5, ACQ-1864): no reply recorded for em-1201n in state.json; Endeavor Health stays WATCH. Still DROP.",
+    "checked_utc": "2026-12-27T17:40Z"
    },
    {
     "id": "D10",
@@ -48627,8 +48659,8 @@
     "lane": "local_seo",
     "class": "weekly Search Console read",
     "status": "waiting",
-    "note": "next 25 Nov (ACQ-005, ACQ-012, ACQ-017) | 29 Nov 2026 (SC5, ACQ-261): Make read Search Console on 25 Nov (period 26 Oct-22 Nov, 1,242 impressions, 2 clicks); next weekly read expected about 2 Dec. | 3 Dec 2026 (SC5, ACQ-448): Make read Search Console on 2 Dec 20:11Z (period 2-29 Nov: 2,461 impressions, 8 clicks, average position 32.3; recorded in cloud.json); next weekly read expected about 9 Dec. | 6 Dec 2026 (SC5, ACQ-682): the 6 Dec Make start repeats the 2 Dec 20:11Z read (already in cloud.json); no newer read; next weekly read expected about 9 Dec. | 2026-12-13 (SC5, ACQ-997): condition met: Make read Search Console 9 Dec 19:41Z (period 9 Nov-6 Dec: 3,807 impressions, 13 clicks), recorded in cloud.json and used by PJ30; next weekly read expected about 16 Dec (PJ06 waits on it). Stays waiting for the next read. | 2026-12-20 (SC5, ACQ-1456): newer reads arrived (Make 16 Dec, Chrome 19 Dec 15:31Z, both on file and planned from). Still waiting for the next weekly read (about 23 Dec).",
-    "checked_utc": "2026-12-20T17:10Z"
+    "note": "next 25 Nov (ACQ-005, ACQ-012, ACQ-017) | 29 Nov 2026 (SC5, ACQ-261): Make read Search Console on 25 Nov (period 26 Oct-22 Nov, 1,242 impressions, 2 clicks); next weekly read expected about 2 Dec. | 3 Dec 2026 (SC5, ACQ-448): Make read Search Console on 2 Dec 20:11Z (period 2-29 Nov: 2,461 impressions, 8 clicks, average position 32.3; recorded in cloud.json); next weekly read expected about 9 Dec. | 6 Dec 2026 (SC5, ACQ-682): the 6 Dec Make start repeats the 2 Dec 20:11Z read (already in cloud.json); no newer read; next weekly read expected about 9 Dec. | 2026-12-13 (SC5, ACQ-997): condition met: Make read Search Console 9 Dec 19:41Z (period 9 Nov-6 Dec: 3,807 impressions, 13 clicks), recorded in cloud.json and used by PJ30; next weekly read expected about 16 Dec (PJ06 waits on it). Stays waiting for the next read. | 2026-12-20 (SC5, ACQ-1456): newer reads arrived (Make 16 Dec, Chrome 19 Dec 15:31Z, both on file and planned from). Still waiting for the next weekly read (about 23 Dec). | 2026-12-27 (SC5, ACQ-1864): newer reads arrived (Make 23 Dec, period to 20 Dec; Chrome 24 Dec, period to 22 Dec; both on file and planned from). Still waiting for the next weekly read (about 30 Dec).",
+    "checked_utc": "2026-12-27T17:40Z"
    },
    {
     "id": "S3",
@@ -48693,8 +48725,8 @@
     "lane": "referral_partnerships",
     "class": "municipal and township senior services",
     "status": "waiting",
-    "note": "Gmail Sent 17-22 Nov: 11 organizational emails in all, 6 of them to municipal senior services or a municipal library (E-1118-01/07/08/09/10, E-1120-01); 0 replies, 2 auto-replies across all sends. Closed to new emails of this kind; at most one follow-up per organization after 7+ days if useful (P-OUT-FOLLOWUP, not before 25 Nov); phone-only offices are on Joseph's call list (incl. B-SKOKIE-HS) | ACQ-025 (22 Nov): in the Evanston senior-services and Family Service of Glencoe follow-ups, name the specific dementia-resources page as the placement asked for (cityofevanston.org ...dementia_friendly_evanston_resources.php; villageofglencoe.org Dementia Friendly Glencoe). | 28 Nov 2026 (PJ06): the City's Dementia Friendly Evanston page is ACT for its one follow-up: new verified asset = memory care section (PR #97); draft em-1128c in the E-1118-01 thread, held until #97 is live. | 29 Nov 2026 (SC5, ACQ-261): go condition of draft em-1128c met: /assisted-living-evanston/ live shows the section If your parent may need memory care in Evanston (PR #97 merged 29 Nov 09:44Z, deploy 29 Nov 12:30Z); waiting on the operator to ship from 30 Nov 15:00Z. | 3 Dec 2026 (SC5, ACQ-448): em-1128c shipped by the operator 3 Dec 02:26Z (ops/state.json E-em-1128c); sent copy inspected clean (inspect-log F136). Now waiting on a reply or visitors tagged em-1128c; reopen on a reply. | 2026-12-13 (SC5, ACQ-997): no reply tagged em-1128c in state.json. Still waiting. | 2026-12-20 (SC5, ACQ-1456): no reply tagged em-1128c in state.json (the same office answered other threads on 7-9 Dec, already handled). Still waiting.",
-    "checked_utc": "2026-12-20T17:10Z"
+    "note": "Gmail Sent 17-22 Nov: 11 organizational emails in all, 6 of them to municipal senior services or a municipal library (E-1118-01/07/08/09/10, E-1120-01); 0 replies, 2 auto-replies across all sends. Closed to new emails of this kind; at most one follow-up per organization after 7+ days if useful (P-OUT-FOLLOWUP, not before 25 Nov); phone-only offices are on Joseph's call list (incl. B-SKOKIE-HS) | ACQ-025 (22 Nov): in the Evanston senior-services and Family Service of Glencoe follow-ups, name the specific dementia-resources page as the placement asked for (cityofevanston.org ...dementia_friendly_evanston_resources.php; villageofglencoe.org Dementia Friendly Glencoe). | 28 Nov 2026 (PJ06): the City's Dementia Friendly Evanston page is ACT for its one follow-up: new verified asset = memory care section (PR #97); draft em-1128c in the E-1118-01 thread, held until #97 is live. | 29 Nov 2026 (SC5, ACQ-261): go condition of draft em-1128c met: /assisted-living-evanston/ live shows the section If your parent may need memory care in Evanston (PR #97 merged 29 Nov 09:44Z, deploy 29 Nov 12:30Z); waiting on the operator to ship from 30 Nov 15:00Z. | 3 Dec 2026 (SC5, ACQ-448): em-1128c shipped by the operator 3 Dec 02:26Z (ops/state.json E-em-1128c); sent copy inspected clean (inspect-log F136). Now waiting on a reply or visitors tagged em-1128c; reopen on a reply. | 2026-12-13 (SC5, ACQ-997): no reply tagged em-1128c in state.json. Still waiting. | 2026-12-20 (SC5, ACQ-1456): no reply tagged em-1128c in state.json (the same office answered other threads on 7-9 Dec, already handled). Still waiting. | 2026-12-27 (SC5, ACQ-1864): no reply recorded for em-1128c in state.json. Still waiting.",
+    "checked_utc": "2026-12-27T17:40Z"
    },
    {
     "id": "R2",
@@ -48750,8 +48782,8 @@
     "lane": "referral_partnerships",
     "class": "aging-in-place membership groups and senior housing counseling nonprofits serving Evanston and the North Shore",
     "status": "waiting",
-    "note": "ACQ-027 (22 Nov): North Shore Village Network is the only village and = E-1118-05 (0 replies; follow-up after 25 Nov). ACT: Open Communities (open-communities.org/resources, Older Adult Housing Resources list already links Elderwerks, Senior Helpers, CJE); one disclosed proposal handed off, not sent. HOME (Chicago) and other HUD counselors DROP. Reopen only on a reply. | 2026-12-20 (SC5, ACQ-1456): no reply from the village network (state.json by domain hash). Still waiting.",
-    "checked_utc": "2026-12-20T17:10Z"
+    "note": "ACQ-027 (22 Nov): North Shore Village Network is the only village and = E-1118-05 (0 replies; follow-up after 25 Nov). ACT: Open Communities (open-communities.org/resources, Older Adult Housing Resources list already links Elderwerks, Senior Helpers, CJE); one disclosed proposal handed off, not sent. HOME (Chicago) and other HUD counselors DROP. Reopen only on a reply. | 2026-12-20 (SC5, ACQ-1456): no reply from the village network (state.json by domain hash). Still waiting. | 2026-12-27 (SC5, ACQ-1864): no reply recorded from the village network in state.json. Still waiting.",
+    "checked_utc": "2026-12-27T17:40Z"
    },
    {
     "id": "R9",
@@ -48861,8 +48893,8 @@
     "lane": "referral_partnerships",
     "class": "free aging-in-place village resource pages on Evanston's south border (Edgewater Village Chicago; The Village Chicago)",
     "status": "waiting",
-    "note": "28 Nov 2026 (project discovery, lens intermediaries, PJ07): evchicago.org /housing read today lists CHA senior housing, Jane Addams Senior Caucus and building lists for Edgewater, Rogers Park and Uptown, nothing on assisted living or paying; its other resource pages link outside informational sites (soa.org Solo-Agers, AgeRight, BenefitsCheckUp, WebMD, AARP); published general address. Gmail Sent: none; domain hash 4411ded0c91f1cf3 not in state/growth. ACT: one disclosed proposal offering /guides/illinois-supportive-living-program/ and /guides/levels-of-senior-care-explained/ for the Housing page (text in planner/projects PJ07 plan), Gmail draft at the first session on 29 Nov Chicago (28 Nov holds the two-draft cap). The Village Chicago: no resources page (/resources/ 404): WATCH, reopen on an EVC reply or listing. | 29 Nov 2026: handoff prepared: Gmail draft em-1129a for Edgewater Village Chicago (growth.json ready, not before 30 Nov 15:00Z); waiting on the operator to ship, then 21-day measure (PJ07). R8 now holds three proposals without a response (NSVN 18 Nov, Open Communities 25 Nov, Edgewater draft 29 Nov): no further R8 proposal before a response. | 2026-12-20 (SC5, ACQ-1456): no reply to em-1129a (sent 7 Dec). Still waiting.",
-    "checked_utc": "2026-12-20T17:10Z",
+    "note": "28 Nov 2026 (project discovery, lens intermediaries, PJ07): evchicago.org /housing read today lists CHA senior housing, Jane Addams Senior Caucus and building lists for Edgewater, Rogers Park and Uptown, nothing on assisted living or paying; its other resource pages link outside informational sites (soa.org Solo-Agers, AgeRight, BenefitsCheckUp, WebMD, AARP); published general address. Gmail Sent: none; domain hash 4411ded0c91f1cf3 not in state/growth. ACT: one disclosed proposal offering /guides/illinois-supportive-living-program/ and /guides/levels-of-senior-care-explained/ for the Housing page (text in planner/projects PJ07 plan), Gmail draft at the first session on 29 Nov Chicago (28 Nov holds the two-draft cap). The Village Chicago: no resources page (/resources/ 404): WATCH, reopen on an EVC reply or listing. | 29 Nov 2026: handoff prepared: Gmail draft em-1129a for Edgewater Village Chicago (growth.json ready, not before 30 Nov 15:00Z); waiting on the operator to ship, then 21-day measure (PJ07). R8 now holds three proposals without a response (NSVN 18 Nov, Open Communities 25 Nov, Edgewater draft 29 Nov): no further R8 proposal before a response. | 2026-12-20 (SC5, ACQ-1456): no reply to em-1129a (sent 7 Dec). Still waiting. | 2026-12-27 (SC5, ACQ-1864): no reply recorded for em-1129a in state.json. Still waiting.",
+    "checked_utc": "2026-12-27T17:40Z",
     "source": "project discovery intermediaries, PJ07"
    },
    {
@@ -48982,8 +49014,8 @@
     "lane": "partnerships",
     "class": "Mindhaven memory center (nonprofit, with Endeavor Health), expected to open in Evanston in late 2027",
     "status": "watch",
-    "note": "2026-12-03T05:26Z (frontier F178/F191): Endeavor Health's Alzheimer's and memory disorders page (read 3 Dec 2026): 'Endeavor Health is joining forces with Mindhaven, a nonprofit organization' and 'Mindhaven is expected to open in Evanston in late 2027'. mindhaven.org does not answer from this session (curl connection failed for www and bare domain); no Mindhaven site found by search. Reopen on 1 Jun 2027, or earlier when Mindhaven publishes a site or Evanston programs: then read it as a family would and give one verdict (a resource-sharing route for the memory care pages, or a talk venue). | 2026-12-20 (SC5, ACQ-1456): mindhaven.org still unreachable (connection failed). Reopen date 1 Jun 2027 stands.",
-    "checked_utc": "2026-12-20T17:10Z"
+    "note": "2026-12-03T05:26Z (frontier F178/F191): Endeavor Health's Alzheimer's and memory disorders page (read 3 Dec 2026): 'Endeavor Health is joining forces with Mindhaven, a nonprofit organization' and 'Mindhaven is expected to open in Evanston in late 2027'. mindhaven.org does not answer from this session (curl connection failed for www and bare domain); no Mindhaven site found by search. Reopen on 1 Jun 2027, or earlier when Mindhaven publishes a site or Evanston programs: then read it as a family would and give one verdict (a resource-sharing route for the memory care pages, or a talk venue). | 2026-12-20 (SC5, ACQ-1456): mindhaven.org still unreachable (connection failed). Reopen date 1 Jun 2027 stands. | 2026-12-27 (SC5, ACQ-1864): mindhaven.org still unreachable (no connection). Reopen date 1 Jun 2027 stands.",
+    "checked_utc": "2026-12-27T17:40Z"
    },
    {
     "id": "F300a",
@@ -49055,8 +49087,8 @@
     "lane": "partnerships",
     "class": "GriefShare group hosts near Evanston (congregations)",
     "status": "watch",
-    "note": "2026-12-04 (frontier F894): griefshare.org pages answer 403; no host page read. Reopens when readable or when a care-ministry congregation in growth.json publishes a series. ops/strategy/F894-griefshare-hosts.md | 2026-12-13 (SC5, ACQ-997): griefshare.org and /findagroup still answer 403 (curl). Still WATCH. | 2026-12-20 (SC5, ACQ-1456): griefshare.org/findagroup still answers 403 (curl). Still WATCH.",
-    "checked_utc": "2026-12-20T17:10Z"
+    "note": "2026-12-04 (frontier F894): griefshare.org pages answer 403; no host page read. Reopens when readable or when a care-ministry congregation in growth.json publishes a series. ops/strategy/F894-griefshare-hosts.md | 2026-12-13 (SC5, ACQ-997): griefshare.org and /findagroup still answer 403 (curl). Still WATCH. | 2026-12-20 (SC5, ACQ-1456): griefshare.org/findagroup still answers 403 (curl). Still WATCH. | 2026-12-27 (SC5, ACQ-1864): griefshare.org/findagroup still answers 403 (curl). Still WATCH.",
+    "checked_utc": "2026-12-27T17:40Z"
    },
    {
     "id": "D-stephen-ministry",
@@ -49269,9 +49301,9 @@
      "question": "Has the reopen condition of any watch, waiting, owner or drop item come true?",
      "evidence": "Test only the condition written in each item's note (a date passed, a page now exists, a rule changed, a reply came, Joseph decided, a pull request merged). Do not redo the research; reopen the item and let its own task do that.",
      "interval_days": 7,
-     "last_run_utc": "2026-12-20T17:10Z",
-     "next_due_utc": "2026-12-27T17:10Z",
-     "last_result": "20 Dec: 3 conditions met: I02a done (marked tour-form test 16 Dec proved delivery), S6 done (ACQ-012 measured; no title change called for), D-estate-sales act (move-manager reply 14 Dec; class already in operator stock). Unchanged: S2 (next read ~23 Dec), R1, R8, R12, D-weak-ties (kill 8 Jan), D-griefshare 403, F191a unreachable; date-bound C1/C2 10 Jan, D11 15 Feb. Owner-word items untouched."
+     "last_run_utc": "2026-12-27T17:40Z",
+     "next_due_utc": "2027-01-03T17:40Z",
+     "last_result": "27 Dec: 0 conditions met. Checked: S2 (reads of 23 and 24 Dec on file; next about 30 Dec), R1, R8, R12 and D9 (no reply in state.json), D-griefshare 403, F191a unreachable. Date-bound and unchanged: C1/C2 10 Jan, D11 15 Feb. Owner-word items untouched."
     },
     {
      "id": "SC6",
@@ -49452,7 +49484,8 @@
     "2026-12-20T22:13Z SC4 (ACQ-1465): 3 candidates, 0 passed (dropped library-group class; variation of used-up financial/tax class; Expo 7 May 2027 outside window, L22a watch). Interval 14->28.",
     "2026-12-22T21:18Z SC1 ACQ-1540: 0 added, 0 reopened; second empty run in a row, interval 30 -> 60 days",
     "2026-12-24T01:15Z SC3 ACQ-1587: 4 candidates, 1 passed (S11 local next step on page-one decision guides); Medicare explainer drop dropped (national); local and PJ30 pages already in hand. Interval 7->3.5.",
-    "2026-12-27T13:17Z SC3: daily rows 24-27 Dec, outside_links, payload Search Console rows: no new referrer, tag or query; 0 candidates. Interval 3.5 kept."
+    "2026-12-27T13:17Z SC3: daily rows 24-27 Dec, outside_links, payload Search Console rows: no new referrer, tag or query; 0 candidates. Interval 3.5 kept.",
+    "2026-12-27T17:40Z SC5: 0 of 7 testable reopen conditions met (S2, R1, R8, R12, D9, D-griefshare, F191a); interval 7 kept (first empty run after a productive one)."
    ]
   }
  },
@@ -49522,23 +49555,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaYYeVoSfcHphYF8sS",
-   "utc": "2026-12-27T17:37Z",
+   "utc": "2026-12-27T17:40Z",
    "since_utc": "2026-12-27T16:57Z",
    "stock_ready_start": 65,
-   "productive_min": 36,
+   "productive_min": 38,
    "deliverables": [
     "pr:#574",
-    "pr:#575"
+    "pr:#575",
+    "map_item:opportunity_map/discovery/scouts SC5"
    ],
    "time_s": {
-    "tasks": 2302,
-    "planning": 135
+    "tasks": 2386,
+    "planning": 135,
+    "lab: nothing found": 109
    },
-   "mark_utc": "2026-12-27T17:37:37Z",
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-27T17:37Z"
-   }
+   "mark_utc": "2026-12-27T17:40:50Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -82376,10 +82407,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-26T21:59Z",
-     "run": "cse_014eaiSfC21pXGtrBYmBu4rS",
+     "last_utc": "2026-12-27T17:39Z",
+     "run": "cse_014eaiSaYYeVoSfcHphYF8sS",
      "project": null,
-     "result": "LENS assets, 26 Dec 2026 22:1xZ. Records read this session: the fire payload's Search Console rows (read 23 Dec, period 23 Nov-20 Dec, pages and queries with 3+ impressions); main's build-guides.py (192 guides, searched for a home-care-agency reporting page); drafts DEMAND.md Open (2 topics); completed tasks ACQ-1632/1640/1644/1650/1657/1658 (title passes #492 and #497); lessons 'title click'; the live title and description of six pages fetched today (curl, evanstonseniorcareguide.com). Candidates weighed: (1) a third title/description pass on the pages in the first ten with 20+ impressions a…",
+     "result": "Lens assets, 27 Dec 2026, read from the routine-fire payload's Search Console page rows (period 23 Nov to 20 Dec; already on file as the 23 Dec read). QUESTION: which pages inside the top 10 get no clicks because of their title or description? FACT: 13 guide pages at an average position of 5.2 to 11.4 drew 327 impressions and 0 clicks in those 28 days. Each is listed as impressions/clicks/position: - illinois-parent-unsafe-driving-family-report 50/0/5.9 - illinois-medicaid-redetermination-renewal 39/0/10.4 - assisted-living-staffing-night-illinois 30/0/7.1 - camera-in-assisted-living-room-ill…",
      "marker": null
     },
     "benchmarks": {
@@ -82482,6 +82513,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-27T17:39Z",
+     "run": "cse_014eaiSaYYeVoSfcHphYF8sS",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lens assets, 27 Dec 2026, read from the routine-fire payload's Search Console page rows (period 23 Nov to 20 Dec; already on file as the 23 Dec read). QUESTION: which pages inside the top 10 get no clicks because of their title or description? FACT: 13 guide pages at an average position of 5.2 to 11.4 drew 327 impressions and 0 clicks in those 28 days. Each is listed as impressions/clicks/position: - illinois-parent-unsafe-driving-family-report 50/0/5.9 - illinois-medicaid-redetermination-renewal 39/0/10.4 - assisted-living-staffing-night-illinois 30/0/7.1 - camera-in-assisted-living-room-illinois 28/0/8.8 - illinois-nursing-home-bed-hold-hospitalization 28/0/6.5 - parent-hearing-loss-hearing-aids-illinois 27/0/10.8 - younger-onset-dementia-care-illinois 27/0/11.4 - incontinence-supplies-medicare-medicaid-illinois 26/0/8.7 - hospice-in-assisted-living-illinois 23/0/9.3 - parent-keeps-falling-at-home-illinois 17/0/5.2 - pets-assisted-living-illinois 14/0/6.1 - how-long-to-move-into-assisted-living-illinois 13/0/6.1 - dementia-behavior-assisted-living-illinois 13/0/5.2 None of the 13 is among the 12 pages of the running test TITLES-QUERY-WORDS (#492, #497). HYPOTHESIS: at an expected click rate of about 3% at these positions, about 10 clicks would be due, so 0 is unlikely by chance in total, though not for any one page. UNKNOWN: which searches each page is shown for. A page-level average position can hide one query at position 2 and many at 40, and the Make read gives queries and pages apart, not by page. VERDICT: nothing is built now. The same question is already under test (TITLES-QUERY-WORDS), and its scale rule waits for the 28-day read after the #492 merge (about 22 Jan 2027). Rewriting these titles without query-by-page data would be a guess. REOPENS WHEN: (a) the TITLES-QUERY-WORDS read shows at least two of its pages gaining clicks, in which case these 13 are the next wave; or (b) a Search Console read gives queries per page for these slugs (the ceiling named in the ledger)."
+    },
     {
      "utc": "2026-12-27T16:29Z",
      "run": "cse_014eaiSdh8vX49TxBA7LicLc",
@@ -83215,20 +83258,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lab look, 24 Dec 2026 (cse_014eaiScj9CBPhYxwBZkbBuf), lens partners. Own question: with congregations the only class that answered on 23 Dec (4 of about 15 first contacts the same day), which congregations around Evanston keep a care ministry that meets families at the decision and have never been written to? And for each answer of 23 Dec, what single next step puts the guide where that organisation's families will see it? Sources read today. A research agent of this session opened the own sites of about 45 congregations: Evanston, Skokie, Lincolnwood, Glenview, Northbrook, Highland Park, Deerfield, Wilmette, Niles and Rogers Park. This session re-read two of those sites itself, with curl (holycrossparish.net) and a page fetch (villagechurchnorthbrook.org). Three more (sukkatshalom.org, svaj.org, mymakom.org) refuse this environment with HTTP 406. Records read: ops/state.json actions from 23 Dec (14 messages), ledger ANSWER-TO-PLACEMENT and EMAIL-VERIFY-LINE, and growth.json congregation items (38 shipped). Found. Five congregations not yet in the record each run a care or homebound ministry and print a role address on their own site. About 40 were rejected: same name in another state, no care ministry, only personal addresses or forms, or a page that could not be read. Built: one stock batch, em-1224cg01 to cg05 (ops/proposals/congregation-care-questions-2026-12-24.md). It passed disclosure_check and similarity_guard (three texts were rewritten once to pass). It is entered in NEXT.md and growth.json. The three sites that refuse this environment are marked to be read in the browser at send time. Answers of 23 Dec and their next step. Every one has a step or is complete: - Library liaison: will write when the library's page for older adults is ready. That is a placement in waiting; check her thread at the PJ31 read on 26 Dec, then in January. - Residents' association officer: has the question on his list for later in January; answered with links on 23 Dec. - Church that takes the question to its pastoral team after the holidays: one follow-up in early January if nothing arrives. - Church that keeps the information, the rehab-visit leader and the placement organisation: complete. - Transit desk: handled by ACQ-1574 and ACQ-1576. - One no: closed for good. Read: replies to cg01 to cg05 within 7 days of sending. The class's yield to compare against is 4 of about 15 on 23 Dec. Stop rule: if none of the five answers within 14 days and the 23 Dec batch's late answers stay under 2, write congregations a different first message, not more of the same."
-    },
-    {
-     "utc": "2026-12-24T03:05Z",
-     "run": "cse_014eaiSdYoruTpscy8aJWfyQ",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:479"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lens seekers, 2026-12-24 (read today): two web searches, one for this week's Evanston senior-care news and one in a family's words for dialysis with assisted living in Evanston and Skokie. Results: only national directories and listing pages, plus dialysis-facility listings. No local news item and no December calendar event about choosing care turned up, and no public thread from a family near here this week. The one decision-stage need that showed (a parent on dialysis choosing a setting) is the page this session built and packaged (drafts 83be571, PR #479). For that search the results hold dialysis-centre listings and no page that answers the setting question, so once #479 is live the page has a gap to fill. Nothing new to build tonight; an empty sprint apart from the page already built. Reopens with: the first Search Console read whose period ends after 27 Dec (holiday-visit and January rate-letter searches), or a family's public question near Evanston."
     }
    ],
    "lenses": [
@@ -83379,9 +83408,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 19,
-    "empty_minutes": 4,
-    "last_utc": "2026-12-27T16:29Z",
+    "empty_streak": 20,
+    "empty_minutes": 5,
+    "last_utc": "2026-12-27T17:39Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
