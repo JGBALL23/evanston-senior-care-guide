@@ -114,6 +114,9 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Stopping, switching or discharge from hospice (ESCG worker ACQ-1869, 27 Dec 2026).
+    "m_hospice_booklet": ('Medicare.gov \u2014 Medicare Hospice Benefits (CMS Product No. 02154, March 2026)',
+                          'https://www.medicare.gov/publications/02154-medicare-hospice-benefits.pdf'),
     # POLST in a nursing home (ESCG worker ACQ-1869, 27 Dec 2026).
     "idph_polst_individuals": ('Illinois Department of Public Health \u2014 POLST Guidance for Individuals',
                                'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives/polst-guidance-individuals.html'),
@@ -16800,6 +16803,73 @@ GUIDES = [
                 "rights in Illinois</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "medicare-hospice-stop-switch-discharge",
+        "reviewed": "2026-12-27",
+        "title": "Stopping, Switching or Being Discharged From Hospice: Medicare",
+        "h1": "My parent wants to stop or switch hospice, or the hospice says they no longer qualify. What happens with Medicare?",
+        "desc": ("Medicare's booklet: your parent can stop hospice at any time, change provider once each benefit period, and ask for a review if told they no longer qualify."),
+        "intent": "stop hospice revoke switch change hospice provider discharged from hospice no longer eligible improved fast review bfcc qio medicare parent go back to hospice",
+        "bridge": ("Knowing the hospice rules settles the paperwork; it does not settle what care and "
+                   "setting your parent needs once hospice ends."),
+        "answer": ("<strong>Your parent can stop at any time, switch once each benefit period, and "
+                   "challenge a discharge.</strong> Medicare&rsquo;s hospice booklet (March 2026) says: "
+                   "&ldquo;You always have the right to stop hospice care at any time.&rdquo; and "
+                   "&ldquo;You have the right to change your hospice provider once during each benefit "
+                   "period.&rdquo; If the hospice provider or doctor believes your parent is no longer "
+                   "eligible because their condition has improved and you don&rsquo;t agree, the "
+                   "booklet says you have the right to ask for a review, and the provider should give a "
+                   "notice explaining the right to an expedited (fast) review by a BFCC-QIO. After "
+                   "stopping, a parent in Original Medicare continues in Original Medicare and, if "
+                   "eligible, can go back to hospice care at any time."),
+        "sources": srcs("m_hospice_booklet", "mhospice"),
+        "body": [
+            ("Benefit periods, briefly", [
+                "<p>The booklet says hospice care is given in benefit periods: &ldquo;You can get "
+                "hospice care for two 90-day benefit periods followed by an unlimited number of 60-day "
+                "benefit periods.&rdquo; At the start of each period after the first, the hospice "
+                "medical director or another hospice doctor must recertify that the patient is "
+                "terminally ill. For what the benefit covers, see "
+                "<a href=\"/guides/medicare-hospice-benefit-explained/\">the Medicare hospice "
+                "benefit explained</a>.</p>",
+            ]),
+            ("Stopping hospice", [
+                "<p>The booklet says that if your parent chooses to stop, the hospice provider will "
+                "ask them to sign a form that includes the date care will end, and: &ldquo;No one "
+                "should ask you to sign any forms about stopping your hospice care if you didn&rsquo;t "
+                "ask for them.&rdquo; It says stopping is a choice only the patient can make, and that "
+                "they should not sign or date any forms until the actual date they want hospice care "
+                "to stop.</p>",
+                "<ul>"
+                "<li><strong>In Original Medicare:</strong> your parent can continue in Original "
+                "Medicare and, if eligible, go back to hospice care at any time.</li>"
+                "<li><strong>In a Medicare Advantage Plan:</strong> the booklet says a person who was "
+                "in a plan when hospice started can stay in it while getting hospice care as long as "
+                "they keep paying its premiums, and can continue to get Medicare coverage from the "
+                "plan after stopping hospice care.</li>"
+                "</ul>",
+            ]),
+            ("Switching to another hospice", [
+                "<p>The right is to change the hospice provider once during each benefit period. "
+                "Medicare only covers hospice care if the provider is Medicare approved, so check that "
+                "the new provider is before you switch.</p>",
+            ]),
+            ("When the hospice says your parent no longer qualifies", [
+                "<p>The booklet lists among your Medicare rights: &ldquo;The right to ask for a review "
+                "of your case.&rdquo; If you disagree that your parent&rsquo;s condition has improved "
+                "enough to end eligibility, ask the hospice for the notice that explains the right to "
+                "an expedited review by a BFCC-QIO; the booklet says that if you don&rsquo;t get this "
+                "notice, ask for it, and that it lists the BFCC-QIO&rsquo;s contact information. The "
+                "booklet says the BFCC-QIO is administered for Medicare by Livanta or Acentra "
+                "depending on the state, so check the notice for the right one. You can also call "
+                "1-800-MEDICARE (1-800-633-4227); TTY users can call 1-877-486-2048.</p>",
+                "<p>If hospice does end and your parent still needs a lot of help, the next question "
+                "is where they will get care; see "
+                "<a href=\"/guides/levels-of-senior-care-explained/\">the levels of senior care "
+                "explained</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -17620,6 +17690,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "medicare-hospice-stop-switch-discharge": (
+        "Medicare",
+        "Stopping, switching or leaving hospice",
+        "Stop at any time, change provider once each benefit period, and ask for a fast review "
+        "if the hospice says your parent no longer qualifies."),
     "nursing-home-resident-refuses-shower-bath": (
         "Checking a community",
         "Parent refusing showers in the nursing home?",
