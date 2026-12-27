@@ -673,21 +673,6 @@
    "found_utc": "2026-12-27T20:00Z"
   },
   {
-   "id": "ACQ-1896",
-   "task": "Verify the corrections to illinois-veterans-home-cost-eligibility",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-veterans-home-cost-eligibility:e3e3d48",
-   "priority": 1,
-   "evidence": "drafts e3e3d48, per ops/reviews/illinois-veterans-home-cost-eligibility.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-27T20:15Z"
-  },
-  {
    "id": "ACQ-1897",
    "task": "Review nursing-home-room-change-roommate-rights under the review rules",
    "workstream": "build",
@@ -49168,6 +49153,27 @@
     "ref": "ops/reviews/illinois-veterans-home-cost-eligibility.md; correction drafts e3e3d48"
    },
    "done_utc": "2026-12-27T20:15Z"
+  },
+  {
+   "id": "ACQ-1896",
+   "task": "Verify the corrections to illinois-veterans-home-cost-eligibility",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-veterans-home-cost-eligibility:e3e3d48",
+   "priority": 1,
+   "evidence": "drafts e3e3d48, per ops/reviews/illinois-veterans-home-cost-eligibility.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-27T20:15Z",
+   "result": "Two independent reader checks were made (agents in this session). The first, of e3e3d48, confirmed C1 to C3 (the Department's dated $1,720 figure beside the FAQ's $1,659; its second eligibility summary and wait-list order; nursing notes as a request, not a condition) but reopened one sentence that credited the wrong page. That was fixed in 892617d, together with a leave-fee addition from FAQ Q12 and tighter wording on 'none of the cited pages'. The second check found 10 of 10 quotations and 0 defects. Result: Corrections verified. The page is publish-ready. One addition is still open: the 30-day and 60-day leave limits.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-veterans-home-cost-eligibility.md; drafts e3e3d48, 892617d"
+   },
+   "done_utc": "2026-12-27T20:21Z"
   }
  ],
  "blocked": [],
@@ -49178,7 +49184,7 @@
   "picked": "ACQ-1865 done, 1866 done, 1867 done, 1868 done, 1869 ready (in progress), 1870-1884 done except 1885 ready, 1886 done, 1887 done, 1888 ready",
   "why": "Worked: 9 rule-question pages built on drafts from build order 3, 8 now reader-verified; PR #578 opened and verified; #576 confirm says not ready at be6674b579; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1894 done 2026-12-27T20:15Z: An independent reader (an agent in this session) reviewed illinois-veterans-home-cost-eligibility at drafts 37b785c. Quotecheck found 6 of 6 quotations. It sco…",
+ "last_verified_action": "ACQ-1896 done 2026-12-27T20:21Z: Two independent reader checks were made (agents in this session). The first, of e3e3d48, confirmed C1 to C3 (the Department's dated $1,720 figure beside the FA…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -50276,7 +50282,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScboASAMpJ8PTKB1Qe",
-   "utc": "2026-12-27T20:19Z",
+   "utc": "2026-12-27T20:21Z",
    "since_utc": "2026-12-27T19:35Z",
    "stock_ready_start": 65,
    "productive_min": 15,
@@ -50288,12 +50294,13 @@
     "review_packet:ops/reviews/nursing-home-doctor-visits-how-often.md; correction drafts 91bd924",
     "verification:ops/reviews/nursing-home-doctor-visits-how-often.md; drafts 91bd924",
     "review_packet:ops/reviews/polst-nursing-home-illinois-honored.md",
-    "review_packet:ops/reviews/illinois-veterans-home-cost-eligibility.md; correction drafts e3e3d48"
+    "review_packet:ops/reviews/illinois-veterans-home-cost-eligibility.md; correction drafts e3e3d48",
+    "verification:ops/reviews/illinois-veterans-home-cost-eligibility.md; drafts e3e3d48, 892617d"
    ],
    "time_s": {
-    "tasks": 2431
+    "tasks": 2815
    },
-   "mark_utc": "2026-12-27T20:15:31Z"
+   "mark_utc": "2026-12-27T20:21:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
