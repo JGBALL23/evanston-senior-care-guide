@@ -35,7 +35,14 @@ def page(u):
 def section(item):
     try: t = open(os.path.join(ROOT, item['file'])).read()
     except Exception: return ''
-    m = re.search(r'^##[^\n]*' + re.escape(item['tag']) + r'\b.*?(?=^## |\Z)', t, re.S | re.M)
+    # 27 Dec 2026 (ESCG worker, lab: operations): the section ends at the next heading of the same or a
+    # higher level. Before, a '### <tag>' section ran to the end of the file (the lookahead knew only '## '),
+    # so outgoing() joined every later item's texts into this item's (answerers-to-listings-2026-12-28.md:
+    # ans-0101 read 28 texts instead of 2).
+    m = re.search(r'^(#{2,})[^\n]*' + re.escape(item['tag']) + r'\b.*?(?=^#{2,%d} |\Z)', t, re.S | re.M)
+    if not m: return ''
+    lvl = len(m.group(1))
+    m = re.search(r'^#{%d}[^#\n][^\n]*' % lvl + re.escape(item['tag']) + r'\b.*?(?=^#{2,%d} |\Z)' % lvl, t, re.S | re.M)
     return m.group(0) if m else ''
 
 def outgoing(item):
