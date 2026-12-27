@@ -671,21 +671,6 @@
    "found_utc": "2026-12-27T18:58Z"
   },
   {
-   "id": "ACQ-1874",
-   "task": "Review nursing-home-snf-abn-medicare-notice under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:nursing-home-snf-abn-medicare-notice",
-   "priority": 1,
-   "evidence": "drafts ccaf9cb (build commit, ACQ-1869 row 2 of research/rule-question-build-order-3.md on drafts)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/nursing-home-snf-abn-medicare-notice.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-27T19:00Z"
-  },
-  {
    "id": "ACQ-1876",
    "task": "Review long-term-care-hospital-ltch-medicare under the review rules",
    "workstream": "build",
@@ -699,6 +684,21 @@
    "done_when": "packet at ops/reviews/long-term-care-hospital-ltch-medicare.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-27T19:04Z"
+  },
+  {
+   "id": "ACQ-1877",
+   "task": "Verify the corrections to nursing-home-snf-abn-medicare-notice",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:nursing-home-snf-abn-medicare-notice:4433088",
+   "priority": 1,
+   "evidence": "drafts 4433088, per ops/reviews/nursing-home-snf-abn-medicare-notice.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-27T19:05Z"
   }
  ],
  "completed": [
@@ -48707,6 +48707,27 @@
    },
    "done_utc": "2026-12-27T19:03Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1874",
+   "task": "Review nursing-home-snf-abn-medicare-notice under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-snf-abn-medicare-notice",
+   "priority": 1,
+   "evidence": "drafts ccaf9cb (build commit, ACQ-1869 row 2 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-snf-abn-medicare-notice.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T19:00Z",
+   "result": "An independent reader (an agent in this session) reviewed nursing-home-snf-abn-medicare-notice at drafts ccaf9cb: 10 of 10 quotations found, 31 claims scope-checked, 3 scope defects, 3 corrections. Verdict: publish-ready after corrections. The corrections were applied as drafts 4433088: the SNF ABN is the notice for Part A care (Part B uses the ABN CMS-R-131), out-of-pocket only without other insurance, and only the patient or an authorized representative signs. Suites pass and quotecheck finds 10 of 10. A verify task is queued. Additions A1 to A5 (no collection under Option 1 before Medicare decides, secondary insurance, refusing to sign, voluntary notices, the MA Integrated Denial Notice) are open.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/nursing-home-snf-abn-medicare-notice.md; correction drafts 4433088"
+   },
+   "done_utc": "2026-12-27T19:05Z"
   }
  ],
  "blocked": [],
@@ -48717,7 +48738,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1875 done 2026-12-27T19:03Z: An independent reader (an agent in this session) checked the one sentence that drafts 39ad2f2 changed. The list of SNF conditions now covers all seven on Medic…",
+ "last_verified_action": "ACQ-1874 done 2026-12-27T19:05Z: An independent reader (an agent in this session) reviewed nursing-home-snf-abn-medicare-notice at drafts ccaf9cb: 10 of 10 quotations found, 31 claims scope-ch…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49815,7 +49836,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T19:04Z",
+   "utc": "2026-12-27T19:06Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
    "productive_min": 18,
@@ -49828,14 +49849,15 @@
     "review_packet:ops/reviews/hospital-observation-status-medicare-nursing-home.md; correction drafts 0f23970",
     "review_packet:ops/reviews/nursing-home-medicaid-what-they-can-charge-illinois.md",
     "verification:ops/reviews/hospital-observation-status-medicare-nursing-home.md (Reader check 2026-12-27; correction draf…",
-    "verification:ops/reviews/hospital-observation-status-medicare-nursing-home.md"
+    "verification:ops/reviews/hospital-observation-status-medicare-nursing-home.md",
+    "review_packet:ops/reviews/nursing-home-snf-abn-medicare-notice.md; correction drafts 4433088"
    ],
    "time_s": {
-    "tasks": 2910,
+    "tasks": 3070,
     "planning": 86,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T19:03:19Z"
+   "mark_utc": "2026-12-27T19:05:59Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
