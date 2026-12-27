@@ -5,6 +5,9 @@ guide carries above its sources, and the privacy notice's section "If you email 
 Decision: private table 'Strategy (private)', row rec3Loy7UqBHchFXV.
 Prepared 25 Dec 2026 by the ESCG worker (task ACQ-1775). Brought into force on 27 Dec 2026 by the audit
 session, with points 11 to 15 added so that the practice is what the privacy notice says it is.
+Changed the same day (21:43Z) after the independent reader's second check: points 5 to 9 and 13 to 15
+and the measure now say the same as the notice. A message is held in two places only, the mailbox
+and the operator's own conversation; everything else gets numbers.
 Whoever answers reads the notice's section first: every sentence of it is a promise this procedure keeps.
 
 ## What a family is offered
@@ -38,20 +41,29 @@ A question that arrives another way (a reply to a post, a different subject) is 
 4. **No ranking.** No recommendation or ranking of a senior living community or a provider.
 5. **Goes to the owner first, unanswered:** a question that names Westminster Place, asks for a
    tour, carries a complaint about a facility or a person, describes possible abuse or neglect,
-   raises a legal matter, or describes an emergency. He is told the hour it is seen. (An emergency
+   raises a legal matter, or describes an emergency. He is told the hour it is seen: which of these
+   cases it is, never the family's words; he reads the message in the mailbox. (An emergency
    or abuse question still gets, from the owner, the public number to call: 911, or Adult Protective
    Services / the facility complaint line as the guide's pages give them. Whether the operator may
    send those numbers at once is an open point in the row named above; until it is settled there,
    this point stands as written.)
-6. **Who sends.** Only the designated operator sends an answer, as with every other email. The
-   worker may prepare a draft text; it never sends.
+6. **Who reads, prepares and sends.** Only the designated operator opens a question, prepares its
+   answer and sends it, in the mailbox's own reply window. The worker does not open a family's
+   question, does not summarise or hash it and prepares no draft for it; in a monitor line it gives a
+   number only ("family questions: 1 new"), and no other record of the automation gets more than
+   that number.
 7. **Disclosure.** Each answer carries the default line of ops/operator/disclosure-policy.md;
    an answer that names Westminster Place or leads to a tour request is one of the cases of point 5.
    `python3 ops/operator/disclosure_check.py check --kind reply FILE` passes on the text before it is sent.
-8. **First month review.** For the first month, every question and its answer is shown to the
-   owner the next morning in the supervising session's message, so he can correct the approach.
-9. **Privacy.** In the repository and in every table only counts and topics (for example
-   "Medicaid look-back: 1"), never a family's name, address, words or details.
+   FILE is a temporary file in the operator's own session workspace, outside every repository clone;
+   it is never committed and is removed straight after the check. The answer text carries nothing
+   personal (point 13).
+8. **First month review.** For the first month the supervising session's message to the owner gives
+   the day's numbers of point 15 and nothing else about a question. It quotes neither the question
+   nor the answer. He reads both in the mailbox, where each thread stays until a family asks for
+   deletion, and corrects the approach when he wishes. Answers do not wait for that.
+9. **Privacy.** In the repository, in every table, in every task and in every report only the numbers
+   of point 15, never a family's name, address, words or details.
 10. **Within one working day.** The aim is an answer within one working day; a question that waits on
     the owner gets a short note saying an answer is coming.
 11. **One answer, then nothing.** After the answer nothing more is sent to that address unless the
@@ -64,18 +76,25 @@ A question that arrives another way (a reply to a post, a different subject) is 
     An answer never says or suggests that a person wrote or checked it.
 13. **Nothing personal is repeated or copied.** If a message carries a name, medical details or
     account numbers, the answer does not repeat them and asks for none. Nothing from the message is
-    copied into a file, a table, a task or any text outside the mailbox.
+    copied into a file, a table, a task, a report or any other text outside the mailbox. The one
+    other place that holds the message is the conversation of the operator that read it, which the
+    notice calls the assistant's working record.
 14. **Deletion on request.** When a family asks, the operator answers in one line that the message
     is being deleted, then moves the whole thread (their message, the answer and that line) to the
-    mailbox's trash the same day, and records only "deleted on request" with the day. The notice says
-    what that means in a Google mailbox: 30 days in the trash, then up to 25 days in which Google can
-    restore it for the mailbox's owner, then gone for good. Nobody restores such a thread. Emptying
-    the trash sooner is a permanent deletion and is done only when the owner has confirmed that one
-    deletion. The notice also states that deleting does not reach the assistant's own working record
-    of having read the message.
-15. **The record.** ops/state.json, key `questions`: per day the number received, the topic of each in
-    two or three general words, the number answered within one working day, the number passed to the
-    owner, and the number deleted on request. Nothing else.
+    mailbox's trash the same day, and adds one to that day's number of deletions (point 15). The
+    notice says what that means in a Google mailbox: up to 30 days in the trash, then up to 25 days in
+    which Google can restore it for the mailbox's owner, then gone for good. Nobody restores such a
+    thread. Emptying the trash sooner is a permanent deletion and is done only when the owner has
+    confirmed that one deletion; it shortens the 30 days and nothing else. The notice also states
+    that deleting does not reach the assistant's own working record of having read the message.
+    If mail retention or a legal hold (Google Vault) is ever switched on for the domain, the notice's
+    sentence about deletion is changed before that takes effect.
+15. **The record.** ops/state.json, key `questions`, numbers only. Per day: how many questions arrived;
+    how many on each topic; how many were answered; how many of those within one working day; how
+    many were passed to the owner; how many were deleted on request. A topic is one of these fixed
+    headings, never words from a message: paying for care, Medicaid, Medicare, veterans' benefits,
+    kinds of care, memory care, rights and complaints, other. Nothing else is written down anywhere,
+    and the notice lists exactly these numbers. A new number is added to the notice first.
 
 ## Shape of an answer
 
@@ -99,9 +118,9 @@ A question that arrives another way (a reply to a post, a different subject) is 
 
 ## Measure
 
-For 60 days from the day the line is live: questions received; answered within one working day; how many
-of those families go on to the six questions or a tour request (counted only where the family says
-so or the operator can see it in the same thread; no new tracking). Read at 30 and 60 days.
+For 60 days from the day the line is live: the numbers of point 15, read at 30 and 60 days next to the
+site's existing totals for the six questions and the tour form in the same weeks. No person is followed
+from a question to another step, and no number is kept for it.
 
 ## What this does not change
 

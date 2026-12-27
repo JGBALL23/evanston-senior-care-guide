@@ -671,6 +671,21 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-28T14:00Z",
    "found_utc": "2026-12-27T20:00Z"
+  },
+  {
+   "id": "ACQ-1918",
+   "task": "CONFIRM ONE COMMIT ON SITE PULL REQUEST #576: cd6abc9e5f on top of be6674b579. The reader's check of be6674b579 (ops/reviews/question-line-576.md, section 'Confirmation of be6674b579') ended 'not ready': one sentence of the privacy notice did not hold against the answering procedure. The audit session changed BOTH in the same hour: (a) the notice, commit cd6abc9e5f (git diff be6674b579..cd6abc9e5f: staged/privacy.html, its copy in _dist, test.js, nothing else); (b) the procedure, ops/proposals/line-f-question-answering-procedure-2026-12-25.md on the operations branch (points 5 to 9 and 13 to 15 and its measure), and one line in ops/GROWTH-LOOP.md under 'What does not change'. THE SUPERVISING SESSION MERGES #576 ONLY WHEN THIS CONFIRMATION STANDS IN THE REVIEW FILE. AN INDEPENDENT READER adds a section 'Confirmation of cd6abc9e5f' to ops/reviews/question-line-576.md and checks, against the files as they stand now: (1) NOTHING ELSE CHANGED: the diff touches those three files only; the two copies of the notice are byte-identical; a fresh build leaves the tree clean. (2) THE THREE CHANGED SENTENCES HOLD AS WRITTEN: (a) 'The guide keeps your message in two places only: the mailbox, and the assistant's working record of having read it' against procedure points 6, 7, 8 and 13 and the new line in GROWTH-LOOP.md (only the operator opens a question; the worker gives a number only; the check file is temporary and outside every clone; the operator's daily message carries numbers only); (b) 'Everything else it writes down is numbers: for each day, how many questions arrived and on which topic, how many were answered, how many of those within a working day, how many were passed to him and how many were deleted on request' against points 9, 14 and 15 and the measure: the list in the notice and the list in point 15 must be the same list, item for item; (c) 'up to 30 days' in the deletion sentence against point 14; (d) 'arrives in the same mailbox and is read the same way, by the assistant and by him. A correction is acted on: what it says about a page may be noted in the guide's working files, never with your name or address' against the README's mail-watch row and the rule 'No names of private people and no personal mailboxes in this repository'. (3) EACH DOUBT OF THE SECOND CHECK (1 to 5) is answered by the notice or the procedure, or is named again with the sentence it concerns. Doubt 6 is the held draft #577 and is not part of this. (4) node test.js (867) and node check-guides.js (12,820) on cd6abc9e5f. The reader changes no wording of the notice, the line or the procedure: a remaining doubt is written into the review file for the audit session. Verdict in one line: ready to merge at cd6abc9e5f, or not, and why.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "owner",
+   "key": "question-line-reader-confirm-2-20261227",
+   "priority": 1,
+   "evidence": "ops/reviews/question-line-576.md, 'Confirmation of be6674b579': verdict not ready, doubts 1 to 6. Pull request #576: head cd6abc9e5f, its description (paragraph 'Second check') and the comment that gives the suites on that head.",
+   "expected_tour_acquisition_value": "The question line cannot go live without the reader's word on the head that is merged; this is the last step before a family can send the first question.",
+   "executor": "worker (independent reader) and supervising session (merging)",
+   "done_when": "ops/reviews/question-line-576.md carries 'Confirmation of cd6abc9e5f' with a one-line verdict.",
+   "status": "ready",
+   "found_utc": "2026-12-27T21:43Z"
   }
  ],
  "completed": [
