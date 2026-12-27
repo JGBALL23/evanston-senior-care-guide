@@ -1149,8 +1149,8 @@ function wirePlanForm() {
      at the same moment and for the same reason. */
   const direct = resultLevelId === NO_ASSESSMENT_LEVEL;
   const formSeen = () => {
-    if (direct) beacon(FUNNEL.directFormView);
-    beacon(FUNNEL.planView);
+    if (direct) beacon(FUNNEL.directFormView + "?s=" + SOURCE);
+    beacon(FUNNEL.planView + "?s=" + SOURCE);
   };
   whenSeen(form.elements.firstName || form, formSeen);
   form.addEventListener("focusin", formSeen);

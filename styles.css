@@ -2270,6 +2270,9 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
   outline-offset: 3px;
   border-radius: 3px;
 }
+/* The question line above a guide's sources: the invitation, then its
+   fine print on a line of its own. */
+.bridge--ask .bridge__go + .bridge__go { margin-top: 10px; }
 @media (max-width: 560px) {
   .bridge { margin: 24px -4px; padding: 18px 16px 16px; border-radius: 0 10px 10px 0; }
   .bridge__p { font-size: 17px; }

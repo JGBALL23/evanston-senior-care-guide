@@ -2705,6 +2705,73 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
   check("the AI disclosure stands on the methodology page and on no other page",
     withTools.length === 1 && withTools[0] === "sourcing/index.html", withTools.slice(0, 6).join(" "));
 
+  /* 2b. THE QUESTION LINE (27 Dec 2026). Every guide carries one invitation
+        to email a question, above its sources: a plain mail link whose
+        subject names the guide. Exact words on every guide. It asks for
+        nothing personal, names no community, carries no tag, no field and
+        no script hook, and says no word about tools (rule 2 above: how
+        answers are made is stated on the methodology page). Its second
+        link is the privacy notice's section on emailed questions. */
+  const ASK_OPEN = '<aside class="bridge bridge--ask">';
+  const askOf = (h) => {
+    const i = h.indexOf(ASK_OPEN);
+    return i === -1 ? "" : h.slice(i, h.indexOf("</aside>", i) + 8);
+  };
+  const ASK_TEXT = "Have a question this page did not answer? Email it to hello@evanstonseniorcareguide.com " +
+    "for a free answer that points you to the page of this guide, or the public office, that answers it. " +
+    "No name, medical details or account numbers are needed. An answer is not a decision on eligibility, " +
+    "coverage or savings, and not a diagnosis. The aim is to reply within one working day, so this is not " +
+    "for emergencies. How an emailed question is handled .";
+  const askBad = { count: [], place: [], words: [], links: [], extras: [] };
+  SLUGS.forEach((s) => {
+    const h = page[s];
+    const a = askOf(h);
+    if ((h.match(/<aside class="bridge bridge--ask">/g) || []).length !== 1) { askBad.count.push(s); return; }
+    const iAsk = h.indexOf(ASK_OPEN);
+    const iSrc = h.indexOf('<h2 class="res__h">Sources</h2>');
+    const lastSection = h.lastIndexOf("</section>", iAsk);
+    if (!(iAsk < iSrc && lastSection !== -1 &&
+          /^<\/section>\s*<aside class="bridge bridge--ask">[\s\S]*?<\/aside>\s*<section class="res__block">\s*<h2 class="res__h">Sources<\/h2>/
+            .test(h.slice(lastSection, iSrc + 40)))) { askBad.place.push(s); }
+    if (text(a).trim() !== ASK_TEXT) { askBad.words.push(s); }
+    const hrefs = (a.match(/href="[^"]*"/g) || []);
+    const mail = hrefs[0] || "";
+    if (!(hrefs.length === 2 &&
+          /^href="mailto:hello@evanstonseniorcareguide\.com\?subject=Question%20about%3A%20[A-Za-z0-9%._~!*'()-]+"$/.test(mail) &&
+          hrefs[1] === 'href="/privacy.html#questions"')) { askBad.links.push(s); }
+    if (/<form|<input|<button|onclick|data-|class="btn|[?&](ref|utm_[a-z]+|body|cc|bcc)=|Westminster|\bAI\b/i.test(a)) { askBad.extras.push(s); }
+  });
+  check("question line: exactly one on every guide", askBad.count.length === 0, askBad.count.slice(0, 6).join(" "));
+  check("question line: after the guide's last section and straight above its sources", askBad.place.length === 0, askBad.place.slice(0, 6).join(" "));
+  check("question line: the same words on every guide", askBad.words.length === 0, askBad.words.slice(0, 6).join(" "));
+  check("question line: two links only, a mail link with the guide's title as subject and the privacy section",
+    askBad.links.length === 0, askBad.links.slice(0, 6).join(" "));
+  check("question line: no field, button, tag, script hook, community name or word about tools",
+    askBad.extras.length === 0, askBad.extras.slice(0, 6).join(" "));
+  {
+    const elsewhere = htmlFiles.filter((f) => read(f).indexOf("bridge--ask") !== -1 &&
+      !/^guides\/[^/]+\/index\.html$/.test(rel(f))).map(rel);
+    check("question line: on the guides and on no other page", elsewhere.length === 0, elsewhere.slice(0, 6).join(" "));
+    const subjOf = (s) => decodeURIComponent(((askOf(page[s]).match(/subject=([^"]*)"/) || [])[1]) || "");
+    /* text() leaves an entity it does not know as it stands; one title carries
+       an e with an acute accent, which the mail link holds as the character. */
+    const h1Of = (s) => text((page[s].match(/<h1 class="h2">([\s\S]*?)<\/h1>/) || ["", ""])[1])
+      .replace(/&eacute;/g, "\u00e9").trim();
+    const stray = SLUGS.filter((s) => /&[a-z#0-9]+;/.test(h1Of(s)));
+    check("question line: every character of every title is read before the subjects are compared",
+      stray.length === 0, stray.slice(0, 4).join(" "));
+    const wrongSubj = SLUGS.filter((s) => subjOf(s) !== "Question about: " + h1Of(s));
+    check("question line: the subject is 'Question about: ' and the guide's own title", wrongSubj.length === 0,
+      wrongSubj.slice(0, 4).map((s) => s + " [" + subjOf(s) + "]").join(" "));
+    const priv2 = read(path.join(DIST, "privacy.html"));
+    check("question line: the privacy notice has the section the line links",
+      priv2.indexOf('<h3 class="h3" id="questions">If you email a question</h3>') !== -1);
+    check("methodology page: says how emailed questions are answered",
+      mt.indexOf("Questions that readers email to the guide are answered the same way. An answer is prepared with AI tools " +
+        "from the guides’ sourced pages and the public office’s own page, and it names the office to confirm with. " +
+        "A question the tools should not answer goes to the author.") !== -1);
+  }
+
   /* 3. Within easy reach: the page goes by one name everywhere, and every
         guide links it three times (byline, sources, footer). */
   const oldName = htmlFiles.filter((f) => flat(read(f)).indexOf("sourced and checked") !== -1).map(rel);

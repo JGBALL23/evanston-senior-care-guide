@@ -12,8 +12,9 @@
    Covers: tagged (utm_source, ref, referrer) and direct arrivals,
    sanitisation, observer-first and click-first ordering counted once,
    repeat visibility and clicks counted once, reload counted again, no
-   untagged tour request ever, and failed beacon requests never breaking
-   the #tour jump or its content. */
+   untagged tour request ever, failed beacon requests never breaking
+   the #tour jump or its content, and the two form-view marks carrying
+   the same arrival tag as the landing. */
 import { createServer } from "node:http";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { join, extname, resolve, dirname } from "node:path";
@@ -241,6 +242,54 @@ async function clickTourAsk(query, opts) {
 {
   const { v, url } = await clickTourAsk("?utm_source=" + encodeURIComponent("Face Book<x>") + "#tour");
   check("carried tag is the sanitised token only", url.searchParams.get("ref") === "facebookx", url.href);
+  await v.ctx.close();
+}
+
+/* 9. The two form-view marks carry the arrival tag (27 Dec 2026). A visitor
+      follows "Ask about a tour"; when the form's first field is on screen
+      the page requests plan-visit-form-view and, because the form was
+      reached by a tour link, direct-inquiry-form-view, each with
+      ?s=<the arrival tag>. A direct arrival sends s=direct. No form-view
+      request is ever made without the note. Nothing is typed or sent. */
+async function formViews(query, opts) {
+  const v = await visit(query, opts);
+  const views = [];
+  v.page.on("request", (r) => {
+    const u = new URL(r.url());
+    if (u.pathname === "/t/plan-visit-form-view.txt" || u.pathname === "/t/direct-inquiry-form-view.txt") {
+      views.push(u.pathname.slice(3) + u.search);
+    }
+  });
+  await settle(v.page);
+  await v.page.click('.hero__skip a[href^="/?tour="]');
+  await v.page.waitForLoadState("load");
+  await settle(v.page);
+  await v.page.evaluate(() => {
+    const form = document.getElementById("plan-form");
+    const first = form && (form.elements.firstName || form);
+    if (first) first.scrollIntoView({ behavior: "instant", block: "center" });
+  });
+  await v.page.waitForTimeout(900);
+  return { v, views: views.sort() };
+}
+{
+  const { v, views } = await formViews("?ref=fb-wnk-1120#tour");
+  check("tagged arrival: both form-view marks carry the tag",
+    views.join() === "direct-inquiry-form-view.txt?s=fb-wnk-1120,plan-visit-form-view.txt?s=fb-wnk-1120", JSON.stringify(views));
+  check("tagged form view: no page errors", v.errors.length === 0, v.errors.join(" | "));
+  await v.ctx.close();
+}
+{
+  const { v, views } = await formViews("#tour");
+  check("direct arrival: both form-view marks carry s=direct",
+    views.join() === "direct-inquiry-form-view.txt?s=direct,plan-visit-form-view.txt?s=direct", JSON.stringify(views));
+  await v.ctx.close();
+}
+{
+  const { v, views } = await formViews("?utm_source=" + encodeURIComponent("Face Book<x>") + "#tour");
+  check("form-view marks carry the sanitised token only, once each",
+    views.join() === "direct-inquiry-form-view.txt?s=facebookx,plan-visit-form-view.txt?s=facebookx", JSON.stringify(views));
+  check("no form-view request without the note", views.every((s) => /\?s=[a-z0-9-]{1,24}$/.test(s)), JSON.stringify(views));
   await v.ctx.close();
 }
 

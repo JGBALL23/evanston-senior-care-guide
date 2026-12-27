@@ -8,7 +8,10 @@
    element at all: every answer is a button). The answers live only in this
    script's memory: no storage, no cookie, nothing in the address, and no
    request carries them. The only requests are the two beacons below,
-   unchanged from the old tool, with no parameters.
+   unchanged from the old tool except for one parameter: ?s=<arrival
+   channel>, the same short sanitised token app.js adds to its own funnel
+   beacons (a channel name such as fb-evsk-0107-pay or "direct", never an
+   answer, the referrer URL or anything about the visitor).
 
    The plan itself comes from pay-plan.js (a pure function) reading
    pay-plan-data.js and the F figures (pay-plan-figures.js, written by
@@ -198,8 +201,35 @@
   let widget = null, step = 0, answers = emptyAnswers();
   const emitted = {};
 
+  /* The arrival channel, read exactly the way app.js's channel() reads it
+     (13 Dec 2026, tracking fix): utm_source or ref from the address, else
+     the first label of an outside referrer's host, sanitised to at most
+     24 of [a-z0-9-]; "direct" otherwise. Read at the moment of the beacon,
+     never stored. Without it the tool's starts could not be told apart by
+     the post or email that brought the family. */
+  function channel(w) {
+    try {
+      const params = new URLSearchParams(w.location.search);
+      let raw = params.get("utm_source") || params.get("ref") || "";
+      if (!raw && w.document && w.document.referrer) {
+        const host = new URL(w.document.referrer).hostname;
+        if (host && host !== w.location.hostname) {
+          raw = host.replace(/^www\./, "").split(".")[0];
+        }
+      }
+      const clean = String(raw).toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 24);
+      return clean || "direct";
+    } catch (err) {
+      return "direct";
+    }
+  }
+  function beaconUrl(name, w) {
+    const base = BEACONS[name];
+    return base ? base + "?s=" + channel(w) : null;
+  }
+
   function beacon(name) {
-    const path = BEACONS[name];
+    const path = beaconUrl(name, root);
     if (!path || emitted[name]) return;
     emitted[name] = true;
     if (root && typeof root.fetch === "function") {
@@ -343,7 +373,7 @@
   }
 
   const api = { renderQuestion, renderPlan, renderResource, normalizeCare, start, init, preparePrint,
-    BEACONS, FROM_ASSESSMENT, PART_LABELS };
+    BEACONS, FROM_ASSESSMENT, PART_LABELS, channel, beaconUrl };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (root && root.document) { root.PaymentNavigator = api; init(); }
 })(typeof window !== "undefined" ? window : null);
