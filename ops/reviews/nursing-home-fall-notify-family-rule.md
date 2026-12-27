@@ -68,3 +68,13 @@ Recommended additions 1 and 2 (online complaint form; rule applies whatever the 
 Corrections verified
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (3379a4f corrections 1 and 2, card)
+
+## Reader check 2026-12-27 (commit c0264eb: titles and descriptions)
+
+Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1; no repository file changed). The commit changes only this page's title and meta description in build-guides.py plus the build. Neither contains a quotation or a link. quotecheck.py on the branch: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable. I downloaded CMS Appendix PP myself today (Rev. 232) to check §483.10(g)(14).
+
+- Title: "Parent Fell in the Nursing Home: Did They Have to Tell You?" This is a question and makes no claim. Same scope.
+- Description: "The federal rule for nursing homes that take Medicare or Medicaid: whom the home must inform after an injury or a significant change, and if no one called." Source: Appendix PP, F580, "§483.10(g)(14) Notification of Changes": "(i) A facility must immediately inform the resident; consult with the resident's physician; and notify, consistent with his or her authority, the resident representative(s) when there is- (A) An accident involving the resident which results in injury and has the potential for requiring physician intervention; (B) A significant change in the resident's physical, mental, or psychosocial status". The payer and setting are right. But "after an injury" widens the trigger to any injury, and the rule covers an accident that results in injury "and has the potential for requiring physician intervention". The body's bold first sentence keeps that limit ("After a fall with an injury that may need a doctor"). SCOPE DEFECT. The commit also cut "what to do" from the old text, which leaves "and if no one called" ungrammatical. Corrected description (159 characters): "Nursing homes taking Medicare or Medicaid: whom they must tell after an injury that may need a doctor or a significant change, and what to do if no one called."
+Reopened: the description says the home must inform "after an injury". The rule applies to "An accident involving the resident which results in injury and has the potential for requiring physician intervention" (§483.10(g)(14)(i)(A)). Use the corrected description above.
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections applied: claude/publish-batch-20261227-1 d59b689, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (the reader's corrected description).

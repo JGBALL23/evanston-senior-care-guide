@@ -94,3 +94,12 @@ Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections verified
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (4433088 C1-C3)
+
+## Reader check 2026-12-27 (commit c0264eb: titles and descriptions)
+
+Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1; no repository file changed). The commit changes only this page's title and meta description in build-guides.py plus the build. Neither contains a quotation or a link. quotecheck.py on the branch: 10 quotations, 10 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable.
+
+- Title: "The Nursing Home Gave Us an 'SNF ABN': What It Means, the 3 Options". Source: form CMS-10055: "OPTIONS: Check only one box. We cannot choose a box for you." The form then lists Option 1, Option 2 and Option 3. Same scope.
+- Description: "The SNF ABN (CMS-10055) says Original Medicare may not pay for care the nursing home plans to keep giving. Its 3 options and how to keep the right to appeal." Source: CMS "FFS SNF ABN": "Skilled Nursing Facilities (SNFs) must issue a notice to Original Medicare (fee for service - FFS) beneficiaries in order to transfer potential financial liability before the SNF provides: an item or service that is usually paid for by Medicare, but may not be paid for in this particular instance ... For Part A items and services: SNFs use the SNF ABN as the liability notice." Form, Option 1: "I can appeal to Medicare by following the directions on the MSN". Option 2: "I cannot appeal because Medicare will not be billed." The payer is Original Medicare and the setting is a SNF. Same scope. The Part A versus Part B split is in the body, and the body was verified earlier.
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe

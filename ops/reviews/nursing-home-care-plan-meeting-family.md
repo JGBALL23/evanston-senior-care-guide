@@ -50,3 +50,12 @@ None. Every quotation is FOUND exactly, and no claim is used outside its source'
 Quotations checked: 8. Claims scope-checked: 21. Scope defects: 0. Corrections required: 0.
 Verdict: publish-ready
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+
+## Reader check 2026-12-27 (commit c0264eb: titles and descriptions)
+
+Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1; no repository file changed). The commit changes only this page's title and meta description in build-guides.py plus the build. Neither contains a quotation or a link. quotecheck.py on the branch: 8 quotations, 8 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable.
+
+- Title: "The Nursing Home Care Plan Meeting: Can the Family Be There?" This is a question and makes no claim. Same scope.
+- Description: "In a nursing home that takes Medicare or Medicaid, the resident may take part in the care plan, say who should be included, and ask for meetings and revisions." Source: Appendix PP, §483.10(c)(2): "The right to participate in the development and implementation of his or her person-centered plan of care, including but not limited to: (i) The right to participate in the planning process, including the right to identify individuals or roles to be included in the planning process, the right to request meetings and the right to request revisions to the person-centered plan of care." The right belongs to the resident in a certified home. Same scope.
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe

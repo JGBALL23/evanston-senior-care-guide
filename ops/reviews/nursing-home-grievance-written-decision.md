@@ -57,3 +57,12 @@ Checked: branch drafts at commit 0fdf3fa. The diff changes one sentence of the g
 Corrections verified
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (0fdf3fa)
+
+## Reader check 2026-12-27 (commit c0264eb: titles and descriptions)
+
+Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1; no repository file changed). The commit changes only this page's title and meta description in build-guides.py plus the build. Neither contains a quotation or a link. quotecheck.py on the branch: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable.
+
+- Title: "Complained to the Nursing Home, Nothing Happened? The Grievance Rule". This is a question and a topic label. Same scope.
+- Description: "In a nursing home that takes Medicare or Medicaid, the resident may file a grievance, orally or in writing, and obtain a written decision. Where else to go." Source: Appendix PP, "§483.10(j)(4) ... The grievance policy must include: (i) Notifying resident ... of the right to file grievances orally (meaning spoken) or in writing; ... the right to obtain a written decision regarding his or her grievance; and the contact information of independent entities with whom grievances may be filed". The right belongs to the resident in a certified home. Same scope.
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe

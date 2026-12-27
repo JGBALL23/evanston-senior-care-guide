@@ -64,3 +64,14 @@ Checked drafts 6d10a3f in /tmp/reader-nursing-home-resident-trust-account-rules.
 Corrections verified
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
 Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (6d10a3f corrections 1 and 2, heading)
+
+## Reader check 2026-12-27 (commit c0264eb: titles and descriptions)
+
+Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1; no repository file changed). The commit changes only this page's title and meta description in build-guides.py plus the build. Neither contains a quotation or a link. quotecheck.py on the branch: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable. I downloaded CMS Appendix PP myself today (Rev. 232) to check §483.10(f)(10).
+
+- Title: "Is Your Parent's Money Safe in the Nursing Home's Resident Account?" This is a question and makes no claim. Same scope.
+- Description, sentence 1: "In a home that takes Medicare or Medicaid, no resident has to deposit money." Source: Appendix PP, F567, §483.10(f)(10)(i): "The facility must not require residents to deposit their personal funds with the facility." Same scope.
+- Description, sentence 2: "If one does: a separate account, statements, a warning near the SSI limit, a bond." Source: §483.10(f)(10)(ii) ("an interest bearing account (or accounts) that is separate from any of the facility's operating accounts"); (iii) quarterly statements; §483.10(f)(10)(iv) "Notice of certain balances. The facility must notify each resident that receives Medicaid benefits— (A) When the amount in the resident's account reaches $200 less than the SSI resource limit for one person"; and "The facility must purchase a surety bond, or otherwise provide assurance satisfactory to the Secretary". The account, statements and bond apply to every depositing resident. The SSI-limit warning applies only to a resident "that receives Medicaid benefits", but the description lists it as owed to every depositor. The body says "warn a Medicaid resident". SCOPE DEFECT. Corrected description (158 characters): "In a home taking Medicare or Medicaid, no resident must deposit money. If one does: a separate account, statements, a bond; on Medicaid, an SSI-limit warning."
+Reopened: the description gives the SSI-limit warning to every resident who deposits money. §483.10(f)(10)(iv) gives it only to "each resident that receives Medicaid benefits". Use the corrected description above.
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections applied: claude/publish-batch-20261227-1 d59b689, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (the reader's corrected description).

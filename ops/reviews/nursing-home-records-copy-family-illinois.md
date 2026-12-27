@@ -75,3 +75,12 @@ Recommended additions 1-3 from the review are still not applied. They do not bar
 Corrections verified
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (6a28ac1 A, B, C)
+
+## Reader check 2026-12-27 (commit c0264eb: titles and descriptions)
+
+Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1; no repository file changed). The commit changes only this page's title and meta description in build-guides.py plus the build. Neither contains a quotation or a link. quotecheck.py on the branch: 10 quotations, 10 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable.
+
+- Title: "Copy of Your Parent's Nursing Home Chart: The Federal Records Rule". Source: Appendix PP, F573, §483.10(g)(2)-(3). This is a topic label and makes no rule claim. Same scope.
+- Description: "A nursing home that takes Medicare or Medicaid must let the resident see records within 24 hours (excluding weekends and holidays). Copies, who may ask, fees." Source: Appendix PP, "§483.10(g)(2) The resident has the right to access personal and medical records pertaining to him or herself. (i) The facility must provide the resident with access to personal and medical records pertaining to him or herself, upon an oral or written request, ... within 24 hours (excluding weekends and holidays)". The person (the resident), the setting (a certified nursing home) and the deadline all match. Same scope.
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe

@@ -50,3 +50,12 @@ None. All quotations are FOUND, character for character, and every claim matches
 Quotations checked: 11. Claims scope-checked: 24. Scope defects: 0. Corrections required: 0.
 Verdict: publish-ready
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+
+## Reader check 2026-12-27 (commit c0264eb: titles and descriptions)
+
+Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1; no repository file changed). The commit changes only this page's title and meta description in build-guides.py plus the build. Neither contains a quotation or a link. quotecheck.py on the branch: 11 quotations, 11 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable (the short term "spend-down" is in a related-guide blurb).
+
+- Title: "Parent on Medicaid in an Illinois Nursing Home: What Can They Charge?" Source: CMS Appendix PP, §483.10(f)(11) (Rev. 232): "During the course of a covered Medicare or Medicaid stay, facilities must not charge a resident for the following categories of items and services". The title asks a question and makes no claim. Same scope.
+- Description: "What a nursing home must not charge in a covered Medicaid or Medicare stay, what it may charge only on request, and Illinois's personal needs allowance." Source: Appendix PP §483.10(f)(11)(i) (as above). (iii)(A): the facility "can only charge a resident for any non-covered item or service if such item or service is specifically requested by the resident." HFS Provider Notice 01/25/2024: "from $30 per month to $60 per month for nursing home residents who reside in a nursing facility licensed under the Nursing Home Care Act and who are determined to be eligible for Medical Assistance." Payer (a covered Medicaid or Medicare stay) and place (Illinois for the allowance) are both stated. Same scope.
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe

@@ -101,3 +101,12 @@ C1, C2 and C3 were verified in the earlier reader check, and this commit does no
 Corrections verified
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (0f23970 C1-C3; 39ad2f2 C4)
+
+## Reader check 2026-12-27 (commit c0264eb: titles and descriptions)
+
+Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1; no repository file changed). The commit changes only this page's title and meta description in build-guides.py plus the build. Neither contains a quotation or a link. quotecheck.py on the branch: 15 quotations, 15 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 4 cited pages, 0 unreadable (one short term, "no longer improving", is in a related-guide blurb, not a quotation from a source).
+
+- Title: "Parent 'Under Observation' in the Hospital? Medicare's 3-Day SNF Rule". Source: Medicare.gov SNF care, "Coverage details": "Medicare will only cover care you get in a SNF if you first have a "qualifying inpatient hospital stay."" The same section says "Medicare Advantage Plans may also waive the 3-day minimum inpatient hospital stay". The title names the rule, and the description narrows it to Original Medicare. Same scope.
+- Description: "Observation nights are outpatient care and do not count toward the 3 inpatient days Original Medicare needs to cover a skilled nursing facility. What to ask." Source: Medicare.gov SNF care, "Coverage details": "Time you spend at the hospital under observation or in the emergency room before you're admitted doesn't count toward the 3-day qualifying inpatient hospital stay, even if you're there overnight." Also Medicare.gov "Inpatient or outpatient hospital status affects your costs": "outpatient getting observation services". The sentence is scoped to Original Medicare. Same scope.
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe

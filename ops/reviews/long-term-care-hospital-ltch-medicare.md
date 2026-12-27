@@ -66,3 +66,14 @@ Checked commit ee2e05a (branch drafts), clone in /tmp/reader-long-term-care-hosp
 Corrections verified
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (ee2e05a correction 1)
+
+## Reader check 2026-12-27 (commit c0264eb: titles and descriptions)
+
+Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1; no repository file changed). The commit changes only this page's title and meta description in build-guides.py plus the build. Neither contains a quotation or a link. quotecheck.py on the branch: 8 quotations, 8 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 3 cited pages, 0 unreadable (the short term "no longer improving" is in a related-guide blurb).
+
+- Title: "Long-Term Care Hospital, Not a Nursing Home: What Medicare Pays". Source: Medicare.gov "Long-term care hospital services": "Medicare Part A (Hospital Insurance) covers care in a long-term hospital". The description narrows it to Original Medicare. Same scope.
+- Description, sentence 1: "A hospital for patients with more than one serious condition." Source: Medicare.gov, "Description": "Long-term care hospitals typically provide care to patients with more than one serious medical condition." The source says "typically", and the description drops it. That makes the description say who these hospitals are for in absolute terms, while the source states only what is usual. The body quotes "typically" correctly. SCOPE DEFECT. Corrected description (158 characters, fits the 160 cap): "A hospital that typically treats more than one serious condition. What Original Medicare Part A covers, the 2026 and 2027 costs, and what usually comes after."
+- Description, sentence 2: "What Original Medicare Part A covers, the 2026 and 2027 costs, and what usually comes after." Source: Medicare.gov, "Costs": "Days 61-90: You pay $434 each day ($444 in 2027). Days 91-150: You pay $868 each day ($888 in 2027)". Also "After being discharged from the long-term care hospital, many people get one of these: Care in a skilled nursing facility; Custodial care in a long-term...". The payer is Original Medicare, and the 2026 and 2027 years match the page today. Same scope.
+Reopened: the description drops the source's "typically" ("Long-term care hospitals typically provide care to patients with more than one serious medical condition"). Use the corrected description above.
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections applied: claude/publish-batch-20261227-1 d59b689, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (the reader's corrected description).
