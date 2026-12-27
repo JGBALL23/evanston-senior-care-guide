@@ -36,3 +36,4 @@ A2. A written route alongside the hotline. Source (IDPH "Nursing Homes" page, to
 Quotations checked: 7. Claims scope-checked: 15. Scope defects: 1. Corrections required: 1.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections applied: drafts a055201, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (R1 in the short answer and the description; additions 1 and 2).

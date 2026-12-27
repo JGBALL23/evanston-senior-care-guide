@@ -673,19 +673,34 @@
    "found_utc": "2026-12-27T20:00Z"
   },
   {
-   "id": "ACQ-1902",
-   "task": "Review nursing-home-resident-refuses-shower-bath under the review rules",
+   "id": "ACQ-1904",
+   "task": "Verify the corrections to nursing-home-resident-refuses-shower-bath",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:nursing-home-resident-refuses-shower-bath",
+   "key": "verify:nursing-home-resident-refuses-shower-bath:a055201",
    "priority": 1,
-   "evidence": "drafts b1ce34d (build commit, ACQ-1869 row 25 of research/rule-question-build-order-3.md on drafts)",
+   "evidence": "drafts a055201",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/nursing-home-resident-refuses-shower-bath.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-27T20:31Z"
+   "found_utc": "2026-12-27T20:36Z"
+  },
+  {
+   "id": "ACQ-1905",
+   "task": "Review medicare-hospice-stop-switch-discharge under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:medicare-hospice-stop-switch-discharge",
+   "priority": 1,
+   "evidence": "drafts da5ba8a (build commit, ACQ-1869 rows 32 and 33)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/medicare-hospice-stop-switch-discharge.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-27T20:36Z"
   }
  ],
  "completed": [
@@ -49302,6 +49317,27 @@
     "ref": "ops/reviews/nursing-home-visiting-hours-family-rights.md; drafts 21adbf2"
    },
    "done_utc": "2026-12-27T20:34Z"
+  },
+  {
+   "id": "ACQ-1902",
+   "task": "Review nursing-home-resident-refuses-shower-bath under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-resident-refuses-shower-bath",
+   "priority": 1,
+   "evidence": "drafts b1ce34d (build commit, ACQ-1869 row 25 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-resident-refuses-shower-bath.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T20:31Z",
+   "result": "An independent reader (an agent in this session) reviewed nursing-home-resident-refuses-shower-bath at drafts b1ce34d. Quotecheck found 7 of 7 quotations. It scope-checked 15 claims and found 1 scope defect: schedule choice was given without its condition, 'consistent with their interests, assessments, and care plans'. That means 1 correction. Verdict: publish-ready after corrections. The correction and two additions are applied in drafts a055201. Suites pass. The verify task is queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/nursing-home-resident-refuses-shower-bath.md; correction drafts a055201"
+   },
+   "done_utc": "2026-12-27T20:36Z"
   }
  ],
  "blocked": [],
@@ -49312,7 +49348,7 @@
   "picked": "ACQ-1865 done, 1866 done, 1867 done, 1868 done, 1869 ready (in progress), 1870-1884 done except 1885 ready, 1886 done, 1887 done, 1888 ready",
   "why": "Worked: 9 rule-question pages built on drafts from build order 3, 8 now reader-verified; PR #578 opened and verified; #576 confirm says not ready at be6674b579; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1903 done 2026-12-27T20:34Z: An independent reader (an agent in this session) checked every sentence that drafts 21adbf2 changed in nursing-home-visiting-hours-family-rights. The short ans…",
+ "last_verified_action": "ACQ-1902 done 2026-12-27T20:36Z: An independent reader (an agent in this session) reviewed nursing-home-resident-refuses-shower-bath at drafts b1ce34d. Quotecheck found 7 of 7 quotations. It s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -50410,7 +50446,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScboASAMpJ8PTKB1Qe",
-   "utc": "2026-12-27T20:34Z",
+   "utc": "2026-12-27T20:36Z",
    "since_utc": "2026-12-27T19:35Z",
    "stock_ready_start": 65,
    "productive_min": 22,
@@ -50429,12 +50465,13 @@
     "verification:ops/reviews/nursing-home-charges-notice-refund-after-death.md; drafts eee3fe0",
     "verification:ops/reviews/nursing-home-room-change-roommate-rights.md; drafts 3d65258, eee3fe0",
     "review_packet:ops/reviews/nursing-home-visiting-hours-family-rights.md; correction drafts 21adbf2",
-    "verification:ops/reviews/nursing-home-visiting-hours-family-rights.md; drafts 21adbf2"
+    "verification:ops/reviews/nursing-home-visiting-hours-family-rights.md; drafts 21adbf2",
+    "review_packet:ops/reviews/nursing-home-resident-refuses-shower-bath.md; correction drafts a055201"
    ],
    "time_s": {
-    "tasks": 3592
+    "tasks": 3669
    },
-   "mark_utc": "2026-12-27T20:34:52Z"
+   "mark_utc": "2026-12-27T20:36:09Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
