@@ -190,6 +190,8 @@ SRC = {
                               'https://secure.ssa.gov/poms.nsf/lnx/0202408650'),
     "ssa_poms_nl_00711_115": ('SSA POMS NL 00711.115 \u2014 Underpayment paragraphs (no payment due for month of death)',
                               'https://secure.ssa.gov/poms.nsf/lnx/0900711115'),
+    "ssa_poms_gn_02408_615": ('SSA POMS GN 02408.615 \u2014 Automated EFT reclamation requests and exclusions',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0202408615'),
     "ssa_poms_gn_02408_005": ('SSA POMS GN 02408.005 \u2014 Check stop-payments in non-entitlement due to death situations',
                               'https://secure.ssa.gov/poms.nsf/lnx/0202408005'),
     # Cook County senior exemption after a parent dies (ESCG worker ACQ-1869, 27 Dec 2026).
@@ -37061,7 +37063,8 @@ GUIDES = [
                    "disability benefits (Title II) as the Social Security Administration&rsquo;s Program "
                    "Operations Manual System reads on 27 December 2026. It does not cover SSI; ask Social "
                    "Security about an SSI payment."),
-        "sources": srcs("ssa_poms_nl_00711_115", "ssa_poms_gn_02408_650", "ssa_poms_gn_02408_005"),
+        "sources": srcs("ssa_poms_nl_00711_115", "ssa_poms_gn_02408_650", "ssa_poms_gn_02408_615",
+                        "ssa_poms_gn_02408_005"),
         "body": [
             ("Which payment was due and which was not", [
                 "<p>Section GN 02408.650 of the manual lists when a payment after death is not due. One "
@@ -37096,6 +37099,15 @@ GUIDES = [
                 "Amounts Due in the Case of a Deceased Beneficiary. The manual tells its staff to ask for proof "
                 "of death (if it is not already on the record), proof of relationship to your parent, and proof "
                 "of appointment as the legal representative of the estate, if that applies.</p>",
+            ]),
+            ("If a surviving parent shares the account", [
+                "<p>If your other parent was paid on the same Social Security record and had direct deposit "
+                "to the same account, Section GN 02408.615 says Social Security does not send the bank an "
+                "automated request to return the payment. Instead, when that parent holds the account jointly "
+                "and was entitled on the same record for the month before the death, it sends them an "
+                "overpayment notice, with due process, for the payment that was not due, and &ldquo;If the spouse or parent does "
+                "not return the funds, the PC takes the money out of benefit payments to the spouse or "
+                "parent.&rdquo; (PC is the Social Security processing center.)</p>",
             ]),
             ("If the payment came by check, or to a payee", [
                 "<p>For a check issued after the death that your parent was not entitled to (under Title II, "
