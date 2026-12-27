@@ -682,21 +682,6 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-26T23:12Z",
    "waiting_for": "His choice (a) or (b) for a desk card to /senior-living-evanston/, in the next package cut."
-  },
-  {
-   "id": "ACQ-1863",
-   "task": "COMMENTS IN THE SERVED STYLESHEET. _dist/styles.css is served to every visitor, and its comments carry review-round labels, reader-check labels, item labels (M2, R3(d), P1), a workflow number and who-decided wording, found by the independent reader of PR #574 on 27 Dec 2026. ONE REVIEW PR against main, cut from the branch of #574 while it is open (from main once it is merged): reword each such comment in styles.css in technical terms without changing a rule (compare the CSS with comments stripped before and after), copy it to _dist, extend the served-comments check in check-guides.js to .css files with a self-test case, and run every suite. Then the independent reader.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "served-comments-css-20261227",
-   "priority": 2,
-   "evidence": "Reader check of PR #574 (ops/reviews/served-comments-20261227.md, 27 Dec 2026).",
-   "executor": "worker (research and preparation only)",
-   "done_when": "One review PR holds the reworded stylesheet comments and the check covers .css; every suite passes; the reader holds.",
-   "expected_tour_acquisition_value": "None directly: it keeps internal notes out of what every browser downloads, completing ACQ-1856.",
-   "status": "ready",
-   "found_utc": "2026-12-27T17:22Z"
   }
  ],
  "completed": [
@@ -48399,6 +48384,35 @@
    },
    "done_utc": "2026-12-27T17:22Z",
    "minutes": 24
+  },
+  {
+   "id": "ACQ-1863",
+   "task": "COMMENTS IN THE SERVED STYLESHEET. _dist/styles.css is served to every visitor, and its comments carry review-round labels, reader-check labels, item labels (M2, R3(d), P1), a workflow number and who-decided wording, found by the independent reader of PR #574 on 27 Dec 2026. ONE REVIEW PR against main, cut from the branch of #574 while it is open (from main once it is merged): reword each such comment in styles.css in technical terms without changing a rule (compare the CSS with comments stripped before and after), copy it to _dist, extend the served-comments check in check-guides.js to .css files with a self-test case, and run every suite. Then the independent reader.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "served-comments-css-20261227",
+   "priority": 2,
+   "evidence": "Reader check of PR #574 (ops/reviews/served-comments-20261227.md, 27 Dec 2026).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "One review PR holds the reworded stylesheet comments and the check covers .css; every suite passes; the reader holds.",
+   "expected_tour_acquisition_value": "None directly: it keeps internal notes out of what every browser downloads, completing ACQ-1856.",
+   "status": "done",
+   "found_utc": "2026-12-27T17:22Z",
+   "result": "Review PR #575 (branch claude/served-comments-css-20261227, head d4da772, stacked on #574). Comments only, in styles.css and _dist/styles.css: review-round, reader-check and item labels, workflow numbers and who-decided or approval wording are removed. The stylesheet with comments stripped is identical before and after. The served-comments check now reads .css files, matches approval wording (but not the technical 'approved source host'), and gains a check that fails unless comments were read from styles.css, app.js and index.html. Suites: test.js 853/853, check-guides.js 12810/0, test_publish.py 32/32, and six browser suites all passed. Reader: two agent reads; reopened once, then Corrections verified.",
+   "verdicts": [
+    "reader: Corrections verified (d4da772)"
+   ],
+   "sources": [
+    "ops/reviews/served-comments-20261227.md",
+    "PR #575"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "#575"
+   },
+   "done_utc": "2026-12-27T17:35Z",
+   "minutes": 12
   }
  ],
  "blocked": [],
@@ -48409,7 +48423,7 @@
   "picked": "none",
   "why": "Worked: rechecked waits and holds, experiments lens read (no test due); nothing new since 16:02Z; stopped: no-worthwhile-work; resume: SC5 at 17:10Z"
  },
- "last_verified_action": "ACQ-1856 done 2026-12-27T17:22Z: Review PR #574 against main (branch claude/served-comments-20261227, head 2a0bd41). Comments only, in app.js, calc.js, nav.js, paying-nav.js, pay-plan.js, pay-…",
+ "last_verified_action": "ACQ-1863 done 2026-12-27T17:35Z: Review PR #575 (branch claude/served-comments-css-20261227, head d4da772, stacked on #574). Comments only, in styles.css and _dist/styles.css: review-round, re…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49508,17 +49522,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaYYeVoSfcHphYF8sS",
-   "utc": "2026-12-27T17:23Z",
+   "utc": "2026-12-27T17:35Z",
    "since_utc": "2026-12-27T16:57Z",
    "stock_ready_start": 65,
-   "productive_min": 24,
+   "productive_min": 36,
    "deliverables": [
-    "pr:#574"
+    "pr:#574",
+    "pr:#575"
    ],
    "time_s": {
-    "tasks": 1552
+    "tasks": 2302
    },
-   "mark_utc": "2026-12-27T17:22:52Z"
+   "mark_utc": "2026-12-27T17:35:22Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -60874,9 +60889,10 @@
      518,
      560,
      571,
-     574
+     574,
+     575
     ],
-    "owner_open": 13,
+    "owner_open": 14,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-27T02:38Z",
     "last_plan_result": "Second pass. Candidate from ACQ-1853 and the reader's check of #569: a desk card for the tour checklist, left out on 26 Dec only because the sheet needed the employment sentence; the checklist is the hook with the best record (audit of 26 Dec). Passed the gate as ACQ-1854 (3x3/2), waiting on #569's…",

@@ -55,3 +55,20 @@ Reopened: the self-test does not fail when the new /\bbrief:/i or /\bdrafts bran
 Corrections verified
 
 Reader: agents in cse_014eaiSaYYeVoSfcHphYF8sS (three reads). Two passages of the first reader's point 3 were shortened so that the public-repository guard passes: one phrase about whom the comments name, and the list of quoted stylesheet comments, now summarised and listed in ACQ-1863. Nothing else of the readers' text was changed.
+
+## Reader check 2026-12-27 (6cd45af, #575)
+
+1. styles.css with every /* */ comment removed by a string-aware scan and whitespace collapsed is identical at 6cd45af and 6cd45af~1 (88889 bytes each; no "/*" occurs inside a quoted string); _dist/styles.css is byte-identical to styles.css (cmp).
+2. All 16 changed comments still match the rules under them (nav bands, diagrams, no-care result, guide links, inquiry form, payment navigator, tour checklist, pay plan print and phone rules, front door) and read correctly; the nav-band comment's parenthesis now only restates the sentence, and "(a shorter plan)" is terse, but neither is wrong.
+3. One remaining comment still carries approval wording: styles.css:2194, header "ASSESSMENT ENGAGEMENT — three approved fixes, 2026-10-22", the same kind of wording this commit removed from the diagrams header; every other comment is technical or about the reader.
+4. Unmodified clone: node check-guides.js "12809 passed, 0 failed   (12809 checks)"; node test.js "853/853 passed". With the old stylesheet in _dist/styles.css the served-comments check FAILs (11 comments found; also "published copy matches source: styles.css"). With the .css dispatch removed (CSS files fall to htmlComments), or with .css dropped from the walk, the self-test still passes and the old stylesheet passes the served scan: the new CSS cases test cssComments directly and do not catch a missing CSS branch.
+5. python3 tools/test_publish.py: "32/32 passed".
+Reopened: styles.css:2194 still says "three approved fixes" (the check's patterns do not catch "approved"), and the CSS self-test cases do not fail when the .css branch of the served scan is missing
+
+## Reader check 2026-12-27 (d4da772, #575)
+1. styles.css with /* */ comments removed and whitespace collapsed has the same sha256 at d4da772 and d4da772~1 (dcb66f76...); _dist/styles.css is byte-identical to styles.css (cmp); the commit touches only one comment line in each stylesheet plus check-guides.js.
+2. The changed header (styles.css:2195) now names the section and its date and counts the fixes without any approval wording; the header and the rules under it (reassurance above the button, nav CTA height, hero spacing under 480px and on short viewports) still match and it reads correctly.
+3. Read all comments of styles.css and of every served .html/.js/.css under _dist except privacy.html by meaning: none says who asked, decided, approved or reviewed, and none carries a work-tracking label; dates, measurements, tool names and "approved source host" (a technical term in pay-plan-data.js) remain and are fine.
+4. Unmodified clone: node check-guides.js "12810 passed, 0 failed   (12810 checks)"; node test.js "853/853 passed". In a copy: (a) 'css' removed from the walk and (b) .css read with htmlComments each FAIL the new check "the scan reads the comments of styles.css, app.js and index.html" ({"html":14,"js":129,"css":0}); (c) removing either new approval pattern FAILs "the wording check catches what it is meant to catch". The old stylesheet in _dist again FAILs the served scan. The new patterns match no current served comment (0 hits; the full suite passes).
+5. python3 tools/test_publish.py: "32/32 passed".
+Corrections verified
