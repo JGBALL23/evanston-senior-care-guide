@@ -47,3 +47,25 @@ Quotations checked: 5. Claims scope-checked: 17. Scope defects: 1. Corrections r
 Verdict: publish-ready after corrections. One scope defect: the short answer's "challenge a discharge" is broader than the source's review right, which covers only a finding that the condition has improved.
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
 Corrections applied: drafts 30096b5, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (the correction; additions 1 and 2).
+
+## Reader check 2026-12-27
+
+Checked drafts 30096b5 in a fresh clone (/tmp/reader-medicare-hospice-stop-switch-discharge-2). quotecheck.py: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 cited pages, 0 unreadable. The commit adds and changes no links.
+
+- Short answer, first sentence: "Your parent can stop at any time, switch once each benefit period, and ask for a fast review if the hospice says they no longer qualify because their condition has improved." Source: booklet p.11, "Your Medicare rights": "If your hospice provider or doctor believes you're no longer eligible for hospice care because your condition has improved, but you don't agree, you have the right to ask for a review of your case. Your hospice provider should give you a notice that explains your right to an expedited (fast) review by a BFCC-QIO." Same scope.
+- "In a Medicare Advantage Plan" bullet, added sentence: "Medicare.gov adds: “If you decide to leave hospice care, your plan will start again the first day of the following month.”" Source: Medicare.gov, Hospice care, drawer "What if I'm in a Medicare Advantage Plan or other Medicare health plan?", same words (FOUND). Same scope: the sentence sits in the bullet for Medicare Advantage Plan members.
+- "When the hospice says your parent no longer qualifies", added sentence: "The Medicare.gov’s hospice page also says: “If your doctor determines your life expectancy is no longer 6 months or less, the hospice may discharge you until your doctor certifies again that you’re terminally ill (with a life expectancy of 6 months or less).”" Source: Medicare.gov, Hospice care, drawer "Can I stop hospice care?", same words (FOUND). Same scope: anyone in Medicare hospice. Still wrong: the words outside the quotation marks have a grammar error. "The Medicare.gov’s hospice page" should read "Medicare.gov’s hospice page" (drop "The"), in both build-guides.py and the built page.
+
+Reopened: the added discharge sentence says "The Medicare.gov’s hospice page also says:". Change it to "Medicare.gov’s hospice page also says:". Quotations and scope are correct.
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections applied: drafts 270eca9, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (the reopened article).
+
+## Reader check 2026-12-27
+
+Checked drafts 270eca9 in a fresh clone (/tmp/reader-medicare-hospice-stop-switch-discharge-3). quotecheck.py: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 cited pages, 0 unreadable. The commit changes one sentence, identically in build-guides.py and the built page, and adds or changes no links, figures or dates; "The Medicare.gov" no longer appears in either file.
+
+- "When the hospice says your parent no longer qualifies", changed sentence: "Medicare.gov’s hospice page also says: “If your doctor determines your life expectancy is no longer 6 months or less, the hospice may discharge you until your doctor certifies again that you’re terminally ill (with a life expectancy of 6 months or less).”" Source: Medicare.gov, Hospice care (https://www.medicare.gov/coverage/hospice-care), drawer "Can I stop hospice care?": "If your doctor determines your life expectancy is no longer 6 months or less, the hospice may discharge you until your doctor certifies again that you're terminally ill (with a life expectancy of 6 months or less)." (FOUND, same words). Same scope: anyone in Medicare hospice, and the guide presents it that way; the stray article is gone.
+
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (30096b5 correction and additions; 270eca9 the reopened article)
