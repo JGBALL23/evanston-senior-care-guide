@@ -34942,11 +34942,9 @@ GUIDES = [
     {
         "slug": "hospital-observation-status-medicare-nursing-home",
         "reviewed": "2026-12-27",
-        "title": "Parent in the Hospital 'Under Observation'? Medicare's 3-Day Rule for a Nursing Home",
+        "title": "Parent 'Under Observation' in the Hospital? Medicare's 3-Day SNF Rule",
         "h1": "My parent is in the hospital 'under observation'. Will Medicare pay for a nursing home afterwards?",
-        "desc": ("Observation is outpatient care, and those nights do not count toward the 3 inpatient "
-                 "days Original Medicare needs before it covers a skilled nursing facility. How to count, "
-                 "what to ask, and the appeal."),
+        "desc": ("Observation nights are outpatient care and do not count toward the 3 inpatient days Original Medicare needs to cover a skilled nursing facility. What to ask."),
         "intent": "observation status medicare three day rule 3 day inpatient stay skilled nursing facility nursing home rehab not covered moon notice outpatient hospital parent",
         "bridge": ("Counting hospital days settles who pays for rehab; it does not settle whether a "
                    "nursing home, rehab at home or another setting is the right next place for your parent."),
@@ -35052,11 +35050,9 @@ GUIDES = [
     {
         "slug": "nursing-home-snf-abn-medicare-notice",
         "reviewed": "2026-12-27",
-        "title": "The Nursing Home Gave Us an 'SNF ABN': What the Medicare Notice Means and the Three Options",
+        "title": "The Nursing Home Gave Us an 'SNF ABN': What It Means, the 3 Options",
         "h1": "The nursing home wants us to sign a 'Skilled Nursing Facility Advance Beneficiary Notice'. What is it, and do we have to pay?",
-        "desc": ("The SNF ABN (form CMS-10055) is the nursing home's notice that Original Medicare may "
-                 "not pay for care it plans to keep giving. What it means, its three options, and how "
-                 "to keep the right to appeal."),
+        "desc": ("The SNF ABN (CMS-10055) says Original Medicare may not pay for care the nursing home plans to keep giving. Its 3 options and how to keep the right to appeal."),
         "intent": "snf abn skilled nursing facility advance beneficiary notice cms-10055 medicare may not pay nursing home rehab ending sign option 1 option 2 option 3 appeal custodial care",
         "bridge": ("Choosing an option on the notice settles who pays for now; it does not settle what "
                    "kind of care your parent needs next."),
@@ -35136,11 +35132,9 @@ GUIDES = [
     {
         "slug": "long-term-care-hospital-ltch-medicare",
         "reviewed": "2026-12-27",
-        "title": "The Hospital Says 'Long-Term Care Hospital', Not a Nursing Home: What It Is and What Medicare Pays",
+        "title": "Long-Term Care Hospital, Not a Nursing Home: What Medicare Pays",
         "h1": "The hospital says my parent should go to a 'long-term care hospital', not a nursing home. What is that, and what does Medicare pay?",
-        "desc": ("A long-term care hospital is a hospital for patients with more than one serious "
-                 "condition. Original Medicare Part A covers it: the 2026 and 2027 costs, when no "
-                 "second deductible is due, and what usually comes after."),
+        "desc": ("A hospital for patients with more than one serious condition. What Original Medicare Part A covers, the 2026 and 2027 costs, and what usually comes after."),
         "intent": "long-term care hospital ltch long-term acute care hospital ltach medicare part a cost deductible days 61 90 lifetime reserve after icu ventilator weaning nursing home difference parent",
         "bridge": ("Knowing what a long-term care hospital costs is a different question from knowing "
                    "where your parent can live and get care once the hospital stay is over."),
@@ -35206,11 +35200,9 @@ GUIDES = [
     {
         "slug": "nursing-home-medicaid-what-they-can-charge-illinois",
         "reviewed": "2026-12-27",
-        "title": "Parent on Medicaid in an Illinois Nursing Home: What Can They Still Charge For?",
+        "title": "Parent on Medicaid in an Illinois Nursing Home: What Can They Charge?",
         "h1": "My parent is on Medicaid in an Illinois nursing home. What can the home still charge for?",
-        "desc": ("The federal list of what a nursing home must not charge during a covered Medicaid or "
-                 "Medicare stay, what it may charge only on request, and Illinois's personal needs "
-                 "allowance."),
+        "desc": ("What a nursing home must not charge in a covered Medicaid or Medicare stay, what it may charge only on request, and Illinois's personal needs allowance."),
         "intent": "nursing home medicaid what can they charge personal needs allowance 60 a month illinois toiletries incontinence supplies laundry over the counter drugs extra charges bill resident funds",
         "bridge": ("Checking a nursing home bill is a different question from knowing whether a "
                    "nursing home is still the right level of care for your parent."),
@@ -35313,11 +35305,9 @@ GUIDES = [
     {
         "slug": "nursing-home-resident-trust-account-rules",
         "reviewed": "2026-12-27",
-        "title": "Is Your Parent's Money Safe in the Nursing Home's Resident Account? The Federal Rules",
+        "title": "Is Your Parent's Money Safe in the Nursing Home's Resident Account?",
         "h1": "Is my parent's money safe in the nursing home's resident account?",
-        "desc": ("In a nursing home that takes Medicare or Medicaid, a resident never has to deposit money "
-                 "with the home. If they do, the federal rules require a separate account, quarterly "
-                 "statements, quick access to cash, a warning near the Medicaid limit, and a surety bond."),
+        "desc": ("In a home that takes Medicare or Medicaid, no resident has to deposit money. If one does: a separate account, statements, a warning near the SSI limit, a bond."),
         "intent": "nursing home resident trust account personal funds quarterly statement interest petty cash access medicaid ssi limit warning surety bond death 30 days refund parent illinois",
         "bridge": ("Knowing the account rules protects your parent's money; it does not answer how the "
                    "rest of their care will be paid for over time."),
@@ -35403,11 +35393,9 @@ GUIDES = [
     {
         "slug": "nursing-home-fall-notify-family-rule",
         "reviewed": "2026-12-27",
-        "title": "Parent Fell in the Nursing Home: Did They Have to Tell You? The Federal Notification Rule",
+        "title": "Parent Fell in the Nursing Home: Did They Have to Tell You?",
         "h1": "My parent fell in the nursing home. Did they have to call us?",
-        "desc": ("The federal rule for nursing homes that take Medicare or Medicaid: whom the home must "
-                 "inform after an injury or a significant change, who counts as the resident's "
-                 "representative, and what to do if no one called."),
+        "desc": ("The federal rule for nursing homes that take Medicare or Medicaid: whom the home must inform after an injury or a significant change, and if no one called."),
         "intent": "nursing home fall did not notify family must call family change in condition injury notification rule resident representative power of attorney f580 illinois parent",
         "bridge": ("Knowing who must be told after a fall is a different question from knowing whether "
                    "your parent now needs a different level of care."),
@@ -35485,11 +35473,9 @@ GUIDES = [
     {
         "slug": "nursing-home-records-copy-family-illinois",
         "reviewed": "2026-12-27",
-        "title": "Can You Get a Copy of Your Parent's Nursing Home Chart? The Federal Records Rule",
+        "title": "Copy of Your Parent's Nursing Home Chart: The Federal Records Rule",
         "h1": "Can I get a copy of my parent's nursing home chart?",
-        "desc": ("Under the federal rule, a nursing home that takes Medicare or Medicaid must let the "
-                 "resident see their records within 24 hours (excluding weekends and holidays) and get "
-                 "copies on 2 working days' notice. Who else may ask, and what it can charge."),
+        "desc": ("A nursing home that takes Medicare or Medicaid must let the resident see records within 24 hours (excluding weekends and holidays). Copies, who may ask, fees."),
         "intent": "nursing home medical records copy chart family power of attorney 24 hours 2 working days fee resident representative illinois parent clinical record access",
         "bridge": ("Reading the chart tells you what happened; it does not by itself tell you whether "
                    "your parent is in the right place for the care they now need."),
@@ -35571,11 +35557,9 @@ GUIDES = [
     {
         "slug": "nursing-home-care-plan-meeting-family",
         "reviewed": "2026-12-27",
-        "title": "The Nursing Home Care Plan Meeting: Can the Family Be There and Ask for Changes?",
+        "title": "The Nursing Home Care Plan Meeting: Can the Family Be There?",
         "h1": "Can we be at our parent's care plan meeting at the nursing home and ask for changes?",
-        "desc": ("In a nursing home that takes Medicare or Medicaid, the resident has the right to take "
-                 "part in the care plan, to say who should be included, to ask for meetings and to ask "
-                 "for revisions. When the plan is made and reviewed, and what the home must do."),
+        "desc": ("In a nursing home that takes Medicare or Medicaid, the resident may take part in the care plan, say who should be included, and ask for meetings and revisions."),
         "intent": "nursing home care plan meeting family attend request changes care conference resident representative interdisciplinary team 7 days 21 days quarterly review illinois parent",
         "bridge": ("A better care plan improves the care where your parent lives now; it does not "
                    "answer whether a different setting would suit them better."),
@@ -35654,11 +35638,9 @@ GUIDES = [
     {
         "slug": "nursing-home-grievance-written-decision",
         "reviewed": "2026-12-27",
-        "title": "You Complained to the Nursing Home and Nothing Happened: The Grievance Rule and the Written Decision",
+        "title": "Complained to the Nursing Home, Nothing Happened? The Grievance Rule",
         "h1": "We complained to the nursing home and nothing happened. Must they answer in writing?",
-        "desc": ("In a nursing home that takes Medicare or Medicaid, the resident has the right to file a "
-                 "grievance, orally or in writing, and to obtain a written decision. What the home's "
-                 "grievance policy must include, and where else to go."),
+        "desc": ("In a nursing home that takes Medicare or Medicaid, the resident may file a grievance, orally or in writing, and obtain a written decision. Where else to go."),
         "intent": "nursing home complaint grievance written decision grievance official no response family complaint ignored retaliation illinois parent ombudsman idph hotline",
         "bridge": ("A grievance can fix a problem where your parent lives; it does not tell you whether "
                    "your parent would be better cared for somewhere else."),
