@@ -1,5 +1,18 @@
 #!/usr/bin/env python3
-"""The disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md), applied to one prepared text.
+"""The disclosure rule (ops/operator/disclosure-policy.md), applied to one prepared text.
+
+THE RULE SINCE 26 DEC 2026 (the owner: "Stop unnecessarily publicizing where I work." "Remove unnecessary
+references to my employer and personal employment from general educational content and communications."
+"... automated checks so these references aren't automatically reintroduced in future work."):
+a prepared text is a GENERAL text unless whoever sends it says otherwise. A general text does not name the
+owner's employer, does not carry the employment sentence, and does not link the employer's tour request or a
+page that offers it (TOUR_PATH below). When a general text fails on that, the repair is to change the text or
+its link, NEVER to add the employment sentence: between 7 and 26 Dec the check asked for the sentence wherever
+a text linked a tour path, and the work then produced tour links, so every such text told a public group where
+he works. The sentence now belongs to one kind of text only, marked material=True (--material): a reply to
+someone who asks who runs the guide, which community to choose, or about the employer itself.
+What follows is the rule as first written on 7 Dec; where it says the sentence "stands next to" the default
+line, read: in a material text.
 
   check(text, kind, cred=None) -> list of problems (empty list = the text passes)
   fix(text, kind)   -> (new text, list of what was changed)
@@ -10,8 +23,8 @@
         section 10) or 'fb' (a Facebook post or public reply)
 
 Command line:
-  python3 ops/operator/disclosure_check.py check [--kind email|form|reply|fb] FILE     (FILE '-' reads the text from standard input)
-  python3 ops/operator/disclosure_check.py fix   [--kind email|form|reply|fb] FILE     (prints the corrected text)
+  python3 ops/operator/disclosure_check.py check [--kind email|form|reply|fb] [--material] FILE     (FILE '-' reads the text from standard input)
+  python3 ops/operator/disclosure_check.py fix   [--kind email|form|reply|fb] [--material] FILE     (prints the corrected text)
   python3 ops/operator/disclosure_check.py items ITEMS.json [--fix OUT.json]     (a list of objects with "tag" and "body"; one line each;
                                                                                  an item may say "credibility": true or false, see below)
 
@@ -79,12 +92,15 @@ def _old_lines(text):
 
 SITE = r"https?://(?:www\.)?evanstonseniorcareguide\.com"
 LINK = re.compile(SITE + r"[^\s\"')<>`]*")
-# links whose next step is the Westminster Place tour request (policy, section 2, points 1 and 2)
+# Pages that offer the employer's tour or list the employer among the places to choose from. A general text links
+# none of them, and neither the tour request itself (#tour, ?tour=, #plan-visit: caught below).
+# 26 Dec 2026: the bare home page and the tour checklist left this list. The home page is the guide's own front
+# door (what it shows of the employer carries its own disclosure, on the page); the checklist no longer has a
+# tour line. A link to either is a general link.
 TOUR_PATH = re.compile(
-    SITE + r"(?:/?(?:\?[^\s#\"')<>`]*)?(?:#[^\s\"')<>`]*)?$"          # the home page (the check ends at their information)
-    r"|/assisted-living-evanston/"
-    r"|/guides/licensed-assisted-living-evanston-idph-list/"
-    r"|/downloads/senior-living-tour-checklist\.pdf)")
+    SITE + r"(?:/assisted-living-evanston/"
+    r"|/guides/independent-living-evanston/"
+    r"|/guides/licensed-assisted-living-evanston-idph-list/)")
 # wording that would suggest Westminster Place stands behind the guide
 IMPLIES = re.compile(
     r"(?:official(?:ly)?|endors\w+|sponsor\w+|partner\w*|approved|on behalf of|represent\w*|affiliat\w+)"
@@ -123,7 +139,7 @@ def needs_employment(text):
         reasons.append("names Westminster Place")
     for u in LINK.findall(rest):
         u = u.rstrip(".,;:")
-        if TOUR_PATH.match(u) or re.search(r"#tour\b|tour=form|#plan-visit", u):
+        if TOUR_PATH.match(u) or re.search(r"#tour\b|[?&]tour=|#plan-visit", u):
             reasons.append("links a tour path: " + re.sub(r"\?[^#]*", "", u))
     return bool(reasons), reasons
 
@@ -185,7 +201,10 @@ def check_credibility(t, kind, cred):
     return problems
 
 
-def check(text, kind="email", cred=None):
+def check(text, kind="email", cred=None, material=False):
+    """material=False (every prepared text, unless the sender says otherwise): a general text.
+    material=True: a reply to someone who asks who runs the guide, which community to choose, or about the
+    employer; it carries the policy's employment sentence."""
     t = _norm(text)
     problems = []
     default = DEFAULT_FB if kind == "fb" else DEFAULT
@@ -198,15 +217,22 @@ def check(text, kind="email", cred=None):
             problems.append("old wording still present: " + mark)
     need, reasons = needs_employment(t)
     has = "I work at Westminster Place" in t
-    if need and not has:
-        problems.append("employment sentence required and missing (" + "; ".join(reasons) + ")")
-    if has and not need:
-        problems.append("employment sentence present without a reason under the rule (general communication)")
-    if has and "does not speak for Westminster Place" not in t:
-        problems.append("employment sentence is not the policy's sentence")
-    if lone_not_wp(t) and not need:
-        problems.append("names Westminster Place only to say the guide is not its website: remove that sentence "
-                        "(a general text does not name Westminster Place)")
+    if material:
+        if not has:
+            problems.append("employment sentence required and missing (a material text: " + ("; ".join(reasons) or "marked so by the sender") + ")")
+        elif "does not speak for Westminster Place" not in t:
+            problems.append("employment sentence is not the policy's sentence")
+    else:
+        if need:
+            problems.append("a general text names the owner's employer or links its tour request (" + "; ".join(reasons) + "): change the "
+                            "text or the link to a general page. Adding the employment sentence is not the repair (owner, 26 Dec 2026)")
+        if has:
+            problems.append("employment sentence in a general text: it goes (owner, 26 Dec 2026: 'Stop unnecessarily publicizing where I work.')")
+        if re.search(r"#employed\b", t):
+            problems.append("#employed in a general text: where a group's rule asks for a tag, a link to his own guide takes #affiliated")
+        if lone_not_wp(t):
+            problems.append("names Westminster Place only to say the guide is not its website: remove that sentence "
+                            "(a general text does not name Westminster Place)")
     probe = t
     for ok in ALLOWED_NEGATIONS:
         probe = probe.replace(ok, "")
@@ -228,12 +254,17 @@ def check(text, kind="email", cred=None):
     return problems
 
 
-def fix(text, kind="email"):
-    """Replace the old closing line by what the rule calls for; touch nothing else in the message."""
+def fix(text, kind="email", material=False):
+    """Replace the old closing line by what the rule calls for; touch nothing else in the message.
+    In a general text (material=False) the employment sentence is taken out and never put in: a text that names
+    the owner's employer or links its tour request is reported for a change by hand."""
     t = _norm(text)
     changed = []
     default = DEFAULT_FB if kind == "fb" else DEFAULT
     need, reasons = needs_employment(t)
+    by_hand = need and not material
+    if not material:
+        need = False
     tour_link = any(r.startswith("links a tour path") for r in reasons)
     employ = EMPLOY_TOUR if tour_link else EMPLOY
     sep = "\n\n"
@@ -278,8 +309,12 @@ def fix(text, kind="email"):
         t = "\n".join(keep_lines)
         changed.append("lone not-a-Westminster-Place sentence removed (general communication)")
     t = re.sub(r"\n{3,}", "\n\n", t)
+    if by_hand:
+        changed.append("BY HAND: the text names the owner's employer or links its tour request (" + "; ".join(reasons) + "); "
+                       "change the text or the link, the employment sentence is not added")
     if kind == "fb" and TAG_LINE.search(t):
-        changed.append("tag #employed present: confirm it against the group's rule before posting")
+        changed.append("tag #employed present: confirm it against the group's rule before posting"
+                       + ("" if material else " (a general post takes #affiliated where a rule asks for a tag)"))
     if kind in ("email", "form", "reply") and not re.search(r"^" + SIGN + r"[ \t]*\n" + BRAND + r"[ \t]*$", t, re.M):
         new, n = re.subn(r"^" + SIGN + r"[ \t]*$", SIGN + "\n" + BRAND, t, flags=re.M)
         if n == 1:
@@ -297,6 +332,7 @@ def _main(argv):
     kind = "email"
     if "--kind" in argv:
         kind = argv[argv.index("--kind") + 1]
+    material = "--material" in argv
     if argv[1] == "items":
         items = json.load(open(argv[2], encoding="utf-8"))
         out = argv[argv.index("--fix") + 1] if "--fix" in argv else None
@@ -304,8 +340,9 @@ def _main(argv):
         for it in items:
             k = it.get("kind", kind)
             cred = it.get("credibility")
+            mat = bool(it.get("material"))
             if out:
-                it["body"], ch = fix(it["body"], k)
+                it["body"], ch = fix(it["body"], k, mat)
                 if cred is True and not has_credibility(it["body"]):
                     it["body"], c2 = add_credibility(it["body"])
                     ch += c2
@@ -314,7 +351,7 @@ def _main(argv):
                     ch += c2
             else:
                 ch = []
-            pr = check(it["body"], k, cred)
+            pr = check(it["body"], k, cred, mat)
             bad += bool(pr)
             print("%-12s %s%s" % (it.get("tag", "?"), "PASS" if not pr else "FAIL: " + " | ".join(pr),
                                   (" [" + "; ".join(ch) + "]") if ch else ""))
@@ -325,10 +362,10 @@ def _main(argv):
     path = argv[-1]
     text = sys.stdin.read() if path == "-" else open(path, encoding="utf-8").read()
     if argv[1] == "check":
-        pr = check(text, kind)
+        pr = check(text, kind, None, material)
         print("PASS" if not pr else "FAIL\n- " + "\n- ".join(pr))
         return 1 if pr else 0
-    new, ch = fix(text, kind)
+    new, ch = fix(text, kind, material)
     sys.stdout.write(new)
     sys.stderr.write("; ".join(ch) + "\n")
     return 0

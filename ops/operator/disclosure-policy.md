@@ -1,4 +1,46 @@
-# Disclosure and brand policy (owner's rule of 7 Dec 2026)
+# Disclosure and brand policy (owner's rule of 7 Dec 2026, corrected by him on 26 Dec 2026)
+
+## 0. The owner's correction of 26 Dec 2026. Read this first: where it differs from what follows, it governs.
+
+The owner's words, Sat 26 Dec 2026, 19:56 Chicago (27 Dec 01:56 UTC), all of them:
+
+- "I want to correct something permanently. Stop unnecessarily publicizing where I work. I want Evanston Senior Care Guide to develop its own independent brand identity."
+- "Audit every website page, assessment, email template, printable, Facebook post, outreach script and future content generator for references to my employment."
+- "Remove unnecessary references to my employer and personal employment from general educational content and communications. Preserve appropriate conflict-of-interest disclosures wherever my employment materially affects recommendations, tour requests or commercial relationships. Flag those separately for my review."
+- "Do not imply employer affiliation, endorsement or authorization. Do not claim neutrality where a material conflict exists."
+- "Apply this direction to both sessions, permanent instructions, templates and automated checks so these references aren't automatically reintroduced in future work."
+- "Implement all authorized changes and report exactly what was removed, what remains and why."
+
+### What had gone wrong since 7 Dec
+
+Section 2 below was carried out as "the employment sentence stands wherever a text or a page links the tour request". Nothing then stopped the work from adding tour links, and each new one brought the sentence with it. On 7 Dec 11 guides named his employer; on 26 Dec 26 did, because a tour line with "where I work" went onto every new who-to-call guide. Eight printables carried a tour line with "where the author works". Eight prepared posts said "I work at ..." because they led to the tour section, and the plan put those posts first. Every one of them passed the check. Together they did what he had asked not to be done.
+
+### The rule now
+
+1. **General content and general communications do not name his employer, do not say where he works, and do not lead to the employer's tour request.** That is every guide, every printable, every post, comment, email, form message, script and template, and every generator that makes one. No tour line. No link with `#tour`, `?tour=` or `#plan-visit`. No link to a page whose offer is the employer's tour (/assisted-living-evanston/, the independent living guide) or that lists the employer among the places to choose from (the licensed-list page).
+2. **The employment sentence is not a repair.** A text or page that would need it under section 2 is changed so that it does not: the link goes to a general page or printable. Sections 2.1 to 2.3 and 2.5 are read in that light: they say where the sentence used to stand, not where a session may put one.
+3. **The tour request lives where it is and nowhere new.** The home page (its tour section, the form, the card after the six questions), /assisted-living-evanston/ and the tour block of the independent living guide. A new place for it is his decision.
+4. **Where his employment is material, the disclosure stays word for word, and only he changes it.** The places: the home page's tour section, form and "Who made this"; the result of the six questions with the employer's card (app.js); /assisted-living-evanston/; /senior-living-evanston/; the independent living guide's tour block; the licensed-list page; the privacy notice. The audit session gave him the list on 26 Dec for his review. A session does not edit these, not to shorten them and not to improve them.
+5. **One kind of message still carries the sentence:** a reply to a person who asks who runs the guide, which community to choose, or about his employer. Plainly and at once, with the sentence of section 2 (`--material` in the check). Section 2.4 stands.
+6. **A message to another senior living community is not a general communication.** His employment bears on it. No session sends one; it is his decision (his reserved matters of 22 Dec). The same holds before any commercial arrangement with a provider.
+7. **Nothing suggests his employer runs, approves or authorizes the guide** (section 3 stands). **Nothing claims neutrality beside a material conflict:** "independent" means owned and written apart from any community and paid by none; on the pages in point 4 it never stands in for the disclosure.
+8. **A group's tag.** Where a rule asks a member to tag a tie to what he links, the tie is to his own guide: `#affiliated`. `#employed` is not used. If a rule's own words would require naming the employer for a post, the post is not made in that group. Section 2.5 is read so.
+9. **The checks hold it, and a session does not get round a failing check.** `ops/operator/disclosure_check.py` fails a prepared text that names the employer, carries the sentence, uses `#employed` or links the tour request; `ops/tools/stock_check.py` runs it over everything that is ready. On the site, `check-guides.js` lists the only pages that may name the employer or link the tour request, and `tools/test_printables_general.py` reads every printable. Adding a name to a list, or the sentence to a text, to make a check pass is the one thing not to do.
+
+What was sent or posted before 27 Dec 01:56 UTC stays as it is. The default line (section 1) is unchanged.
+
+### What changed on 27 Dec (the audit session)
+
+| Place | Before | After |
+| --- | --- | --- |
+| 24 general guides | a tour line with "where I work"; a footer naming the employer | no tour line; the default line alone |
+| Inspection-records guide | a passage saying who wrote it and where he works | "Check every community the same way" |
+| Tour checklist and seven sheets | footers naming the employer; a tour line with a link | the default line; no tour line, no tour link |
+| Prepared posts | 8 ready with the employment sentence | 4 rewritten to the default line; 4 on hold for a rewrite |
+| disclosure_check.py | asked for the sentence wherever a text linked a tour path, the home page and the checklist included | fails a general text that names the employer or links the tour request; the home page and the checklist are general links |
+
+Published pages that name the employer: 31 before, 6 after (the ones in point 4). Published printables: 8 of 14 before, none after. The site part is pull request #569.
+
 
 The owner's words, 7 Dec 2026, 22:00 UTC:
 

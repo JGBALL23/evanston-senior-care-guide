@@ -464,3 +464,16 @@ What that means in practice, for the supervising session and the worker alike. I
 - A check of a live page that a session opens in a browser carries `?ref=test-do-not-count`, so our own visits stay out of the counts; the monitoring pass writes each day's landings per tag and its marked loads with `python3 -I ops/operator/tagrecord.py --row DAY --tags '{...}' --own-checks N`.
 
 His order of priority, the same day: "Prioritize measurable customer acquisition, distribution, inquiries and revenue." Each is counted from a record; none is assumed.
+
+## 26 December 2026 (19:56 Chicago; 27 Dec 01:56Z): his employment is not publicized; the checks keep it so
+
+His words (all of them in `ops/esc-tour-loop.json`, owner_decisions 2026-12-27T01:56Z, and at the head of `ops/operator/disclosure-policy.md`): "I want to correct something permanently. Stop unnecessarily publicizing where I work." "Remove unnecessary references to my employer and personal employment from general educational content and communications. Preserve appropriate conflict-of-interest disclosures wherever my employment materially affects recommendations, tour requests or commercial relationships. Flag those separately for my review." "Do not imply employer affiliation, endorsement or authorization. Do not claim neutrality where a material conflict exists." "Apply this direction to both sessions, permanent instructions, templates and automated checks so these references aren't automatically reintroduced in future work."
+
+He had said the first of this on 7 Dec. It came back because the rule was carried out as "the sentence stands wherever a tour link stands", and the work kept adding tour links. For both sessions, from now:
+
+- A guide, a printable, a post, a comment, an email, a form message, a script, a template: none names his employer, says where he works, or leads to the employer's tour request. The employment sentence is never the repair; the text or its link changes.
+- The pages where his employment is material keep their disclosures word for word. Only he changes them. A session does not edit them.
+- A reply to a person who asks who runs the guide, which community to choose, or about his employer says it plainly, as before.
+- A failing check on this (`disclosure_check.py`, `stock_check.py`, `check-guides.js`, `tools/test_printables_general.py`) is answered by changing the work, never by adding the sentence or a name to a list.
+- The repository is public and its records name his employer in many places. Its history and its visibility are his alone to change (his rule of 16 Dec); new records say "his employer" where the name is not needed.
+

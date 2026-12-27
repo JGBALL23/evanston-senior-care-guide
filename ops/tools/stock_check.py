@@ -70,6 +70,28 @@ def main():
                 nq = norm(q).strip(' .,"')
                 if not any(nq in page(u) for u in urls): r['problems'].append('quotation not found: ' + q[:60])
         out.append(r)
+    # 26 Dec 2026, the owner: "Stop unnecessarily publicizing where I work." Every text that is ready to go (a post, an
+    # email, a form message, a reply) is a general text: it does not name his employer, carries no employment sentence
+    # and links no tour request (ops/operator/disclosure_check.py, the rule of 26 Dec). A message to another senior
+    # living community is never 'ready': his employment bears on it, and it is his decision (22 Dec).
+    sys.path.insert(0, os.path.join(ROOT, 'ops', 'operator'))
+    import disclosure_check as D
+    KIND = {'post_text': 'fb', 'email_draft': 'email', 'form_message': 'form', 'reply_draft': 'reply'}
+    seen = {r['tag']: r for r in out}
+    for i in g['ready']:
+        if not isinstance(i, dict) or i.get('status') != 'ready' or i.get('type') not in KIND: continue
+        body = i.get('text') or i.get('body')
+        probs = []
+        if isinstance(body, str) and not i.get('material'):
+            probs = [p for p in D.check(body, KIND[i['type']], i.get('credibility'))
+                     if 'employ' in p or 'tour request' in p or 'Westminster' in p]
+        if i.get('class') == 'senior living community':
+            probs.append("a message to another senior living community is ready: his employment bears on it, so it is his decision and stays on hold")
+        if probs:
+            r = seen.get(i.get('tag'))
+            if r is None:
+                r = {'tag': i.get('tag'), 'problems': []}; out.append(r); seen[i.get('tag')] = r
+            r['problems'] += probs
     bad = [r for r in out if r['problems']]
     print(json.dumps({'checked': len(out), 'with_problems': len(bad), 'items': bad}, indent=1, ensure_ascii=False))
     sys.exit(1 if bad else 0)

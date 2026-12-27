@@ -27,36 +27,55 @@ expect('general: message untouched', t.startswith("Hello,\n\nA page.\n\n" + G + 
 # 2 belongings guide is not a tour path
 t, ch = D.fix(email("https://evanstonseniorcareguide.com/guides/parent-belongings-moving-assisted-living-evanston/?ref=em-x"))
 expect('belongings guide: no employment', 'Westminster' not in t and D.check(t) == [])
-# 3 tour paths keep the sentence with the tour clause
-for u in ("https://evanstonseniorcareguide.com/?ref=em-x", "https://evanstonseniorcareguide.com/?ref=em-x#tour",
-          "https://evanstonseniorcareguide.com/assisted-living-evanston/?ref=em-x",
-          "https://evanstonseniorcareguide.com/guides/licensed-assisted-living-evanston-idph-list/?ref=em-x",
+# 3 THE OWNER'S DIRECTION OF 26 DEC 2026 ("Stop unnecessarily publicizing where I work."). A prepared text is a
+#   general text: it does not name his employer, carries no employment sentence and links no tour request.
+#   3a the guide's own front door and the tour checklist are general links: the default line alone
+for u in ("https://evanstonseniorcareguide.com/?ref=em-x", "https://evanstonseniorcareguide.com/#assessment", "https://evanstonseniorcareguide.com",
           "https://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf?ref=em-x",
-          "https://evanstonseniorcareguide.com/#assessment", "https://evanstonseniorcareguide.com"):
+          "https://evanstonseniorcareguide.com/senior-living-evanston/?ref=em-x"):
     t, ch = D.fix(email(u))
-    expect('tour path keeps sentence: ' + u[35:], D.EMPLOY_TOUR in t and D.check(t) == [])
-# 4 naming Westminster Place keeps the plain sentence
-t, ch = D.fix(email(G, extra=" Westminster Place is one of four on the state's list."))
-expect('names WP: plain employment sentence', D.EMPLOY in t and D.EMPLOY_TOUR not in t and D.check(t) == [])
-# 5 the fix is idempotent and never eats the new sentence
-t2, ch2 = D.fix(t); expect('idempotent', t2 == t)
-# 6 new-style text with a needless employment sentence loses it
+    expect('general link, default line alone: ' + u[35:], 'Westminster' not in t and D.check(t) == [])
+#   3b the tour request and the pages that offer the employer's tour: flagged, and NOT repaired by the sentence
+for u in ("https://evanstonseniorcareguide.com/?ref=em-x#tour", "https://evanstonseniorcareguide.com/?ref=sheet-wtc&tour=form#plan-visit",
+          "https://evanstonseniorcareguide.com/?tour=independent#plan-visit",
+          "https://evanstonseniorcareguide.com/assisted-living-evanston/?ref=em-x",
+          "https://evanstonseniorcareguide.com/guides/independent-living-evanston/?ref=em-x",
+          "https://evanstonseniorcareguide.com/guides/licensed-assisted-living-evanston-idph-list/?ref=em-x"):
+    t, ch = D.fix(email(u))
+    expect('tour link is flagged in a general text: ' + u[35:], any('links its tour request' in p for p in D.check(t)))
+    expect('and fix does not add the sentence: ' + u[35:], 'Westminster' not in t and any(c.startswith('BY HAND') for c in ch))
+    expect('adding the sentence does not make it pass: ' + u[35:], D.check(t.replace(D.DEFAULT, D.DEFAULT + "\n\n" + D.EMPLOY_TOUR)) != [])
+# 4 naming the employer in a general text is flagged; in a material text (a reply to someone who asks) the plain sentence stands
+named = email(G, extra=" Westminster Place is one of four on the state's list.")
+t, ch = D.fix(named)
+expect('names the employer: flagged in a general text', any("names the owner's employer" in p for p in D.check(t)) and D.EMPLOY not in t)
+t, ch = D.fix(named, material=True)
+expect('names the employer: a material text carries the plain sentence', D.EMPLOY in t and D.EMPLOY_TOUR not in t and D.check(t, material=True) == [])
+# 5 the fix is idempotent and never eats the sentence of a material text
+t2, ch2 = D.fix(t, material=True); expect('idempotent', t2 == t)
+# 6 an employment sentence in a general text is flagged and taken out
 t = email(G, closing=D.DEFAULT + "\n\n" + D.EMPLOY, sign="Joseph Gonzales\nEvanston Senior Care Guide")
-expect('needless employment flagged', any('without a reason' in p for p in D.check(t)))
-t, ch = D.fix(t); expect('needless employment removed', 'Westminster' not in t and D.check(t) == [])
-# 7 new-style text that needs it and lacks it gains it
-t = email("https://evanstonseniorcareguide.com/?ref=a#tour", closing=D.DEFAULT, sign="Joseph Gonzales\nEvanston Senior Care Guide")
-expect('missing employment flagged', any('required and missing' in p for p in D.check(t)))
-t, ch = D.fix(t); expect('missing employment added', D.EMPLOY_TOUR in t and D.check(t) == [])
+expect('employment sentence in a general text flagged', any('employment sentence in a general text' in p for p in D.check(t)))
+t, ch = D.fix(t); expect('and removed', 'Westminster' not in t and D.check(t) == [])
+# 7 a material text that lacks the sentence gains it; the same text as a general text never does
+t0 = email("https://evanstonseniorcareguide.com/?ref=a#tour", closing=D.DEFAULT, sign="Joseph Gonzales\nEvanston Senior Care Guide")
+expect('material: missing employment flagged', any('required and missing' in p for p in D.check(t0, material=True)))
+t, ch = D.fix(t0, material=True); expect('material: missing employment added', D.EMPLOY_TOUR in t and D.check(t, material=True) == [])
+t, ch = D.fix(t0); expect('general: never added', 'Westminster' not in t and D.check(t) != [])
 # 8 Facebook: question post, tag kept on its own line
 fb = "A question for families.\n\nI keep a free checklist.\n\n" + OLD_FB + "\n#employed"
 t, ch = D.fix(fb, 'fb')
-expect('fb: default fb line, no employment', D.DEFAULT_FB in t and 'Westminster' not in t and D.check(t, 'fb') == [])
-expect('fb: tag kept', t.endswith('\n#employed') and any('confirm' in c for c in ch))
+expect('fb: default fb line, no employment', D.DEFAULT_FB in t and 'Westminster' not in t)
+expect('fb: the tag is left for a person to change, and said so', t.endswith('\n#employed') and any('confirm' in c and '#affiliated' in c for c in ch))
+expect('fb: #employed in a general post is flagged', any('#affiliated' in p for p in D.check(t, 'fb')))
+expect('fb: with #affiliated it passes', D.check(t.replace('#employed', '#affiliated'), 'fb') == [])
 fb2 = "Text.\n\n#employed " + OLD_FB
 t, ch = D.fix(fb2, 'fb'); expect('fb: tag on the same line moved', t.endswith(D.DEFAULT_FB + '\n#employed'))
 fb3 = "Here: https://evanstonseniorcareguide.com/?ref=fb-re-1208#tour\n\n" + OLD_FB
-t, ch = D.fix(fb3, 'fb'); expect('fb: tour link keeps sentence', D.EMPLOY_TOUR in t and D.check(t, 'fb') == [])
+t, ch = D.fix(fb3, 'fb'); expect('fb: a tour link in a general post is flagged, the sentence not added', 'Westminster' not in t and any('links its tour request' in p for p in D.check(t, 'fb')))
+t, ch = D.fix(fb3, 'fb', material=True); expect('fb: a material reply keeps the sentence', D.EMPLOY_TOUR in t and D.check(t, 'fb', None, True) == [])
+fb4 = "A free one-page checklist to print.\n\n#affiliated " + D.DEFAULT_FB + "\n\nhttps://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf?ref=hol-lf-1227-chk"
+expect('fb: a checklist post with the default line and #affiliated passes', D.check(fb4, 'fb') == [])
 # 9 form message: closes like an email (semicolon variant of the old line)
 fm = email("https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=fm-x", closing=OLD.replace('Evanston. The', 'Evanston; the'))
 t, ch = D.fix(fm, 'form'); expect('form: fixed', D.DEFAULT in t and 'Westminster' not in t and D.check(t, 'form') == [])
@@ -73,8 +92,9 @@ lone = email(G, closing=D.DEFAULT + " It is not a Westminster Place website and 
 expect('lone not-a-WP sentence flagged in a general text', any('only to say' in p for p in D.check(lone)))
 t, ch = D.fix(lone); expect('lone not-a-WP sentence removed', 'Westminster' not in t and D.check(t) == [] and D.DEFAULT + "\n\nJoseph Gonzales" in t)
 withtour = email("https://evanstonseniorcareguide.com/?ref=a#tour", closing=D.DEFAULT + "\n\n" + D.EMPLOY_TOUR, sign="Joseph Gonzales\nEvanston Senior Care Guide")
-expect('employment sentence with its not-a-WP words still passes at a tour link', D.check(withtour) == [])
-t, ch = D.fix(withtour); expect('and is left alone by fix', t == withtour)
+expect('employment sentence with its not-a-WP words passes in a material text', D.check(withtour, material=True) == [])
+expect('and the same text fails as a general text', len(D.check(withtour)) >= 2)
+t, ch = D.fix(withtour, material=True); expect('and is left alone by fix', t == withtour)
 # 12 the credibility line (owner's instruction of 9 Dec 2026; policy, section 9)
 import difflib
 import similarity_guard as S
@@ -112,7 +132,7 @@ expect('credibility: never in a form message', any('first-contact emails only' i
 expect('credibility: never in a post', any('first-contact emails only' in p for p in D.check("Text.\n\n" + D.DEFAULT_FB + "\n" + D.CRED, 'fb')))
 wp = email("https://evanstonseniorcareguide.com/?ref=a#tour", closing=D.DEFAULT + "\n\n" + D.EMPLOY_TOUR, sign=NEW_SIGN)
 wpc, _ = D.add_credibility(wp)
-expect('credibility: never beside a tour link or the name Westminster Place', any('tour path' in p for p in D.check(wpc, 'email', True)) and D.check(wp, 'email', False) == [])
+expect('credibility: never beside a tour link or the name Westminster Place', any('tour path' in p for p in D.check(wpc, 'email', True, True)) and D.check(wp, 'email', False, True) == [])
 # the similarity guard takes the line out and nothing else
 other = plain.replace("A page.", "Your pantry opens on Tuesdays; a sheet of public numbers may help the people in line.")
 otherc, _ = D.add_credibility(other)
@@ -132,9 +152,10 @@ rg = reply("https://evanstonseniorcareguide.com/guides/", D.DEFAULT)
 expect('reply: a general reply passes without a P.S.', D.check(rg, 'reply') == [])
 expect('reply: the same text as an email still asks for the opt-out', 'opt-out line is not last' in D.check(rg, 'email'))
 rh = reply("https://evanstonseniorcareguide.com/", D.DEFAULT)
-expect('reply: the home page link needs the employment sentence (the 23 Dec case)',
-       any('employment sentence required' in p for p in D.check(rh, 'reply')))
-expect('reply: with the tour-clause sentence it passes', D.check(reply("https://evanstonseniorcareguide.com/", D.DEFAULT + "\n\n" + D.EMPLOY_TOUR), 'reply') == [])
+expect('reply: the home page link is a general link since 26 Dec 2026: the default line alone', D.check(rh, 'reply') == [])
+expect('reply: an answer to someone who asks who runs the guide carries the sentence (material)',
+       D.check(reply("https://evanstonseniorcareguide.com/", D.DEFAULT + "\n\n" + D.EMPLOY), 'reply', None, True) == []
+       and any('required and missing' in p for p in D.check(rh, 'reply', None, True)))
 expect('reply: a P.S. opt-out is flagged', any('no P.S.' in p for p in D.check(rg + "\n\n" + PS, 'reply')))
 expect('reply: the credibility line is flagged', any('first-contact emails only' in p for p in D.check(rg + "\n" + D.CRED + "\n" + D.CRED_URL, 'reply')))
 expect('reply: the signature rule still holds', any('signature' in p for p in D.check(rg[:-len("\nEvanston Senior Care Guide")], 'reply')))
