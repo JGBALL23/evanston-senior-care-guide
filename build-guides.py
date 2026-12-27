@@ -15596,7 +15596,7 @@ GUIDES = [
                    "day for days 61 to 90. No second deductible is due if your parent was already "
                    "charged one for a hospital stay in the same benefit period, for example on a "
                    "transfer straight from the acute hospital."),
-        "sources": srcs("m_ltch", "m_hosp_status"),
+        "sources": srcs("m_ltch", "m_hosp_status", "msnf"),
         "body": [
             ("What a long-term care hospital is", [
                 "<p>Medicare.gov says: &ldquo;Long-term care hospitals typically provide care to "
@@ -15634,9 +15634,13 @@ GUIDES = [
             ("What usually comes after", [
                 "<p>Medicare.gov says that after being discharged from a long-term care hospital, "
                 "many people get care in a skilled nursing facility or custodial care in a long-term "
-                "care facility. Whether Medicare pays for the skilled nursing facility depends on its "
-                "own conditions, including a qualifying inpatient hospital stay; ask the hospital "
-                "whether your parent has one before the transfer. If the discharge plan looks unsafe, see "
+                "care facility. Medicare.gov says Medicare pays for a skilled nursing facility only "
+                "after a &ldquo;qualifying inpatient hospital stay&rdquo; of at least 3 days in a row, "
+                "among other conditions; it adds that &ldquo;Medicare Advantage Plans may also waive the "
+                "3-day minimum inpatient hospital stay. Contact your plan for more information.&rdquo; "
+                "Before the transfer, ask the hospital (or, for a parent in a Medicare Advantage plan, "
+                "the plan) whether Medicare will cover the skilled nursing facility stay. If the "
+                "discharge plan looks unsafe, see "
                 "<a href=\"/guides/hospital-discharge-not-safe-to-go-home/\">when the hospital says a "
                 "parent can go home and you disagree</a>, and for a discharge that comes too soon, "
                 "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the Medicare fast "
