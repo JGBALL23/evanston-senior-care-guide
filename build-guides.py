@@ -16515,7 +16515,8 @@ GUIDES = [
                 "wards or floors. The resident may refuse a move from the skilled nursing (SNF) part "
                 "to a part that is not a SNF, or from the nursing facility (NF) part to the SNF part. "
                 "CMS&rsquo;s guidance also says a resident can decline relocation from a room in one "
-                "distinct part SNF or NF to a room in another distinct part SNF or NF for purposes of "
+                "institution&rsquo;s distinct part SNF or NF to a room in another institution&rsquo;s "
+                "distinct part SNF or NF for purposes of "
                 "obtaining Medicare or Medicaid eligibility. And a resident in a bed in a distinct part "
                 "NF certified for Medicaid only, and not Medicare, may not be moved involuntarily from "
                 "it to another part of the larger institution solely to assure eligibility for "
@@ -16567,13 +16568,12 @@ GUIDES = [
         "reviewed": "2026-12-27",
         "title": "Nursing Home Charges: Notice Before a Change, Refund After a Death",
         "h1": "The nursing home is raising its charges, or our parent died after we paid the month. What does the rule say?",
-        "desc": ("In a nursing home that takes Medicare or Medicaid: 60 days' written notice before "
-                 "extra charges change, and a refund of what was paid for days not used."),
+        "desc": ("Nursing homes taking Medicare or Medicaid: 60 days' written notice before extra charges change; a refund less the daily rate for days lived there or held."),
         "intent": "nursing home price increase notice extra charges beauty shop 60 days refund after death prepaid month deposit 30 days estate discharge parent illinois",
         "bridge": ("Knowing what a nursing home must refund settles a bill; it does not settle what "
                    "kind of care a parent who is still living needs next."),
-        "answer": ("<strong>Written notice 60 days ahead for extras, and a refund of what was paid "
-                   "for days not used.</strong> The federal rule for nursing homes that take Medicare "
+        "answer": ("<strong>Written notice 60 days ahead for extras, and a refund of what was paid, "
+                   "less the daily rate for the days your parent lived there or the bed was held.</strong> The federal rule for nursing homes that take Medicare "
                    "or Medicaid says that where changes are made to charges for other items and "
                    "services the facility offers, &ldquo;the facility must inform the resident in "
                    "writing at least 60 days prior to implementation of the change.&rdquo; If a resident "
@@ -16642,10 +16642,14 @@ GUIDES = [
             ("What to do", [
                 "<p>Ask the business office in writing for an itemized final statement showing what "
                 "was paid, the days charged and the refund, and note the date of death or discharge. "
-                "Money in a resident trust account follows its own rule. If the refund does not "
+                "Money in a resident trust account follows its own rule: the home must convey the funds "
+                "and a final accounting within 30 days, after a death to the individual or probate "
+                "jurisdiction administering the estate, in accordance with State law. If the refund "
+                "does not "
                 "come, IDPH says: &ldquo;The Department&rsquo;s 24-hour a day Nursing Home Hotline "
                 "(800-252-4343) receives nearly 19,000 calls and, as a result, staff respond to more "
-                "than 5,000 complaints.&rdquo; See also "
+                "than 5,000 complaints.&rdquo; The same page also offers a complaint form to download. "
+                "See also "
                 "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
                 "care facility in Illinois</a>.</p>",
             ]),
