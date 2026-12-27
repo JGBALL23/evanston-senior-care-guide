@@ -702,8 +702,9 @@
    "expected_tour_acquisition_value": "A family that asks for help can only be answered from records that have been read and checked; the register is what every later step stands on.",
    "executor": "worker",
    "done_when": "the brief's rows stand in the private table, each checked by a second reader or marked with what is missing, and this task's result gives the count of rows gathered and the count checked.",
-   "status": "ready",
-   "found_utc": "2026-12-27T23:33Z"
+   "status": "blocked",
+   "found_utc": "2026-12-27T23:33Z",
+   "note": "27 Dec 23:4xZ, cse_014eaiSbCEZCXtdGonSz9XaM: rows recT2qzIXtCLXiSmm and recH37azG6rcaxw5j read. Not started: brief A puts its rows in Airtable table tbl2inIGdptTfqUND, and this worker's standing instructions allow Airtable reads and writes only in the Control row and the rows of tblWsg0lSHNqcqxTL ('never touch another table'). Skipped, not routed around. Unblocks when the owner widens the worker's Airtable scope to that table, or when the supervising or audit session writes it. Count: 0 rows gathered, 0 checked."
   },
   {
    "id": "ACQ-1929",
@@ -716,8 +717,9 @@
    "expected_tour_acquisition_value": "It answers, from public pages alone and before anything is spent, a question the path in row recXIWLKtey4K8gyt depends on.",
    "executor": "worker",
    "done_when": "the brief's column is filled for every row it names, a second reader has checked it, the brief's summary stands in the private row, and this task's result gives a count.",
-   "status": "ready",
-   "found_utc": "2026-12-27T23:33Z"
+   "status": "blocked",
+   "found_utc": "2026-12-27T23:33Z",
+   "note": "27 Dec 23:4xZ, cse_014eaiSbCEZCXtdGonSz9XaM: brief B is read row by row from Airtable table tbl2inIGdptTfqUND and fills a column there; this worker may read and write only the Control row and the rows of tblWsg0lSHNqcqxTL. Skipped, not routed around. Unblocks with the same scope change as ACQ-1928 (or a list of the rows placed in a row of tblWsg0lSHNqcqxTL, with results kept there). Count: 0."
   },
   {
    "id": "ACQ-1930",
@@ -51019,7 +51021,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbCEZCXtdGonSz9XaM",
-   "utc": "2026-12-27T23:38Z",
+   "utc": "2026-12-27T23:39Z",
    "since_utc": "2026-12-27T22:42Z",
    "stock_ready_start": 65,
    "productive_min": 19,
@@ -51032,13 +51034,13 @@
     "email_draft:ops/proposals/choosing-verify-2026-12-27.md"
    ],
    "time_s": {
-    "tasks": 3253,
+    "tasks": 3318,
     "planning": 138
    },
-   "mark_utc": "2026-12-27T23:38:31Z",
+   "mark_utc": "2026-12-27T23:39:36Z",
    "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-27T23:12Z"
+    "what": "ACQ-1930",
+    "since_utc": "2026-12-27T23:39Z"
    }
   },
   "monitor": {
