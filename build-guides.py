@@ -37086,7 +37086,8 @@ GUIDES = [
                 "the death that the bank sent back after the death is different: in the manual&rsquo;s words "
                 "it is &ldquo;an asset to the estate and not underpayments&rdquo;, handled under the "
                 "state&rsquo;s small-estate rules. Social Security may also stop a final payment on its way "
-                "to the bank, even if it was due; the manual says an underpayment is then due.</p>",
+                "to the bank, even if it was due; if that payment was due, the manual says an underpayment "
+                "is due.</p>",
                 "<p>An underpayment can be paid to survivors in an order set by law: first a surviving spouse "
                 "who lived with your parent or was entitled to benefits on the same record; then children, "
                 "then parents, entitled on that record; then a person Social Security has determined to be the "
