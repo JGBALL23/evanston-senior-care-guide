@@ -35898,6 +35898,108 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "nursing-home-doctor-visits-how-often",
+        "reviewed": "2026-12-27",
+        "title": "How Often Must a Doctor See Your Parent in a Nursing Home?",
+        "h1": "How often does a doctor actually have to see my parent in a nursing home?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid: every 30 days for the first 90 days, "
+                 "then every 60 days, face to face. Who may stand in, and what to ask."),
+        "intent": "how often doctor see nursing home resident physician visit every 30 days 60 days nurse practitioner choose own doctor parent illinois medicare medicaid",
+        "bridge": ("How often a doctor visits tells you about medical oversight; it does not tell you "
+                   "whether a nursing home is the level of care your parent needs."),
+        "answer": ("<strong>At least once every 30 days for the first 90 days, then at least once "
+                   "every 60 days.</strong> The federal rule for nursing homes that take Medicare or "
+                   "Medicaid says: &ldquo;The resident must be seen by a physician at least once every "
+                   "30 days for the first 90 days after admission, and at least once every 60 days "
+                   "thereafter.&rdquo; A visit counts as on time if it happens no later than 10 days "
+                   "after it was due. CMS&rsquo;s guidance to state surveyors says the visit means "
+                   "face-to-face contact, not telehealth. Who else may make the required visits depends on "
+                   "State law and on how your parent&rsquo;s stay is paid: in a Medicare Part A (skilled "
+                   "nursing facility) stay, after the physician&rsquo;s own first visit a nurse "
+                   "practitioner, clinical nurse specialist or physician assistant may make every other "
+                   "required visit; in a Medicaid (nursing facility) stay, such a practitioner who is not "
+                   "employed by the home and works in collaboration with a physician may make the "
+                   "required visits, the first one included. This page sets out the federal rule; it "
+                   "does not cover assisted living or what Illinois law allows those practitioners to "
+                   "do."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>The rule is 42 CFR 483.30(c), as CMS prints it in its guidance to state surveyors "
+                "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tag surveyors "
+                "cite is F712). It applies to nursing homes that take Medicare (a skilled nursing "
+                "facility, SNF) or Medicaid (a nursing facility, NF). It is not the rule for assisted "
+                "living, and this page does not set out what applies there.</p>",
+                "<p>CMS says &ldquo;The timing of physician visits is based on the admission date of "
+                "the resident.&rdquo; It adds that there is no requirement for this kind of contact at "
+                "the time of admission, because the decision to admit generally involves physician "
+                "contact in the period just before. The 10 days&rsquo; leeway on one visit does not "
+                "move the next due date. And CMS says: &ldquo;There is no provision for physicians to "
+                "use discretion in visiting at intervals longer than those specified&rdquo; in the "
+                "rule.</p>",
+            ]),
+            ("What counts as a visit", [
+                "<p>CMS defines &ldquo;must be seen&rdquo;: the physician or the other practitioner "
+                "&ldquo;must make actual face-to-face contact with the resident, and at the same "
+                "physical location, not via a telehealth arrangement.&rdquo; At each required visit "
+                "the physician must review the resident&rsquo;s total program of care, including "
+                "medications and treatments, and write, sign and date progress notes.</p>",
+            ]),
+            ("Who may make the visits", [
+                "<p>The rule says required visits are made by the physician personally, with two "
+                "exceptions that depend on State law and, in a home whose beds are certified for both "
+                "Medicare and Medicaid, on how your parent&rsquo;s particular stay is paid, as CMS "
+                "describes them:</p>",
+                "<ul>"
+                "<li><strong>In a SNF, or a Medicare Part A stay:</strong> the physician may not delegate the initial "
+                "visit. After it, where States allow their use, a nurse practitioner, clinical nurse "
+                "specialist or physician assistant &ldquo;may make every other required visit.&rdquo;</li>"
+                "<li><strong>In a NF, or a Medicaid stay:</strong> the visit requirement may be met, in "
+                "accordance with State law, by such a practitioner who is not an employee of the "
+                "facility, works in collaboration with a physician and is licensed by the State. "
+                "Visits by practitioners the facility employs do not take the place of the required "
+                "physician visits.</li>"
+                "</ul>",
+                "<p>CMS&rsquo;s guidance does not say which of these applies to a stay paid privately or "
+                "by a Medicare Advantage plan; ask the home which rules it follows for your parent. CMS "
+                "adds that none of this relieves the physician of the obligation to visit "
+                "personally when the resident&rsquo;s medical condition makes that visit necessary, and "
+                "that &ldquo;It is expected that visits will occur at the facility rather than the "
+                "doctor&rsquo;s office unless office equipment is needed or a resident specifically "
+                "requests an office visit.&rdquo; "
+                "This page does not set out what Illinois law allows these practitioners to do.</p>",
+            ]),
+            ("Your parent's own doctor, and emergencies", [
+                "<p>The rule says: &ldquo;The resident has the right to choose his or her attending "
+                "physician.&rdquo; The physician must be licensed, and the facility must keep the "
+                "resident informed of the name, specialty and way of contacting the physician and other "
+                "primary care professionals responsible for their care. If the chosen physician is "
+                "unable or unwilling to meet the requirements, the facility must tell the resident, "
+                "discuss the alternative and honor the resident&rsquo;s preferences, if any, among the "
+                "options. If a resident has no physician, or theirs becomes unable or unwilling to "
+                "continue, CMS says facility staff must assist the resident or the resident&rsquo;s "
+                "representative in finding a replacement; and if the resident later selects another "
+                "attending physician who meets the requirements, the facility must honor that choice. "
+                "For emergencies, &ldquo;The facility must provide or arrange for the "
+                "provision of physician services 24 hours a day, in case of emergency.&rdquo;</p>",
+            ]),
+            ("What to ask, and whom to call", [
+                "<p>On a visit or at admission, ask who your parent&rsquo;s attending physician is, how "
+                "to reach them, when the last required visit was and when the next one is due, and "
+                "whether any visits are made by a nurse practitioner or physician assistant. If visits "
+                "are not happening, raise it with the director of nursing and, if that does not settle "
+                "it, with the state&rsquo;s inspectors. IDPH says: &ldquo;The Department&rsquo;s "
+                "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
+                "a result, staff respond to more than 5,000 complaints.&rdquo; The same page also offers "
+                "a complaint form online and one to download. See "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a> and "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
+                "rights in Illinois</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -36279,6 +36381,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # nursing-home-doctor-visits-how-often (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-doctor-visits-how-often": [
+        "polst-nursing-home-illinois-honored",
+        "nursing-home-visiting-hours-family-rights",
+        "nursing-home-room-change-roommate-rights"],
     # nursing-home-charges-notice-refund-after-death (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "nursing-home-charges-notice-refund-after-death": [
         "nursing-home-medicaid-what-they-can-charge-illinois",
@@ -38904,6 +39011,11 @@ CARDS = {
         "Charges rising, or a refund after a death?",
         "In a nursing home that takes Medicare or Medicaid: 60 days' written notice for extras, "
         "and a refund after a death or discharge."),
+    "nursing-home-doctor-visits-how-often": (
+        "Checking a community",
+        "How often must a doctor see your parent?",
+        "In a nursing home that takes Medicare or Medicaid: every 30 days, then every 60, in "
+        "person; who may stand in; your own doctor."),
 }
 
 
