@@ -519,6 +519,11 @@ SRC = {
     # entry as on main.
     "hfs_pna2024": ('Illinois HFS Provider Notice, 25 January 2024 \u2014 Personal Needs Allowance increase in nursing facilities',
                     'https://hfs.illinois.gov/medicalproviders/notices/notice.prn240125a.html'),
+    # SNF ABN guide (ESCG worker ACQ-1869, 27 Dec 2026).
+    "cms_snf_abn": ('CMS \u2014 FFS SNF ABN (Skilled Nursing Facility Advance Beneficiary Notice of Non-coverage)',
+                    'https://www.cms.gov/medicare/forms-notices/beneficiary-notices-initiative/ffs-snf-abn'),
+    "cms_snf_abn_form": ('CMS \u2014 Form CMS-10055 (2024), Skilled Nursing Facility Advance Beneficiary Notice of Non-coverage (fillable PDF)',
+                         'https://www.cms.gov/files/document/snf-abn-cms-10055-fillable-pdf.pdf'),
     # Observation-status guide (ESCG worker ACQ-1869, 27 Dec 2026).
     "m_hosp_status": ('Medicare.gov \u2014 Inpatient or outpatient hospital status affects your costs',
                       'https://www.medicare.gov/what-medicare-covers/what-part-a-covers/inpatient-or-outpatient-hospital-status'),
@@ -15483,6 +15488,87 @@ GUIDES = [
                 "resident rights</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "nursing-home-snf-abn-medicare-notice",
+        "reviewed": "2026-12-27",
+        "title": "The Nursing Home Gave Us an 'SNF ABN': What the Medicare Notice Means and the Three Options",
+        "h1": "The nursing home wants us to sign a 'Skilled Nursing Facility Advance Beneficiary Notice'. What is it, and do we have to pay?",
+        "desc": ("The SNF ABN (form CMS-10055) is the nursing home's notice that Original Medicare may "
+                 "not pay for care it plans to keep giving. What it means, its three options, and how "
+                 "to keep the right to appeal."),
+        "intent": "snf abn skilled nursing facility advance beneficiary notice cms-10055 medicare may not pay nursing home rehab ending sign option 1 option 2 option 3 appeal custodial care",
+        "bridge": ("Choosing an option on the notice settles who pays for now; it does not settle what "
+                   "kind of care your parent needs next."),
+        "answer": ("<strong>It is the nursing home&rsquo;s opinion, not Medicare&rsquo;s decision.</strong> "
+                   "CMS says skilled nursing facilities must give this notice to people with Original "
+                   "Medicare &ldquo;in order to transfer potential financial liability&rdquo; before they "
+                   "provide care Medicare may not pay for because it is not medically reasonable and "
+                   "necessary, or custodial care. The form itself says: &ldquo;This notice gives our "
+                   "opinion, not an official Medicare decision.&rdquo; Signing means your parent received "
+                   "it, and one of three options must be checked. Only Option 1 has Medicare billed for an "
+                   "official decision that can be appealed."),
+        "sources": srcs("cms_snf_abn", "cms_snf_abn_form"),
+        "body": [
+            ("What the notice is, and who gets it", [
+                "<p>CMS&rsquo;s page on the notice says: &ldquo;Skilled Nursing Facilities (SNFs) must "
+                "issue a notice to Original Medicare (fee for service - FFS) beneficiaries in order to "
+                "transfer potential financial liability before the SNF provides&rdquo; either an item "
+                "or service that Medicare usually pays for but may not pay for this time because it is "
+                "not medically reasonable and necessary, or custodial care. &ldquo;For Part A items and "
+                "services: SNFs use the SNF ABN as the liability notice.&rdquo; The form&rsquo;s number "
+                "is CMS-10055.</p>",
+                "<p>The CMS page describes it for Original Medicare. If your parent is in a Medicare "
+                "Advantage or other Medicare health plan, the page does not say this notice applies; "
+                "ask the plan how it decides and how to appeal.</p>",
+            ]),
+            ("What the form tells you", [
+                "<p>The form names the care, such as physical or occupational therapy or daily skilled "
+                "nursing care, and says the facility or its Utilization Review Committee believes it "
+                "&ldquo;does not meet Medicare coverage requirements.&rdquo; It gives the date from "
+                "which your parent may have to pay, the reason, and the facility&rsquo;s estimate of the "
+                "cost per day, item or service. It asks you to read it, ask questions, and choose an "
+                "option, and it says: &ldquo;Check only one box. We cannot choose a box for "
+                "you.&rdquo;</p>",
+            ]),
+            ("The three options", [
+                "<p><strong>Option 1.</strong> Your parent keeps the care and wants &ldquo;Medicare to "
+                "be billed for an official decision on payment&rdquo;, which comes on a Medicare Summary "
+                "Notice (MSN). The form says that if Medicare does not pay, your parent is responsible "
+                "for paying, &ldquo;but I can appeal to Medicare by following the directions on the "
+                "MSN.&rdquo;</p>",
+                "<p><strong>Option 2.</strong> Your parent keeps the care but asks the facility not to "
+                "bill Medicare. The form says your parent may be billed now, and: &ldquo;I cannot appeal "
+                "because Medicare will not be billed.&rdquo;</p>",
+                "<p><strong>Option 3.</strong> Your parent does not want the care. The form says your "
+                "parent is then not responsible for paying for it and cannot appeal to see whether "
+                "Medicare would pay, and that Medicare Part B may cover some care, but not room and "
+                "board, which your parent would pay for.</p>",
+                "<p>Of the three, only Option 1 leads to a Medicare decision that can be appealed. The "
+                "form also says that if you ask the facility to bill Medicare and have no decision on "
+                "the claim in 90 days, or have other questions, call 1-800-MEDICARE (1-800-633-4227; "
+                "TTY 1-877-486-2048).</p>",
+            ]),
+            ("Signing for a parent", [
+                "<p>The form says: &ldquo;Signing below means that you have received and understand this "
+                "notice.&rdquo; A representative may sign: it asks the representative to write "
+                "&ldquo;(rep)&rdquo; or &ldquo;(representative)&rdquo; next to the signature, and to "
+                "print their name if the signature is not clearly legible. You get a copy for your "
+                "records.</p>",
+            ]),
+            ("This notice and the end of Medicare coverage", [
+                "<p>The SNF ABN is about who pays for care the facility plans to go on giving. When a "
+                "skilled nursing facility says your parent&rsquo;s Medicare-covered care is ending, "
+                "there is a separate notice and a fast appeal: see "
+                "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the Medicare fast "
+                "appeal guide</a>. For free help with a Medicare bill or denial in Illinois, see "
+                "<a href=\"/guides/parent-medical-bill-or-insurance-denial-free-help-illinois/\">who "
+                "helps for free when a bill or denial looks wrong</a>. If the stay will go on and "
+                "Medicare will not pay, "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois Medicaid for "
+                "long-term care</a> explains how a long stay can be paid.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -16303,6 +16389,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "nursing-home-snf-abn-medicare-notice": (
+        "Medicare",
+        "Asked to sign an 'SNF ABN'?",
+        "What the nursing home's Medicare notice CMS-10055 means, its three options, "
+        "and which one keeps the right to appeal."),
     "nursing-home-medicaid-what-they-can-charge-illinois": (
         "Paying with Medicaid",
         "On Medicaid in a nursing home: what can they charge?",
