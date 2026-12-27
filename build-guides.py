@@ -16742,7 +16742,7 @@ GUIDES = [
         "title": "Parent Refuses Showers in the Nursing Home: Can They Make Them?",
         "h1": "My parent refuses showers in the nursing home. Can staff make them, and what should happen next?",
         "desc": ("In a nursing home that takes Medicare or Medicaid, a resident may refuse care and "
-                 "choose bathing times and methods. What the home must still do."),
+                 "choose bathing times in line with their care plan. What the home must do."),
         "intent": "nursing home resident refuses shower bath refuse care force bathing schedule preference right to refuse treatment care plan parent dementia illinois",
         "bridge": ("Sorting out bathing is a daily-care question; whether the setting still fits your "
                    "parent's needs is a bigger one."),
@@ -16750,7 +16750,8 @@ GUIDES = [
                    "hook.</strong> The federal rule for nursing homes that take Medicare or Medicaid "
                    "gives residents &ldquo;The right to request, refuse, and/or discontinue "
                    "treatment&rdquo;, and CMS&rsquo;s guidance to state surveyors says residents have "
-                   "the right to choose their schedules, including bathing, and that if a resident "
+                   "the right to choose their schedules, including bathing, consistent with their "
+                   "interests, assessments, and care plans, and that if a resident "
                    "refuses a bath because they prefer a shower or another method, a different time or "
                    "day, feel unwell, are uneasy about the aide or are worried about falling, "
                    "&ldquo;the resident&rsquo;s preferences must be accommodated.&rdquo; CMS also says "
@@ -16793,12 +16794,15 @@ GUIDES = [
             ("What to ask", [
                 "<p>Ask the nurse or social worker what your parent says when they refuse, and whether "
                 "a different time, a bath instead of a shower, in-bed bathing or a different aide has "
-                "been offered. Ask for your parent&rsquo;s bathing preferences and the refusals to be "
+                "been offered. If your parent cannot express their preferences, CMS expects staff to "
+                "seek them from the family or representative and to reflect them in the care plan. "
+                "Ask for your parent&rsquo;s bathing preferences and the refusals to be "
                 "written into the care plan. Whether and when the home must tell you about refusals "
                 "is a separate question this page does not cover; ask to be told. If the home will not "
                 "accommodate your parent&rsquo;s preferences, IDPH says: &ldquo;The Department&rsquo;s "
                 "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
-                "a result, staff respond to more than 5,000 complaints.&rdquo; See also "
+                "a result, staff respond to more than 5,000 complaints.&rdquo; The same page also offers "
+                "a complaint form online and one to download. See also "
                 "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
                 "rights in Illinois</a>.</p>",
             ]),
