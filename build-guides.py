@@ -35203,6 +35203,113 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "nursing-home-medicaid-what-they-can-charge-illinois",
+        "reviewed": "2026-12-27",
+        "title": "Parent on Medicaid in an Illinois Nursing Home: What Can They Still Charge For?",
+        "h1": "My parent is on Medicaid in an Illinois nursing home. What can the home still charge for?",
+        "desc": ("The federal list of what a nursing home must not charge during a covered Medicaid or "
+                 "Medicare stay, what it may charge only on request, and Illinois's personal needs "
+                 "allowance."),
+        "intent": "nursing home medicaid what can they charge personal needs allowance 60 a month illinois toiletries incontinence supplies laundry over the counter drugs extra charges bill resident funds",
+        "bridge": ("Checking a nursing home bill is a different question from knowing whether a "
+                   "nursing home is still the right level of care for your parent."),
+        "answer": ("<strong>During a covered Medicaid or Medicare stay, a long list is already paid "
+                   "for.</strong> The federal rule for nursing homes that take Medicare or Medicaid says "
+                   "the facility &ldquo;must not impose a charge against the personal funds of a "
+                   "resident for any item or service for which payment is made under Medicaid or "
+                   "Medicare (except for applicable deductible and coinsurance amounts).&rdquo; That "
+                   "covers nursing care, meals, activities, room upkeep and routine hygiene items, among "
+                   "them incontinence care and supplies, over-the-counter drugs, bathing assistance and "
+                   "basic personal laundry. Extras such as a private phone or a TV may be charged only if "
+                   "your parent asks for them and is told the price first. In Illinois, a Medicaid "
+                   "resident of a licensed nursing facility keeps a personal needs allowance, raised to "
+                   "$60 a month from 1 January 2024."),
+        "sources": srcs("cms_appendix_pp_232", "hfs_pna2024"),
+        "body": [
+            ("Whose rule this is, and when it applies", [
+                "<p>The list below comes from the federal requirements for long-term care facilities, "
+                "42 CFR 483.10(f)(11), as CMS prints them in its guidance to state surveyors (State "
+                "Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025). It is the rule a "
+                "nursing home that takes Medicare or Medicaid is inspected against. The list applies "
+                "&ldquo;During the course of a covered Medicare or Medicaid stay&rdquo;. It does not "
+                "set prices for a parent who pays privately, and it is not the rule for assisted "
+                "living.</p>",
+            ]),
+            ("What the home must not charge during a covered stay", [
+                "<p>The rule says that during a covered Medicare or Medicaid stay, &ldquo;facilities "
+                "must not charge a resident for the following categories of items and "
+                "services&rdquo;:</p>",
+                "<ul>"
+                "<li>nursing services;</li>"
+                "<li>food and nutrition services;</li>"
+                "<li>an activities program;</li>"
+                "<li>room and bed maintenance services;</li>"
+                "<li>routine personal hygiene items and services as required to meet the needs of "
+                "residents. The rule&rsquo;s own examples include hair hygiene supplies, comb, brush, "
+                "bath soap, razor, shaving cream, toothbrush, toothpaste, denture adhesive and cleaner, "
+                "dental floss, moisturizing lotion, tissues, deodorant, &ldquo;incontinence care and "
+                "supplies&rdquo;, towels, washcloths, hospital gowns, &ldquo;over the counter "
+                "drugs&rdquo;, hair and nail hygiene services, &ldquo;bathing assistance, and basic "
+                "personal laundry.&rdquo;;</li>"
+                "<li>medically-related social services;</li>"
+                "<li>hospice services that your parent elected and that are paid for under the "
+                "Medicare hospice benefit or by Medicaid.</li>"
+                "</ul>",
+                "<p>CMS&rsquo;s guidance adds: &ldquo;Residents must not be charged for universal items "
+                "such as computers, telephones, television services or other electronic devices, books, "
+                "magazines or newspaper subscriptions intended for use by all residents.&rdquo; A "
+                "special diet or supplement ordered by your parent&rsquo;s doctor, physician assistant, "
+                "nurse practitioner or clinical nurse specialist is not charged either, the rule says, "
+                "because it is part of the food the home must provide.</p>",
+            ]),
+            ("What the home may charge, and only if your parent asks", [
+                "<p>The rule lists general categories the home may charge to a resident&rsquo;s funds "
+                "if your parent requests the item, it is not needed for the goals in the care plan, the "
+                "home says there will be a charge, and Medicare or Medicaid does not pay for it. Its "
+                "examples include a telephone, including a cellular phone; a television, radio, "
+                "computer or other device for personal use; personal comfort items; cosmetic and "
+                "grooming items beyond those Medicaid or Medicare pays for; personal clothing; personal "
+                "reading matter; gifts bought for your parent; flowers and plants; social events and "
+                "outings outside the activities program; privately hired nurses or aides; a private room "
+                "unless it is needed for treatment, such as isolation for infection control; and food "
+                "requested instead of the meals the home prepares.</p>",
+                "<p>Three conditions protect your parent. The home &ldquo;can only charge a resident for "
+                "any non-covered item or service if such item or service is specifically requested by "
+                "the resident.&rdquo; It &ldquo;must not require a resident to request any item or "
+                "service as a condition of admission or continued stay.&rdquo; And it must tell the "
+                "resident who asks, &ldquo;orally and in writing&rdquo;, that there will be a charge "
+                "and what it will be.</p>",
+            ]),
+            ("The personal needs allowance in Illinois", [
+                "<p>An Illinois HFS provider notice of 25 January 2024 says that from 1 January 2024 the "
+                "Personal Needs Allowance increased &ldquo;from $30 per month to $60 per month for "
+                "nursing home residents who reside in a nursing facility licensed under the Nursing Home "
+                "Care Act and who are determined to be eligible for Medical Assistance.&rdquo; It is "
+                "the part of your parent&rsquo;s own income kept for personal spending; the rest of "
+                "the income generally goes toward the cost of care, as "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">the Illinois Medicaid long-term "
+                "care guide</a> explains. The notice also says the change was not updated automatically "
+                "and that DHS caseworkers update the allowance at redetermination or a case change. Ask "
+                "the business office or the DHS caseworker whether a later change applies before relying "
+                "on the figure.</p>",
+                "<p>The allowance is what pays for the extras above. Items on the list of what the home "
+                "must not charge should not come out of it during a covered stay.</p>",
+            ]),
+            ("If a bill or a statement looks wrong", [
+                "<p>Ask the business office, in writing, what each charge is for and whether your parent "
+                "asked for it. CMS tells surveyors to look at residents&rsquo; billing statements for "
+                "covered items or services charged to them, so a concern can be raised with the "
+                "state&rsquo;s inspectors: see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>, which also names the Long-Term Care Ombudsman "
+                "Program. For the other "
+                "rights a nursing home resident has, see "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">Illinois nursing home "
+                "resident rights</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -35584,6 +35691,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # nursing-home-medicaid-what-they-can-charge-illinois (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "nursing-home-medicaid-what-they-can-charge-illinois": [
+        "nursing-home-resident-trust-account-rules",
+        "illinois-medicaid-long-term-care",
+        "nursing-home-grievance-written-decision"],
     # long-term-care-hospital-ltch-medicare (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "long-term-care-hospital-ltch-medicare": [
         "hospital-observation-status-medicare-nursing-home",
@@ -38129,6 +38241,11 @@ CARDS = {
         "Told 'long-term care hospital'?",
         "What a long-term care hospital is, what Original Medicare Part A pays in 2026 "
         "and 2027, and when no second deductible is due."),
+    "nursing-home-medicaid-what-they-can-charge-illinois": (
+        "Paying with Medicaid",
+        "On Medicaid in a nursing home: what can they charge?",
+        "What a nursing home must not charge during a covered Medicaid or Medicare stay, "
+        "what it may charge on request, and the personal needs allowance."),
 }
 
 
