@@ -48326,6 +48326,39 @@
    "lesson": "The daily monitor pass adds evanston_page_loads with one get-counts call per window (URL filter); the method sits in scoreboard.note.",
    "done_utc": "2026-12-27T14:28Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1862",
+   "priority": 1,
+   "status": "done",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:560",
+   "task": "Cut pull request #560 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-27T14:01Z: source conflict with main in tools/check_a_place_sheet.mjs (ACQ-1857)",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-27T14:28Z",
+   "result": "VERDICT: #560 cannot be cut again on main word for word. ACQ-1857 says #560 was not cut before, so I re-applied it on origin/main in a clone (claude/personalized-sheet-20261226-r2, not pushed). Code hunks re-apply cleanly: the import, CHECKED_ISO, html(p), the CSS, the From block, the footer href ${url} and the CLI. Main's footer text was kept as it is; #560 changed only its link. Both date rules give 3 Dec 2026 + 90 = 3 March 2027. Build clean. test_check_a_place_pdf passes 0 failures. test_personalized_sheet FAILs once: 'never on the sheet: official'. Main's newer verified sentence (62bde5f8, ACQ-1826) in the footer box, 'Every line is from one of the site's dated guides, each citing its official sources.', contains the word #560's test (line 63-64) forbids anywhere on a personalized sheet. Fitting it needs either a reworded main sentence or a changed #560 assertion; the re-cut rule allows neither. Suggestion for its builder, not applied: run the forbidden-word check on the From block (organisation and line) only, which is what requestFrom already refuses, and name it under Tests changed. Also to note: a personalized copy would print Checked on/Good through twice (block and footer box), with the same dates.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #560"
+   },
+   "verdicts": [
+    {
+     "target": "#560",
+     "verdict": "not re-cut: test collides with main sentence"
+    }
+   ],
+   "sources": [
+    "git diff merge-base..old560 and merge-base..origin/main of tools/check_a_place_sheet.mjs",
+    "python3 tools/test_personalized_sheet.py on the re-applied tree"
+   ],
+   "lesson": "A test that bans a word on the whole page collides with any later footer text; a check scoped to what the request supplies would not.",
+   "done_utc": "2026-12-27T14:30Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -48336,7 +48369,7 @@
   "picked": "ACQ-1854 done; ACQ-1858 done; ACQ-1859 done; ACQ-1860 done; ACQ-1861 done",
   "why": "Worked: tour checklist desk card PR #571 built and reader-verified (checklist contract line scoped to 210 ILCS 9/90); package #572 cut with #570 and #571. Stopped: no-worthwhile-work; resume: #572 merge or new Search Console read"
  },
- "last_verified_action": "ACQ-1808 done 2026-12-27T14:28Z: #554 merged 26 Dec 15:17Z; /senior-living-evanston/ answers 200 (27 Dec 14:3xZ). Netlify totals, URL filter, browser class only: 16 loads from the merge to 06:…",
+ "last_verified_action": "ACQ-1862 done 2026-12-27T14:30Z: VERDICT: #560 cannot be cut again on main word for word. ACQ-1857 says #560 was not cut before, so I re-applied it on origin/main in a clone (claude/personaliz…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49436,17 +49469,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaidP9BLGxkn9Q74Hm",
-   "utc": "2026-12-27T14:28Z",
+   "utc": "2026-12-27T14:30Z",
    "since_utc": "2026-12-27T14:27Z",
    "stock_ready_start": 64,
    "productive_min": 0,
    "deliverables": [
-    "data:ops/cloud.json scoreboard.daily 2026-12-26, 2026-12-27"
+    "data:ops/cloud.json scoreboard.daily 2026-12-26, 2026-12-27",
+    "verdict:PR #560"
    ],
    "time_s": {
-    "tasks": 84
+    "tasks": 196
    },
-   "mark_utc": "2026-12-27T14:28:24Z"
+   "mark_utc": "2026-12-27T14:30:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
