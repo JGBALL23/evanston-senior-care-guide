@@ -114,6 +114,11 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Illinois Veterans' Homes cost and eligibility (ESCG worker ACQ-1869, 27 Dec 2026).
+    "idva_homes_faq": ('Illinois Department of Veterans Affairs \u2014 Veterans Home FAQs',
+                       'https://veterans.illinois.gov/services-benefits/homes/homes-faq.html'),
+    "idva_homes_application": ('Illinois Department of Veterans Affairs \u2014 Application for Admission to an Illinois Veterans\u2019 Home (form 26-1803, 06/26)',
+                               'https://veterans.illinois.gov/content/dam/soi/en/web/veterans/documents/2026Admission%20Application.pdf'),
     # New-guardian guide (ESCG worker ACQ-1789, 25 Dec 2026).
     "gac_forms": ('Illinois Guardianship and Advocacy Commission \u2014 Forms (Guardian of a Person)',
                   'https://gac.illinois.gov/forms.html'),
@@ -16248,6 +16253,87 @@ GUIDES = [
                 "rights in Illinois</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "illinois-veterans-home-cost-eligibility",
+        "reviewed": "2026-12-27",
+        "title": "Illinois Veterans' Home: What It Costs and Who Can Get In",
+        "h1": "What does an Illinois Veterans' Home cost, and who can get in?",
+        "desc": ("The State's FAQ: admission is not based on ability to pay, the most a resident pays a "
+                 "month is $1,659, and a 70% to 100% VA rating means no maintenance charge."),
+        "intent": "illinois veterans home cost per month monthly contribution eligibility admission spouse aid and attendance charge 70 percent service connected apply dd214 parent",
+        "bridge": ("Knowing what a Veterans' Home charges is one question; knowing whether skilled "
+                   "nursing is the care your parent needs is another."),
+        "answer": ("<strong>The State says admission does not depend on what the veteran can "
+                   "pay.</strong> The Illinois Department of Veterans Affairs&rsquo; FAQ says "
+                   "&ldquo;admission to a veterans home is not based on ability to pay&rdquo; and that "
+                   "&ldquo;the maximum monthly contribution is $1,659&rdquo;, worked out from the "
+                   "veteran&rsquo;s and spouse&rsquo;s monthly income, not counting other assets. "
+                   "&ldquo;Veterans who have received a 70%-100% service-connected disability rating "
+                   "from the U.S. Department of Veterans Affairs do not pay a monthly maintenance "
+                   "charge.&rdquo; A resident who gets VA Aid and Attendance pays a separate charge "
+                   "equal to that allowance. The FAQ does not say for which year the $1,659 applies; "
+                   "the figure here is as it read on 27 December 2026, so confirm it with the home."),
+        "sources": srcs("idva_homes_faq", "idva_homes_application"),
+        "body": [
+            ("Who can be admitted", [
+                "<p>The FAQ says eligibility is set by State statute (20 ILCS 2805/2.01). As it "
+                "summarises it, a veteran qualifies if honorably discharged, in need of skilled "
+                "nursing care, with at least one day of active duty in the U.S. Armed Forces (active "
+                "duty for training does not count), and with service credited to Illinois or at "
+                "least one year&rsquo;s residence in Illinois before applying. Priority goes to "
+                "veterans who served during a time of conflict.</p>",
+                "<p>A widow, widower or spouse of an honorably discharged veteran who lived in "
+                "Illinois for a continuous year immediately before applying, has no adequate means "
+                "of support and is unable to earn a living is, the FAQ says, entitled to admission to "
+                "two of the five homes, which it names, based on availability. A Gold Star family member deemed eligible "
+                "by the U.S. Department of Veterans Affairs, with the same year of residence, is "
+                "entitled to admission to any of the homes. If there is a wait list, eligible veterans come "
+                "first.</p>",
+                "<p>The FAQ also says: &ldquo;The homes are not equipped to care for veterans "
+                "requiring psychiatric or substance abuse care, or ventilation.&rdquo; Care is "
+                "primarily skilled nursing and memory care. The five homes and where they are: see "
+                "<a href=\"/guides/va-nursing-home-and-respite-care/\">VA nursing home and respite "
+                "care</a>.</p>",
+            ]),
+            ("What the monthly charge covers, and what it does not", [
+                "<p>The FAQ says the monthly maintenance fee includes a furnished private or "
+                "semi-private room and bathroom (depending on the home), nursing and doctor care, "
+                "medical treatments and medications, transport to and from authorized medical "
+                "appointments, therapies on site, three meals a day and snacks, and laundry. It lists "
+                "what the fee does not include: clothing, toiletries, eyeglasses, hearing aids, "
+                "dentures, wheelchairs, Geri-chairs and walkers, prostheses and braces, landline "
+                "phone service (to be discussed with each home), cell phone service and dental "
+                "care.</p>",
+                "<p>&ldquo;Residents are required to carry Medicare Insurance if they are "
+                "eligible.&rdquo; The FAQ says the home will work with the resident on other state "
+                "and federal benefits that may factor into the monthly income consideration, and "
+                "that each person&rsquo;s circumstances are assessed.</p>",
+            ]),
+            ("Aid and Attendance and the pension", [
+                "<p>The FAQ says residents whose income and assets are within the U.S. Department "
+                "of Veterans Affairs&rsquo; guidelines may qualify for its non-service-connected "
+                "pension, and that those who qualify for the Aid and Attendance allowance pay a "
+                "separate Aid and Attendance charge on top of the monthly maintenance charge: "
+                "&ldquo;The Aid &amp; Attendance charge is equal to the amount of the allowance "
+                "provided by the USDVA.&rdquo; How the allowance itself works is in "
+                "<a href=\"/guides/va-aid-and-attendance-benefit/\">VA Aid and Attendance</a>.</p>",
+            ]),
+            ("How to apply", [
+                "<p>The application form (26-1803, dated 06/26) lists each home&rsquo;s address and "
+                "phone number and says help completing it may be obtained from any of those offices. "
+                "It must be fully completed and sent with a copy of the applicant&rsquo;s discharge "
+                "certificate or DD 214 and the Department&rsquo;s health questionnaire. The "
+                "questionnaire says the application will not be reviewed unless it is completed and "
+                "comes with the most recent history and physical or discharge summary from a "
+                "licensed provider and the most recent 90 days of nursing progress notes. If someone "
+                "other than the applicant signs, a copy of their legal authority must be "
+                "attached.</p>",
+                "<p>The form also asks whether the applicant is on a waiting list at any of the "
+                "homes. Ask the home you apply to how long its wait is and how the monthly "
+                "contribution would be worked out for your parent&rsquo;s income.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -17068,6 +17154,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "illinois-veterans-home-cost-eligibility": (
+        "Veterans' benefits",
+        "What an Illinois Veterans' Home costs",
+        "Not based on ability to pay: the monthly maximum, the 70% rating exemption, the Aid and "
+        "Attendance charge, spouses, and applying."),
     "nursing-home-doctor-visits-how-often": (
         "Checking a community",
         "How often must a doctor see your parent?",
