@@ -2448,16 +2448,10 @@ PROFILE_SHEET = (
     'treatments and assessment written once, and the same four questions for '
     'each community. No email or sign-up.</span></p>')
 
-# 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I
-# work." "Remove unnecessary references to my employer and personal employment
-# from general educational content and communications." Until today one
-# sentence under the checklist on 24 guides offered a tour at the owner's
-# employer and said he works there. It is gone, and it does not come back: a
-# guide is general educational content, so it does not name the owner's
-# employer and does not link the tour request. The tour request lives on the
-# home page; check-guides.js holds the short list of pages that may name the
-# employer, and fails when another page does. Adding a page to that list is the
-# owner's decision, not a session's.
+# 27 Dec 2026: TOUR_ASK (one sentence with a tour link, under the checklist on 24
+# guides) is removed and does not come back. A guide is general educational
+# content: no tour line, no link to the tour request. check-guides.js holds the
+# short list of pages that may carry one, and fails when another page does.
 
 
 # The care cost calculator (ESCG worker, project PJ09, 2026-11-30;

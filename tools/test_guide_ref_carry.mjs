@@ -71,9 +71,8 @@ async function follow(v, selector) {
 }
 
 const MEDICARE = "/guides/does-medicare-pay-for-senior-care/";
-/* 27 Dec 2026 (the owner's direction of 26 Dec 2026, "Stop unnecessarily publicizing where I work"): the general
-   guides no longer carry a tour line, so the tour-link cases run on the one guide that still has a tour
-   block, the independent living guide. What is tested is unchanged: the arrival's tag is kept. */
+/* 27 Dec 2026: the general guides no longer carry a tour line, so the tour-link cases run on the one guide
+   that still has a tour block, the independent living guide. What is tested is unchanged: the arrival's tag is kept. */
 const TOUR_GUIDE = "/guides/independent-living-evanston/";
 const TOUR = 'a[href^="/?tour=independent"]';
 

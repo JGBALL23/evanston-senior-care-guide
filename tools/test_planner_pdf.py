@@ -6,7 +6,7 @@ poppler parses with no warnings; every dollar figure, day count and dated
 rule printed on the sheet is printed on a built guide page the sheet links
 to; every link to the site is a live guide (built in _dist) carrying the ref
 tag sheet-plan; the footer is the default line, with no tour line and no word
-about the owner's employer (his direction of 26 Dec 2026); the sheet says when
+naming a community; the sheet says when
 it was checked. Exit 0 on pass.
 """
 import html, os, re, subprocess, sys
@@ -64,12 +64,11 @@ check("every figure, day count and date is on a linked guide page",
       all(f in pages for f in facts), [f for f in facts if f not in pages])
 check("the survey is named", "CareScout 2025 Cost of Care Survey" in flat and "CareScout 2025 Cost of Care Survey" in pages)
 
-# 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." Until then this test REQUIRED a
-# tour line naming his employer; it now holds the opposite. A failure here is not repaired by putting the line back:
-# a tour line or an employment sentence on a printable is the owner's decision, never a session's.
+# 27 Dec 2026. Until then this test REQUIRED a tour line; it now holds the opposite. A failure here is not repaired by
+# putting the line back or by adding an affiliation sentence.
 check("the disclosure is the default line, word for word",
       "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions." in flat)
-check("no tour line and no word about the owner's employer on the sheet",
+check("no tour line and no community named on the sheet",
       not re.search(r"westminster|presbyterian|where the author works|employee of|want a tour|ask online", flat, re.I))
 check("no link leads to the tour request", not [u for u in urls if re.search(r"tour=|plan-visit", u)], urls)
 check("it ranks no community", "ranks no community" in flat)

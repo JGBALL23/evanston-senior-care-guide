@@ -2545,11 +2545,9 @@ check("the two notification tails are mutually exclusive",
   const guideTexts = guidePages.map((f) => [f, flatLc(fsD.readFileSync(f, "utf8"))]);
   const relatedGuides = guideTexts.filter(([, page]) => namesWp(page));
   const generalGuides = guideTexts.filter(([, page]) => !namesWp(page));
-  /* 27 Dec 2026 (owner's direction of 26 Dec 2026, "Stop unnecessarily
-     publicizing where I work"): the tour line left the 24 general guides, so
-     the guide pages that name his employer or link the tour request are the
-     two on check-guides.js's list (the licensed-list page and the independent
-     living guide), and no others. */
+  /* 27 Dec 2026: the tour line left the 24 general guides, so the guide pages
+     that name Westminster Place or link the tour request are the two that
+     check-guides.js lists. */
   check("inquiry copy: the guide pages that name Westminster Place are the two listed ones", relatedGuides.length === 2,
     relatedGuides.map(([f]) => f).join(" "));
   check("inquiry copy: general guide pages were found", generalGuides.length >= 40,

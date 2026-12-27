@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
-"""Rewrite the footer of the tour checklist PDF so that it says nothing about the owner's employment.
+"""Rewrite the footer of the tour checklist PDF: the default line, no community named, no tour line.
 
-Why (the owner, 26 Dec 2026): "Stop unnecessarily publicizing where I work." "Remove unnecessary references to
-my employer and personal employment from general educational content and communications." The checklist is
-the printable that families use most and that other organisations hand out. Its footer said who the author
-works for, named that community three times and, since 22 Nov 2026, ended with a line offering a tour there.
+The checklist is the printable that families use most and that other organisations hand out, so its footer is
+the same general footer as every other printable.
 
 What this changes, and nothing else:
 

@@ -1,15 +1,9 @@
 #!/usr/bin/env python3
-"""Every published printable is general educational content, and says nothing about the owner's employment.
+"""Every published printable is general educational content: no community named as the author's, no tour line.
 
-The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." "Remove unnecessary references to my
-employer and personal employment from general educational content and communications." "Apply this direction
-to ... automated checks so these references aren't automatically reintroduced in future work."
-
-Until 27 Dec 2026 eight of the fourteen printables named his employer, and seven ended with a line offering a
-tour there; each new sheet copied the line from the one before. This test reads every PDF in _dist/downloads,
-so a new sheet is held to the rule on the day it is added: no word about his employer or where he works, no
-link to the tour request, and the default line word for word. A failure here is not repaired by an allow-list
-or by adding an employment sentence: a tour line on a printable is the owner's decision, never a session's.
+This test reads every PDF in _dist/downloads, so a new sheet is held to the rule on the day it is added: no
+affiliation wording, no link to the tour request, and the default line word for word. A failure here is not
+repaired by an allow-list or by adding an affiliation sentence.
 
 Needs poppler-utils (pdftotext, pdfinfo). Exit 0 on pass.
 """
@@ -37,7 +31,7 @@ for p in pdfs:
     urls = subprocess.run(["pdfinfo", "-url", p], capture_output=True, text=True).stdout
     flat = re.sub(r"\s+", " ", text)
     check(name + ": the text could be read", len(flat) > 200, len(flat))
-    check(name + ": no word about the owner's employer or where he works", GONE.search(flat) is None and GONE.search(info) is None,
+    check(name + ": no affiliation wording and no community named", GONE.search(flat) is None and GONE.search(info) is None,
           GONE.findall(flat + " " + info)[:3])
     check(name + ": no link to the tour request", re.search(r"tour=|plan-visit|#tour\b", urls) is None,
           [l.split()[-1] for l in urls.splitlines() if re.search(r"tour=|plan-visit|#tour\b", l)])

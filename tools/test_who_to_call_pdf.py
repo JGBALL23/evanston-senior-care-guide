@@ -7,8 +7,8 @@ is printed on the built guide page /guides/evanston-who-to-call/, and the
 guide's own numbers are all on the sheet; each tel: link matches a printed
 number; every source link is one the guide cites; the link to the site is
 the guide with the ref tag sheet-wtc, and nothing else on the site; the
-footer is the default line, with no tour line and no word about the owner's
-employer (his direction of 26 Dec 2026); the guide page offers the PDF.
+footer is the default line, with no tour line and no word naming a community;
+the guide page offers the PDF.
 Exit 0 on pass.
 """
 import os, re, subprocess, sys
@@ -110,12 +110,11 @@ check("every source link is one the guide cites",
 own = {u for u in web if "evanstonseniorcareguide.com" in u}
 check("the only site link is the tagged guide", own == {GUIDE_URL}, sorted(own))
 
-# 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." Until then this test REQUIRED a
-# tour line naming his employer; it now holds the opposite. A failure here is not repaired by putting the line back:
-# a tour line or an employment sentence on a printable is the owner's decision, never a session's.
+# 27 Dec 2026. Until then this test REQUIRED a tour line; it now holds the opposite. A failure here is not repaired by
+# putting the line back or by adding an affiliation sentence.
 check("the disclosure is the default line, word for word",
       "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions." in flat)
-check("no tour line and no word about the owner's employer on the sheet",
+check("no tour line and no community named on the sheet",
       not re.search(r"westminster|presbyterian|where the author works|employee of|want a tour|ask online", flat, re.I))
 check("no link leads to the tour request", not [u for u in urls if re.search(r"tour=|plan-visit", u)], urls)
 check("it says when the numbers were checked", re.search(r"checked \d{1,2} \w+ 20\d\d", flat) is not None)

@@ -39,8 +39,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "hospital-discharge-questions.pdf");
 export const REF = "sheet-dc";
 const SITE = "https://evanstonseniorcareguide.com";
-// 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." This sheet carries no tour
-// line and no word about the owner's employer; its test holds that. A tour line here is his decision, not a session's.
+// 27 Dec 2026. This sheet carries the general footer: no tour line, no community named. Its test holds that.
 
 // The live guides the sheet draws on: key, slug, short title, reviewed date
 // as the guide prints it.

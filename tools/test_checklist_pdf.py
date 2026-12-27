@@ -1,19 +1,13 @@
 #!/usr/bin/env python3
-"""Offline test: the tour checklist PDF says nothing about the owner's employment, and its links work.
+"""Offline test: the tour checklist PDF has the general footer (no community named, no tour line), and its links work.
 
-The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." "Remove unnecessary references to my
-employer and personal employment from general educational content and communications." "Apply this direction
-to ... automated checks so these references aren't automatically reintroduced in future work."
-
-Until 27 Dec 2026 this file's footer said who the author works for, named that community three times and ended
-with a line offering a tour there, with a link to the tour request; this test then REQUIRED those words. It now
-holds the opposite. A failure here is not repaired by putting the words back: a tour line or an employment
-sentence on a printable is the owner's decision, never a session's.
+Until 27 Dec 2026 this test REQUIRED a tour line in the footer; it now holds the opposite. A failure here is not
+repaired by putting the words back or by adding an affiliation sentence.
 
 Needs poppler-utils (pdfinfo, pdftotext). Checks: one US Letter page; exactly three links (homepage, Medicare
 Care Compare, IDPH assisted living page), none with a query string; each link box covers its printed words and
 no others; the official URLs match the ones the guides cite; the footer is the default line and the sentence
-that the checklist ranks no community; no word about the employer, the author's job or a tour request anywhere;
+that the checklist ranks no community; no community named, nothing about the author and no tour request anywhere;
 nothing is printed below the footer; every word outside the footer paragraph stands where it stood in the file
 published before the change; no font was added; the link script leaves the file as it is. Exit 0 on pass.
 """
@@ -60,7 +54,7 @@ info, err = run("pdfinfo", PDF)
 check("pdfinfo parses it without warnings", err.strip() == "", err)
 check("exactly one page", re.search(r"^Pages:\s+1$", info, re.M) is not None)
 check("US Letter", "612 x 792 pts" in info)
-check("the document's own description names no employer", GONE.search(info) is None, info)
+check("the document's own description names no community", GONE.search(info) is None, info)
 urls, _ = run("pdfinfo", "-url", PDF)
 rows = [l.split() for l in urls.splitlines()[1:] if l.strip()]
 check("exactly three links: homepage, Care Compare, IDPH",
@@ -108,7 +102,7 @@ foot = [(t, w) for t, w in words if w[0] >= FOOT_LEFT and w[1] >= FOOT_TOP]
 foot_text = " ".join(t for t, w in sorted(foot, key=lambda x: (round(x[1][1]), x[1][0])))
 check("the footer is the default line, then that the checklist ranks no community, then the advice line",
       foot_text == FOOTER, foot_text)
-check("no word about the employer, the author's job or a tour request anywhere on the page",
+check("no community named, nothing about the author and no tour request anywhere on the page",
       GONE.search(" ".join(t for t, w in words)) is None, GONE.findall(" ".join(t for t, w in words)))
 check("the same holds for the text a search engine reads", GONE.search(" ".join(text.split())) is None)
 check("nothing is printed below the footer (where the tour line stood)", [t for t, w in words if w[1] > 755.5] == [],

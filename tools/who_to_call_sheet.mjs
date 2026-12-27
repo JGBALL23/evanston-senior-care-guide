@@ -38,8 +38,7 @@ export const GOOD_THROUGH = goodThrough(CHECKED);
 export const REF = "sheet-wtc";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/evanston-who-to-call/?ref=${REF}`;
-// 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." This sheet carries no tour
-// line and no word about the owner's employer; its test holds that. A tour line here is his decision, not a session's.
+// 27 Dec 2026. This sheet carries the general footer: no tour line, no community named. Its test holds that.
 
 const SRC = {
   svc: ["City of Evanston, Senior Services",

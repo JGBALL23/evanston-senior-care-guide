@@ -45,13 +45,11 @@ for k, s in m["rules"]:
     check("sentence is on guide " + k + ": " + s[:50], s in pages.get(k, ""))
     check("sentence is on the sheet: " + s[:50], s in sheet_text)
 check("no telephone number on the sheet", not re.search(r"\b\d{3}-\d{3}-\d{4}\b", sheet_text))
-# 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." "Remove unnecessary references
-# to my employer and personal employment from general educational content and communications." Until then this test
-# REQUIRED a tour line naming his employer; it now holds the opposite. A failure here is not repaired by putting the
-# line back: a tour line or an employment sentence on a printable is the owner's decision, never a session's.
+# 27 Dec 2026. Until then this test REQUIRED a tour line; it now holds the opposite. A failure here is not repaired by
+# putting the line back or by adding an affiliation sentence.
 check("disclosure is the default line, word for word",
       "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions." in sheet_text)
-check("no tour line, no tour link and no word about the owner's employer on the sheet",
+check("no tour line, no tour link and no community named on the sheet",
       not m["hasTour"] and not re.search(r"westminster|presbyterian|where the author works|employee of|tour=|plan-visit|class=.tour.", sheet, re.I))
 check("no form, script or tracking on the sheet", not re.search(r"<form|<input|<script|<img|mailto:", sheet, re.I))
 raw = open(PDF, "rb").read() if os.path.exists(PDF) else b""
@@ -62,7 +60,7 @@ check("one US Letter page under 200 KB", t[:5] == "%PDF-" and len(re.findall(r"/
 if raw and shutil.which("pdftotext") and shutil.which("pdfinfo"):
     pdf_text = subprocess.run(["pdftotext", PDF, "-"], capture_output=True, text=True).stdout
     pdf_urls = subprocess.run(["pdfinfo", "-url", PDF], capture_output=True, text=True).stdout
-    check("the published PDF says nothing about the owner's employer and links no tour request",
+    check("the published PDF names no community and links no tour request",
           not re.search(r"westminster|presbyterian|where the author works|employee of|want a tour", pdf_text, re.I)
           and not re.search(r"tour=|plan-visit", pdf_urls))
     check("the published PDF carries the default line", "independent educational resource and currently receives no referral fees or commissions" in re.sub(r"\s+", " ", pdf_text))

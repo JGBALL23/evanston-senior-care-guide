@@ -30,8 +30,7 @@ export const CHECKED = "12 December 2026";
 export const REF = "sheet-hol";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/noticed-changes-in-parent-holiday-visit/?ref=${REF}`;
-// 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." This sheet carries no tour
-// line and no word about the owner's employer; its test holds that. A tour line here is his decision, not a session's.
+// 27 Dec 2026. This sheet carries the general footer: no tour line, no community named. Its test holds that.
 
 export const SRC = [
   ["Medicare.gov, Yearly “Wellness” visits", "https://www.medicare.gov/coverage/yearly-wellness-visits"],
