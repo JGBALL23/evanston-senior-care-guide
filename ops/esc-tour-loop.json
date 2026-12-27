@@ -656,19 +656,34 @@
    "found_utc": "2026-12-27T18:03Z"
   },
   {
-   "id": "ACQ-1870",
-   "task": "Review hospital-observation-status-medicare-nursing-home under the review rules",
+   "id": "ACQ-1871",
+   "task": "Review nursing-home-medicaid-what-they-can-charge-illinois under the review rules",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:hospital-observation-status-medicare-nursing-home",
+   "key": "review:nursing-home-medicaid-what-they-can-charge-illinois",
    "priority": 1,
-   "evidence": "drafts a31a938 (build commit, ACQ-1869 row 1 of research/rule-question-build-order-3.md on drafts)",
+   "evidence": "drafts 954515b (build commit, ACQ-1869 row 12 of research/rule-question-build-order-3.md on drafts)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/hospital-observation-status-medicare-nursing-home.md with its counts and verdict",
+   "done_when": "packet at ops/reviews/nursing-home-medicaid-what-they-can-charge-illinois.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-27T18:48Z"
+   "found_utc": "2026-12-27T18:53Z"
+  },
+  {
+   "id": "ACQ-1872",
+   "task": "Verify the corrections to hospital-observation-status-medicare-nursing-home",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:hospital-observation-status-medicare-nursing-home:0f23970",
+   "priority": 1,
+   "evidence": "drafts 0f23970, per ops/reviews/hospital-observation-status-medicare-nursing-home.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-27T18:56Z"
   }
  ],
  "completed": [
@@ -48591,6 +48606,28 @@
     "ref": "ops/reviews/question-line-576.md"
    },
    "done_utc": "2026-12-27T18:33Z"
+  },
+  {
+   "id": "ACQ-1870",
+   "task": "Review hospital-observation-status-medicare-nursing-home under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:hospital-observation-status-medicare-nursing-home",
+   "priority": 1,
+   "evidence": "drafts a31a938 (build commit, ACQ-1869 row 1 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/hospital-observation-status-medicare-nursing-home.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T18:48Z",
+   "result": "Independent reader (agent in this session) reviewed hospital-observation-status-medicare-nursing-home at drafts a31a938: 15 quotations, all found; 31 claims scope-checked; 3 scope defects; 4 corrections required; verdict publish-ready after corrections. The four corrections (ACO waiver in the short answer, Original Medicare scope of the fast and retrospective appeals, the missing SNF condition) were applied as drafts 0f23970; the suites pass and quotecheck finds 15 of 15. A verify task for the changed sentences is queued. Five recommended additions (2026 SNF costs, good cause, the outcome of a won appeal, the two-midnight guideline, no Part B) are listed in the packet and not yet applied.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/hospital-observation-status-medicare-nursing-home.md; correction drafts 0f23970"
+   },
+   "done_utc": "2026-12-27T18:56Z",
+   "minutes": 8
   }
  ],
  "blocked": [],
@@ -48601,7 +48638,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1865 done 2026-12-27T18:33Z: An independent reader (an agent in this session, fresh context) checked site PR #576 at 8623cd51b5: 0 faults. Verdict: ready to merge (ops/reviews/question-lin…",
+ "last_verified_action": "ACQ-1870 done 2026-12-27T18:56Z: Independent reader (agent in this session) reviewed hospital-observation-status-medicare-nursing-home at drafts a31a938: 15 quotations, all found; 31 claims sc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49699,27 +49736,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T18:48Z",
+   "utc": "2026-12-27T18:56Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
-   "productive_min": 6,
+   "productive_min": 14,
    "deliverables": [
     "post_text:ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1",
     "pr:PR #578 (head 8770d3a4); ops/growth.json question_line on 22 items, commit 5e27a54",
     "email_draft:ops/proposals/question-line-answerers-2027-01.md; growth.json q-0104hco, q-0105ltco, q-0105dhh",
     "lab:operations built packet:ops/tools/stock_check.py",
-    "verification:ops/reviews/question-line-576.md"
+    "verification:ops/reviews/question-line-576.md",
+    "review_packet:ops/reviews/hospital-observation-status-medicare-nursing-home.md; correction drafts 0f23970"
    ],
    "time_s": {
-    "tasks": 1132,
+    "tasks": 2507,
     "planning": 55,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T18:33:10Z",
-   "current": {
-    "what": "ACQ-1870",
-    "since_utc": "2026-12-27T18:48Z"
-   }
+   "mark_utc": "2026-12-27T18:56:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
