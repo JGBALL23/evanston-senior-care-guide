@@ -49470,17 +49470,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSatG4JT69td9RhtXGP",
-   "utc": "2026-12-27T15:28Z",
+   "utc": "2026-12-27T15:30Z",
    "since_utc": "2026-12-27T15:27Z",
    "stock_ready_start": 64,
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-27T15:28Z"
-   },
    "time_s": {
-    "planning": 111
+    "planning": 111,
+    "lab: nothing found": 84
    },
-   "mark_utc": "2026-12-27T15:28:51Z"
+   "mark_utc": "2026-12-27T15:30:15Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -82282,10 +82280,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-26T20:34Z",
-     "run": "cse_014eaiSdSdnqdiTm28JV2Z7W",
+     "last_utc": "2026-12-27T15:30Z",
+     "run": "cse_014eaiSatG4JT69td9RhtXGP",
      "project": null,
-     "result": "Lens channels, part 1 (pages families near Evanston already read that do not name the guide, and the one thing their keeper needs): 9 keeper pages never audited before were read against primary sources on 26 Dec by two readers (Maine, Moraine, Shields and Niles townships; City of Des Plaines; Park Ridge Library; Park Ridge, Wilmette and Morton Grove park districts). The thing a keeper needs is its own page made right: Maine Township (an office that answered by a person on 16 Dec) gets accuracy note an-1228mtw on its Benefit Access sheet (age rule incomplete against ilaging.illinois.gov; incom…",
+     "result": "LAB LOOK, lens channels, 27 Dec 2026 (cse_014eaiSatG4JT69td9RhtXGP). Sources read today (curl, grep for the guide's domain): cityofevanston.org aging-well and levy-senior-center paths (both 404 now: the city's senior pages moved); epl.org home (200, guide not named); skokielibrary.info home (200, not named); wilmette.gov/326 (200, now a storm-water page, not a senior page); nilestownshipgov.com/senior-services (200, 1 KB shell); villageofskokie.org (no answer); mortongroveil.org (403). Records read: ledger (37 entries), opportunity_map and research notes by keyword for 22 avenues (Ascension S…",
      "marker": null
     },
     "partners": {
@@ -82374,6 +82372,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-27T15:30Z",
+     "run": "cse_014eaiSatG4JT69td9RhtXGP",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "LAB LOOK, lens channels, 27 Dec 2026 (cse_014eaiSatG4JT69td9RhtXGP). Sources read today (curl, grep for the guide's domain): cityofevanston.org aging-well and levy-senior-center paths (both 404 now: the city's senior pages moved); epl.org home (200, guide not named); skokielibrary.info home (200, not named); wilmette.gov/326 (200, now a storm-water page, not a senior page); nilestownshipgov.com/senior-services (200, 1 KB shell); villageofskokie.org (no answer); mortongroveil.org (403). Records read: ledger (37 entries), opportunity_map and research notes by keyword for 22 avenues (Ascension Saint Francis, township offices, New Trier, Northwestern Medicine, Alzheimer's Association, Aging Life Care, pharmacies, audiologists, hospice, dialysis, PACE, Medicare Advantage, SHIP, senior centers, YouTube, Quora, Patch, RoundTable, Wikipedia, Yelp, Google Business Profile, Bing Places). Candidates weighed: (1) a keeper page near Evanston not naming the guide: every host above is already on file with a verdict (libraries, township and village senior pages read 17 Dec; Endeavor/discharge in DISCHARGE; keeper accuracy notes in KEEPER-ACCURACY-NOTE, audit pending), so no new keeper page today. (2) untried channel: only Bing Places and OpenStreetMap have no record. OpenStreetMap maps physical places; the guide is a website, so a listing would misrepresent it: dropped. Bing Places needs an account the owner holds and a service location: same class as Google Business Profile, already on file, so not a new channel. Verdict: empty sprint. Nothing built. Reopen when the Evanston city senior pages reappear at a new address (a new keeper page to read), or when a Search Console read whose period ends after 27 Dec arrives (TOWN-PAGES, EASIER-LOCAL-SEARCHES)."
+    },
     {
      "utc": "2026-12-27T15:01Z",
      "run": "cse_014eaiSfC1X9VhPUZKTVHMEB",
@@ -83109,18 +83119,6 @@
      "minutes": 0,
      "quick": true,
      "result": "LENS assumptions. Assumption taken: the low positions of the local decision searches (Search Console read of 23 Dec 18:56Z, 23 Nov-20 Dec: 'memory care evanston il' 24 impressions at 78.1, 'assisted living cost evanston il' 47 at 72.9, 'dementia care evanston il' 20 at 90.7, /assisted-living-evanston/ 313 at 72.7) are not caused by a technical fault. What would show it false: a sitemap URL not answering 200, a redirect, a canonical pointing elsewhere, a noindex, a broken internal link, dead outbound sources. Records and sources read today: https://evanstonseniorcareguide.com/sitemap.xml and robots.txt; all 146 sitemap pages fetched; 13 further internal links; 654 outbound links on those pages (hosts incl. medicare.gov, cms.gov, illinois.gov, dph.illinois.gov, va.gov); ops/research/decision-search-map.md rows 11, 12, 25; completed tasks on does-medicare-pay-for-senior-care (PR #474 pending) and assisted-living-evanston (#407, #432 pending). Candidates weighed: (1) technical fix for indexability: none needed, every check passed; (2) a live-page change to /assisted-living-evanston/ for the cost query: already in #407 in the package, a second change to the same element is barred until it ships; (3) another change to does-medicare-pay-for-senior-care (969 impressions, position 45.7, 0 clicks): #474 reorder pending, measure first; (4) privacy.html lacks a meta description: cosmetic, fails gate (4). Verdict: assumption holds (keep). Nothing built; the gap is content and authority, held at owner line D and the directories play. Added as assumption 17 in ops/GROWTH-LOOP.md."
-    },
-    {
-     "utc": "2026-12-24T01:18Z",
-     "run": "cse_014eaiSdhk8bnJeSuNtLf9wN",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LAB LOOK, lens open-field, 24 Dec 2026 01:3xZ, session cse_014eaiSdhk8bnJeSuNtLf9wN. QUESTION: does this week's own data change what the owner's held local plays are worth, and is there a transfer that turns it into a tour request? READ TODAY: ops/research/gsc-2026-12-16-make.md and gsc-2026-12-23-make.md (page comparison, SC3 ACQ-1587); 12 live guides by curl; web search (independent index, not Google) for two Evanston community names, 24 Dec; earlier notes on directory figures (high-intent-local-searches-2026-12-21, lab-competitors-local-adviser-2026-12-22). FACT: 35 guides first seen in the 23 Dec read stand at positions 3.5 to 11.5 within about a week of going live (433 impressions, 8 clicks). So the domain is not held back by age: where competition is thin, a new page reaches page one in days. The local head terms (care type + Evanston) stay at 53 to 91 because paid-referral directories hold them. FACT (24 Dec search, two community names): the results are directory listings that contradict each other: one community's assisted living price $2,420 on one site and $9,283 on another; another community's start price $2,500 vs $3,950, and the same community cloned into pages for seven or eight towns it is not in; several phone numbers per community. No neutral public-record page appears. HYPOTHESIS (stronger than before): a neutral public-record page for a community name (the drafts #432-#438, #418) faces thin, contradictory competition, so it would likely show on page one within one to two weeks, not the eight weeks the constraint assumed. The read of COMMUNITY-NAME would then come in about 14 days after his yes. TRANSFER CONSIDERED AND DROPPED: an events/open-house calendar of communities (school admissions transfer) is already studied (F395, F690) and names establishments, so it is part of line D, not new. OUTCOME: decision, no project. The evidence goes to the owner with line D in the next package: approving the community pages is now a fast, cheap test (read about 14 days after going live). Nothing is built; nothing here needs a session. WHAT WOULD REOPEN: his answer to line D; or a Google results read for a community name showing a strong neutral page already there."
     }
    ],
    "lenses": [
@@ -83271,9 +83269,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 16,
+    "empty_streak": 17,
     "empty_minutes": 3,
-    "last_utc": "2026-12-27T15:01Z",
+    "last_utc": "2026-12-27T15:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
