@@ -15898,6 +15898,85 @@ GUIDES = [
                 "resident rights</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "nursing-home-grievance-written-decision",
+        "reviewed": "2026-12-27",
+        "title": "You Complained to the Nursing Home and Nothing Happened: The Grievance Rule and the Written Decision",
+        "h1": "We complained to the nursing home and nothing happened. Must they answer in writing?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, the resident has the right to file a "
+                 "grievance, orally or in writing, and to obtain a written decision. What the home's "
+                 "grievance policy must include, and where else to go."),
+        "intent": "nursing home complaint grievance written decision grievance official no response family complaint ignored retaliation illinois parent ombudsman idph hotline",
+        "bridge": ("A grievance can fix a problem where your parent lives; it does not tell you whether "
+                   "your parent would be better cared for somewhere else."),
+        "answer": ("<strong>The resident has the right to obtain a written decision.</strong> The federal "
+                   "rule for nursing homes that take Medicare or Medicaid requires a grievance policy that "
+                   "tells residents of &ldquo;the right to obtain a written decision regarding his or her "
+                   "grievance&rdquo;, names a Grievance Official, and gives &ldquo;a reasonable expected "
+                   "time frame for completing the review of the grievance&rdquo;. A grievance may be "
+                   "filed orally or in writing, or anonymously, and the resident has the right to voice it "
+                   "&ldquo;without discrimination or reprisal&rdquo;. Outside the home, the state&rsquo;s "
+                   "24-hour Nursing Home Hotline is 800-252-4343."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>This is 42 CFR 483.10(j), &ldquo;Grievances&rdquo;, as CMS prints it in its guidance to "
+                "state surveyors (State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the "
+                "tag surveyors cite is F585). It applies to nursing homes that take Medicare or Medicaid. "
+                "It is not the rule for assisted living or for a nursing home that takes neither program, "
+                "and this page does not set out the rules for those. IDPH says: &ldquo;The "
+                "Department&rsquo;s Bureau of Long-term Care is responsible for making sure nursing homes "
+                "comply with the provisions of the state Nursing Home Care Act.&rdquo; This page does not "
+                "cover that Act.</p>",
+            ]),
+            ("What the resident can complain about, and how", [
+                "<p>The rule says grievances include those &ldquo;with respect to care and treatment which "
+                "has been furnished as well as that which has not been furnished, the behavior of staff "
+                "and of other residents, and other concerns regarding their LTC facility stay.&rdquo; The "
+                "facility must make prompt efforts to resolve them, which CMS defines as including the "
+                "facility&rsquo;s acknowledgment of the grievance and actively working toward its "
+                "resolution. On request, the facility must give the resident a copy of its grievance "
+                "policy.</p>",
+            ]),
+            ("What the grievance policy must include", [
+                "<p>The policy must tell residents, individually or through prominent postings, of the "
+                "right to file grievances orally or in writing and anonymously; the name, business mailing "
+                "and email address and phone number of the grievance official; a reasonable expected time "
+                "frame for completing the review; the right to obtain a written decision; and the contact "
+                "information of independent bodies a grievance can go to, including the State Survey "
+                "Agency and the State Long-Term Care Ombudsman program.</p>",
+                "<p>A written decision must include the date the grievance was received, a summary of it, "
+                "the steps taken to investigate, a summary of the findings, &ldquo;a statement as to "
+                "whether the grievance was confirmed or not confirmed&rdquo;, any corrective action taken "
+                "or to be taken, and the date the decision was issued. The facility must keep evidence of "
+                "the result of every grievance for at least 3 years from the decision. Where an "
+                "allegation involves neglect, abuse, injuries of unknown source or misappropriation of "
+                "resident property, the policy requires it to be reported immediately to the "
+                "administrator, and as State law requires.</p>",
+            ]),
+            ("Filing for your parent", [
+                "<p>The right is your parent&rsquo;s. Under the same federal rules, a resident who has not "
+                "been found incompetent by a court may designate a representative in accordance with state "
+                "law, and the representative exercises the rights delegated to them; for a power of "
+                "attorney for health care, see "
+                "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">the Illinois advance "
+                "directive and power of attorney guide</a>. Put the grievance in writing, keep a copy, ask "
+                "for the grievance official by name and for the time frame, and ask for the written "
+                "decision.</p>",
+            ]),
+            ("If nothing happens", [
+                "<p>The grievance policy itself must list independent bodies. IDPH says its &ldquo;24-hour a "
+                "day Nursing Home Hotline (800-252-4343)&rdquo; takes calls and that its surveyors carry out "
+                "complaint investigations. See "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a care "
+                "facility in Illinois</a>, and for an emergency or suspected abuse, "
+                "<a href=\"/guides/illinois-elder-abuse-reporting/\">reporting elder abuse in "
+                "Illinois</a>. For your parent&rsquo;s other rights, see "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">Illinois nursing home resident "
+                "rights</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -16718,6 +16797,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "nursing-home-grievance-written-decision": (
+        "Checking a community",
+        "Complained and nothing happened?",
+        "In a nursing home that takes Medicare or Medicaid: the grievance policy, the "
+        "written decision, and where else to go."),
     "nursing-home-care-plan-meeting-family": (
         "Checking a community",
         "The care plan meeting: can the family be there?",
