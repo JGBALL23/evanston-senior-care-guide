@@ -2861,7 +2861,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     /\bACQ-\d+/, /\bPJ\d+\b/, /\bpull request\s*#?\d+/i, /\bPR\s*#\d+/, /\breview PR\b/i,
     /(?:^|[\s(])ops\//, /\boperator-state\b/, /\bthe owner\b/i, /\bowner['\u2019]s\b/i, /\bJoseph\b/,
     /\b(?:supervising|independent) review\b/i, /\breader check\b/i, /\bround \d+, R\d/i, /\bfamily walk\b/i,
-    /\bproposal of \d/i, /(?:^|[\s(*])(?:M|S|P|R)\d{1,2}(?:\([a-z]\))?(?=[:),])/,
+    /\bproposal of \d/i, /\bworkflow #\d/i, /\bbrief:/i, /\bdrafts branch\b/i, /(?:^|[\s(*])(?:M|S|P|R)\d{1,2}(?:\([a-z]\))?(?=[:),])/,
   ];
   /* The comments of a script: a scanner that skips strings, template
      literals and regular-expression literals, so that "//" inside a URL or
@@ -2909,6 +2909,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     offending(jsComments("/* Brief: ops/proposals/x.md */")).length === 1 &&
     offending(jsComments("/* Round 2, R3: the printed plan */ /* M3: a call */")).length === 2 &&
     offending(htmlComments("<p>x</p><!-- the owner decided this -->")).length === 1 &&
+    offending(htmlComments("<!-- ==== NAVIGATOR (WORKFLOW #5) ==== -->")).length === 1 &&
     offending(jsComments("const u = \"https://x.org/ops/a\"; const r = /ACQ-1/; /* plain note */")).length === 0 &&
     offending(htmlComments("<!-- ============ NAV ============ -->")).length === 0);
   const walkServed = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>

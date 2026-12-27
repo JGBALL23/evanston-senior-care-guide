@@ -39,7 +39,7 @@ const FUNNEL = {
   guideAssessment: "/t/guide-choice-assessment.txt",
   guideTour:       "/t/guide-choice-tour.txt",
   directFormView:  "/t/direct-inquiry-form-view.txt",
-  /* The third pathway from a guide (Workflow #5): the payment navigator.
+  /* The third pathway from a guide : the payment navigator.
      Counted apart from the two above so a reader who came to compare
      funding routes is never mistaken for one who chose the assessment. */
   guidePay:        "/t/guide-choice-pay.txt",
@@ -773,7 +773,7 @@ function costBlock(cost) {
     </div>`;
 }
 
-/* ---------- ENTRY TO THE PAYMENT NAVIGATOR (WORKFLOW #5) ----------
+/* ---------- ENTRY TO THE PAYMENT NAVIGATOR ----------
    The one hand-off between the two tools. The derived level rides on the
    link as a data attribute and nothing else does: no answers, no name,
    no storage. "no_need" is not a care level, so it hands over nothing and
