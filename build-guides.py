@@ -15996,7 +15996,9 @@ GUIDES = [
                    "funds with the facility.&rdquo; If your parent authorizes it in writing, the home must "
                    "keep the money apart from its own, give quarterly statements, hand over cash on request "
                    "(CMS&rsquo;s guidance: the same day for small amounts, within three banking days for "
-                   "larger ones), warn a Medicaid resident before the balance threatens eligibility, and "
+                   "larger ones), warn a Medicaid resident when the balance comes within $200 of the "
+                   "federal SSI resource limit for one person (a federal figure, not Illinois "
+                   "Medicaid&rsquo;s own limit), and "
                    "hold a surety bond or another assurance approved by the federal government."),
         "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
         "body": [
@@ -16039,12 +16041,15 @@ GUIDES = [
                 "than the same day for amounts under $100 ($50 for Medicaid residents), and three banking "
                 "days for that amount or more.</p>",
             ]),
-            ("The warning before Medicaid is at risk", [
+            ("The warning near the SSI limit", [
                 "<p>For a resident who receives Medicaid, the facility must give notice when the account "
                 "reaches $200 less than the SSI resource limit for one person, and that if the account, "
                 "together with the resident&rsquo;s other nonexempt resources, reaches that limit, the "
-                "resident &ldquo;may lose eligibility for Medicaid or SSI.&rdquo; For how Illinois Medicaid "
-                "counts resources, see "
+                "resident &ldquo;may lose eligibility for Medicaid or SSI.&rdquo; That threshold is the "
+                "federal SSI limit, and the federal rule does not give Illinois Medicaid&rsquo;s own "
+                "asset limit. So the notice is a "
+                "warning about the SSI limit and does not by itself mark the Illinois Medicaid limit. For "
+                "how Illinois Medicaid counts resources, see "
                 "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois Medicaid for long-term "
                 "care</a>.</p>",
             ]),
