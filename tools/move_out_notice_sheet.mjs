@@ -19,8 +19,7 @@
 //
 // What it is: a US Letter, one-page PDF, built from the HTML below by
 // Chromium (as tools/rate_letter_sheet.mjs). No form, no script, no tracking
-// pixel. Its link to the guide carries the ref tag REF; the tour line is the
-// tour checklist's own sentence, untagged, as on the other sheets.
+// pixel. Its link to the guide carries the ref tag REF; it is the sheet's only link to the site.
 //
 // Usage: node tools/move_out_notice_sheet.mjs [--html out.html]
 // Writes _dist/downloads/assisted-living-move-out-notice-checklist.pdf.
@@ -37,9 +36,8 @@ export const REVIEWED = "13 December 2026";
 export const REF = "sheet-moveout";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/illinois-assisted-living-involuntary-move-out/?ref=${REF}`;
-export const TOUR_URI = `${SITE}/?tour=form#plan-visit`;
-// The tour checklist's own line (tools/tour_line_checklist_pdf.py), word for word.
-export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
+// 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." This sheet carries no tour
+// line and no word about the owner's employer; its test holds that. A tour line here is his decision, not a session's.
 
 // The guide's own citations that the sheet relies on.
 export const SRC = [
@@ -98,7 +96,6 @@ sup { font-size: 6.5pt; color: #6b7780; margin-left: 1pt; }
 .foot ol { list-style: none; padding: 0; margin: 2pt 0 0; }
 .foot li { display: block; margin: 0; }
 .site { color: #12324a; font-size: 9pt; font-weight: 600; }
-.tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>A move-out notice from your parent&rsquo;s assisted living: an Illinois checklist</h1>
 <p class="lead">For families of a resident of an assisted living or shared housing establishment licensed by the Illinois Department of Public Health (IDPH). From this site&rsquo;s guide on move-out notices, last reviewed ${REVIEWED}. Plain-language explanation, not legal advice.</p>
@@ -129,8 +126,7 @@ ${field("Reason it gives")}${field("10 days after it arrived")}
   <div class="l"><div>Sources (cited by the guide, last reviewed ${REVIEWED}):</div><ol>${sources}</ol></div>
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care. The full guide, &ldquo;Can an Illinois assisted living make your parent move out?&rdquo;, covers the reasons the Act allows, hospital stays and the 2026 changes.<br><br>
-  Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal advice.<br>
-  <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
+  Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. It ranks no community. Educational only, not legal advice.</div>
 </div>
 </body></html>`;
 }

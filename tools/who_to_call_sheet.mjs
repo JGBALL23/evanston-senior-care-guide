@@ -13,9 +13,7 @@
 // Chromium (the same engine that printed the tour checklist). No form,
 // no script, no tracking pixel. Its link to the guide carries the
 // ref tag REF so visits from the printed sheet can be counted the way
-// the site already counts ?ref= visits; the tour line is the checklist's
-// own sentence and goes to the homepage's own tour-request address with
-// the sheet's own tag REF (15 Dec 2026, ACQ-1085).
+// the site already counts ?ref= visits. It is the sheet's only link to the site.
 //
 // Usage: node tools/who_to_call_sheet.mjs [--html out.html]
 // Writes _dist/downloads/evanston-who-to-call.pdf.
@@ -40,12 +38,8 @@ export const GOOD_THROUGH = goodThrough(CHECKED);
 export const REF = "sheet-wtc";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/evanston-who-to-call/?ref=${REF}`;
-// 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries
-// this sheet's own tag, so a tour request that starts from the printed sheet is
-// counted under REF instead of "direct". Same form address otherwise.
-export const TOUR_URI = `${SITE}/?ref=${REF}&tour=form#plan-visit`;
-// The tour checklist's own line (tools/tour_line_checklist_pdf.py), word for word.
-export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
+// 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." This sheet carries no tour
+// line and no word about the owner's employer; its test holds that. A tour line here is his decision, not a session's.
 
 const SRC = {
   svc: ["City of Evanston, Senior Services",
@@ -166,7 +160,6 @@ h2 { font-weight: 600; font-size: 9.5pt; letter-spacing: .06em; color: #8a5a12; 
 .site { color: #12324a; font-size: 9pt; }
 .dates { display: block; margin: 0 0 3pt; } .dates b, .box b { color: #12324a; }
 .box { border: 1px solid #d9d2c3; border-radius: 3pt; padding: 3pt 5pt; margin: 0 0 3pt; }
-.tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>Who to call in Evanston when an older parent needs help</h1>
 <p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page or the Illinois Department on Aging&rsquo;s on ${CHECKED} (the caregiver row, ${CHECKED_CRC} 2026); offices can change them.</p>
@@ -177,8 +170,8 @@ ${sections}
   Free, sourced guides on senior care. The full version of this sheet, &ldquo;Who to call in Evanston,&rdquo; says what each office does, eligibility and the next step.<br>
   <div class="box"><b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}. ${esc(LINK_LINE)}<br>
   <b>What this is.</b> Every number is from the public pages listed at left, dated above. No sign-up needed.
-  Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.</div>
-  <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
+  Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. It ranks no community. Educational only, not legal or medical advice.</div>
+  </div>
 </div>
 </body></html>`;
 }

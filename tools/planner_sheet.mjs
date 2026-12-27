@@ -16,9 +16,7 @@
 // Chromium (the same engine that printed the tour checklist and the
 // who-to-call sheet). No form, no script, no tracking pixel. Its links to the
 // guides carry the ref tag REF so visits from the printed sheet can be
-// counted the way the site already counts ?ref= visits; the tour line is the
-// tour checklist's own sentence and goes to the homepage's tour-request
-// address with the sheet's own tag REF (15 Dec 2026, ACQ-1085).
+// counted the way the site already counts ?ref= visits. The sheet links nothing else on the site.
 //
 // Usage: node tools/planner_sheet.mjs [--html out.html]
 // Writes _dist/downloads/senior-living-planner.pdf.
@@ -35,12 +33,8 @@ export const CHECKED = "4 December 2026";
 export const REF = "sheet-plan";
 const SITE = "https://evanstonseniorcareguide.com";
 const guide = (slug) => `${SITE}/guides/${slug}/?ref=${REF}`;
-// 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries
-// this sheet's own tag, so a tour request that starts from the printed sheet is
-// counted under REF instead of "direct". Same form address otherwise.
-export const TOUR_URI = `${SITE}/?ref=${REF}&tour=form#plan-visit`;
-// The tour checklist's own line (tools/tour_line_checklist_pdf.py), word for word.
-export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
+// 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." This sheet carries no tour
+// line and no word about the owner's employer; its test holds that. A tour line here is his decision, not a session's.
 
 // [heading, [[lead, text]], [[guide slug, guide title]]]
 export const SECTIONS = [
@@ -103,7 +97,6 @@ b { font-weight: 600; color: #12324a; }
 .foot { margin-top: 8pt; border-top: 2px solid #12324a; padding-top: 5pt; font-size: 7.9pt; color: #44525c; display: flex; gap: 16pt; }
 .foot .l { flex: 1; } .foot .r { flex: 1; }
 .site { color: #12324a; font-size: 9pt; font-weight: 600; }
-.tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>Planning a move to senior living: a one-page planner</h1>
 <p class="lead">The decisions families work through before a move, in the order they usually come up. Every line repeats what the linked guide says, with its sources there; checked against the guides on ${CHECKED}. Figures and rules change.</p>
@@ -111,8 +104,7 @@ b { font-weight: 600; color: #12324a; }
 <div class="foot">
   <div class="l"><a class="site" href="${guide("assisted-living-cost-illinois")}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care for families in Evanston and Illinois. Each guide names its sources and the date they were checked.</div>
-  <div class="r">Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal, financial or medical advice.<br>
-  <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
+  <div class="r">Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. It ranks no community. Educational only, not legal, financial or medical advice.</div>
 </div>
 </body></html>`;
 }

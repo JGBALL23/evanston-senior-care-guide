@@ -13,8 +13,7 @@
 //
 // What it is: a US Letter, one-page PDF, built from the HTML below by
 // Chromium (as tools/who_to_call_sheet.mjs). No form, no script, no tracking
-// pixel. Its link to the guide carries the ref tag REF; the tour line is the
-// tour checklist's own sentence, tagged with REF (15 Dec 2026, ACQ-1085).
+// pixel. Its link to the guide carries the ref tag REF; it is the sheet's only link to the site.
 //
 // Usage: node tools/holiday_visit_sheet.mjs [--html out.html]
 // Writes _dist/downloads/holiday-visit-first-steps.pdf.
@@ -31,12 +30,8 @@ export const CHECKED = "12 December 2026";
 export const REF = "sheet-hol";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/noticed-changes-in-parent-holiday-visit/?ref=${REF}`;
-// 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries
-// this sheet's own tag, so a tour request that starts from the printed sheet is
-// counted under REF instead of "direct". Same form address otherwise.
-export const TOUR_URI = `${SITE}/?ref=${REF}&tour=form#plan-visit`;
-// The tour checklist's own line (tools/tour_line_checklist_pdf.py), word for word.
-export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
+// 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing where I work." This sheet carries no tour
+// line and no word about the owner's employer; its test holds that. A tour line here is his decision, not a session's.
 
 export const SRC = [
   ["Medicare.gov, Yearly “Wellness” visits", "https://www.medicare.gov/coverage/yearly-wellness-visits"],
@@ -86,7 +81,6 @@ sup { font-size: 6.5pt; color: #6b7780; margin-left: 1pt; }
 .foot ol { list-style: none; padding: 0; margin: 2pt 0 0; }
 .foot li { display: block; margin: 0; }
 .site { color: #12324a; font-size: 9pt; font-weight: 600; }
-.tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>Noticed changes in your parent over the holidays? First steps</h1>
 <p class="lead">A first week for Illinois families, from this site&rsquo;s guide of the same name. Not a diagnosis: only a clinician can say what is behind a change. Quotations re-read on their sources on ${CHECKED}.</p>
@@ -115,8 +109,7 @@ sup { font-size: 6.5pt; color: #6b7780; margin-left: 1pt; }
   <div class="l"><div>Sources (quotations re-read ${CHECKED}):</div><ol>${sources}</ol></div>
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care. The full guide, &ldquo;You noticed changes in your parent during a holiday visit,&rdquo; covers costs, staying at home and what comes next.<br><br>
-  Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.<br>
-  <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
+  Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. It ranks no community. Educational only, not legal or medical advice.</div>
 </div>
 </body></html>`;
 }
