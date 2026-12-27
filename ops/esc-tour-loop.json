@@ -782,21 +782,6 @@
    "found_utc": "2026-12-27T02:38Z"
   },
   {
-   "id": "ACQ-1855",
-   "task": "THE READER'S CHECK OF PULL REQUEST #570 AT HEAD f0bc70c385 (two commits on top of #569: b184148b62 and f0bc70c385), before the package of 27 Dec. Built by the audit session; the description of #570 lists what changes and the suites that ran. AN INDEPENDENT READER CHECKS and writes ops/reviews/result-on-request-570.md: (1) A RESULT AS A FIRST-TIME VISITOR SEES IT, both kinds (a level result and the no-need result), at 390 px and 1280 px, from a local server over _dist: the row labelled 'Ask about a tour' is closed; nothing outside it names a community; the 'Ask about a tour' button under the result and a #plan-visit link open it in one tap and land on the form; Back and Forward keep what was typed. (2) WHAT OPENS UNDER THE LABEL: the community's name and the disclosure are on screen before the send button, in the card and in the form; the form shows both when it is reached by /?tour=form#plan-visit with no row around it. The card with its two disclosure boxes, the form, its fields, its consent sentence and the stored consent statement and version are as on main (git diff main...claude/result-on-request-20261227 -- app.js shows planFormBlock's fields and consent text and the card's inner markup untouched). (3) THE HOME PAGE'S ABOUT SECTION: heading 'How this guide is run and funded'; the default line word for word; one sentence marked 'Disclosure:' that names Westminster Place once; the row 'How the guide works'; the medical note unchanged. Every sentence in it is true of the site as it is: the six questions return a level of care and no community, they ask for no name, email or phone number, the guide does not rank or recommend communities, and the tour form is for one community. The home page names Westminster Place five times in three places and says nowhere else where the author works. (4) THE OTHER CHANGED SENTENCES SAY NOTHING UNTRUE: the cost note ('any community's actual rates'), the visit guidance, the inspection-record line, the sources line. (5) LABELS: on every built page no link, button, heading, row label, title or description carries employment wording (check-guides.js, labelsCarryNoEmployment; read ten pages by eye as well); every guide's footer links '/#about' as 'About this guide'; /senior-living-evanston/ heads its disclosure 'About this guide' and the paragraph under it is unchanged. (6) NOT CHANGED: privacy.html, /assisted-living-evanston/, the licensed-list page, netlify/functions; the independent living guide differs from #569 only by the removed button block under its short answer and the footer link's text. (7) The suites named in the description pass on the branch. Corrections go onto the branch as the worker's own commits, in the usual form. NOT the reader's to decide: the row's label, the wording of the About section's disclosure sentence, whether the card comes back into view, or any wording of the card's disclosure, the form or the privacy notice.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "owner",
-   "key": "result-on-request-20261227",
-   "priority": 1,
-   "evidence": "Pull request #570 at f0bc70c385 (description and diff). owner_decisions 2026-12-27T04:39Z and 2026-12-27T05:50Z (each gives a row id of the private table; nothing of the decisions is written in this repository).",
-   "expected_tour_acquisition_value": "The path from a result to the tour form is the one that has produced tour requests; this check protects it while the layout around it changes.",
-   "executor": "worker (independent reader) and supervising session (merging)",
-   "done_when": "ops/reviews/result-on-request-570.md holds the reader's findings on head f0bc70c385 (or on the reader's own correction commits above it); any correction is on the branch; the supervising session can take #570 into the package after #569.",
-   "status": "ready",
-   "found_utc": "2026-12-27T05:35Z"
-  },
-  {
    "id": "ACQ-1856",
    "task": "COMMENTS IN THE FILES THE SITE SERVES. The scripts in the repository root that are copied to _dist (app.js, assessment.js, calc.js, nav.js, paying-nav.js, pay-plan.js, pay-plan-data.js) are served with their comments, so anyone can read them in a browser, whatever the repository's visibility. A count on 27 Dec 2026 found 17 comments in those seven files that say who decided or reviewed something, or that name a session, a task id, a project id, a pull request or a file of the ops branch; the home page had four such comments (reworded in #570). ONE REVIEW PR against main: (1) reword each such comment so that it says what the code does and why in technical terms, and nothing about who asked, decided or reviewed, no session name, no ACQ-, PJ or PR number, no ops/ path; do not change a line of code; (2) copy the root files to _dist and run every suite (test.js, check-guides.js, the browser suites, test_publish.py: the live fingerprint must still match after publication); (3) add one check to check-guides.js that reads every .html and .js file under _dist and fails on a comment that carries such wording, with a self-test that it can fail; (4) privacy.html carries one long change-log comment in its source: leave privacy.html out of this PR, and write into the review file whether a comment-only change to it would pass test.js, the consent checks and tools/test_publish.py, so that it can be decided separately. Run python3 ops/tools/public_guard.py --repo DIR before the push and --text FILE on the pull request's description. Then the independent reader.",
    "workstream": "acquisition",
@@ -48156,6 +48141,36 @@
    "lesson": "A rewrite of a held post keeps the row's timing conditions; edit only the opening and disclosure clauses of a NEXT.md row.",
    "done_utc": "2026-12-27T02:37Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1855",
+   "task": "THE READER'S CHECK OF PULL REQUEST #570 AT HEAD f0bc70c385 (two commits on top of #569: b184148b62 and f0bc70c385), before the package of 27 Dec. Built by the audit session; the description of #570 lists what changes and the suites that ran. AN INDEPENDENT READER CHECKS and writes ops/reviews/result-on-request-570.md: (1) A RESULT AS A FIRST-TIME VISITOR SEES IT, both kinds (a level result and the no-need result), at 390 px and 1280 px, from a local server over _dist: the row labelled 'Ask about a tour' is closed; nothing outside it names a community; the 'Ask about a tour' button under the result and a #plan-visit link open it in one tap and land on the form; Back and Forward keep what was typed. (2) WHAT OPENS UNDER THE LABEL: the community's name and the disclosure are on screen before the send button, in the card and in the form; the form shows both when it is reached by /?tour=form#plan-visit with no row around it. The card with its two disclosure boxes, the form, its fields, its consent sentence and the stored consent statement and version are as on main (git diff main...claude/result-on-request-20261227 -- app.js shows planFormBlock's fields and consent text and the card's inner markup untouched). (3) THE HOME PAGE'S ABOUT SECTION: heading 'How this guide is run and funded'; the default line word for word; one sentence marked 'Disclosure:' that names Westminster Place once; the row 'How the guide works'; the medical note unchanged. Every sentence in it is true of the site as it is: the six questions return a level of care and no community, they ask for no name, email or phone number, the guide does not rank or recommend communities, and the tour form is for one community. The home page names Westminster Place five times in three places and says nowhere else where the author works. (4) THE OTHER CHANGED SENTENCES SAY NOTHING UNTRUE: the cost note ('any community's actual rates'), the visit guidance, the inspection-record line, the sources line. (5) LABELS: on every built page no link, button, heading, row label, title or description carries employment wording (check-guides.js, labelsCarryNoEmployment; read ten pages by eye as well); every guide's footer links '/#about' as 'About this guide'; /senior-living-evanston/ heads its disclosure 'About this guide' and the paragraph under it is unchanged. (6) NOT CHANGED: privacy.html, /assisted-living-evanston/, the licensed-list page, netlify/functions; the independent living guide differs from #569 only by the removed button block under its short answer and the footer link's text. (7) The suites named in the description pass on the branch. Corrections go onto the branch as the worker's own commits, in the usual form. NOT the reader's to decide: the row's label, the wording of the About section's disclosure sentence, whether the card comes back into view, or any wording of the card's disclosure, the form or the privacy notice.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "owner",
+   "key": "result-on-request-20261227",
+   "priority": 1,
+   "evidence": "Pull request #570 at f0bc70c385 (description and diff). owner_decisions 2026-12-27T04:39Z and 2026-12-27T05:50Z (each gives a row id of the private table; nothing of the decisions is written in this repository).",
+   "expected_tour_acquisition_value": "The path from a result to the tour form is the one that has produced tour requests; this check protects it while the layout around it changes.",
+   "executor": "worker (independent reader) and supervising session (merging)",
+   "done_when": "ops/reviews/result-on-request-570.md holds the reader's findings on head f0bc70c385 (or on the reader's own correction commits above it); any correction is on the branch; the supervising session can take #570 into the package after #569.",
+   "status": "done",
+   "found_utc": "2026-12-27T05:35Z",
+   "result": "Independent reader check of PR #570 at f0bc70c385 written to ops/reviews/result-on-request-570.md. All 7 items hold: row closed on arrival in both result kinds at 390 and 1280 px; nothing outside it names a community; one tap on the button opens the row and lands on the form; name and disclosure before the send button in card, form and standalone form; card and form markup unchanged vs main; About section and 5 mentions in 3 places as described; no employment wording in any label on 168 pages; footer link on all 161 guides; untouched files untouched; all named suites pass (test.js 853/853, check-guides 12807/0, tour_reach 65/65, wf5 262/262). 0 corrections. One pre-existing issue (same on main): Back after the no-need result redraws the questions, not the result.",
+   "verdicts": {
+    "pr570": "no corrections; ready for the supervising session's package after #569 (merged)"
+   },
+   "sources": [
+    "PR #570 diff vs main 5bf4b336",
+    "local Playwright walk over _dist"
+   ],
+   "lesson": "A one-tap jump to the form scrolls past the card's disclosure box; the form repeats it, so the rule holds, but the owner may want to know when deciding whether the card comes back into view.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/result-on-request-570.md"
+   },
+   "done_utc": "2026-12-27T12:22Z",
+   "minutes": 11
   }
  ],
  "blocked": [],
@@ -48166,7 +48181,7 @@
   "picked": "ACQ-1857 added (ready at window)",
   "why": "Worked: night monitor (site 4/4 ok, 0 tour requests, 0 org replies, PRs 561-568 merged and live, #560 dirty: ACQ-1857 queued); stopped: time (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1853 done 2026-12-27T02:37Z: The four January checklist posts (fb-edg-0108-chk, fb-rp-0114-chk, fb-wil-0125-chk, fb-wnk-0127-chk) rewritten and set ready again in ops/growth.json: each lan…",
+ "last_verified_action": "ACQ-1855 done 2026-12-27T12:22Z: Independent reader check of PR #570 at f0bc70c385 written to ops/reviews/result-on-request-570.md. All 7 items hold: row closed on arrival in both result kinds…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49264,9 +49279,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScKbqTMi9BK6SxkY6J",
-   "utc": "2026-12-27T12:12Z",
+   "utc": "2026-12-27T12:22Z",
    "since_utc": "2026-12-27T12:12Z",
-   "stock_ready_start": 64
+   "stock_ready_start": 64,
+   "productive_min": 11,
+   "deliverables": [
+    "verification:ops/reviews/result-on-request-570.md"
+   ],
+   "time_s": {
+    "tasks": 642
+   },
+   "mark_utc": "2026-12-27T12:22:42Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
