@@ -47,3 +47,13 @@ Quotations checked: 7. Claims scope-checked: 22. Scope defects: 1. Corrections r
 Verdict: publish-ready after corrections. The one scope defect is that the Short answer gives the hotline as "the state's" without naming Illinois. Every quotation, figure, date and link is correct.
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections applied: drafts 0fdf3fa, 2026-12-27, cse_014eaiSc2qXwuceBnybbNvx2 (the one correction; additions not applied yet).
+
+## Reader check 2026-12-27
+
+Checked: branch drafts at commit 0fdf3fa. The diff changes one sentence of the guide, in the Short answer, in `build-guides.py` and `_dist/guides/nursing-home-grievance-written-decision/index.html`. It adds no links or sources. quotecheck.py reran: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable.
+
+- Short answer, last sentence: "Outside the home, the Illinois Department of Public Health's 24-hour Nursing Home Hotline, for nursing homes in Illinois, is 800-252-4343." Source, IDPH "Nursing Homes" (heading "Nursing Homes"): "The Department's 24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as a result, staff respond to more than 5,000 complaints." Right before that, the page says "Nursing homes in Illinois are licensed, regulated and inspected by the Illinois Department of Public Health" and describes Department surveyors' "complaint investigations". Same scope: an Illinois state line for Illinois nursing homes, and the guide now says so in the same sentence. The number matches. The R1 scope defect is closed. The recommended additions are still unapplied, as the earlier note says; they do not stop publication.
+
+Corrections verified
+Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (0fdf3fa)
