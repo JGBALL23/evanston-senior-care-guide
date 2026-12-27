@@ -2861,7 +2861,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     /\bACQ-\d+/, /\bPJ\d+\b/, /\bpull request\s*#?\d+/i, /\bPR\s*#\d+/, /\breview PR\b/i,
     /(?:^|[\s(])ops\//, /\boperator-state\b/, /\bthe owner\b/i, /\bowner['\u2019]s\b/i, /\bJoseph\b/,
     /\b(?:supervising|independent) review\b/i, /\breader check\b/i, /\bround \d+, R\d/i, /\bfamily walk\b/i,
-    /\bproposal of \d/i, /\bworkflow #\d/i, /\bbrief:/i, /\bdrafts branch\b/i, /(?:^|[\s(*])(?:M|S|P|R)\d{1,2}(?:\([a-z]\))?(?=[:),])/,
+    /\bproposal of \d/i, /\bapproved (?:by|fix|fixes|change|changes|on \d)/i, /\b(?:three|two|four|\d+) approved\b/i, /\bworkflow #\d/i, /\bbrief:/i, /\bdrafts branch\b/i, /(?:^|[\s(*])(?:M|S|P|R)\d{1,2}(?:\([a-z]\))?(?=[:),])/,
   ];
   /* The comments of a script: a scanner that skips strings, template
      literals and regular-expression literals, so that "//" inside a URL or
@@ -2916,17 +2916,25 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     offending(jsComments("const u = \"https://x.org/ops/a\"; const r = /ACQ-1/; /* plain note */")).length === 0 &&
     offending(cssComments(".a { color: red; } /* Pay plan, supervising review round 1 */")).length === 1 &&
     offending(cssComments(".a { color: red; } /* the bar stays above the fold */")).length === 0 &&
+    offending(jsComments("/* approved by the team */")).length === 1 &&
+    offending(jsComments("/* the three approved here */")).length === 1 &&
+    offending(jsComments("/* not an approved source host */")).length === 0 &&
     offending(htmlComments("<!-- ============ NAV ============ -->")).length === 0);
   const walkServed = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walkServed(path.join(d, e.name)) : (/\.(html|js|css)$/.test(e.name) ? [path.join(d, e.name)] : []));
   const files = walkServed(DIST).map((f) => path.relative(DIST, f).split(path.sep).join("/"))
     .filter((f) => HELD_OUT.indexOf(f) === -1);
   const found = [];
+  const scanned = { html: 0, js: 0, css: 0 };
   files.forEach((f) => {
     const src = read(path.join(DIST, f));
     const comments = /\.js$/.test(f) ? jsComments(src) : /\.css$/.test(f) ? cssComments(src) : htmlComments(src);
+    scanned[f.split(".").pop()] += comments.length;
     offending(comments).forEach((t) => found.push(f + ": " + t.slice(0, 80).replace(/\s+/g, " ")));
   });
+  check("served comments: the scan reads the comments of styles.css, app.js and index.html",
+    files.indexOf("styles.css") !== -1 && files.indexOf("app.js") !== -1 && files.indexOf("index.html") !== -1 &&
+    scanned.css > 50 && scanned.js > 50 && scanned.html > 5, JSON.stringify(scanned));
   check("served comments: no comment in a served .html, .js or .css file says who asked, decided or reviewed, or carries a work-tracking reference",
     files.length > 100 && found.length === 0, found.slice(0, 5).join(" | ") + (found.length > 5 ? " | +" + (found.length - 5) : ""));
 })();
