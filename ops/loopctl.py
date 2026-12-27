@@ -739,6 +739,20 @@ def short(value, n=110):
     return s if len(s) <= n else s[: n - 1] + "…"
 
 
+def operator_mark(a):
+    """The time of the operator's last pass as ops/state.json gives it, added to the outcome that goes to Make
+    (27 Dec 2026). Make's operator watch takes it from the worker's last report (V3 last_outcome) and no longer
+    fetches the state file by address. The words 'last_run_utc' and the time are what its filter looks for:
+    change neither without changing the scenario ESCG Operator Watch."""
+    try:
+        p_ = getattr(a, "state", None) or os.path.join(os.path.dirname(a.loop) or ".", "state.json")
+        with open(p_, encoding="utf-8") as fh:
+            m_ = re.search(r"last_run_utc[^0-9A-Za-z]+([0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}Z)", fh.read())
+        return " | operator last_run_utc: %s" % (m_.group(1) if m_ else "not found")
+    except Exception:
+        return " | operator last_run_utc: unreadable"
+
+
 def title_of(task):
     for k in ("task", "hypothesis", "opportunity", "title"):
         if task.get(k):
@@ -2936,7 +2950,8 @@ def main():
             st["report_to_make"] = {"tool": "the Make connector's scenarios_run, once", "scenarioId": 7147057, "responsive": True,
                                     "data": {"run_id": CTX.get("sid"), "next": "no", "done": "0",
                                              "outcome": short("Nothing due; resume: %s %s" % (
-                                                 st.get("next_due_utc") or "", ((st.get("next_due") or [{}])[0] or {}).get("what") or ""), 250),
+                                                 st.get("next_due_utc") or "", ((st.get("next_due") or [{}])[0] or {}).get("what") or ""), 250)
+                                                        + operator_mark(a),
                                              "wake_minutes": str(st.get("wake_minutes"))},
                                     "rule": "Nothing is due (procedure step 3): pass data exactly as printed, every value unchanged."}
         economy(st)
@@ -4638,7 +4653,8 @@ def main():
         d["last_run"] = {"utc": fmt(now), "event": "Make controller: " + (a.launch or "start"),
                          "picked": a.tasks or "none", "why": a.outcome}
         save(target, d)
-        rep_data_ = {"run_id": run, "next": nxt, "done": str(a.done), "outcome": short(a.outcome or "", 250)}
+        rep_data_ = {"run_id": run, "next": nxt, "done": str(a.done),
+                     "outcome": short(a.outcome or "", 250) + operator_mark(a)}
         if nxt != "yes" and wake is not None:
             rep_data_["wake_minutes"] = str(wake)
         out({"report_to_make": {"tool": "the Make connector's scenarios_run, once", "scenarioId": 7147057, "responsive": True,
