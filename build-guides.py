@@ -35713,6 +35713,99 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "nursing-home-arbitration-agreement-admission",
+        "reviewed": "2026-12-27",
+        "title": "Nursing Home Arbitration Agreement: Do You Have to Sign It?",
+        "h1": "The nursing home's admission papers include an arbitration agreement. Do we have to sign it?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, no. The federal rule: it cannot be a "
+                 "condition of admission or care, and you may rescind it within 30 days."),
+        "intent": "nursing home arbitration agreement admission sign required condition of admission rescind 30 days binding arbitration clause refuse parent illinois medicare medicaid",
+        "bridge": ("Knowing which papers are optional settles the paperwork; it does not settle whether "
+                   "a nursing home is the right level of care for your parent."),
+        "answer": ("<strong>No. In a nursing home that takes Medicare or Medicaid, signing is "
+                   "optional.</strong> The federal rule says the facility &ldquo;must not require any "
+                   "resident or his or her representative to sign an agreement for binding arbitration as "
+                   "a condition of admission to, or as a requirement to continue to receive care at, the "
+                   "facility&rdquo;. CMS&rsquo;s guidance to state surveyors adds: &ldquo;Facilities cannot "
+                   "refuse to admit any resident who has, or whose representative has, declined to enter "
+                   "into an arbitration agreement.&rdquo; If your parent or you as their representative do "
+                   "sign, the agreement itself must give &ldquo;the right to rescind the agreement within "
+                   "30 calendar days of signing it&rdquo;. This page sets out the federal rule only; it "
+                   "does not cover Illinois law or assisted living."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes", "idoa_ombudsman"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>The rule is the binding arbitration paragraph of 42 CFR 483.70, as CMS prints it in its guidance to state surveyors "
+                "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tags surveyors "
+                "cite are F847 and F848). CMS describes these terms as ones that must be stated in any "
+                "arbitration agreement between a resident or their representative and a Medicare and/or "
+                "Medicaid certified facility. It says the requirements &ldquo;went into effect on "
+                "September 16, 2019&rdquo;, and its guidance is for agreements entered into on or after "
+                "that date. The rule does not cover assisted living or a nursing home that takes "
+                "neither program, and this page does not set out what applies there.</p>",
+                "<p>What arbitration means, in CMS&rsquo;s words: a binding arbitration agreement is an "
+                "agreement to submit disputes to arbitration, and &ldquo;The decision is final, can be "
+                "enforced by a court, and can only be appealed on very narrow grounds.&rdquo; An "
+                "agreement signed at admission is a pre-dispute agreement: it decides in advance where a "
+                "future dispute that it covers would be settled, and CMS says such disputes can be as "
+                "serious as abuse, neglect or the wrongful injury or death of a resident.</p>",
+            ]),
+            ("Saying no", [
+                "<p>The agreement must explicitly tell the resident or representative of the right not "
+                "to sign it as a condition of admission or of continued care, and must explicitly state "
+                "that neither of them is required to sign it. CMS&rsquo;s guidance adds that "
+                "&ldquo;facilities must not discharge any resident for failure to use arbitration to "
+                "settle a dispute.&rdquo; CMS also says a home may offer an arbitration agreement "
+                "&ldquo;at any time during a resident&rsquo;s stay&rdquo;, including after a dispute "
+                "has arisen, but must not require it as a condition of receiving continued care.</p>",
+                "<p>The clause may sit inside the admission agreement rather than on its own page. CMS "
+                "says all the requirements still apply then, and that &ldquo;residents must be allowed "
+                "to sign an admissions agreement without consenting to the facility&rsquo;s arbitration "
+                "agreement&rdquo;. Ask the admissions office which pages are the arbitration agreement "
+                "and how to decline it, and keep a copy of what you sign.</p>",
+            ]),
+            ("If it is signed: what the agreement must say", [
+                "<ul>"
+                "<li>It must be explained in a form, manner and language the resident and representative "
+                "understand. CMS: &ldquo;This should include an explanation that the resident may be "
+                "giving up his or her right to have a dispute decided in a court proceeding.&rdquo;</li>"
+                "<li>It must give the right to rescind within 30 calendar days of signing. CMS says the "
+                "facility should have a process for passing a wish to withdraw to the right staff in "
+                "time; put a withdrawal in writing, dated, and keep a copy. CMS says the 30 days also "
+                "allow &ldquo;time for them to seek legal advice, if he or she chooses to do so.&rdquo;</li>"
+                "<li>It must provide for &ldquo;the selection of a neutral arbitrator agreed upon by "
+                "both parties&rdquo; and for &ldquo;the selection of a venue that is convenient to both "
+                "parties&rdquo;.</li>"
+                "<li>It may not contain language that prohibits or discourages anyone from "
+                "communicating with federal, state or local officials, including surveyors and the "
+                "Long-Term Care Ombudsman.</li>"
+                "</ul>",
+                "<p>When a family member signs as the representative, CMS tells surveyors to look for "
+                "evidence that the representative has the legal authority to sign the binding "
+                "arbitration agreement. Whether your power of attorney or other authority covers it is "
+                "a question for a lawyer, not for this page.</p>",
+            ]),
+            ("What this page does not cover, and whom to call", [
+                "<p>CMS notes that these federal provisions are not meant to override state laws, "
+                "including state contract and consumer protection laws, except where such a law "
+                "actually conflicts with the regulation. This page does not set out Illinois law on "
+                "arbitration or on waivers of a resident&rsquo;s rights; for whether an agreement "
+                "already signed can be enforced, ask a lawyer.</p>",
+                "<p>If a home says your parent cannot be admitted, or must leave, without signing, that "
+                "is a concern for the state&rsquo;s inspectors. IDPH says: &ldquo;The Department&rsquo;s "
+                "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
+                "a result, staff respond to more than 5,000 complaints.&rdquo; See also "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>. The Long-Term Care Ombudsman can help too: the "
+                "Department on Aging says &ldquo;Ombudsmen work to resolve problems of individual "
+                "residents&rdquo;, and its Senior HelpLine is 1-800-252-8966 (711 TRS). For the rest of "
+                "the admission papers, see "
+                "<a href=\"/guides/illinois-nursing-home-responsible-party/\">what signing as the "
+                "responsible party means</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -36094,6 +36187,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # nursing-home-arbitration-agreement-admission (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-arbitration-agreement-admission": [
+        "illinois-nursing-home-responsible-party",
+        "nursing-home-medicaid-what-they-can-charge-illinois",
+        "nursing-home-charges-notice-refund-after-death"],
     # nursing-home-grievance-written-decision (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-grievance-written-decision": [
         "nursing-home-care-plan-meeting-family",
@@ -38699,6 +38797,11 @@ CARDS = {
         "Complained and nothing happened?",
         "In a nursing home that takes Medicare or Medicaid: the grievance policy, the "
         "written decision, and where else to go."),
+    "nursing-home-arbitration-agreement-admission": (
+        "Checking a community",
+        "An arbitration agreement in the admission papers?",
+        "In a nursing home that takes Medicare or Medicaid it is optional: no condition of "
+        "admission or care, and 30 days to rescind."),
 }
 
 
