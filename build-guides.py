@@ -172,6 +172,13 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Who decides burial or cremation (ESCG worker ACQ-1869, 27 Dec 2026).
+    "ilcs_755_65_5": ('755 ILCS 65/5 \u2014 Disposition of Remains Act: right to control disposition; priority',
+                      'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K5.html'),
+    "ilcs_755_65_20": ('755 ILCS 65/20 \u2014 Disposition of Remains Act: duties of authorized agent',
+                       'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K20.html'),
+    "ilcs_755_65_30": ('755 ILCS 65/30 \u2014 Disposition of Remains Act: prohibition of cremation; written instructions',
+                       'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K30.html'),
     # Ported from drafts with illinois-senior-property-tax-deferral-moving (ESCG worker ACQ-1890, 27 Dec 2026).
     "idor_pio64": ('Illinois Department of Revenue \u2014 Senior Citizens Real Estate Tax Deferral Program FAQs (PIO-64, November 2025)',
                    'https://tax.illinois.gov/research/publications/pio-64.html'),
@@ -36770,6 +36777,69 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-who-decides-burial-cremation-family",
+        "reviewed": "2026-12-27",
+        "title": "Family Disagrees on Burial or Cremation: Who Decides in Illinois?",
+        "h1": "Our parent left no instructions and the family disagrees about burial or cremation. Who decides in Illinois, and who pays?",
+        "desc": ("Illinois's Disposition of Remains Act sets who decides, in order, when a parent left no written directions, and makes them liable for the reasonable costs."),
+        "intent": "who decides funeral burial cremation illinois family disagrees siblings disposition of remains act priority adult children majority who pays parent died",
+        "bridge": ("These are decisions after a death; if your other parent now lives alone, the next "
+                   "question is what help they need."),
+        "answer": ("<strong>The Act sets an order, and the adult children decide by majority when "
+                   "there is no spouse or written designation.</strong> 755 ILCS 65/5 says that, "
+                   "unless the person left directions in writing or designated an agent, the persons it "
+                   "lists, &ldquo;in the priority listed, have the right to control the disposition, "
+                   "including cremation, of the decedent&rsquo;s remains and are liable for the "
+                   "reasonable costs of the disposition&rdquo;. After a person named in a valid written "
+                   "instrument and an executor acting on written instructions in the will, the order "
+                   "runs: the spouse at the time of death; then the sole surviving competent adult child, "
+                   "or the majority of the surviving competent adult children; then the surviving "
+                   "competent parents; then the next degrees of kindred. This page sets out the statute; "
+                   "it is not legal advice, and a dispute that the family cannot settle is a matter for "
+                   "a lawyer."),
+        "sources": srcs("ilcs_755_65_5", "ilcs_755_65_20", "ilcs_755_65_30"),
+        "body": [
+            ("The order, in full", [
+                "<p>Section 5 lists, in priority:</p>",
+                "<ul>"
+                "<li>the person designated in a written instrument that meets the Act&rsquo;s "
+                "requirements;</li>"
+                "<li>an executor or legal representative of the estate acting according to the written "
+                "instructions in the will;</li>"
+                "<li>the spouse at the time of death;</li>"
+                "<li>the sole surviving competent adult child, or the majority of the surviving "
+                "competent adult children;</li>"
+                "<li>the surviving competent parents;</li>"
+                "<li>the surviving competent adults in the next degrees of kindred, by majority;</li>"
+                "<li>then, in turn, a religious, civic, community or fraternal organization willing to "
+                "assume responsibility, a public official for those whose disposition falls to the "
+                "State, an institution in the cases the section names, and any other person or "
+                "organization willing to assume legal and financial responsibility.</li>"
+                "</ul>",
+                "<p>Section 20 says a person listed has the right, duty and liability &ldquo;only if "
+                "there is no person in a priority listed before the person.&rdquo;</p>",
+            ]),
+            ("When the children disagree", [
+                "<p>The section gives the right to the majority of the surviving competent adult "
+                "children. It adds that fewer than half of them may act if they have used reasonable "
+                "efforts to notify all the other surviving competent adult children of their "
+                "instructions and are not aware of opposition from more than half of them. Keep a "
+                "record of how each brother or sister was told.</p>",
+            ]),
+            ("Written wishes come first", [
+                "<p>If your parent left directions in writing for the disposition, or designated an "
+                "agent to direct it, the order above does not apply. And Section 30 says: &ldquo;No "
+                "person shall be allowed to authorize cremation when a decedent has left written "
+                "instructions that he or she does not wish to be cremated.&rdquo; Look for a written "
+                "designation, the will and any prepaid funeral contract before deciding; for how a "
+                "prepaid funeral works with Medicaid, see "
+                "<a href=\"/guides/illinois-medicaid-prepaid-funeral/\">prepaying a funeral on "
+                "Illinois Medicaid</a>. The funeral home will also ask who has the right to "
+                "decide.</p>",
+            ]),
+        ],
+    }
 ]
 
 
@@ -37151,6 +37221,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # illinois-who-decides-burial-cremation-family (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "illinois-who-decides-burial-cremation-family": [
+        "illinois-medicaid-prepaid-funeral",
+        "illinois-advance-directive-power-of-attorney",
+        "medicare-hospice-stop-switch-discharge"],
     # illinois-senior-property-tax-deferral-moving (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "illinois-senior-property-tax-deferral-moving": [
         "independent-living-evanston",
@@ -37170,7 +37245,7 @@ RELATED = {
     "medicare-hospice-stop-switch-discharge": [
         "medicare-hospice-benefit-explained",
         "polst-nursing-home-illinois-honored",
-        "levels-of-senior-care-explained"],
+        "illinois-who-decides-burial-cremation-family"],
     # nursing-home-resident-refuses-shower-bath (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "nursing-home-resident-refuses-shower-bath": [
         "nursing-home-care-plan-meeting-family",
@@ -37185,7 +37260,7 @@ RELATED = {
     "polst-nursing-home-illinois-honored": [
         "illinois-advance-directive-power-of-attorney",
         "medicare-hospice-stop-switch-discharge",
-        "nursing-home-doctor-visits-how-often"],
+        "illinois-who-decides-burial-cremation-family"],
     # nursing-home-room-change-roommate-rights (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "nursing-home-room-change-roommate-rights": [
         "nursing-home-visiting-hours-family-rights",
@@ -39876,6 +39951,11 @@ CARDS = {
         "Put off property taxes until the house sells?",
         "Illinois's deferral for owners 65 and older: the income limits, 3% interest, repayment "
         "on sale, and a nursing home stay."),
+    "illinois-who-decides-burial-cremation-family": (
+        "Legal and planning",
+        "Family disagrees on burial or cremation?",
+        "Who decides under Illinois's Disposition of Remains Act, in order, how a majority of "
+        "the children decides, and who pays."),
 }
 
 
