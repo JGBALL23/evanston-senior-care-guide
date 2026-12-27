@@ -704,6 +704,49 @@
    "done_when": "the map carries the sort, ten verification requests for such organisations stand in ready stock with their checks, and the operator's note says how the day's sends are ordered.",
    "status": "ready",
    "found_utc": "2026-12-27T23:12Z"
+  },
+  {
+   "id": "ACQ-1928",
+   "task": "THE COMMUNITY REGISTER, WIDENED. The private table 'Strategy (private)', row recH37azG6rcaxw5j, brief A, says which places, which records and where the rows go. It follows the Evanston register of 20 Dec (ops/research/evanston-community-register.json): the same public sources, the same care. Public records and public pages only: nobody is contacted, no form is filled, reading is not outreach. A host that refuses this environment is recorded and not routed around. Every fact carries its page and the day it was read, and the reader who gathers is not the reader who checks. THE RESULTS GO INTO THE PRIVATE TABLE NAMED IN THE BRIEF, NOT INTO THIS REPOSITORY: here the result is a count and nothing else (no list of places, no names of towns, no findings). Nothing from the register is published: the rule on naming stands.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "owner",
+   "key": "register-widened-20261227",
+   "priority": 1,
+   "evidence": "The private table, rows recT2qzIXtCLXiSmm and recH37azG6rcaxw5j. The Evanston register of 20 Dec (worker task ACQ-1433).",
+   "expected_tour_acquisition_value": "A family that asks for help can only be answered from records that have been read and checked; the register is what every later step stands on.",
+   "executor": "worker",
+   "done_when": "the brief's rows stand in the private table, each checked by a second reader or marked with what is missing, and this task's result gives the count of rows gathered and the count checked.",
+   "status": "ready",
+   "found_utc": "2026-12-27T23:33Z"
+  },
+  {
+   "id": "ACQ-1929",
+   "task": "DESK READ B. The private table 'Strategy (private)', row recH37azG6rcaxw5j, brief B. Public records and public pages only: nobody is contacted, no form is filled, reading is not outreach. A host that refuses this environment is recorded and not routed around. Every fact carries its page and the day it was read, and the reader who gathers is not the reader who checks. THE RESULTS GO INTO THE PRIVATE TABLE NAMED IN THE BRIEF, NOT INTO THIS REPOSITORY: here the result is a count and nothing else (no list of places, no names of towns, no findings).",
+   "workstream": "acquisition",
+   "source": "owner",
+   "key": "desk-read-b-20261227",
+   "priority": 2,
+   "evidence": "The private table, rows recT2qzIXtCLXiSmm and recH37azG6rcaxw5j.",
+   "expected_tour_acquisition_value": "It answers, from public pages alone and before anything is spent, a question the path in row recXIWLKtey4K8gyt depends on.",
+   "executor": "worker",
+   "done_when": "the brief's column is filled for every row it names, a second reader has checked it, the brief's summary stands in the private row, and this task's result gives a count.",
+   "status": "ready",
+   "found_utc": "2026-12-27T23:33Z"
+  },
+  {
+   "id": "ACQ-1930",
+   "task": "DESK READ C. The private table 'Strategy (private)', row recH37azG6rcaxw5j, brief C. Point 2 of the brief is the supervising session's (the Search Console read at its next check); the rest is the worker's. Public records and public pages only: nobody is contacted, no form is filled, reading is not outreach. A host that refuses this environment is recorded and not routed around. Every fact carries its page and the day it was read, and the reader who gathers is not the reader who checks. THE RESULTS GO INTO THE PRIVATE TABLE NAMED IN THE BRIEF, NOT INTO THIS REPOSITORY: here the result is a count and nothing else (no list of places, no names of towns, no findings).",
+   "workstream": "acquisition",
+   "source": "owner",
+   "key": "desk-read-c-20261227",
+   "priority": 2,
+   "evidence": "The private table, rows recT2qzIXtCLXiSmm and recH37azG6rcaxw5j. Search Console read of 24 Dec (ops/research/gsc-2026-12-24-chrome.md), section 'Near Evanston, a family choosing a place'.",
+   "expected_tour_acquisition_value": "It is the cheapest read there is of whether families in these places search for what the guide is being built to answer.",
+   "executor": "worker and supervising session",
+   "done_when": "the brief's three points stand in the private row with their dates, and this task's result gives a count.",
+   "status": "ready",
+   "found_utc": "2026-12-27T23:33Z"
   }
  ],
  "completed": [
@@ -89490,6 +89533,15 @@
    "note": "Not written in this repository: the private table 'Strategy (private)', row recXIWLKtey4K8gyt. Recorded here 2026-12-27T23:12Z.",
    "words": "In the private table, row recXIWLKtey4K8gyt. Not here.",
    "means": "THREE THINGS. (1) Read the row before planning any work: it says what work is ranked by from now on, in both sessions and permanently. (2) It releases nothing: everything held on 25, 26 and 27 Dec stays held, and nothing is offered, proposed or promised to any business or family because of it. (3) Work already queued continues and nothing live is taken down; new work is chosen by the row. In the question record a message that asks for help with choosing a community is counted under its own heading (answering procedure, point 15)."
+  },
+  {
+   "utc": "2026-12-27T23:22Z",
+   "source": "the audit chat (Sun 27 Dec 2026, 17:22 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recT2qzIXtCLXiSmm. Recorded here 2026-12-27T23:36Z.",
+   "words": "In the private table, row recT2qzIXtCLXiSmm. Not here.",
+   "means": "FOUR THINGS. (1) Read the row with row recXIWLKtey4K8gyt before planning. (2) Three tasks carry its first work (keys register-widened-20261227, desk-read-b-20261227, desk-read-c-20261227); their text is in the private row recH37azG6rcaxw5j and their results go into the private table, never into this repository. (3) A task is parked on the two open questions the row names only if the task itself does one of the four things the row lists; every other task goes on. (4) It releases nothing that is held."
   }
  ],
  "strategy": {
