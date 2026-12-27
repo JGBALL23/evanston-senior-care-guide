@@ -654,6 +654,21 @@
    "done_when": "ops/research/build-order-3-2026-12-27.md holds the rows with their sources and reasons, and the first pages from it are in a publish batch with their readers' checks; the ledger entry shows the count built against the count of rows.",
    "status": "ready",
    "found_utc": "2026-12-27T18:03Z"
+  },
+  {
+   "id": "ACQ-1870",
+   "task": "Review hospital-observation-status-medicare-nursing-home under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:hospital-observation-status-medicare-nursing-home",
+   "priority": 1,
+   "evidence": "drafts a31a938 (build commit, ACQ-1869 row 1 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/hospital-observation-status-medicare-nursing-home.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-27T18:48Z"
   }
  ],
  "completed": [
@@ -49684,7 +49699,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T18:33Z",
+   "utc": "2026-12-27T18:48Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
    "productive_min": 6,
@@ -49700,7 +49715,11 @@
     "planning": 55,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T18:33:10Z"
+   "mark_utc": "2026-12-27T18:33:10Z",
+   "current": {
+    "what": "ACQ-1870",
+    "since_utc": "2026-12-27T18:48Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
