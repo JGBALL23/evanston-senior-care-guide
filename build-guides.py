@@ -16550,6 +16550,95 @@ GUIDES = [
                 "rights in Illinois</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "nursing-home-charges-notice-refund-after-death",
+        "reviewed": "2026-12-27",
+        "title": "Nursing Home Charges: Notice Before a Change, Refund After a Death",
+        "h1": "The nursing home is raising its charges, or our parent died after we paid the month. What does the rule say?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid: 60 days' written notice before "
+                 "extra charges change, and a refund of what was paid for days not used."),
+        "intent": "nursing home price increase notice extra charges beauty shop 60 days refund after death prepaid month deposit 30 days estate discharge parent illinois",
+        "bridge": ("Knowing what a nursing home must refund settles a bill; it does not settle what "
+                   "kind of care a parent who is still living needs next."),
+        "answer": ("<strong>Written notice 60 days ahead for extras, and a refund of what was paid "
+                   "for days not used.</strong> The federal rule for nursing homes that take Medicare "
+                   "or Medicaid says that where changes are made to charges for other items and "
+                   "services the facility offers, &ldquo;the facility must inform the resident in "
+                   "writing at least 60 days prior to implementation of the change.&rdquo; If a resident "
+                   "dies, or is hospitalized or transferred and does not return, the facility must "
+                   "refund any deposit or charges already paid, less its per diem rate for the days the "
+                   "resident actually resided or reserved or retained a bed, &ldquo;regardless of any "
+                   "minimum stay or discharge notice requirements.&rdquo; Refunds are due within 30 "
+                   "days of discharge. This page sets out the federal rule; it does not cover Illinois "
+                   "law, assisted living or the daily rate a private-pay resident is charged."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>This is 42 CFR 483.10(g)(17) and (18), as CMS prints it in its guidance to state "
+                "surveyors (State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the "
+                "tag surveyors cite is F582). It applies to nursing homes that take Medicare or "
+                "Medicaid. It is not the rule for assisted living, and this page does not set out "
+                "what applies there.</p>",
+            ]),
+            ("What the home must tell you about charges", [
+                "<p>The facility must inform each resident, before or at admission and periodically "
+                "during the stay, of the services available and the charges for them, including any "
+                "charges for services not covered under Medicare or Medicaid or by the facility&rsquo;s "
+                "per diem rate. CMS defines &ldquo;Periodically&rdquo; as &ldquo;whenever changes are "
+                "being introduced that will affect the resident&rsquo;s liability and whenever there "
+                "are changes in services.&rdquo; Its guidance: &ldquo;Residents must be told in advance "
+                "when changes will occur in their bills.&rdquo;</p>",
+                "<ul>"
+                "<li><strong>Charges for other items and services the home offers</strong>: written "
+                "notice at least 60 days before the change. CMS gives as examples of items a resident "
+                "may be charged for, if not required by the care plan, hair salon services beyond "
+                "basic services and incontinence briefs a resident requests by personal preference "
+                "instead of those the facility provides.</li>"
+                "<li><strong>Changes in what Medicare or the Medicaid State plan covers</strong>: "
+                "notice &ldquo;as soon as is reasonably possible.&rdquo;</li>"
+                "<li><strong>A resident on Medicaid</strong>: at admission and when the resident "
+                "becomes eligible for Medicaid, the home must say in writing which items and services "
+                "Medicaid includes and may not be charged for, and which other items it offers and "
+                "may charge for, with the amounts; and it must tell the resident when those change. "
+                "See <a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home "
+                "resident rights in Illinois</a>.</li>"
+                "</ul>",
+                "<p>The 60-day rule is about charges for other items and services. This page does not "
+                "say what notice applies to a change in the daily rate a private-pay resident "
+                "pays.</p>",
+            ]),
+            ("After a death, or a move that does not come back", [
+                "<p>The rule: if a resident dies or is hospitalized or is transferred and does not "
+                "return to the facility, the facility must refund to the resident, resident "
+                "representative or estate, as applicable, any deposit or charges already paid, less "
+                "the facility&rsquo;s per diem rate for the days the resident actually resided or "
+                "reserved or retained a bed, regardless of any minimum stay or discharge notice "
+                "requirements. It must refund &ldquo;any and all refunds due the resident within 30 "
+                "days from the resident&rsquo;s date of discharge from the facility.&rdquo; CMS says "
+                "this applies to all residents, and names one exception it can consider: a resident "
+                "of a continuing care retirement community who moves from its nursing home back to "
+                "the same community&rsquo;s independent or assisted living, with deposits and "
+                "charges related to the community kept separate.</p>",
+                "<p>The deduction covers days the resident reserved or retained a bed as well as days "
+                "they lived there. For how a bed is held during a hospital stay, see "
+                "<a href=\"/guides/illinois-nursing-home-bed-hold-hospitalization/\">holding a "
+                "nursing home bed during a hospital stay</a>. The admission contract cannot override "
+                "this: &ldquo;The terms of an admission contract by or on behalf of an individual "
+                "seeking admission to the facility must not conflict with the requirements of these "
+                "regulations.&rdquo;</p>",
+            ]),
+            ("What to do", [
+                "<p>Ask the business office in writing for an itemized final statement showing what "
+                "was paid, the days charged and the refund, and note the date of death or discharge. "
+                "Money in a resident trust account follows its own rule. If the refund does not "
+                "come, IDPH says: &ldquo;The Department&rsquo;s 24-hour a day Nursing Home Hotline "
+                "(800-252-4343) receives nearly 19,000 calls and, as a result, staff respond to more "
+                "than 5,000 complaints.&rdquo; See also "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -17370,6 +17459,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "nursing-home-charges-notice-refund-after-death": (
+        "Costs",
+        "Charges rising, or a refund after a death?",
+        "In a nursing home that takes Medicare or Medicaid: 60 days' written notice for extras, "
+        "and a refund after a death or discharge."),
     "nursing-home-room-change-roommate-rights": (
         "Checking a community",
         "Moving your parent to another room?",
