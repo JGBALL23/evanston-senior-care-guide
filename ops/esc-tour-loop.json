@@ -730,12 +730,13 @@
    "effort": 2,
    "executor": "worker (research and preparation only)",
    "done_when": "One review PR on main adds the tour checklist desk card, its tests pass, the QR leads to a general page, the independent reader holds, and the PR number is in planner/lanes[id=build]/open_prs.",
-   "not_before_utc": "2026-12-27T16:00Z",
-   "status": "waiting_on_data",
-   "waiting_for": "#569 merged to main (the morning package of 27 Dec)",
+   "not_before_utc": null,
+   "status": "ready",
+   "waiting_for": null,
    "score": 4.5,
    "priority": 2,
-   "found_utc": "2026-12-27T02:38Z"
+   "found_utc": "2026-12-27T02:38Z",
+   "note": "27 Dec 13:0xZ: gh api shows #569 merged 2026-12-27T09:51:38Z; the event this task waited for has happened."
   },
   {
    "id": "ACQ-1856",
@@ -49317,9 +49318,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeGx9fkgA79Pr5YMAe",
-   "utc": "2026-12-27T12:57Z",
+   "utc": "2026-12-27T12:58Z",
    "since_utc": "2026-12-27T12:57Z",
-   "stock_ready_start": 64
+   "stock_ready_start": 64,
+   "current": {
+    "what": "plan:partnerships",
+    "since_utc": "2026-12-27T12:58Z"
+   },
+   "time_s": {
+    "tasks": 110,
+    "planning": 0
+   },
+   "mark_utc": "2026-12-27T12:58:50Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
@@ -60775,9 +60785,9 @@
     "open_prs": [],
     "owner_open": 29,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T02:38Z",
-    "last_plan_result": "Read the lane's ACT map items: four, all from 3-4 Dec (CAI chapter, estate-sale firm, Medicare home health list, Stephen Ministry), each already worked in its own day; the stock screened 35 classes and the verify-our-line rescreen of today found no new route. No candidate with new evidence.",
-    "last_plan_run": "cse_014eaiSd5zp1gKSy66u8bByN"
+    "last_planned_utc": "2026-12-27T12:58Z",
+    "last_plan_result": "27 Dec 13:0xZ: re-read the lane's ACT map items (S3, W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14): all from 1-17 Dec and each worked or held already; no reply, read or map change since the 02:38Z pass. No candidate with new evidence.",
+    "last_plan_run": "cse_014eaiSeGx9fkgA79Pr5YMAe"
    }
   ],
   "outcomes": [
@@ -61238,6 +61248,7 @@
    }
   ],
   "log": [
+   "2026-12-27T12:58Z partnerships +0: 27 Dec 13:0xZ: re-read the lane's ACT map items (S3, W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14): all from 1-17 Dec a…",
    "2026-12-27T12:27Z distribution +0: 27 Dec 12:3xZ: stock holds 64 ready items (47 for 28 Dec), all checked today; 24 classes are recorded as having given nothing, the newest verify-our-line on 27…",
    "2026-12-27T12:26Z search +0: Read the Search Console rows of the payload (period 23 Nov-20 Dec, read 23 Dec): the local decision queries (memory care/dementia/assisted living cost + Evanst…",
    "2026-12-27T02:58Z conversion +0: 27 Dec 02:5xZ: 28-day outcomes: 130 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; 2 genuine views on the owner's 25/50/100 review ru…",
@@ -61276,8 +61287,7 @@
    "2026-12-26T13:13Z partnerships +0: 26 Dec 13:3xZ: third by 28-day lane_visitors (11). Map ACT items in referral classes read: D-weak-ties (em-1208c sent, kill 8 Jan stands), D-estate-sales (clas…",
    "2026-12-26T12:29Z search +0: 26 Dec 12:3xZ: second by lane_visitors (12). The payload's Search Console read is the same one (read 23 Dec, 23 Nov-20 Dec) planned five times on 25-26 Dec wit…",
    "2026-12-26T12:29Z distribution +1: 26 Dec 12:3xZ: first by 28-day lane_visitors (17). New since 01:29Z: /for-organizations/ live, 15 answerer notes prepared this session, #555 sheet. Passed: pos…",
-   "2026-12-26T03:12Z search +0: 26 Dec 03:2xZ: this launch carries the same Search Console read (read 23 Dec, 23 Nov-20 Dec) already planned at 12:52Z, 17:28Z, 20:28Z and 21:58Z on 25 Dec; th…",
-   "2026-12-26T01:58Z conversion +0: outcomes 28d to 25 Dec: 92 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries (unchanged since 15:52Z pass); owner's 25 Dec 22:22Z positioning word…"
+   "2026-12-26T03:12Z search +0: 26 Dec 03:2xZ: this launch carries the same Search Console read (read 23 Dec, 23 Nov-20 Dec) already planned at 12:52Z, 17:28Z, 20:28Z and 21:58Z on 25 Dec; th…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -87478,7 +87488,8 @@
    "words": "In the private table, row reclrKtKCPQDEom7D. Not here.",
    "means": "The audit session's reading, not his words. THREE THINGS, in the order a run meets them. (1) BEFORE ANY OTHER WORK read two rows of the private table: reclrKtKCPQDEom7D (his decisions of this date) and recPJ1yI1dDCIwwXf (a work order for the supervising session, which alone carries it out). A session that cannot read the table says so in its report and, until it can, posts, sends and merges nothing that those rows could change. (2) WHAT IS WRITTEN IN THIS REPOSITORY from this entry on (files, commit messages, pull request titles and descriptions, code comments): what was done and what was found. Item ids, times, counts, links checked, the texts that go out to the public, technical changes and their tests. NOT WRITTEN HERE: what the owner says (quoted or retold); plans for how the guide grows or earns; anything about the owner as a person (his work, addresses, accounts); exchanges between sessions about how the business is run. Each of those goes into the private table as a row, and this repository gets the row's id and nothing more. When unsure, the private table. Later entries in this list give a row id only. (3) TWO SITE PULL REQUESTS ARE READY FOR THE NEXT PACKAGE: #569 first, then #570 (stacked on it). The checks that were run are in each description. What changes after #570 is live is in ops/operator/NEXT.md, first note.",
    "applied": {
-    "supervising session": "2026-12-27T09:54Z: rows reclrKtKCPQDEom7D and recPJ1yI1dDCIwwXf read before any other work. This session's push tool runs ops/tools/public_guard.py on every commit before it is pushed, and --text on every comment and description before it is posted. #569 merged 09:51Z; #570 follows at the day block. The work order starts at the day block (in the owner's Chrome, by daylight in Chicago) and is recorded in that row."
+    "supervising session": "2026-12-27T09:54Z: rows reclrKtKCPQDEom7D and recPJ1yI1dDCIwwXf read before any other work. This session's push tool runs ops/tools/public_guard.py on every commit before it is pushed, and --text on every comment and description before it is posted. #569 merged 09:51Z; #570 follows at the day block. The work order starts at the day block (in the owner's Chrome, by daylight in Chicago) and is recorded in that row.",
+    "worker": "2026-12-27T13:0xZ (cse_014eaiSeGx9fkgA79Pr5YMAe): rows read in the private table before other work. Worker part: only the technical record is written here; ops/tools/public_guard.py runs before each push; nothing for #569 or #570 is the worker's."
    }
   },
   {
@@ -87490,7 +87501,8 @@
    "words": "In the private table, row rec4Z8bWQdvBnWK6R. Not here.",
    "means": "FOUR THINGS, in the order a run meets them. (1) Read the row before any other work. (2) Site pull request #570 is taken at head f0bc70c385 and at no earlier head, with the reader's verdict on that head (ACQ-1855). (3) This repository can be read by anyone: python3 ops/loopctl.py status shows what is written here and what is not (public_repository); the helper refuses a command whose text is of a private kind (exit 6, nothing written); python3 ops/tools/public_guard.py runs before every push and with --text FILE before anything is posted. Work goes on as before; only where such text is written changes. (4) For the site and for every text that goes out: no link, button, heading, row label, navigation item, page title or description says where the author works; it is said in a sentence of its own, marked as a disclosure, at the place it bears on (ROUTINE.md on the site branch).",
    "applied": {
-    "supervising session": "2026-12-27T09:54Z: row rec4Z8bWQdvBnWK6R read before any other work. #570 is taken at head f0bc70c385 only, with the reader's verdict on that head (ACQ-1855)."
+    "supervising session": "2026-12-27T09:54Z: row rec4Z8bWQdvBnWK6R read before any other work. #570 is taken at head f0bc70c385 only, with the reader's verdict on that head (ACQ-1855).",
+    "worker": "2026-12-27T13:0xZ (cse_014eaiSeGx9fkgA79Pr5YMAe): rows read in the private table before other work. Worker part: only the technical record is written here; ops/tools/public_guard.py runs before each push; nothing for #569 or #570 is the worker's."
    }
   }
  ],
