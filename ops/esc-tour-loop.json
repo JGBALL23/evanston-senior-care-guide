@@ -658,7 +658,7 @@
   },
   {
    "id": "ACQ-1890",
-   "task": "AT THE PACKAGE CUT OF 28 DEC: the publish batch branch claude/publish-batch-20261227-1 (head 530b1fb or later, from main 205e64c) holds TWENTY-TWO pages and has no PR, because the only open 'Publish batch' PR, #384, is line D and stands in controller/package/excluded. Eighteen were ported from drafts, each in its own 'Publish guide' commit from its verified drafts commit: observation status, SNF ABN, LTCH, Medicaid charges, trust account, falls, records, care plan, grievance, arbitration, charges and refunds, doctor visits, visiting, room changes, POLST, Veterans' Homes, showers, hospice. The tax deferral page was also ported from drafts. Three were built on the branch by the main-branch route because their rule is ILGA text: spouse at home (verified), staffing (verified), and burial or cremation, whose correction check is ACQ-1914. Do not package that page before ACQ-1914 says 'Corrections verified'; if it reopens, fix it or revert its two commits. RELATED is set within the batch, and several pages link to each other, so the batch ships whole. Checks: test.js 853/853, check-guides 14479/0, simple_first 383/383, quotecheck 182/182 on 22 pages at 6d80fef, and 5/5 on the burial page at 530b1fb; check-citations 18 dead, none on a batch page. Decide per ANNEX package: (a) open this branch as its own review PR against main and include it in the cut (recommended: #384 is a held owner-review page, not a batch for merging), or (b) another route the annex gives. Before opening, merge current main if it moved, rebuild, and rerun the suites and quotecheck on all 22.",
+   "task": "AT THE PACKAGE CUT OF 28 DEC: the publish batch branch claude/publish-batch-20261227-1 (head c71f49b or later, from main 205e64c) holds TWENTY-THREE pages and has no PR, because the only open 'Publish batch' PR, #384, is line D and stands in controller/package/excluded. Eighteen were ported from drafts, each in its own 'Publish guide' commit from its verified drafts commit: observation status, SNF ABN, LTCH, Medicaid charges, trust account, falls, records, care plan, grievance, arbitration, charges and refunds, doctor visits, visiting, room changes, POLST, Veterans' Homes, showers, hospice. The tax deferral page was also ported from drafts. Four were built on the branch by the main-branch route because their rule is ILGA text: spouse at home, staffing, and burial or cremation (all verified), and a deceased parent's medical records, whose review is ACQ-1915. Do not package that page until its packet ends in 'Corrections verified' or 'Verdict: publish-ready'; otherwise fix it, or revert its commit c71f49b. RELATED is set within the batch, and several pages link to each other, so the batch ships whole. Checks: test.js 853/853, check-guides 14479/0, simple_first 383/383, quotecheck 182/182 on 22 pages at 6d80fef, and 5/5 on the burial page at 530b1fb; check-citations 18 dead, none on a batch page. Decide per ANNEX package: (a) open this branch as its own review PR against main and include it in the cut (recommended: #384 is a held owner-review page, not a batch for merging), or (b) another route the annex gives. Before opening, merge current main if it moved, rebuild, and rerun the suites and quotecheck on all 22.",
    "workstream": "publish",
    "lane": "publish",
    "source": "followup",
@@ -50696,10 +50696,10 @@
     "verification:ops/reviews/illinois-who-decides-burial-cremation-family.md; batch 530b1fb"
    ],
    "time_s": {
-    "tasks": 6488,
+    "tasks": 6518,
     "planning": 193
    },
-   "mark_utc": "2026-12-27T21:26:21Z",
+   "mark_utc": "2026-12-27T21:26:51Z",
    "current": {
     "what": "plan:publish",
     "since_utc": "2026-12-27T20:54Z"
