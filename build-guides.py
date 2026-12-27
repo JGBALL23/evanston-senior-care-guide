@@ -16867,7 +16867,7 @@ GUIDES = [
                 "of your case.&rdquo; If you disagree that your parent&rsquo;s condition has improved "
                 "enough to end eligibility, ask the hospice for the notice that explains the right to "
                 "an expedited review by a BFCC-QIO; the booklet says that if you don&rsquo;t get this "
-                "notice, ask for it, and that it lists the BFCC-QIO&rsquo;s contact information. The "
+                "notice, ask for it, and that it lists the BFCC-QIO&rsquo;s contact information. "
                 "Medicare.gov&rsquo;s hospice page also says: &ldquo;If your doctor determines your life "
                 "expectancy is no longer 6 months or less, the hospice may discharge you until your "
                 "doctor certifies again that you&rsquo;re terminally ill (with a life expectancy of 6 "
