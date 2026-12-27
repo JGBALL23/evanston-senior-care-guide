@@ -1,7 +1,5 @@
 /* PAY PLAN, stage 2 of 3, part 2: the screens. It replaces the old
    five-card payment navigator in the same place (#paying-nav-widget).
-   Brief: ops/proposals/pay-plan-brief-2026-12-12.md (version 2) on the
-   ops/operator-state branch.
 
    Four questions, none about money: the kind of help, marriage, military
    service, and what the person already has. Nothing is typed (no input
@@ -118,14 +116,14 @@
       '<span class="paynav__gist">' + esc(r.gist) + '</span>' + tag + '</summary>' +
       '<div class="more-body">' + local + parts +
       (links ? '<p class="paynav__links">' + links + '</p>' : '') + '</div></details>' +
-      /* Round 2, R3(a): on paper nobody can tap. A closed option prints its
+      /* On paper nobody can tap. A closed option prints its
          "How to start" under its name and gist (print only). */
       '<p class="paynav__print-start" data-print-start="' + esc(r.id) + '"><strong>How to start:</strong> ' + esc(r.parts.start) +
-      /* Reader check of e71b74f, P1: the paper names the guide's address. */
+      /* The paper names the guide's address. */
       (r.guide ? ' Our guide: ' + esc(data.print.site + r.guide) : '') + '</p>';
   }
 
-  /* M3: a call says what it can check and, when several doors share the
+  /* A call says what it can check and, when several doors share the
      line, whom to ask for about which options. The first call is shown in
      full; later calls are rows that open, with name and number visible. */
   function renderCall(c, first) {
@@ -160,7 +158,7 @@
     const li = (arr, fn) => arr.length ? '<ul class="paynav__list">' + arr.map(fn).join("") + '</ul>' : "";
     const also = plan.also.length ? '<details class="more paynav__aside" data-block="also"><summary>Also worth asking about (' + plan.also.length + ')</summary><div class="more-body">' +
       li(plan.also, (a) => '<li>' + esc(a.text) + ' ' + [guideLink(a.guide, "Our guide"), officialLink(a.official)].filter(Boolean).join(" ") + '</li>') + '</div></details>' : "";
-    /* M2: short lists that are not a next step are closed rows that open. */
+    /* Short lists that are not a next step are closed rows that open. */
     const together = plan.together.length ? '<details class="more paynav__aside" data-block="together"><summary>What can be used together (' + plan.together.length + ')</summary><div class="more-body">' +
       li(plan.together, (p) => '<li>' + esc(p.text) + '</li>') + '</div></details>' : "";
     const cautions = '<section class="paynav__block" data-block="cautions"><h4>Before you sign or pay anyone</h4>' +
@@ -193,7 +191,7 @@
       '<button type="button" class="paynav__back" data-pay-back>&larr; Back</button>' +
       '<button type="button" class="paynav__restart" data-pay-restart>Start again</button></div>' +
       data.print.footer.map((f) => '<p class="paynav__fine">' + esc(f) + '</p>').join("") +
-      /* P1: on paper, where the site and its pages are. */
+      /* On paper, where the site and its pages are. */
       '<p class="paynav__print-site">' + esc(data.print.site_line) + '</p>';
   }
 
@@ -277,7 +275,7 @@
     render(true);
     return true;
   }
-  /* Round 2, R3: the printed plan stands on its own. The calls, the first
+  /* The printed plan stands on its own. The calls, the first
      option and the short lists ("Also worth asking about", "What can be used
      together", "What will not pay", the dispute row) print open; every other
      option prints its row with its "How to start"; what the visitor had

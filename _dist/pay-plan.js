@@ -136,7 +136,7 @@
       main.push(r);
     }
 
-    /* NOT SURE (supervising review, 13 Dec, M10): when the kind of help is
+    /* NOT SURE: when the kind of help is
        "Not sure", only what the person already has and the broad programs,
        at most caps.not_sure_main, and a line that asks for the first answer. */
     const notSure = answers.care === "unsure";
@@ -145,7 +145,7 @@
     const shown = listed.slice(0, caps.main_list);
     const overflow = notSure ? [] : listed.slice(caps.main_list);
 
-    /* THE CALLS (M3). Doors that share one telephone number are one call,
+    /* THE CALLS. Doors that share one telephone number are one call,
        named after the line, with one "Ask for" line per door behind it.
        Every call lists the options on this plan that it can check. Order:
        the call behind the first option comes first; after a hospital stay
@@ -156,8 +156,8 @@
     const calls = [];
     shown.forEach((r, i) => {
       /* What the person already has is started with its own insurer, plan
-         or care team (M3(d)), not through these calls; nor is what no call
-         can check (round 2, R2: the questions to ask before signing). */
+         or care team, not through these calls; nor is what no call
+         can check (the questions to ask before signing). */
       if (r.own_first || r.no_call || callRules.not_a_call.includes(r.door)) return;
       const d = data.doors.find((x) => x.id === r.door);
       if (!d) return;
@@ -210,7 +210,7 @@
       call: r.door, guide: r.guide, official: r.official
     }));
 
-    /* M3(d): when the first option is something the person already has and
+    /* When the first option is something the person already has and
        its first step is not a call to a door, say so above the calls. */
     const lead = shown[0];
     const first_use = lead && lead.own_first
@@ -237,7 +237,7 @@
         .filter((g) => g.resources.length),
       also,
       together: data.pairs.filter((p) => ids.has(p.a) && ids.has(p.b)).map((p) => ({ kind: p.kind, text: fill(p.text, F) })),
-      /* Round 2, R1: a caution with `show` reaches only those answers. */
+      /* A caution with `show` reaches only those answers. */
       cautions: data.cautions.filter((c) => matches(c.show, answers)).map((c) => ({ id: c.id, text: fill(c.text, F), guide: c.guide })),
       will_not_pay: data.will_not_pay.filter((w) => matches(w.show, answers) && (!w.only_with || also.some((a) => a.id === w.only_with) || ids.has(w.only_with)))
         .map((w) => ({ id: w.id, text: fill(w.text, F), guide: w.guide })),

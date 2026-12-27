@@ -2912,5 +2912,99 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
      mt.indexOf("It is never used for a rule, a statistic or a statement of law.") !== -1));
 })();
 
+(function servedCommentsSayWhatTheCodeDoes() {
+  /* Every comment in a served .html, .js or .css file reaches every visitor's
+     browser. A comment there says what the code does and why, in technical
+     terms. It does not say who asked for, decided or reviewed something, and
+     it carries no work-tracking reference: no session id, no task or project
+     id, no pull request number, no review-round label and no path of the
+     operations branch. privacy.html is held out: its source carries one long
+     change-log comment whose rewording is decided apart from this check
+     (a change to that file must leave it byte-identical to
+     staged/privacy.html). */
+  const HELD_OUT = ["privacy.html"];
+  const WORDING = [
+    /\bESCG worker\b/i, /\b(?:audit|supervising|worker|operator) session\b/i, /\bcse_[A-Za-z0-9]{6,}/,
+    /\bACQ-\d+/, /\bPJ\d+\b/, /\bpull request\s*#?\d+/i, /\bPR\s*#\d+/, /\breview PR\b/i,
+    /(?:^|[\s(])ops\//, /\boperator-state\b/, /\bthe owner\b/i, /\bowner['\u2019]s\b/i, /\bJoseph\b/,
+    /\b(?:supervising|independent) review\b/i, /\breader check\b/i, /\bround \d+, R\d/i, /\bfamily walk\b/i,
+    /\bproposal of \d/i, /\bapproved (?:by|fix|fixes|change|changes|on \d)/i, /\b(?:three|two|four|\d+) approved\b/i, /\bworkflow #\d/i, /\bbrief:/i, /\bdrafts branch\b/i, /(?:^|[\s(*])(?:M|S|P|R)\d{1,2}(?:\([a-z]\))?(?=[:),])/,
+  ];
+  /* The comments of a script: a scanner that skips strings, template
+     literals and regular-expression literals, so that "//" inside a URL or
+     a pattern is not taken for a comment. */
+  const jsComments = (src) => {
+    const out = [];
+    let i = 0, prev = "";
+    const n = src.length;
+    while (i < n) {
+      const c = src[i];
+      if (c === "\"" || c === "'" || c === "`") {
+        let j = i + 1;
+        while (j < n && src[j] !== c) { if (src[j] === "\\") j++; j++; }
+        i = j + 1; prev = "a"; continue;
+      }
+      if (src.startsWith("//", i)) {
+        let j = src.indexOf("\n", i); if (j < 0) j = n;
+        out.push(src.slice(i, j)); i = j; continue;
+      }
+      if (src.startsWith("/*", i)) {
+        let j = src.indexOf("*/", i + 2); j = j < 0 ? n : j + 2;
+        out.push(src.slice(i, j)); i = j; continue;
+      }
+      if (c === "/" && (prev === "" || "(,=:[!&|?{};+-*%<>~^".indexOf(prev) !== -1)) {
+        let j = i + 1, cls = false;
+        while (j < n && src[j] !== "\n" && (cls || src[j] !== "/")) {
+          if (src[j] === "\\") j++;
+          else if (src[j] === "[") cls = true;
+          else if (src[j] === "]") cls = false;
+          j++;
+        }
+        i = j + 1; prev = "a"; continue;
+      }
+      if (!/\s/.test(c)) prev = /[A-Za-z0-9_$)\]]/.test(c) ? "a" : c;
+      i++;
+    }
+    return out;
+  };
+  const htmlComments = (src) => (src.match(/<!--[\s\S]*?-->/g) || []);
+  const cssComments = (src) => (src.match(/\/\*[\s\S]*?\*\//g) || []);
+  const offending = (comments) => comments.filter((t) => WORDING.some((re) => re.test(t)));
+  /* The check must be able to fail. */
+  check("served comments: the wording check catches what it is meant to catch",
+    offending(jsComments("const a = 1; /* Sibling share (ESCG worker ACQ-1044). */")).length === 1 &&
+    offending(jsComments("// 12 Dec 2026 (pull request 256, review)\nlet b;")).length === 1 &&
+    offending(jsComments("/* Brief: ops/proposals/x.md */")).length === 1 &&
+    offending(jsComments("/* Round 2, R3: the printed plan */ /* M3: a call */")).length === 2 &&
+    offending(htmlComments("<p>x</p><!-- the owner decided this -->")).length === 1 &&
+    offending(htmlComments("<!-- ==== NAVIGATOR (WORKFLOW #5) ==== -->")).length === 1 &&
+    offending(jsComments("/* Brief: version 2 of the plan */")).length === 1 &&
+    offending(jsComments("/* specification on the drafts branch */")).length === 1 &&
+    offending(jsComments("const u = \"https://x.org/ops/a\"; const r = /ACQ-1/; /* plain note */")).length === 0 &&
+    offending(cssComments(".a { color: red; } /* Pay plan, supervising review round 1 */")).length === 1 &&
+    offending(cssComments(".a { color: red; } /* the bar stays above the fold */")).length === 0 &&
+    offending(jsComments("/* approved by the team */")).length === 1 &&
+    offending(jsComments("/* the three approved here */")).length === 1 &&
+    offending(jsComments("/* not an approved source host */")).length === 0 &&
+    offending(htmlComments("<!-- ============ NAV ============ -->")).length === 0);
+  const walkServed = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walkServed(path.join(d, e.name)) : (/\.(html|js|css)$/.test(e.name) ? [path.join(d, e.name)] : []));
+  const files = walkServed(DIST).map((f) => path.relative(DIST, f).split(path.sep).join("/"))
+    .filter((f) => HELD_OUT.indexOf(f) === -1);
+  const found = [];
+  const scanned = { html: 0, js: 0, css: 0 };
+  files.forEach((f) => {
+    const src = read(path.join(DIST, f));
+    const comments = /\.js$/.test(f) ? jsComments(src) : /\.css$/.test(f) ? cssComments(src) : htmlComments(src);
+    scanned[f.split(".").pop()] += comments.length;
+    offending(comments).forEach((t) => found.push(f + ": " + t.slice(0, 80).replace(/\s+/g, " ")));
+  });
+  check("served comments: the scan reads the comments of styles.css, app.js and index.html",
+    files.indexOf("styles.css") !== -1 && files.indexOf("app.js") !== -1 && files.indexOf("index.html") !== -1 &&
+    scanned.css > 50 && scanned.js > 50 && scanned.html > 5, JSON.stringify(scanned));
+  check("served comments: no comment in a served .html, .js or .css file says who asked, decided or reviewed, or carries a work-tracking reference",
+    files.length > 100 && found.length === 0, found.slice(0, 5).join(" | ") + (found.length > 5 ? " | +" + (found.length - 5) : ""));
+})();
+
 console.log("\n  " + pass + " passed, " + fail + " failed   (" + (pass + fail) + " checks)");
 process.exit(fail === 0 ? 0 : 1);

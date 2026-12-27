@@ -1,6 +1,4 @@
-/* calc.js: the care cost calculator on /guides/senior-care-cost-calculator/
-   (ESCG worker, project PJ09, 30 Nov 2026; specification in
-   research/care-cost-calculator.md on the drafts branch).
+/* calc.js: the care cost calculator on /guides/senior-care-cost-calculator/.
 
    Everything happens in the visitor's browser. Nothing entered is stored,
    sent or counted: no network request, no beacon, no cookie, no storage.
