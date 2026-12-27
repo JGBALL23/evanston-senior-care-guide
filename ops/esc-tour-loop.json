@@ -654,7 +654,7 @@
    "done_when": "ops/research/build-order-3-2026-12-27.md holds the rows with their sources and reasons, and the first pages from it are in a publish batch with their readers' checks; the ledger entry shows the count built against the count of rows.",
    "status": "ready",
    "found_utc": "2026-12-27T18:03Z",
-   "note": "27 Dec 21:2xZ, cse_014eaiScboASAMpJ8PTKB1Qe: STEP 2 continued. Built and passed through independent readers: rows 6, 8, 9, 10, 16, 17+24, 18+34, 23, 25 and 32+33 on drafts, and rows 7, 11 and 37 on the publish batch branch by the main-branch route. Dropped as near-duplicates of live pages: rows 4 and 26. Row 14 waits for an official text. Row 15 is mostly covered by independent-living-evanston, and www.ilga.gov refuses this environment. Still open: ILGA-only rows 27 (SSA host), 29-31 (surrogate act, partly covered live), 36 (SSA), 38, 39 (records after death: no allowed source opened) and 40, each to be checked for coverage first. All pages wait in the batch (ACQ-1890). | 27 Dec 21:5xZ, cse_014eaiSdzYvW9x7Knqvx7joa: the remaining rows (27, 29-31, 36, 38, 39, 40) checked for their official sources from this environment: www.ilga.gov and ftp.ilga.gov give no connection, www.ssa.gov and www.cookcountyassessoril.gov (row 38's only source) answer 403. No page can be built without its official text opened the same day, so nothing was built; per the procedure the refusal is recorded, not routed around. The rows stay open for a session that can open these hosts. | 27 Dec 22:2xZ, cse_014eaiSbZ8Q3oTBooDGhNwdH: www.cookcountyassessoril.gov now answers 200 (browser user agent) and its Senior Freeze FAQ states row 38's rule. The drafts gate admits neither it nor ilga.gov; main's gate admits ilga.gov, and under the owner's source rule of 15 Dec 2026 an agency's own site may be added for its own programme (as medicaid.gov, ACQ-1151, and chicago.gov, ACQ-1212). So row 38 is buildable by the main-branch route with the Assessor host added for its own exemptions; the ILGA rows still need a session that can open ilga.gov; row 36 needs ssa.gov. A search of illinois.gov found no page stating row 38's or 39's rule. Built row 38 as cook-county-senior-exemption-parent-died on claude/publish-batch-20261227-1, commit f86db07 (cookcountyassessoril.gov added to PRIMARY_HOSTS, NAMED and the sourcing page; listed under 'Tests changed' in the commit body); test.js 853/853, check-guides 14631/0, simple_first 383/383, quotecheck 5/5; reader task ACQ-1919. The batch now holds 24 pages."
+   "note": "27 Dec 21:2xZ, cse_014eaiScboASAMpJ8PTKB1Qe: STEP 2 continued. Built and passed through independent readers: rows 6, 8, 9, 10, 16, 17+24, 18+34, 23, 25 and 32+33 on drafts, and rows 7, 11 and 37 on the publish batch branch by the main-branch route. Dropped as near-duplicates of live pages: rows 4 and 26. Row 14 waits for an official text. Row 15 is mostly covered by independent-living-evanston, and www.ilga.gov refuses this environment. Still open: ILGA-only rows 27 (SSA host), 29-31 (surrogate act, partly covered live), 36 (SSA), 38, 39 (records after death: no allowed source opened) and 40, each to be checked for coverage first. All pages wait in the batch (ACQ-1890). | 27 Dec 21:5xZ, cse_014eaiSdzYvW9x7Knqvx7joa: the remaining rows (27, 29-31, 36, 38, 39, 40) checked for their official sources from this environment: www.ilga.gov and ftp.ilga.gov give no connection, www.ssa.gov and www.cookcountyassessoril.gov (row 38's only source) answer 403. No page can be built without its official text opened the same day, so nothing was built; per the procedure the refusal is recorded, not routed around. The rows stay open for a session that can open these hosts. | 27 Dec 22:2xZ, cse_014eaiSbZ8Q3oTBooDGhNwdH: www.cookcountyassessoril.gov now answers 200 (browser user agent) and its Senior Freeze FAQ states row 38's rule. The drafts gate admits neither it nor ilga.gov; main's gate admits ilga.gov, and under the owner's source rule of 15 Dec 2026 an agency's own site may be added for its own programme (as medicaid.gov, ACQ-1151, and chicago.gov, ACQ-1212). So row 38 is buildable by the main-branch route with the Assessor host added for its own exemptions; the ILGA rows still need a session that can open ilga.gov; row 36 needs ssa.gov. A search of illinois.gov found no page stating row 38's or 39's rule. Built row 38 as cook-county-senior-exemption-parent-died on claude/publish-batch-20261227-1, commit f86db07 (cookcountyassessoril.gov added to PRIMARY_HOSTS, NAMED and the sourcing page; listed under 'Tests changed' in the commit body); test.js 853/853, check-guides 14631/0, simple_first 383/383, quotecheck 5/5; reader task ACQ-1919. The batch now holds 24 pages. | 27 Dec 23:2xZ, cse_014eaiSbCEZCXtdGonSz9XaM: secure.ssa.gov (SSA's POMS) answers 200 here, though www.ssa.gov answers 403. Under the owner's source rule of 15 Dec 2026 (an agency's own site for its own programmes) ssa.gov was added to PRIMARY_HOSTS and NAMED on the batch branch, listed under 'Tests changed'. Built by the main-branch route on claude/publish-batch-20261227-1: row 36 as social-security-payment-after-parent-died (fb8a61f; corrected f42a89b and 905c406; review and two checks by reader agents, verified) and row 27 as nursing-home-social-security-payee-family (ea9f103; corrected 088955b; reviewed and verified), from POMS only; row 27's Illinois statute (ftp.ilga.gov) still cannot be opened, and the page says it does not set out Illinois rules. Still open: ILGA-only rows 29-31, 39 (checked earlier) and 40. The batch now holds 26 pages."
   },
   {
    "id": "ACQ-1890",
@@ -671,22 +671,7 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-28T14:00Z",
    "found_utc": "2026-12-27T20:00Z",
-   "note": "27 Dec 22:3xZ, cse_014eaiSbZ8Q3oTBooDGhNwdH: a 24th page joined the branch, cook-county-senior-exemption-parent-died (f86db07, corrected a37af17, reviewed and corrections verified; packet ops/reviews/cook-county-senior-exemption-parent-died.md). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain cookcountyassessoril.gov, and the sourcing page names the Cook County Assessor, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the two SRC entries and the guide. Head now a37af17; test.js 853/853, check-guides 14631/0, simple_first 383/383."
-  },
-  {
-   "id": "ACQ-1925",
-   "task": "Verify the corrections to social-security-payment-after-parent-died",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:social-security-payment-after-parent-died:905c406",
-   "priority": 1,
-   "evidence": "correction commit 905c406 on claude/publish-batch-20261227-1",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-27T23:10Z"
+   "note": "27 Dec 22:3xZ, cse_014eaiSbZ8Q3oTBooDGhNwdH: a 24th page joined the branch, cook-county-senior-exemption-parent-died (f86db07, corrected a37af17, reviewed and corrections verified; packet ops/reviews/cook-county-senior-exemption-parent-died.md). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain cookcountyassessoril.gov, and the sourcing page names the Cook County Assessor, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the two SRC entries and the guide. Head now a37af17; test.js 853/853, check-guides 14631/0, simple_first 383/383. | 27 Dec 23:2xZ, cse_014eaiSbCEZCXtdGonSz9XaM: pages 25 and 26 joined the branch: social-security-payment-after-parent-died (fb8a61f, corrected f42a89b, 905c406) and nursing-home-social-security-payee-family (ea9f103, corrected 088955b), each reviewed and its corrections verified (packets under ops/reviews/). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain ssa.gov, and the sourcing page names the Social Security Administration, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the SSA SRC entries and the two guides. Head now 905c406; test.js 853/853, check-guides 14783/0, simple_first 383/383. Main has moved since the branch was cut (#576 merged): merge main and rebuild before opening."
   }
  ],
  "completed": [
@@ -49819,6 +49804,31 @@
     "ref": "ops/reviews/social-security-payment-after-parent-died.md"
    },
    "done_utc": "2026-12-27T23:10Z"
+  },
+  {
+   "id": "ACQ-1925",
+   "task": "Verify the corrections to social-security-payment-after-parent-died",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:social-security-payment-after-parent-died:905c406",
+   "priority": 1,
+   "evidence": "correction commit 905c406 on claude/publish-batch-20261227-1",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-27T23:10Z",
+   "result": "Reader agent checked the one sentence 905c406 changed in social-security-payment-after-parent-died (intercepted final payment): matches GN 02408.650 D.3 in scope; 5/5 quotations found. Corrections verified.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/social-security-payment-after-parent-died.md"
+   },
+   "done_utc": "2026-12-27T23:11Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -49829,7 +49839,7 @@
   "picked": "ACQ-1918 done, ACQ-1919 done, ACQ-1920 done, ACQ-1869 ready (rows blocked by unreachable hosts)",
   "why": "Worked: #576 reader confirmation done (ready at cd6abc9e5f); rule-question row 38 page built, reviewed, corrected and verified in the batch; stopped: no-worthwhile-work; resume: ilga.gov reachable, new GSC read or 28 Dec package cut"
  },
- "last_verified_action": "ACQ-1923 done 2026-12-27T23:10Z: Reader agent checked the 8 sentences f42a89b changed in social-security-payment-after-parent-died: 7 match their sources' scope; 1 reopened (the intercepted fi…",
+ "last_verified_action": "ACQ-1925 done 2026-12-27T23:11Z: Reader agent checked the one sentence 905c406 changed in social-security-payment-after-parent-died (intercepted final payment): matches GN 02408.650 D.3 in sco…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -50927,25 +50937,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbCEZCXtdGonSz9XaM",
-   "utc": "2026-12-27T23:10Z",
+   "utc": "2026-12-27T23:11Z",
    "since_utc": "2026-12-27T22:42Z",
    "stock_ready_start": 65,
-   "productive_min": 17,
+   "productive_min": 19,
    "deliverables": [
     "review_packet:ops/reviews/social-security-payment-after-parent-died.md",
     "review_packet:ops/reviews/nursing-home-social-security-payee-family.md",
     "verification:ops/reviews/nursing-home-social-security-payee-family.md",
+    "verification:ops/reviews/social-security-payment-after-parent-died.md",
     "verification:ops/reviews/social-security-payment-after-parent-died.md"
    ],
    "time_s": {
-    "tasks": 1625,
+    "tasks": 1711,
     "planning": 64
    },
-   "mark_utc": "2026-12-27T23:10:09Z",
-   "current": {
-    "what": "ACQ-1925",
-    "since_utc": "2026-12-27T23:10Z"
-   }
+   "mark_utc": "2026-12-27T23:11:35Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"

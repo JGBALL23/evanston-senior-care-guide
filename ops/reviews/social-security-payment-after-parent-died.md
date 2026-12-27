@@ -73,3 +73,13 @@ Commit f42a89b, branch claude/publish-batch-20261227-1, read in /tmp/reader-soci
 Reopened: the intercepted-payment sentence ("Social Security may also stop a final payment on its way to the bank, even if it was due; the manual says an underpayment is then due.") must say the underpayment is due only if that final payment was due (GN 02408.650 D.3); replace with "Social Security may also stop a final payment on its way to the bank, even if it was due; if that payment was due, the manual says an underpayment is due."
 Reader: agent in cse_014eaiSbCEZCXtdGonSz9XaM
 Corrections applied: claude/publish-batch-20261227-1 905c406, 2026-12-27, cse_014eaiSbCEZCXtdGonSz9XaM (the reopened intercepted-payment sentence, in the reader's wording)
+
+## Reader check 2026-12-27
+
+Commit 905c406, branch claude/publish-batch-20261227-1, read in /tmp/reader-social-security-payment-after-parent-died-v2. The commit changes one sentence (in _dist and build-guides.py, identical text) and no link. quotecheck.py: 5 quotations, 5 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 3 cited pages, 0 unreadable. I fetched GN 02408.650 myself (HTTP 200 today) and read D.3.
+
+- "Social Security may also stop a final payment on its way to the bank, even if it was due; if that payment was due, the manual says an underpayment is due." / GN 02408.650 D.3, "EFT intercept (internal intercept)": "In certain situations, including death of the beneficiary, SSA intercepts the payment as it is on its way to Treasury. The payment never reaches the FI, even if it is due." and "When the FI, the estate, or a survivor reports nonreceipt of a final payment that was due the beneficiary, check the PHUS to see if the payment has been returned. When the return reason is EI, explain that the payment was automatically intercepted at SSA and an underpayment is due." / same scope (Title II direct deposit; underpayment now limited to an intercepted final payment that was due; wording is the reader's corrected sentence exactly).
+
+Corrections verified
+Corrections verified: 2026-12-27, reader agent in cse_014eaiSbCEZCXtdGonSz9XaM
+Reader: agent in cse_014eaiSbCEZCXtdGonSz9XaM
