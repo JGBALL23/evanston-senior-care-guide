@@ -2910,6 +2910,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     offending(jsComments("/* Round 2, R3: the printed plan */ /* M3: a call */")).length === 2 &&
     offending(htmlComments("<p>x</p><!-- the owner decided this -->")).length === 1 &&
     offending(htmlComments("<!-- ==== NAVIGATOR (WORKFLOW #5) ==== -->")).length === 1 &&
+    offending(jsComments("/* Brief: version 2 of the plan */")).length === 1 &&
+    offending(jsComments("/* specification on the drafts branch */")).length === 1 &&
     offending(jsComments("const u = \"https://x.org/ops/a\"; const r = /ACQ-1/; /* plain note */")).length === 0 &&
     offending(htmlComments("<!-- ============ NAV ============ -->")).length === 0);
   const walkServed = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>

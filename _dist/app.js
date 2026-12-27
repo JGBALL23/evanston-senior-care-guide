@@ -39,7 +39,7 @@ const FUNNEL = {
   guideAssessment: "/t/guide-choice-assessment.txt",
   guideTour:       "/t/guide-choice-tour.txt",
   directFormView:  "/t/direct-inquiry-form-view.txt",
-  /* The third pathway from a guide : the payment navigator.
+  /* The third pathway from a guide: the payment navigator.
      Counted apart from the two above so a reader who came to compare
      funding routes is never mistaken for one who chose the assessment. */
   guidePay:        "/t/guide-choice-pay.txt",
