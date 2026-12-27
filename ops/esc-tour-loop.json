@@ -50967,7 +50967,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbCEZCXtdGonSz9XaM",
-   "utc": "2026-12-27T23:11Z",
+   "utc": "2026-12-27T23:12Z",
    "since_utc": "2026-12-27T22:42Z",
    "stock_ready_start": 65,
    "productive_min": 19,
@@ -50980,9 +50980,13 @@
    ],
    "time_s": {
     "tasks": 1711,
-    "planning": 64
+    "planning": 138
    },
-   "mark_utc": "2026-12-27T23:11:35Z"
+   "mark_utc": "2026-12-27T23:12:49Z",
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-27T23:12Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
@@ -62391,10 +62395,10 @@
     ],
     "owner_open": 13,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T20:54Z",
-    "last_plan_result": "Looked at the build lane against the open play ILLINOIS-RULE-QUESTIONS. Its remaining work is the unbuilt rows of research/rule-question-build-order-3.md, which ACQ-1869 (ready) already holds; 10 pages were built and read from it this session. Rows still open and buildable from allowed hosts: 26 (M…",
+    "last_planned_utc": "2026-12-27T23:12Z",
+    "last_plan_result": "27 Dec 23:2xZ: candidates from Search Console queries on file and the build order: every query with impressions maps to a live guide or a queued task; build order 3's remaining rows (29-31, 39, 40) are its own task ACQ-1869 and need ilga.gov, which gives no connection from this environment; rows 36…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiScboASAMpJ8PTKB1Qe"
+    "last_plan_run": "cse_014eaiSbCEZCXtdGonSz9XaM"
    },
    {
     "id": "publish",
@@ -62453,9 +62457,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T17:37Z",
-    "last_plan_result": "27 Dec 17:4xZ: the fire payload's Search Console read (period to 20 Dec) checked again for queries with impressions and no click: the Medicare and assisted living family (does-medicare-pay-for-senior-care 969 impressions, 0 clicks, position 45.7) is covered by the split pages of #522 (play PAYER-PA…",
-    "last_plan_run": "cse_014eaiSaYYeVoSfcHphYF8sS"
+    "last_planned_utc": "2026-12-27T23:12Z",
+    "last_plan_result": "27 Dec 23:2xZ: crawl of the live sitemap (167 URLs, all 200): one h1 each, canonical matches, no noindex, no duplicate titles; only /guides/ (desc 167 chars) and /for-organizations/ (203) run past 160 and /privacy.html has no description, none a page with search demand: fails gate (4)/(6) as cosmet…",
+    "last_plan_run": "cse_014eaiSbCEZCXtdGonSz9XaM"
    },
    {
     "id": "technical",
@@ -62985,6 +62989,8 @@
    }
   ],
   "log": [
+   "2026-12-27T23:12Z build +0: 27 Dec 23:2xZ: candidates from Search Console queries on file and the build order: every query with impressions maps to a live guide or a queued task; build or…",
+   "2026-12-27T23:12Z search +0: 27 Dec 23:2xZ: crawl of the live sitemap (167 URLs, all 200): one h1 each, canonical matches, no noindex, no duplicate titles; only /guides/ (desc 167 chars) a…",
    "2026-12-27T20:54Z publish +0: Publish lane: the 18 reader-passed pages are on branch claude/publish-batch-20261227-1 (e7755df). ACQ-1890 (waiting until the 28 Dec cut) holds the one decisio…",
    "2026-12-27T20:54Z build +0: Looked at the build lane against the open play ILLINOIS-RULE-QUESTIONS. Its remaining work is the unbuilt rows of research/rule-question-build-order-3.md, whic…",
    "2026-12-27T17:37Z build +0: 27 Dec 17:4xZ: this session built two review PRs (#574 served script comments, #575 served stylesheet comments, both reader-verified). No new demand evidence s…",
@@ -63022,9 +63028,7 @@
    "2026-12-26T19:58Z search +0: Read the Make Search Console payload (read 23 Dec, 23 Nov-20 Dec; already on file as search_console row of 23 Dec) and the live titles/descriptions of the thre…",
    "2026-12-26T18:21Z distribution +0: Distribution map: 6 act items are all old handoffs already prepared (W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry); no new m…",
    "2026-12-26T18:21Z search +0: Search Console 23 Nov-20 Dec (fire payload) checked against live titles: the local choosing searches are ACQ-1840/PR #564; the largest statewide cluster (Medic…",
-   "2026-12-26T17:47Z technical +0: 26 Dec 17:5xZ, after today's 14:06Z package merge (#556): live sitemap 166 URLs all 200; 19 linked non-sitemap internal targets all 200; robots ok; sitemap equ…",
-   "2026-12-26T16:51Z publish +0: 26 Dec 17:1xZ: matched every ops/reviews packet marked publish-ready against the live sitemap (166 URLs) and the 38 open pull requests. 18 not in the sitemap: …",
-   "2026-12-26T16:50Z search +0: 26 Dec 17:0xZ: crawled all 166 sitemap URLs live: every one 200, self-canonical, one h1, a description, structured data, no noindex, no duplicate titles; 165 o…"
+   "2026-12-26T17:47Z technical +0: 26 Dec 17:5xZ, after today's 14:06Z package merge (#556): live sitemap 166 URLs all 200; 19 linked non-sitemap internal targets all 200; robots ok; sitemap equ…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
