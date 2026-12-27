@@ -37,6 +37,27 @@ def section(item):
     m = re.search(r'^##[^\n]*' + re.escape(item['tag']) + r'\b.*?(?=^## |\Z)', t, re.S | re.M)
     return m.group(0) if m else ''
 
+def outgoing(item):
+    """The text that would go out: the item's own text, or the fenced text of its section in its proposal file,
+    or that file's '## Text' part. None when no text is found (the caller reports it; it is not a pass)."""
+    b = item.get('text') or item.get('body')
+    if isinstance(b, str) and b.strip(): return b
+    if not item.get('file'): return None
+    sec = section(item)
+    if not sec:
+        try: t = open(os.path.join(ROOT, item['file']), encoding='utf-8').read()
+        except Exception: return None
+        m = re.search(r'^## Text[^
+]*
+(.*?)(?=^## |^_ESCG|\Z)', t, re.S | re.M)
+        if m and m.group(1).strip(): return m.group(1)
+        sec = t
+    blocks = re.findall(r'', sec, re.S)
+    return '
+
+'.join(blocks) if blocks else None
+
+
 def main():
     until = sys.argv[sys.argv.index('--until') + 1] if '--until' in sys.argv else '9999'
     quotes = '--quotes' in sys.argv
@@ -76,13 +97,18 @@ def main():
     # living community is never 'ready': his employment bears on it, and it is his decision (22 Dec).
     sys.path.insert(0, os.path.join(ROOT, 'ops', 'operator'))
     import disclosure_check as D
-    KIND = {'post_text': 'fb', 'email_draft': 'email', 'form_message': 'form', 'reply_draft': 'reply'}
+    KIND = {'post_text': 'fb', 'email_draft': 'email', 'form_message': 'form', 'reply_draft': 'reply',
+            'followup_draft': 'email', 'newsletter_item': 'email'}
     seen = {r['tag']: r for r in out}
+    read, unread = 0, []
     for i in g['ready']:
         if not isinstance(i, dict) or i.get('status') != 'ready' or i.get('type') not in KIND: continue
-        body = i.get('text') or i.get('body')
+        body = outgoing(i)
         probs = []
-        if isinstance(body, str) and not i.get('material'):
+        if body is None:
+            unread.append(i.get('tag'))          # said in the output: a text that was not read has not passed
+        elif not i.get('material'):
+            read += 1
             probs = [p for p in D.check(body, KIND[i['type']], i.get('credibility'))
                      if 'employ' in p or 'tour request' in p or 'Westminster' in p]
         if i.get('class') == 'senior living community':
@@ -93,7 +119,8 @@ def main():
                 r = {'tag': i.get('tag'), 'problems': []}; out.append(r); seen[i.get('tag')] = r
             r['problems'] += probs
     bad = [r for r in out if r['problems']]
-    print(json.dumps({'checked': len(out), 'with_problems': len(bad), 'items': bad}, indent=1, ensure_ascii=False))
+    print(json.dumps({'checked': len(out), 'with_problems': len(bad), 'items': bad,
+                      'employment_rule': {'texts_read': read, 'texts_not_found': unread}}, indent=1, ensure_ascii=False))
     sys.exit(1 if bad else 0)
 
 if __name__ == '__main__':

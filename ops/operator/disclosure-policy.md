@@ -27,7 +27,9 @@ Section 2 below was carried out as "the employment sentence stands wherever a te
 8. **A group's tag.** Where a rule asks a member to tag a tie to what he links, the tie is to his own guide: `#affiliated`. `#employed` is not used. If a rule's own words would require naming the employer for a post, the post is not made in that group. Section 2.5 is read so.
 9. **The checks hold it, and a session does not get round a failing check.** `ops/operator/disclosure_check.py` fails a prepared text that names the employer, carries the sentence, uses `#employed` or links the tour request; `ops/tools/stock_check.py` runs it over everything that is ready. On the site, `check-guides.js` lists the only pages that may name the employer or link the tour request, and `tools/test_printables_general.py` reads every printable. Adding a name to a list, or the sentence to a text, to make a check pass is the one thing not to do.
 
-What was sent or posted before 27 Dec 01:56 UTC stays as it is. The default line (section 1) is unchanged.
+10. **A verification request about a line on one of the pages in point 4** has to link that page, so it waits for his review of that page. On 27 Dec one such message (to a housing authority, about its line on the independent living guide) went on hold for this reason. A request about a line on any other page goes as before.
+
+What was sent or posted before 27 Dec 01:56 UTC stays as it is: an email cannot be taken back, and a post of his is never edited or withdrawn by a session (his standing rule); whether a post comes down is his decision. The default line (section 1) is unchanged.
 
 ### What changed on 27 Dec (the audit session)
 
@@ -37,6 +39,7 @@ What was sent or posted before 27 Dec 01:56 UTC stays as it is. The default line
 | Inspection-records guide | a passage saying who wrote it and where he works | "Check every community the same way" |
 | Tour checklist and seven sheets | footers naming the employer; a tour line with a link | the default line; no tour line, no tour link |
 | Prepared posts | 8 ready with the employment sentence | 4 rewritten to the default line; 4 on hold for a rewrite |
+| The operator's recipes (send-pass.txt, form-pass.txt, facebook-operator.md, README.md) | the sentence "MUST stand" at a tour path; Facebook templates with the sentence and #employed | no sentence; a text that names the employer or links the tour request is not sent; #affiliated |
 | disclosure_check.py | asked for the sentence wherever a text linked a tour path, the home page and the checklist included | fails a general text that names the employer or links the tour request; the home page and the checklist are general links |
 
 Published pages that name the employer: 31 before, 6 after (the ones in point 4). Published printables: 8 of 14 before, none after. The site part is pull request #569.
