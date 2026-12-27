@@ -172,6 +172,11 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Ported from drafts with illinois-veterans-home-cost-eligibility (ESCG worker ACQ-1890, 27 Dec 2026).
+    "idva_homes_main": ('Illinois Department of Veterans Affairs \u2014 Veterans\u2019 Homes (eligibility and cost of care)',
+                        'https://veterans.illinois.gov/services-benefits/homes.html'),
+    "idva_homes_application": ('Illinois Department of Veterans Affairs \u2014 Application for Admission to an Illinois Veterans\u2019 Home (form 26-1803, 06/26)',
+                               'https://veterans.illinois.gov/content/dam/soi/en/web/veterans/documents/2026Admission%20Application.pdf'),
     # Ported from drafts with polst-nursing-home-illinois-honored (ESCG worker ACQ-1890, 27 Dec 2026).
     "idph_polst_individuals": ('Illinois Department of Public Health \u2014 POLST Guidance for Individuals',
                                'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives/polst-guidance-individuals.html'),
@@ -36261,6 +36266,115 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-veterans-home-cost-eligibility",
+        "reviewed": "2026-12-27",
+        "title": "Illinois Veterans' Home: What It Costs and Who Can Get In",
+        "h1": "What does an Illinois Veterans' Home cost, and who can get in?",
+        "desc": ("Admission is not based on ability to pay. The State's two pages give $1,659 and $1,720 a month; a 70% to 100% VA rating means no maintenance charge."),
+        "intent": "illinois veterans home cost per month monthly contribution eligibility admission spouse aid and attendance charge 70 percent service connected apply dd214 parent",
+        "bridge": ("Knowing what a Veterans' Home charges is one question; knowing whether skilled "
+                   "nursing is the care your parent needs is another."),
+        "answer": ("<strong>The State says admission does not depend on what the veteran can "
+                   "pay.</strong> The Illinois Department of Veterans Affairs&rsquo; FAQ says "
+                   "&ldquo;admission to a veterans home is not based on ability to pay&rdquo; and that "
+                   "&ldquo;the maximum monthly contribution is $1,659&rdquo;, worked out from the "
+                   "veteran&rsquo;s and spouse&rsquo;s monthly income, not counting other assets. "
+                   "&ldquo;Veterans who have received a 70%-100% service-connected disability rating "
+                   "from the U.S. Department of Veterans Affairs do not pay a monthly maintenance "
+                   "charge.&rdquo; But the Department&rsquo;s Veterans&rsquo; Homes page gives a different, "
+                   "dated figure: &ldquo;The monthly cost of care is $1720 (as of June 2025)&rdquo;, and "
+                   "says &ldquo;The maximum amount is subject to change on an annual basis, depending on "
+                   "Social Security cost of living adjustments.&rdquo; The FAQ does not say for which "
+                   "year its $1,659 applies. For the current figure, that page says to contact the "
+                   "Adjutant&rsquo;s office at any of the homes. A resident who gets VA Aid and "
+                   "Attendance pays a separate charge equal to that allowance."),
+        "sources": srcs("idva_homes_main", "idva_homes_faq", "idva_homes_application"),
+        "body": [
+            ("Who can be admitted", [
+                "<p>Both of the Department&rsquo;s pages say eligibility is set by State statute "
+                "(20 ILCS 2805/2.01), but they summarise it differently. The FAQ&rsquo;s summary: a "
+                "veteran qualifies if honorably discharged, in need of skilled "
+                "nursing care, with at least one day of active duty in the U.S. Armed Forces (active "
+                "duty for training does not count), and with service credited to Illinois or at "
+                "least one year&rsquo;s residence in Illinois before applying. Priority goes to "
+                "veterans who served during a time of conflict.</p>",
+                "<p>The Veterans&rsquo; Homes page&rsquo;s summary is longer and narrower. It says an "
+                "honorably discharged veteran is entitled to admission who, among other routes, served "
+                "at least one day during a period the U.S. Department of Veterans Affairs recognizes as "
+                "a war period (or in a hostile fire environment, with a campaign or expeditionary "
+                "medal), or was retired for a service-connected disability, or served 24 months of "
+                "continuous active duty having enlisted after September 7, 1980; who entered the service "
+                "as an Illinois resident or lived in Illinois for one year immediately before applying; "
+                "and who &ldquo;Is disabled by disease, wounds, or otherwise, and because of disability is "
+                "incapable of earning a living.&rdquo; It adds that peacetime veterans with one year of "
+                "honorable military service may also be eligible, and that admission also depends on the "
+                "home being able to provide the care the person needs and on an available bed. Because "
+                "the two summaries differ, ask the home which conditions it applies to your parent.</p>",
+                "<p>A widow, widower or spouse of an honorably discharged veteran who lived in "
+                "Illinois for a continuous year immediately before applying, has no adequate means "
+                "of support and is unable to earn a living is, the FAQ says, entitled to admission to "
+                "two of the five homes, which it names, based on availability. A Gold Star family member deemed eligible "
+                "by the U.S. Department of Veterans Affairs, with the same year of residence, is "
+                "entitled to admission to any of the homes. Both pages say eligible veterans come first. "
+                "On the order of the waiting list they differ: the FAQ gives priority to veterans who "
+                "served during a time of conflict, while the Veterans&rsquo; Homes page says accepted "
+                "applicants who cannot be admitted at once are prioritized on a &ldquo;first "
+                "come-first served&rdquo; basis.</p>",
+                "<p>The FAQ also says: &ldquo;The homes are not equipped to care for veterans "
+                "requiring psychiatric or substance abuse care, or ventilation.&rdquo; Care is "
+                "primarily skilled nursing and memory care; the FAQ says two of the homes also offer "
+                "limited domiciliary accommodations (independent living). The five homes and where they are: see "
+                "<a href=\"/guides/va-nursing-home-and-respite-care/\">VA nursing home and respite "
+                "care</a>.</p>",
+            ]),
+            ("What the monthly charge covers, and what it does not", [
+                "<p>The FAQ says the monthly maintenance fee includes a furnished private or "
+                "semi-private room and bathroom (depending on the home), nursing and doctor care, "
+                "medical treatments and medications, transport to and from authorized medical "
+                "appointments, therapies on site, three meals a day and snacks, and laundry. It lists "
+                "what the fee does not include: clothing, toiletries, eyeglasses, hearing aids, "
+                "dentures, wheelchairs, Geri-chairs and walkers, prostheses and braces, landline "
+                "phone service (to be discussed with each home), cell phone service and dental "
+                "care.</p>",
+                "<p>&ldquo;Residents are required to carry Medicare Insurance if they are "
+                "eligible.&rdquo; None of the Department&rsquo;s pages cited here says whether a Medicare "
+                "Advantage plan meets this; ask the "
+                "home. The FAQ says the home will work with the resident on other state "
+                "and federal benefits that may factor into the monthly income consideration, and "
+                "that each person&rsquo;s circumstances are assessed. None of the Department&rsquo;s pages "
+                "cited here says how much of the income is left for a spouse who lives at home; ask the "
+                "home before you apply. On time away, the FAQ says skilled care residents may request a "
+                "daily or overnight leave pass with a physician&rsquo;s order, and: &ldquo;Monthly fees "
+                "will apply regardless of length of absence.&rdquo;</p>",
+            ]),
+            ("Aid and Attendance and the pension", [
+                "<p>The FAQ says residents whose income and assets are within the U.S. Department "
+                "of Veterans Affairs&rsquo; guidelines may qualify for its non-service-connected "
+                "pension, and that those who qualify for the Aid and Attendance allowance pay a "
+                "separate Aid and Attendance charge on top of the monthly maintenance charge: "
+                "&ldquo;The Aid &amp; Attendance charge is equal to the amount of the allowance "
+                "provided by the USDVA.&rdquo; How the allowance itself works is in "
+                "<a href=\"/guides/va-aid-and-attendance-benefit/\">VA Aid and Attendance</a>.</p>",
+            ]),
+            ("How to apply", [
+                "<p>The application form (26-1803, dated 06/26) lists each home&rsquo;s address and "
+                "phone number and says help completing it may be obtained from any of those offices. "
+                "It must be fully completed and sent with a copy of the applicant&rsquo;s discharge "
+                "certificate or DD 214 and the Department&rsquo;s health questionnaire. The "
+                "questionnaire says the application will not be reviewed unless it is completed and "
+                "comes with the most recent history and physical or discharge summary from a "
+                "licensed provider; it also asks for the most recent 90 days of nursing progress "
+                "notes, and does not say what applies to someone living at home who has none. If "
+                "someone other than the applicant signs, a copy of their legal authority must be "
+                "attached. The signed application also says that any additional income must be "
+                "reported to the home, and that failure to do so shall be cause for discharge.</p>",
+                "<p>The form also asks whether the applicant is on a waiting list at any of the "
+                "homes. Ask the home you apply to how long its wait is and how the monthly "
+                "contribution would be worked out for your parent&rsquo;s income.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -36642,6 +36756,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # illinois-veterans-home-cost-eligibility (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "illinois-veterans-home-cost-eligibility": [
+        "va-nursing-home-and-respite-care",
+        "va-aid-and-attendance-benefit",
+        "nursing-home-charges-notice-refund-after-death"],
     # polst-nursing-home-illinois-honored (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "polst-nursing-home-illinois-honored": [
         "illinois-advance-directive-power-of-attorney",
@@ -39307,6 +39426,11 @@ CARDS = {
         "Will the nursing home follow your parent's POLST?",
         "Who must honor it, copies and older forms, no witness, no expiry, and why it can never "
         "be a condition of admission."),
+    "illinois-veterans-home-cost-eligibility": (
+        "Veterans' benefits",
+        "What an Illinois Veterans' Home costs",
+        "Not based on ability to pay: the monthly maximum, the 70% rating exemption, the Aid and "
+        "Attendance charge, spouses, and applying."),
 }
 
 
