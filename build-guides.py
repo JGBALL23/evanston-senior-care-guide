@@ -36633,7 +36633,7 @@ GUIDES = [
                    "a nursing home is the level of care your parent needs."),
         "answer": ("<strong>Illinois sets a daily minimum per resident, and federal rules require "
                    "licensed nurses around the clock in homes that take Medicare or Medicaid.</strong> "
-                   "The Illinois rule for licensed nursing homes says: &ldquo;The minimum staffing ratios "
+                   "The Illinois rule for licensed skilled nursing and intermediate care facilities says: &ldquo;The minimum staffing ratios "
                    "shall be 3.8 hours of nursing and personal care each day for a resident needing "
                    "skilled care and 2.5 hours of nursing and personal care each day for a resident "
                    "needing intermediate care&rdquo;. At least 25% of that time must be provided by "
@@ -36658,23 +36658,26 @@ GUIDES = [
                 "and scheduled training are not included.</p>",
             ]),
             ("The federal nurse rules", [
-                "<p>For homes that take Medicare or Medicaid, 42 CFR 483.35, as CMS prints it in its "
+                "<p>For homes that take Medicare or Medicaid, the federal requirements CMS prints in its "
                 "guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, issued "
-                "23 July 2025; tags F725 and F727), requires sufficient licensed nurses and other "
+                "23 July 2025; tags F725 and F727) require sufficient licensed nurses and other "
                 "nursing personnel on a 24-hour basis to provide nursing care to all residents in "
                 "accordance with their care plans, a licensed nurse designated as charge nurse on "
                 "each tour of duty, a registered nurse for at least 8 consecutive hours a day, 7 days "
                 "a week, and a registered nurse as full-time director of nursing, each except when "
-                "waived.</p>",
+                "waived. The director of nursing may serve as a charge nurse only when the facility "
+                "has an average daily occupancy of 60 or fewer residents.</p>",
             ]),
             ("The staffing a home must post", [
-                "<p>The federal rule (tag F732) says the facility must post, daily at the beginning "
-                "of each shift, the total number and the actual hours worked by registered nurses, "
+                "<p>For homes that take Medicare or Medicaid, the federal requirement CMS prints under "
+                "tag F732 says the facility must post, daily at the beginning of each shift, its name, "
+                "the current date, the total number and the actual hours worked by registered nurses, "
                 "licensed practical nurses and certified nurse aides directly responsible for resident "
-                "care per shift, with the resident census, &ldquo;In a prominent place readily "
-                "accessible to residents and visitors.&rdquo; On oral or written request it must make "
-                "this data available to the public, at a cost not to exceed the community "
-                "standard. On a visit, read the posting for each shift, including the night "
+                "care per shift, and the resident census, in a prominent place readily accessible to "
+                "residents and visitors. On oral or written request it must make this data available "
+                "to the public, at a cost not to exceed the community standard, and it must keep the "
+                "posted data for a minimum of 18 months, or longer if State law requires, so you can "
+                "ask to see past night-shift postings. On a visit, read the posting for each shift, including the night "
                 "shift.</p>",
                 "<p>If you believe a home is short-staffed, see "
                 "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
