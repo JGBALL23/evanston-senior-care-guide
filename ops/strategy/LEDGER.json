@@ -1491,27 +1491,19 @@
    "sources": "ops/research/build-order-2026-12-24.md; ops/research/demand-study-2-2026-12-25.md",
    "volume": {
     "attempt": "One reader-verified page answering one row of the build order",
-    "now": "27 Dec 19:1xZ (cse_014eaiSc2qXwuceBnybbNvx2): build order 3 written (40 rows kept, 13 dropped; research/rule-question-build-order-3.md on drafts, 8884617). Built on drafts from it: rows 1 (hospital-observation-status-medicare-nursing-home), 12 (nursing-home-medicaid-what-they-can-charge-illinois), 2 (nursing-home-snf-abn-medicare-notice), 3 (long-term-care-hospital-ltch-medicare) and 19 (nursing-home-fall-notify-family-rule): 5 of 40. Readers: three passed after corrections (verified), one passed with 0 corrections, two are still with their readers. Every row whose only source is ILGA or eCFR text goes by the main-branch route.",
+    "now": "27 Dec 20:5xZ (cse_014eaiScboASAMpJ8PTKB1Qe): build order 3, 20 of 40 rows answered. Earlier session: rows 1, 2, 3, 12, 19, 20, 21, 22, 28. This session, on drafts: rows 6 (arbitration), 8 (doctor visits), 9 (Veterans' Homes), 10 (POLST), 17+24 (room changes, couples), 18+34 (charges notice, refund after death), 23 (visiting), 25 (refusing showers), 32+33 (stopping or switching hospice), 16 (tax deferral, with its reader). Every page went through an independent reader agent: 10 of 11 first reviews asked for corrections (scope in 9), and 5 of 10 verifications were reopened once. Dropped as near-duplicates of live pages: rows 4 (screening) and 26 (Medicaid leave). Row 14 (Medigap suspension) waits for an official text with the notice terms. 18 pages sit in one publish branch, claude/publish-batch-20261227-1 (e7755df). It has no PR yet; ACQ-1890 takes that to the 28 Dec cut because #384 is line D.",
     "result": "25 Dec: 26 answers to rows of the merged build order across four sessions, all reader-verified; none live yet. Readers reopened 3 of this session's 11 checks for scope.",
     "ceiling": {
-     "what": "Verification capacity per session. Publishing is not held by the owner: the supervising session merges the worker's checked packages on his standing word of 28 Nov, and a page whose source is ILGA text is built on a branch from main (task rule-questions-route-and-research-20261225).",
+     "what": "Verification capacity per session (an independent reader per page and per correction round). A page whose source is ILGA text is built on a branch from main.",
      "held_by": "worker"
     },
     "ten_times": "Ten times means about ten pages a day: reader agents make it possible inside sessions; the owner's merge of publish batches is the limit.",
     "scale_when": "Met for this kind of page on the site's own record: about forty such pages, published on this young domain, stood in the first ten in the week to 22 Dec and brought 14 of the 16 clicks. The series continues while new rows exist. The read on or after 23 Jan judges the rows of 24 to 26 Dec and re-sorts the order; it does not gate the next rows.",
     "stop_when": "Pages that stand in the first ten for 56 days and bring no click.",
-    "next_step": "Worker: (1) publish batch for the reader-passed pages of build order 3 (observation, charges, SNF ABN, and LTCH and fall once verified). The only open 'Publish batch' PR is #384, which is in controller/package/excluded (held for the owner); adding to it would hold these pages too, so the package cut decides between a new batch and #384. (2) Next rows on drafts' hosts (cms.gov Appendix PP): 20, 21, 22, 23, 24, 25, 28, then 5, 9, 10, 14, 16, 35. ILGA/eCFR rows 4, 6, 7, 8, 11, 13, 15, 17, 18, 26, 27, 29 to 34 and 36 to 40 go by the main-branch route.",
+    "next_step": "Worker: build the ILGA-only rows (7, 11, 15, 27, 29-31, 37, 38, 40) by the main-branch route, adding them to the batch branch so it stays one PR, each with an independent reader; then the 23 Jan Search Console read judges rows of 24-27 Dec.",
     "who": "worker",
-    "updated_utc": "2026-12-27T19:12Z",
+    "updated_utc": "2026-12-27T20:55Z",
     "changes": [
-     {
-      "utc": "2026-12-25T15:41Z",
-      "by": "cse_014eaiScD6AyizyZmwD47WRm",
-      "keys": [
-       "next_step",
-       "now"
-      ]
-     },
      {
       "utc": "2026-12-25T23:00Z",
       "by": "cse_014eaiSdindUWXQ3LzjxsLSA",
@@ -1566,12 +1558,21 @@
        "next_step",
        "now"
       ]
+     },
+     {
+      "utc": "2026-12-27T20:55Z",
+      "by": "cse_014eaiScboASAMpJ8PTKB1Qe",
+      "keys": [
+       "ceiling",
+       "next_step",
+       "now"
+      ]
      }
     ],
     "blocked_by": null
    },
-   "updated_utc": "2026-12-27T19:12Z",
-   "updated_by": "cse_014eaiSc2qXwuceBnybbNvx2",
+   "updated_utc": "2026-12-27T20:55Z",
+   "updated_by": "cse_014eaiScboASAMpJ8PTKB1Qe",
    "first_utc": "2026-12-25T00:16Z",
    "running_since_utc": "2026-12-25T00:16Z"
   },
