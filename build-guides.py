@@ -179,6 +179,8 @@ SRC = {
                               'https://secure.ssa.gov/poms.nsf/lnx/0200502105'),
     "ssa_poms_gn_00502_135": ('SSA POMS GN 00502.135 \u2014 Representative payee applicant is a creditor',
                               'https://secure.ssa.gov/poms.nsf/lnx/0200502135'),
+    "ssa_poms_gn_00502_130": ('SSA POMS GN 00502.130 \u2014 Factors to consider in evaluating payee applicants',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502130'),
     "ssa_poms_gn_00502_114": ('SSA POMS GN 00502.114 \u2014 Representative payee responsibilities and duties',
                               'https://secure.ssa.gov/poms.nsf/lnx/0200502114'),
     "ssa_poms_gn_00502_113": ('SSA POMS GN 00502.113 \u2014 Interviewing the payee applicant',
@@ -37123,17 +37125,20 @@ GUIDES = [
                    "setting is the right one."),
         "answer": ("<strong>Often one of you can, and Social Security, not the nursing home, decides.</strong> "
                    "Social Security names a payee when it finds that your parent cannot manage the "
-                   "benefit; its manual tells staff: &ldquo;Presume that a legally competent adult beneficiary "
+                   "benefit, or without such a finding if a court has judged your parent legally incompetent; "
+                   "its manual tells staff: &ldquo;Presume that a legally competent adult beneficiary "
                    "is capable of managing, or directing someone else to manage, the benefits to which they are "
                    "entitled, unless there are indicators or evidence to the contrary.&rdquo; When a payee is "
-                   "needed for an adult, the manual&rsquo;s preferred order puts first a &ldquo;Spouse or other "
+                   "needed for an adult without a substance abuse condition, the manual&rsquo;s preferred order puts first a &ldquo;Spouse or other "
                    "relative (e.g. parent, adult child) who has custody of the beneficiary or demonstrates strong "
-                   "concern for the beneficiary&rsquo;s well-being.&rdquo; A private nursing home licensed under "
-                   "State law comes fourth. This page covers Social Security&rsquo;s rules as its Program "
+                   "concern for the beneficiary&rsquo;s well-being.&rdquo; A nonprofit agency that has custody "
+                   "of your parent comes third, and a private nursing home operated for profit and licensed under "
+                   "State law, which has custody of your parent, comes fourth. For an adult with a substance abuse "
+                   "condition the manual uses a different order, with family fifth. This page covers Social Security&rsquo;s rules as its Program "
                    "Operations Manual System reads on 27 December 2026; Illinois law adds its own rules for "
                    "nursing homes, which this page does not set out."),
         "sources": srcs("ssa_poms_gn_00502_001", "ssa_poms_gn_00502_105", "ssa_poms_gn_00502_135",
-                        "ssa_poms_gn_00502_114", "ssa_poms_gn_00502_113"),
+                        "ssa_poms_gn_00502_130", "ssa_poms_gn_00502_114", "ssa_poms_gn_00502_113"),
         "body": [
             ("The order Social Security prefers for an adult", [
                 "<p>Section GN 00502.105 sets out the order for an adult without a substance abuse "
@@ -37151,7 +37156,12 @@ GUIDES = [
                 "</ul>",
                 "<p>The order is a preference, not an automatic result: staff must evaluate each application "
                 "to find the most suitable payee and must document why they chose an applicant lower on the "
-                "list.</p>",
+                "list. Before choosing, staff who learn of someone equal to or higher on the list than the "
+                "applicant must contact that person to see whether they want to apply. So a relative who wants "
+                "to be payee should tell Social Security, even if a nursing home has already applied.</p>",
+                "<p>The manual also tells staff, where possible, to give your parent an early chance to take "
+                "part in choosing the payee, and notes that the law allows a beneficiary to designate a payee "
+                "in advance.</p>",
             ]),
             ("A nursing home is a creditor payee", [
                 "<p>Section GN 00502.135 lists nursing homes and assisted living facilities among its examples "
@@ -37159,12 +37169,13 @@ GUIDES = [
                 "money. Staff are told not to select a creditor applicant unless it is the most suitable and "
                 "falls into one of the groups the section lists, which include a facility licensed or certified "
                 "as a care facility under state law. When staff select a creditor, they must record why, and why "
-                "it is the most suitable. Among the factors the manual lists for every applicant is whether "
-                "there is a creditor relationship with the beneficiary.</p>",
+                "it is the most suitable. Among the factors Section GN 00502.130 lists for every applicant is "
+                "whether there is a creditor relationship with the beneficiary, and Section GN 00502.113 tells "
+                "staff to pay close attention to that relationship during the interview.</p>",
             ]),
             ("What a payee must do", [
-                "<p>Whoever becomes payee takes on duties that Section GN 00502.114 lists, among them: use "
-                "the funds in your parent&rsquo;s best interest, save what is not needed for current needs, keep "
+                "<p>Whoever becomes payee takes on duties that Section GN 00502.114 lists, among them: meet "
+                "with your parent regularly to learn their current and foreseeable needs, use the funds in your parent&rsquo;s best interest, save what is not needed for current needs, keep "
                 "detailed records, complete the yearly accounting form, report events such as a move or a death, "
                 "and return any benefits your parent was not entitled to. Section GN 00502.113 says Social "
                 "Security interviews each applicant and explains that serving as payee is voluntary and that a "
