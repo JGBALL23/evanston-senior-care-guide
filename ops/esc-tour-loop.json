@@ -794,6 +794,23 @@
    "done_when": "ops/reviews/result-on-request-570.md holds the reader's findings on head f0bc70c385 (or on the reader's own correction commits above it); any correction is on the branch; the supervising session can take #570 into the package after #569.",
    "status": "ready",
    "found_utc": "2026-12-27T05:35Z"
+  },
+  {
+   "id": "ACQ-1856",
+   "task": "COMMENTS IN THE FILES THE SITE SERVES. The scripts in the repository root that are copied to _dist (app.js, assessment.js, calc.js, nav.js, paying-nav.js, pay-plan.js, pay-plan-data.js) are served with their comments, so anyone can read them in a browser, whatever the repository's visibility. A count on 27 Dec 2026 found 17 comments in those seven files that say who decided or reviewed something, or that name a session, a task id, a project id, a pull request or a file of the ops branch; the home page had four such comments (reworded in #570). ONE REVIEW PR against main: (1) reword each such comment so that it says what the code does and why in technical terms, and nothing about who asked, decided or reviewed, no session name, no ACQ-, PJ or PR number, no ops/ path; do not change a line of code; (2) copy the root files to _dist and run every suite (test.js, check-guides.js, the browser suites, test_publish.py: the live fingerprint must still match after publication); (3) add one check to check-guides.js that reads every .html and .js file under _dist and fails on a comment that carries such wording, with a self-test that it can fail; (4) privacy.html carries one long change-log comment in its source: leave privacy.html out of this PR, and write into the review file whether a comment-only change to it would pass test.js, the consent checks and tools/test_publish.py, so that it can be decided separately. Run python3 ops/tools/public_guard.py --repo DIR before the push and --text FILE on the pull request's description. Then the independent reader.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "owner",
+   "key": "served-comments-20261227",
+   "priority": 2,
+   "evidence": "Count of 27 Dec 2026 over _dist at site head f0bc70c385: 15 HTML comments in all (14 on the home page, 1 in privacy.html), and 75 comments in app.js of which 6 carry such wording; pay-plan-data.js 6, and one each in assessment.js, calc.js, nav.js, paying-nav.js and pay-plan.js. owner_decisions 2026-12-27T05:50Z gives the row id of the private table.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "One review PR on main holds the reworded comments and the new check, every suite passes, the reader holds, and the review file says what a comment-only change to privacy.html would need.",
+   "status": "waiting_on_data",
+   "waiting_for": "#570 merged to main (it changes app.js and index.html)",
+   "not_before_utc": "2026-12-28T12:00Z",
+   "expected_tour_acquisition_value": "None directly: it keeps internal notes out of what every visitor's browser downloads. Not acquisition work; it follows owner_decisions 2026-12-27T05:50Z (row id there).",
+   "found_utc": "2026-12-27T06:42Z"
   }
  ],
  "completed": [
