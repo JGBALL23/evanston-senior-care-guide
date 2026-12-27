@@ -17,6 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 SHARED = {'gmail.com', 'yahoo.com', 'outlook.com', 'hotmail.com', 'aol.com', 'icloud.com', 'comcast.net',
           'att.net', 'sbcglobal.net', 'northwestern.edu', 'nm.org', 'illinois.gov', 'uchicago.edu', 'luc.edu'}
 h16 = lambda s: hashlib.sha256(s.encode()).hexdigest()[:16]
+FENCE = chr(96) * 3          # the three backticks that open and close a text in a proposal file
 
 def norm(s):
     s = unicodedata.normalize('NFKC', html.unescape(s))
@@ -47,15 +48,11 @@ def outgoing(item):
     if not sec:
         try: t = open(os.path.join(ROOT, item['file']), encoding='utf-8').read()
         except Exception: return None
-        m = re.search(r'^## Text[^
-]*
-(.*?)(?=^## |^_ESCG|\Z)', t, re.S | re.M)
+        m = re.search(r'^## Text[^\n]*\n(.*?)(?=^## |^_ESCG|\Z)', t, re.S | re.M)
         if m and m.group(1).strip(): return m.group(1)
         sec = t
-    blocks = re.findall(r'', sec, re.S)
-    return '
-
-'.join(blocks) if blocks else None
+    blocks = re.findall(FENCE + r'[a-z]*\n(.*?)' + FENCE, sec, re.S)
+    return '\n\n'.join(blocks) if blocks else None
 
 
 def main():
