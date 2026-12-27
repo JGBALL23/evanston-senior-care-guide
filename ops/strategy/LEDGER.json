@@ -1498,20 +1498,12 @@
      "held_by": "worker"
     },
     "ten_times": "Ten times means about ten pages a day: reader agents make it possible inside sessions; the owner's merge of publish batches is the limit.",
-    "scale_when": "Pages from this series stand in the first ten at the first Search Console read 28 days after they go live.",
+    "scale_when": "Met for this kind of page on the site's own record: about forty such pages, published on this young domain, stood in the first ten in the week to 22 Dec and brought 14 of the 16 clicks. The series continues while new rows exist. The read on or after 23 Jan judges the rows of 24 to 26 Dec and re-sorts the order; it does not gate the next rows.",
     "stop_when": "Pages that stand in the first ten for 56 days and bring no click.",
-    "next_step": "Row 2 (small estate affidavit) on the amended text from 1 Jan 2027 (ACQ-1787); row 12 when ilsos.gov answers (no connection on 26 Dec); otherwise the first Search Console read whose period ends on or after 23 Jan 2027 (#549 merged 26 Dec 2026 15:17Z with package #556, live 15:32Z).",
+    "next_step": "Worker: build order 3 (task key rule-questions-build-order-3-20261227): the next 40 rows or more by two lenses the earlier orders did not use (the related questions shown for the pages that already stand in the first ten; subjects that have only a section in a long guide but are searched in their own words), then the pages in order through the usual reader. Row 2 on the amended text from 1 Jan 2027 (ACQ-1787); row 12 when ilsos.gov answers.",
     "who": "worker",
-    "updated_utc": "2026-12-26T20:32Z",
+    "updated_utc": "2026-12-27T18:03Z",
     "changes": [
-     {
-      "utc": "2026-12-25T14:06Z",
-      "by": "cse_014eaiScDH5y768xSb8jMbkq",
-      "keys": [
-       "next_step",
-       "now"
-      ]
-     },
      {
       "utc": "2026-12-25T15:05Z",
       "by": "cse_014eaiSaq64prQCZpwUyfaZY",
@@ -1566,12 +1558,20 @@
       "keys": [
        "next_step"
       ]
+     },
+     {
+      "utc": "2026-12-27T18:03Z",
+      "by": "audit session",
+      "keys": [
+       "next_step",
+       "scale_when"
+      ]
      }
     ],
     "blocked_by": null
    },
-   "updated_utc": "2026-12-26T20:32Z",
-   "updated_by": "cse_014eaiSdSdnqdiTm28JV2Z7W",
+   "updated_utc": "2026-12-27T18:03Z",
+   "updated_by": "audit session",
    "first_utc": "2026-12-25T00:16Z",
    "running_since_utc": "2026-12-25T00:16Z"
   },
@@ -1673,6 +1673,53 @@
    "updated_by": "cse_014eaiScwLQZz6cy1GwqXWcC",
    "first_utc": "2026-12-26T12:27Z",
    "running_since_utc": "2026-12-26T12:27Z"
+  },
+  {
+   "id": "QUESTION-LINE",
+   "approach": "One line on every guide that invites an emailed question, answered by email from the sourced pages and the public office's own page",
+   "status": "untested",
+   "hypothesis": "A reader who arrives from a search with a question of their own will send it when asked in one line, where the only ask so far was a tour at one community.",
+   "tried": "27 Dec 2026 (audit session): built as site pull request #576 on all 161 guides with the privacy notice's section on emailed questions; the answering procedure is ops/proposals/line-f-question-answering-procedure-2026-12-25.md. Not live yet: it waits for the reader's check (ACQ-1865) and the merge.",
+   "result": "None yet: not live.",
+   "why": "The visitors the site has are readers of guides from search (7 a week on the scoreboard, 16 clicks in the week to 22 Dec by Search Console); the tour ask does not fit most of them. An emailed question does.",
+   "unknown": "How many readers in a hundred send a question, and whether a question leads on to the six questions or a tour request.",
+   "reopen_when": "Running from its deploy.",
+   "sources": "Site pull request #576; ops/proposals/line-f-question-answering-procedure-2026-12-25.md; owner_decisions 2026-12-27T17:13Z (row id there)",
+   "volume": {
+    "attempt": "One reader of a guide who sees the line; one answered question costs one operator reply",
+    "now": "0: not live. From the deploy every guide view is an attempt (about 15 to 25 guide views a day by the host's totals).",
+    "result": "None yet.",
+    "ceiling": {
+     "what": "The number of readers the guides have; the line is on every guide already.",
+     "held_by": "market"
+    },
+    "ten_times": "Ten times as many readers: the rule-question pages (ILLINOIS-RULE-QUESTIONS), and the offer carried into posts and sends (tasks fb-question-posts-20261227, question-line-in-sends-20261228, question-line-warm-notes-20270104).",
+    "scale_when": "Questions arrive: then the same offer where other readers are (posts, sends, printables), each as its own small test.",
+    "stop_when": "60 days live and no question from 500 or more guide views: the line is reworded or moved once, then read again.",
+    "next_step": "Operator: after the deploy of #576, answer each question by the procedure and record counts and topics; read at 30 and 60 days. Worker: ACQ-1865 (reader), then the three tasks named above.",
+    "who": "operator",
+    "updated_utc": "2026-12-27T18:03Z",
+    "changes": [
+     {
+      "utc": "2026-12-27T18:03Z",
+      "by": "audit session",
+      "keys": [
+       "attempt",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   },
+   "updated_utc": "2026-12-27T18:03Z",
+   "updated_by": "audit session",
+   "first_utc": "2026-12-27T18:03Z"
   }
  ]
 }
