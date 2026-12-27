@@ -89,13 +89,17 @@
   opens the reader's own mail app and carries no tag; the site sends
   and stores nothing and does not count the click. The section names
   the mailbox provider and
-  the AI assistant that reads the mail and prepares the answer, what is
-  kept outside the mailbox (a tally by topic), what 'not shared' means
-  and the limit of deletion (the mailbox's trash: 30 days, then up to
-  25 days in which Google can restore it for the mailbox's owner; and
-  the assistant's working record); other mail to the address is handled the
-  same way. 'Asking to be removed' now names the same assistant as a
-  reader of that address.
+  the AI assistant that reads the mail and prepares the answer, the two
+  places that hold a message (the mailbox and the assistant's working
+  record), the numbers that are written down elsewhere (per day:
+  arrived, by topic, answered, answered within a working day, passed
+  on, deleted on request), what
+  'not shared' means and the limit of deletion (the mailbox's trash: up
+  to 30 days, then up to 25 days in which Google can restore it for the
+  mailbox's owner); other mail to the address arrives in the same
+  mailbox and is read the same way, and a correction is acted on.
+  'Asking to be removed' now names the same assistant as a reader of
+  that address.
   (2) The one-word arrival note is now also attached when the
   tour-inquiry form is opened (planView and directFormView in app.js)
   and when the payment navigator is started or finished (beaconUrl in
@@ -439,10 +443,14 @@
       every question and every answer, and a question the assistant
       should not answer goes to him. Your address is used to answer you
       and for nothing else: it is added to no list, and after the answer
-      nothing more is sent unless you write again. Outside the mailbox the
-      only thing written down is a tally of how many questions arrived on
-      which topic (for example &ldquo;Medicaid: 1&rdquo;), with nothing in
-      it that identifies you.
+      nothing more is sent unless you write again. The guide keeps your
+      message in two places only: the mailbox, and the assistant&rsquo;s
+      working record of having read it. Everything else it writes down is
+      numbers: for each day, how many questions arrived and on which topic
+      (for example &ldquo;Medicaid: 1&rdquo;), how many were answered, how
+      many of those within a working day, how many were passed to him and
+      how many were deleted on request. Nothing in those numbers
+      identifies you.
     </p>
     <p>
       <strong>One honest limit.</strong> &ldquo;Not shared&rdquo; means
@@ -452,9 +460,9 @@
       terms, which this guide does not control. The message stays in the
       mailbox until you ask for it to be deleted. It is then deleted
       there, which works the way Google&rsquo;s mailboxes work: the
-      message sits in the trash for 30 days, Google can restore it for the
-      mailbox&rsquo;s owner for up to 25 days more, and after that it is
-      gone for good. Deleting does not reach the assistant&rsquo;s working
+      message sits in the trash for up to 30 days, Google can restore it
+      for the mailbox&rsquo;s owner for up to 25 days more, and after that
+      it is gone for good. Deleting does not reach the assistant&rsquo;s working
       record of having read your message, which Anthropic holds.
     </p>
     <p>
@@ -463,7 +471,10 @@
     </p>
     <p>
       Any other message you send to that address, such as a correction or
-      a request to be removed, is handled the same way.
+      a request to be removed, arrives in the same mailbox and is read the
+      same way, by the assistant and by him. A correction is acted on:
+      what it says about a page may be noted in the guide&rsquo;s working
+      files, never with your name or address.
     </p>
 
     <h3 class="h3">Children</h3>

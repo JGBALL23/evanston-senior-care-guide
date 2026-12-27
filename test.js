@@ -1650,14 +1650,16 @@ check("the removal section names the guide's own public address",
     flatQ.indexOf("He can read every question and every answer") !== -1);
   check("the notice states the limit of deletion and whose terms apply",
     flatQ.indexOf("&ldquo;Not shared&rdquo; means the guide passes your message to no one else.") !== -1 &&
-    flatQ.indexOf("the message sits in the trash for 30 days, Google can restore it for the mailbox&rsquo;s owner for up to 25 days more, and after that it is gone for good") !== -1 &&
+    flatQ.indexOf("the message sits in the trash for up to 30 days, Google can restore it for the mailbox&rsquo;s owner for up to 25 days more, and after that it is gone for good") !== -1 &&
     flatQ.indexOf("Deleting does not reach the assistant&rsquo;s working record of having read your message, which Anthropic holds.") !== -1 &&
     flatQ.indexOf("for good, its trash included") === -1 &&
     flatQ.indexOf("process the message under their own terms, which this guide does not control") !== -1);
   check("the notice says the address goes on no list and what is kept outside the mailbox",
     flatQ.indexOf("it is added to no list, and after the answer nothing more is sent unless you write again") !== -1 &&
-    flatQ.indexOf("the only thing written down is a tally of how many questions arrived on which topic") !== -1 &&
-    flatQ.indexOf("with nothing in it that identifies you") !== -1);
+    flatQ.indexOf("The guide keeps your message in two places only: the mailbox, and the assistant&rsquo;s working record of having read it.") !== -1 &&
+    flatQ.indexOf("Everything else it writes down is numbers: for each day, how many questions arrived and on which topic (for example &ldquo;Medicaid: 1&rdquo;), how many were answered, how many of those within a working day, how many were passed to him and how many were deleted on request.") !== -1 &&
+    flatQ.indexOf("Nothing in those numbers identifies you.") !== -1 &&
+    flatQ.indexOf("the only thing written down") === -1);
   check("the notice says nothing personal is asked for, and the line says it too",
     flatQ.indexOf("No name, medical details or account numbers are needed, and none are asked for.") !== -1 &&
     askFn.indexOf("No name, medical details or account numbers") !== -1);
@@ -1678,9 +1680,11 @@ check("the removal section names the guide's own public address",
     ["app.js", "nav.js", "paying-nav.js", "pay-plan.js", "guides.js", "assessment.js", "calc.js"]
       .every((f) => fsQ.readFileSync(f, "utf8").indexOf("mailto") === -1) &&
     fsQ.readFileSync("nav.js", "utf8").indexOf('if (href.charAt(0) !== "/" || href.charAt(1) === "/") { return; }') !== -1);
-  check("the notice says the click is not counted and that other mail to the address is handled the same way",
+  check("the notice says the click is not counted and how other mail to the address is read",
     flatQ.indexOf("this site sends nothing, stores nothing and does not count the click, and the link carries no tag") !== -1 &&
-    flatQ.indexOf("Any other message you send to that address, such as a correction or a request to be removed, is handled the same way.") !== -1);
+    flatQ.indexOf("Any other message you send to that address, such as a correction or a request to be removed, arrives in the same mailbox and is read the same way, by the assistant and by him.") !== -1 &&
+    flatQ.indexOf("A correction is acted on: what it says about a page may be noted in the guide&rsquo;s working files, never with your name or address.") !== -1 &&
+    flatQ.indexOf("is handled the same way") === -1);
 }
 check("the published notice is byte-identical to the staged copy",
   require("fs").readFileSync("_dist/privacy.html", "utf8") === priv);
