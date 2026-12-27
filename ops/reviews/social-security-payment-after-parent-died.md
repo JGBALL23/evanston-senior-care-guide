@@ -54,3 +54,5 @@ Quotations checked: 4. Claims scope-checked: 18. Scope defects: 3. Corrections r
 Verdict: publish-ready after corrections
 
 Reader: agent in cse_014eaiSbCEZCXtdGonSz9XaM
+
+Corrections applied: claude/publish-batch-20261227-1 f42a89b, 2026-12-27, cse_014eaiSbCEZCXtdGonSz9XaM (corrections 1-3 and the additions on the intercepted payment and the SSA-1724 proofs; the spouse on a joint account and a contact route are not applied: GN 02408.615 not yet read, www.ssa.gov answers 403 here; L2 holds because the page is published only with its batch)
