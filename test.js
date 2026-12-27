@@ -1649,28 +1649,38 @@ check("the removal section names the guide's own public address",
     flatQ.indexOf("by the AI assistant (Claude, made by Anthropic)") !== -1 &&
     flatQ.indexOf("He can read every question and every answer") !== -1);
   check("the notice states the limit of deletion and whose terms apply",
-    flatQ.indexOf("deleting it removes it from the mailbox") !== -1 &&
-    flatQ.indexOf("process it under their own terms, which this guide does not control") !== -1);
+    flatQ.indexOf("&ldquo;Not shared&rdquo; means the guide passes your message to no one else.") !== -1 &&
+    flatQ.indexOf("the message sits in the trash for 30 days, Google can restore it for the mailbox&rsquo;s owner for up to 25 days more, and after that it is gone for good") !== -1 &&
+    flatQ.indexOf("Deleting does not reach the assistant&rsquo;s working record of having read your message, which Anthropic holds.") !== -1 &&
+    flatQ.indexOf("for good, its trash included") === -1 &&
+    flatQ.indexOf("process the message under their own terms, which this guide does not control") !== -1);
   check("the notice says the address goes on no list and what is kept outside the mailbox",
     flatQ.indexOf("it is added to no list, and after the answer nothing more is sent unless you write again") !== -1 &&
-    flatQ.indexOf("hold only a count of questions by topic, with nothing in it that identifies you") !== -1);
+    flatQ.indexOf("the only thing written down is a tally of how many questions arrived on which topic") !== -1 &&
+    flatQ.indexOf("with nothing in it that identifies you") !== -1);
   check("the notice says nothing personal is asked for, and the line says it too",
     flatQ.indexOf("No name, medical details or account numbers are needed, and none are asked for.") !== -1 &&
     askFn.indexOf("No name, medical details or account numbers") !== -1);
   check("the removal section names the assistant as a reader of the address",
     /Asking to be removed[\s\S]{0,900}That address is read by the person who operates this guide and by\s+the AI assistant described under &ldquo;If you email a\s+question&rdquo;/.test(priv));
-  /* "this site sends nothing, stores nothing and counts nothing when you use
-     it, and the link carries no tag": the line is a mail link with a subject
-     and nothing else, and no script of the site looks at mail links. */
+  /* "this site sends nothing, stores nothing and does not count the click,
+     and the link carries no tag": the line is a mail link with a subject and
+     nothing else, and no script of the site acts on a mail link (nav.js reads
+     the address of a clicked link and returns at once unless it starts with
+     "/"; no script names mail links at all). */
   check("the question line is a plain mail link: a subject, no tag, no field, no script hook",
     askFn.indexOf("'<a href=\"mailto:%s?subject=%s\">Email it to %s</a>") !== -1 &&
     !/[?&]ref=|utm_|[?&]body=|onclick|data-|<form|<input|\/t\//.test(askFn));
   check("the subject is the guide's own title, as the notice says",
     askFn.indexOf('quote("Question about: " + unescape(strip_tags(g["h1"])), safe="")') !== -1 &&
     flatQ.indexOf("The subject line is filled in with the name of the guide you were reading; you can change it.") !== -1);
-  check("no script of the site looks at mail links, so nothing is counted for the line",
+  check("no script of the site acts on a mail link, so nothing is sent or counted for the line",
     ["app.js", "nav.js", "paying-nav.js", "pay-plan.js", "guides.js", "assessment.js", "calc.js"]
-      .every((f) => fsQ.readFileSync(f, "utf8").indexOf("mailto") === -1));
+      .every((f) => fsQ.readFileSync(f, "utf8").indexOf("mailto") === -1) &&
+    fsQ.readFileSync("nav.js", "utf8").indexOf('if (href.charAt(0) !== "/" || href.charAt(1) === "/") { return; }') !== -1);
+  check("the notice says the click is not counted and that other mail to the address is handled the same way",
+    flatQ.indexOf("this site sends nothing, stores nothing and does not count the click, and the link carries no tag") !== -1 &&
+    flatQ.indexOf("Any other message you send to that address, such as a correction or a request to be removed, is handled the same way.") !== -1);
 }
 check("the published notice is byte-identical to the staged copy",
   require("fs").readFileSync("_dist/privacy.html", "utf8") === priv);

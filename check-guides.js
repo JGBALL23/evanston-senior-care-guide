@@ -2767,7 +2767,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     check("question line: the privacy notice has the section the line links",
       priv2.indexOf('<h3 class="h3" id="questions">If you email a question</h3>') !== -1);
     check("methodology page: says how emailed questions are answered",
-      mt.indexOf("Questions that readers email to the guide are answered the same way. An answer is prepared with AI tools " +
+      mt.indexOf("Questions that readers email to the guide are answered with AI tools as well. An answer is prepared " +
         "from the guides’ sourced pages and the public office’s own page, and it names the office to confirm with. " +
         "A question the tools should not answer goes to the author.") !== -1);
   }
