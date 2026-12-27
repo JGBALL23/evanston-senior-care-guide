@@ -50894,18 +50894,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbCEZCXtdGonSz9XaM",
-   "utc": "2026-12-27T23:04Z",
+   "utc": "2026-12-27T23:05Z",
    "since_utc": "2026-12-27T22:42Z",
    "stock_ready_start": 65,
-   "productive_min": 16,
+   "productive_min": 17,
    "deliverables": [
     "review_packet:ops/reviews/social-security-payment-after-parent-died.md",
     "review_packet:ops/reviews/nursing-home-social-security-payee-family.md"
    ],
    "time_s": {
-    "tasks": 1350
+    "tasks": 1350,
+    "planning": 64
    },
-   "mark_utc": "2026-12-27T23:04:30Z"
+   "mark_utc": "2026-12-27T23:05:34Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
@@ -63038,9 +63039,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-12-25T22:30Z",
-    "next_check_utc": "2026-12-27T22:30Z",
-    "last_result": "25 Dec 22:4xZ: outcomes 19-25 Dec: 8 qualified visitors where separated (fb 0, referral 0, search 2, other 6), 0 tour-form views, 0 assessment starts, 0 inquiries; 6 of 7 days not separated yet (raw referrers 19-21 Dec: fb 7, search 74 page requests, not visitors). No channel produced a tour-form v…",
+    "last_checked_utc": "2026-12-27T23:05Z",
+    "next_check_utc": "2026-12-29T23:05Z",
+    "last_result": "27 Dec 23:1xZ: outcomes 21-27 Dec: 64 qualified visitors (search 11, facebook 6, referral 0, other 47), 0 tour-form views, 0 assessment starts, 0 inquiries; 3 days unreadable. No channel produced a tour-form view or inquiry. Search is the one channel with yield; its next authorized step is already …",
     "last_added": 0
    },
    {
@@ -63166,6 +63167,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-27T23:05Z channel-yield +0: 27 Dec 23:1xZ: outcomes 21-27 Dec: 64 qualified visitors (search 11, facebook 6, referral 0, other 47), 0 tour-form views, 0 assessment starts, 0 inquiries; 3 …",
    "2026-12-27T18:56Z demand-questions +0: 27 Dec: answered by build order 3 (ACQ-1869; research/rule-question-build-order-3.md on drafts). 46 web searches on the questions families ask next after the p…",
    "2026-12-27T18:27Z search-console +0: 27 Dec 18:3xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read used on 25 and 26 Dec; the newest on fi…",
    "2026-12-27T12:27Z asset-gaps +0: 27 Dec 12:3xZ: the fire payload carries the same Search Console read as the 00:0xZ pass (period 23 Nov-20 Dec, read 23 Dec); no new query evidence, drafts unch…",
@@ -63224,8 +63226,7 @@
    "2026-12-22T14:57Z demand-questions +0: 22 Dec 15:0xZ: three public-question searches in family wording (Illinois parent assisted living Dec 2026; spouse at home and nursing-home Medicaid; Q&A forum …",
    "2026-12-22T13:31Z live-accuracy +1: 22 Dec 13:3xZ: quotecheck --all on main da6ff65 (main moved since 19 Dec): 35 rows not FOUND across 17 guides. Checked in a headless browser: Niles Township (6…",
    "2026-12-22T13:18Z asset-gaps +0: 22 Dec 13:3xZ: local decision queries in the Search Console read on file (16 Dec payload and 19 Dec read): 'assisted living cost evanston il' (assisted-living-…",
-   "2026-12-22T13:18Z publish-ready +0: 22 Dec 13:2xZ: drafts pages with publish-ready packets not on main: memory-care-evanston (in today's package as #455) and licensed-assisted-living-near-evansto…",
-   "2026-12-22T13:18Z draft-review +0: 22 Dec 13:2xZ: drafts holds two guides not on main: memory-care-evanston (packet ops/reviews/memory-care-evanston-local.md; in today's package via #455) and li…"
+   "2026-12-22T13:18Z publish-ready +0: 22 Dec 13:2xZ: drafts pages with publish-ready packets not on main: memory-care-evanston (in today's package as #455) and licensed-assisted-living-near-evansto…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
