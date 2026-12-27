@@ -515,6 +515,9 @@ SRC = {
              'https://www.medicare.gov/coverage/inpatient-rehabilitation-care'),
     "cms_awv_hcp": ('CMS — Annual Wellness Visit (guidance for health care providers)',
                     'https://www.cms.gov/medicare/coverage/preventive-services/medicare-wellness-visits/annual-wellness-visit'),
+    # Observation-status guide (ESCG worker ACQ-1869, 27 Dec 2026).
+    "m_hosp_status": ('Medicare.gov \u2014 Inpatient or outpatient hospital status affects your costs',
+                      'https://www.medicare.gov/what-medicare-covers/what-part-a-covers/inpatient-or-outpatient-hospital-status'),
     "mappeal_status_change": ('Medicare.gov — Appeal a hospital status change (inpatient to observation)',
                              'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change'),
     "mappeal_status_past": ('Medicare.gov — Appeal a denial of Part A coverage after a past hospital status change',
@@ -15262,6 +15265,106 @@ GUIDES = [
         ],
     },
 
+    {
+        "slug": "hospital-observation-status-medicare-nursing-home",
+        "reviewed": "2026-12-27",
+        "title": "Parent in the Hospital 'Under Observation'? Medicare's 3-Day Rule for a Nursing Home",
+        "h1": "My parent is in the hospital 'under observation'. Will Medicare pay for a nursing home afterwards?",
+        "desc": ("Observation is outpatient care, and those nights do not count toward the 3 inpatient "
+                 "days Original Medicare needs before it covers a skilled nursing facility. How to count, "
+                 "what to ask, and the appeal."),
+        "intent": "observation status medicare three day rule 3 day inpatient stay skilled nursing facility nursing home rehab not covered moon notice outpatient hospital parent",
+        "bridge": ("Counting hospital days settles who pays for rehab; it does not settle whether a "
+                   "nursing home, rehab at home or another setting is the right next place for your parent."),
+        "answer": ("<strong>Only days as an admitted inpatient count.</strong> Original Medicare covers "
+                   "skilled nursing facility care only after a &ldquo;qualifying inpatient hospital "
+                   "stay&rdquo;, which Medicare.gov defines as at least 3 days in a row as an inpatient, "
+                   "counted from the day of admission and not including the day of discharge. It says: "
+                   "&ldquo;Time you spend at the hospital under observation or in the emergency room "
+                   "before you're admitted doesn't count toward the 3-day qualifying inpatient hospital "
+                   "stay, even if you're there overnight.&rdquo; So ask each day whether your parent is "
+                   "an inpatient or an outpatient. A Medicare Advantage plan may waive the 3 days; ask "
+                   "the plan."),
+        "sources": srcs("m_hosp_status", "msnf", "mappeal_status_change", "mappeal_status_past"),
+        "body": [
+            ("Inpatient or observation: the doctor's order decides", [
+                "<p>Medicare.gov puts it plainly: &ldquo;You're an inpatient starting when you're "
+                "formally admitted to the hospital with a doctor's order. The day before you're "
+                "discharged is your last inpatient day.&rdquo; Without that order your parent is an "
+                "outpatient, and Medicare.gov says that holds for emergency department care and "
+                "observation services, &ldquo;even if you spend the night in the hospital.&rdquo;</p>",
+                "<p>It describes observation as hospital outpatient services your parent gets while "
+                "the doctor decides whether to admit them as an inpatient or send them home, in the "
+                "emergency department or another part of the hospital. A regular hospital bed does "
+                "not settle it: &ldquo;Remember, even if you stay overnight in a regular hospital "
+                "bed, you might be an outpatient.&rdquo;</p>",
+            ]),
+            ("How the 3 days are counted", [
+                "<p>Medicare.gov says Medicare covers care in a skilled nursing facility (SNF) only "
+                "after a medically necessary inpatient hospital stay &ldquo;of at least 3 days in a "
+                "row (starting the day you were admitted as an inpatient, but not including the day "
+                "you leave the hospital).&rdquo; Nights in observation or in the emergency room "
+                "before the admission do not count, even overnight.</p>",
+                "<p>So the count starts on the day of the admission order, not the day your parent "
+                "arrived at the hospital. The other conditions Medicare.gov lists still apply as well: Part A with days left "
+                "in the benefit period, entering the SNF within a short time (generally 30 days) of "
+                "leaving the hospital, a doctor&rsquo;s decision that daily skilled care is needed, "
+                "and a Medicare-certified SNF. Medicare.gov adds: &ldquo;Always ask your doctor or "
+                "hospital staff if Medicare will cover your SNF stay.&rdquo;</p>",
+            ]),
+            ("Ask every day, and read the MOON", [
+                "<p>Medicare.gov&rsquo;s advice for each day of the stay: &ldquo;Each day you have to "
+                "stay, you or your caregiver should ask the hospital and/or your doctor, a hospital "
+                "social worker, or a patient advocate if you're an inpatient or outpatient.&rdquo; "
+                "Write down the answer and the date, and ask on which day the admission order was "
+                "written.</p>",
+                "<p>The written notice is the Medicare Outpatient Observation Notice (MOON). "
+                "Medicare.gov says: &ldquo;The hospital must give you this notice if you're getting "
+                "outpatient observation services for more than 24 hours.&rdquo; It explains why your "
+                "parent is an outpatient getting observation services and how that may affect what "
+                "they pay in the hospital and for care after they leave.</p>",
+            ]),
+            ("If the hospital changes inpatient to observation", [
+                "<p>That is a different situation from never being admitted. Medicare.gov says that "
+                "if your parent was hospitalized on or after February 14, 2025, was admitted as an "
+                "inpatient, and the status was changed to &ldquo;outpatient getting observation "
+                "services&rdquo; during the stay, they have the right to ask for a fast appeal, and "
+                "should get a &ldquo;Medicare Change of Status Notice (CMS-10868)&rdquo; before "
+                "leaving: &ldquo;If you don't get this notice, ask for it.&rdquo; The appeal goes to "
+                "the Beneficiary and Family Centered Care Quality Improvement Organization "
+                "(BFCC-QIO) named on the notice, which Medicare.gov says decides about 2 days after "
+                "the appeal is filed. It says it is best to appeal while still in the hospital, and "
+                "that appeal rights remain after leaving. Medicare.gov describes this appeal under "
+                "Original Medicare. The steps are in "
+                "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the Medicare "
+                "fast appeal guide</a>.</p>",
+                "<p>For older stays, Medicare.gov says the 365-day period for filing new "
+                "retrospective appeals ended on January 2, 2026, and that later requests are denied "
+                "unless good cause for filing late is shown.</p>",
+            ]),
+            ("When the 3 days may not be needed", [
+                "<p>Medicare.gov names two cases. Your parent &ldquo;may not need a 3-day minimum "
+                "inpatient hospital stay&rdquo; if their doctor participates in an Accountable Care "
+                "Organization (ACO) approved for a &ldquo;Skilled Nursing Facility 3-Day Rule "
+                "Waiver.&rdquo; And &ldquo;Medicare Advantage Plans may also waive the 3-day minimum "
+                "inpatient hospital stay&rdquo;: if your parent has one, call the plan. Medicare.gov "
+                "also says that with a Medicare Advantage plan, hospital costs and coverage may be "
+                "different from the rules above.</p>",
+            ]),
+            ("If there is no qualifying stay", [
+                "<p>Medicare.gov&rsquo;s suggestion is to ask whether care can be given in another "
+                "setting, such as home health care, or whether another program, such as Medicaid or "
+                "veterans&rsquo; benefits, can cover the SNF care. On this site: "
+                "<a href=\"/guides/medicare-home-health-care/\">Medicare home health care</a>, "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois Medicaid for "
+                "long-term care</a> and "
+                "<a href=\"/guides/va-nursing-home-and-respite-care/\">VA nursing home and respite "
+                "care</a>. If the discharge plan itself looks unsafe, see "
+                "<a href=\"/guides/hospital-discharge-not-safe-to-go-home/\">when the hospital says "
+                "a parent can go home and you disagree</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -16081,6 +16184,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "hospital-observation-status-medicare-nursing-home": (
+        "Medicare",
+        "In the hospital 'under observation'?",
+        "Why observation nights do not count toward Medicare's 3 inpatient days "
+        "for a nursing home, what to ask each day, and the appeal."),
     "parent-medical-bill-or-insurance-denial-free-help-illinois": (
         "Medicare",
         "A bill or denial looks wrong?",
