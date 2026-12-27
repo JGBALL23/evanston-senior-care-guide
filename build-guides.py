@@ -36078,6 +36078,102 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "nursing-home-room-change-roommate-rights",
+        "reviewed": "2026-12-27",
+        "title": "Can the Nursing Home Move Your Parent to Another Room?",
+        "h1": "The nursing home wants to move my parent to another room or floor. Can they say no, and can Mom and Dad share a room?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid: written notice and a reason "
+                 "before a room change, when a move can be refused, and sharing with a spouse."),
+        "intent": "nursing home move resident another room floor refuse transfer medicaid medicare distinct part roommate change notice spouse share room parent illinois",
+        "bridge": ("Knowing the room rules settles where your parent sleeps; it does not settle "
+                   "whether this level of care still fits them."),
+        "answer": ("<strong>Often they can say no.</strong> The federal rule for nursing homes that "
+                   "take Medicare or Medicaid gives a resident &ldquo;The right to receive written "
+                   "notice, including the reason for the change, before the resident&rsquo;s room or "
+                   "roommate in the facility is changed.&rdquo; It also gives the right to refuse a move "
+                   "to another room when the purpose is to move them from the part of the building "
+                   "certified as a skilled nursing facility (SNF, Medicare) to a part that is not a SNF, "
+                   "or from the nursing facility part (NF, Medicaid) to the SNF part, or when the move is "
+                   "&ldquo;solely for the convenience of staff.&rdquo; Refusing &ldquo;does not affect "
+                   "the resident&rsquo;s eligibility or entitlement to Medicare or Medicaid "
+                   "benefits.&rdquo; A move for any other reason is not covered by that right; this "
+                   "page does not cover Illinois law or assisted living."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>These are 42 CFR 483.10(e)(4) to (8), as CMS prints them in its guidance to state "
+                "surveyors (State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the "
+                "tags surveyors cite are F559 and F560). They apply to nursing homes that take "
+                "Medicare or Medicaid. They are not the rules for assisted living, and this page does "
+                "not set out what applies there.</p>",
+            ]),
+            ("Before any room or roommate change", [
+                "<p>The resident has the right to written notice, with the reason, before the room or "
+                "roommate is changed. CMS&rsquo;s guidance adds that when a resident is being moved at "
+                "the request of facility staff, &ldquo;the resident, family, and/or resident "
+                "representative must receive an explanation in writing of why the move is "
+                "required.&rdquo; It says the resident should be given the opportunity to see the new "
+                "location, meet the new roommate and ask questions, and that a resident&rsquo;s "
+                "preferences should be taken into account. &ldquo;A resident receiving a new roommate "
+                "should be given as much advance notice as possible.&rdquo;</p>",
+            ]),
+            ("When your parent can refuse the move", [
+                "<ul>"
+                "<li><strong>Between certified parts of the building.</strong> A home may have "
+                "parts certified differently: CMS calls these distinct parts, and says a "
+                "distinct part may be one or more buildings or parts of buildings, such as wings, "
+                "wards or floors. The resident may refuse a move from the skilled nursing (SNF) part "
+                "to a part that is not a SNF, or from the nursing facility (NF) part to the SNF part. "
+                "CMS&rsquo;s guidance also says a resident can decline relocation from a room in one "
+                "institution&rsquo;s distinct part SNF or NF to a room in another institution&rsquo;s "
+                "distinct part SNF or NF for purposes of "
+                "obtaining Medicare or Medicaid eligibility. And a resident in a bed in a distinct part "
+                "NF certified for Medicaid only, and not Medicare, may not be moved involuntarily from "
+                "it to another part of the larger institution solely to assure eligibility for "
+                "Medicare payments; CMS says such moves are appropriate only at the resident&rsquo;s "
+                "request.</li>"
+                "<li><strong>For staff convenience.</strong> CMS gives the example of a resident "
+                "whose condition changes and whom staff wish to move to a room with residents who "
+                "need similar care: &ldquo;The resident would have the right to stay in his or her "
+                "room and refuse this transfer.&rdquo;</li>"
+                "</ul>",
+                "<p>Refusing does not by itself cost your parent Medicare or Medicaid. But when the move "
+                "is between certified parts for Medicare or Medicaid eligibility, CMS also says the "
+                "facility must tell the resident or resident representative about changes in "
+                "eligibility for Medicare or Medicaid covered services and what the resident&rsquo;s "
+                "financial responsibility may be, and that if the resident is unable to pay for those "
+                "services, the resident may be transferred or discharged after a discharge notice under "
+                "the separate discharge rules. So before refusing that kind of move, ask in writing "
+                "what the home says your parent would owe in the current room, and what the appeal "
+                "rights are. The rule does not give a right to refuse a move for "
+                "other reasons, and this page does not set them out.</p>",
+            ]),
+            ("Sharing a room with a spouse or someone else", [
+                "<p>The rule gives &ldquo;The right to share a room with his or her spouse when "
+                "married residents live in the same facility and both spouses consent to the "
+                "arrangement&rdquo;, and the right to share with a roommate of choice when "
+                "practicable and both consent. CMS says &ldquo;These arrangements could include "
+                "opposite-sex and same-sex married couples or domestic partners, siblings, or "
+                "friends.&rdquo; It lists limits: residents &ldquo;do not have the right "
+                "to demand that a current roommate is displaced&rdquo; to make room for a couple, and "
+                "they cannot share a room if one of them has a different payment source for which "
+                "that part of the facility is not certified (unless one of them elects to pay "
+                "privately), or if one of them is not eligible to reside in a nursing home.</p>",
+            ]),
+            ("If the home will not listen", [
+                "<p>Ask for the notice and the reason in writing, and ask which part of the building "
+                "each room is in. If that does not settle it, IDPH says: &ldquo;The Department&rsquo;s "
+                "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
+                "a result, staff respond to more than 5,000 complaints.&rdquo; The same page also offers "
+                "a complaint form online and one to download. See also "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a> and "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
+                "rights in Illinois</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -36459,6 +36555,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # nursing-home-room-change-roommate-rights (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-room-change-roommate-rights": [
+        "nursing-home-visiting-hours-family-rights",
+        "nursing-home-doctor-visits-how-often",
+        "illinois-nursing-home-resident-rights"],
     # nursing-home-visiting-hours-family-rights (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "nursing-home-visiting-hours-family-rights": [
         "nursing-home-room-change-roommate-rights",
@@ -39104,6 +39205,11 @@ CARDS = {
         "Can the home limit when you visit?",
         "In a nursing home that takes Medicare or Medicaid: family has immediate access, your "
         "parent decides, and what the home may restrict."),
+    "nursing-home-room-change-roommate-rights": (
+        "Checking a community",
+        "Moving your parent to another room?",
+        "In a nursing home that takes Medicare or Medicaid: written notice, when a move can be "
+        "refused, and sharing with a spouse."),
 }
 
 
