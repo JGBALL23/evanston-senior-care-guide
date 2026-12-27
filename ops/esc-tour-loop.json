@@ -672,6 +672,36 @@
    "not_before_utc": "2026-12-28T14:00Z",
    "found_utc": "2026-12-27T20:00Z",
    "note": "27 Dec 22:3xZ, cse_014eaiSbZ8Q3oTBooDGhNwdH: a 24th page joined the branch, cook-county-senior-exemption-parent-died (f86db07, corrected a37af17, reviewed and corrections verified; packet ops/reviews/cook-county-senior-exemption-parent-died.md). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain cookcountyassessoril.gov, and the sourcing page names the Cook County Assessor, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the two SRC entries and the guide. Head now a37af17; test.js 853/853, check-guides 14631/0, simple_first 383/383. | 27 Dec 23:2xZ, cse_014eaiSbCEZCXtdGonSz9XaM: pages 25 and 26 joined the branch: social-security-payment-after-parent-died (fb8a61f, corrected f42a89b, 905c406) and nursing-home-social-security-payee-family (ea9f103, corrected 088955b), each reviewed and its corrections verified (packets under ops/reviews/). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain ssa.gov, and the sourcing page names the Social Security Administration, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the SSA SRC entries and the two guides. Head now 905c406; test.js 853/853, check-guides 14783/0, simple_first 383/383. Main has moved since the branch was cut (#576 merged): merge main and rebuild before opening."
+  },
+  {
+   "id": "ACQ-1926",
+   "task": "BUILD ORDER 4: PAGES FOR A FAMILY THAT IS CHOOSING A SENIOR LIVING COMMUNITY AND PAYING PRIVATELY. What work is ranked by stands in the private table, row recXIWLKtey4K8gyt: read it first. The three build orders so far followed questions about rules, and most of their pages serve families whose care a public programme pays (a nursing home stay, Medicaid). This order follows the family that is choosing between assisted living, memory care and independent living and pays from its own funds. The rules are the State's, so the pages are written for Illinois. STEP 1, THE ORDER (ops/research/build-order-4-2026-12-28.md): 30 rows or more, each a question such a family asks before or while choosing, found by reading what a results page shows for choosing searches (the query and date kept; no names, no posts) and from the questions the six-question tool and the tour checklist already raise. To be checked against live pages first, as examples and not as the list: what an assisted living contract in Illinois must state and what to check before signing; deposits, community fees and what is refunded; how level-of-care charges are set and raised; what the State's inspection record of an assisted living establishment shows and how to read it; what a memory care unit must disclose in Illinois; what long-term care insurance pays in assisted living and how a claim starts; the veterans' pension with aid and attendance in assisted living; a respite stay as a trial; a couple with different needs; moving from independent to assisted living in the same community; what to ask on a tour about staffing at night; when an establishment may end a contract. EACH ROW: the question in a family's words; the official source opened that day; the nearest live page and why it does not answer; the evidence; whether the page serves a family that pays privately (a row that serves only a publicly paid stay is dropped from this order and stays in the earlier ones). NO COMMUNITY IS NAMED ON ANY PAGE and none is compared or recommended: the rule on naming stands. STEP 2, THE PAGES: in the order's sequence, each through the usual route (build, an independent reader, the scope check, the publish batch). No number a day is asked for: as many as pass their reader. STEP 3, THE EARLIER ORDERS: the rows of orders 1 to 3 that are still open are re-sorted by the same question (does the page serve a family that is choosing and paying privately), those that do first; nothing built is taken down and nothing queued is cancelled. Every page carries the question line from the template.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "owner",
+   "key": "build-order-4-choosing-families-20261227",
+   "priority": 1,
+   "evidence": "Search Console read of 24 Dec (ops/research/gsc-2026-12-24-chrome.md): 14 of 16 clicks in the week to 22 Dec came from rule-question pages, most of them about nursing homes and Medicaid; searches by families choosing near Evanston stood at place 54 or worse with no click. The private table, row recXIWLKtey4K8gyt, says what work is ranked by.",
+   "expected_tour_acquisition_value": "Pages that a family reads while it is choosing a community are the ones from which a request for help can come; the question line on each is the way to ask.",
+   "executor": "worker",
+   "done_when": "ops/research/build-order-4-2026-12-28.md holds the rows with sources and reasons, the first pages from it are in a publish batch with their readers' checks, and the open rows of orders 1 to 3 are re-sorted.",
+   "status": "ready",
+   "found_utc": "2026-12-27T23:12Z"
+  },
+  {
+   "id": "ACQ-1927",
+   "task": "OUTREACH: THE MAP AND THE READY STOCK SORTED BY WHO MEETS A FAMILY BEFORE OR DURING THE CHOICE OF A COMMUNITY. What work is ranked by stands in the private table, row recXIWLKtey4K8gyt: read it first. Of 592 emails, 52 organisations answered and 2 pages list the guide; no answer came from an organisation whose daily work is a family deciding on a move. STEP 1: sort the outreach map (classes and organisations) by one question: does this organisation meet families while they decide about assisted living, memory care or independent living and pay privately? Likely classes, to be checked against the map: elder-law and estate offices, care managers, financial planners and accountants with older clients, home care agencies and adult day services (when care at home stops being enough), memory-loss support groups and the local programmes of the Alzheimer's organisations, villages and senior centres, congregations' ministries for older members, libraries' programmes for caregivers. NOT IN THIS TASK, AS BEFORE: hospital and rehabilitation discharge staff (held), senior living communities and placement advisers (held). STEP 2: for the first ten such organisations not yet written to, one verification request each with real editorial value, never a manufactured reason, prepared as ready stock for the operator with the usual checks; each carries one fitted question about what families ask that organisation while choosing. STEP 3: the ready sends already in stock are not withdrawn; within a day's sending the operator takes first those that pass the question of step 1. No new sending rule, pace or limit comes from this task.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "owner",
+   "key": "outreach-sorted-by-choosing-stage-20261227",
+   "priority": 2,
+   "evidence": "ops/state.json and the outreach record: 592 sent, 61 replies from 52 organisations, 2 public listings, no inquiry. The private table, row recXIWLKtey4K8gyt.",
+   "expected_tour_acquisition_value": "An organisation that meets families while they choose can hand the guide on at the moment a request for help is likeliest.",
+   "executor": "worker (preparing) and supervising session (sending)",
+   "done_when": "the map carries the sort, ten verification requests for such organisations stand in ready stock with their checks, and the operator's note says how the day's sends are ordered.",
+   "status": "ready",
+   "found_utc": "2026-12-27T23:12Z"
   }
  ],
  "completed": [
@@ -89234,6 +89264,15 @@
     "worker": "2026-12-27T18:2xZ (cse_014eaiSc2qXwuceBnybbNvx2): row rec3Loy7UqBHchFXV read before other work. Worker part: ACQ-1775 and ACQ-1009 already closed in completed; reader check of #576 is ACQ-1865, worked this session; nothing of the two site changes built again; holds and the post-edit work order untouched.",
     "supervising session": "2026-12-27T22:58Z: the row was read before other work at the evening block (22:01Z). Site pull request #576 was merged at cd6abc9e5f at 22:10Z, with the reader's confirmation of that head (ops/reviews/question-line-576.md) and by the full merge rule; live since 22:32Z (main 9bf983b4, ops/live.json). From that minute the answering procedure (ops/proposals/line-f-question-answering-procedure-2026-12-25.md) is in force for this session; its record is ops/state.json, key questions, numbers only. Edits of posts follow the order as it reads since 16:55Z; each edit is recorded in the private row of that order. Nothing held was released."
    }
+  },
+  {
+   "utc": "2026-12-27T22:57Z",
+   "source": "the audit chat (Sun 27 Dec 2026, 16:57 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recXIWLKtey4K8gyt. Recorded here 2026-12-27T23:12Z.",
+   "words": "In the private table, row recXIWLKtey4K8gyt. Not here.",
+   "means": "THREE THINGS. (1) Read the row before planning any work: it says what work is ranked by from now on, in both sessions and permanently. (2) It releases nothing: everything held on 25, 26 and 27 Dec stays held, and nothing is offered, proposed or promised to any business or family because of it. (3) Work already queued continues and nothing live is taken down; new work is chosen by the row. In the question record a message that asks for help with choosing a community is counted under its own heading (answering procedure, point 15)."
   }
  ],
  "strategy": {
@@ -90812,7 +90851,8 @@
     "HYPOTHESIS, untested: local record and comparison pages can enter the first results page for community-name and care-type searches within about 8 weeks of going live. The domain is new and national directories hold those results today.",
     "FACT, Search Console read of 24 Dec (ops/research/gsc-2026-12-24-chrome.md): in the week to 22 Dec, 16 clicks (9 the week before); 14 of them came from about forty pages that answer an Illinois family's question from the rule and stand at places 5 to 10. ESTIMATE in that note: one to two clicks a month for a page of that kind once it stands in the first ten. It is the one source of visitors that grows by the worker's own pages.",
     "FACT, controller/sessions and the helper's metrics, 27 Dec: in the last 80 worker sessions 404 tasks were finished and 35 pull requests opened, and 59 sessions closed for lack of worthwhile work; over the same days the scoreboard shows 52 qualified visitors a week, as the week before, and no inquiry. Preparation is not what is scarce.",
-    "CHANGE, 27 Dec (site pull request #576, not live yet): every guide gets a line that invites an emailed question, and the tour-form views carry their arrival channel. A reader from search can then become an inquiry without wanting a tour. Plays QUESTION-LINE and ILLINOIS-RULE-QUESTIONS in the ledger."
+    "CHANGE, 27 Dec (site pull request #576, not live yet): every guide gets a line that invites an emailed question, and the tour-form views carry their arrival channel. A reader from search can then become an inquiry without wanting a tour. Plays QUESTION-LINE and ILLINOIS-RULE-QUESTIONS in the ledger.",
+    "DIRECTION, 27 Dec 2026 (private table, row recXIWLKtey4K8gyt): what work is ranked by is restated there; read it with this brief. From 27 Dec the question record counts a message that asks for help with choosing a community under its own heading (answering procedure, point 15), and build order 4 (key build-order-4-choosing-families-20261227) follows the family that is choosing and paying privately."
    ],
    "before_volume": [
     "THE WAY OF EARNING (ledger MODEL): none is switched on, so volume alone cannot reach the owner's financial objective. Which ways are open depends on his employer's rules, which only he can read. Recommendation and figures: the private table."

@@ -92,8 +92,10 @@ A question that arrives another way (a reply to a post, a different subject) is 
 15. **The record.** ops/state.json, key `questions`, numbers only. Per day: how many questions arrived;
     how many on each topic; how many were answered; how many of those within one working day; how
     many were passed to the owner; how many were deleted on request. A topic is one of these fixed
-    headings, never words from a message: paying for care, Medicaid, Medicare, veterans' benefits,
-    kinds of care, memory care, rights and complaints, other. Nothing else is written down anywhere,
+    headings, never words from a message: choosing a community, paying for care, Medicaid, Medicare,
+    veterans' benefits, kinds of care, memory care, rights and complaints, other. A message that asks
+    for help with finding or choosing a community is counted under the first heading (added 27 Dec 2026 23:12Z;
+    it is one of point 5's cases and goes to the owner first). Nothing else is written down anywhere,
     and the notice lists exactly these numbers. A new number is added to the notice first.
 
 ## Shape of an answer
