@@ -842,6 +842,20 @@ def operator_mark(a):
         return " | operator last_run_utc: unreadable"
 
 
+OUTCOME_RULE = ("Send outcome exactly as it is printed here, not your own OUTCOME text: the helper put ' | operator "
+                "last_run_utc: <time>' at its end and cut the text before it where the whole would pass 250 characters. "
+                "Make's operator watch takes the operator's last pass from that ending; on 27 Dec 2026 a session sent "
+                "its own text and the ending was lost. Where this and step 9 of the procedure differ, the helper decides.")
+
+
+def outcome_for_make(text, a):
+    """The outcome as it goes to Make: the session's text and, at its end, the time of the operator's last pass
+    (operator_mark). The whole stays within the 250 characters the procedure allows for an outcome, so that
+    nobody shortens it afterwards and cuts the ending off; the full text is in the session record."""
+    m_ = operator_mark(a)
+    return short(text or "", 250 - len(m_)) + m_
+
+
 def title_of(task):
     for k in ("task", "hypothesis", "opportunity", "title"):
         if task.get(k):
@@ -3041,11 +3055,11 @@ def main():
         if CTX.get("sid") and not st.get("work_now"):
             st["report_to_make"] = {"tool": "the Make connector's scenarios_run, once", "scenarioId": 7147057, "responsive": True,
                                     "data": {"run_id": CTX.get("sid"), "next": "no", "done": "0",
-                                             "outcome": short("Nothing due; resume: %s %s" % (
-                                                 st.get("next_due_utc") or "", ((st.get("next_due") or [{}])[0] or {}).get("what") or ""), 250)
-                                                        + operator_mark(a),
+                                             "outcome": outcome_for_make("Nothing due; resume: %s %s" % (
+                                                 st.get("next_due_utc") or "", ((st.get("next_due") or [{}])[0] or {}).get("what") or ""), a),
                                              "wake_minutes": str(st.get("wake_minutes"))},
-                                    "rule": "Nothing is due (procedure step 3): pass data exactly as printed, every value unchanged."}
+                                    "rule": "Nothing is due (procedure step 3): pass data exactly as printed, every value unchanged. "
+                                            + OUTCOME_RULE}
         if public_is_open():
             st["public_repository"] = PUBLIC_NOTE
         economy(st)
@@ -4752,7 +4766,7 @@ def main():
                          "picked": a.tasks or "none", "why": a.outcome}
         save(target, d)
         rep_data_ = {"run_id": run, "next": nxt, "done": str(a.done),
-                     "outcome": short(a.outcome or "", 250) + operator_mark(a)}
+                     "outcome": outcome_for_make(a.outcome, a)}
         if nxt != "yes" and wake is not None:
             rep_data_["wake_minutes"] = str(wake)
         push_note_ = ({"run": "python3 ops/tools/public_guard.py",
@@ -4762,7 +4776,7 @@ def main():
         out({"before_you_push": push_note_,
              "report_to_make": {"tool": "the Make connector's scenarios_run, once", "scenarioId": 7147057, "responsive": True,
                                 "data": rep_data_,
-                                "rule": "Pass data exactly as printed, every value unchanged. wake_minutes is the helper's "
+                                "rule": "Pass data exactly as printed, every value unchanged. " + OUTCOME_RULE + " wake_minutes is the helper's "
                                         "calculation and the controller obeys it to the minute. Never replace it with your "
                                         "own estimate of when work resumes, whatever your resume condition says: on 18 Dec "
                                         "2026 a session sent 216 where the helper printed 15, and Make waited 216 minutes "
