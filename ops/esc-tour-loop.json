@@ -758,6 +758,27 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-26T23:12Z",
    "waiting_for": "His choice (a) or (b) for a desk card to /senior-living-evanston/, in the next package cut."
+  },
+  {
+   "id": "ACQ-1854",
+   "task": "DESK CARD FOR THE TOUR CHECKLIST, once #569 is on main. A review PR against main that adds one CARDS entry to tools/desk_cards.mjs (the pattern of #559 and #568): the family's question in the words of the checklist's own heading ('Touring senior living? Ask the same questions everywhere.' or the closest wording a live page prints), a QR code to a GENERAL guide page that offers the tour checklist block (for example /guides/assisted-living-cost-illinois/?ref=card-tour; never the home page's tour section, ?tour=, #tour or #plan-visit, and never a page on the owner's review list), Checked on / Good through dates as the other cards, and the What this is box with the default line word for word. Regenerate, extend tools/test_desk_cards_pdf.py (QR decodes to the general page; no 'Westminster', no tour-request link), run the PDF tests, test.js and check-guides.js, then the independent reader. Add the card to /for-organizations/ only as the other cards are listed.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:desk-card-tour-checklist",
+   "evidence": "ACQ-1853 (owner_decisions 2026-12-27T01:56Z): 'A desk card for the tour checklist was left out on 26 Dec because the checklist needs the employment sentence; from the day #569 is live it does not.' Reader's check of #569 (ops/reviews/independent-brand-569.md, 27 Dec): the tour checklist PDF now carries the default line and no tour link. The audit of 26 Dec (owner_decisions 2026-12-26T18:17Z): tour checklist posts brought 7, 4, 2 and 1 visits, the only hook with a tour-path step. Desk cards #559 and #568 are live on main 3be5d41.",
+   "expected_tour_acquisition_value": "Desks that meet families in the week they choose (discharge, senior services, libraries) are being offered cards; the tour checklist is the sheet with the best record and the one a family uses on tours. A card puts it in their hands without a word about the owner's employer.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One review PR on main adds the tour checklist desk card, its tests pass, the QR leads to a general page, the independent reader holds, and the PR number is in planner/lanes[id=build]/open_prs.",
+   "not_before_utc": "2026-12-27T16:00Z",
+   "status": "waiting_on_data",
+   "waiting_for": "#569 merged to main (the morning package of 27 Dec)",
+   "score": 4.5,
+   "priority": 2,
+   "found_utc": "2026-12-27T02:38Z"
   }
  ],
  "completed": [
@@ -49195,16 +49216,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd5zp1gKSy66u8bByN",
-   "utc": "2026-12-27T02:37Z",
+   "utc": "2026-12-27T02:38Z",
    "since_utc": "2026-12-27T02:27Z",
    "stock_ready_start": 65,
    "time_s": {
-    "planning": 101,
+    "planning": 148,
     "lab: nothing found": 127,
     "stock: nothing found": 90,
     "tasks": 317
    },
-   "mark_utc": "2026-12-27T02:37:35Z",
+   "mark_utc": "2026-12-27T02:38:22Z",
    "productive_min": 6,
    "deliverables": [
     "verification:ops/reviews/independent-brand-569.md",
@@ -60611,10 +60632,10 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T01:27Z",
-    "last_plan_result": "27 Dec 01:4xZ: checked the launch payload's Search Console queries (read 23 Dec, period to 20 Dec) for a family question with impressions and no asset: every cluster with 5 or more impressions (Medicare and assisted living, Benefit Access, FIDE-SNP, advance directive, POA for property, IDPH complai…",
+    "last_planned_utc": "2026-12-27T02:38Z",
+    "last_plan_result": "Second pass. Candidate from ACQ-1853 and the reader's check of #569: a desk card for the tour checklist, left out on 26 Dec only because the sheet needed the employment sentence; the checklist is the hook with the best record (audit of 26 Dec). Passed the gate as ACQ-1854 (3x3/2), waiting on #569's…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiScZ9vKb34xQPDWFvx2"
+    "last_plan_run": "cse_014eaiSd5zp1gKSy66u8bByN"
    },
    {
     "id": "publish",
@@ -60747,9 +60768,9 @@
     "open_prs": [],
     "owner_open": 29,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T01:27Z",
-    "last_plan_result": "27 Dec 01:4xZ: read the 9 opportunity_map items at act (S3, W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14) and the stock state: each act item already has its handoff prepared, waits on the owner (W1, S3) or sits in a used-up class (stock.used_up lists 25 class…",
-    "last_plan_run": "cse_014eaiScZ9vKb34xQPDWFvx2"
+    "last_planned_utc": "2026-12-27T02:38Z",
+    "last_plan_result": "Read the lane's ACT map items: four, all from 3-4 Dec (CAI chapter, estate-sale firm, Medicare home health list, Stephen Ministry), each already worked in its own day; the stock screened 35 classes and the verify-our-line rescreen of today found no new route. No candidate with new evidence.",
+    "last_plan_run": "cse_014eaiSd5zp1gKSy66u8bByN"
    }
   ],
   "outcomes": [
@@ -61210,6 +61231,8 @@
    }
   ],
   "log": [
+   "2026-12-27T02:38Z partnerships +0: Read the lane's ACT map items: four, all from 3-4 Dec (CAI chapter, estate-sale firm, Medicare home health list, Stephen Ministry), each already worked in its …",
+   "2026-12-27T02:38Z build +1: Second pass. Candidate from ACQ-1853 and the reader's check of #569: a desk card for the tour checklist, left out on 26 Dec only because the sheet needed the e…",
    "2026-12-27T02:28Z distribution +0: Read the lane's live tasks (ACQ-1073, 1811, 1819, 1827, 1841), the operator stock (65 ready, short 146; 25 classes used up) and growth.json ready items against…",
    "2026-12-27T02:28Z search +0: Read the Search Console read in this start's payload (read 23 Dec 18:56Z, 23 Nov to 20 Dec; already superseded on file by the read of 24 Dec 23:36Z). Candidate…",
    "2026-12-27T01:27Z build +0: 27 Dec 01:4xZ: checked the launch payload's Search Console queries (read 23 Dec, period to 20 Dec) for a family question with impressions and no asset: every c…",
@@ -61247,9 +61270,7 @@
    "2026-12-26T01:58Z publish +0: drafts (fcb04ab, 26 Dec 00:44Z) vs main: 6 guide pages not on main; 5 are in open publish batch #549 (incl. the 00:44Z IFRP correction), the licensed-list page…",
    "2026-12-26T01:29Z partnerships +0: 26 Dec 01:4xZ: second (11). No organisation reply since the 22:01Z mail read (supervising block). New live since the last pass: package #545 (22:31Z). Northfie…",
    "2026-12-26T01:29Z distribution +0: 26 Dec 01:4xZ: first by 28-day lane_visitors (17). New since the 21:58Z pass: only the supervising evening block (22:36Z): Facebook reads show no new comment, …",
-   "2026-12-26T00:35Z demand +0: 26 Dec 00:4xZ: read the 24 Dec Search Console report (gsc-2026-12-24-chrome.md) and demand study 2. Study 2 rows 1,3-10 are built or improved (#549, #550, #551…",
-   "2026-12-25T23:44Z demand +1: 25 Dec 23:5xZ: demand study 2 rows left: 2, 4, 6 need ilga.gov (TLS fails from here; waiting), 11 and 12 need IDHS and ilsos.gov (no connection today); row 8 s…",
-   "2026-12-25T23:27Z demand +3: 25 Dec (cse_014eaiSdindUWXQ3LzjxsLSA): from demand study 2 (ops/research/demand-study-2-2026-12-25.md): rows 1, 3, 5 built this session (drafts; #549 carries 1…"
+   "2026-12-26T00:35Z demand +0: 26 Dec 00:4xZ: read the 24 Dec Search Console report (gsc-2026-12-24-chrome.md) and demand study 2. Study 2 rows 1,3-10 are built or improved (#549, #550, #551…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
