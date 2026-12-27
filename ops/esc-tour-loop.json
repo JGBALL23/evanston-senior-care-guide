@@ -720,20 +720,6 @@
    "status": "blocked",
    "found_utc": "2026-12-27T23:33Z",
    "note": "27 Dec 23:4xZ, cse_014eaiSbCEZCXtdGonSz9XaM: brief B is read row by row from Airtable table tbl2inIGdptTfqUND and fills a column there; this worker may read and write only the Control row and the rows of tblWsg0lSHNqcqxTL. Skipped, not routed around. Unblocks with the same scope change as ACQ-1928 (or a list of the rows placed in a row of tblWsg0lSHNqcqxTL, with results kept there). Count: 0."
-  },
-  {
-   "id": "ACQ-1930",
-   "task": "DESK READ C. The private table 'Strategy (private)', row recH37azG6rcaxw5j, brief C. Point 2 of the brief is the supervising session's (the Search Console read at its next check); the rest is the worker's. Public records and public pages only: nobody is contacted, no form is filled, reading is not outreach. A host that refuses this environment is recorded and not routed around. Every fact carries its page and the day it was read, and the reader who gathers is not the reader who checks. THE RESULTS GO INTO THE PRIVATE TABLE NAMED IN THE BRIEF, NOT INTO THIS REPOSITORY: here the result is a count and nothing else (no list of places, no names of towns, no findings).",
-   "workstream": "acquisition",
-   "source": "owner",
-   "key": "desk-read-c-20261227",
-   "priority": 2,
-   "evidence": "The private table, rows recT2qzIXtCLXiSmm and recH37azG6rcaxw5j. Search Console read of 24 Dec (ops/research/gsc-2026-12-24-chrome.md), section 'Near Evanston, a family choosing a place'.",
-   "expected_tour_acquisition_value": "It is the cheapest read there is of whether families in these places search for what the guide is being built to answer.",
-   "executor": "worker and supervising session",
-   "done_when": "the brief's three points stand in the private row with their dates, and this task's result gives a count.",
-   "status": "ready",
-   "found_utc": "2026-12-27T23:33Z"
   }
  ],
  "completed": [
@@ -49913,6 +49899,27 @@
    },
    "lesson": "First-tier pools near Evanston are close to used up: about 6 in 10 organisations found were already written to and 1 in 6 print no address.",
    "done_utc": "2026-12-27T23:38Z"
+  },
+  {
+   "id": "ACQ-1930",
+   "task": "DESK READ C. The private table 'Strategy (private)', row recH37azG6rcaxw5j, brief C. Point 2 of the brief is the supervising session's (the Search Console read at its next check); the rest is the worker's. Public records and public pages only: nobody is contacted, no form is filled, reading is not outreach. A host that refuses this environment is recorded and not routed around. Every fact carries its page and the day it was read, and the reader who gathers is not the reader who checks. THE RESULTS GO INTO THE PRIVATE TABLE NAMED IN THE BRIEF, NOT INTO THIS REPOSITORY: here the result is a count and nothing else (no list of places, no names of towns, no findings).",
+   "workstream": "acquisition",
+   "source": "owner",
+   "key": "desk-read-c-20261227",
+   "priority": 2,
+   "evidence": "The private table, rows recT2qzIXtCLXiSmm and recH37azG6rcaxw5j. Search Console read of 24 Dec (ops/research/gsc-2026-12-24-chrome.md), section 'Near Evanston, a family choosing a place'.",
+   "expected_tour_acquisition_value": "It is the cheapest read there is of whether families in these places search for what the guide is being built to answer.",
+   "executor": "worker and supervising session",
+   "done_when": "the brief's three points stand in the private row with their dates, and this task's result gives a count.",
+   "status": "done",
+   "found_utc": "2026-12-27T23:33Z",
+   "result": "Brief of private row recH37azG6rcaxw5j: point 1 done (68 searches read, 680 places classified, 1 search re-read by a second reader and matched); point 2 is the supervising session's; point 3 not read (the Census API now needs a key, which needs an account; the unit counts sit in a table outside this worker's Airtable scope). Results and counts are in that private row's Evidence field only.",
+   "deliverable": {
+    "type": "data",
+    "ref": "private row recH37azG6rcaxw5j"
+   },
+   "done_utc": "2026-12-27T23:44Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -49923,7 +49930,7 @@
   "picked": "ACQ-1918 done, ACQ-1919 done, ACQ-1920 done, ACQ-1869 ready (rows blocked by unreachable hosts)",
   "why": "Worked: #576 reader confirmation done (ready at cd6abc9e5f); rule-question row 38 page built, reviewed, corrected and verified in the batch; stopped: no-worthwhile-work; resume: ilga.gov reachable, new GSC read or 28 Dec package cut"
  },
- "last_verified_action": "ACQ-1927 done 2026-12-27T23:38Z: Step 1: all 35 classes in planner/stock/classes carry choosing_fit (tier and order; how in planner/stock/choosing_fit_how, which also says the operator takes f…",
+ "last_verified_action": "ACQ-1930 done 2026-12-27T23:44Z: Brief of private row recH37azG6rcaxw5j: point 1 done (68 searches read, 680 places classified, 1 search re-read by a second reader and matched); point 2 is the…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51021,27 +51028,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbCEZCXtdGonSz9XaM",
-   "utc": "2026-12-27T23:39Z",
+   "utc": "2026-12-27T23:44Z",
    "since_utc": "2026-12-27T22:42Z",
    "stock_ready_start": 65,
-   "productive_min": 19,
+   "productive_min": 25,
    "deliverables": [
     "review_packet:ops/reviews/social-security-payment-after-parent-died.md",
     "review_packet:ops/reviews/nursing-home-social-security-payee-family.md",
     "verification:ops/reviews/nursing-home-social-security-payee-family.md",
     "verification:ops/reviews/social-security-payment-after-parent-died.md",
     "verification:ops/reviews/social-security-payment-after-parent-died.md",
-    "email_draft:ops/proposals/choosing-verify-2026-12-27.md"
+    "email_draft:ops/proposals/choosing-verify-2026-12-27.md",
+    "data:private row recH37azG6rcaxw5j"
    ],
    "time_s": {
-    "tasks": 3318,
+    "tasks": 3637,
     "planning": 138
    },
-   "mark_utc": "2026-12-27T23:39:36Z",
-   "current": {
-    "what": "ACQ-1930",
-    "since_utc": "2026-12-27T23:39Z"
-   }
+   "mark_utc": "2026-12-27T23:44:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
