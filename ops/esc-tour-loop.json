@@ -811,6 +811,21 @@
    "not_before_utc": "2026-12-28T12:00Z",
    "expected_tour_acquisition_value": "None directly: it keeps internal notes out of what every visitor's browser downloads. Not acquisition work; it follows owner_decisions 2026-12-27T05:50Z (row id there).",
    "found_utc": "2026-12-27T06:42Z"
+  },
+  {
+   "id": "ACQ-1857",
+   "task": "REFRESH PR #560 (mergeable_state dirty after PRs 561-568 merged 26 Dec 22:17Z-23:49Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; a conflict in a source file goes under OUT in the next package with which two changes collide (ANNEX monitor d).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:560",
+   "priority": 1,
+   "evidence": "gh api pulls/560 --jq .mergeable_state = dirty, 27 Dec 08:1xZ; main moved with #561-#568.",
+   "expected_tour_acquisition_value": "Keeps a build-lane pull request mergeable for the next daily cut.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #560 shows mergeable_state clean, or its source conflict is named for the package.",
+   "status": "ready",
+   "found_utc": "2026-12-27T08:14Z"
   }
  ],
  "completed": [
@@ -49248,12 +49263,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbdxd15nqKYZxxTi9J",
-   "utc": "2026-12-27T08:12Z",
+   "utc": "2026-12-27T08:14Z",
    "since_utc": "2026-12-27T08:12Z",
-   "stock_ready_start": 64
+   "stock_ready_start": 64,
+   "time_s": {
+    "monitor": 143
+   },
+   "mark_utc": "2026-12-27T08:14:23Z"
   },
   "monitor": {
-   "last_utc": "2026-12-26T20:31Z"
+   "last_utc": "2026-12-27T08:14Z"
   },
   "sessions": [
    {
@@ -60614,8 +60633,7 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      518,
-     560,
-     568
+     560
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
@@ -60653,9 +60671,7 @@
     "outcome": "drafts written, guides Joseph publishes, then search impressions, clicks and search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 24,
-    "open_prs": [
-     563
-    ],
+    "open_prs": [],
     "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-27T01:00Z",
@@ -60679,8 +60695,7 @@
      435,
      436,
      437,
-     438,
-     564
+     438
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
@@ -60698,8 +60713,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     307,
-     561
+     307
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
@@ -60733,10 +60747,7 @@
     "outcome": "genuine visitors by ref tag",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     565,
-     567
-    ],
+    "open_prs": [],
     "owner_open": 24,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-27T02:28Z",
