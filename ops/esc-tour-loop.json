@@ -688,19 +688,19 @@
    "found_utc": "2026-12-27T21:04Z"
   },
   {
-   "id": "ACQ-1911",
-   "task": "Review illinois-nursing-home-staffing-hours-night-nurse under the review rules (built on branch claude/publish-batch-20261227-1 by the main-branch route)",
+   "id": "ACQ-1912",
+   "task": "Verify the corrections to illinois-nursing-home-staffing-hours-night-nurse",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:illinois-nursing-home-staffing-hours-night-nurse",
+   "key": "verify:illinois-nursing-home-staffing-hours-night-nurse:8884ab8",
    "priority": 1,
-   "evidence": "claude/publish-batch-20261227-1 56a34de (ACQ-1869 row 7; sources 77 Ill. Adm. Code 300.1230 and CMS Appendix PP F725/F727/F732)",
+   "evidence": "claude/publish-batch-20261227-1 8884ab8",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/illinois-nursing-home-staffing-hours-night-nurse.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-27T21:04Z"
+   "found_utc": "2026-12-27T21:12Z"
   }
  ],
  "completed": [
@@ -49464,6 +49464,27 @@
     "ref": "ops/reviews/illinois-medicaid-spouse-at-home-ask-for-more.md; claude/publish-batch-20261227-1 a9e5831"
    },
    "done_utc": "2026-12-27T21:04Z"
+  },
+  {
+   "id": "ACQ-1911",
+   "task": "Review illinois-nursing-home-staffing-hours-night-nurse under the review rules (built on branch claude/publish-batch-20261227-1 by the main-branch route)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-nursing-home-staffing-hours-night-nurse",
+   "priority": 1,
+   "evidence": "claude/publish-batch-20261227-1 56a34de (ACQ-1869 row 7; sources 77 Ill. Adm. Code 300.1230 and CMS Appendix PP F725/F727/F732)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-nursing-home-staffing-hours-night-nurse.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T21:04Z",
+   "result": "An independent reader (an agent in this session) reviewed illinois-nursing-home-staffing-hours-night-nurse at batch-branch a9e5831. Quotecheck found 4 of 4 quotations. It scope-checked 16 claims and found 2 scope defects, with 4 corrections: the Part 300 setting, the federal citation, the posting scope and wording, and a link to a batch page. Verdict: publish-ready after corrections. Applied in 8884ab8 with two additions (director of nursing as charge nurse, 18-month retention). Quotecheck finds 3 of 3. The verify task is queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-nursing-home-staffing-hours-night-nurse.md; claude/publish-batch-20261227-1 8884ab8"
+   },
+   "done_utc": "2026-12-27T21:12Z"
   }
  ],
  "blocked": [],
@@ -49474,7 +49495,7 @@
   "picked": "ACQ-1865 done, 1866 done, 1867 done, 1868 done, 1869 ready (in progress), 1870-1884 done except 1885 ready, 1886 done, 1887 done, 1888 ready",
   "why": "Worked: 9 rule-question pages built on drafts from build order 3, 8 now reader-verified; PR #578 opened and verified; #576 confirm says not ready at be6674b579; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1909 done 2026-12-27T21:04Z: An independent reader (an agent in this session) reviewed illinois-medicaid-spouse-at-home-ask-for-more at batch-branch a39b750. Quotecheck found 5 of 5 quotat…",
+ "last_verified_action": "ACQ-1911 done 2026-12-27T21:12Z: An independent reader (an agent in this session) reviewed illinois-nursing-home-staffing-hours-night-nurse at batch-branch a9e5831. Quotecheck found 4 of 4 quo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -50572,7 +50593,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScboASAMpJ8PTKB1Qe",
-   "utc": "2026-12-27T21:05Z",
+   "utc": "2026-12-27T21:12Z",
    "since_utc": "2026-12-27T19:35Z",
    "stock_ready_start": 65,
    "productive_min": 22,
@@ -50598,13 +50619,14 @@
     "verification:ops/reviews/medicare-hospice-stop-switch-discharge.md; drafts 30096b5, 270eca9",
     "review_packet:ops/reviews/illinois-senior-property-tax-deferral-moving.md; correction drafts 522b3ef",
     "verification:ops/reviews/illinois-senior-property-tax-deferral-moving.md; drafts 522b3ef",
-    "review_packet:ops/reviews/illinois-medicaid-spouse-at-home-ask-for-more.md; claude/publish-batch-20261227-1 a9e5831"
+    "review_packet:ops/reviews/illinois-medicaid-spouse-at-home-ask-for-more.md; claude/publish-batch-20261227-1 a9e5831",
+    "review_packet:ops/reviews/illinois-nursing-home-staffing-hours-night-nurse.md; claude/publish-batch-20261227-1 8884ab8"
    ],
    "time_s": {
-    "tasks": 5164,
+    "tasks": 5679,
     "planning": 193
    },
-   "mark_utc": "2026-12-27T21:04:17Z",
+   "mark_utc": "2026-12-27T21:12:52Z",
    "current": {
     "what": "plan:publish",
     "since_utc": "2026-12-27T20:54Z"
