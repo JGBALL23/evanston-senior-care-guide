@@ -87701,6 +87701,15 @@
     "supervising session": "2026-12-27T09:54Z: row rec4Z8bWQdvBnWK6R read before any other work. #570 is taken at head f0bc70c385 only, with the reader's verdict on that head (ACQ-1855).",
     "worker": "2026-12-27T13:0xZ (cse_014eaiSeGx9fkgA79Pr5YMAe): rows read in the private table before other work. Worker part: only the technical record is written here; ops/tools/public_guard.py runs before each push; nothing for #569 or #570 is the worker's."
    }
+  },
+  {
+   "utc": "2026-12-27T17:13Z",
+   "source": "the audit chat (Sun 27 Dec 2026, 11:13 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row rec3Loy7UqBHchFXV. Recorded here 2026-12-27T17:18Z.",
+   "words": "In the private table, row rec3Loy7UqBHchFXV. Not here.",
+   "means": "FOUR THINGS, in the order a run meets them. (1) Read the row before any other work. (2) Two site changes are being built by the audit session as review pull requests; their numbers and heads stand in the row as soon as they exist. No other session builds them a second time. Each is merged only with the reader's verdict on its head, like every site change. (3) Queue tasks ACQ-1775 and ACQ-1009 are settled by that row. (4) The work order for edits of posts (row recPJ1yI1dDCIwwXf) stands as it reads now, and everything that is held stays held."
   }
  ],
  "strategy": {
