@@ -56,3 +56,5 @@ Source behind it: Medicare.gov "Your Rights", h2 "If you have Medicare", h3 "Acc
 
 Quotations checked: 10. Claims scope-checked: 14. Scope defects: 3. Corrections required: 3.
 Verdict: publish-ready after corrections
+Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+Corrections applied: drafts 6a28ac1, 2026-12-27, cse_014eaiSc2qXwuceBnybbNvx2 (A, B, C; recommended additions not applied yet).
