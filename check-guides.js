@@ -1287,7 +1287,27 @@ SLUGS.forEach((s) => {
      did not. */
   const named = SLUGS.filter((s) =>
     /westminster/i.test(page[s].replace(/<footer class="foot">[\s\S]*?<\/footer>/, "")));
-  check("guides that name Westminster Place outside the footer were found", named.length >= 8, String(named.length));
+  /* 27 Dec 2026. The owner, 26 Dec 2026: "Stop unnecessarily publicizing
+     where I work." "Remove unnecessary references to my employer and personal
+     employment from general educational content and communications."
+     "Apply this direction to ... automated checks so these references aren't
+     automatically reintroduced in future work." Between 7 and 26 Dec the
+     guides that named his employer went from 11 to 26, because a tour line
+     with "where I work" was added to each new who-to-call guide. A guide is
+     general educational content: it does not name the owner's employer and
+     does not link the tour request. Two guides may, because his employment is
+     material to what the page does, and they keep their disclosures word for
+     word until he has reviewed them: the state's list of licensed
+     establishments in Evanston (his employer is one of the four on the
+     record) and the independent living guide (it carries a tour block). A
+     third name on this list is the owner's decision, never a session's: a
+     failing check here is not repaired by adding the employment sentence. */
+  const MAY_NAME_EMPLOYER = ["independent-living-evanston", "licensed-assisted-living-evanston-idph-list"];
+  const linksTour = SLUGS.filter((s) => /href="[^"]*(?:tour=|#plan-visit)/.test(page[s]));
+  check("only the two listed guides name the owner's employer", JSON.stringify(named.slice().sort()) === JSON.stringify(MAY_NAME_EMPLOYER),
+    named.join(", "));
+  check("no guide outside the list links the tour request", linksTour.every((s) => MAY_NAME_EMPLOYER.indexOf(s) !== -1), linksTour.join(", "));
+  check("no guide carries the old tour line", SLUGS.every((s) => page[s].indexOf("tour-ask") === -1 && !/where I work\?/.test(page[s])));
   check("general guides (no Westminster Place outside the footer) were found", SLUGS.length - named.length >= 40,
     String(SLUGS.length - named.length));
   check("the footer links to who made the guide, on every guide",
@@ -1312,8 +1332,33 @@ SLUGS.forEach((s) => {
       said.test(flat(read(f))));
   });
 })();
-check("the inspection guide tells families to check Westminster too",
-  lc(page["check-illinois-inspection-records"]).indexOf("westminster place up too") !== -1);
+/* 27 Dec 2026 (owner's direction of 26 Dec 2026): the inspection guide no longer
+   says who wrote it or where he works. It tells families to check every place
+   the same way, and names none. */
+check("the inspection guide tells families to check every place the same way, and names no employer",
+  page["check-illinois-inspection-records"].indexOf("Check every community the same way") !== -1 &&
+  !/westminster|where i work|works at/i.test(page["check-illinois-inspection-records"]));
+(function employerOnlyOnTheListedPages() {
+  /* The whole published site, not only the guides: the pages and scripts that
+     may name the owner's employer are the ones where his employment is
+     material (the tour request and its form, the result of the six questions,
+     the pages that sort or list Evanston's communities, the privacy notice).
+     Everything else is general content. The printables are held by their own
+     tests (tools/test_*_pdf.py). */
+  const MAY = ["app.js", "assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
+    "guides/licensed-assisted-living-evanston-idph-list/index.html", "index.html", "privacy.html",
+    "senior-living-evanston/index.html", "styles.css"];
+  const walkAll = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walkAll(path.join(d, e.name)) : (/\.(html|js|css|json|txt|xml|webmanifest)$/.test(e.name) ? [path.join(d, e.name)] : []));
+  const naming = walkAll(DIST).filter((f) => /westminster|presbyterian/i.test(read(f))).map((f) => path.relative(DIST, f).split(path.sep).join("/")).sort();
+  check("the owner's employer is named only on the listed pages of the published site",
+    naming.every((f) => MAY.indexOf(f) !== -1), naming.filter((f) => MAY.indexOf(f) === -1).join(", "));
+  const TOUR_PAGES = ["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html", "index.html"];
+  const touring = walkAll(DIST).filter((f) => f.endsWith(".html") && /href="[^"]*(?:tour=|#plan-visit)/.test(read(f)))
+    .map((f) => path.relative(DIST, f).split(path.sep).join("/")).sort();
+  check("the tour request is linked only from the three pages that carry it today",
+    JSON.stringify(touring) === JSON.stringify(TOUR_PAGES), touring.join(", "));
+})();
 
 /* ---- OWNER FINDING 8, 2026-10-18: the index read as a list of links ----
    Every article title on /guides/ was <h2 class="res__h">, and .res__h is a

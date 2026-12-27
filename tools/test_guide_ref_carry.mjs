@@ -71,15 +71,19 @@ async function follow(v, selector) {
 }
 
 const MEDICARE = "/guides/does-medicare-pay-for-senior-care/";
-const TOUR = 'a[href^="/?tour=form"]';
+/* 27 Dec 2026 (the owner's direction of 26 Dec 2026, "Stop unnecessarily publicizing where I work"): the general
+   guides no longer carry a tour line, so the tour-link cases run on the one guide that still has a tour
+   block, the independent living guide. What is tested is unchanged: the arrival's tag is kept. */
+const TOUR_GUIDE = "/guides/independent-living-evanston/";
+const TOUR = 'a[href^="/?tour=independent"]';
 
 /* 1. The exact referral case: tagged guide landing -> tour link. */
 {
-  const v = await open(MEDICARE + "?ref=em-skokie-1120");
+  const v = await open(TOUR_GUIDE + "?ref=em-skokie-1120");
   const u = await follow(v, TOUR);
   check("guide tour link keeps ref (em-skokie-1120)", u.searchParams.get("ref") === "em-skokie-1120", u.search);
-  check("guide tour link keeps tour=form and #plan-visit",
-    u.searchParams.get("tour") === "form" && u.hash === "#plan-visit", u.search + u.hash);
+  check("guide tour link keeps tour=independent and #plan-visit",
+    u.searchParams.get("tour") === "independent" && u.hash === "#plan-visit", u.search + u.hash);
   check("homepage landing counted as the referral, not direct",
     v.landed.length === 1 && v.landed[0] === "em-skokie-1120", JSON.stringify(v.landed));
   check("no page errors (tagged tour click)", v.errors.length === 0, v.errors.join(" | "));
@@ -88,7 +92,7 @@ const TOUR = 'a[href^="/?tour=form"]';
 
 /* 2. utm_source arrival and sanitisation use the same rule as app.js. */
 {
-  const v = await open(MEDICARE + "?utm_source=" + encodeURIComponent("Face Book<script>_Group!!-2026-abcdefghij"));
+  const v = await open(TOUR_GUIDE + "?utm_source=" + encodeURIComponent("Face Book<script>_Group!!-2026-abcdefghij"));
   const u = await follow(v, TOUR);
   check("utm_source carried as the sanitised token", u.searchParams.get("ref") === "facebookscriptgroup-2026", u.search);
   check("homepage landing matches the token", v.landed[0] === "facebookscriptgroup-2026", JSON.stringify(v.landed));
@@ -97,7 +101,7 @@ const TOUR = 'a[href^="/?tour=form"]';
 
 /* 3. External referrer (e.g. search) carried as its host token only. */
 {
-  const v = await open(MEDICARE, { referer: "https://www.google.com/search?q=private" });
+  const v = await open(TOUR_GUIDE, { referer: "https://www.google.com/search?q=private" });
   const u = await follow(v, TOUR);
   check("search referrer carried as host token only", u.searchParams.get("ref") === "google", u.search);
   check("no referrer path or query leaks", u.search.indexOf("private") === -1 && u.search.indexOf("search") === -1, u.search);
@@ -106,7 +110,7 @@ const TOUR = 'a[href^="/?tour=form"]';
 
 /* 4. Direct arrivals are left untouched. */
 {
-  const v = await open(MEDICARE);
+  const v = await open(TOUR_GUIDE);
   const u = await follow(v, TOUR);
   check("direct guide visit adds no ref", !u.searchParams.has("ref"), u.search);
   check("direct homepage landing stays direct", v.landed[0] === "direct", JSON.stringify(v.landed));

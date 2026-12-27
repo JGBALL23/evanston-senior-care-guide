@@ -118,6 +118,13 @@ read off a government page, not absorbed from a search result.
   If the source says an actual amount is derived by deducting something, quote
   that rule and refuse to do the arithmetic yourself.
 - Never cite a page you did not open. Guessed URLs 404.
+- A guide is general educational content (the owner, 26 Dec 2026: "Stop unnecessarily
+  publicizing where I work."). It does not name the owner's employer, does not say
+  where he works, carries no tour line and does not link the tour request (`?tour=`,
+  `#plan-visit`). `check-guides.js` holds the short list of pages that may; adding a
+  page to it is the owner's decision. If a check fails on this, change the guide, not
+  the check, and do not add an employment sentence to make it pass. The same holds
+  for every printable (`tools/test_printables_general.py`).
 - No claims about Westminster Place. No invented local figures. No marketing
   language. Plain British-English prose, matching the existing guides.
 
