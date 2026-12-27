@@ -16907,7 +16907,10 @@ GUIDES = [
                    "of the taxpayer&rsquo;s death. On a move, the Department says: &ldquo;Deferrals may "
                    "continue even if the property is unoccupied because the taxpayer is temporarily "
                    "residing, for not more than one year, in a nursing or sheltered care home.&rdquo; The "
-                   "Department&rsquo;s FAQ does not say the same for assisted living."),
+                   "Department&rsquo;s FAQ does not say the same for assisted living, for a stay longer "
+                   "than one year, or for a move anywhere else, such as to a relative&rsquo;s home; it "
+                   "says only that if the property ceases to qualify, the deferred amount must be repaid "
+                   "within 90 days, so ask the county collector before the move."),
         "sources": srcs("idor_pio64", "idor_sctd_info"),
         "body": [
             ("Who qualifies, each year", [
@@ -16924,7 +16927,9 @@ GUIDES = [
                 "against fire or casualty loss.</li>"
                 "</ul>",
                 "<p>The property must not be income-producing, so check with the county collector "
-                "before renting out a house your parent has left.</p>",
+                "before renting out a house your parent has left. If the home is held in a trust, the "
+                "FAQ says it must be an Illinois land trust with the deferral applicants as its sole "
+                "beneficiaries.</p>",
             ]),
             ("How much, and the cost", [
                 "<p>&ldquo;The maximum deferral each year is limited to $7,500.00.&rdquo; The maximum "
@@ -16946,11 +16951,14 @@ GUIDES = [
                 "have been paid.&rdquo; Any portion can be paid at any time, including by qualifying "
                 "relatives or heirs if the taxpayer does not object. For the payoff amount, the "
                 "Department&rsquo;s program information page links Form PTAX-1306, the payoff request, "
-                "and Form PTAX-1305 for a payment and lien release.</p>",
+                "and Form PTAX-1305 for a payment and lien release; the FAQ says to contact the county "
+                "collector for the exact settlement amount, and payments go to the collector&rsquo;s "
+                "office.</p>",
             ]),
             ("Applying", [
                 "<p>Applications go to the county collector, on Form IL-1017 and the agreement Form IL-1018. &ldquo;The annual filing period for "
-                "this program is January 1 through March 1.&rdquo; The county collector approves or "
+                "this program is January 1 through March 1.&rdquo; A taxpayer may apply each year for "
+                "that year&rsquo;s bill. The county collector approves or "
                 "denies applications. The exemptions on the same house are separate: see "
                 "<a href=\"/guides/independent-living-evanston/\">independent living in "
                 "Evanston</a>, which covers the senior exemptions when a parent moves.</p>",
