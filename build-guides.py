@@ -519,6 +519,9 @@ SRC = {
     # entry as on main.
     "hfs_pna2024": ('Illinois HFS Provider Notice, 25 January 2024 \u2014 Personal Needs Allowance increase in nursing facilities',
                     'https://hfs.illinois.gov/medicalproviders/notices/notice.prn240125a.html'),
+    # Long-term care hospital guide (ESCG worker ACQ-1869, 27 Dec 2026).
+    "m_ltch": ('Medicare.gov \u2014 Long-term care hospital services',
+               'https://www.medicare.gov/coverage/long-term-care-hospitals'),
     # SNF ABN guide (ESCG worker ACQ-1869, 27 Dec 2026).
     "cms_snf_abn": ('CMS \u2014 FFS SNF ABN (Skilled Nursing Facility Advance Beneficiary Notice of Non-coverage)',
                     'https://www.cms.gov/medicare/forms-notices/beneficiary-notices-initiative/ffs-snf-abn'),
@@ -15571,6 +15574,72 @@ GUIDES = [
                 "long-term care</a> explains how a long stay can be paid.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "long-term-care-hospital-ltch-medicare",
+        "reviewed": "2026-12-27",
+        "title": "The Hospital Says 'Long-Term Care Hospital', Not a Nursing Home: What It Is and What Medicare Pays",
+        "h1": "The hospital says my parent should go to a 'long-term care hospital', not a nursing home. What is that, and what does Medicare pay?",
+        "desc": ("A long-term care hospital is a hospital for patients with more than one serious "
+                 "condition. Original Medicare Part A covers it: the 2026 and 2027 costs, when no "
+                 "second deductible is due, and what usually comes after."),
+        "intent": "long-term care hospital ltch long-term acute care hospital ltach medicare part a cost deductible days 61 90 lifetime reserve after icu ventilator weaning nursing home difference parent",
+        "bridge": ("Knowing what a long-term care hospital costs is a different question from knowing "
+                   "where your parent can live and get care once the hospital stay is over."),
+        "answer": ("<strong>It is a hospital, not a nursing home, and Medicare Part A covers "
+                   "it.</strong> Medicare.gov says long-term care hospitals &ldquo;typically provide "
+                   "care to patients with more than one serious medical condition&rdquo;, and that "
+                   "Part A covers care in one. In Original Medicare, in 2026, it costs $0 a day for days 1 to 60 after the $1,736 deductible, then $434 a "
+                   "day for days 61 to 90. No second deductible is due if your parent was already "
+                   "charged one for a hospital stay in the same benefit period, for example on a "
+                   "transfer straight from the acute hospital."),
+        "sources": srcs("m_ltch", "m_hosp_status"),
+        "body": [
+            ("What a long-term care hospital is", [
+                "<p>Medicare.gov says: &ldquo;Long-term care hospitals typically provide care to "
+                "patients with more than one serious medical condition. The patients may improve with "
+                "time and care, and eventually return home.&rdquo; It names respiratory therapy, head "
+                "trauma treatment and pain management among the services they may offer. It is a "
+                "different setting from rehab in a skilled nursing facility or an inpatient "
+                "rehabilitation hospital, which are compared in "
+                "<a href=\"/guides/rehab-hospital-or-nursing-home-rehab-medicare/\">rehab hospital or "
+                "nursing home rehab</a>.</p>",
+            ]),
+            ("What Original Medicare pays, 2026 and 2027", [
+                "<p>Medicare.gov says Medicare Part A (Hospital Insurance) covers care in a long-term "
+                "care hospital, and gives what your parent pays in each benefit period:</p>",
+                "<ul>"
+                "<li>Days 1 to 60: $0 a day after the $1,736 deductible in 2026 ($1,776 in 2027).</li>"
+                "<li>Days 61 to 90: $434 a day in 2026 ($444 in 2027).</li>"
+                "<li>Days 91 to 150: $868 a day in 2026 ($888 in 2027) while using lifetime reserve "
+                "days. Medicare.gov says: &ldquo;You have a total of 60 reserve days that can be used "
+                "once during your lifetime.&rdquo;</li>"
+                "<li>After day 150: your parent pays all costs.</li>"
+                "</ul>",
+                "<p>These are Original Medicare amounts. Medicare.gov says of hospital care that with "
+                "a Medicare Advantage plan, &ldquo;your costs and coverage may be different. Check "
+                "with your plan.&rdquo;</p>",
+            ]),
+            ("When no second deductible is due", [
+                "<p>Medicare.gov says your parent does not pay the Part A deductible again for the "
+                "long-term care hospital if one was already charged for an earlier hospital stay in "
+                "the same benefit period, because the benefit period starts on the first day of that "
+                "earlier stay. Its examples: &ldquo;You&rsquo;re transferred to a long-term hospital "
+                "directly from an acute care hospital.&rdquo; and &ldquo;You&rsquo;re admitted to a "
+                "long-term care hospital within 60 days of being discharged from a hospital.&rdquo;</p>",
+            ]),
+            ("What usually comes after", [
+                "<p>Medicare.gov says that after being discharged from a long-term care hospital, "
+                "many people get care in a skilled nursing facility or custodial care in a long-term "
+                "care facility. Whether Medicare pays for the skilled nursing facility depends on its "
+                "own conditions, including a qualifying inpatient hospital stay; ask the hospital "
+                "whether your parent has one before the transfer. If the discharge plan looks unsafe, see "
+                "<a href=\"/guides/hospital-discharge-not-safe-to-go-home/\">when the hospital says a "
+                "parent can go home and you disagree</a>, and for a discharge that comes too soon, "
+                "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the Medicare fast "
+                "appeal guide</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -16391,6 +16460,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "long-term-care-hospital-ltch-medicare": (
+        "Medicare",
+        "Told 'long-term care hospital'?",
+        "What a long-term care hospital is, what Original Medicare Part A pays in 2026 "
+        "and 2027, and when no second deductible is due."),
     "nursing-home-snf-abn-medicare-notice": (
         "Medicare",
         "Asked to sign an 'SNF ABN'?",
