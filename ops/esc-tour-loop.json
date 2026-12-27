@@ -49113,9 +49113,9 @@
      "question": "What do the site's own records point to that is not on the map?",
      "evidence": "The scoreboard in ops/cloud.json, per-tag results, referring sites not seen before, the weekly Search Console read once the session operator records it, replies and auto-replies.",
      "interval_days": 3.5,
-     "last_run_utc": "2026-12-24T01:15Z",
-     "next_due_utc": "2026-12-27T13:15Z",
-     "last_result": "ACQ-1587 (24 Dec): 23 Dec read vs 16 Dec read. 35 pages first seen, all at positions 3.5-11.5 (433 impressions, 8 clicks): decision-stage assisted living guides reach page one within days. 28-day clicks 22->36; last full week 16 vs 9. Candidates: (1) page-one guides lacking a local next step -> S11 added; (2) Medicare explainer fell 1631->969 impressions, pos 37.9->45.7 -> drop (national readers, SEARCH-STATEWIDE); (3) /assisted-living-evanston/ 167->313 impressions, pos 72.7 flat -> in hand (LOCAL-INTENT, owner line D); (4) care-facility-complaint 114->244, BAP 438->518 -> in hand (PJ30, read ~30 Dec). 1 added, interval 7->3.5."
+     "last_run_utc": "2026-12-27T13:17Z",
+     "next_due_utc": "2026-12-31T01:17Z",
+     "last_result": "27 Dec: read cloud.json daily rows 24-27 Dec (8, 17, 27, 0 so far: external referrers google and one tagged Facebook post only; 0 tour-form views, 0 tour requests, 0 org replies), outside_links (2 live placements, both read 26 Dec, unchanged) and the Search Console rows of the routine payload (read 23 Dec, the read the last run used; the 24 and 26 Dec reads are worked in ACQ-1840/1842). No referring site, tag or query off the map: 0 candidates. Interval kept at 3.5 (the last run added one)."
     },
     {
      "id": "SC4",
@@ -49315,7 +49315,8 @@
     "2026-12-20 SC5 (ACQ-1456): 3 changed (I02a done, S6 done, D-estate-sales act); 0 reopened to open; 7 unchanged after check.",
     "2026-12-20T22:13Z SC4 (ACQ-1465): 3 candidates, 0 passed (dropped library-group class; variation of used-up financial/tax class; Expo 7 May 2027 outside window, L22a watch). Interval 14->28.",
     "2026-12-22T21:18Z SC1 ACQ-1540: 0 added, 0 reopened; second empty run in a row, interval 30 -> 60 days",
-    "2026-12-24T01:15Z SC3 ACQ-1587: 4 candidates, 1 passed (S11 local next step on page-one decision guides); Medicare explainer drop dropped (national); local and PJ30 pages already in hand. Interval 7->3.5."
+    "2026-12-24T01:15Z SC3 ACQ-1587: 4 candidates, 1 passed (S11 local next step on page-one decision guides); Medicare explainer drop dropped (national); local and PJ30 pages already in hand. Interval 7->3.5.",
+    "2026-12-27T13:17Z SC3: daily rows 24-27 Dec, outside_links, payload Search Console rows: no new referrer, tag or query; 0 candidates. Interval 3.5 kept."
    ]
   }
  },
@@ -49399,8 +49400,8 @@
     "correction:0435e94 (PR #571)"
    ],
    "current": {
-    "what": "ACQ-1860",
-    "since_utc": "2026-12-27T13:16Z"
+    "what": "scout:SC3",
+    "since_utc": "2026-12-27T13:17Z"
    }
   },
   "monitor": {
