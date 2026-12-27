@@ -49586,10 +49586,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-27T19:34Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-23)",
-  "picked": "ACQ-1865 done, 1866 done, 1867 done, 1868 done, 1869 ready (in progress), 1870-1884 done except 1885 ready, 1886 done, 1887 done, 1888 ready",
-  "why": "Worked: 9 rule-question pages built on drafts from build order 3, 8 now reader-verified; PR #578 opened and verified; #576 confirm says not ready at be6674b579; stopped: context-full; resume: next session"
+  "utc": "2026-12-27T21:33Z",
+  "event": "Make controller: completion of cse_014eaiSc2qXwuceBnybbNvx2",
+  "picked": "ACQ-1888 done, ACQ-1885 done, ACQ-1889..ACQ-1916 done (reviews and verifications), ACQ-1890 waiting_on_data until 2026-12-28T14:00Z, ACQ-1869 ready",
+  "why": "Worked: 15 new rule-question pages built and reader-verified; publish batch branch of 23 verified pages ready (no PR: #384 is line D, question to the 28 Dec cut); stopped: context-full; resume: next session"
  },
  "last_verified_action": "ACQ-1916 done 2026-12-27T21:32Z: An independent reader (an agent in this session) checked every sentence that batch commit 5089ab2 changed in illinois-deceased-parent-medical-records. It check…",
  "last_stop": {
@@ -50688,56 +50688,147 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScboASAMpJ8PTKB1Qe",
-   "utc": "2026-12-27T21:32Z",
-   "since_utc": "2026-12-27T19:35Z",
-   "stock_ready_start": 65,
-   "productive_min": 22,
-   "deliverables": [
-    "verification:ops/reviews/nursing-home-resident-trust-account-rules.md (Reader check 2026-12-27); drafts 6d10a3f",
-    "publish_pr:branch claude/publish-batch-20261227-1 @ d59b689 (PR not opened; ACQ-1890)",
-    "review_packet:ops/reviews/nursing-home-arbitration-agreement-admission.md; correction drafts 49918d6",
-    "verification:ops/reviews/nursing-home-arbitration-agreement-admission.md; drafts 49918d6",
-    "review_packet:ops/reviews/nursing-home-doctor-visits-how-often.md; correction drafts 91bd924",
-    "verification:ops/reviews/nursing-home-doctor-visits-how-often.md; drafts 91bd924",
-    "review_packet:ops/reviews/polst-nursing-home-illinois-honored.md",
-    "review_packet:ops/reviews/illinois-veterans-home-cost-eligibility.md; correction drafts e3e3d48",
-    "verification:ops/reviews/illinois-veterans-home-cost-eligibility.md; drafts e3e3d48, 892617d",
-    "review_packet:ops/reviews/nursing-home-room-change-roommate-rights.md; correction drafts 3d65258",
-    "review_packet:ops/reviews/nursing-home-charges-notice-refund-after-death.md; correction drafts eee3fe0",
-    "verification:ops/reviews/nursing-home-charges-notice-refund-after-death.md; drafts eee3fe0",
-    "verification:ops/reviews/nursing-home-room-change-roommate-rights.md; drafts 3d65258, eee3fe0",
-    "review_packet:ops/reviews/nursing-home-visiting-hours-family-rights.md; correction drafts 21adbf2",
-    "verification:ops/reviews/nursing-home-visiting-hours-family-rights.md; drafts 21adbf2",
-    "review_packet:ops/reviews/nursing-home-resident-refuses-shower-bath.md; correction drafts a055201",
-    "verification:ops/reviews/nursing-home-resident-refuses-shower-bath.md; drafts a055201",
-    "review_packet:ops/reviews/medicare-hospice-stop-switch-discharge.md; correction drafts 30096b5",
-    "verification:ops/reviews/medicare-hospice-stop-switch-discharge.md; drafts 30096b5, 270eca9",
-    "review_packet:ops/reviews/illinois-senior-property-tax-deferral-moving.md; correction drafts 522b3ef",
-    "verification:ops/reviews/illinois-senior-property-tax-deferral-moving.md; drafts 522b3ef",
-    "review_packet:ops/reviews/illinois-medicaid-spouse-at-home-ask-for-more.md; claude/publish-batch-20261227-1 a9e5831",
-    "review_packet:ops/reviews/illinois-nursing-home-staffing-hours-night-nurse.md; claude/publish-batch-20261227-1 8884ab8",
-    "verification:ops/reviews/illinois-medicaid-spouse-at-home-ask-for-more.md; batch a9e5831, 03047d4",
-    "verification:ops/reviews/illinois-nursing-home-staffing-hours-night-nurse.md; batch 8884ab8",
-    "review_packet:ops/reviews/illinois-who-decides-burial-cremation-family.md; batch 530b1fb",
-    "verification:ops/reviews/illinois-who-decides-burial-cremation-family.md; batch 530b1fb",
-    "review_packet:ops/reviews/illinois-deceased-parent-medical-records.md; batch 5089ab2",
-    "verification:ops/reviews/illinois-deceased-parent-medical-records.md; batch 5089ab2"
-   ],
-   "time_s": {
-    "tasks": 6878,
-    "planning": 193
-   },
-   "mark_utc": "2026-12-27T21:32:51Z",
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-27T20:54Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScboASAMpJ8PTKB1Qe",
+    "start_utc": "2026-12-27T19:35Z",
+    "end_utc": "2026-12-27T21:33Z",
+    "launch": "completion of cse_014eaiSc2qXwuceBnybbNvx2",
+    "time_by_kind": {
+     "tasks": 115,
+     "planning": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 166,
+     "chars": 136574,
+     "status_calls": 2,
+     "status_chars": 66399,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 2
+    },
+    "refused_by": {
+     "ledger-set: This repository can be read by anyone": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: 15 new rule-question pages built and reader-verified; publish batch branch of 23 verified pages ready (no PR: #384 is line D, question to the 28 Dec cut); stopped: context-full; resume: next session",
+    "done": 29,
+    "changed": 42,
+    "tasks": "ACQ-1888 done, ACQ-1885 done, ACQ-1889..ACQ-1916 done (reviews and verifications), ACQ-1890 waiting_on_data until 2026-12-28T14:00Z, ACQ-1869 ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-27T22:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.8,
+    "budget_used_hours_7d": 30.6,
+    "productive_min": 22,
+    "deliverables": [
+     "verification:ops/reviews/nursing-home-resident-trust-account-rules.md (Reader check 2026-12-27); drafts 6d10a3f",
+     "publish_pr:branch claude/publish-batch-20261227-1 @ d59b689 (PR not opened; ACQ-1890)",
+     "review_packet:ops/reviews/nursing-home-arbitration-agreement-admission.md; correction drafts 49918d6",
+     "verification:ops/reviews/nursing-home-arbitration-agreement-admission.md; drafts 49918d6",
+     "review_packet:ops/reviews/nursing-home-doctor-visits-how-often.md; correction drafts 91bd924",
+     "verification:ops/reviews/nursing-home-doctor-visits-how-often.md; drafts 91bd924",
+     "review_packet:ops/reviews/polst-nursing-home-illinois-honored.md",
+     "review_packet:ops/reviews/illinois-veterans-home-cost-eligibility.md; correction drafts e3e3d48",
+     "verification:ops/reviews/illinois-veterans-home-cost-eligibility.md; drafts e3e3d48, 892617d",
+     "review_packet:ops/reviews/nursing-home-room-change-roommate-rights.md; correction drafts 3d65258",
+     "review_packet:ops/reviews/nursing-home-charges-notice-refund-after-death.md; correction drafts eee3fe0",
+     "verification:ops/reviews/nursing-home-charges-notice-refund-after-death.md; drafts eee3fe0",
+     "verification:ops/reviews/nursing-home-room-change-roommate-rights.md; drafts 3d65258, eee3fe0",
+     "review_packet:ops/reviews/nursing-home-visiting-hours-family-rights.md; correction drafts 21adbf2",
+     "verification:ops/reviews/nursing-home-visiting-hours-family-rights.md; drafts 21adbf2",
+     "review_packet:ops/reviews/nursing-home-resident-refuses-shower-bath.md; correction drafts a055201",
+     "verification:ops/reviews/nursing-home-resident-refuses-shower-bath.md; drafts a055201",
+     "review_packet:ops/reviews/medicare-hospice-stop-switch-discharge.md; correction drafts 30096b5",
+     "verification:ops/reviews/medicare-hospice-stop-switch-discharge.md; drafts 30096b5, 270eca9",
+     "review_packet:ops/reviews/illinois-senior-property-tax-deferral-moving.md; correction drafts 522b3ef",
+     "verification:ops/reviews/illinois-senior-property-tax-deferral-moving.md; drafts 522b3ef",
+     "review_packet:ops/reviews/illinois-medicaid-spouse-at-home-ask-for-more.md; claude/publish-batch-20261227-1 a9e5831",
+     "review_packet:ops/reviews/illinois-nursing-home-staffing-hours-night-nurse.md; claude/publish-batch-20261227-1 8884ab8",
+     "verification:ops/reviews/illinois-medicaid-spouse-at-home-ask-for-more.md; batch a9e5831, 03047d4",
+     "verification:ops/reviews/illinois-nursing-home-staffing-hours-night-nurse.md; batch 8884ab8"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "Ready tasks: ACQ-1888 verified; ACQ-1885 batch built on claude/publish-batch-20261227-1 (no PR: the only open batch PR #384 is line D and excluded, so ACQ-1890 takes it to the 28 Dec cut); ACQ-1869 build order 3: rows 6, 7, 8, 9, 10, 11, 16, 17+24, 18+34, 23, 25, 32+33, 37 and 39 built and passed through independent reader agents (every first review found defects; 7 verifications reopened once and then passed). Rows 4 and 26 dropped as near-duplicates of live pages, row 14 waits for an official text, and rows 15 and 38 depend on non-allowed hosts. Plan lanes build and publish: +0 (work held by ACQ-1869 and ACQ-1890). Outreach step 8: no pending post, no ACT verdict, brief set. Not done: Gma…",
+    "resume_when": "Next session: the remaining build order 3 rows (27, 29-31, 36, 40: check live coverage first; ILGA rows go on the batch branch by the main-branch route), recommended additions still open on several packets, and the 28 Dec 14:00Z package cu…",
+    "sweep_due_left": [],
+    "sessions_24h": 22,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "competitors"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 65,
+     "ready_end": 65,
+     "target": 207,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: build the ILGA-only rows (7, 11, 15, 27, 29-31, 37, 38, 40) by the main-branch route, adding them to the batch branch so it stays one PR, each with an independen…",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "ready tasks: ACQ-1869",
+     "operator stock: short by 146 (first day to fill: 2026-12-28)",
+     "scouts: SC7",
+     "project discovery: lens competitors",
+     "planning: demand, search, technical, conversion",
+     "backlog discovery",
+     "monitoring pass"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc2qXwuceBnybbNvx2",
     "start_utc": "2026-12-27T18:12Z",
@@ -61659,168 +61750,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdMANcYEwcJLcakuHB",
-    "start_utc": "2026-12-24T14:27Z",
-    "end_utc": "2026-12-24T14:35Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-23T18:56Z)",
-    "time_by_kind": {
-     "planning": 2,
-     "lab: nothing found": 3,
-     "projects": 2,
-     "close": 1
-    },
-    "helper": {
-     "calls": 45,
-     "chars": 162025,
-     "status_calls": 1,
-     "status_chars": 57932,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 3
-    },
-    "refused_by": {
-     "start (annex not read)": 1,
-     "close: OPERATOR STOCK is short by 348 the": 1,
-     "close: THE STOP STANDARD owner 18 Dec 2026": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "fallback",
-      "keep"
-     ],
-     "annex_chars": 27907
-    },
-    "outcome": "Worked: sweeps +0, search plan +0, closure-watch lab look empty, PJ14 parked, PJ12 failed on stop rule, PJ33 waiting; stopped: no-worthwhile-work; resume: 16:00Z ACQ-1588 after #477",
-    "done": 0,
-    "changed": 7,
-    "tasks": "none (no ready task); projects PJ14 parked, PJ12 failed, PJ33 waiting",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-24T15:30Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 2.0,
-    "budget_used_hours_7d": 15.5,
-    "productive_min": 4,
-    "deliverables": [
-     "project:PJ14 execute",
-     "project:PJ12 investigate",
-     "project:PJ33 investigate"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "class": "productive-then-exhausted",
-    "stop": {
-     "reconsidered": "By the numbers (outcomes 28 days to 24 Dec): 85 qualified visitors, 6 tour-form views, 0 inquiries, 2 placements. The constraint stands: too few families at a decision reach the guide; the local decision pages (#432-#438, #418, #439) and the way of earning wait on the owner. Weighed this session: the due sweeps (draft-review, publish-ready: both drafts pages already packeted and in batches #384/#479); planning search against the 23 Dec Search Console read (already planned; local queries at positions 53-91 wait on line D; statewide pages are potential, not progress); a closure-watch lab look for families forced to choose now (none found 14-24 Dec); the 24 Dec project reads PJ14 (parked: 3 an…",
-     "open": {
-      "play": {
-       "basis": "needs-evidence",
-       "why": "The worker's plays (TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE) are each decided by a Search Console read whose period ends after 27 Dec or 4 Jan (today's ends 20 Dec); HOME-CARE-STATE-LIST waits on 1 Jan 2027;…"
-      },
-      "operator stock": {
-       "basis": "low-value",
-       "why": "39 items ready to 29 Dec with the operator's week mostly holidays; PJ12 read today: question first contacts to organisations our pages do not name answered 2 of 29, and offer texts 6 of 105; the ledger marks EMAIL-VERIF…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "One real look done (channels: closure watch 14-24 Dec, empty). The next lens offered is conversion: the tour form and assessment are not changed for conversion before 25 genuine views (owner, 16 Dec); 6 so far."
-      },
-      "planning": {
-       "basis": "external-event",
-       "why": "Lanes build, publish and demand: today's sweeps found both drafts pages packeted and in open batches #384 and #479, with nothing new to build until #479 ships or the drafts routine adds a page. Technical: ACQ-927/1050/1…"
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "The 13 investigation areas are done and 991 frontier questions explored; the four avenues were each covered today by the sweeps, the search plan, the closure look and the project reads; a new avenue needs new evidence (…"
-      }
-     },
-     "constraint": {
-      "ten_times": "Ten times the qualified local decision traffic needs the line D local pages live and ranking; only the owner's yes releases them.",
-      "next_best": "ACQ-1588: one local next-step sentence on ten page-one decision guides pointing Evanston readers to the State's licensed list. Not taken now because it must not be stacked on PR #477, which should merge at about 15:10Z, and it is not due before 16:00Z.",
-      "worthwhile_when": "16:00Z with #477 merged; the PJ31 read of 26 Dec; a Search Console read ending after 27 Dec; an owner answer on line C, D, F or MODEL; an organisation reply or tour request."
-     }
-    },
-    "considered": "sweeps draft-review +0 and publish-ready +0 (dialysis in #479 from drafts HEAD, idph-list in #384); plan search +0 (23 Dec read already planned); distribution and partnerships skipped: planned +0 at 12:18Z on unchanged evidence; lab channels: closure watch 14-24 Dec, nothing; projects PJ14, PJ12, PJ33 read; ledger ANSWER-TO-PLACEMENT updated; ACQ-1588 not before 16:00Z, waits for #477",
-    "resume_when": "2026-12-24T16:00Z (ACQ-1588, after PR #477 merges)",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-24T14:35Z",
-      "run": "cse_014eaiSdMANcYEwcJLcakuHB",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "channels",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "conversion"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 3,
-    "stock": {
-     "ready_start": 39,
-     "ready_end": 39,
-     "target": 384,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 1,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: TOWN-PAGES, next step: Worker: the Search Console read of 30 Dec (or the first one whose period ends after 27 Dec) decides the next town: compare impressions and position of the eight pages li…",
-     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
-     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "operator stock: short by 348 (first day to fill: 2026-12-24)",
-     "project discovery: lens conversion",
-     "planning: build, publish, demand, technical",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-27T19:34Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-27T21:33Z",
+   "eligible_now": 6,
    "next_due": [
-    {
-     "utc": "2026-12-27T20:14Z",
-     "what": "monitor"
-    },
-    {
-     "utc": "2026-12-27T22:01Z",
-     "what": "SC7"
-    },
     {
      "utc": "2026-12-27T22:30Z",
      "what": "sweep angle channel-yield"
@@ -61836,6 +61771,14 @@
     {
      "utc": "2026-12-28T00:27Z",
      "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-28T00:27Z",
+     "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-28T04:00Z",
+     "what": "night watch: monitoring pass"
     }
    ]
   },
@@ -61942,7 +61885,7 @@
    "owner_actions": [],
    "supervisor_note": "2026-12-24T15:17Z merged by the supervising session at the cut's own head 2ea44485 (main 9a1335e0; merge commit dff9dffd; tree fad23c84 = the tree its suites, browser gate, quotation and number checks ran on); live by 15:36Z. It carried #479, #474, #475, #476, #477 and #478. PACKAGES ARE MERGED BY THE SUPERVISING SESSION under the owner's standing yes, at the day block or whenever a verified cut stands; a built pull request waits for the next cut, not for the owner. Nothing of line D (#432 to #439, #418, #384) goes into a cut before his yes; #307 (line C) the same."
   },
-  "next_discovery": "SC5 recheck at 17:10Z, then sweeps demand-questions (17:13Z) and search-console (17:46Z); plays wait on a Search Console read with a period ending after 27 Dec or on 1 Jan 2027 sources. Waiting on the owner: package lines ACQ-1009, ACQ-1435, ACQ-1775, ACQ-1851 and the holds in the private-table rows.",
+  "next_discovery": "Next: the sweeps from 22:30Z, the rest of build order 3 (ACQ-1869; ILGA rows by the main-branch route on the batch branch), and at the 28 Dec 14:00Z cut the batch PR question for 23 verified pages (ACQ-1890). Waiting on Joseph: lines C and D (#384 and the line D PRs), line F, the ACQ-1851 desk card, and the holds in the private table.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
