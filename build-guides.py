@@ -15506,10 +15506,11 @@ GUIDES = [
         "bridge": ("Choosing an option on the notice settles who pays for now; it does not settle what "
                    "kind of care your parent needs next."),
         "answer": ("<strong>It is the nursing home&rsquo;s opinion, not Medicare&rsquo;s decision.</strong> "
-                   "CMS says skilled nursing facilities must give this notice to people with Original "
-                   "Medicare &ldquo;in order to transfer potential financial liability&rdquo; before they "
-                   "provide care Medicare may not pay for because it is not medically reasonable and "
-                   "necessary, or custodial care. The form itself says: &ldquo;This notice gives our "
+                   "CMS says skilled nursing facilities must give people with Original Medicare a notice "
+                   "&ldquo;in order to transfer potential financial liability&rdquo; before they provide "
+                   "care Medicare may not pay for because it is not medically reasonable and necessary, "
+                   "or custodial care; for Part A care that notice is the SNF ABN, and for Part B care "
+                   "it is a different form, the ABN (CMS-R-131). The form itself says: &ldquo;This notice gives our "
                    "opinion, not an official Medicare decision.&rdquo; Signing means your parent received "
                    "it, and one of three options must be checked. Only Option 1 has Medicare billed for an "
                    "official decision that can be appealed."),
@@ -15531,7 +15532,8 @@ GUIDES = [
                 "<p>The form names the care, such as physical or occupational therapy or daily skilled "
                 "nursing care, and says the facility or its Utilization Review Committee believes it "
                 "&ldquo;does not meet Medicare coverage requirements.&rdquo; It gives the date from "
-                "which your parent may have to pay, the reason, and the facility&rsquo;s estimate of the "
+                "which your parent may have to pay out of pocket if they do not have other insurance "
+                "that may cover these costs, the reason, and the facility&rsquo;s estimate of the "
                 "cost per day, item or service. It asks you to read it, ask questions, and choose an "
                 "option, and it says: &ldquo;Check only one box. We cannot choose a box for "
                 "you.&rdquo;</p>",
@@ -15556,7 +15558,8 @@ GUIDES = [
             ]),
             ("Signing for a parent", [
                 "<p>The form says: &ldquo;Signing below means that you have received and understand this "
-                "notice.&rdquo; A representative may sign: it asks the representative to write "
+                "notice.&rdquo; The signature line is for the patient or an authorized representative; "
+                "it asks the representative to write "
                 "&ldquo;(rep)&rdquo; or &ldquo;(representative)&rdquo; next to the signature, and to "
                 "print their name if the signature is not clearly legible. You get a copy for your "
                 "records.</p>",
