@@ -673,19 +673,19 @@
    "found_utc": "2026-12-27T20:00Z"
   },
   {
-   "id": "ACQ-1919",
-   "task": "Review cook-county-senior-exemption-parent-died under the review rules",
+   "id": "ACQ-1920",
+   "task": "Verify the corrections to cook-county-senior-exemption-parent-died",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:cook-county-senior-exemption-parent-died",
+   "key": "verify:cook-county-senior-exemption-parent-died:a37af17",
    "priority": 1,
-   "evidence": "build commit f86db07 on claude/publish-batch-20261227-1 (ACQ-1869 row 38)",
+   "evidence": "correction commit a37af17 on claude/publish-batch-20261227-1, packet ops/reviews/cook-county-senior-exemption-parent-died.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/cook-county-senior-exemption-parent-died.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-27T22:07Z"
+   "found_utc": "2026-12-27T22:13Z"
   }
  ],
  "completed": [
@@ -49666,6 +49666,35 @@
    },
    "done_utc": "2026-12-27T21:59Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1919",
+   "task": "Review cook-county-senior-exemption-parent-died under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:cook-county-senior-exemption-parent-died",
+   "priority": 1,
+   "evidence": "build commit f86db07 on claude/publish-batch-20261227-1 (ACQ-1869 row 38)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/cook-county-senior-exemption-parent-died.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T22:07Z",
+   "result": "Independent reader agent reviewed cook-county-senior-exemption-parent-died at f86db07: 5 quotations all FOUND, 22 claims scope-checked, 4 scope defects (C1 answer generalised the 2025-only rule; C2 filing period not scoped to 2025; C3 heading named the wrong owner; C4 prorated rule applied to a care-home move the source does not address). Verdict: publish-ready after corrections; it links to three batch pages so it ships in the same merge. Corrections C1 to C4 and additions R1 to R3 applied in a37af17; verification queued.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "https://www.cookcountyassessoril.gov/senior-citizen-exemption",
+    "https://www.cookcountyassessoril.gov/senior-freeze-exemption"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/cook-county-senior-exemption-parent-died.md"
+   },
+   "done_utc": "2026-12-27T22:13Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -49676,7 +49705,7 @@
   "picked": "ACQ-1917 done; ACQ-1869 ready (note: sources refused)",
   "why": "Worked: monitor (0 tour requests, #572 live) and after-merge check; rule-question rows blocked by refused official hosts; stopped: no-worthwhile-work; resume: next Search Console read or 28 Dec cut"
  },
- "last_verified_action": "ACQ-1918 done 2026-12-27T21:59Z: An independent reader agent (fresh context) checked commit cd6abc9e5f on #576 and appended 'Confirmation of cd6abc9e5f' to ops/reviews/question-line-576.md. (1…",
+ "last_verified_action": "ACQ-1919 done 2026-12-27T22:13Z: Independent reader agent reviewed cook-county-senior-exemption-parent-died at f86db07: 5 quotations all FOUND, 22 claims scope-checked, 4 scope defects (C1 ans…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -50774,20 +50803,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbZ8Q3oTBooDGhNwdH",
-   "utc": "2026-12-27T22:08Z",
+   "utc": "2026-12-27T22:13Z",
    "since_utc": "2026-12-27T21:57Z",
    "stock_ready_start": 65,
-   "productive_min": 2,
+   "productive_min": 9,
    "deliverables": [
-    "verification:ops/reviews/question-line-576.md"
+    "verification:ops/reviews/question-line-576.md",
+    "review_packet:ops/reviews/cook-county-senior-exemption-parent-died.md"
    ],
    "time_s": {
-    "tasks": 212
+    "tasks": 1006
    },
-   "mark_utc": "2026-12-27T22:00:32Z",
+   "mark_utc": "2026-12-27T22:13:46Z",
    "current": {
-    "what": "ACQ-1919",
-    "since_utc": "2026-12-27T22:07Z"
+    "what": "ACQ-1920",
+    "since_utc": "2026-12-27T22:13Z"
    }
   },
   "monitor": {
