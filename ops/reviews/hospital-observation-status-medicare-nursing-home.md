@@ -110,3 +110,4 @@ Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-pub
 - Description: "Observation nights are outpatient care and do not count toward the 3 inpatient days Original Medicare needs to cover a skilled nursing facility. What to ask." Source: Medicare.gov SNF care, "Coverage details": "Time you spend at the hospital under observation or in the emergency room before you're admitted doesn't count toward the 3-day qualifying inpatient hospital stay, even if you're there overnight." Also Medicare.gov "Inpatient or outpatient hospital status affects your costs": "outpatient getting observation services". The sentence is scoped to Original Medicare. Same scope.
 Corrections verified
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (claude/publish-batch-20261227-1 c0264eb, title and description)

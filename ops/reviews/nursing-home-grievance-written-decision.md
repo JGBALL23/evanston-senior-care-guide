@@ -66,3 +66,4 @@ Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-pub
 - Description: "In a nursing home that takes Medicare or Medicaid, the resident may file a grievance, orally or in writing, and obtain a written decision. Where else to go." Source: Appendix PP, "§483.10(j)(4) ... The grievance policy must include: (i) Notifying resident ... of the right to file grievances orally (meaning spoken) or in writing; ... the right to obtain a written decision regarding his or her grievance; and the contact information of independent entities with whom grievances may be filed". The right belongs to the resident in a certified home. Same scope.
 Corrections verified
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (claude/publish-batch-20261227-1 c0264eb, title and description)

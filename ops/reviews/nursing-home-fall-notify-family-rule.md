@@ -78,3 +78,12 @@ Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-pub
 Reopened: the description says the home must inform "after an injury". The rule applies to "An accident involving the resident which results in injury and has the potential for requiring physician intervention" (§483.10(g)(14)(i)(A)). Use the corrected description above.
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
 Corrections applied: claude/publish-batch-20261227-1 d59b689, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (the reader's corrected description).
+
+## Reader check 2026-12-27
+
+Checked commit d59b689 on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1b; no repository file changed). The commit changes only the meta description (build-guides.py "desc", and the built page's meta description, og:description and JSON-LD description, all three identical). It contains no quotation, figure or link. quotecheck.py: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable. I downloaded CMS Appendix PP myself today (still "Rev. 232; Issued: 07-23-25"). Length 159 characters, within the 160 cap. The old wording is gone from build-guides.py and _dist.
+
+- "Nursing homes taking Medicare or Medicaid: whom they must tell after an injury that may need a doctor or a significant change, and what to do if no one called." / Appendix PP, F580, "§483.10(g)(14) Notification of Changes": "(i) A facility must immediately inform the resident; consult with the resident's physician; and notify, consistent with his or her authority, the resident representative(s) when there is— (A) An accident involving the resident which results in injury and has the potential for requiring physician intervention; (B) A significant change in the resident's physical, mental, or psychosocial status", with "facility" defined in §483.5 as a Medicare SNF or Medicaid NF : same scope (setting certified nursing homes; trigger limited to an injury with the potential for physician intervention; "what to do if no one called" matches the body section "If a fall happened and no one called", and the sentence is now grammatical). This is the corrected description the c0264eb check gave, character for character.
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (claude/publish-batch-20261227-1 d59b689, description)

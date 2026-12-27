@@ -77,3 +77,12 @@ Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-pub
 Reopened: the description drops the source's "typically" ("Long-term care hospitals typically provide care to patients with more than one serious medical condition"). Use the corrected description above.
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
 Corrections applied: claude/publish-batch-20261227-1 d59b689, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (the reader's corrected description).
+
+## Reader check 2026-12-27
+
+Checked commit d59b689 on claude/publish-batch-20261227-1 (clone /tmp/reader-publish-batch-20261227-1b; no repository file changed). The commit changes only the meta description (build-guides.py "desc", and the built page's meta description, og:description and JSON-LD description, all three identical). It contains no quotation, figure or link. quotecheck.py: 8 quotations, 8 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 3 cited pages, 0 unreadable (the short term "no longer improving" is in a related-guide blurb, not in this commit). I fetched https://www.medicare.gov/coverage/long-term-care-hospitals myself today (HTTP 200). Length 158 characters, within the 160 cap. The old wording is gone from build-guides.py and _dist.
+
+- "A hospital that typically treats more than one serious condition. What Original Medicare Part A covers, the 2026 and 2027 costs, and what usually comes after." / Medicare.gov "Long-term care hospital services", "Description": "Long-term care hospitals typically provide care to patients with more than one serious medical condition." and "Costs": "What you pay each benefit period in 2026 ... ($1,776 in 2027)"; "After being discharged from the long-term care hospital, many people get one of these: ..." : same scope ("typically" kept; payer Original Medicare Part A; years 2026 and 2027 as on the page today). This is the corrected description the c0264eb check gave, character for character.
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (claude/publish-batch-20261227-1 d59b689, description)

@@ -59,3 +59,4 @@ Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-pub
 - Description: "In a nursing home that takes Medicare or Medicaid, the resident may take part in the care plan, say who should be included, and ask for meetings and revisions." Source: Appendix PP, §483.10(c)(2): "The right to participate in the development and implementation of his or her person-centered plan of care, including but not limited to: (i) The right to participate in the planning process, including the right to identify individuals or roles to be included in the planning process, the right to request meetings and the right to request revisions to the person-centered plan of care." The right belongs to the resident in a certified home. Same scope.
 Corrections verified
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (claude/publish-batch-20261227-1 c0264eb, title and description)

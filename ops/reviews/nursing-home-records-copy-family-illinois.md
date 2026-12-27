@@ -84,3 +84,4 @@ Checked commit c0264eb on claude/publish-batch-20261227-1 (clone /tmp/reader-pub
 - Description: "A nursing home that takes Medicare or Medicaid must let the resident see records within 24 hours (excluding weekends and holidays). Copies, who may ask, fees." Source: Appendix PP, "§483.10(g)(2) The resident has the right to access personal and medical records pertaining to him or herself. (i) The facility must provide the resident with access to personal and medical records pertaining to him or herself, upon an oral or written request, ... within 24 hours (excluding weekends and holidays)". The person (the resident), the setting (a certified nursing home) and the deadline all match. Same scope.
 Corrections verified
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (claude/publish-batch-20261227-1 c0264eb, title and description)
