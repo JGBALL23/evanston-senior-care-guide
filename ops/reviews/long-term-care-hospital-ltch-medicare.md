@@ -51,3 +51,18 @@ Quotations checked: 6. Claims scope-checked: 20. Scope defects: 1. Corrections r
 Verdict: publish-ready after corrections. Apply Correction 1 (SNF qualifying-stay sentence scoped to Medicare Advantage waivers and sourced to Medicare.gov SNF page); all quotations are FOUND, all figures match today's sources, all links resolve on main.
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections applied: drafts ee2e05a, 2026-12-27, cse_014eaiSc2qXwuceBnybbNvx2 (correction 1; additions not applied yet).
+
+## Reader check 2026-12-27
+
+Checked commit ee2e05a (branch drafts), clone in /tmp/reader-long-term-care-hospital-ltch-medicare-v. Quotecheck: 8 quotations, 8 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 3 cited pages, 0 unreadable. I fetched the msnf page myself (https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care now redirects 301 to /coverage/skilled-nursing-facility-care, HTTP 200, read 27 Dec 2026); the text below is on it today. Only build-guides.py lines 15599 (sources) and 15634-15643 changed; links in the changed paragraph (/guides/hospital-discharge-not-safe-to-go-home/, /guides/medicare-fast-appeal-hospital-rehab-discharge/) exist on origin/main.
+
+- Sources line: srcs("m_ltch", "m_hosp_status", "msnf"); msnf is defined (build-guides.py line 189) and appears in the built page's source list; the URL resolves via redirect: same.
+- "Medicare.gov says Medicare pays for a skilled nursing facility only after a "qualifying inpatient hospital stay" of at least 3 days in a row, among other conditions;" / msnf, "Coverage details": "Medicare will only cover care you get in a SNF if you first have a "qualifying inpatient hospital stay." This means a prior medically necessary inpatient hospital stay of at least 3 days in a row ..." : same scope (Medicare SNF coverage, everyone; quoted words FOUND).
+- "it adds that "Medicare Advantage Plans may also waive the 3-day minimum inpatient hospital stay. Contact your plan for more information."" / msnf, "Coverage details", same words: same scope (limited to Medicare Advantage plans in the sentence itself; FOUND).
+- "Before the transfer, ask the hospital (or, for a parent in a Medicare Advantage plan, the plan) whether Medicare will cover the skilled nursing facility stay." / msnf, "Coverage details": "Always ask your doctor or hospital staff if Medicare will cover your SNF stay." and "Contact your plan for more information." (Medicare Advantage): same scope.
+- Recommended addition (not a defect, Improve): the quoted "may also waive" follows a waiver the guide does not mention. msnf, "Coverage details", Original Medicare with an ACO doctor: "You may not need a 3-day minimum inpatient hospital stay if your doctor participates in an Accountable Care Organization (ACO) that's approved for a "Skilled Nursing Facility 3-Day Rule Waiver."" Add it before the Medicare Advantage sentence. The earlier recommended additions (30-day entry, no qualifying stay, other insurance, "In Original Medicare" in the deductible section) are still not applied.
+- Housekeeping (not a defect): the msnf URL in build-guides.py line 189 could be updated to its redirect target, https://www.medicare.gov/coverage/skilled-nursing-facility-care.
+
+Corrections verified
+Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (ee2e05a correction 1)

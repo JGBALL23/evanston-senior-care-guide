@@ -656,21 +656,6 @@
    "found_utc": "2026-12-27T18:03Z"
   },
   {
-   "id": "ACQ-1878",
-   "task": "Verify the corrections to long-term-care-hospital-ltch-medicare",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:long-term-care-hospital-ltch-medicare:ee2e05a",
-   "priority": 1,
-   "evidence": "drafts ee2e05a, per ops/reviews/long-term-care-hospital-ltch-medicare.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-27T19:11Z"
-  },
-  {
    "id": "ACQ-1879",
    "task": "Review nursing-home-fall-notify-family-rule under the review rules",
    "workstream": "build",
@@ -684,6 +669,21 @@
    "done_when": "packet at ops/reviews/nursing-home-fall-notify-family-rule.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-27T19:11Z"
+  },
+  {
+   "id": "ACQ-1880",
+   "task": "Review nursing-home-records-copy-family-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-records-copy-family-illinois",
+   "priority": 1,
+   "evidence": "drafts 6992471 (build commit, ACQ-1869 row 20 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-records-copy-family-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-27T19:15Z"
   }
  ],
  "completed": [
@@ -48776,6 +48776,27 @@
     "ref": "ops/reviews/nursing-home-snf-abn-medicare-notice.md"
    },
    "done_utc": "2026-12-27T19:11Z"
+  },
+  {
+   "id": "ACQ-1878",
+   "task": "Verify the corrections to long-term-care-hospital-ltch-medicare",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:long-term-care-hospital-ltch-medicare:ee2e05a",
+   "priority": 1,
+   "evidence": "drafts ee2e05a, per ops/reviews/long-term-care-hospital-ltch-medicare.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-27T19:11Z",
+   "result": "An independent reader (an agent in this session) checked the sentences that drafts ee2e05a changed in long-term-care-hospital-ltch-medicare. The SNF qualifying-stay sentence matches Medicare.gov's SNF page, read today, in wording and scope; quotecheck finds 8 of 8. Corrections verified. The page qualifies for a publish batch. Recommended: mention the ACO waiver before the 'may also waive' sentence, plus four earlier additions; housekeeping: the msnf URL now redirects.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/long-term-care-hospital-ltch-medicare.md"
+   },
+   "done_utc": "2026-12-27T19:15Z"
   }
  ],
  "blocked": [],
@@ -48786,7 +48807,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1877 done 2026-12-27T19:11Z: An independent reader (an agent in this session) checked the three sentences that drafts 4433088 changed in nursing-home-snf-abn-medicare-notice: each matches …",
+ "last_verified_action": "ACQ-1878 done 2026-12-27T19:15Z: An independent reader (an agent in this session) checked the sentences that drafts ee2e05a changed in long-term-care-hospital-ltch-medicare. The SNF qualifying…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49884,7 +49905,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T19:12Z",
+   "utc": "2026-12-27T19:15Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
    "productive_min": 18,
@@ -49901,14 +49922,15 @@
     "review_packet:ops/reviews/nursing-home-snf-abn-medicare-notice.md; correction drafts 4433088",
     "verification:ops/reviews/question-line-576.md, section 'Confirmation of be6674b579'",
     "review_packet:ops/reviews/long-term-care-hospital-ltch-medicare.md; correction drafts ee2e05a",
-    "verification:ops/reviews/nursing-home-snf-abn-medicare-notice.md"
+    "verification:ops/reviews/nursing-home-snf-abn-medicare-notice.md",
+    "verification:ops/reviews/long-term-care-hospital-ltch-medicare.md"
    ],
    "time_s": {
-    "tasks": 3377,
+    "tasks": 3647,
     "planning": 86,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T19:11:06Z"
+   "mark_utc": "2026-12-27T19:15:36Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
