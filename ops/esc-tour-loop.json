@@ -691,21 +691,6 @@
    "note": "27 Dec 23:1xZ, cse_014eaiSbCEZCXtdGonSz9XaM: row recXIWLKtey4K8gyt read first. First pass of the order is in the private table, row recf3RYxLGrB3tuNa (the push check refused it as a file under ops/research/). 5 rows so far; 9 of the task's 12 examples are answered by live pages. Rows whose rule is 210 ILCS 9, Part 295 or 210 ILCS 40 wait for their text: no ilga.gov host (www, ftp, lrb, my, witnessslips) opens from this environment (no connection or TLS failure through the proxy; not routed around). No page built. Step 3 done in the same row (order 3's open rows re-sorted; all need ilga.gov). Resume: a session that can open ilga.gov, or more choosing results pages read to grow the order."
   },
   {
-   "id": "ACQ-1927",
-   "task": "OUTREACH: THE MAP AND THE READY STOCK SORTED BY WHO MEETS A FAMILY BEFORE OR DURING THE CHOICE OF A COMMUNITY. What work is ranked by stands in the private table, row recXIWLKtey4K8gyt: read it first. Of 592 emails, 52 organisations answered and 2 pages list the guide; no answer came from an organisation whose daily work is a family deciding on a move. STEP 1: sort the outreach map (classes and organisations) by one question: does this organisation meet families while they decide about assisted living, memory care or independent living and pay privately? Likely classes, to be checked against the map: elder-law and estate offices, care managers, financial planners and accountants with older clients, home care agencies and adult day services (when care at home stops being enough), memory-loss support groups and the local programmes of the Alzheimer's organisations, villages and senior centres, congregations' ministries for older members, libraries' programmes for caregivers. NOT IN THIS TASK, AS BEFORE: hospital and rehabilitation discharge staff (held), senior living communities and placement advisers (held). STEP 2: for the first ten such organisations not yet written to, one verification request each with real editorial value, never a manufactured reason, prepared as ready stock for the operator with the usual checks; each carries one fitted question about what families ask that organisation while choosing. STEP 3: the ready sends already in stock are not withdrawn; within a day's sending the operator takes first those that pass the question of step 1. No new sending rule, pace or limit comes from this task.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "owner",
-   "key": "outreach-sorted-by-choosing-stage-20261227",
-   "priority": 2,
-   "evidence": "ops/state.json and the outreach record: 592 sent, 61 replies from 52 organisations, 2 public listings, no inquiry. The private table, row recXIWLKtey4K8gyt.",
-   "expected_tour_acquisition_value": "An organisation that meets families while they choose can hand the guide on at the moment a request for help is likeliest.",
-   "executor": "worker (preparing) and supervising session (sending)",
-   "done_when": "the map carries the sort, ten verification requests for such organisations stand in ready stock with their checks, and the operator's note says how the day's sends are ordered.",
-   "status": "ready",
-   "found_utc": "2026-12-27T23:12Z"
-  },
-  {
    "id": "ACQ-1928",
    "task": "THE COMMUNITY REGISTER, WIDENED. The private table 'Strategy (private)', row recH37azG6rcaxw5j, brief A, says which places, which records and where the rows go. It follows the Evanston register of 20 Dec (ops/research/evanston-community-register.json): the same public sources, the same care. Public records and public pages only: nobody is contacted, no form is filled, reading is not outreach. A host that refuses this environment is recorded and not routed around. Every fact carries its page and the day it was read, and the reader who gathers is not the reader who checks. THE RESULTS GO INTO THE PRIVATE TABLE NAMED IN THE BRIEF, NOT INTO THIS REPOSITORY: here the result is a count and nothing else (no list of places, no names of towns, no findings). Nothing from the register is published: the rule on naming stands.",
    "workstream": "acquisition",
@@ -49904,6 +49889,28 @@
    },
    "done_utc": "2026-12-27T23:11Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1927",
+   "task": "OUTREACH: THE MAP AND THE READY STOCK SORTED BY WHO MEETS A FAMILY BEFORE OR DURING THE CHOICE OF A COMMUNITY. What work is ranked by stands in the private table, row recXIWLKtey4K8gyt: read it first. Of 592 emails, 52 organisations answered and 2 pages list the guide; no answer came from an organisation whose daily work is a family deciding on a move. STEP 1: sort the outreach map (classes and organisations) by one question: does this organisation meet families while they decide about assisted living, memory care or independent living and pay privately? Likely classes, to be checked against the map: elder-law and estate offices, care managers, financial planners and accountants with older clients, home care agencies and adult day services (when care at home stops being enough), memory-loss support groups and the local programmes of the Alzheimer's organisations, villages and senior centres, congregations' ministries for older members, libraries' programmes for caregivers. NOT IN THIS TASK, AS BEFORE: hospital and rehabilitation discharge staff (held), senior living communities and placement advisers (held). STEP 2: for the first ten such organisations not yet written to, one verification request each with real editorial value, never a manufactured reason, prepared as ready stock for the operator with the usual checks; each carries one fitted question about what families ask that organisation while choosing. STEP 3: the ready sends already in stock are not withdrawn; within a day's sending the operator takes first those that pass the question of step 1. No new sending rule, pace or limit comes from this task.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "owner",
+   "key": "outreach-sorted-by-choosing-stage-20261227",
+   "priority": 2,
+   "evidence": "ops/state.json and the outreach record: 592 sent, 61 replies from 52 organisations, 2 public listings, no inquiry. The private table, row recXIWLKtey4K8gyt.",
+   "expected_tour_acquisition_value": "An organisation that meets families while they choose can hand the guide on at the moment a request for help is likeliest.",
+   "executor": "worker (preparing) and supervising session (sending)",
+   "done_when": "the map carries the sort, ten verification requests for such organisations stand in ready stock with their checks, and the operator's note says how the day's sends are ordered.",
+   "status": "done",
+   "found_utc": "2026-12-27T23:12Z",
+   "result": "Step 1: all 35 classes in planner/stock/classes carry choosing_fit (tier and order; how in planner/stock/choosing_fit_how, which also says the operator takes first-tier ready items first within a day; no pace or limit). Step 2: every organisation named on 16 choosing-relevant live pages is already written to; a research agent read about 100 first-tier organisations: about 60 already written to, 17 with no printed general address, about 22 out of fit or unreachable, 5 kept; 2 more dropped (regional annuity firm via head office; an address not found on its own page). 3 verification requests in ready stock (em-1228ch01-03: elder law, two adult day centres), each a line of a live general guide in its field plus one question on what families ask while choosing; disclosure_check and similarity_guard PASS; Gmail both mailboxes clear. 3 of the 10 asked: the pool is nearly used up. Step 3: no ready send withdrawn.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/choosing-verify-2026-12-27.md"
+   },
+   "lesson": "First-tier pools near Evanston are close to used up: about 6 in 10 organisations found were already written to and 1 in 6 print no address.",
+   "done_utc": "2026-12-27T23:38Z"
   }
  ],
  "blocked": [],
@@ -49914,7 +49921,7 @@
   "picked": "ACQ-1918 done, ACQ-1919 done, ACQ-1920 done, ACQ-1869 ready (rows blocked by unreachable hosts)",
   "why": "Worked: #576 reader confirmation done (ready at cd6abc9e5f); rule-question row 38 page built, reviewed, corrected and verified in the batch; stopped: no-worthwhile-work; resume: ilga.gov reachable, new GSC read or 28 Dec package cut"
  },
- "last_verified_action": "ACQ-1925 done 2026-12-27T23:11Z: Reader agent checked the one sentence 905c406 changed in social-security-payment-after-parent-died (intercepted final payment): matches GN 02408.650 D.3 in sco…",
+ "last_verified_action": "ACQ-1927 done 2026-12-27T23:38Z: Step 1: all 35 classes in planner/stock/classes carry choosing_fit (tier and order; how in planner/stock/choosing_fit_how, which also says the operator takes f…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51012,7 +51019,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbCEZCXtdGonSz9XaM",
-   "utc": "2026-12-27T23:20Z",
+   "utc": "2026-12-27T23:38Z",
    "since_utc": "2026-12-27T22:42Z",
    "stock_ready_start": 65,
    "productive_min": 19,
@@ -51021,13 +51028,14 @@
     "review_packet:ops/reviews/nursing-home-social-security-payee-family.md",
     "verification:ops/reviews/nursing-home-social-security-payee-family.md",
     "verification:ops/reviews/social-security-payment-after-parent-died.md",
-    "verification:ops/reviews/social-security-payment-after-parent-died.md"
+    "verification:ops/reviews/social-security-payment-after-parent-died.md",
+    "email_draft:ops/proposals/choosing-verify-2026-12-27.md"
    ],
    "time_s": {
-    "tasks": 1950,
+    "tasks": 3253,
     "planning": 138
    },
-   "mark_utc": "2026-12-27T23:16:48Z",
+   "mark_utc": "2026-12-27T23:38:31Z",
    "current": {
     "what": "plan:build",
     "since_utc": "2026-12-27T23:12Z"
