@@ -62,3 +62,16 @@ Quotations checked: 9. Claims scope-checked: 18. Scope defects: 1. Corrections r
 Verdict: publish-ready after corrections (one scope defect: the lead and description say "days not used", but the refund also deducts days the bed was held; fix both sentences as above).
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
 Corrections applied: drafts eee3fe0, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (the short-answer lead and the description; additions 1 and 2).
+
+## Reader check 2026-12-27
+
+Checked drafts eee3fe0 in a fresh clone (/tmp/reader-nursing-home-charges-notice-refund-after-death-2). quotecheck.py: 8 quotations, 8 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 1 short term found; 2 cited pages, 0 unreadable. I downloaded the CMS PDF myself (Rev. 232; Issued: 07-23-25) and fetched the IDPH page. The commit adds no links, and the rendered _dist page matches build-guides.py.
+
+- Answer lead: "Written notice 60 days ahead for extras, and a refund of what was paid, less the daily rate for the days your parent lived there or the bed was held." Source: CMS Appendix PP, F582, §483.10(g)(18)(iii): "... any deposit or charges already paid, less the facility's per diem rate, for the days the resident actually resided or reserved or retained a bed in the facility ...". Same scope; Correction 1 is fixed.
+- Meta description: "Nursing homes taking Medicare or Medicaid: 60 days' written notice before extra charges change; a refund less the daily rate for days lived there or held." Source: the same §483.10(g)(18)(iii) sentence, and (g)(18)(ii) for the 60 days. Same scope; Correction 2 is fixed. The bed-hold days are now deducted, as the source says. Optional, not required: "or held" is terse, and "or the bed was held" would be clearer (166 characters).
+- What to do (Addition 1): "Money in a resident trust account follows its own rule: the home must convey the funds and a final accounting within 30 days, after a death to the individual or probate jurisdiction administering the estate, in accordance with State law." Source: CMS Appendix PP, §483.10(f)(10)(v) "Conveyance upon discharge, eviction, or death": "Upon the discharge, eviction, or death of a resident with a personal fund deposited with the facility, the facility must convey within 30 days the resident's funds, and a final accounting of those funds, to the resident, or in the case of death, the individual or probate jurisdiction administering the resident's estate, in accordance with State law." Same scope: a resident's personal funds held by a certified nursing home, after a death.
+- What to do (Addition 2): "The same page also offers a complaint form to download." Source: IDPH, "Nursing Homes" page, button "To file a complaint, download the Healthcare Facilities Complaint Form". It links to /topics-services/health-care-regulation/complaints.html, which serves the form PDF (healthcare-facility-complaint-form-061118.pdf). Same scope: Illinois facilities regulated by IDPH.
+
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (eee3fe0 corrections 1 and 2, additions 1 and 2)

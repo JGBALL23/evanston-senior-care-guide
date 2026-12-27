@@ -77,3 +77,11 @@ Checked commit 3d65258 (branch drafts), cloned into /tmp/reader-nursing-home-roo
 Reopened: "When your parent can refuse the move" paraphrases CMS's eligibility-relocation sentence without "institution's" ("from a room in one distinct part SNF or NF to a room in another distinct part SNF or NF"); the source reads "from a room in one institution's distinct part SNF or NF to a room in another institution's distinct part SNF or NF"; restore both words.
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
 Corrections applied: drafts eee3fe0, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (the reopened sentence: "institution's" restored in both places).
+
+## Reader check 2026-12-27
+
+Checked commit eee3fe0 (branch drafts), cloned into /tmp/reader-nursing-home-room-change-roommate-rights-3; no repository file changed. quotecheck: 10 quotations, 10 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 2 cited pages, 0 unreadable. I downloaded CMS SOM Appendix PP myself today (Rev. 232; Issued: 07-23-25) and read the passage. For this page the commit changes one sentence (build-guides.py and _dist); it adds no link, quotation, figure or date.
+
+- "When your parent can refuse the move" (bullet "Between certified parts of the building"): "CMS's guidance also says a resident can decline relocation from a room in one institution's distinct part SNF or NF to a room in another institution's distinct part SNF or NF for purposes of obtaining Medicare or Medicaid eligibility." Source, GUIDANCE §483.10(e)(7)-(8) (directly after the DEFINITIONS "Distinct Part" text): "A resident can decline relocation from a room in one institution's distinct part SNF or NF to a room in another institution's distinct part SNF or NF for purposes of obtaining Medicare or Medicaid eligibility." Same scope (same words; "institution's" restored in both places; any resident of a distinct part SNF or NF, Medicare or Medicaid eligibility moves).
+
+Corrections verified
