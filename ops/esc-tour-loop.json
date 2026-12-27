@@ -534,23 +534,6 @@
    "note": "26 Dec 00:2xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov is readable through ops/tools/ilga.sh (ftp.ilga.gov). 755 ILCS 5/25-1, the small estate affidavit this page rests on, is amended by P.A. 104-624 effective 1 Jan 2027 (the compiled text carries both versions); build on the amended text from 1 Jan, as a review pull request against main (ilga.gov is not allowed on drafts)."
   },
   {
-   "id": "ACQ-1808",
-   "task": "THE EVANSTON PAGE ON THE SCOREBOARD. The owner, 25 Dec: 'Are those families exploring communities and taking meaningful next steps?' Once #554 is live, each daily row of the scoreboard carries evanston_page_loads: the day's page loads of /senior-living-evanston/ from the totals already read from the host (no new counting on the site, nothing about a person). ops/operator/scorecard.py already prints it under question B and says 'not on the scoreboard yet' until a row has it. Later, when the owner releases the named page with its approved counting, the row also carries community_site_clicks (the day's total of clicks on to communities' own sites), which the scorecard also already prints.",
-   "workstream": "monitor",
-   "lane": "measurement",
-   "source": "audit",
-   "key": "scoreboard-evanston-page-loads-20261226",
-   "priority": 2,
-   "evidence": "scorecard.py, question B, 25 Dec: 'Loads of /senior-living-evanston/: not on the scoreboard yet'.",
-   "expected_tour_acquisition_value": "The weekly review can tell a traffic problem from a conversion problem: whether families reach the page, and whether they go on from it.",
-   "executor": "worker (the daily scoreboard read)",
-   "done_when": "A daily row carries evanston_page_loads and the scorecard prints a number for it.",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-26T05:10Z",
-   "not_before_utc": "2026-12-27T14:00Z",
-   "progress": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC): /senior-living-evanston/ answers 404 on the live site at 12:2xZ (#554 open, not merged), so there is no load to count yet. scorecard.py already prints the field once a row has it. Next look: the first monitor pass after #554 is merged; then each daily row gets evanston_page_loads from the host's totals for that path."
-  },
-  {
    "id": "ACQ-1809",
    "task": "ON THE HELD DRAFT (#546, branch claude/front-door-evanston-20261225), TWO THINGS THE OWNER APPROVED ON 25 DEC, SO THAT HIS WORD IS ALL THAT REMAINS. (A) COUNTING: 'I approve aggregate outbound community click counting with the appropriate privacy disclosure, provided no additional personal information is collected.' Build it as designed in ops/research/measurement-community-interest-design-2026-12-19.md: a total for the page and a total per community for clicks on to its own site, the same kind of count the site already keeps, and one new line in the privacy notice in plain words. Nothing about a person, no identifier, no new cookie. Pin it in the tests as the other counts are pinned. (B) EVERY FACT READ AGAIN, two readers: the State's four records (license, status and dates, units, the Alzheimer's program), and the eleven independent living and affordable entries (name, address, that the contact link opens that community's own page). Medicare's eight were read again on 25 Dec and match. Put the results and the dates read into data/evanston-communities.json on that branch. The facts print with their dates, so the reading is repeated on the day he releases the page. NOTHING HERE IS PUBLISHED: the draft stays a draft and out of every package; names_published is his switch.",
    "workstream": "build",
@@ -48314,6 +48297,35 @@
    },
    "done_utc": "2026-12-27T14:00Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1808",
+   "task": "THE EVANSTON PAGE ON THE SCOREBOARD. The owner, 25 Dec: 'Are those families exploring communities and taking meaningful next steps?' Once #554 is live, each daily row of the scoreboard carries evanston_page_loads: the day's page loads of /senior-living-evanston/ from the totals already read from the host (no new counting on the site, nothing about a person). ops/operator/scorecard.py already prints it under question B and says 'not on the scoreboard yet' until a row has it. Later, when the owner releases the named page with its approved counting, the row also carries community_site_clicks (the day's total of clicks on to communities' own sites), which the scorecard also already prints.",
+   "workstream": "monitor",
+   "lane": "measurement",
+   "source": "audit",
+   "key": "scoreboard-evanston-page-loads-20261226",
+   "priority": 2,
+   "evidence": "scorecard.py, question B, 25 Dec: 'Loads of /senior-living-evanston/: not on the scoreboard yet'.",
+   "expected_tour_acquisition_value": "The weekly review can tell a traffic problem from a conversion problem: whether families reach the page, and whether they go on from it.",
+   "executor": "worker (the daily scoreboard read)",
+   "done_when": "A daily row carries evanston_page_loads and the scorecard prints a number for it.",
+   "status": "done",
+   "found_utc": "2026-12-26T05:10Z",
+   "not_before_utc": "2026-12-27T14:00Z",
+   "progress": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC): /senior-living-evanston/ answers 404 on the live site at 12:2xZ (#554 open, not merged), so there is no load to count yet. scorecard.py already prints the field once a row has it. Next look: the first monitor pass after #554 is merged; then each daily row gets evanston_page_loads from the host's totals for that path.",
+   "result": "#554 merged 26 Dec 15:17Z; /senior-living-evanston/ answers 200 (27 Dec 14:3xZ). Netlify totals, URL filter, browser class only: 16 loads from the merge to 06:00Z 27 Dec (upper bound: post-deploy check loads fall in it), 1 load 06:00Z-14:40Z 27 Dec. Both written as evanston_page_loads on the 26 and 27 Dec scoreboard rows with the method in each note and in scoreboard.note; scorecard.py question B now prints '17 in 28 days (2 of 28 days read)'. FACT: the page is reached about once a day so far; too early to judge. community_site_clicks stays unset until the owner releases the named page.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/cloud.json scoreboard.daily 2026-12-26, 2026-12-27"
+   },
+   "sources": [
+    "Netlify observability get-counts user_agent_categories, URL=/senior-living-evanston/, 26-27 Dec",
+    "GitHub PR #554 state"
+   ],
+   "lesson": "The daily monitor pass adds evanston_page_loads with one get-counts call per window (URL filter); the method sits in scoreboard.note.",
+   "done_utc": "2026-12-27T14:28Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -48324,7 +48336,7 @@
   "picked": "ACQ-1854 done; ACQ-1858 done; ACQ-1859 done; ACQ-1860 done; ACQ-1861 done",
   "why": "Worked: tour checklist desk card PR #571 built and reader-verified (checklist contract line scoped to 210 ILCS 9/90); package #572 cut with #570 and #571. Stopped: no-worthwhile-work; resume: #572 merge or new Search Console read"
  },
- "last_verified_action": "ACQ-1861 done 2026-12-27T14:00Z: Package PR #572 (claude/package-20261227, head 091daaa) merges #570 at f0bc70c385 (reader-verified, ACQ-1855) and #571 at 0435e94 (reader: publish-ready after …",
+ "last_verified_action": "ACQ-1808 done 2026-12-27T14:28Z: #554 merged 26 Dec 15:17Z; /senior-living-evanston/ answers 200 (27 Dec 14:3xZ). Netlify totals, URL filter, browser class only: 16 loads from the merge to 06:…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49424,9 +49436,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaidP9BLGxkn9Q74Hm",
-   "utc": "2026-12-27T14:27Z",
+   "utc": "2026-12-27T14:28Z",
    "since_utc": "2026-12-27T14:27Z",
-   "stock_ready_start": 64
+   "stock_ready_start": 64,
+   "productive_min": 0,
+   "deliverables": [
+    "data:ops/cloud.json scoreboard.daily 2026-12-26, 2026-12-27"
+   ],
+   "time_s": {
+    "tasks": 84
+   },
+   "mark_utc": "2026-12-27T14:28:24Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
