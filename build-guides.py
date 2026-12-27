@@ -172,6 +172,11 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # A deceased parent's medical records (ESCG worker ACQ-1869, 27 Dec 2026).
+    "ilcs_735_5_8_2001_5": ('735 ILCS 5/8-2001.5 \u2014 Authorization for release of a deceased patient\u2019s records',
+                            'https://ftp.ilga.gov/ILCS/Ch%200735/Act%200005/073500050K8-2001.5.html'),
+    "ilcs_735_5_8_2001": ('735 ILCS 5/8-2001 \u2014 Examination of health care records',
+                          'https://ftp.ilga.gov/ILCS/Ch%200735/Act%200005/073500050K8-2001.html'),
     # Who decides burial or cremation (ESCG worker ACQ-1869, 27 Dec 2026).
     "ilcs_755_65_5": ('755 ILCS 65/5 \u2014 Disposition of Remains Act: right to control disposition; priority',
                       'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K5.html'),
@@ -36859,6 +36864,64 @@ GUIDES = [
                 "been resolved or settled. A lawyer can advise on filing.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "illinois-deceased-parent-medical-records",
+        "reviewed": "2026-12-27",
+        "title": "Getting a Deceased Parent's Medical Records in Illinois",
+        "h1": "My parent died in the hospital or nursing home. Can I, as their son or daughter, get the medical records?",
+        "desc": ("Illinois law on who may get a deceased parent's records: the executor or health care agent first, then the spouse, then an adult child, with a certification."),
+        "intent": "deceased parent medical records illinois son daughter get records after death hospital nursing home authorized relative certification executor spouse",
+        "bridge": ("Records explain what happened; if your other parent now needs more help, that is a "
+                   "separate decision."),
+        "answer": ("<strong>Often yes, if no one ranks ahead of you.</strong> 735 ILCS 5/8-2001.5 says "
+                   "a deceased person&rsquo;s health care records &ldquo;must be released upon written "
+                   "request of the executor or administrator of the deceased person&rsquo;s estate or to "
+                   "an agent appointed by the deceased under a power of attorney for health care.&rdquo; "
+                   "When none of them exists and the person did not specifically object to disclosure in "
+                   "writing, the records must be released on the written request of the surviving spouse, "
+                   "or, if there is no surviving spouse, of any one or more of an adult son or daughter, a "
+                   "parent, or an adult brother or sister. You sign an &ldquo;Authorized Relative "
+                   "Certification&rdquo; and attach a certified copy of the death certificate. This page "
+                   "sets out the Illinois statute; it is not legal advice."),
+        "sources": srcs("ilcs_735_5_8_2001_5", "ilcs_735_5_8_2001"),
+        "body": [
+            ("Who may ask, in order", [
+                "<ul>"
+                "<li>the executor or administrator of the estate, or the agent under your parent&rsquo;s "
+                "power of attorney for health care;</li>"
+                "<li>if none of them exists, and your parent did not object in writing: the surviving "
+                "spouse;</li>"
+                "<li>if there is no surviving spouse: any one or more of an adult son or daughter, a "
+                "parent, or an adult brother or sister.</li>"
+                "</ul>",
+                "<p>The section treats the relative as a personal representative of the patient for "
+                "the purpose of releasing the records.</p>",
+            ]),
+            ("What to send", [
+                "<p>The section says that on a request the authorized relative provides the facility or "
+                "practitioner with a certified copy of the death certificate and a certification in "
+                "substantially the form the statute prints. In it you certify that, to the best of your "
+                "knowledge, no executor or administrator has been appointed, no agent was authorized "
+                "under a power of attorney for health care, and your parent did not object in writing, "
+                "and you state your relationship. The statute says the certification is made under "
+                "penalty of perjury. Facilities and practitioners may provide a copy on payment of the "
+                "statutory fee and the signed certification.</p>",
+            ]),
+            ("Cost and timing", [
+                "<p>Section 8-2001, which covers health care facilities including hospitals and "
+                "nursing homes, sets the copying charges. It also says: &ldquo;The handling fee shall "
+                "not be collected from the patient or the patient&rsquo;s personal representative who "
+                "obtains copies of records under Section 8-2001.5.&rdquo; Its 30-day deadline is for "
+                "written requests by a patient or a legally authorized representative and the others it "
+                "lists; if the facility needs more time, it must say why in writing within those 30 "
+                "days and give the date. This page does not set out the per-page charges, which the "
+                "section sets out in detail.</p>",
+                "<p>While your parent is alive, a different rule applies; for a nursing home resident, "
+                "see <a href=\"/guides/nursing-home-records-copy-family-illinois/\">getting a copy of "
+                "your parent&rsquo;s nursing home chart</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -37241,10 +37304,15 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # illinois-deceased-parent-medical-records (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "illinois-deceased-parent-medical-records": [
+        "nursing-home-records-copy-family-illinois",
+        "illinois-who-decides-burial-cremation-family",
+        "illinois-advance-directive-power-of-attorney"],
     # illinois-who-decides-burial-cremation-family (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "illinois-who-decides-burial-cremation-family": [
         "illinois-medicaid-prepaid-funeral",
-        "illinois-advance-directive-power-of-attorney",
+        "illinois-deceased-parent-medical-records",
         "medicare-hospice-stop-switch-discharge"],
     # illinois-senior-property-tax-deferral-moving (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "illinois-senior-property-tax-deferral-moving": [
@@ -37300,7 +37368,7 @@ RELATED = {
     "nursing-home-charges-notice-refund-after-death": [
         "nursing-home-medicaid-what-they-can-charge-illinois",
         "nursing-home-arbitration-agreement-admission",
-        "illinois-veterans-home-cost-eligibility"],
+        "nursing-home-resident-trust-account-rules"],
     # nursing-home-arbitration-agreement-admission (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "nursing-home-arbitration-agreement-admission": [
         "illinois-nursing-home-responsible-party",
@@ -37320,7 +37388,7 @@ RELATED = {
     "nursing-home-records-copy-family-illinois": [
         "nursing-home-fall-notify-family-rule",
         "nursing-home-care-plan-meeting-family",
-        "nursing-home-resident-trust-account-rules"],
+        "illinois-deceased-parent-medical-records"],
     # nursing-home-fall-notify-family-rule (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-fall-notify-family-rule": [
         "nursing-home-records-copy-family-illinois",
@@ -39976,6 +40044,11 @@ CARDS = {
         "Family disagrees on burial or cremation?",
         "Who decides under Illinois's Disposition of Remains Act, in order, how a majority of "
         "the children decides, and who pays."),
+    "illinois-deceased-parent-medical-records": (
+        "Legal and planning",
+        "A deceased parent's medical records",
+        "Who may get them in Illinois, in order, the Authorized Relative Certification, and the "
+        "handling fee."),
 }
 
 
