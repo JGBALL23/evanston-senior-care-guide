@@ -38049,8 +38049,8 @@ SOURCING_BODY = [
         # 27 Dec 2026: the question line on every guide (ask_line). How an
         # answer is made is stated here, the one page that says how AI tools
         # are used; check-guides.js keeps such words off every other page.
-        "<p>Questions that readers email to the guide are answered the same "
-        "way. An answer is prepared with AI tools from the guides&rsquo; "
+        "<p>Questions that readers email to the guide are answered with AI "
+        "tools as well. An answer is prepared from the guides&rsquo; "
         "sourced pages and the public office&rsquo;s own page, and it names "
         "the office to confirm with. A question the tools should not answer "
         "goes to the author.</p>",

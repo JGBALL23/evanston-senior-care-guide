@@ -86,26 +86,30 @@
   (1) A section, 'If you email a question', says what happens to a
   message sent to the guide's address from the line every guide now
   carries above its sources (ask_line in build-guides.py). The link
-  opens the reader's own mail app and carries no tag; the site sends,
-  stores and counts nothing. The section names the mailbox provider and
+  opens the reader's own mail app and carries no tag; the site sends
+  and stores nothing and does not count the click. The section names
+  the mailbox provider and
   the AI assistant that reads the mail and prepares the answer, what is
-  kept outside the mailbox (a count by topic) and the limit of deletion.
-  'Asking to be removed' now names the same assistant as a reader of
-  that address.
+  kept outside the mailbox (a tally by topic), what 'not shared' means
+  and the limit of deletion (the mailbox's trash: 30 days, then up to
+  25 days in which Google can restore it for the mailbox's owner; and
+  the assistant's working record); other mail to the address is handled the
+  same way. 'Asking to be removed' now names the same assistant as a
+  reader of that address.
   (2) The one-word arrival note is now also attached when the
   tour-inquiry form is opened (planView and directFormView in app.js)
   and when the payment navigator is started or finished (beaconUrl in
   paying-nav.js, which reads the note the way channel() in app.js
   does). The sentence that lists the steps carrying the note names
-  both. With them every step of the tally that follows the arrival
-  carries the note except the confirmed-lead mark.
+  both. The confirmed-lead mark stays without a note.
   (3) Disclosure only. 'Where it is stored, and who else touches it'
   now names two companies it left out: the provider of the mailbox the
   notification email arrives in, and the maker of the AI assistant that
   keeps watch on that mailbox so that the operator is told when a
   notification has arrived. The count of outside companies is four.
   The retention paragraph names the mailbox provider too. Nothing in
-  the handling changed.
+  the handling changed. The same paragraph points to the place that says
+  how a deleted message leaves a Google mailbox.
 
   If the notification ever changes again, THIS FILE CHANGES IN THE
   SAME COMMIT. test.js asserts the notice and the code agree.
@@ -405,7 +409,9 @@
       interested in, so he can follow up without a lookup. That message sits in his mailbox, which Google
       provides, and with the email provider, Resend &mdash; neither of which the automatic 180-day
       deletion can reach. He clears it manually once he has followed up. If
-      you ask to be removed, say so and the mailbox copy is deleted too.
+      you ask to be removed, say so and the mailbox copy is deleted too. How
+      a deleted message leaves a Google mailbox is described under
+      <a href="#questions">If you email a question</a>.
     </p>
     <p>
       <strong>A second honest limit.</strong> If your details are passed to
@@ -436,8 +442,8 @@
     <p>
       Each guide carries an invitation to email a question to
       hello@evanstonseniorcareguide.com. The link opens your own email
-      app: this site sends nothing, stores nothing and counts nothing when
-      you use it, and the link carries no tag. The subject line is
+      app: this site sends nothing, stores nothing and does not count the
+      click, and the link carries no tag. The subject line is
       filled in with the name of the guide you were reading; you can
       change it.
       <strong>If you email a question, your address and your words are
@@ -453,19 +459,30 @@
       should not answer goes to him. Your address is used to answer you
       and for nothing else: it is added to no list, and after the answer
       nothing more is sent unless you write again. Outside the mailbox the
-      guide&rsquo;s own records hold only a count of questions by topic,
-      with nothing in it that identifies you.
+      only thing written down is a tally of how many questions arrived on
+      which topic (for example &ldquo;Medicaid: 1&rdquo;), with nothing in
+      it that identifies you.
     </p>
     <p>
-      <strong>One honest limit.</strong> The message stays in the mailbox
-      until you ask for it to be deleted, and deleting it removes it from
-      the mailbox. Google, and Anthropic for the assistant&rsquo;s working
-      record of having read your message, process it under their own
-      terms, which this guide does not control.
+      <strong>One honest limit.</strong> &ldquo;Not shared&rdquo; means
+      the guide passes your message to no one else. The two companies
+      whose services it uses for its mail, Google for the mailbox and
+      Anthropic for the assistant, process the message under their own
+      terms, which this guide does not control. The message stays in the
+      mailbox until you ask for it to be deleted. It is then deleted
+      there, which works the way Google&rsquo;s mailboxes work: the
+      message sits in the trash for 30 days, Google can restore it for the
+      mailbox&rsquo;s owner for up to 25 days more, and after that it is
+      gone for good. Deleting does not reach the assistant&rsquo;s working
+      record of having read your message, which Anthropic holds.
     </p>
     <p>
       Please ask in general terms. No name, medical details or account
       numbers are needed, and none are asked for.
+    </p>
+    <p>
+      Any other message you send to that address, such as a correction or
+      a request to be removed, is handled the same way.
     </p>
 
     <h3 class="h3">Children</h3>
