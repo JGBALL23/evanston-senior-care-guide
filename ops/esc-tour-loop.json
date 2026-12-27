@@ -642,29 +642,6 @@
    "progress": "26 Dec (cse_014eaiSbXzCWoejHYrktHVvX): part 1 done. The 12 prepared notes to answerers dated 29 Dec to 11 Jan were matched to what each organisation keeps (ops/operator/answerers_keeps.json). Business question replaces the yes-or-no note question in nfa-0108, nfa-0109, nfa-0110, nfa-0111, nfa-0114, nfa-0117 (home care x3, PACE, move manager, law firm); desk question in ans-0108 (both variants, replacing its yes-or-no) and ans-0115 (replacing 'Nothing is asked in return.'). Unchanged with the reason: nfa-0102 and nfa-0107 (programme office; unreadable desk), nfa-0113 (resource page: the lesson asks nothing new), ans-0114 (directory: its own listing process). One question per message holds. Notes of 28 Dec left as dated. Part 2 waits for answers: the table 'What they told us' in ops/research/professionals-hand-it-on-unprompted-2026-12-26.md, read from 31 Dec (sends from 29 Dec); five answers are enough to change the sheets."
   },
   {
-   "id": "ACQ-1827",
-   "task": "THE DESK CARD IN THE NEXT MESSAGE TO EACH DESK. Once #559 is on main and the cards answer at /downloads/desk-card-who-to-call.pdf and /downloads/desk-card-discharge-questions.pdf (curl 200, application/pdf): in the next message already prepared for each organisation that keeps a desk (ops/operator/answerers.md: 9 desks; the prepared steps of 29 Dec to 11 Jan in ops/operator), replace the offer of a stack of sheets by the card that fits its desk (who to call for a senior centre, township or library desk; the discharge card for a hospital, rehabilitation or care-management desk), in one sentence: what it is, that it renews itself through its code, and its link. Nothing extra is sent; one message per organisation stays one; ACQ-1819's one question stays the only question; his rules of 22 and 24 Dec and the default disclosure stand. Record per organisation the card offered and the tag it will show (card-wtc, card-dc), so ACQ-1820's tags_active can count a desk that sends families in two different weeks.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "plan",
-   "key": "distribution:desk-card-in-next-message",
-   "priority": 2,
-   "evidence": "ops/operator/answerers.md (24 Dec 2026): 9 organisations keep a desk, 0 visits on their tags; ops/research/professionals-hand-it-on-unprompted-2026-12-26.md (a page is handed on when it sits where the work happens and renews itself); PR #559 (26 Dec 2026) built the cards.",
-   "expected_tour_acquisition_value": "A desk that keeps one card instead of a stack hands the page on without being reminded; measured by visits on card-wtc and card-dc by week (ACQ-1820).",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Each desk's next prepared message carries its card in one sentence, checked by ops/operator/disclosure_check.py, with the card and tag recorded per organisation.",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-26T15:17Z",
-   "not_before_utc": "2026-12-27T12:30Z",
-   "waiting_for": "nothing: the three card PDFs answer 200 application/pdf on the live site (checked 2026-12-27T09:44Z). The card lines are already in the four desk messages (ans-0101, ans-0105, ans-0108 who-to-call card; ans-0112 discharge card), each guarded by a condition in growth.json, disclosure_check PASS 8/8, similarity_guard 0 held. Left to do when live: curl both, then finish. Not given a card, with reasons: ans-0111 (Palatine library), ans-0113 (Maine Township), ans-0115 (CHA, Chicago): the who-to-call card is for an Evanston address, so the Illinois-wide check-a-place card of #568 fits them once it is on main; Department of Insurance and HFS transportation mailbox: no prepared next message.",
-   "supervising_session_note": "2026-12-27T09:54Z, the supervising session: THE CARDS ARE LIVE (27 Dec). main 3be5d41f was published at 2026-12-27T00:31Z; desk-card-who-to-call.pdf, desk-card-discharge-questions.pdf and desk-card-check-a-place.pdf answer 200 application/pdf (checked 09:44Z). The box reads 'No sign-up needed.' as merged in #567 and #568. Which desks may be sent a card line and which lines stay guarded: the stock check and the private table (row reclrKtKCPQDEom7D).",
-   "note": "26 Dec 2026, cse_014eaiSdBPkdUxWcgiu3UtRP: re-cut done as the supervising session's note asked. The change is 4 PDFs, 3 generators and 1 test file, 12 insertions and 7 deletions. test.js 840/840, check-guides 12826/0, the desk-card, who-to-call and discharge PDF tests PASS (QR decoded). The independent reader found 'Corrections verified'. The message step still waits on the cards being live, and for hospital and rehab discharge desks it stays held under the owner's 26 Dec hold."
-  },
-  {
    "id": "ACQ-1839",
    "task": "MEASUREMENT: WHAT IS LEFT AFTER THE AUDIT OF 26 DEC (ops/research/metrics-audit-2026-12-26.md). The checks print two lines 'to put right'; both are ours to end. (1) OUR OWN CHECKS ARE IN THE COUNTS. Since 16 Dec only totals are read, so a session's browser check of a live page is a 'visit' and its taps are 'tour-form views'. In the 24 hours to 26 Dec 18:00Z, 13 of 30 browser loads of the stylesheet fell in the three hours when a package went live and was checked (the worker's assumption 24, confirmed hour by hour from the host's totals). On 15 Dec an automated data-centre browser fired the tour-form beacons through ?ref=sheet-wtc&tour=form and was left out by hand; the row of 16 Dec holds the same pattern uncorrected (2 tour-form views, 1 assessment start, 2 landings on sheet-wtc). So: every live check a session opens in a browser carries ?ref=test-do-not-count (the site then marks its beacons s=test-do-not-count; the tag is already left out by every monitoring pass), or is made with curl; and the monitor writes into each daily row own_checks, the day's browser loads whose referring page carries that marker (0 when read and none). The worker's proposal ops/improve/proposals/2026-12-26-mark-own-live-checks.md asks the same; this adopts the existing marker instead of a new tag. (2) THE TAG RECORD. ops/operator/tagrecord.py is now the one definition of a tag, a landing and '28 days'; verify_funnel.py, metrics_check.py and scorecard.py import it. The monitor writes tags_active into each daily row as {tag: count} (ACQ-1820), so the record no longer depends on reading a note. After the night watch closes a day: python3 -I ops/operator/tagrecord.py --fold, and commit ops/tag_ledger.json (the scoreboard keeps 35 rows; the ledger keeps every day). A result of a post or an email is read with python3 -I ops/operator/tagrecord.py TAG, never from metrics.per_tag. (3) tue-gvnb-1222 had 2 page loads on 22 Dec and no record gave it out: whoever posted it records the post in ops/state.json. (4) SEARCH CONSOLE. The next read enters the total and both lists from one sitting, each with its period, and for the searches in_source: how many searches, showings and clicks the source held (scoreboard.search_console_queries shows the form; the audit's read of 26 Dec held 700 searches where the list on file had 40). (5) Tour-path steps counted from 16 Dec are 'up to' until (1) is in place: say so wherever they are counted toward the owner's reviews at 25, 50 and 100 genuine tour-form views. (6) A correction to ACQ-1837: it counted P-G4 as a sent email (593). P-G4's own note says nothing was sent; it is now skipped and the count is 592, the completed emails that carry a send time. Nothing here limits acquisition or publishing. (7) CORRECTED AND ADDED, 26 Dec 18:40Z (audit session): the marker on an address is ?ref=test-do-not-count, not ?s=. The rows are written with python3 -I ops/operator/tagrecord.py --row DAY --tags '{...}' --own-checks N (planner/improve/methods). tue-gvnb-1222 is on record after all (ops/state.json posts: declined, 22 Dec); the tag record now reads that record, so (3) is done. Make's weekly Search Console read asked for 500 searches and the source cut the list at the letter n (ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md); scenario 7147062, module 22 now asks for 5,000 (set 26 Dec 18:36Z). At the next read (about 30 Dec) confirm that searches from o to z are in the payload; undo: 500.",
    "workstream": "monitor",
@@ -48184,6 +48161,41 @@
    },
    "done_utc": "2026-12-27T12:23Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1827",
+   "task": "THE DESK CARD IN THE NEXT MESSAGE TO EACH DESK. Once #559 is on main and the cards answer at /downloads/desk-card-who-to-call.pdf and /downloads/desk-card-discharge-questions.pdf (curl 200, application/pdf): in the next message already prepared for each organisation that keeps a desk (ops/operator/answerers.md: 9 desks; the prepared steps of 29 Dec to 11 Jan in ops/operator), replace the offer of a stack of sheets by the card that fits its desk (who to call for a senior centre, township or library desk; the discharge card for a hospital, rehabilitation or care-management desk), in one sentence: what it is, that it renews itself through its code, and its link. Nothing extra is sent; one message per organisation stays one; ACQ-1819's one question stays the only question; his rules of 22 and 24 Dec and the default disclosure stand. Record per organisation the card offered and the tag it will show (card-wtc, card-dc), so ACQ-1820's tags_active can count a desk that sends families in two different weeks.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:desk-card-in-next-message",
+   "priority": 2,
+   "evidence": "ops/operator/answerers.md (24 Dec 2026): 9 organisations keep a desk, 0 visits on their tags; ops/research/professionals-hand-it-on-unprompted-2026-12-26.md (a page is handed on when it sits where the work happens and renews itself); PR #559 (26 Dec 2026) built the cards.",
+   "expected_tour_acquisition_value": "A desk that keeps one card instead of a stack hands the page on without being reminded; measured by visits on card-wtc and card-dc by week (ACQ-1820).",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Each desk's next prepared message carries its card in one sentence, checked by ops/operator/disclosure_check.py, with the card and tag recorded per organisation.",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-26T15:17Z",
+   "not_before_utc": "2026-12-27T12:30Z",
+   "waiting_for": "nothing: the three card PDFs answer 200 application/pdf on the live site (checked 2026-12-27T09:44Z). The card lines are already in the four desk messages (ans-0101, ans-0105, ans-0108 who-to-call card; ans-0112 discharge card), each guarded by a condition in growth.json, disclosure_check PASS 8/8, similarity_guard 0 held. Left to do when live: curl both, then finish. Not given a card, with reasons: ans-0111 (Palatine library), ans-0113 (Maine Township), ans-0115 (CHA, Chicago): the who-to-call card is for an Evanston address, so the Illinois-wide check-a-place card of #568 fits them once it is on main; Department of Insurance and HFS transportation mailbox: no prepared next message.",
+   "supervising_session_note": "2026-12-27T09:54Z, the supervising session: THE CARDS ARE LIVE (27 Dec). main 3be5d41f was published at 2026-12-27T00:31Z; desk-card-who-to-call.pdf, desk-card-discharge-questions.pdf and desk-card-check-a-place.pdf answer 200 application/pdf (checked 09:44Z). The box reads 'No sign-up needed.' as merged in #567 and #568. Which desks may be sent a card line and which lines stay guarded: the stock check and the private table (row reclrKtKCPQDEom7D).",
+   "note": "26 Dec 2026, cse_014eaiSdBPkdUxWcgiu3UtRP: re-cut done as the supervising session's note asked. The change is 4 PDFs, 3 generators and 1 test file, 12 insertions and 7 deletions. test.js 840/840, check-guides 12826/0, the desk-card, who-to-call and discharge PDF tests PASS (QR decoded). The independent reader found 'Corrections verified'. The message step still waits on the cards being live, and for hospital and rehab discharge desks it stays held under the owner's 26 Dec hold.",
+   "result": "Cards live and the desk messages carry them. curl 27 Dec 12:24Z: /downloads/desk-card-who-to-call.pdf and /downloads/desk-card-discharge-questions.pdf both HTTP 200 application/pdf. The card sentence is in both variants of the next prepared message to 4 desks in ops/proposals/answerers-to-listings-2026-12-28.md: ans-0101, ans-0105, ans-0108 (who-to-call card, tag card-wtc via ?ref=ans-01xx) and ans-0112 (discharge card, card-dc); each still one message per organisation, guarded by its growth.json condition. Re-checked under the 27 Dec 2026 disclosure rule with ops/operator/disclosure_check.py check --kind reply (all 4 are in-thread replies): PASS 8/8 blocks; none names the community or carries the employment sentence. Not given a card, unchanged: ans-0111, ans-0113, ans-0115 (Evanston card does not fit; check-a-place card once fitting), Department of Insurance and HFS transportation mailbox (no prepared next message).",
+   "sources": [
+    "curl -I of both PDFs on the live site, 2026-12-27T12:24Z",
+    "ops/proposals/answerers-to-listings-2026-12-28.md"
+   ],
+   "lesson": "These texts are replies in thread: disclosure_check must run with --kind reply, or it reports a missing opt-out line that replies must not carry.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/answerers-to-listings-2026-12-28.md"
+   },
+   "done_utc": "2026-12-27T12:24Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -48194,7 +48206,7 @@
   "picked": "ACQ-1857 added (ready at window)",
   "why": "Worked: night monitor (site 4/4 ok, 0 tour requests, 0 org replies, PRs 561-568 merged and live, #560 dirty: ACQ-1857 queued); stopped: time (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1857 done 2026-12-27T12:23Z: #560 not refreshed: SOURCE CONFLICT, left unresolved by rule; merge aborted, nothing pushed. git merge origin/main (5bf4b336, after #561-#569) into claude/pers…",
+ "last_verified_action": "ACQ-1827 done 2026-12-27T12:24Z: Cards live and the desk messages carry them. curl 27 Dec 12:24Z: /downloads/desk-card-who-to-call.pdf and /downloads/desk-card-discharge-questions.pdf both HTT…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49292,18 +49304,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScKbqTMi9BK6SxkY6J",
-   "utc": "2026-12-27T12:23Z",
+   "utc": "2026-12-27T12:24Z",
    "since_utc": "2026-12-27T12:12Z",
    "stock_ready_start": 64,
-   "productive_min": 12,
+   "productive_min": 13,
    "deliverables": [
     "verification:ops/reviews/result-on-request-570.md",
-    "pr:#560"
+    "pr:#560",
+    "email_draft:ops/proposals/answerers-to-listings-2026-12-28.md"
    ],
    "time_s": {
-    "tasks": 673
+    "tasks": 732
    },
-   "mark_utc": "2026-12-27T12:23:13Z"
+   "mark_utc": "2026-12-27T12:24:12Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
