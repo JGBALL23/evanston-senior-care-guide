@@ -828,31 +828,41 @@ def short(value, n=110):
     return s if len(s) <= n else s[: n - 1] + "…"
 
 
-def operator_mark(a):
+def operator_mark(a, seen=None):
     """The time of the operator's last pass as ops/state.json gives it, added to the outcome that goes to Make
-    (27 Dec 2026). Make's operator watch takes it from the worker's last report (V3 last_outcome) and no longer
-    fetches the state file by address. The words 'last_run_utc' and the time are what its filter looks for:
-    change neither without changing the scenario ESCG Operator Watch."""
+    (27 Dec 2026). Make's operator watch takes it from the worker's reports (V3 last_outcome) and no longer
+    fetches the state file by address. 'age N' is the minutes from that pass to the moment this copy of the
+    state file was current: the session's start for a close (the clone is as old as the session), now for a
+    status. The watch compares the age with its limit, so a pass the operator made while a long session was
+    running is not counted against it. The words 'last_run_utc', the time and 'age N' are what the watch's
+    filters look for: change none of them without changing the scenario ESCG Operator Watch."""
     try:
         p_ = getattr(a, "state", None) or os.path.join(os.path.dirname(a.loop) or ".", "state.json")
         with open(p_, encoding="utf-8") as fh:
             m_ = re.search(r"last_run_utc[^0-9A-Za-z]+([0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}Z)", fh.read())
-        return " | operator last_run_utc: %s" % (m_.group(1) if m_ else "not found")
+        if not m_:
+            return " | operator last_run_utc: not found"
+        t_ = parse_ts(m_.group(1))
+        s_ = seen or CTX.get("now") or dt.datetime.now(dt.timezone.utc)
+        if not t_:
+            return " | operator last_run_utc: %s" % m_.group(1)
+        return " | operator last_run_utc: %s age %d" % (m_.group(1), max(0, int((s_ - t_).total_seconds() // 60)))
     except Exception:
         return " | operator last_run_utc: unreadable"
 
 
 OUTCOME_RULE = ("Send outcome exactly as it is printed here, not your own OUTCOME text: the helper put ' | operator "
-                "last_run_utc: <time>' at its end and cut the text before it where the whole would pass 250 characters. "
+                "last_run_utc: <time> age <minutes>' at its end and cut the text before it where the whole would pass 250 characters. "
                 "Make's operator watch takes the operator's last pass from that ending; on 27 Dec 2026 a session sent "
                 "its own text and the ending was lost. Where this and step 9 of the procedure differ, the helper decides.")
 
 
-def outcome_for_make(text, a):
+def outcome_for_make(text, a, seen=None):
     """The outcome as it goes to Make: the session's text and, at its end, the time of the operator's last pass
-    (operator_mark). The whole stays within the 250 characters the procedure allows for an outcome, so that
-    nobody shortens it afterwards and cuts the ending off; the full text is in the session record."""
-    m_ = operator_mark(a)
+    (operator_mark; seen = when this copy of the state file was current). The whole stays within the 250
+    characters the procedure allows for an outcome, so that nobody shortens it afterwards and cuts the ending
+    off; the full text is in the session record."""
+    m_ = operator_mark(a, seen)
     return short(text or "", 250 - len(m_)) + m_
 
 
@@ -4766,7 +4776,7 @@ def main():
                          "picked": a.tasks or "none", "why": a.outcome}
         save(target, d)
         rep_data_ = {"run_id": run, "next": nxt, "done": str(a.done),
-                     "outcome": outcome_for_make(a.outcome, a)}
+                     "outcome": outcome_for_make(a.outcome, a, parse_ts(start) if start else None)}
         if nxt != "yes" and wake is not None:
             rep_data_["wake_minutes"] = str(wake)
         push_note_ = ({"run": "python3 ops/tools/public_guard.py",
