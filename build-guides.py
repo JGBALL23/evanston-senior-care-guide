@@ -15320,9 +15320,11 @@ GUIDES = [
                 "arrived at the hospital. The other conditions Medicare.gov lists still apply as well: Part A with days left "
                 "in the benefit period, entering the SNF within a short time (generally 30 days) of "
                 "leaving the hospital, a doctor&rsquo;s decision that daily skilled care is needed, "
-                "a Medicare-certified SNF, and a need for skilled care for a condition that was also "
+                "a Medicare-certified SNF, a need for skilled care for a condition that was also "
                 "treated during the qualifying hospital stay, or a new condition that started while "
-                "getting SNF care for it. Medicare.gov adds: &ldquo;Always ask your doctor or "
+                "getting SNF care for it, and a need for skilled nursing care or therapy to improve or "
+                "maintain the current condition, or to prevent or delay it from getting worse. "
+                "Medicare.gov adds: &ldquo;Always ask your doctor or "
                 "hospital staff if Medicare will cover your SNF stay.&rdquo;</p>",
             ]),
             ("Ask every day, and read the MOON", [
