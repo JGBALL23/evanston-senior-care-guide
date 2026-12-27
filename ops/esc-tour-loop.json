@@ -49216,9 +49216,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbWnFzc73U8wmVXmFm",
-   "utc": "2026-12-27T02:57Z",
+   "utc": "2026-12-27T02:58Z",
    "since_utc": "2026-12-27T02:57Z",
-   "stock_ready_start": 64
+   "stock_ready_start": 64,
+   "current": {
+    "what": "plan:select",
+    "since_utc": "2026-12-27T02:57Z"
+   },
+   "time_s": {
+    "planning": 61
+   },
+   "mark_utc": "2026-12-27T02:58:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-26T20:31Z"
@@ -60652,11 +60660,11 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T16:51Z",
-    "last_plan_result": "26 Dec 17:1xZ: matched every ops/reviews packet marked publish-ready against the live sitemap (166 URLs) and the 38 open pull requests. 18 not in the sitemap: the SNAP guide is #563 (opened this afternoon), the desk cards #559, the personalized sheet #560, the check-a-place link #562; the Evanston …",
+    "last_planned_utc": "2026-12-27T02:58Z",
+    "last_plan_result": "27 Dec 02:5xZ: compared every ops/reviews packet with verdict publish-ready against main's and drafts' sitemaps. 22 are not on main; 21 of them are not drafts guides (sheets, cards, root pages, PR-522 packets, Line D record pages). The one drafts guide, licensed-assisted-living-near-evanston-idph-l…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSbXpH4c8wvMTRiQejY"
+    "last_plan_run": "cse_014eaiSbWnFzc73U8wmVXmFm"
    },
    {
     "id": "demand",
@@ -60734,9 +60742,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-26T21:00Z",
-    "last_plan_result": "Walked the three landings of the next Facebook checklist and memory care posts (27 Dec /#tour, 29 Dec memory-care-evanston, 2 Jan checklist PDF) live at 390/1280 px with the test marker: all 200, no errors, tour step reachable from #tour and the PDF. Candidates: a tour link in the memory care guide…",
-    "last_plan_run": "cse_014eaiScSUq8z3Vw3SKPk53o",
+    "last_planned_utc": "2026-12-27T02:58Z",
+    "last_plan_result": "27 Dec 02:5xZ: 28-day outcomes: 130 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; 2 genuine views on the owner's 25/50/100 review rule, so no step is redesigned from conversion numbers (16 Dec). The one measured gap, arrival channel on the tour-form view, is owner line C …",
+    "last_plan_run": "cse_014eaiSbWnFzc73U8wmVXmFm",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -61233,6 +61241,8 @@
    }
   ],
   "log": [
+   "2026-12-27T02:58Z conversion +0: 27 Dec 02:5xZ: 28-day outcomes: 130 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; 2 genuine views on the owner's 25/50/100 review ru…",
+   "2026-12-27T02:58Z publish +0: 27 Dec 02:5xZ: compared every ops/reviews packet with verdict publish-ready against main's and drafts' sitemaps. 22 are not on main; 21 of them are not drafts …",
    "2026-12-27T02:38Z partnerships +0: Read the lane's ACT map items: four, all from 3-4 Dec (CAI chapter, estate-sale firm, Medicare home health list, Stephen Ministry), each already worked in its …",
    "2026-12-27T02:38Z build +1: Second pass. Candidate from ACQ-1853 and the reader's check of #569: a desk card for the tour checklist, left out on 26 Dec only because the sheet needed the e…",
    "2026-12-27T02:28Z distribution +0: Read the lane's live tasks (ACQ-1073, 1811, 1819, 1827, 1841), the operator stock (65 ready, short 146; 25 classes used up) and growth.json ready items against…",
@@ -61270,9 +61280,7 @@
    "2026-12-26T03:12Z search +0: 26 Dec 03:2xZ: this launch carries the same Search Console read (read 23 Dec, 23 Nov-20 Dec) already planned at 12:52Z, 17:28Z, 20:28Z and 21:58Z on 25 Dec; th…",
    "2026-12-26T01:58Z conversion +0: outcomes 28d to 25 Dec: 92 qualified, 6 tour-form views, 5 assessment starts, 0 inquiries (unchanged since 15:52Z pass); owner's 25 Dec 22:22Z positioning word…",
    "2026-12-26T01:58Z publish +0: drafts (fcb04ab, 26 Dec 00:44Z) vs main: 6 guide pages not on main; 5 are in open publish batch #549 (incl. the 00:44Z IFRP correction), the licensed-list page…",
-   "2026-12-26T01:29Z partnerships +0: 26 Dec 01:4xZ: second (11). No organisation reply since the 22:01Z mail read (supervising block). New live since the last pass: package #545 (22:31Z). Northfie…",
-   "2026-12-26T01:29Z distribution +0: 26 Dec 01:4xZ: first by 28-day lane_visitors (17). New since the 21:58Z pass: only the supervising evening block (22:36Z): Facebook reads show no new comment, …",
-   "2026-12-26T00:35Z demand +0: 26 Dec 00:4xZ: read the 24 Dec Search Console report (gsc-2026-12-24-chrome.md) and demand study 2. Study 2 rows 1,3-10 are built or improved (#549, #550, #551…"
+   "2026-12-26T01:29Z partnerships +0: 26 Dec 01:4xZ: second (11). No organisation reply since the 22:01Z mail read (supervising block). New live since the last pass: package #545 (22:31Z). Northfie…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
