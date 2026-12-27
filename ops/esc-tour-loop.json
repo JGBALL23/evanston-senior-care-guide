@@ -656,34 +656,19 @@
    "found_utc": "2026-12-27T18:03Z"
   },
   {
-   "id": "ACQ-1882",
-   "task": "Review nursing-home-care-plan-meeting-family under the review rules",
+   "id": "ACQ-1884",
+   "task": "Review nursing-home-grievance-written-decision under the review rules",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:nursing-home-care-plan-meeting-family",
+   "key": "review:nursing-home-grievance-written-decision",
    "priority": 1,
-   "evidence": "drafts da728c7 (build commit, ACQ-1869 row 21 of research/rule-question-build-order-3.md on drafts)",
+   "evidence": "drafts 85687b8 (build commit; check-citations reported 1 dead citation once at the build, and all 279 resolved on the re-run of the same commit) (build commit, ACQ-1869 row 22 of research/rule-question-build-order-3.md on drafts)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/nursing-home-care-plan-meeting-family.md with its counts and verdict",
+   "done_when": "packet at ops/reviews/nursing-home-grievance-written-decision.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-27T19:19Z"
-  },
-  {
-   "id": "ACQ-1883",
-   "task": "Verify the corrections to nursing-home-records-copy-family-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:nursing-home-records-copy-family-illinois:6a28ac1",
-   "priority": 1,
-   "evidence": "drafts 6a28ac1, per ops/reviews/nursing-home-records-copy-family-illinois.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-27T19:20Z"
+   "found_utc": "2026-12-27T19:24Z"
   }
  ],
  "completed": [
@@ -48862,6 +48847,49 @@
    },
    "done_utc": "2026-12-27T19:20Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1882",
+   "task": "Review nursing-home-care-plan-meeting-family under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-care-plan-meeting-family",
+   "priority": 1,
+   "evidence": "drafts da728c7 (build commit, ACQ-1869 row 21 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-care-plan-meeting-family.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T19:19Z",
+   "result": "An independent reader (an agent in this session) reviewed nursing-home-care-plan-meeting-family at drafts da728c7: 8 of 8 quotations found, 21 claims scope-checked, 0 scope defects, 0 corrections. Verdict: publish-ready. Three additions recommended: advance notice of care-plan conferences is a 'must' in CMS's timing guidance, the court-appointed guardian case, and the IDPH hotline.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/nursing-home-care-plan-meeting-family.md"
+   },
+   "done_utc": "2026-12-27T19:24Z"
+  },
+  {
+   "id": "ACQ-1883",
+   "task": "Verify the corrections to nursing-home-records-copy-family-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:nursing-home-records-copy-family-illinois:6a28ac1",
+   "priority": 1,
+   "evidence": "drafts 6a28ac1, per ops/reviews/nursing-home-records-copy-family-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-27T19:20Z",
+   "result": "An independent reader (an agent in this session) checked the sentences that drafts 6a28ac1 changed in nursing-home-records-copy-family-illinois: homes not covered, the state-law limit on representatives (483.10(b)(3) and (b)(7)), and the Medicare.gov passage scoped to people with Medicare; quotecheck finds 10 of 10. Corrections verified. The page qualifies for a publish batch; three additions are open.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/nursing-home-records-copy-family-illinois.md"
+   },
+   "done_utc": "2026-12-27T19:24Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -48872,7 +48900,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1880 done 2026-12-27T19:20Z: An independent reader (an agent in this session) reviewed nursing-home-records-copy-family-illinois at drafts 6992471: 10 of 10 quotations found, 14 claims sco…",
+ "last_verified_action": "ACQ-1883 done 2026-12-27T19:24Z: An independent reader (an agent in this session) checked the sentences that drafts 6a28ac1 changed in nursing-home-records-copy-family-illinois: homes not cove…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49970,10 +49998,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T19:20Z",
+   "utc": "2026-12-27T19:24Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
-   "productive_min": 21,
+   "productive_min": 22,
    "deliverables": [
     "post_text:ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1",
     "pr:PR #578 (head 8770d3a4); ops/growth.json question_line on 22 items, commit 5e27a54",
@@ -49991,14 +50019,16 @@
     "verification:ops/reviews/long-term-care-hospital-ltch-medicare.md",
     "review_packet:ops/reviews/nursing-home-fall-notify-family-rule.md; correction drafts 3379a4f",
     "verification:ops/reviews/nursing-home-fall-notify-family-rule.md",
-    "review_packet:ops/reviews/nursing-home-records-copy-family-illinois.md; correction drafts 6a28ac1"
+    "review_packet:ops/reviews/nursing-home-records-copy-family-illinois.md; correction drafts 6a28ac1",
+    "review_packet:ops/reviews/nursing-home-care-plan-meeting-family.md",
+    "verification:ops/reviews/nursing-home-records-copy-family-illinois.md"
    ],
    "time_s": {
-    "tasks": 3921,
+    "tasks": 4206,
     "planning": 86,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T19:20:10Z"
+   "mark_utc": "2026-12-27T19:24:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
