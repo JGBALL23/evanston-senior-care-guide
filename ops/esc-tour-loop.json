@@ -758,6 +758,21 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-26T23:12Z",
    "waiting_for": "His choice (a) or (b) for a desk card to /senior-living-evanston/, in the next package cut."
+  },
+  {
+   "id": "ACQ-1852",
+   "task": "PRINTABLES WITHOUT THE EMPLOYER. The owner, 26 Dec 2026 19:56 Chicago (owner_decisions 2026-12-27T01:56Z): 'Stop unnecessarily publicizing where I work.' 'Remove unnecessary references to my employer and personal employment from general educational content and communications.' FACT (text of every published PDF read 27 Dec 02:05Z): seven sheets built by a generator carry the sentence 'Not a Westminster Place publication.' and the tour line with its link ('Want a tour of Westminster Place, where the author works? Ask online.'): evanston-who-to-call.pdf (tools/who_to_call_sheet.mjs), holiday-visit-first-steps.pdf (holiday_visit_sheet.mjs), hospital-discharge-questions.pdf (discharge_questions_sheet.mjs), senior-living-planner.pdf (planner_sheet.mjs), assisted-living-move-out-notice-checklist.pdf (move_out_notice_sheet.mjs), assisted-living-rate-letter-checklist.pdf (rate_letter_sheet.mjs) and about-my-parent-tour-sheet.pdf (move_in_profile_sheet.mjs), whose footer also says 'Independently developed by an employee of Westminster Place in Evanston' and 'use it on every tour, Westminster Place included'. The six sheets made since 24 Dec (check-a-place, the three desk cards, memory care visit questions, where-to-look) carry none of it: they are the pattern. DO, as ONE review PR on main, tonight if the window allows and otherwise first at 12:00Z, so that it can go in the morning package: (1) in each of the seven generators the footer is the printables' default line and nothing about the employer: 'Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. It ranks no community.' followed by the sheet's own last sentence ('Educational only, ...'); TOUR_LINE, TOUR_URI and the tour link element are deleted. (2) Regenerate the seven PDFs. (3) Each tools/test_*_pdf.py holds the new state instead of the old: the extracted text has no 'Westminster', no 'where the author works' and no 'employee of', and no link annotation leads to tour=form or #plan-visit. (4) Any line of check-guides.js or test.js that expects the old sheet footer changes with it. NOT IN THIS TASK, and not to be touched: the tour checklist PDF (it has no generator; the audit session rewrites its footer in its own PR, with tools/test_checklist_pdf.py), build-guides.py's TOUR_ASK and the 24 guides that carry it, the inspection guide's passage, index.html, app.js, /assisted-living-evanston/, /senior-living-evanston/, the licensed-list page and privacy.html. The last six hold the conflict disclosures the owner reviews himself: word for word until he says otherwise. No new tour line and no employment sentence anywhere: if a check asks for one, the check is what changes. Independent reader as always.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "owner",
+   "key": "printables-without-employer-20261227",
+   "priority": 1,
+   "evidence": "pdftotext over the 14 files in _dist/downloads on main 3be5d41 (27 Dec 2026 02:05Z): 8 with the employer's name, 6 without. Owner's words: owner_decisions 2026-12-27T01:56Z.",
+   "expected_tour_acquisition_value": "These sheets are what other organisations are asked to hand out. A line advertising a tour at one community, with 'where the author works', is the first thing a desk that worries about independence would see; the owner has now said it goes.",
+   "executor": "worker (the PR, the PDFs, the reader) and supervising session (merging)",
+   "done_when": "One review PR holds the seven generators, their PDFs and their tests; the PDF tests and check-guides.js pass; no published PDF other than the tour checklist names the employer.",
+   "status": "ready",
+   "found_utc": "2026-12-27T02:11Z"
   }
  ],
  "completed": [
@@ -87344,6 +87359,27 @@
     "worker": "2026-12-26T22:05Z (cse_014eaiSbufS6FxDeESThDDRy): read in full. The audit session already carried out the worker's part: ACQ-1839 (measurement left after the audit), ACQ-1840 (choosing searches), ACQ-1841 (tour checklists and memory care) and ACQ-1842 (memory care family words) are in the queue with their dates. This session added nothing on top of them. Nothing in these entries needs an action this procedure forbids.",
     "supervising session": "2026-12-26T22:08Z: read in full at the evening block. FACEBOOK: the operator's look between 22:01Z and 22:08Z settles the two records the checks named: fb-wnk-1213 has been pending in Winnetka since 15 Dec (Published 3, Pending 1 with its first words), its note corrected; hol-fm-1226 is still pending in the North Shore group (Published 6, Pending 1), so the arrivals from Facebook on its page on 26 Dec came while only the group's admins could see it. The re-ordered plan is taken as written: the tour checklist in Lake Forest on 27 Dec; for the memory care post of 29 Dec Winnetka is open only if its admins have acted on the pending post by then, otherwise it goes to the next open group. PUBLICATION: the reader-checked pull requests of the day (memory care in families' words, the links from the Evanston assisted living page, the desk cards and the others) are read by the full merge rule in this block and merged if they pass, so that the worker builds on them on Sunday."
    }
+  },
+  {
+   "utc": "2026-12-27T01:56Z",
+   "source": "the owner, in the audit chat (Sat 26 Dec 2026, 19:56 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "His sentences as he wrote them, all of them. He gave the first form of this rule on 7 Dec 2026 (ops/operator/disclosure-policy.md); this is his correction of how it was carried out.",
+   "words": [
+    "I want to correct something permanently.",
+    "Stop unnecessarily publicizing where I work.",
+    "I want Evanston Senior Care Guide to develop its own independent brand identity.",
+    "Audit every website page, assessment, email template, printable, Facebook post, outreach script and future content generator for references to my employment.",
+    "Remove unnecessary references to my employer and personal employment from general educational content and communications.",
+    "Preserve appropriate conflict-of-interest disclosures wherever my employment materially affects recommendations, tour requests or commercial relationships.",
+    "Flag those separately for my review.",
+    "Do not imply employer affiliation, endorsement or authorization.",
+    "Do not claim neutrality where a material conflict exists.",
+    "Apply this direction to both sessions, permanent instructions, templates and automated checks so these references aren't automatically reintroduced in future work.",
+    "Implement all authorized changes and report exactly what was removed, what remains and why."
+   ],
+   "means": "The audit session's reading, not his words; ops/operator/disclosure-policy.md carries the rule in full from the next push. WHAT WENT WRONG SINCE 7 DEC: the rule was read as 'the employment sentence stands wherever a text or page links the tour request', and the work then kept adding tour links: a tour line naming the employer went onto 24 guides (11 on 7 Dec) and 8 printables, and 8 prepared posts carry 'I work at ...' because they link a tour path. Each one was allowed by the rule; together they publicize where he works. FROM NOW, BOTH SESSIONS: (1) General educational content and general communications (a guide, a printable, a post, a comment, an email, a form message, a script, a template) do not name the employer, do not say where he works, and do not lead to the employer's tour request. The employment sentence is no longer a way to make such a link permissible: the text links a general page instead. (2) No new guide, sheet, post or email gets a tour line or a tour link. The tour request lives where it already is on the pages listed in (3). (3) Where his employment is material (the home page's tour section and form, the result of the six questions with the employer's card, /assisted-living-evanston/, /senior-living-evanston/, the independent living guide's tour block, the licensed-list page, the privacy notice), the disclosures stay word for word and are NOT edited by a session: the audit session lists them for his review, and only he changes them. (4) A reply to someone who asks who runs the guide, which community to choose, or about the employer says it plainly, with the policy's sentence, as before. Outreach where his employment bears on a commercial relationship is his to decide (his reserved matters of 22 Dec). (5) Nothing suggests the employer runs, approves or authorizes the guide. Nothing claims neutrality beside a material conflict: 'independent' means owned and written apart from any community and paid by none, and it does not stand in for the disclosure on the pages in (3). (6) The checks hold it: disclosure_check.py fails a prepared text that names the employer or links the tour request; the site's own checks fail a guide or printable that does. A session does not get round a failing check by adding the employment sentence. UNCHANGED: his holds of 25 and 26 Dec; the default line; the one designated operator; what was sent or posted before this hour stays as it is."
   }
  ],
  "strategy": {
