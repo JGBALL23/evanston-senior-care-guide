@@ -36293,7 +36293,7 @@ GUIDES = [
         "body": [
             ("Who can be admitted", [
                 "<p>Both of the Department&rsquo;s pages say eligibility is set by State statute "
-                "(20 ILCS 2805/2.01), but they summarise it differently. The FAQ&rsquo;s summary: a "
+                "(20 ILCS 2805/2.01), but they summarize it differently. The FAQ&rsquo;s summary: a "
                 "veteran qualifies if honorably discharged, in need of skilled "
                 "nursing care, with at least one day of active duty in the U.S. Armed Forces (active "
                 "duty for training does not count), and with service credited to Illinois or at "
@@ -36372,6 +36372,78 @@ GUIDES = [
                 "<p>The form also asks whether the applicant is on a waiting list at any of the "
                 "homes. Ask the home you apply to how long its wait is and how the monthly "
                 "contribution would be worked out for your parent&rsquo;s income.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-resident-refuses-shower-bath",
+        "reviewed": "2026-12-27",
+        "title": "Parent Refuses Showers in the Nursing Home: Can They Make Them?",
+        "h1": "My parent refuses showers in the nursing home. Can staff make them, and what should happen next?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, a resident may refuse care and "
+                 "choose bathing times in line with their care plan. What the home must do."),
+        "intent": "nursing home resident refuses shower bath refuse care force bathing schedule preference right to refuse treatment care plan parent dementia illinois",
+        "bridge": ("Sorting out bathing is a daily-care question; whether the setting still fits your "
+                   "parent's needs is a bigger one."),
+        "answer": ("<strong>Staff may not simply override a refusal, but the home is not off the "
+                   "hook.</strong> The federal rule for nursing homes that take Medicare or Medicaid "
+                   "gives residents &ldquo;The right to request, refuse, and/or discontinue "
+                   "treatment&rdquo;, and CMS&rsquo;s guidance to state surveyors says residents have "
+                   "the right to choose their schedules, including bathing, consistent with their "
+                   "interests, assessments, and care plans, and that if a resident "
+                   "refuses a bath because they prefer a shower or another method, a different time or "
+                   "day, feel unwell, are uneasy about the aide or are worried about falling, "
+                   "&ldquo;the resident&rsquo;s preferences must be accommodated.&rdquo; CMS also says "
+                   "staff should try to find the reason for a refusal and address it, and that refused "
+                   "services must be described in the care plan. This page sets out the federal rule; "
+                   "it does not cover assisted living or Illinois law."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rules, and which homes they cover", [
+                "<p>These are 42 CFR 483.10(c)(6) and 483.10(f)(1) to (3), as CMS prints them in its "
+                "guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, issued 23 "
+                "July 2025). They apply to nursing homes that take Medicare or Medicaid. They are not "
+                "the rules for assisted living, and this page does not set out what applies "
+                "there.</p>",
+            ]),
+            ("Choice about when and how", [
+                "<p>CMS: &ldquo;Residents have the right to choose their schedules, consistent with "
+                "their interests, assessments, and care plans.&rdquo; It names bathing among those "
+                "schedules and says: &ldquo;Facilities must not develop a schedule for care, such as "
+                "waking or bathing schedules, for staff convenience and without the input of the "
+                "residents.&rdquo; Among its examples of noncompliance: &ldquo;Facility staff have a "
+                "practice of showering all residents when a bath is available and preferred by a "
+                "resident.&rdquo;</p>",
+            ]),
+            ("Refusing, and what the home must still do", [
+                "<p>CMS says that while the resident has the right to refuse any treatment or "
+                "services, the refusal does not absolve staff from providing other care that allows "
+                "the resident to attain or maintain their highest practicable well-being. It says "
+                "staff should attempt to determine the reason for a refusal, including whether a "
+                "resident who cannot put their needs into words is refusing for another reason, such "
+                "as pain or fear of a staff member, and address the concern if possible. &ldquo;Any "
+                "services that would otherwise be required, but are refused, must be described in "
+                "the comprehensive care plan.&rdquo;</p>",
+                "<p>If a resident cannot make a health care decision, CMS says a decision by the "
+                "resident&rsquo;s legal representative to forgo treatment may, subject to State "
+                "requirements, be equally binding on the facility. It adds that a resident may not be "
+                "transferred or discharged for refusing treatment unless the criteria for transfer or "
+                "discharge are otherwise met.</p>",
+            ]),
+            ("What to ask", [
+                "<p>Ask the nurse or social worker what your parent says when they refuse, and whether "
+                "a different time, a bath instead of a shower, in-bed bathing or a different aide has "
+                "been offered. If your parent cannot express their preferences, CMS expects staff to "
+                "seek them from the family or representative and to reflect them in the care plan. "
+                "Ask for your parent&rsquo;s bathing preferences and the refusals to be "
+                "written into the care plan. Whether and when the home must tell you about refusals "
+                "is a separate question this page does not cover; ask to be told. If the home will not "
+                "accommodate your parent&rsquo;s preferences, IDPH says: &ldquo;The Department&rsquo;s "
+                "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
+                "a result, staff respond to more than 5,000 complaints.&rdquo; The same page also offers "
+                "a complaint form online and one to download. See also "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
+                "rights in Illinois</a>.</p>",
             ]),
         ],
     },
@@ -36756,6 +36828,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # nursing-home-resident-refuses-shower-bath (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-resident-refuses-shower-bath": [
+        "nursing-home-care-plan-meeting-family",
+        "nursing-home-doctor-visits-how-often",
+        "illinois-nursing-home-resident-rights"],
     # illinois-veterans-home-cost-eligibility (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "illinois-veterans-home-cost-eligibility": [
         "va-nursing-home-and-respite-care",
@@ -36770,12 +36847,12 @@ RELATED = {
     "nursing-home-room-change-roommate-rights": [
         "nursing-home-visiting-hours-family-rights",
         "nursing-home-doctor-visits-how-often",
-        "illinois-nursing-home-resident-rights"],
+        "nursing-home-resident-refuses-shower-bath"],
     # nursing-home-visiting-hours-family-rights (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "nursing-home-visiting-hours-family-rights": [
         "nursing-home-room-change-roommate-rights",
         "nursing-home-doctor-visits-how-often",
-        "illinois-nursing-home-resident-rights"],
+        "nursing-home-resident-refuses-shower-bath"],
     # nursing-home-doctor-visits-how-often (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "nursing-home-doctor-visits-how-often": [
         "polst-nursing-home-illinois-honored",
@@ -36795,12 +36872,12 @@ RELATED = {
     "nursing-home-grievance-written-decision": [
         "nursing-home-care-plan-meeting-family",
         "nursing-home-medicaid-what-they-can-charge-illinois",
-        "illinois-care-facility-complaint"],
+        "nursing-home-records-copy-family-illinois"],
     # nursing-home-care-plan-meeting-family (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-care-plan-meeting-family": [
         "nursing-home-fall-notify-family-rule",
         "nursing-home-grievance-written-decision",
-        "nursing-home-records-copy-family-illinois"],
+        "polst-nursing-home-illinois-honored"],
     # nursing-home-records-copy-family-illinois (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-records-copy-family-illinois": [
         "nursing-home-fall-notify-family-rule",
@@ -36815,12 +36892,12 @@ RELATED = {
     "nursing-home-resident-trust-account-rules": [
         "nursing-home-medicaid-what-they-can-charge-illinois",
         "nursing-home-grievance-written-decision",
-        "illinois-nursing-home-resident-rights"],
+        "nursing-home-arbitration-agreement-admission"],
     # nursing-home-medicaid-what-they-can-charge-illinois (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-medicaid-what-they-can-charge-illinois": [
         "nursing-home-resident-trust-account-rules",
         "illinois-medicaid-long-term-care",
-        "nursing-home-grievance-written-decision"],
+        "illinois-veterans-home-cost-eligibility"],
     # long-term-care-hospital-ltch-medicare (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "long-term-care-hospital-ltch-medicare": [
         "hospital-observation-status-medicare-nursing-home",
@@ -39431,6 +39508,11 @@ CARDS = {
         "What an Illinois Veterans' Home costs",
         "Not based on ability to pay: the monthly maximum, the 70% rating exemption, the Aid and "
         "Attendance charge, spouses, and applying."),
+    "nursing-home-resident-refuses-shower-bath": (
+        "Checking a community",
+        "Parent refusing showers in the nursing home?",
+        "In a nursing home that takes Medicare or Medicaid: the right to refuse, choice of time "
+        "and method, and what the home must still do."),
 }
 
 
