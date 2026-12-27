@@ -65,10 +65,14 @@ A question that arrives another way (a reply to a post, a different subject) is 
 13. **Nothing personal is repeated or copied.** If a message carries a name, medical details or
     account numbers, the answer does not repeat them and asks for none. Nothing from the message is
     copied into a file, a table, a task or any text outside the mailbox.
-14. **Deletion on request.** When a family asks, the operator deletes the thread (their message and
-    the answer) from the mailbox for good, confirms it to the family in one line, and records only
-    "deleted on request" with the day. The notice states the limit: the assistant's own working record
-    of having read the message cannot be removed piece by piece.
+14. **Deletion on request.** When a family asks, the operator answers in one line that the message
+    is being deleted, then moves the whole thread (their message, the answer and that line) to the
+    mailbox's trash the same day, and records only "deleted on request" with the day. The notice says
+    what that means in a Google mailbox: 30 days in the trash, then up to 25 days in which Google can
+    restore it for the mailbox's owner, then gone for good. Nobody restores such a thread. Emptying
+    the trash sooner is a permanent deletion and is done only when the owner has confirmed that one
+    deletion. The notice also states that deleting does not reach the assistant's own working record
+    of having read the message.
 15. **The record.** ops/state.json, key `questions`: per day the number received, the topic of each in
     two or three general words, the number answered within one working day, the number passed to the
     owner, and the number deleted on request. Nothing else.
