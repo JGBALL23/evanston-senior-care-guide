@@ -172,6 +172,9 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Nursing home staffing hours and nurses at night (ESCG worker ACQ-1869, 27 Dec 2026).
+    "il_77iac_300_1230": ('77 Ill. Adm. Code 300.1230 \u2014 Direct Care Staffing (IDPH rule for skilled nursing and intermediate care facilities)',
+                          'https://ftp.ilga.gov/JCAR/AdminCode/077/077003000F12300R.html'),
     # Spouse at home asking for more (ESCG worker ACQ-1869, 27 Dec 2026).
     "il_89iac_120_379": ('89 Ill. Adm. Code 120.379 \u2014 Provisions for the Prevention of Spousal Impoverishment (HFS rule)',
                          'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03790R.html'),
@@ -36602,6 +36605,69 @@ GUIDES = [
                 "figures, legal aid or an elder law attorney can help.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "illinois-nursing-home-staffing-hours-night-nurse",
+        "reviewed": "2026-12-27",
+        "title": "Illinois Nursing Home Staffing: Hours Per Resident and Nurses at Night",
+        "h1": "How many staff hours does an Illinois nursing home need per resident, and must a nurse be there at night?",
+        "desc": ("Illinois's minimum: 3.8 hours of care a day for skilled care and 2.5 for intermediate. "
+                 "The federal nurse rules, and the staffing a home must post daily."),
+        "intent": "illinois nursing home staffing requirements hours per resident day 3.8 2.5 registered nurse night 24 hours posted staffing ratio cna parent",
+        "bridge": ("Knowing the staffing minimums helps you judge a home; it does not tell you whether "
+                   "a nursing home is the level of care your parent needs."),
+        "answer": ("<strong>Illinois sets a daily minimum per resident, and federal rules require "
+                   "licensed nurses around the clock in homes that take Medicare or Medicaid.</strong> "
+                   "The Illinois rule for licensed nursing homes says: &ldquo;The minimum staffing ratios "
+                   "shall be 3.8 hours of nursing and personal care each day for a resident needing "
+                   "skilled care and 2.5 hours of nursing and personal care each day for a resident "
+                   "needing intermediate care&rdquo;. At least 25% of that time must be provided by "
+                   "licensed nurses and at least 10% by registered nurses. For homes that take Medicare "
+                   "or Medicaid, the federal rule requires licensed nurses and other nursing personnel "
+                   "&ldquo;on a 24-hour basis&rdquo;, and a registered nurse &ldquo;for at least 8 "
+                   "consecutive hours a day, 7 days a week&rdquo;, except when waived. These two rules "
+                   "do not say that the registered nurse must be on duty at night; ask the home who the "
+                   "nurse in charge is on the night shift."),
+        "sources": srcs("il_77iac_300_1230", "cms_appendix_pp_232"),
+        "body": [
+            ("The Illinois minimum, and how it is counted", [
+                "<p>77 Ill. Adm. Code 300.1230, the Illinois Department of Public Health&rsquo;s rule "
+                "for skilled nursing and intermediate care facilities, classifies every resident as "
+                "needing either skilled care or intermediate care. It counts direct care: nursing or "
+                "personal care, therapies and care by the staff the rule lists, and not staff whose "
+                "primary duty is maintaining the building, such as housekeeping. The home multiplies "
+                "the number of residents needing each level by 3.8 or 2.5 hours and adds them to get "
+                "the total direct care hours it must provide each day; 25% of that total is the "
+                "minimum of licensed nurse hours and 10% the minimum of registered nurse hours in a "
+                "24-hour period. Only staff actually on duty on site count, and meal and break times "
+                "and scheduled training are not included.</p>",
+            ]),
+            ("The federal nurse rules", [
+                "<p>For homes that take Medicare or Medicaid, 42 CFR 483.35, as CMS prints it in its "
+                "guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, issued "
+                "23 July 2025; tags F725 and F727), requires sufficient licensed nurses and other "
+                "nursing personnel on a 24-hour basis to provide nursing care to all residents in "
+                "accordance with their care plans, a licensed nurse designated as charge nurse on "
+                "each tour of duty, a registered nurse for at least 8 consecutive hours a day, 7 days "
+                "a week, and a registered nurse as full-time director of nursing, each except when "
+                "waived.</p>",
+            ]),
+            ("The staffing a home must post", [
+                "<p>The federal rule (tag F732) says the facility must post, daily at the beginning "
+                "of each shift, the total number and the actual hours worked by registered nurses, "
+                "licensed practical nurses and certified nurse aides directly responsible for resident "
+                "care per shift, with the resident census, &ldquo;In a prominent place readily "
+                "accessible to residents and visitors.&rdquo; On oral or written request it must make "
+                "this data available to the public, at a cost not to exceed the community "
+                "standard. On a visit, read the posting for each shift, including the night "
+                "shift.</p>",
+                "<p>If you believe a home is short-staffed, see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>. For assisted living, which follows different rules, "
+                "see <a href=\"/guides/assisted-living-staffing-night-illinois/\">assisted living "
+                "staffing at night</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -36984,6 +37050,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # illinois-nursing-home-staffing-hours-night-nurse (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "illinois-nursing-home-staffing-hours-night-nurse": [
+        "assisted-living-staffing-night-illinois",
+        "nursing-home-doctor-visits-how-often",
+        "illinois-care-facility-complaint"],
     # illinois-medicaid-spouse-at-home-ask-for-more (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "illinois-medicaid-spouse-at-home-ask-for-more": [
         "illinois-medicaid-long-term-care",
@@ -36998,7 +37069,7 @@ RELATED = {
     "nursing-home-resident-refuses-shower-bath": [
         "nursing-home-care-plan-meeting-family",
         "nursing-home-doctor-visits-how-often",
-        "illinois-nursing-home-resident-rights"],
+        "illinois-nursing-home-staffing-hours-night-nurse"],
     # illinois-veterans-home-cost-eligibility (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "illinois-veterans-home-cost-eligibility": [
         "va-nursing-home-and-respite-care",
@@ -37053,7 +37124,7 @@ RELATED = {
     "nursing-home-fall-notify-family-rule": [
         "nursing-home-records-copy-family-illinois",
         "nursing-home-care-plan-meeting-family",
-        "illinois-nursing-home-resident-rights"],
+        "illinois-nursing-home-staffing-hours-night-nurse"],
     # nursing-home-resident-trust-account-rules (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-resident-trust-account-rules": [
         "nursing-home-medicaid-what-they-can-charge-illinois",
@@ -39689,6 +39760,11 @@ CARDS = {
         "Spouse at home left with too little?",
         "Illinois's hearing to raise the income or resources left to the spouse at home: the "
         "grounds, financial duress, and the order."),
+    "illinois-nursing-home-staffing-hours-night-nurse": (
+        "Checking a community",
+        "Nursing home staffing hours and nurses at night",
+        "Illinois's 3.8 and 2.5 hours a day, the federal nurse rules, and the staffing a home "
+        "must post each shift."),
 }
 
 
