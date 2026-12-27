@@ -797,21 +797,6 @@
    "not_before_utc": "2026-12-28T12:00Z",
    "expected_tour_acquisition_value": "None directly: it keeps internal notes out of what every visitor's browser downloads. Not acquisition work; it follows owner_decisions 2026-12-27T05:50Z (row id there).",
    "found_utc": "2026-12-27T06:42Z"
-  },
-  {
-   "id": "ACQ-1857",
-   "task": "REFRESH PR #560 (mergeable_state dirty after PRs 561-568 merged 26 Dec 22:17Z-23:49Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; a conflict in a source file goes under OUT in the next package with which two changes collide (ANNEX monitor d).",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:560",
-   "priority": 1,
-   "evidence": "gh api pulls/560 --jq .mergeable_state = dirty, 27 Dec 08:1xZ; main moved with #561-#568.",
-   "expected_tour_acquisition_value": "Keeps a build-lane pull request mergeable for the next daily cut.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "PR #560 shows mergeable_state clean, or its source conflict is named for the package.",
-   "status": "ready",
-   "found_utc": "2026-12-27T08:14Z"
   }
  ],
  "completed": [
@@ -48171,6 +48156,34 @@
    },
    "done_utc": "2026-12-27T12:22Z",
    "minutes": 11
+  },
+  {
+   "id": "ACQ-1857",
+   "task": "REFRESH PR #560 (mergeable_state dirty after PRs 561-568 merged 26 Dec 22:17Z-23:49Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; a conflict in a source file goes under OUT in the next package with which two changes collide (ANNEX monitor d).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:560",
+   "priority": 1,
+   "evidence": "gh api pulls/560 --jq .mergeable_state = dirty, 27 Dec 08:1xZ; main moved with #561-#568.",
+   "expected_tour_acquisition_value": "Keeps a build-lane pull request mergeable for the next daily cut.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #560 shows mergeable_state clean, or its source conflict is named for the package.",
+   "status": "done",
+   "found_utc": "2026-12-27T08:14Z",
+   "result": "#560 not refreshed: SOURCE CONFLICT, left unresolved by rule; merge aborted, nothing pushed. git merge origin/main (5bf4b336, after #561-#569) into claude/personalized-sheet-20261226 (7b8a8e87) conflicts in tools/check_a_place_sheet.mjs, the generator of /downloads/check-a-place-yourself.pdf, in 2 hunks: (1) end of the <style> block: #560 adds the personalized-sheet CSS (${p ? PS_CSS : ''}), main 62bde5f8 (ACQ-1826, desk card and dates) adds the .box rule; (2) the footer: #560 keeps the old footer with ${url} and 'Free, no sign-up.', main replaces it with GUIDE_URL and a 'Checked on / Good through / What this is' box. Both sides rewrite the same lines, so the resolution is a design choice (where the personalized block sits relative to the new dates box), not a built-file union. For the next package's OUT: '#560 conflicts with main's 62bde5f8 (ACQ-1826) in tools/check_a_place_sheet.mjs: needs a re-cut from main by its builder'.",
+   "verdicts": {
+    "pr560": "dirty: source conflict with 62bde5f8 in tools/check_a_place_sheet.mjs"
+   },
+   "sources": [
+    "git merge origin/main in /tmp/site, 27 Dec 2026"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "#560"
+   },
+   "done_utc": "2026-12-27T12:23Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -48181,7 +48194,7 @@
   "picked": "ACQ-1857 added (ready at window)",
   "why": "Worked: night monitor (site 4/4 ok, 0 tour requests, 0 org replies, PRs 561-568 merged and live, #560 dirty: ACQ-1857 queued); stopped: time (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1855 done 2026-12-27T12:22Z: Independent reader check of PR #570 at f0bc70c385 written to ops/reviews/result-on-request-570.md. All 7 items hold: row closed on arrival in both result kinds…",
+ "last_verified_action": "ACQ-1857 done 2026-12-27T12:23Z: #560 not refreshed: SOURCE CONFLICT, left unresolved by rule; merge aborted, nothing pushed. git merge origin/main (5bf4b336, after #561-#569) into claude/pers…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49279,17 +49292,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScKbqTMi9BK6SxkY6J",
-   "utc": "2026-12-27T12:22Z",
+   "utc": "2026-12-27T12:23Z",
    "since_utc": "2026-12-27T12:12Z",
    "stock_ready_start": 64,
-   "productive_min": 11,
+   "productive_min": 12,
    "deliverables": [
-    "verification:ops/reviews/result-on-request-570.md"
+    "verification:ops/reviews/result-on-request-570.md",
+    "pr:#560"
    ],
    "time_s": {
-    "tasks": 642
+    "tasks": 673
    },
-   "mark_utc": "2026-12-27T12:22:42Z"
+   "mark_utc": "2026-12-27T12:23:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
