@@ -657,21 +657,6 @@
    "note": "27 Dec 19:3xZ, cse_014eaiSc2qXwuceBnybbNvx2: STEP 1 done: research/rule-question-build-order-3.md on drafts (8884617), 40 rows kept and 13 dropped, each with an official source opened that day. STEP 2 begun: 9 pages built on drafts (rows 1, 2, 3, 12, 19, 20, 21, 22, 28). 7 have passed their readers (verified or publish-ready); the grievance correction and the trust-account review are with readers. The publish batch is ACQ-1885 (question: #384 is excluded). The remaining rows on drafts' hosts are 23, 24, 25, 5, 9, 10, 14, 16, 35; the rest need the main-branch route (ILGA or eCFR text). Ledger ILLINOIS-RULE-QUESTIONS updated."
   },
   {
-   "id": "ACQ-1889",
-   "task": "Review nursing-home-arbitration-agreement-admission under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:nursing-home-arbitration-agreement-admission",
-   "priority": 1,
-   "evidence": "drafts 70bebc2 (build commit, ACQ-1869 row 6 of research/rule-question-build-order-3.md on drafts)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/nursing-home-arbitration-agreement-admission.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-27T19:56Z"
-  },
-  {
    "id": "ACQ-1890",
    "task": "AT THE PACKAGE CUT OF 28 DEC: the publish batch branch claude/publish-batch-20261227-1 (head d59b689, from main 205e64c; nine pages, every one through its readers, check lines in ACQ-1885) has no PR, because the only open 'Publish batch' PR, #384, is line D and stands in controller/package/excluded. Decide per ANNEX package: (a) open this branch as its own review PR 'Publish batch: 9 guides' against main and include it in the cut (recommended: #384 is a held owner-review page, not a batch for merging, and porting there would hold these pages behind his line D decision), or (b) another route the package annex gives. Before opening, merge current main into the branch if main moved, rebuild and rerun the suites and quotecheck on all nine pages.",
    "workstream": "publish",
@@ -686,6 +671,36 @@
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-28T14:00Z",
    "found_utc": "2026-12-27T20:00Z"
+  },
+  {
+   "id": "ACQ-1891",
+   "task": "Verify the corrections to nursing-home-arbitration-agreement-admission",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:nursing-home-arbitration-agreement-admission:49918d6",
+   "priority": 1,
+   "evidence": "drafts 49918d6, per ops/reviews/nursing-home-arbitration-agreement-admission.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-27T20:03Z"
+  },
+  {
+   "id": "ACQ-1892",
+   "task": "Review nursing-home-doctor-visits-how-often under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-doctor-visits-how-often",
+   "priority": 1,
+   "evidence": "drafts a5ce5f1 (build commit, ACQ-1869 row 8 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-doctor-visits-how-often.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-27T20:03Z"
   }
  ],
  "completed": [
@@ -49024,6 +49039,28 @@
    ],
    "lesson": "Main requires a curated RELATED list and two inbound links per guide, plus title <=70 and desc <=160 characters; drafts checks neither. Linking the pages of a batch to each other meets the inbound rule without touching live pages.",
    "done_utc": "2026-12-27T20:00Z"
+  },
+  {
+   "id": "ACQ-1889",
+   "task": "Review nursing-home-arbitration-agreement-admission under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-arbitration-agreement-admission",
+   "priority": 1,
+   "evidence": "drafts 70bebc2 (build commit, ACQ-1869 row 6 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-arbitration-agreement-admission.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T19:56Z",
+   "result": "An independent reader (an agent in this session) reviewed nursing-home-arbitration-agreement-admission at drafts 70bebc2. Quotecheck found 11 of 11 quotations. It scope-checked 28 claims, found 0 scope defects and asked for 1 correction (the paragraph letter of 42 CFR 483.70). Verdict: publish-ready after corrections. The correction and all three recommended additions are applied in drafts 49918d6. The page now cites the binding arbitration paragraph of 42 CFR 483.70 without a letter, because the cited Appendix PP prints (n) while the current eCFR prints (m). Suites pass, all 279 citations resolve and quotecheck finds 14 of 14. The verify task is queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/nursing-home-arbitration-agreement-admission.md; correction drafts 49918d6"
+   },
+   "done_utc": "2026-12-27T20:03Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -49034,7 +49071,7 @@
   "picked": "ACQ-1865 done, 1866 done, 1867 done, 1868 done, 1869 ready (in progress), 1870-1884 done except 1885 ready, 1886 done, 1887 done, 1888 ready",
   "why": "Worked: 9 rule-question pages built on drafts from build order 3, 8 now reader-verified; PR #578 opened and verified; #576 confirm says not ready at be6674b579; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1885 done 2026-12-27T20:00Z: The batch is built and is NOT yet a PR. Branch claude/publish-batch-20261227-1 (head d59b689, cut from main 205e64c) holds 9 reader-passed pages: observation s…",
+ "last_verified_action": "ACQ-1889 done 2026-12-27T20:03Z: An independent reader (an agent in this session) reviewed nursing-home-arbitration-agreement-admission at drafts 70bebc2. Quotecheck found 11 of 11 quotations.…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -50132,22 +50169,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScboASAMpJ8PTKB1Qe",
-   "utc": "2026-12-27T20:00Z",
+   "utc": "2026-12-27T20:03Z",
    "since_utc": "2026-12-27T19:35Z",
    "stock_ready_start": 65,
-   "productive_min": 3,
+   "productive_min": 9,
    "deliverables": [
     "verification:ops/reviews/nursing-home-resident-trust-account-rules.md (Reader check 2026-12-27); drafts 6d10a3f",
-    "publish_pr:branch claude/publish-batch-20261227-1 @ d59b689 (PR not opened; ACQ-1890)"
+    "publish_pr:branch claude/publish-batch-20261227-1 @ d59b689 (PR not opened; ACQ-1890)",
+    "review_packet:ops/reviews/nursing-home-arbitration-agreement-admission.md; correction drafts 49918d6"
    ],
    "time_s": {
-    "tasks": 1504
+    "tasks": 1680
    },
-   "mark_utc": "2026-12-27T20:00:04Z",
-   "current": {
-    "what": "ACQ-1889",
-    "since_utc": "2026-12-27T19:57Z"
-   }
+   "mark_utc": "2026-12-27T20:03:00Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
