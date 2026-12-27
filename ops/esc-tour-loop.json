@@ -656,36 +656,6 @@
    "found_utc": "2026-12-27T18:03Z"
   },
   {
-   "id": "ACQ-1871",
-   "task": "Review nursing-home-medicaid-what-they-can-charge-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:nursing-home-medicaid-what-they-can-charge-illinois",
-   "priority": 1,
-   "evidence": "drafts 954515b (build commit, ACQ-1869 row 12 of research/rule-question-build-order-3.md on drafts)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/nursing-home-medicaid-what-they-can-charge-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-27T18:53Z"
-  },
-  {
-   "id": "ACQ-1872",
-   "task": "Verify the corrections to hospital-observation-status-medicare-nursing-home",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:hospital-observation-status-medicare-nursing-home:0f23970",
-   "priority": 1,
-   "evidence": "drafts 0f23970, per ops/reviews/hospital-observation-status-medicare-nursing-home.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-27T18:56Z"
-  },
-  {
    "id": "ACQ-1873",
    "task": "CONFIRM ONE COMMIT ON SITE PULL REQUEST #576: be6674b579 on top of 8623cd51b5, the head the reader passed at 18:33Z (ops/reviews/question-line-576.md). The supervising session merges #576 only when this confirmation stands in that file (its evening block of 27 Dec, else the package of 28 Dec). The commit answers the reader's doubts 1 to 7 in wording and touches six files: staged/privacy.html and its copy in _dist, build-guides.py and _dist/sourcing/index.html, check-guides.js, test.js (git diff 8623cd51b5..be6674b579). AN INDEPENDENT READER CHECKS ONLY THIS DIFF and adds a section 'Confirmation of be6674b579' to the review file: (1) NOTHING ELSE CHANGED: the diff touches those six files and no other; the two copies of the notice are byte-identical; a fresh build leaves the tree clean. (2) EACH CHANGED SENTENCE OF THE NOTICE HOLDS AS WRITTEN: (a) 'this site sends nothing, stores nothing and does not count the click': no script acts on a mail link (nav.js reads the address of a clicked link and returns at once unless it starts with '/'), no count file exists for the line; (b) the tally by topic is the only thing written down outside the mailbox: the answering procedure's points 9, 13 and 15; (c) 'Not shared' and the two companies: the mailbox is Google's, the assistant is Anthropic's, and nothing else receives the message under the procedure; (d) deletion: the message goes to the mailbox's trash, 30 days there, then up to 25 days in which Google can restore it for the mailbox's owner, then gone (Google's own help pages for Gmail and for Workspace administrators say so; read them today and give the two addresses); the procedure's point 14 says the same; (e) other mail to the address is handled the same way: the README's mail-watch row. (3) THE SOURCE COMMENT of the notice no longer says that every later step carries the arrival note. (4) THE METHODOLOGY PARAGRAPH on /sourcing/ reads 'answered with AI tools as well' and stands on its own after the paragraph before it. (5) node test.js (867) and node check-guides.js (12,820) on be6674b579, and tools/simple_first_check.mjs once. The reader changes no wording of the notice or of the line: a remaining doubt is written into the review file for the audit session, with the sentence it concerns. Verdict in one line: ready to merge at be6674b579, or not, and why.",
    "workstream": "acquisition",
@@ -699,6 +669,36 @@
    "done_when": "ops/reviews/question-line-576.md carries 'Confirmation of be6674b579' with a one-line verdict, and the supervising session can merge #576 at that head.",
    "status": "ready",
    "found_utc": "2026-12-27T18:58Z"
+  },
+  {
+   "id": "ACQ-1874",
+   "task": "Review nursing-home-snf-abn-medicare-notice under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-snf-abn-medicare-notice",
+   "priority": 1,
+   "evidence": "drafts ccaf9cb (build commit, ACQ-1869 row 2 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-snf-abn-medicare-notice.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-27T19:00Z"
+  },
+  {
+   "id": "ACQ-1875",
+   "task": "Verify the corrections to hospital-observation-status-medicare-nursing-home",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:hospital-observation-status-medicare-nursing-home:39ad2f2",
+   "priority": 1,
+   "evidence": "drafts 39ad2f2, per ops/reviews/hospital-observation-status-medicare-nursing-home.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-27T19:00Z"
   }
  ],
  "completed": [
@@ -48643,6 +48643,48 @@
    },
    "done_utc": "2026-12-27T18:56Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-1871",
+   "task": "Review nursing-home-medicaid-what-they-can-charge-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-medicaid-what-they-can-charge-illinois",
+   "priority": 1,
+   "evidence": "drafts 954515b (build commit, ACQ-1869 row 12 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-medicaid-what-they-can-charge-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T18:53Z",
+   "result": "An independent reader (an agent in this session) reviewed nursing-home-medicaid-what-they-can-charge-illinois at drafts 954515b: 11 of 11 quotations found, 24 claims scope-checked, 0 scope defects, 0 corrections. Verdict: publish-ready. The reader confirmed the Appendix PP revision (Rev. 232, issued 07-23-25) and the $60 allowance today, and found no later HFS change. It recommends three additions (not yet applied): the written list of charges at admission and at Medicaid eligibility, 60 days' notice of changes to charges for extras, and the income allowance for a spouse at home.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/nursing-home-medicaid-what-they-can-charge-illinois.md"
+   },
+   "done_utc": "2026-12-27T19:00Z"
+  },
+  {
+   "id": "ACQ-1872",
+   "task": "Verify the corrections to hospital-observation-status-medicare-nursing-home",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:hospital-observation-status-medicare-nursing-home:0f23970",
+   "priority": 1,
+   "evidence": "drafts 0f23970, per ops/reviews/hospital-observation-status-medicare-nursing-home.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-27T18:56Z",
+   "result": "An independent reader (an agent in this session) checked the sentences that drafts 0f23970 changed. C1, C2 and C3 are verified. C4 was reopened: the list of SNF conditions still lacked 'improve or maintain ... or prevent or delay it from getting worse'. That item was added as drafts 39ad2f2 (suites pass, 15 of 15 quotations); a new verify task for 39ad2f2 is queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/hospital-observation-status-medicare-nursing-home.md (Reader check 2026-12-27; correction drafts 39ad2f2)"
+   },
+   "done_utc": "2026-12-27T19:00Z"
   }
  ],
  "blocked": [],
@@ -48653,7 +48695,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1870 done 2026-12-27T18:56Z: Independent reader (agent in this session) reviewed hospital-observation-status-medicare-nursing-home at drafts a31a938: 15 quotations, all found; 31 claims sc…",
+ "last_verified_action": "ACQ-1872 done 2026-12-27T19:00Z: An independent reader (an agent in this session) checked the sentences that drafts 0f23970 changed. C1, C2 and C3 are verified. C4 was reopened: the list of SN…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49751,7 +49793,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T18:56Z",
+   "utc": "2026-12-27T19:00Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
    "productive_min": 15,
@@ -49761,14 +49803,16 @@
     "email_draft:ops/proposals/question-line-answerers-2027-01.md; growth.json q-0104hco, q-0105ltco, q-0105dhh",
     "lab:operations built packet:ops/tools/stock_check.py",
     "verification:ops/reviews/question-line-576.md",
-    "review_packet:ops/reviews/hospital-observation-status-medicare-nursing-home.md; correction drafts 0f23970"
+    "review_packet:ops/reviews/hospital-observation-status-medicare-nursing-home.md; correction drafts 0f23970",
+    "review_packet:ops/reviews/nursing-home-medicaid-what-they-can-charge-illinois.md",
+    "verification:ops/reviews/hospital-observation-status-medicare-nursing-home.md (Reader check 2026-12-27; correction draf…"
    ],
    "time_s": {
-    "tasks": 2507,
+    "tasks": 2727,
     "planning": 86,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T18:56:36Z"
+   "mark_utc": "2026-12-27T19:00:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
