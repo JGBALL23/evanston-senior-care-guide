@@ -62,3 +62,5 @@ Checker: `quotecheck.py` reported 6 quotations, 6 FOUND, 0 NEAR MATCH, 0 NOT FOU
 Quotations checked: 6. Claims scope-checked: 25. Scope defects: 1. Corrections required: 3.
 
 Verdict: publish-ready after corrections. The six quotations are word-perfect and all links resolve on main. The page still needs three fixes: (C1) give the Department's own dated cost figure of $1,720 as of June 2025, which changes yearly, beside the undated $1,659; (C2) say that the Department's two pages describe eligibility and wait-list order differently; (C3) fix the scope defect that made 90 days of nursing notes a condition of review.
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections applied: drafts e3e3d48, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (C1 to C3; additions on Medicare Advantage, income reporting, the spouse at home and the domiciliary program applied; the additions naming Anna, Quincy or the Chicago home and its phone number were not applied because ROUTINE.md forbids naming a nursing home; the leave-of-absence fee was not applied because neither cited page states it).
