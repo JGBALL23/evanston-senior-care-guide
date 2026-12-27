@@ -49216,17 +49216,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbWnFzc73U8wmVXmFm",
-   "utc": "2026-12-27T02:58Z",
+   "utc": "2026-12-27T02:59Z",
    "since_utc": "2026-12-27T02:57Z",
    "stock_ready_start": 64,
-   "current": {
-    "what": "plan:select",
-    "since_utc": "2026-12-27T02:57Z"
-   },
    "time_s": {
-    "planning": 61
+    "planning": 61,
+    "lab: nothing found": 59
    },
-   "mark_utc": "2026-12-27T02:58:01Z"
+   "mark_utc": "2026-12-27T02:59:00Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-26T20:31Z"
@@ -82196,10 +82194,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-26T16:53Z",
-     "run": "cse_014eaiSbXpH4c8wvMTRiQejY",
+     "last_utc": "2026-12-27T02:59Z",
+     "run": "cse_014eaiSbWnFzc73U8wmVXmFm",
      "project": null,
-     "result": "{\"result\": \"Assumption 24 (new): the visits counted as 'other' are families. Read one hourly timeseries of browser-class /styles.css loads (Netlify totals, 25 Dec 17:00Z to 26 Dec 16:52Z): 26 loads, 13 of them in the three hours when packages went live and were checked (25 Dec 19Z, 26 Dec 14Z, 15Z). CHANGED as a hypothesis: part of 'other' (63% of the 28-day qualified count) may be our own live checks; who cannot be confirmed inside the privacy rule. Written: ops/research/assumption-other-visits-are-families-2026-12-26.md, assumption 24 in ops/GROWTH-LOOP.md, proposal ops/improve/proposals/20…",
+     "result": "LAB, lens assumptions, 27 Dec 2026 (cse_014eaiSbWnFzc73U8wmVXmFm). Took assumption 11 (a line on an office's resource page is worth more than that office's own visitors, because answer engines quote such pages): its failure would move outreach effort away from keeper placements. What would show it false: today's answers to local family questions citing directories and the guide, not keeper pages. Looked (web search with answer, 27 Dec 02:5xZ): 'senior care resources Evanston IL who to call for an aging parent' and 'assisted living help Evanston Illinois family resource guide'. Cited: caring.c…",
      "marker": null
     },
     "operations": {
@@ -82218,6 +82216,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-27T02:59Z",
+     "run": "cse_014eaiSbWnFzc73U8wmVXmFm",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "LAB, lens assumptions, 27 Dec 2026 (cse_014eaiSbWnFzc73U8wmVXmFm). Took assumption 11 (a line on an office's resource page is worth more than that office's own visitors, because answer engines quote such pages): its failure would move outreach effort away from keeper placements. What would show it false: today's answers to local family questions citing directories and the guide, not keeper pages. Looked (web search with answer, 27 Dec 02:5xZ): 'senior care resources Evanston IL who to call for an aging parent' and 'assisted living help Evanston Illinois family resource guide'. Cited: caring.com (most), Evanston Public Library community-organizations directory (senior, home care, care management, housing, nursing care categories), City of Evanston Dementia Friendly Evanston resources page, BBB, care.com, seniorliving.org, agency sites. The guide: 0 of 2. FACT: two keeper pages (library directory, city DFE page) are quoted in the answer text itself, not only listed. DECISION: KEEP assumption 11 (two more answers fit it; still no measured visit from a cited line). Both keeper pages are already in the pool (ops/research/placement_watch.json, keeper accuracy audits of 24-25 Dec, answerers_keeps), and the library class was used up on 18 Dec, so nothing new to queue; what changes from tomorrow: none. Reopens when either page adds or refuses a line (placement_watch) or the PJ13 panel names a new cited keeper."
+    },
     {
      "utc": "2026-12-27T02:30Z",
      "run": "cse_014eaiSd5zp1gKSy66u8bByN",
@@ -82953,18 +82963,6 @@
      "minutes": 0,
      "quick": true,
      "result": "LENS objectives (records lens), 23 Dec 2026, worker cse_014eaiSbRbyFhpt4PNGoLpH1. Sources read this session: the routine payload's Search Console read of 23 Dec (period 23 Nov to 20 Dec, daily rows, queries, pages); `loopctl outcomes --days 28` (ops/cloud.json scoreboard); STATUS.constraint (plays, held lines, numbers); STATUS.strategy.brief; main's git log for /assisted-living-evanston/; main's sitemap (146 URLs, fetched today); drafts DEMAND.md; the inbox metadata since 23 Dec (counts only). Measured movement, fact: Search Console halves of the period: 23 Nov-6 Dec 2,565 impressions, 11 clicks, weighted position 32.5; 7-20 Dec 3,042 impressions, 25 clicks, position 31.3 (impressions +19%, clicks more than doubled; small numbers, so a hypothesis of growth, not a trend). Scoreboard 28 days: 93 qualified visitors, 6 tour-form views, 5 assessment starts, 0 inquiries. Objective 'reach' moved; objective 'genuine family inquiry' did not. Candidates weighed: (1) another change to /assisted-living-evanston/ (313 impressions, pos 72.7): changed 15 and 18 Dec; measure the first change before another; no. (2) an assisted-living responsible-party topic: weighed earlier as a national query, IL side unverified (DEMAND.md); no new evidence; no. (3) the local record and comparison pages that would reach families at the moment of choosing: built and held for owner line D; not mine to raise. (4) the tour-form arrival channel (line C) that would let any play be judged at the form: owner's. (5) a new outside look at local results pages: done at 18:57Z today with nothing new; repeating it is redundant research. Verdict: empty sprint. The quarter's inquiry objective has had no movement in 14 days, and the cheapest tests that could move it (lines C, D, F) are held for the owner; reach is moving on its own and is read again at the first Search Console read whose period ends after 27 Dec."
-    },
-    {
-     "utc": "2026-12-23T22:44Z",
-     "run": "cse_014eaiSaqKTNbxfoCk36VUU9",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 23 Dec 2026 23:0xZ (cse_014eaiSaqKTNbxfoCk36VUU9), lens competitors, narrowed to one question not asked in the looks of 21-23 Dec: what meets a family searching for a nursing home in Evanston, and why is the guide absent? Read first: the Make Search Console read of 23 Dec (period 23 Nov-20 Dec): 'nursing home evanston il' 16 impressions, position 80.3; 'nursing homes evanston il' 15, 85.3; 'long term care evanston il' 9, 73.6; /guides/nursing-homes-evanston/ 1 impression, 18.0 (fact). ops/research/decision-search-map.md line 15 and item 3 (gap already mapped 13 Dec). Read today (web search results page, 23 Dec; positions unknown): caring.com (city list, per-home pages incl. the Grant Street campus), aplaceformom.com, care.com ('match with' path), superpages, BBB category, ProPublica Nursing Home Inspect (per-home record, ownership), seniorresource, elderguide ('Top 32'), nursinghomedatabase and nursinghomedata.org (8 Medicare-certified homes, about 711 beds, per-home ratings), assistedlivingmagazine. What wins (fact for this page of results): a page that names each home with public record facts (CMS ratings, inspections, ownership, beds) and a call or match path. What the guide lacks: exactly that list; its page gives guidance, not the homes. Can it be done here: a per-home record page from Care Compare is the same owner question as line D (whether the guide names facilities; Westminster Place presentation), so nothing is built; recorded on the existing line, not a new card. Verdict: no new practice; the constraint stays his line D. What would reopen it: his yes on line D, or the nursing-home queries moving above position 50 with no list."
     }
    ],
    "lenses": [
@@ -83115,9 +83113,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 11,
-    "empty_minutes": 2,
-    "last_utc": "2026-12-27T02:30Z",
+    "empty_streak": 12,
+    "empty_minutes": 3,
+    "last_utc": "2026-12-27T02:59Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
