@@ -16331,8 +16331,8 @@ GUIDES = [
                 "come-first served&rdquo; basis.</p>",
                 "<p>The FAQ also says: &ldquo;The homes are not equipped to care for veterans "
                 "requiring psychiatric or substance abuse care, or ventilation.&rdquo; Care is "
-                "primarily skilled nursing and memory care; the Veterans&rsquo; Homes page says two of "
-                "the homes also run an independent domiciliary living program. The five homes and where they are: see "
+                "primarily skilled nursing and memory care; the FAQ says two of the homes also offer "
+                "limited domiciliary accommodations (independent living). The five homes and where they are: see "
                 "<a href=\"/guides/va-nursing-home-and-respite-care/\">VA nursing home and respite "
                 "care</a>.</p>",
             ]),
@@ -16346,11 +16346,15 @@ GUIDES = [
                 "phone service (to be discussed with each home), cell phone service and dental "
                 "care.</p>",
                 "<p>&ldquo;Residents are required to carry Medicare Insurance if they are "
-                "eligible.&rdquo; Neither page says whether a Medicare Advantage plan meets this; ask the "
+                "eligible.&rdquo; None of the Department&rsquo;s pages cited here says whether a Medicare "
+                "Advantage plan meets this; ask the "
                 "home. The FAQ says the home will work with the resident on other state "
                 "and federal benefits that may factor into the monthly income consideration, and "
-                "that each person&rsquo;s circumstances are assessed. Neither page says how much of the "
-                "income is left for a spouse who lives at home; ask the home before you apply.</p>",
+                "that each person&rsquo;s circumstances are assessed. None of the Department&rsquo;s pages "
+                "cited here says how much of the income is left for a spouse who lives at home; ask the "
+                "home before you apply. On time away, the FAQ says skilled care residents may request a "
+                "daily or overnight leave pass with a physician&rsquo;s order, and: &ldquo;Monthly fees "
+                "will apply regardless of length of absence.&rdquo;</p>",
             ]),
             ("Aid and Attendance and the pension", [
                 "<p>The FAQ says residents whose income and assets are within the U.S. Department "
