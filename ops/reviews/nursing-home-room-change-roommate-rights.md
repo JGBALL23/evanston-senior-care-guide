@@ -85,3 +85,5 @@ Checked commit eee3fe0 (branch drafts), cloned into /tmp/reader-nursing-home-roo
 - "When your parent can refuse the move" (bullet "Between certified parts of the building"): "CMS's guidance also says a resident can decline relocation from a room in one institution's distinct part SNF or NF to a room in another institution's distinct part SNF or NF for purposes of obtaining Medicare or Medicaid eligibility." Source, GUIDANCE §483.10(e)(7)-(8) (directly after the DEFINITIONS "Distinct Part" text): "A resident can decline relocation from a room in one institution's distinct part SNF or NF to a room in another institution's distinct part SNF or NF for purposes of obtaining Medicare or Medicaid eligibility." Same scope (same words; "institution's" restored in both places; any resident of a distinct part SNF or NF, Medicare or Medicaid eligibility moves).
 
 Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (3d65258 corrections 1 to 3 and additions; eee3fe0 the reopened sentence)
