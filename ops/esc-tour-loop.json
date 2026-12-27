@@ -756,19 +756,19 @@
    "found_utc": "2026-12-27T06:42Z"
   },
   {
-   "id": "ACQ-1858",
-   "task": "Review desk-card-tour-checklist under the review rules (PR #571, branch claude/desk-card-tour-checklist, commit 3902818)",
+   "id": "ACQ-1860",
+   "task": "Verify the corrections to desk-card-tour-checklist (PR #571, commit 0435e94 on claude/desk-card-tour-checklist)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:desk-card-tour-checklist",
+   "key": "verify:desk-card-tour-checklist:0435e94",
    "priority": 1,
-   "evidence": "build commit 3902818 on claude/desk-card-tour-checklist (PR #571)",
+   "evidence": "ops/reviews/desk-card-tour-checklist.md, Corrections applied 0435e94",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/desk-card-tour-checklist.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-27T13:06Z"
+   "found_utc": "2026-12-27T13:16Z"
   }
  ],
  "completed": [
@@ -48225,6 +48225,58 @@
     "ref": "ACQ-1013"
    },
    "done_utc": "2026-12-27T12:25Z"
+  },
+  {
+   "id": "ACQ-1858",
+   "task": "Review desk-card-tour-checklist under the review rules (PR #571, branch claude/desk-card-tour-checklist, commit 3902818)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:desk-card-tour-checklist",
+   "priority": 1,
+   "evidence": "build commit 3902818 on claude/desk-card-tour-checklist (PR #571)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/desk-card-tour-checklist.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T13:06Z",
+   "result": "Independent reader (agent in this session) reviewed the tour checklist desk card at 3902818 (PR #571), with the checklist it hands out and the /for-organizations/ lines: 17 claims scope-checked, 0 quotations, QR decodes to /guides/assisted-living-cost-illinois/?ref=card-tour (200), dates hold. One scope defect, in the checklist PDF, not the card: its 'Illinois law: the contract must state...' line rests on 210 ILCS 9/90, which covers licensed assisted living and shared housing contracts only, while the card hands it to every family touring senior living. C1: scope that line. R1: the refund-conditions item of 9/90(20). Verdict: publish-ready after corrections.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "210 ILCS 9/90",
+    "CareScout 2025",
+    "medicare.gov long-term care",
+    "IDPH assisted living list"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/desk-card-tour-checklist.md"
+   },
+   "done_utc": "2026-12-27T13:11Z",
+   "minutes": 5
+  },
+  {
+   "id": "ACQ-1859",
+   "task": "Correct the tour checklist on PR #571 (branch claude/desk-card-tour-checklist): apply C1 (scope the 'Illinois law' contract line to licensed assisted living / shared housing, 210 ILCS 9/90) and R1 if space allows, per ops/reviews/desk-card-tour-checklist.md, in the PDF's content stream as tools/checklist_footer_pdf.py does; update tools/test_checklist_pdf.py",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:desk-card-tour-checklist:3902818",
+   "priority": 1,
+   "evidence": "ops/reviews/desk-card-tour-checklist.md (reader check of 3902818, 27 Dec 2026): C1 scope defect, R1 recommended addition",
+   "expected_tour_acquisition_value": "the checklist families take on tours states the Illinois contract rule only for the settings it covers",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on #571 applies C1 (and R1 or says why not); every suite passes; a verify:desk-card-tour-checklist:<commit> task is checked by an independent reader",
+   "status": "done",
+   "found_utc": "2026-12-27T13:11Z",
+   "result": "C1 applied on PR #571 in 0435e94: the tour checklist's contract box now reads 'Illinois assisted living law: the contract must state the base rate, extra-service fees and whether the community fee is refundable.' (210 ILCS 9/90 covers assisted living and shared housing contracts), drawn in the PDF's content stream by tools/checklist_contract_line_pdf.py with glyphs already in the file; same three lines. R1 not applied: the box is full. tools/test_checklist_pdf.py: the box is checked word for word on its own; every other word still compared with main 3be5d41. All suites pass (test.js 840/840, check-guides 12806/0, every PDF test).",
+   "deliverable": {
+    "type": "correction",
+    "ref": "0435e94 (PR #571)"
+   },
+   "done_utc": "2026-12-27T13:16Z"
   }
  ],
  "blocked": [],
@@ -48235,7 +48287,7 @@
   "picked": "ACQ-1855 done, ACQ-1857 done, ACQ-1827 done, ACQ-1013 done, ACQ-1073 waiting_on_owner",
   "why": "Worked: reader check of #570 (0 corrections), #560 conflict named, desk cards confirmed in 4 messages; stopped: no-worthwhile-work; resume: 14:00Z package cut or next SC read"
  },
- "last_verified_action": "ACQ-1013 done 2026-12-27T12:25Z: Re-read 27 Dec 2026 12:3xZ: the worker's web search tool still returns no page of evanstonseniorcareguide.com, for the quoted site name (results: caring.com, s…",
+ "last_verified_action": "ACQ-1859 done 2026-12-27T13:16Z: C1 applied on PR #571 in 0435e94: the tour checklist's contract box now reads 'Illinois assisted living law: the contract must state the base rate, extra-servi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49333,18 +49385,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeGx9fkgA79Pr5YMAe",
-   "utc": "2026-12-27T13:06Z",
+   "utc": "2026-12-27T13:16Z",
    "since_utc": "2026-12-27T12:57Z",
    "stock_ready_start": 64,
-   "current": {
-    "what": "ACQ-1858",
-    "since_utc": "2026-12-27T13:06Z"
-   },
    "time_s": {
-    "tasks": 110,
+    "tasks": 1167,
     "planning": 0
    },
-   "mark_utc": "2026-12-27T12:58:50Z"
+   "mark_utc": "2026-12-27T13:16:27Z",
+   "productive_min": 5,
+   "deliverables": [
+    "review_packet:ops/reviews/desk-card-tour-checklist.md",
+    "correction:0435e94 (PR #571)"
+   ],
+   "current": {
+    "what": "ACQ-1860",
+    "since_utc": "2026-12-27T13:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
