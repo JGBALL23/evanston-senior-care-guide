@@ -172,6 +172,9 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Spouse at home asking for more (ESCG worker ACQ-1869, 27 Dec 2026).
+    "il_89iac_120_379": ('89 Ill. Adm. Code 120.379 \u2014 Provisions for the Prevention of Spousal Impoverishment (HFS rule)',
+                         'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03790R.html'),
     # Ported from drafts with medicare-hospice-stop-switch-discharge (ESCG worker ACQ-1890, 27 Dec 2026).
     "m_hospice_booklet": ('Medicare.gov \u2014 Medicare Hospice Benefits (CMS Product No. 02154, March 2026)',
                           'https://www.medicare.gov/publications/02154-medicare-hospice-benefits.pdf'),
@@ -36524,6 +36527,82 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-medicaid-spouse-at-home-ask-for-more",
+        "reviewed": "2026-12-27",
+        "title": "Spouse at Home on Too Little? Asking Illinois Medicaid for More",
+        "h1": "Dad is going into a nursing home on Medicaid. If Mom can't live on what she's allowed, can she ask for more?",
+        "desc": ("Under Illinois's Medicaid rule, either spouse may ask for a hearing to raise the "
+                 "income or resources left to the spouse at home. The grounds, and the order."),
+        "intent": "illinois medicaid community spouse income allowance increase hearing exceptional circumstances financial duress resource allowance csra mmmna spouse at home nursing home",
+        "bridge": ("Settling what the spouse at home keeps is one decision; where and how your parent "
+                   "is cared for is another."),
+        "answer": ("<strong>Yes, by asking for a fair hearing.</strong> The Illinois rule, 89 Ill. Adm. "
+                   "Code 120.379, says: &ldquo;Either the institutionalized spouse or the community "
+                   "spouse may request a hearing&rdquo;. Among the grounds, either spouse may ask for an "
+                   "increase in the minimum monthly maintenance needs allowance: &ldquo;If either spouse "
+                   "establishes that, due to exceptional circumstances resulting in significant "
+                   "financial duress, the community spouse needs income above the level provided by the "
+                   "MMMNA, an amount adequate to provide that additional income shall be "
+                   "substituted.&rdquo; Either spouse may also ask for a higher resource allowance when the "
+                   "standard one does not produce enough income. This page sets out the rule; it is not "
+                   "legal advice, and HFS decides each case."),
+        "sources": srcs("il_89iac_120_379", "hfs_spousal2027"),
+        "body": [
+            ("Who this rule is for", [
+                "<p>The rule says the provisions &ldquo;apply only to an institutionalized person (as "
+                "defined in Section 120.388(c)) whose spouse resides in the community.&rdquo; It calls "
+                "them the institutionalized spouse and the community spouse. The yearly standards are "
+                "set by HFS: its notice of 7 December 2026 says that from 1 January 2027 &ldquo;The "
+                "CSRA standard will change from $143,172.00 to $152,016.00.&rdquo; For the standards and "
+                "how the amounts are worked out, see "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois Medicaid for long-term "
+                "care</a>.</p>",
+            ]),
+            ("What a hearing can be asked for", [
+                "<p>Under subsection (f), either spouse may request a hearing if either is dissatisfied "
+                "with a determination of:</p>",
+                "<ul>"
+                "<li>the community spouse income allowance;</li>"
+                "<li>the amount of monthly income treated as otherwise available to the community "
+                "spouse;</li>"
+                "<li>the attribution of resources; or</li>"
+                "<li>the community spouse resource allowance (CSRA).</li>"
+                "</ul>",
+            ]),
+            ("More income: what counts as financial duress", [
+                "<p>The rule says significant financial distress means expenses the community spouse "
+                "incurs in excess of the income standard, including:</p>",
+                "<ul>"
+                "<li>recurring or extraordinary medical expenses of the community spouse that are not "
+                "covered by any third party resource, including insurance or the Medical Assistance "
+                "Program;</li>"
+                "<li>amounts necessary to preserve, maintain or make major repairs to homestead "
+                "property;</li>"
+                "<li>amounts necessary to preserve an income-producing resource, within the rule&rsquo;s "
+                "limits and as long as the expense is reasonable in relation to the income it "
+                "produces.</li>"
+                "</ul>",
+            ]),
+            ("More resources: income first", [
+                "<p>Either spouse may ask that an alternative CSRA be substituted if the standard one, "
+                "in relation to the income it generates, is inadequate to raise the community "
+                "spouse&rsquo;s income to the MMMNA. But the rule sets an order: income of the "
+                "institutionalized spouse that may be transferred to the community spouse is "
+                "considered first, and a substitute CSRA may be allowed only if that is not enough. "
+                "HFS compares the cost of an actuarially sound single premium life annuity, and the "
+                "rule says: &ldquo;It is the requesting person&rsquo;s responsibility to provide the "
+                "Department with an estimate from a reputable company of the cost to purchase the "
+                "annuity&rdquo;. It adds that the Department will not require the actual purchase of an "
+                "annuity.</p>",
+                "<p>An amount set at a fair hearing, or by a court order for support of the community "
+                "spouse, is also one of the amounts the rule counts. For how to appeal an HFS "
+                "decision, see <a href=\"/guides/illinois-medicaid-denied-appeal/\">appealing an "
+                "Illinois Medicaid decision</a>. Because the hearing turns on documents and "
+                "figures, legal aid or an elder law attorney can help.</p>",
+            ]),
+        ],
+    }
 ]
 
 
@@ -36905,6 +36984,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # illinois-medicaid-spouse-at-home-ask-for-more (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "illinois-medicaid-spouse-at-home-ask-for-more": [
+        "illinois-medicaid-long-term-care",
+        "illinois-medicaid-denied-appeal",
+        "nursing-home-medicaid-what-they-can-charge-illinois"],
     # medicare-hospice-stop-switch-discharge (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "medicare-hospice-stop-switch-discharge": [
         "medicare-hospice-benefit-explained",
@@ -36953,7 +37037,7 @@ RELATED = {
     # nursing-home-grievance-written-decision (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-grievance-written-decision": [
         "nursing-home-care-plan-meeting-family",
-        "nursing-home-medicaid-what-they-can-charge-illinois",
+        "nursing-home-arbitration-agreement-admission",
         "nursing-home-records-copy-family-illinois"],
     # nursing-home-care-plan-meeting-family (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-care-plan-meeting-family": [
@@ -36974,11 +37058,11 @@ RELATED = {
     "nursing-home-resident-trust-account-rules": [
         "nursing-home-medicaid-what-they-can-charge-illinois",
         "nursing-home-grievance-written-decision",
-        "nursing-home-arbitration-agreement-admission"],
+        "illinois-medicaid-spouse-at-home-ask-for-more"],
     # nursing-home-medicaid-what-they-can-charge-illinois (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "nursing-home-medicaid-what-they-can-charge-illinois": [
         "nursing-home-resident-trust-account-rules",
-        "illinois-medicaid-long-term-care",
+        "illinois-medicaid-spouse-at-home-ask-for-more",
         "illinois-veterans-home-cost-eligibility"],
     # long-term-care-hospital-ltch-medicare (ported 27 Dec 2026, ESCG worker ACQ-1885).
     "long-term-care-hospital-ltch-medicare": [
@@ -39600,6 +39684,11 @@ CARDS = {
         "Stopping, switching or leaving hospice",
         "Stop at any time, change provider once each benefit period, and ask for a fast review "
         "if the hospice says your parent no longer qualifies."),
+    "illinois-medicaid-spouse-at-home-ask-for-more": (
+        "Paying with Medicaid",
+        "Spouse at home left with too little?",
+        "Illinois's hearing to raise the income or resources left to the spouse at home: the "
+        "grounds, financial duress, and the order."),
 }
 
 
