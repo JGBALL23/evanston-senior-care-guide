@@ -675,19 +675,19 @@
    "found_utc": "2026-12-27T19:25Z"
   },
   {
-   "id": "ACQ-1887",
-   "task": "Review nursing-home-resident-trust-account-rules under the review rules",
+   "id": "ACQ-1888",
+   "task": "Verify the corrections to nursing-home-resident-trust-account-rules",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:nursing-home-resident-trust-account-rules",
+   "key": "verify:nursing-home-resident-trust-account-rules:6d10a3f",
    "priority": 1,
-   "evidence": "drafts cc28d5c (build commit, ACQ-1869 row 28 of research/rule-question-build-order-3.md on drafts)",
+   "evidence": "drafts 6d10a3f, per ops/reviews/nursing-home-resident-trust-account-rules.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/nursing-home-resident-trust-account-rules.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-27T19:28Z"
+   "found_utc": "2026-12-27T19:33Z"
   }
  ],
  "completed": [
@@ -48953,6 +48953,28 @@
    },
    "done_utc": "2026-12-27T19:30Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1887",
+   "task": "Review nursing-home-resident-trust-account-rules under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-resident-trust-account-rules",
+   "priority": 1,
+   "evidence": "drafts cc28d5c (build commit, ACQ-1869 row 28 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-resident-trust-account-rules.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T19:28Z",
+   "result": "An independent reader (an agent in this session) reviewed nursing-home-resident-trust-account-rules at drafts cc28d5c: 7 of 7 quotations found, 20 claims scope-checked, 2 scope defects, 2 corrections (the federal SSI-based warning was presented as Illinois's Medicaid threshold). Verdict: publish-ready after corrections. Applied as drafts 6d10a3f, with the same scope, without the packet's IDHS citation (dhs.state.il.us is not an allowed host on drafts): the page says the threshold is the federal SSI limit and the federal rule does not give Illinois Medicaid's limit, and the heading is renamed. Suites pass and quotecheck finds 7 of 7. The verify task is queued for the next session.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/nursing-home-resident-trust-account-rules.md; correction drafts 6d10a3f"
+   },
+   "done_utc": "2026-12-27T19:33Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -48963,7 +48985,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1886 done 2026-12-27T19:30Z: An independent reader (an agent in this session) checked the one sentence that drafts 0fdf3fa changed in nursing-home-grievance-written-decision. The hotline n…",
+ "last_verified_action": "ACQ-1887 done 2026-12-27T19:33Z: An independent reader (an agent in this session) reviewed nursing-home-resident-trust-account-rules at drafts cc28d5c: 7 of 7 quotations found, 20 claims scope…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -50061,10 +50083,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T19:30Z",
+   "utc": "2026-12-27T19:33Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
-   "productive_min": 24,
+   "productive_min": 25,
    "deliverables": [
     "post_text:ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1",
     "pr:PR #578 (head 8770d3a4); ops/growth.json question_line on 22 items, commit 5e27a54",
@@ -50086,14 +50108,15 @@
     "review_packet:ops/reviews/nursing-home-care-plan-meeting-family.md",
     "verification:ops/reviews/nursing-home-records-copy-family-illinois.md",
     "review_packet:ops/reviews/nursing-home-grievance-written-decision.md; correction drafts 0fdf3fa",
-    "verification:ops/reviews/nursing-home-grievance-written-decision.md"
+    "verification:ops/reviews/nursing-home-grievance-written-decision.md",
+    "review_packet:ops/reviews/nursing-home-resident-trust-account-rules.md; correction drafts 6d10a3f"
    ],
    "time_s": {
-    "tasks": 4559,
+    "tasks": 4739,
     "planning": 86,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T19:30:48Z"
+   "mark_utc": "2026-12-27T19:33:48Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"
