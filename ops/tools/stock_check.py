@@ -88,10 +88,9 @@ def main():
                 nq = norm(q).strip(' .,"')
                 if not any(nq in page(u) for u in urls): r['problems'].append('quotation not found: ' + q[:60])
         out.append(r)
-    # 26 Dec 2026, the owner: "Stop unnecessarily publicizing where I work." Every text that is ready to go (a post, an
-    # email, a form message, a reply) is a general text: it does not name his employer, carries no employment sentence
-    # and links no tour request (ops/operator/disclosure_check.py, the rule of 26 Dec). A message to another senior
-    # living community is never 'ready': his employment bears on it, and it is his decision (22 Dec).
+    # Every text that is ready to go (a post, an email, a form message, a reply) is a general text: it does not name
+    # Westminster Place, carries no employment sentence and links no tour request (ops/operator/disclosure_check.py).
+    # A message to another senior living community is never 'ready': that class stays on hold.
     sys.path.insert(0, os.path.join(ROOT, 'ops', 'operator'))
     import disclosure_check as D
     KIND = {'post_text': 'fb', 'email_draft': 'email', 'form_message': 'form', 'reply_draft': 'reply',
@@ -109,7 +108,7 @@ def main():
             probs = [p for p in D.check(body, KIND[i['type']], i.get('credibility'), False, i.get('line_on'))
                      if 'employ' in p or 'tour request' in p or 'Westminster' in p]
         if i.get('class') == 'senior living community':
-            probs.append("a message to another senior living community is ready: his employment bears on it, so it is his decision and stays on hold")
+            probs.append("a message to another senior living community is marked ready: that class stays on hold (private table, row reclrKtKCPQDEom7D)")
         if probs:
             r = seen.get(i.get('tag'))
             if r is None:

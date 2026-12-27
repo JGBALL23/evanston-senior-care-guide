@@ -1,16 +1,13 @@
 #!/usr/bin/env python3
 """The disclosure rule (ops/operator/disclosure-policy.md), applied to one prepared text.
 
-THE RULE SINCE 26 DEC 2026 (the owner: "Stop unnecessarily publicizing where I work." "Remove unnecessary
-references to my employer and personal employment from general educational content and communications."
-"... automated checks so these references aren't automatically reintroduced in future work."):
-a prepared text is a GENERAL text unless whoever sends it says otherwise. A general text does not name the
-owner's employer, does not carry the employment sentence, and does not link the employer's tour request or a
-page that offers it (TOUR_PATH below). When a general text fails on that, the repair is to change the text or
-its link, NEVER to add the employment sentence: between 7 and 26 Dec the check asked for the sentence wherever
-a text linked a tour path, and the work then produced tour links, so every such text told a public group where
-he works. The sentence now belongs to one kind of text only, marked material=True (--material): a reply to
-someone who asks who runs the guide, which community to choose, or about the employer itself.
+THE RULE (27 Dec 2026 wording):
+a prepared text is a GENERAL text unless whoever sends it says otherwise. A general text does not name
+Westminster Place, does not carry the employment sentence, and does not link the tour request or a page that
+offers it (TOUR_PATH below). When a general text fails on that, the repair is to change the text or its link,
+NEVER to add the employment sentence. The sentence belongs to one kind of text only, marked material=True
+(--material): a reply to someone who asks who runs the guide, which community to choose, or about Westminster
+Place itself.
 What follows is the rule as first written on 7 Dec; where it says the sentence "stands next to" the default
 line, read: in a material text.
 
@@ -92,10 +89,10 @@ def _old_lines(text):
 
 SITE = r"https?://(?:www\.)?evanstonseniorcareguide\.com"
 LINK = re.compile(SITE + r"[^\s\"')<>`]*")
-# Pages that offer the employer's tour or list the employer among the places to choose from. A general text links
+# Pages that offer the Westminster Place tour or list it among the places to choose from. A general text links
 # none of them, and neither the tour request itself (#tour, ?tour=, #plan-visit: caught below).
 # 26 Dec 2026: the bare home page and the tour checklist left this list. The home page is the guide's own front
-# door (what it shows of the employer carries its own disclosure, on the page); the checklist no longer has a
+# door (what it shows of Westminster Place carries its own disclosure, on the page); the checklist no longer has a
 # tour line. A link to either is a general link.
 TOUR_PATH = re.compile(
     SITE + r"(?:/assisted-living-evanston/"
@@ -211,7 +208,7 @@ def check_credibility(t, kind, cred):
 def check(text, kind="email", cred=None, material=False, line_on=None):
     """material=False (every prepared text, unless the sender says otherwise): a general text.
     material=True: a reply to someone who asks who runs the guide, which community to choose, or about the
-    employer; it carries the policy's employment sentence.
+    community named on the tour card; it carries the policy's employment sentence.
     line_on: see needs_employment (a verification request may link the page its line stands on)."""
     t = _norm(text)
     problems = []
@@ -232,7 +229,7 @@ def check(text, kind="email", cred=None, material=False, line_on=None):
             problems.append("employment sentence is not the policy's sentence")
     else:
         if need:
-            problems.append("a general text names the owner's employer or links its tour request (" + "; ".join(reasons) + "): change the "
+            problems.append("a general text names Westminster Place or links its tour request (" + "; ".join(reasons) + "): change the "
                             "text or the link to a general page. Adding the employment sentence is not the repair (owner, 26 Dec 2026)")
         if has:
             problems.append("employment sentence in a general text: it goes (owner, 26 Dec 2026: 'Stop unnecessarily publicizing where I work.')")
@@ -265,7 +262,7 @@ def check(text, kind="email", cred=None, material=False, line_on=None):
 def fix(text, kind="email", material=False):
     """Replace the old closing line by what the rule calls for; touch nothing else in the message.
     In a general text (material=False) the employment sentence is taken out and never put in: a text that names
-    the owner's employer or links its tour request is reported for a change by hand."""
+    Westminster Place or links its tour request is reported for a change by hand."""
     t = _norm(text)
     changed = []
     default = DEFAULT_FB if kind == "fb" else DEFAULT
@@ -318,7 +315,7 @@ def fix(text, kind="email", material=False):
         changed.append("lone not-a-Westminster-Place sentence removed (general communication)")
     t = re.sub(r"\n{3,}", "\n\n", t)
     if by_hand:
-        changed.append("BY HAND: the text names the owner's employer or links its tour request (" + "; ".join(reasons) + "); "
+        changed.append("BY HAND: the text names Westminster Place or links its tour request (" + "; ".join(reasons) + "); "
                        "change the text or the link, the employment sentence is not added")
     if kind == "fb" and TAG_LINE.search(t):
         changed.append("tag #employed present: confirm it against the group's rule before posting"

@@ -17,7 +17,19 @@ Who the operator is: one Claude chat (the supervising session named in ops/state
 | Incoming mail watch (both mailboxes; an answer inside the standing permission goes out at that check, what needs the owner goes to him at that check; cold outreach and its stop are a separate matter) | at each of the four daily checks; every hour from 6 AM to 10 PM once the owner has approved that schedule | the scheduled task's own text; inbound_watch.py; send-pass.txt STOP RULES |
 | Facebook evening pass (scan, replies) | 7:30 PM daily | facebook-operator.md |
 
-Every pass writes the heartbeat at its end: ops/state.json last_run_utc. Make's scenario "ESCG Operator Watch" reads it every hour and emails the owner when it goes quiet in the daytime.
+Every pass writes the heartbeat at its end: ops/state.json last_run_utc. Make's scenario "ESCG Operator Watch" checks it every hour and sends an alert when it goes quiet in the daytime. Since 27 Dec 2026 the watch takes that time from the worker's end-of-session report (ops/loopctl.py, operator_mark), not from GitHub.
+
+## Before anything goes to GitHub
+
+This repository can be read by anyone. Written here: what was done and what was found (item ids, times, counts, links checked, statuses, the texts that go out, technical changes and their tests). Not written here: what is decided and by whom, anything about a person's job, how the guide earns, plans and research notes. Each of those is a row in the private table 'Strategy (private)'; here only the row's id (rec...).
+
+- Before every push: `python3 ops/tools/public_guard.py` (exit 0 to push; exit 3: each finding says what to change; amend a commit only while it is not pushed).
+- Before a pull request, a comment or a commit message is posted: `python3 ops/tools/public_guard.py --text FILE`.
+- The helper refuses a command whose text is of a private kind (exit 6, nothing written).
+- For a site branch in another clone: `python3 ops/tools/public_guard.py --repo DIR` (commit messages and comments are read; a page's own public text is not).
+- It reads the commits that are on no remote branch yet, and uncommitted work. What is already on GitHub is not read again.
+- `python3 -I -B ops/tools/test_public_guard.py` is the check's own test (54 cases).
+- While `ops/public.json` says `"public": false`, or GitHub reports the repository as private, the check passes everything.
 
 ## Files
 

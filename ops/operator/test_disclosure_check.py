@@ -48,7 +48,7 @@ for u in ("https://evanstonseniorcareguide.com/?ref=em-x#tour", "https://evansto
 # 4 naming the employer in a general text is flagged; in a material text (a reply to someone who asks) the plain sentence stands
 named = email(G, extra=" Westminster Place is one of four on the state's list.")
 t, ch = D.fix(named)
-expect('names the employer: flagged in a general text', any("names the owner's employer" in p for p in D.check(t)) and D.EMPLOY not in t)
+expect('names the employer: flagged in a general text', any("names Westminster Place" in p for p in D.check(t)) and D.EMPLOY not in t)
 t, ch = D.fix(named, material=True)
 expect('names the employer: a material text carries the plain sentence', D.EMPLOY in t and D.EMPLOY_TOUR not in t and D.check(t, material=True) == [])
 # 5 the fix is idempotent and never eats the sentence of a material text

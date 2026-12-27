@@ -728,6 +728,95 @@ def fail(message, code=2):
     sys.exit(code)
 
 
+# 27 Dec 2026: THIS REPOSITORY CAN BE READ BY ANYONE. Text of a private kind is not written into it. The kinds and
+# their words are in ops/tools/public_guard.py; this is the same list applied at the moment a command is given, so
+# that nothing has to be taken out of a state file afterwards. A refused command writes nothing: say it again
+# without the private part. While ops/public.json says the repository is private, nothing is refused.
+# UNDO: remove this block, the call in main() and the two notes in status and close.
+PUBLIC_READ_ONLY = ("status", "show", "dupes", "validate", "plan", "outcomes", "research", "annex", "efficiency",
+                    "lessons", "ledger", "constraint", "report", "metrics", "unshipped", "pool-check")
+PUBLIC_REFUSAL = ("This repository can be read by anyone, and the text you gave carries something that is not written "
+                  "here (findings). Nothing was written. Say what was done or found without it and run the command "
+                  "again. A decision is named by its row in the private table 'Strategy (private)' (rec...), not by who "
+                  "made it or what was said. The community is 'Westminster Place', with nothing about anyone's job. "
+                  "How the guide earns, plans and research notes go into the private table as a row; here only its id.")
+PUBLIC_NOTE = {"readable_by": "anyone",
+               "written_here": "what was done and found: ids, times, counts, links, statuses, texts that go out, "
+                               "technical changes",
+               "never_here": "what the owner says or decides (quoted or retold); anything about him as a person or "
+                             "his job (the community is 'Westminster Place'); how the guide earns; plans and "
+                             "research notes",
+               "instead": "a row in the private table 'Strategy (private)'; here its id (rec...)",
+               "enforced": "the helper refuses such text (exit 6, nothing written); before every push: python3 "
+                           "ops/tools/public_guard.py; before a pull request or comment is posted: the same with "
+                           "--text FILE"}
+
+
+def public_guard_module():
+    try:
+        tools_ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools")
+        if tools_ not in sys.path:
+            sys.path.insert(0, tools_)
+        import public_guard
+        return public_guard
+    except Exception:
+        return None
+
+
+def public_strings(text):
+    """The texts inside a JSON value, one per line; any other text as it is."""
+    try:
+        v = json.loads(text)
+    except (ValueError, TypeError):
+        return text
+    found = []
+
+    def walk(x):
+        if isinstance(x, str):
+            found.append(x)
+        elif isinstance(x, dict):
+            for y in x.values():
+                walk(y)
+        elif isinstance(x, list):
+            for y in x:
+                walk(y)
+    walk(v)
+    return "\n".join(found)
+
+
+def public_screen(cmd, args, a):
+    """Findings in the texts this command was given ([] = go on). Reads no network and no git."""
+    if cmd in PUBLIC_READ_ONLY:
+        return []
+    g = public_guard_module()
+    if g is None:
+        return []
+    texts = [("--" + k.replace("_", "-"), getattr(a, k, "") or "") for k in
+             ("outcome", "result", "considered", "resume_when", "new_evidence", "stop_reason", "fallback_skipped",
+              "package_skipped", "tasks", "launch", "built", "verdict")]
+    if cmd in ("set", "append") and len(args) > 1:
+        texts.append(("the value given", public_strings(" ".join(args[1:]))))
+    for label, path in (("--from", a.src), ("--stop-file", a.stop_file)):
+        if path:
+            try:
+                with open(path, encoding="utf-8") as fh:
+                    texts.append(("%s %s" % (label, path), public_strings(fh.read())))
+            except (OSError, UnicodeDecodeError):
+                pass
+    try:
+        return g.screen(texts)
+    except Exception:
+        return []
+
+
+def public_is_open():
+    g = public_guard_module()
+    try:
+        return g is None or g.repo_state(probe=False)[0] != "private"
+    except Exception:
+        return True
+
+
 # What "$0", "$1,200" or "$5.50" leave behind inside a double-quoted shell argument.
 RESULT_SHELL_MARKS = re.compile(r"(?:^|[\s(])(?:-?/(?:usr/)?bin/(?:ba|da|z)?sh\b|,\d{3}\b|\.\d{2}\b)")
 PD_RESULT_KEEP = 4000
@@ -2830,6 +2919,9 @@ def main():
     CTX.update({"cmd": cmd, "now": now, "kind": kind_, "loop": target, "full": bool(a.full),
                 "loopdir": os.path.dirname(a.loop) or ".",
                 "sid": (args[0] if (cmd in ("lock", "close") and args) else (a.run or holder_)) or ""})
+    refused_ = public_screen(cmd, args, a)
+    if refused_:
+        out({"refused": True, "wrote": "nothing", "reason": PUBLIC_REFUSAL, "findings": refused_[:6]}, 6)
 
     if cmd == "research":
         # v4.12: what earlier sessions already wrote on a question, so that it is read and not researched again
@@ -2954,6 +3046,8 @@ def main():
                                                         + operator_mark(a),
                                              "wake_minutes": str(st.get("wake_minutes"))},
                                     "rule": "Nothing is due (procedure step 3): pass data exactly as printed, every value unchanged."}
+        if public_is_open():
+            st["public_repository"] = PUBLIC_NOTE
         economy(st)
         sd2_ = side_get()
         if (CTX.get("sid") and not CTX.get("full") and int(sd2_.get("status_calls") or 0) >= 1
@@ -2969,6 +3063,10 @@ def main():
                 cb_ = constraint_view(d, now, a.cloud, a.run or holder_ or None, mode="brief")
                 if cb_:
                     dg_ = dict([("constraint", cb_)] + list(dg_.items()))
+                if public_is_open():
+                    dg_["public_repository"] = ("readable by anyone: nothing of a private kind is written here (the "
+                                                "first status of the session has the list); before every push: "
+                                                "python3 ops/tools/public_guard.py")
                 out(dg_)
         out(st)
 
@@ -4657,7 +4755,12 @@ def main():
                      "outcome": short(a.outcome or "", 250) + operator_mark(a)}
         if nxt != "yes" and wake is not None:
             rep_data_["wake_minutes"] = str(wake)
-        out({"report_to_make": {"tool": "the Make connector's scenarios_run, once", "scenarioId": 7147057, "responsive": True,
+        push_note_ = ({"run": "python3 ops/tools/public_guard.py",
+                       "rule": "After the commit, before the push. Exit 3: what would be pushed carries something of a "
+                               "private kind. Do what the finding says, amend the commit that is not pushed yet, run it "
+                               "again. Push only on exit 0."} if public_is_open() else None)
+        out({"before_you_push": push_note_,
+             "report_to_make": {"tool": "the Make connector's scenarios_run, once", "scenarioId": 7147057, "responsive": True,
                                 "data": rep_data_,
                                 "rule": "Pass data exactly as printed, every value unchanged. wake_minutes is the helper's "
                                         "calculation and the controller obeys it to the minute. Never replace it with your "
