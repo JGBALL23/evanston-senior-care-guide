@@ -15724,6 +15724,87 @@ GUIDES = [
                 "resident rights</a>.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "nursing-home-records-copy-family-illinois",
+        "reviewed": "2026-12-27",
+        "title": "Can You Get a Copy of Your Parent's Nursing Home Chart? The Federal Records Rule",
+        "h1": "Can I get a copy of my parent's nursing home chart?",
+        "desc": ("Under the federal rule, a nursing home that takes Medicare or Medicaid must let the "
+                 "resident see their records within 24 hours (excluding weekends and holidays) and get "
+                 "copies on 2 working days' notice. Who else may ask, and what it can charge."),
+        "intent": "nursing home medical records copy chart family power of attorney 24 hours 2 working days fee resident representative illinois parent clinical record access",
+        "bridge": ("Reading the chart tells you what happened; it does not by itself tell you whether "
+                   "your parent is in the right place for the care they now need."),
+        "answer": ("<strong>Your parent has the right, and so does a representative acting within their "
+                   "authority.</strong> The federal rule for nursing homes that take Medicare or "
+                   "Medicaid says the facility must give the resident access to their personal and "
+                   "medical records &ldquo;upon an oral or written request&rdquo;, &ldquo;within 24 "
+                   "hours (excluding weekends and holidays)&rdquo;, and copies on request &ldquo;and 2 "
+                   "working days advance notice to the facility.&rdquo; The fee may cover only labor, "
+                   "supplies and postage. A son or daughter uses this right as the resident "
+                   "representative, to the extent your parent, the law or a court delegated it."),
+        "sources": srcs("cms_appendix_pp_232", "medicare_your_rights"),
+        "body": [
+            ("The rule, and where it comes from", [
+                "<p>This is 42 CFR 483.10(g)(2), as CMS prints it in its guidance to state surveyors "
+                "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tag surveyors "
+                "cite is F573). It applies to nursing homes that take Medicare or Medicaid. It is not the "
+                "rule for assisted living.</p>",
+                "<ul>"
+                "<li><strong>To see the records:</strong> on an oral or written request, in the form "
+                "and format asked for if it is readily producible (including electronically), otherwise "
+                "in a readable hard copy or another agreed format, &ldquo;within 24 hours (excluding "
+                "weekends and holidays)&rdquo;.</li>"
+                "<li><strong>To get copies:</strong> of the records or any part of them, including in "
+                "electronic form where they are kept electronically, on request and with 2 working "
+                "days&rsquo; advance notice.</li>"
+                "<li><strong>The fee:</strong> the facility &ldquo;may impose a reasonable, cost-based "
+                "fee&rdquo;, covering only labor for copying, supplies for a paper copy or portable "
+                "media, and postage if the copy is mailed. CMS&rsquo;s guidance adds: "
+                "&ldquo;Additional fees for locating the records or typing forms/envelopes may not be "
+                "assessed.&rdquo;</li>"
+                "</ul>",
+                "<p>&ldquo;Records&rdquo; is wider than the medical chart. The rule&rsquo;s definition "
+                "includes all records pertaining to the resident, &ldquo;such as trust fund ledgers "
+                "pertinent to the resident and contracts between the resident and the facility.&rdquo; "
+                "CMS&rsquo;s guidance says: &ldquo;An oral request is sufficient to produce the "
+                "resident&rsquo;s personal and medical record for review.&rdquo;</p>",
+            ]),
+            ("Asking as a son or daughter", [
+                "<p>The right belongs to your parent. Under the same federal rules, a resident who has "
+                "not been found incompetent by a court may designate a representative, and &ldquo;The "
+                "resident representative has the right to exercise the resident&rsquo;s rights to the "
+                "extent those rights are delegated to the representative.&rdquo; For a resident a court "
+                "has found incompetent, the rights are exercised by the representative the court "
+                "appointed, to the extent the court judged necessary. The facility may not extend a "
+                "representative&rsquo;s authority beyond what your parent or the court gave.</p>",
+                "<p>So the practical step is the same in each case: ask in writing (an oral request is "
+                "enough to see the records, but writing gives you a date), say whether you are asking "
+                "for review or for copies, and show what authorizes you, such as a power of attorney "
+                "for health care: see "
+                "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">the Illinois advance "
+                "directive and power of attorney guide</a>. If your parent can still decide, they can "
+                "ask for the records themselves, with you beside them.</p>",
+            ]),
+            ("The general rule for other providers", [
+                "<p>Outside the nursing home rule, Medicare.gov describes the general right to health "
+                "information from providers that bill Medicare: &ldquo;By law, you or your legal "
+                "representative generally have the right to view and/or get copies of your personal "
+                "health information&rdquo;, and &ldquo;it may take up to 30 days to get a "
+                "response.&rdquo; It says that where the information is electronic, your parent can "
+                "have it sent to a third party they choose, such as a family member. The nursing home "
+                "rule above sets shorter times for a nursing home resident.</p>",
+            ]),
+            ("If the home will not give access", [
+                "<p>Ask for the refusal in writing, with the reason. A concern can go to the "
+                "state&rsquo;s inspectors: see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>, and for your parent&rsquo;s other rights, "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">Illinois nursing home "
+                "resident rights</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -16544,6 +16625,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "nursing-home-records-copy-family-illinois": (
+        "Checking a community",
+        "A copy of your parent's nursing home chart?",
+        "How fast a nursing home must let the resident see and copy records, what it may "
+        "charge, and asking as a representative."),
     "nursing-home-fall-notify-family-rule": (
         "Checking a community",
         "A fall in the nursing home: did they have to call?",
