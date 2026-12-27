@@ -760,22 +760,6 @@
    "waiting_for": "His choice (a) or (b) for a desk card to /senior-living-evanston/, in the next package cut."
   },
   {
-   "id": "ACQ-1852",
-   "task": "THE READER'S CHECK OF PULL REQUEST #569 (employment references off general content), before the morning package of 27 Dec. The owner, 26 Dec 2026 19:56 Chicago (owner_decisions 2026-12-27T01:56Z; ops/operator/disclosure-policy.md, section 0). The audit session built #569 itself (branch claude/independent-brand-20261227, three commits): the tour line off 24 general guides and the inspection guide's passage; the tour checklist's footer rewritten inside the PDF; seven sheets regenerated without the tour line. AN INDEPENDENT READER CHECKS, and writes ops/reviews/independent-brand-569.md: (1) every changed guide page and every one of the 14 printables against his words: no name of his employer, no word about where he works, no tour line, no link to the tour request; the default line word for word; (2) the rewritten sentence of the inspection guide ('Run the same searches, read the same records and ask the same questions at every place on your list, including the one you already like best.') says nothing the guide's sources do not bear; (3) NOTHING ELSE CHANGED: index.html, app.js, privacy.html, /assisted-living-evanston/, /senior-living-evanston/, the independent living guide and the licensed-list page are byte for byte as on main (git diff main...claude/independent-brand-20261227 --stat names none of them); (4) the regenerated sheets read as before apart from the footer (each sheet's own test, and the eye). Corrections go onto the branch as the worker's own commits, in the usual form. NOT the reader's to decide: whether a tour line comes back anywhere, or any wording on the pages the owner reviews himself.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "owner",
-   "key": "printables-without-employer-20261227",
-   "priority": 1,
-   "evidence": "pdftotext over the 14 files in _dist/downloads on main 3be5d41 (27 Dec 2026 02:05Z): 8 with the employer's name, 6 without. Owner's words: owner_decisions 2026-12-27T01:56Z.",
-   "expected_tour_acquisition_value": "These sheets are what other organisations are asked to hand out. A line advertising a tour at one community, with 'where the author works', is the first thing a desk that worries about independence would see; the owner has now said it goes.",
-   "executor": "worker (independent reader) and supervising session (merging)",
-   "done_when": "ops/reviews/independent-brand-569.md holds the reader's findings; any correction is on the branch; the supervising session can take #569 into the morning package.",
-   "status": "ready",
-   "found_utc": "2026-12-27T02:11Z",
-   "progress": "27 Dec 2026 02:31Z (audit session): #569 is open; python build-guides.py built; node test.js 840/840; node check-guides.js 12806 passed; all 13 PDF tests and the tour, checklist and arrival-tag browser tests pass on the branch."
-  },
-  {
    "id": "ACQ-1853",
    "task": "JANUARY CHECKLIST POSTS FOR THE CHECKLIST ITSELF. The owner, 26 Dec 2026 19:56 Chicago: 'Stop unnecessarily publicizing where I work.' (owner_decisions 2026-12-27T01:56Z; ops/operator/disclosure-policy.md, section 0; posting rule OP4). FACT: the four checklist posts prepared on 26 Dec (fb-edg-0108-chk, 8 Jan; fb-rp-0114-chk, 14 Jan; fb-wil-0125-chk, 25 Jan; fb-wnk-0127-chk, 27 Jan) lead to the home page's tour section and close with the employment sentence. They are on hold since 27 Dec: a general post does neither, and keeping the sentence is not the repair. DO: rewrite each to land on the checklist PDF (https://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf?ref=<tag>) and to say only what the PDF prints (its rows: licence and inspection record; costs, with the base rate and the rate increase in each of the last three years; if care needs change; staff and daily life, with 'Ask two residents'; one column each for up to three communities). Each keeps its own opening question where the PDF bears it; the twelve questions of the home page are not on the PDF and are not promised. Close with the default line; in the Wilmette and Winnetka groups '#affiliated' before it, as fb-wnk-1229-mc closes; no '#employed', no employer's name. hol-lf-1227-chk and fb-nsh-0102-chk are the pattern. Then python3 ops/operator/disclosure_check.py check --kind fb FILE (the rule of 26 Dec), two readers, status ready again, and the rows of ops/operator/NEXT.md. ALSO, the same hour: every text and template you prepare from now on goes through that check before it is 'ready'; python3 ops/tools/stock_check.py runs it over everything that is. If a check asks for the employment sentence or a tour link anywhere, the check is wrong: say so in the task, do not comply. A desk card for the tour checklist was left out on 26 Dec because the checklist 'needs the employment sentence'; from the day #569 is live it does not.",
    "workstream": "acquisition",
@@ -48066,6 +48050,35 @@
    },
    "lesson": "A card's code must open a page that offers its sheet; check-illinois-inspection-records did not, so the build added the download link there (placed after the tour checklist block: check-guides.js compares the first dl-cta on the page with the homepage's).",
    "done_utc": "2026-12-26T23:12Z"
+  },
+  {
+   "id": "ACQ-1852",
+   "task": "THE READER'S CHECK OF PULL REQUEST #569 (employment references off general content), before the morning package of 27 Dec. The owner, 26 Dec 2026 19:56 Chicago (owner_decisions 2026-12-27T01:56Z; ops/operator/disclosure-policy.md, section 0). The audit session built #569 itself (branch claude/independent-brand-20261227, three commits): the tour line off 24 general guides and the inspection guide's passage; the tour checklist's footer rewritten inside the PDF; seven sheets regenerated without the tour line. AN INDEPENDENT READER CHECKS, and writes ops/reviews/independent-brand-569.md: (1) every changed guide page and every one of the 14 printables against his words: no name of his employer, no word about where he works, no tour line, no link to the tour request; the default line word for word; (2) the rewritten sentence of the inspection guide ('Run the same searches, read the same records and ask the same questions at every place on your list, including the one you already like best.') says nothing the guide's sources do not bear; (3) NOTHING ELSE CHANGED: index.html, app.js, privacy.html, /assisted-living-evanston/, /senior-living-evanston/, the independent living guide and the licensed-list page are byte for byte as on main (git diff main...claude/independent-brand-20261227 --stat names none of them); (4) the regenerated sheets read as before apart from the footer (each sheet's own test, and the eye). Corrections go onto the branch as the worker's own commits, in the usual form. NOT the reader's to decide: whether a tour line comes back anywhere, or any wording on the pages the owner reviews himself.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "owner",
+   "key": "printables-without-employer-20261227",
+   "priority": 1,
+   "evidence": "pdftotext over the 14 files in _dist/downloads on main 3be5d41 (27 Dec 2026 02:05Z): 8 with the employer's name, 6 without. Owner's words: owner_decisions 2026-12-27T01:56Z.",
+   "expected_tour_acquisition_value": "These sheets are what other organisations are asked to hand out. A line advertising a tour at one community, with 'where the author works', is the first thing a desk that worries about independence would see; the owner has now said it goes.",
+   "executor": "worker (independent reader) and supervising session (merging)",
+   "done_when": "ops/reviews/independent-brand-569.md holds the reader's findings; any correction is on the branch; the supervising session can take #569 into the morning package.",
+   "status": "done",
+   "found_utc": "2026-12-27T02:11Z",
+   "progress": "27 Dec 2026 02:31Z (audit session): #569 is open; python build-guides.py built; node test.js 840/840; node check-guides.js 12806 passed; all 13 PDF tests and the tour, checklist and arrival-tag browser tests pass on the branch.",
+   "result": "Reader's check of PR #569 (67e50a5) written to ops/reviews/independent-brand-569.md. 24 guides and all 14 printables: no employer name, no 'where the author works', no tour line, no tour-request link; default line word for word. Inspection-guide sentence holds (advice, no sourced claim). Protected pages untouched (index.html, app.js, privacy.html, /assisted-living-evanston/, /senior-living-evanston/, independent living guide, licensed list). Eight regenerated PDFs differ from main only in the footer. Suites on the branch: build no diff, test.js 840/840, check-guides.js 12806/0, every PDF test passes. Corrections: 0. Two items flagged for the owner, not changed: the site-wide 'Tour questions' nav link (/#tour), and 13 guides' related link to /assisted-living-evanston/.",
+   "verdicts": [
+    "#569: ready for the morning package"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/independent-brand-569.md"
+   },
+   "sources": [
+    "git diff 3be5d41..67e50a5",
+    "pdftotext of _dist/downloads/*.pdf on both sides"
+   ],
+   "done_utc": "2026-12-27T02:34Z"
   }
  ],
  "blocked": [],
@@ -48076,7 +48089,7 @@
   "picked": "none",
   "why": "Worked: calendar look, advance-directive registry recheck (statute unchanged, no launch notice); stopped: no-worthwhile-work; resume: SC read past 27 Dec, owner answer or 12:00Z window"
  },
- "last_verified_action": "ACQ-1826 done 2026-12-26T23:12Z: PR #568 (claude/desk-card-check-a-place-20261226, cut from main 5ff78e1): desk card 'Which place is good?' for check-a-place-yourself.pdf (code to /guides/chec…",
+ "last_verified_action": "ACQ-1852 done 2026-12-27T02:34Z: Reader's check of PR #569 (67e50a5) written to ops/reviews/independent-brand-569.md. 24 guides and all 14 printables: no employer name, no 'where the author wo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49174,16 +49187,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd5zp1gKSy66u8bByN",
-   "utc": "2026-12-27T02:32Z",
+   "utc": "2026-12-27T02:34Z",
    "since_utc": "2026-12-27T02:27Z",
    "stock_ready_start": 65,
    "time_s": {
     "planning": 101,
     "lab: nothing found": 127,
-    "stock: nothing found": 90
+    "stock: nothing found": 90,
+    "tasks": 117
    },
-   "mark_utc": "2026-12-27T02:32:18Z",
-   "productive_min": 2
+   "mark_utc": "2026-12-27T02:34:15Z",
+   "productive_min": 2,
+   "deliverables": [
+    "verification:ops/reviews/independent-brand-569.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-26T20:31Z"
