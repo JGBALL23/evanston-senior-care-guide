@@ -62,3 +62,16 @@ Quotations checked: 6. Claims scope-checked: 25. Scope defects: 1. Corrections r
 Verdict: publish-ready after corrections. The single scope defect (row 3: the FAQ is also silent on stays longer than one year and on other moves) must be corrected first. All quotations, figures, dates and links hold.
 Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
 Corrections applied: drafts 522b3ef, 2026-12-27, cse_014eaiScboASAMpJ8PTKB1Qe (the correction; additions 1 to 3).
+
+## Reader check 2026-12-27
+
+Checked drafts 522b3ef in /tmp/reader-illinois-senior-property-tax-deferral-moving-2. quotecheck: 6 of 6 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 0 unreadable pages. I fetched PIO-64 myself on 2026-12-27 (HTTP 200, footer "PIO-64 - November 2025"). The commit adds no link and changes no quotation. The built page (_dist) has the new text.
+
+- Short answer: "The Department's FAQ does not say the same for assisted living, for a stay longer than one year, or for a move anywhere else, such as to a relative's home; it says only that if the property ceases to qualify, the deferred amount must be repaid within 90 days, so ask the county collector before the move." Source: "Deferrals may continue even if the property is unoccupied because the taxpayer is temporarily residing, for not more than one year, in a nursing or sheltered care home." (What type of property is considered "qualifying property"?) and "If the property ceases to qualify for the program as defined by the statute, the deferred amount must be repaid within 90 days." (When do deferred amounts have to be repaid?). The FAQ has no occurrence of "assisted". Same scope. Correction 1 applied as written.
+- Who qualifies: "If the home is held in a trust, the FAQ says it must be an Illinois land trust with the deferral applicants as its sole beneficiaries." Source: "If a taxpayer is applying for the Tax Deferral Program and the property is being held in a trust, the trust must be an Illinois Land Trust with the deferral applicants being the sole beneficiaries of the trust." (What is a qualifying trust?). Same scope: applicants whose property is held in a trust. Addition 1 applied.
+- When it must be repaid: "...the FAQ says to contact the county collector for the exact settlement amount, and payments go to the collector's office." Source: "Contact the county collector for the exact settlement amount. Payments must be submitted to the county collector's office." (Can payments be made for property taxes and special assessments that are deferred before the property is sold or the property owner dies?). Same scope: anyone paying any part of a deferral. Addition 3 applied.
+- Applying: "A taxpayer may apply each year for that year's bill." Source: "A taxpayer may apply at the county collector's office each year for a deferral of the property taxes and special assessments payable in that year." (Can a taxpayer defer subsequent bills for property taxes and special assessments?). Same scope: each year, that year's bill. The application goes to the county collector, which the same paragraph already says. Addition 2 applied.
+
+Corrections verified
+Reader: agent in cse_014eaiScboASAMpJ8PTKB1Qe
+Corrections verified: 2026-12-27, agent in cse_014eaiScboASAMpJ8PTKB1Qe (522b3ef the correction and additions 1 to 3)
