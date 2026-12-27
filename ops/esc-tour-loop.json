@@ -656,49 +656,34 @@
    "found_utc": "2026-12-27T18:03Z"
   },
   {
-   "id": "ACQ-1873",
-   "task": "CONFIRM ONE COMMIT ON SITE PULL REQUEST #576: be6674b579 on top of 8623cd51b5, the head the reader passed at 18:33Z (ops/reviews/question-line-576.md). The supervising session merges #576 only when this confirmation stands in that file (its evening block of 27 Dec, else the package of 28 Dec). The commit answers the reader's doubts 1 to 7 in wording and touches six files: staged/privacy.html and its copy in _dist, build-guides.py and _dist/sourcing/index.html, check-guides.js, test.js (git diff 8623cd51b5..be6674b579). AN INDEPENDENT READER CHECKS ONLY THIS DIFF and adds a section 'Confirmation of be6674b579' to the review file: (1) NOTHING ELSE CHANGED: the diff touches those six files and no other; the two copies of the notice are byte-identical; a fresh build leaves the tree clean. (2) EACH CHANGED SENTENCE OF THE NOTICE HOLDS AS WRITTEN: (a) 'this site sends nothing, stores nothing and does not count the click': no script acts on a mail link (nav.js reads the address of a clicked link and returns at once unless it starts with '/'), no count file exists for the line; (b) the tally by topic is the only thing written down outside the mailbox: the answering procedure's points 9, 13 and 15; (c) 'Not shared' and the two companies: the mailbox is Google's, the assistant is Anthropic's, and nothing else receives the message under the procedure; (d) deletion: the message goes to the mailbox's trash, 30 days there, then up to 25 days in which Google can restore it for the mailbox's owner, then gone (Google's own help pages for Gmail and for Workspace administrators say so; read them today and give the two addresses); the procedure's point 14 says the same; (e) other mail to the address is handled the same way: the README's mail-watch row. (3) THE SOURCE COMMENT of the notice no longer says that every later step carries the arrival note. (4) THE METHODOLOGY PARAGRAPH on /sourcing/ reads 'answered with AI tools as well' and stands on its own after the paragraph before it. (5) node test.js (867) and node check-guides.js (12,820) on be6674b579, and tools/simple_first_check.mjs once. The reader changes no wording of the notice or of the line: a remaining doubt is written into the review file for the audit session, with the sentence it concerns. Verdict in one line: ready to merge at be6674b579, or not, and why.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "owner",
-   "key": "question-line-reader-confirm-20261227",
-   "priority": 1,
-   "evidence": "Pull request #576: head be6674b579, its description (section 'Changed after the reader's check') and the comment that gives the suites on that head. ops/reviews/question-line-576.md, doubts 1 to 8.",
-   "expected_tour_acquisition_value": "The question line cannot go live without the reader's word on the head that is merged; this is the last step before a family can send the first question.",
-   "executor": "worker (independent reader) and supervising session (merging)",
-   "done_when": "ops/reviews/question-line-576.md carries 'Confirmation of be6674b579' with a one-line verdict, and the supervising session can merge #576 at that head.",
-   "status": "ready",
-   "found_utc": "2026-12-27T18:58Z"
-  },
-  {
-   "id": "ACQ-1876",
-   "task": "Review long-term-care-hospital-ltch-medicare under the review rules",
+   "id": "ACQ-1878",
+   "task": "Verify the corrections to long-term-care-hospital-ltch-medicare",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:long-term-care-hospital-ltch-medicare",
+   "key": "verify:long-term-care-hospital-ltch-medicare:ee2e05a",
    "priority": 1,
-   "evidence": "drafts 73c96ed (build commit, ACQ-1869 row 3 of research/rule-question-build-order-3.md on drafts)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/long-term-care-hospital-ltch-medicare.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-27T19:04Z"
-  },
-  {
-   "id": "ACQ-1877",
-   "task": "Verify the corrections to nursing-home-snf-abn-medicare-notice",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:nursing-home-snf-abn-medicare-notice:4433088",
-   "priority": 1,
-   "evidence": "drafts 4433088, per ops/reviews/nursing-home-snf-abn-medicare-notice.md",
+   "evidence": "drafts ee2e05a, per ops/reviews/long-term-care-hospital-ltch-medicare.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-27T19:05Z"
+   "found_utc": "2026-12-27T19:11Z"
+  },
+  {
+   "id": "ACQ-1879",
+   "task": "Review nursing-home-fall-notify-family-rule under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-home-fall-notify-family-rule",
+   "priority": 1,
+   "evidence": "drafts 3cff207 (build commit, ACQ-1869 row 19 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-home-fall-notify-family-rule.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-27T19:11Z"
   }
  ],
  "completed": [
@@ -48728,6 +48713,69 @@
     "ref": "ops/reviews/nursing-home-snf-abn-medicare-notice.md; correction drafts 4433088"
    },
    "done_utc": "2026-12-27T19:05Z"
+  },
+  {
+   "id": "ACQ-1873",
+   "task": "CONFIRM ONE COMMIT ON SITE PULL REQUEST #576: be6674b579 on top of 8623cd51b5, the head the reader passed at 18:33Z (ops/reviews/question-line-576.md). The supervising session merges #576 only when this confirmation stands in that file (its evening block of 27 Dec, else the package of 28 Dec). The commit answers the reader's doubts 1 to 7 in wording and touches six files: staged/privacy.html and its copy in _dist, build-guides.py and _dist/sourcing/index.html, check-guides.js, test.js (git diff 8623cd51b5..be6674b579). AN INDEPENDENT READER CHECKS ONLY THIS DIFF and adds a section 'Confirmation of be6674b579' to the review file: (1) NOTHING ELSE CHANGED: the diff touches those six files and no other; the two copies of the notice are byte-identical; a fresh build leaves the tree clean. (2) EACH CHANGED SENTENCE OF THE NOTICE HOLDS AS WRITTEN: (a) 'this site sends nothing, stores nothing and does not count the click': no script acts on a mail link (nav.js reads the address of a clicked link and returns at once unless it starts with '/'), no count file exists for the line; (b) the tally by topic is the only thing written down outside the mailbox: the answering procedure's points 9, 13 and 15; (c) 'Not shared' and the two companies: the mailbox is Google's, the assistant is Anthropic's, and nothing else receives the message under the procedure; (d) deletion: the message goes to the mailbox's trash, 30 days there, then up to 25 days in which Google can restore it for the mailbox's owner, then gone (Google's own help pages for Gmail and for Workspace administrators say so; read them today and give the two addresses); the procedure's point 14 says the same; (e) other mail to the address is handled the same way: the README's mail-watch row. (3) THE SOURCE COMMENT of the notice no longer says that every later step carries the arrival note. (4) THE METHODOLOGY PARAGRAPH on /sourcing/ reads 'answered with AI tools as well' and stands on its own after the paragraph before it. (5) node test.js (867) and node check-guides.js (12,820) on be6674b579, and tools/simple_first_check.mjs once. The reader changes no wording of the notice or of the line: a remaining doubt is written into the review file for the audit session, with the sentence it concerns. Verdict in one line: ready to merge at be6674b579, or not, and why.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "owner",
+   "key": "question-line-reader-confirm-20261227",
+   "priority": 1,
+   "evidence": "Pull request #576: head be6674b579, its description (section 'Changed after the reader's check') and the comment that gives the suites on that head. ops/reviews/question-line-576.md, doubts 1 to 8.",
+   "expected_tour_acquisition_value": "The question line cannot go live without the reader's word on the head that is merged; this is the last step before a family can send the first question.",
+   "executor": "worker (independent reader) and supervising session (merging)",
+   "done_when": "ops/reviews/question-line-576.md carries 'Confirmation of be6674b579' with a one-line verdict, and the supervising session can merge #576 at that head.",
+   "status": "done",
+   "found_utc": "2026-12-27T18:58Z",
+   "result": "An independent reader (an agent in this session) checked only the diff 8623cd51b5..be6674b579 of #576. Verdict: NOT READY at be6674b579. Items (1), (3), (4) and (5) pass: only the six named files change, the two notice copies are byte-identical, the build leaves a clean tree, the source comment is fixed, the methodology paragraph reads 'answered with AI tools as well', test.js 867/867, check-guides 12820/0, simple_first 383/383. In (2), (a), (c), (d) and (e) hold; Google's pages were read today: support.google.com/mail/answer/7401 and support.google.com/a/answer/112445. (b) does NOT hold as written: the notice says a tally by topic is the only thing written down outside the mailbox, but the answering procedure's points 14 and 15 also record per-day counts (answered within a working day, passed to the owner, deleted on request, with a dated entry), and points 6 to 8 put the worker's draft, the checked answer file and, for the first month, each question and answer before the owner. The notice and the procedure must say the same thing; which one changes is for the audit session. Six doubts are in the file. Nothing was changed by the reader.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/question-line-576.md, section 'Confirmation of be6674b579'"
+   },
+   "done_utc": "2026-12-27T19:11Z"
+  },
+  {
+   "id": "ACQ-1876",
+   "task": "Review long-term-care-hospital-ltch-medicare under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:long-term-care-hospital-ltch-medicare",
+   "priority": 1,
+   "evidence": "drafts 73c96ed (build commit, ACQ-1869 row 3 of research/rule-question-build-order-3.md on drafts)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/long-term-care-hospital-ltch-medicare.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-27T19:04Z",
+   "result": "An independent reader (an agent in this session) reviewed long-term-care-hospital-ltch-medicare at drafts 73c96ed: 6 of 6 quotations found, 20 claims scope-checked, 1 scope defect, 1 correction. Verdict: publish-ready after corrections. The qualifying-stay sentence is now sourced to Medicare.gov's SNF page and scoped to Medicare Advantage waivers, applied as drafts ee2e05a; suites pass, citations resolve, and quotecheck finds 8 of 8. A verify task is queued. Four recommended additions are open.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/long-term-care-hospital-ltch-medicare.md; correction drafts ee2e05a"
+   },
+   "done_utc": "2026-12-27T19:11Z"
+  },
+  {
+   "id": "ACQ-1877",
+   "task": "Verify the corrections to nursing-home-snf-abn-medicare-notice",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:nursing-home-snf-abn-medicare-notice:4433088",
+   "priority": 1,
+   "evidence": "drafts 4433088, per ops/reviews/nursing-home-snf-abn-medicare-notice.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-27T19:05Z",
+   "result": "An independent reader (an agent in this session) checked the three sentences that drafts 4433088 changed in nursing-home-snf-abn-medicare-notice: each matches its CMS source (the Part A/Part B notice, other insurance, authorized representative), and quotecheck finds 10 of 10. Corrections verified. The page now qualifies for a publish batch; additions A1 to A5 are open.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/nursing-home-snf-abn-medicare-notice.md"
+   },
+   "done_utc": "2026-12-27T19:11Z"
   }
  ],
  "blocked": [],
@@ -48738,7 +48786,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1874 done 2026-12-27T19:05Z: An independent reader (an agent in this session) reviewed nursing-home-snf-abn-medicare-notice at drafts ccaf9cb: 10 of 10 quotations found, 31 claims scope-ch…",
+ "last_verified_action": "ACQ-1877 done 2026-12-27T19:11Z: An independent reader (an agent in this session) checked the three sentences that drafts 4433088 changed in nursing-home-snf-abn-medicare-notice: each matches …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49836,7 +49884,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T19:06Z",
+   "utc": "2026-12-27T19:11Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
    "productive_min": 18,
@@ -49850,14 +49898,17 @@
     "review_packet:ops/reviews/nursing-home-medicaid-what-they-can-charge-illinois.md",
     "verification:ops/reviews/hospital-observation-status-medicare-nursing-home.md (Reader check 2026-12-27; correction draf…",
     "verification:ops/reviews/hospital-observation-status-medicare-nursing-home.md",
-    "review_packet:ops/reviews/nursing-home-snf-abn-medicare-notice.md; correction drafts 4433088"
+    "review_packet:ops/reviews/nursing-home-snf-abn-medicare-notice.md; correction drafts 4433088",
+    "verification:ops/reviews/question-line-576.md, section 'Confirmation of be6674b579'",
+    "review_packet:ops/reviews/long-term-care-hospital-ltch-medicare.md; correction drafts ee2e05a",
+    "verification:ops/reviews/nursing-home-snf-abn-medicare-notice.md"
    ],
    "time_s": {
-    "tasks": 3070,
+    "tasks": 3377,
     "planning": 86,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T19:05:59Z"
+   "mark_utc": "2026-12-27T19:11:06Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"

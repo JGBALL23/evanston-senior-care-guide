@@ -99,3 +99,81 @@ none
 
 Verdict: ready to merge
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+
+## Confirmation of be6674b579, 2026-12-27
+
+Clone of `claude/question-line-20261227` in /tmp/reader-576b. The head is `be6674b5799238cfd7b87ccd0c56766223222232` and its parent is `8623cd51b5b62d82b2d62ecce87fd3e0374ce8ff`. Only `git diff 8623cd51b5..be6674b579` was checked. Nothing in the repository was changed.
+
+### (1) Nothing else changed
+
+- The diff touches exactly six files, and no others: `_dist/privacy.html`, `_dist/sourcing/index.html`, `build-guides.py`, `check-guides.js`, `staged/privacy.html` and `test.js` (82 lines added, 44 removed).
+- `cmp staged/privacy.html _dist/privacy.html` shows the two copies are byte-identical.
+- Both builds exit 0: `python3 -B build-guides.py`, then `python3 -B tools/build_hub.py`. Afterwards `git status --porcelain` is empty, and it is still empty after all three test runs.
+
+### (2) Each changed sentence of the notice
+
+(a) "this site sends nothing, stores nothing and does not count the click, and the link carries no tag": holds.
+- Every served script was read for mail-link handling: the nine `_dist/*.js` files, plus the one inline script on /for-organizations/, which only copies text and handles `button[data-copy]`.
+- None of them contains `mailto`.
+- `nav.js:122-137` is a document-level capture click listener. It reads the clicked link's href and returns at line 127, `if (href.charAt(0) !== "/" || href.charAt(1) === "/") { return; }`, so a mailto link leaves at once.
+- The other document click handlers do not match a mail link:
+  - `app.js:87` matches `a[href^="/?"]`, `:1532` matches `a[href^="/?tour="]`, `:1546` matches `[data-beacon]` and `:1597` matches `a[href^="#"]`.
+  - `paying-nav.js:359` matches `[data-pay-nav-care]`.
+  - `nav.js:46` only closes the menu.
+- Every mail link in `_dist` is a bare `<a href="mailto:...">`: no data-, onclick or ref attribute. There are 161 question-line links with a subject and 164 footer links.
+- No count file exists for the line. `_dist/t/` holds only the funnel files (landed, assessment-*, plan-visit-*, pay-nav-*, guide-choice-* and so on), and `git ls-files` shows nothing for ask or question.
+
+(b) "Outside the mailbox the only thing written down is a tally of how many questions arrived on which topic (for example 'Medicaid: 1'), with nothing in it that identifies you": does NOT hold as written against the procedure.
+- Point 9 ("only counts and topics") and point 13 ("Nothing from the message is copied into a file, a table, a task or any text outside the mailbox") agree with the notice.
+- Point 15 says more is recorded. The record `ops/state.json` key `questions` holds, per day:
+  - the number received and the topic of each,
+  - the number answered within one working day,
+  - the number passed to the owner,
+  - the number deleted on request.
+- Point 14 adds a "deleted on request" entry with the day.
+- None of this identifies anyone, but it is more than "a tally of how many questions arrived on which topic", and the notice says "the only thing".
+- See also doubts 1 and 2 below (points 6, 7 and 8).
+
+(c) "'Not shared' means the guide passes your message to no one else. The two companies ... Google for the mailbox and Anthropic for the assistant ...": holds, with one doubt.
+- The mailbox is Google's: hello@ is the domain mailbox (README mail-watch row, "both mailboxes"). `ops/operator/sender-transition.md:17` says the older Gmail account forwards into the domain mailbox and the domain mailbox forwards nothing back.
+- The reader and the answerer are Claude chats. The operator is the supervising session (README line 5) and the worker only prepares, so Anthropic is the assistant.
+- Under the procedure the only other reader is the person who runs the guide, and the notice says so in its section "If you email a question". Tables get only counts (point 9). [Wording of this line adjusted by the worker for the public-repository check; the finding is unchanged.]
+- I found no step that sends a message's content to Make, Airtable, Netlify or Resend. See doubt 3 on the worker.
+
+(d) Deletion: "the message sits in the trash for 30 days, Google can restore it for the mailbox's owner for up to 25 days more, and after that it is gone for good. Deleting does not reach the assistant's working record...": holds against Google's pages, read today, 2026-12-27, and against procedure point 14, which uses the same 30 + 25 days.
+- https://support.google.com/mail/answer/7401 says deleted messages can be recovered from Trash "Up to 30 days after deletion", and that after that the message is permanently deleted.
+- https://support.google.com/a/answer/112445 redirects to https://knowledge.workspace.google.com/admin/support/troubleshooting/restore-a-users-permanently-deleted-email. That page gives admins "an additional 25 days to restore messages". The period "starts 30 days after a message was deleted". After it, the data "can't be restored by an admin or by Google". With Vault, messages "might be" retrievable beyond the 25 days.
+- See doubt 4.
+
+(e) "Any other message you send to that address, such as a correction or a request to be removed, is handled the same way": holds as to who reads it.
+- The README mail-watch row has the same supervising session read both mailboxes at each check, and send items that need the owner to him.
+- See doubt 5 for what "the same way" covers.
+
+### (3) Source comment
+
+- `staged/privacy.html:99-104` now ends "The sentence that lists the steps carrying the note names both. The confirmed-lead mark stays without a note."
+- `grep -i 'every (later )?step|follows the arrival'` finds nothing in the file. The claim that every later step carries the arrival note is gone.
+
+### (4) Methodology paragraph
+
+- `_dist/sourcing/index.html:93` now reads "Questions that readers email to the guide are answered with AI tools as well. An answer is prepared from the guides’ sourced pages and the public office’s own page, and it names the office to confirm with. A question the tools should not answer goes to the author."
+- It no longer leans on the paragraph before it, about organizations confirming by email. "As well" reads plainly as "like the guides and their checks" from the first paragraph of the section.
+- The same text is in `build-guides.py` (SOURCING_BODY) and is asserted in `check-guides.js:2770`.
+
+### (5) Test runs on be6674b579
+
+- `node test.js`: `867/867 passed`
+- `node check-guides.js`: `  12820 passed, 0 failed   (12820 checks)`
+- `node tools/simple_first_check.mjs`, run once: `383/383 Simple First checks passed`
+
+## Doubts for the audit session
+
+1. "Outside the mailbox the only thing written down is a tally of how many questions arrived on which topic": procedure points 14 and 15 also write down, per day, the number answered within a working day, the number passed to the owner and the number deleted on request, plus a dated "deleted on request" entry. Either the sentence or the procedure needs to change so the two say the same. This is the reason for the verdict below.
+2. Same sentence. Point 8 shows every question and its answer to the owner in the supervising session's message for the first month. Point 7 runs `disclosure_check.py` on the answer text as a FILE. Point 6 lets the worker prepare a draft text. Each of these is text outside the mailbox. Each conflicts with point 13 too, unless it is meant to count as part of "the assistant's working record". The audit should decide whether it is, and say so in the procedure.
+3. "The two companies whose services it uses for its mail": the worker, started by Make, reads the mailboxes (`ops/GROWTH-LOOP.md` item 22) and may prepare drafts. I found no route by which a message's content passes through Make, but nothing here proves that none exists.
+4. "Google can restore it for the mailbox's owner for up to 25 days more, and after that it is gone for good": this is the Workspace admin restore. If Vault retention or a hold is ever turned on for the domain, Google's page says messages "might be" retrievable beyond that, and the sentence would then be wrong. The page does not say what happens when Trash is emptied early. Procedure point 14 treats that as a permanent deletion, and the notice does not mention it.
+5. "Any other message you send to that address ... is handled the same way": the procedure says corrections and removal requests "follow their own rules". A correction, by its nature, leads to a change in a guide and probably to a task or log line outside the mailbox. For organizations' replies, the monitor lines in `ops/cloud.json` already summarize what was asked. If "the same way" is read to include the tally-only promise, it would not hold for corrections.
+6. Outside this diff, not re-judged: `staged/privacy.html:200`, "Three outside companies are involved, and no others", is unchanged. Doubt 5 of the earlier read still stands for it.
+
+Verdict: not ready at be6674b579: the notice says the only thing written down outside the mailbox is a tally of questions by topic, but the answering procedure (points 14 and 15, and points 6 to 8) writes down more, so that sentence does not hold as written
+Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2

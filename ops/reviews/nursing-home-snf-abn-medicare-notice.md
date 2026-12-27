@@ -80,3 +80,17 @@ Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Verdict: publish-ready after corrections (C1 to C3 close three scope defects: the SNF ABN is the notice only for Part A care, out-of-pocket cost applies if there is no other insurance, and only an authorized representative may sign; wording, figures and links are all correct)
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections applied: drafts 4433088, 2026-12-27, cse_014eaiSc2qXwuceBnybbNvx2 (C1 to C3; additions A1 to A5 not applied yet).
+
+## Reader check 2026-12-27
+
+Checked commit 4433088 (branch drafts) in clone /tmp/reader-nursing-home-snf-abn-medicare-notice-v, built page _dist/guides/nursing-home-snf-abn-medicare-notice/index.html. Quotecheck: 10 quotations, 10 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 cited pages, 0 unreadable; both CMS links return 200 today. Old wording ("this notice to people", "A representative may sign") is gone from the page; JSON-LD carries no answer text. Internal links (6 guides, /#assessment, /#paying-nav) all exist on origin/main.
+
+- C1 (Short answer): "CMS says skilled nursing facilities must give people with Original Medicare a notice "in order to transfer potential financial liability" before they provide care Medicare may not pay for because it is not medically reasonable and necessary, or custodial care; for Part A care that notice is the SNF ABN, and for Part B care it is a different form, the ABN (CMS-R-131)." Source S1, heading "FFS SNF ABN": "Skilled Nursing Facilities (SNFs) must issue a notice to Original Medicare (fee for service - FFS) beneficiaries in order to transfer potential financial liability before the SNF provides ..." and "For Part A items and services: SNFs use the SNF ABN as the liability notice. For Part B items and services: SNFs use the Advance Beneficiary Notice of Non-coverage (ABN), Form CMS-R-131." Same scope (Original Medicare; Part A vs Part B); quotation FOUND; Part B form named unquoted and correctly.
+- C2 ("What the form tells you"): "It gives the date from which your parent may have to pay out of pocket if they do not have other insurance that may cover these costs, the reason, and the facility's estimate of the cost per day, item or service." Source S2, body of Form CMS-10055 (2024): "Beginning on , you may have to pay out of pocket for this care if you do not have other insurance that may cover these costs." Same scope (out-of-pocket cost tied to having no other insurance); unquoted paraphrase, accurate.
+- C3 ("Signing for a parent"): "The signature line is for the patient or an authorized representative; it asks the representative to write "(rep)" or "(representative)" next to the signature, and to print their name if the signature is not clearly legible." Source S2, signature block: "Signature of Patient or Authorized Representative*" and "* If a representative signs for the patient, write "(rep)" or "(representative)" next to the signature. If the representative's signature is not clearly legible, the representative's name must be printed."; S3 "4. Signature and Date": "The patient or their authorized representative must sign the signature box ...". Same scope (patient or authorized representative).
+
+Recommended additions A1 to A5 remain unapplied (not defects; no bar to publish-ready).
+Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+Corrections verified
+Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (4433088 C1-C3)
