@@ -36000,6 +36000,84 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "nursing-home-visiting-hours-family-rights",
+        "reviewed": "2026-12-27",
+        "title": "Can the Nursing Home Limit When You Visit Your Parent?",
+        "h1": "Can the nursing home tell us when we may visit our parent?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, family is not held to visiting hours, apart from clinical and safety limits. Your parent decides."),
+        "intent": "nursing home visiting hours family visit anytime 24 hours restrict visitors refuse visit immediate access parent illinois medicare medicaid",
+        "bridge": ("Knowing when you may visit keeps you close; it does not tell you whether this home "
+                   "is still the right place for your parent's care."),
+        "answer": ("<strong>In a nursing home that takes Medicare or Medicaid, generally no for "
+                   "family, but your parent decides.</strong> The federal rule says the facility &ldquo;must "
+                   "provide immediate access to a resident by immediate family and other relatives of "
+                   "the resident, subject to the resident&rsquo;s right to deny or withdraw consent at "
+                   "any time&rdquo;. CMS&rsquo;s guidance to state surveyors adds that family members "
+                   "&ldquo;are not subject to visiting hour limitations or other restrictions not "
+                   "imposed by the resident&rdquo;, except reasonable clinical and safety restrictions "
+                   "based on recommendations of CMS, CDC or the local health department, and that with "
+                   "the resident&rsquo;s consent facilities must provide 24-hour access to other "
+                   "visitors, subject to those restrictions. This page sets out the federal rule; it "
+                   "does not cover Illinois rules or assisted living."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>This is 42 CFR 483.10(f)(4), as CMS prints it in its guidance to state surveyors "
+                "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tags "
+                "surveyors cite are F563 and F564). It applies to nursing homes that take Medicare or "
+                "Medicaid. The rule says: &ldquo;The resident has a right to receive visitors of his or "
+                "her choosing at the time of his or her choosing, subject to the resident&rsquo;s right "
+                "to deny visitation when applicable, and in a manner that does not impose on the rights "
+                "of another resident.&rdquo; It is not the rule for assisted living, and this page does "
+                "not set out Illinois&rsquo;s own visiting rules.</p>",
+            ]),
+            ("Who counts as family", [
+                "<p>CMS says immediate family is not restricted to people related by blood, adoption "
+                "or marriage: &ldquo;Residents have the right to define their family.&rdquo; Staff "
+                "should discuss this with the resident at admission, and with the resident&rsquo;s "
+                "representative if the resident cannot say. The home must also tell each resident of "
+                "the right to receive the visitors they designate, including a spouse, a domestic "
+                "partner, another family member or a friend.</p>",
+            ]),
+            ("What the home may restrict", [
+                "<p>CMS lists examples of reasonable clinical and safety restrictions, including:</p>",
+                "<ul>"
+                "<li>restrictions to prevent the spread of infection or communicable disease; a "
+                "visitor with signs of a transmissible infection should defer the visit;</li>"
+                "<li>keeping the building locked or secured at night, with a system for letting in "
+                "visitors the resident approves;</li>"
+                "<li>denying or supervising access for someone suspected of abusing, exploiting or "
+                "coercing a resident until an investigation is completed, or found to be doing so;</li>"
+                "<li>denying access to people who are inebriated or disruptive, or found to have "
+                "committed criminal acts such as theft.</li>"
+                "</ul>",
+                "<p>The home must have written visitation policies that set out any such restriction "
+                "and the reasons, and must tell each resident, or the representative where "
+                "appropriate, of their visitation rights and those policies. If a late visit would "
+                "disturb a roommate, CMS says staff must find a place other than the room for the "
+                "visit. CMS&rsquo;s examples of noncompliance include: &ldquo;Facility staff restrict "
+                "visitors according to the facility&rsquo;s convenience.&rdquo; They also include "
+                "staff restricting visitors at the wishes of a health care power of attorney who does "
+                "not have the authority to restrict visitation, and posted or handbook visiting hours "
+                "that do not comply with the rule. If limitations are placed on visits, CMS says the "
+                "clinical or safety reasons and the specific individuals the restriction applies to "
+                "must be communicated to the resident or resident representative in a manner they "
+                "understand.</p>",
+            ]),
+            ("If you are kept out", [
+                "<p>Ask to see the home&rsquo;s written visitation policy and the reason for the "
+                "restriction in writing. If that does not settle it, IDPH says: &ldquo;The "
+                "Department&rsquo;s 24-hour a day Nursing Home Hotline (800-252-4343) receives nearly "
+                "19,000 calls and, as a result, staff respond to more than 5,000 complaints.&rdquo; The "
+                "same page also offers a complaint form online and one to download. See "
+                "also <a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint "
+                "about a care facility in Illinois</a> and "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
+                "rights in Illinois</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -36381,6 +36459,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # nursing-home-visiting-hours-family-rights (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-visiting-hours-family-rights": [
+        "nursing-home-room-change-roommate-rights",
+        "nursing-home-doctor-visits-how-often",
+        "illinois-nursing-home-resident-rights"],
     # nursing-home-doctor-visits-how-often (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "nursing-home-doctor-visits-how-often": [
         "polst-nursing-home-illinois-honored",
@@ -39016,6 +39099,11 @@ CARDS = {
         "How often must a doctor see your parent?",
         "In a nursing home that takes Medicare or Medicaid: every 30 days, then every 60, in "
         "person; who may stand in; your own doctor."),
+    "nursing-home-visiting-hours-family-rights": (
+        "Checking a community",
+        "Can the home limit when you visit?",
+        "In a nursing home that takes Medicare or Medicaid: family has immediate access, your "
+        "parent decides, and what the home may restrict."),
 }
 
 
