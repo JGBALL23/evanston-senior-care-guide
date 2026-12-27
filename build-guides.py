@@ -114,6 +114,9 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # POLST in a nursing home (ESCG worker ACQ-1869, 27 Dec 2026).
+    "idph_polst_individuals": ('Illinois Department of Public Health \u2014 POLST Guidance for Individuals',
+                               'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives/polst-guidance-individuals.html'),
     # Illinois Veterans' Homes cost and eligibility (ESCG worker ACQ-1869, 27 Dec 2026).
     "idva_homes_faq": ('Illinois Department of Veterans Affairs \u2014 Veterans Home FAQs',
                        'https://veterans.illinois.gov/services-benefits/homes/homes-faq.html'),
@@ -16349,6 +16352,90 @@ GUIDES = [
                 "contribution would be worked out for your parent&rsquo;s income.</p>",
             ]),
         ],
+    },
+    {
+        "slug": "polst-nursing-home-illinois-honored",
+        "reviewed": "2026-12-27",
+        "title": "Your Parent's POLST and the Nursing Home: Must They Follow It?",
+        "h1": "My parent signed a POLST. Will the nursing home follow it, and can they make it a condition of admission?",
+        "desc": ("IDPH: licensed nursing homes in Illinois must honor a POLST, a copy is generally "
+                 "followed, it never expires, and it cannot be required for admission."),
+        "intent": "polst nursing home illinois honor follow dnr copy photocopy required admission witness expire revoke transfer hospital parent",
+        "bridge": ("A POLST settles what happens in an emergency; it does not settle what everyday "
+                   "care and setting suit your parent now."),
+        "answer": ("<strong>Yes, and no.</strong> The Illinois Department of Public Health says: "
+                   "&ldquo;Illinois licensed hospitals, certain Illinois licensed long-term care "
+                   "facilities such as nursing homes, and Illinois licensed emergency medical services "
+                   "personnel are required by law to honor an IDPH Uniform POLST form.&rdquo; And it "
+                   "says: &ldquo;A POLST form cannot be required as a condition of a person&rsquo;s "
+                   "treatment, care, or admission to any health care facility.&rdquo; IDPH adds that "
+                   "photocopies of a valid form are generally followed and that the form has no "
+                   "expiration date. This page sets out what IDPH says; its page names nursing homes, "
+                   "hospitals and ambulance crews, and it does not say how the rule applies in "
+                   "assisted living."),
+        "sources": srcs("idph_polst_individuals", "idph_adv_directives"),
+        "body": [
+            ("What a POLST is, briefly", [
+                "<p>IDPH calls it &ldquo;a medical order that communicates a patient&rsquo;s advance "
+                "decisions about CPR and life-sustaining treatment.&rdquo; It is completed voluntarily "
+                "by the patient, or their legal representative when applicable, with their health "
+                "care practitioner. For how it fits beside a power of attorney and a living will, "
+                "see <a href=\"/guides/illinois-advance-directive-power-of-attorney/\">advance "
+                "directives and power of attorney in Illinois</a>.</p>",
+            ]),
+            ("At admission", [
+                "<p>IDPH says patients may receive a form when being admitted to a skilled nursing or "
+                "long-term care facility, and that &ldquo;The POLST form is voluntary and cannot be "
+                "required for admission to a facility or to receive care.&rdquo; If your parent "
+                "already has one, bring it, or a copy, to the admission and ask that it be placed in "
+                "the medical record. IDPH says a POLST should be reviewed occasionally, for example "
+                "when the person &ldquo;moves to a nursing home.&rdquo; Its advance directives page "
+                "adds that federal law requires that you be told of your right to make an advance "
+                "directive when you are admitted to a health care facility, and that IDPH makes the "
+                "standard forms, the POLST among them, available to download.</p>",
+            ]),
+            ("Which forms are followed", [
+                "<ul>"
+                "<li><strong>Copies.</strong> &ldquo;Generally, photocopies of a valid IDPH Uniform "
+                "POLST Form are followed.&rdquo;</li>"
+                "<li><strong>Older Illinois forms.</strong> &ldquo;Older versions of the POLST form "
+                "such as the IDPH Uniform DNR or the DNR/POLST Advance Directive will still be "
+                "followed.&rdquo;</li>"
+                "<li><strong>Forms from other states.</strong> IDPH says health care professionals "
+                "should honor the National POLST form and out-of-state forms formally authorized by "
+                "a state or territory, such as a MOLST, MOST or POST.</li>"
+                "<li><strong>No witness needed.</strong> &ldquo;The Signature of a Witness to Consent "
+                "is no longer required by Illinois law and it has been removed from the POLST "
+                "form.&rdquo;</li>"
+                "<li><strong>No expiry.</strong> &ldquo;POLST forms do not have an expiration "
+                "date.&rdquo;</li>"
+                "</ul>",
+            ]),
+            ("When your parent can still speak, and changing it", [
+                "<p>IDPH says the form guides care in an emergency when the patient cannot speak for "
+                "themselves; if the patient can speak at that moment, they are asked what care they "
+                "want and may ask for or decline care that differs from the form. If a legal "
+                "representative wants choices that differ from the form, IDPH says those decisions "
+                "should reflect what the patient would want according to their values and goals.</p>",
+                "<p>The patient, or their legal representative when appropriate, can change or revoke "
+                "it: IDPH gives as examples writing &ldquo;VOID&rdquo; in large letters across the first "
+                "page with the date and a new signature, or destroying the form and all copies, and "
+                "then telling their health care professionals and having the medical record "
+                "updated.</p>",
+            ]),
+            ("A move to the hospital and back", [
+                "<p>IDPH: &ldquo;The POLST form, or a copy of it, should go with the person to the "
+                "next setting, whether it is a hospital, rehabilitation facility, nursing home or "
+                "their own home.&rdquo; At each move, ask the sending staff whether the form went "
+                "with your parent, and keep a copy yourself. IDPH also says that without a POLST, "
+                "CPR should be attempted if a person has no pulse, and all life-sustaining "
+                "treatments will generally be attempted.</p>",
+                "<p>If a home will not follow a valid POLST or insists on one as a condition of "
+                "admission, raise it with the administrator and, if that does not settle it, see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>.</p>",
+            ]),
+        ],
     }
 ]
 
@@ -17169,6 +17256,11 @@ CARDS = {
         "Parent not a U.S. citizen? Medicaid after October 2026",
         "Who stays eligible for federally funded Medicaid, Emergency Medicaid, "
         "and the paused Health Benefits for Immigrant Seniors program."),
+    "polst-nursing-home-illinois-honored": (
+        "Legal and planning",
+        "Will the nursing home follow your parent's POLST?",
+        "Who must honor it, copies and older forms, no witness, no expiry, and why it can never "
+        "be a condition of admission."),
     "illinois-veterans-home-cost-eligibility": (
         "Veterans' benefits",
         "What an Illinois Veterans' Home costs",
