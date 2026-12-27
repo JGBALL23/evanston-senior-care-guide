@@ -1,7 +1,6 @@
 /* PAY PLAN: the content model of the rebuilt payment tool (stage 1 of 3).
-   Brief: ops/proposals/pay-plan-brief-2026-12-12.md (version 2) on the
-   ops/operator-state branch. Evidence for every sentence, figure, phone
-   number and pair: research/pay-plan-evidence.md in this branch.
+   Evidence for every sentence, figure, phone number and pair:
+   research/pay-plan-evidence.md in this repository.
 
    DATA ONLY. Stage 2 builds the tool that reads it. Nothing here asks about
    money: the four questions name a kind of care, a marriage, military
@@ -80,8 +79,8 @@
       ]
     }
   ];
-  /* No fifth question. An age question was weighed (brief: allowed only if
-     it changes the list for a real share of families). The age rules that
+  /* No fifth question. An age question was weighed (it would belong only if
+     it changed the list for a real share of families). The age rules that
      matter here (60 for the Community Care Program, 65 or 22 with a
      disability for Supportive Living, 62 for HUD and HACC housing) sit
      inside each resource's "who qualifies" line instead: nearly every
@@ -89,7 +88,7 @@
      the State's Home Services Program for people under 60: its pages are on
      dhs.state.il.us, not an approved source host (evidence file), so the
      Community Care Program's limits say plainly that someone under 60 is
-     outside it (supervising review, 13 Dec 2026, M8). */
+     outside it. */
 
   const TAGS = {
     open: "Does not look at income or savings",
@@ -115,7 +114,7 @@
       who: "Anyone in Illinois asking for an older adult.",
       does: "Connects you to the local Care Coordination Unit, which does the Community Care Program assessment (help at home, adult day, emergency response), and to meals, caregiver support and a check of other benefits.",
       say: "My mother (or father) needs more help and we are worried about the cost. Can you connect us to the Care Coordination Unit for an assessment, and tell us what else we should check?",
-      /* M4: what to say fits the care chosen; "Not sure" keeps the general script. */
+      /* What to say fits the care chosen; "Not sure" keeps the general script. */
       say_by_care: [
         { care: ["assisted", "memory", "nursing"], say: "My mother (or father) may need assisted living, memory care or a nursing home, and we are worried about the cost. Can you explain Supportive Living, the Medicaid application and any assessment we need?" },
         { care: ["home", "adult_day"], say: "My mother (or father) needs more help at home (or a day program), and we are worried about the cost. Can you connect us to the Care Coordination Unit for a Community Care Program assessment?" }
@@ -148,7 +147,7 @@
       say: "My parent lives in Evanston and needs more help. What local programs should we know about?",
       have: ["The person's Evanston address"],
       guide: "/guides/evanston-who-to-call/",
-      /* S6: the page the number was read on (13 Dec 2026). */
+      /* The page the number was read on (13 Dec 2026). */
       official: "https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/benefit_access_program.php"
     },
     {
@@ -217,7 +216,7 @@
 
   const OUTSIDE_TOOL = "Deciding what to do with a home, savings or an insurance policy is outside this tool. It is a matter for the family and, if they wish, a lawyer or adviser of their own choosing; free legal help, reached through the Senior HelpLine, is one place to start.";
 
-  /* THE RESOURCES. parts = the owner's six: what, fit (the why line is
+  /* THE RESOURCES. parts = six fields: what, fit (the why line is
      composed from `fit` by the tool), helps, worth, qualifies, start. */
   const RESOURCES = [
     /* ---------- already ---------- */
@@ -490,7 +489,7 @@
       name: "Medicare's GUIDE Model for dementia",
       gist: "Care navigation, a support line day and night, caregiver training and, for some, respite.",
       group: "pays", rank: 8, tag: "open", door: "helpline",
-      /* Family walk, 13 Dec: on the main list only when the family chose memory care; otherwise one line under "also". */
+      /* On the main list only when the family chose memory care; otherwise one line under "also". */
       main_requires: { care: ["memory"] },
       also_text: "Medicare's GUIDE Model for people living with dementia who are in Original Medicare (not a Medicare Advantage plan, PACE or hospice) and join a participating program: care navigation, a support line day and night, caregiver training and, for some, respite.",
       show: { care: ["memory", "home", "adult_day", "unsure"], has: ["medicare", "unsure"] },
@@ -511,9 +510,9 @@
       name: "Medicare hospice",
       gist: "For a terminal illness: the hospice team, comfort medicines and equipment where the person lives.",
       group: "pays", rank: 9, tag: "open", door: "helpline",
-      /* Family walk, 13 Dec: no answer says the illness is terminal, so hospice is one line under "also", never a main option. */
+      /* No answer says the illness is terminal, so hospice is one line under "also", never a main option. */
       also_only: true,
-      /* Supervising review, 13 Dec (S3): only for memory care and a nursing home. */
+      /* Only for memory care and a nursing home. */
       also_requires: { care: ["memory", "nursing"] },
       show: { care: ["memory", "nursing"], has: ["medicare", "ma_plan", "unsure"] },
       fit: ["care", "has:medicare"],
@@ -582,15 +581,14 @@
       },
       guide_figures: [],
       guide: "/guides/illinois-family-caregiver-support-program/",
-      /* Round 2, R7: 847-864-3721 read on 13 Dec 2026 on the Department on
+      /* 847-864-3721 was read on 13 Dec 2026 on the Department on
          Aging's Caregiver Resource Centers page (Regions 7-13): "Evanston &
-         Niles Townships North Shore Senior Center - Niles". 15 Dec 2026
-         (ESCG worker ACQ-1126): the center wrote that this listing is not
+         Niles Townships North Shore Senior Center - Niles". On 15 Dec 2026
+         the center said that this listing is not
          accurate (which part, not yet said); the same page, re-read 15 Dec
          2026, gives "Maine, New Trier & Northfield Townships North Shore
          Senior Center 161 Northfield Road ... 847-784-6000" and "All of
-         Suburban Cook County AgeOptions ... 708-383-0258". 15 Dec 2026 (ESCG
-         worker ACQ-1131, owner's yes to nssc.org that day): the center's own
+         Suburban Cook County AgeOptions ... 708-383-0258". The center's own
          caregiver support page (https://www.nssc.org/programs/caregiver-support/,
          read 15 Dec 2026) gives "our Caregiver Support line at 847.784.6041"
          and "caregiversupport@nssc.org". */
@@ -714,7 +712,7 @@
       id: "quote_questions",
       name: "Questions to ask before signing",
       gist: "What to ask a community, so that every charge is in writing before you sign.",
-      /* Round 2, R2: not something a call can check (like what the person
+      /* Not something a call can check (like what the person
          already has): never listed under a call's "Ask for". */
       group: "quote", rank: 1, tag: "open", door: "helpline", no_call: true,
       show: { care: ["assisted", "memory", "unsure"] },
@@ -739,7 +737,7 @@
     { id: "home_mods", text: "Help with a ramp, grab bars or a stair lift.", guide: "/guides/home-modifications-stair-lift-ramp-illinois/", show: { care: ["home", "adult_day", "unsure"] } },
     { id: "respite_evanston", text: "Respite in Evanston: a short stay or a day program so the family caregiver can rest.", guide: "/guides/evanston-respite-care/", show: { care: ["home", "memory", "adult_day", "unsure"] } },
     { id: "dependent_care_credit", text: "The federal credit for child and dependent care expenses: a son or daughter who pays for care so that they can work or look for work, for a parent who is not able to care for themselves and lived with them for more than half the year, may be able to claim it (IRS Publication 503 for 2025 returns sets the dependent and earned income tests). Care outside the home, such as adult day, counts only if the parent regularly spends at least 8 hours each day in the home, and an adult day center that cares for more than six people counts only if it complies with the state and local rules for such centers. Ask a tax preparer; the IRS's free VITA sites generally serve people who make about $70,244 or less (to find one, use the VITA Locator Tool or call 800-906-9887).", guide: null, official: "https://www.irs.gov/publications/p503", show: { care: ["home", "adult_day"] },
-      /* Round 2, R6: every dollar figure in an also row names its page and words. */
+      /* Every dollar figure in an also row names its page and words. */
       figures: [{ figure: "$70,244", page: "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers", words: "People who generally make about $70,244 or less" }] },
     { id: "money_management", text: "The Volunteer Money Management Program: volunteer help with a budget and bills for low-income older adults already in the Community Care Program or with a substantiated Adult Protective Services case, where a local site covers the area. The State's list did not show one reaching Evanston Township, so ask the Senior HelpLine.", guide: "/guides/illinois-money-management-program/", show: { care: ["home", "adult_day", "unsure"] } },
     { id: "pace", text: "PACE (one program for all medical and personal care): Illinois runs it in five regions, and the guide found none of Evanston's zip codes on the State's list; worth re-checking.", guide: "/guides/illinois-pace-program/", show: { care: ["home", "adult_day", "nursing", "unsure"] } },
@@ -765,7 +763,7 @@
 
   /* BEFORE YOU SIGN OR PAY ANYONE: cautions, not advice. */
   const CAUTIONS = [
-    /* Round 2, R1: only where service was not answered "No". */
+    /* Only where service was not answered "No". */
     { id: "va_fee", text: "Accredited Veterans Service Organization representatives and Illinois service officers file VA claims free; ask before paying anyone.", guide: "/guides/va-aid-and-attendance-benefit/", show: { service: ["self", "spouse", "unsure"] } },
     { id: "responsible_party", text: "Read what a \"responsible party\" signature means before signing a nursing home or community contract for someone else.", guide: "/guides/illinois-nursing-home-responsible-party/" },
     { id: "moving_money", text: "Before moving money or property, speak to the free help first: some moves can cost eligibility, and this tool does not advise on them.", guide: "/guides/illinois-medicaid-look-back-period/" }
@@ -791,7 +789,7 @@
   ];
 
   const PRINT = {
-    /* Reader check of e71b74f, P1: the printout carries the site's address,
+    /* The printout carries the site's address,
        and every guide link prints its full address (styles.css). */
     site: "evanstonseniorcareguide.com",
     site_line: "Printed from evanstonseniorcareguide.com, where the six care questions are on the home page and every guide named here can be read.",
@@ -803,17 +801,17 @@
     ]
   };
 
-  /* Supervising review, 13 Dec 2026 (M2, M10): one option open, six "also"
+  /* One option open, six "also"
      rows, five options when the kind of help is "Not sure". */
   const CAPS = { main_list: 8, open_first: 1, calls: 3, also: 6, not_sure_main: 5 };
 
   const NOT_SURE_LINE = "Answer the first question to narrow this list.";
 
-  /* S7: the ombudsman reaches the plans where a bill or a move can be in
+  /* The ombudsman reaches the plans where a bill or a move can be in
      dispute, as one closed row. */
   const DISPUTE = { title: "Free help if a bill or a move is in dispute", door: "ombudsman", show: { care: ["assisted", "memory", "nursing", "rehab"] } };
 
-  /* Family walk, 13 Dec: free tax help is named inside the tax row, never
+  /* Free tax help is named inside the tax row, never
      as one of the plan's calls; after a hospital stay the discharge planner
      is the first call. */
   const CALLS = { not_a_call: ["tce"], first_by_care: { rehab: "discharge" } };

@@ -2705,6 +2705,73 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
   check("the AI disclosure stands on the methodology page and on no other page",
     withTools.length === 1 && withTools[0] === "sourcing/index.html", withTools.slice(0, 6).join(" "));
 
+  /* 2b. THE QUESTION LINE (27 Dec 2026). Every guide carries one invitation
+        to email a question, above its sources: a plain mail link whose
+        subject names the guide. Exact words on every guide. It asks for
+        nothing personal, names no community, carries no tag, no field and
+        no script hook, and says no word about tools (rule 2 above: how
+        answers are made is stated on the methodology page). Its second
+        link is the privacy notice's section on emailed questions. */
+  const ASK_OPEN = '<aside class="bridge bridge--ask">';
+  const askOf = (h) => {
+    const i = h.indexOf(ASK_OPEN);
+    return i === -1 ? "" : h.slice(i, h.indexOf("</aside>", i) + 8);
+  };
+  const ASK_TEXT = "Have a question this page did not answer? Email it to hello@evanstonseniorcareguide.com . " +
+    "You get a free answer by email that points you to the page of this guide or the public office that answers it. " +
+    "No name, medical details or account numbers are needed. An answer is not a decision on eligibility, " +
+    "coverage or savings, and not a diagnosis. The aim is to reply within one working day, so this is not " +
+    "for emergencies. How an emailed question is handled .";
+  const askBad = { count: [], place: [], words: [], links: [], extras: [] };
+  SLUGS.forEach((s) => {
+    const h = page[s];
+    const a = askOf(h);
+    if ((h.match(/<aside class="bridge bridge--ask">/g) || []).length !== 1) { askBad.count.push(s); return; }
+    const iAsk = h.indexOf(ASK_OPEN);
+    const iSrc = h.indexOf('<h2 class="res__h">Sources</h2>');
+    const lastSection = h.lastIndexOf("</section>", iAsk);
+    if (!(iAsk < iSrc && lastSection !== -1 &&
+          /^<\/section>\s*<aside class="bridge bridge--ask">[\s\S]*?<\/aside>\s*<section class="res__block">\s*<h2 class="res__h">Sources<\/h2>/
+            .test(h.slice(lastSection, iSrc + 40)))) { askBad.place.push(s); }
+    if (text(a).trim() !== ASK_TEXT) { askBad.words.push(s); }
+    const hrefs = (a.match(/href="[^"]*"/g) || []);
+    const mail = hrefs[0] || "";
+    if (!(hrefs.length === 2 &&
+          /^href="mailto:hello@evanstonseniorcareguide\.com\?subject=Question%20about%3A%20[A-Za-z0-9%._~!*'()-]+"$/.test(mail) &&
+          hrefs[1] === 'href="/privacy.html#questions"')) { askBad.links.push(s); }
+    if (/<form|<input|<button|onclick|data-|class="btn|[?&](ref|utm_[a-z]+|body|cc|bcc)=|Westminster|\bAI\b/i.test(a)) { askBad.extras.push(s); }
+  });
+  check("question line: exactly one on every guide", askBad.count.length === 0, askBad.count.slice(0, 6).join(" "));
+  check("question line: after the guide's last section and straight above its sources", askBad.place.length === 0, askBad.place.slice(0, 6).join(" "));
+  check("question line: the same words on every guide", askBad.words.length === 0, askBad.words.slice(0, 6).join(" "));
+  check("question line: two links only, a mail link with the guide's title as subject and the privacy section",
+    askBad.links.length === 0, askBad.links.slice(0, 6).join(" "));
+  check("question line: no field, button, tag, script hook, community name or word about tools",
+    askBad.extras.length === 0, askBad.extras.slice(0, 6).join(" "));
+  {
+    const elsewhere = htmlFiles.filter((f) => read(f).indexOf("bridge--ask") !== -1 &&
+      !/^guides\/[^/]+\/index\.html$/.test(rel(f))).map(rel);
+    check("question line: on the guides and on no other page", elsewhere.length === 0, elsewhere.slice(0, 6).join(" "));
+    const subjOf = (s) => decodeURIComponent(((askOf(page[s]).match(/subject=([^"]*)"/) || [])[1]) || "");
+    /* text() leaves an entity it does not know as it stands; one title carries
+       an e with an acute accent, which the mail link holds as the character. */
+    const h1Of = (s) => text((page[s].match(/<h1 class="h2">([\s\S]*?)<\/h1>/) || ["", ""])[1])
+      .replace(/&eacute;/g, "\u00e9").trim();
+    const stray = SLUGS.filter((s) => /&[a-z#0-9]+;/.test(h1Of(s)));
+    check("question line: every character of every title is read before the subjects are compared",
+      stray.length === 0, stray.slice(0, 4).join(" "));
+    const wrongSubj = SLUGS.filter((s) => subjOf(s) !== "Question about: " + h1Of(s));
+    check("question line: the subject is 'Question about: ' and the guide's own title", wrongSubj.length === 0,
+      wrongSubj.slice(0, 4).map((s) => s + " [" + subjOf(s) + "]").join(" "));
+    const priv2 = read(path.join(DIST, "privacy.html"));
+    check("question line: the privacy notice has the section the line links",
+      priv2.indexOf('<h3 class="h3" id="questions">If you email a question</h3>') !== -1);
+    check("methodology page: says how emailed questions are answered",
+      mt.indexOf("Questions that readers email to the guide are answered with AI tools as well. An answer is prepared " +
+        "from the guides’ sourced pages and the public office’s own page, and it names the office to confirm with. " +
+        "A question the tools should not answer goes to the author.") !== -1);
+  }
+
   /* 3. Within easy reach: the page goes by one name everywhere, and every
         guide links it three times (byline, sources, footer). */
   const oldName = htmlFiles.filter((f) => flat(read(f)).indexOf("sourced and checked") !== -1).map(rel);
@@ -2843,6 +2910,100 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     Object.keys(OWN_SERVICE_SOURCES).length === 0 ||
     (mt.indexOf("an organization’s own website is used for that organization’s own service") !== -1 &&
      mt.indexOf("It is never used for a rule, a statistic or a statement of law.") !== -1));
+})();
+
+(function servedCommentsSayWhatTheCodeDoes() {
+  /* Every comment in a served .html, .js or .css file reaches every visitor's
+     browser. A comment there says what the code does and why, in technical
+     terms. It does not say who asked for, decided or reviewed something, and
+     it carries no work-tracking reference: no session id, no task or project
+     id, no pull request number, no review-round label and no path of the
+     operations branch. privacy.html is held out: its source carries one long
+     change-log comment whose rewording is decided apart from this check
+     (a change to that file must leave it byte-identical to
+     staged/privacy.html). */
+  const HELD_OUT = ["privacy.html"];
+  const WORDING = [
+    /\bESCG worker\b/i, /\b(?:audit|supervising|worker|operator) session\b/i, /\bcse_[A-Za-z0-9]{6,}/,
+    /\bACQ-\d+/, /\bPJ\d+\b/, /\bpull request\s*#?\d+/i, /\bPR\s*#\d+/, /\breview PR\b/i,
+    /(?:^|[\s(])ops\//, /\boperator-state\b/, /\bthe owner\b/i, /\bowner['\u2019]s\b/i, /\bJoseph\b/,
+    /\b(?:supervising|independent) review\b/i, /\breader check\b/i, /\bround \d+, R\d/i, /\bfamily walk\b/i,
+    /\bproposal of \d/i, /\bapproved (?:by|fix|fixes|change|changes|on \d)/i, /\b(?:three|two|four|\d+) approved\b/i, /\bworkflow #\d/i, /\bbrief:/i, /\bdrafts branch\b/i, /(?:^|[\s(*])(?:M|S|P|R)\d{1,2}(?:\([a-z]\))?(?=[:),])/,
+  ];
+  /* The comments of a script: a scanner that skips strings, template
+     literals and regular-expression literals, so that "//" inside a URL or
+     a pattern is not taken for a comment. */
+  const jsComments = (src) => {
+    const out = [];
+    let i = 0, prev = "";
+    const n = src.length;
+    while (i < n) {
+      const c = src[i];
+      if (c === "\"" || c === "'" || c === "`") {
+        let j = i + 1;
+        while (j < n && src[j] !== c) { if (src[j] === "\\") j++; j++; }
+        i = j + 1; prev = "a"; continue;
+      }
+      if (src.startsWith("//", i)) {
+        let j = src.indexOf("\n", i); if (j < 0) j = n;
+        out.push(src.slice(i, j)); i = j; continue;
+      }
+      if (src.startsWith("/*", i)) {
+        let j = src.indexOf("*/", i + 2); j = j < 0 ? n : j + 2;
+        out.push(src.slice(i, j)); i = j; continue;
+      }
+      if (c === "/" && (prev === "" || "(,=:[!&|?{};+-*%<>~^".indexOf(prev) !== -1)) {
+        let j = i + 1, cls = false;
+        while (j < n && src[j] !== "\n" && (cls || src[j] !== "/")) {
+          if (src[j] === "\\") j++;
+          else if (src[j] === "[") cls = true;
+          else if (src[j] === "]") cls = false;
+          j++;
+        }
+        i = j + 1; prev = "a"; continue;
+      }
+      if (!/\s/.test(c)) prev = /[A-Za-z0-9_$)\]]/.test(c) ? "a" : c;
+      i++;
+    }
+    return out;
+  };
+  const htmlComments = (src) => (src.match(/<!--[\s\S]*?-->/g) || []);
+  const cssComments = (src) => (src.match(/\/\*[\s\S]*?\*\//g) || []);
+  const offending = (comments) => comments.filter((t) => WORDING.some((re) => re.test(t)));
+  /* The check must be able to fail. */
+  check("served comments: the wording check catches what it is meant to catch",
+    offending(jsComments("const a = 1; /* Sibling share (ESCG worker ACQ-1044). */")).length === 1 &&
+    offending(jsComments("// 12 Dec 2026 (pull request 256, review)\nlet b;")).length === 1 &&
+    offending(jsComments("/* Brief: ops/proposals/x.md */")).length === 1 &&
+    offending(jsComments("/* Round 2, R3: the printed plan */ /* M3: a call */")).length === 2 &&
+    offending(htmlComments("<p>x</p><!-- the owner decided this -->")).length === 1 &&
+    offending(htmlComments("<!-- ==== NAVIGATOR (WORKFLOW #5) ==== -->")).length === 1 &&
+    offending(jsComments("/* Brief: version 2 of the plan */")).length === 1 &&
+    offending(jsComments("/* specification on the drafts branch */")).length === 1 &&
+    offending(jsComments("const u = \"https://x.org/ops/a\"; const r = /ACQ-1/; /* plain note */")).length === 0 &&
+    offending(cssComments(".a { color: red; } /* Pay plan, supervising review round 1 */")).length === 1 &&
+    offending(cssComments(".a { color: red; } /* the bar stays above the fold */")).length === 0 &&
+    offending(jsComments("/* approved by the team */")).length === 1 &&
+    offending(jsComments("/* the three approved here */")).length === 1 &&
+    offending(jsComments("/* not an approved source host */")).length === 0 &&
+    offending(htmlComments("<!-- ============ NAV ============ -->")).length === 0);
+  const walkServed = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walkServed(path.join(d, e.name)) : (/\.(html|js|css)$/.test(e.name) ? [path.join(d, e.name)] : []));
+  const files = walkServed(DIST).map((f) => path.relative(DIST, f).split(path.sep).join("/"))
+    .filter((f) => HELD_OUT.indexOf(f) === -1);
+  const found = [];
+  const scanned = { html: 0, js: 0, css: 0 };
+  files.forEach((f) => {
+    const src = read(path.join(DIST, f));
+    const comments = /\.js$/.test(f) ? jsComments(src) : /\.css$/.test(f) ? cssComments(src) : htmlComments(src);
+    scanned[f.split(".").pop()] += comments.length;
+    offending(comments).forEach((t) => found.push(f + ": " + t.slice(0, 80).replace(/\s+/g, " ")));
+  });
+  check("served comments: the scan reads the comments of styles.css, app.js and index.html",
+    files.indexOf("styles.css") !== -1 && files.indexOf("app.js") !== -1 && files.indexOf("index.html") !== -1 &&
+    scanned.css > 50 && scanned.js > 50 && scanned.html > 5, JSON.stringify(scanned));
+  check("served comments: no comment in a served .html, .js or .css file says who asked, decided or reviewed, or carries a work-tracking reference",
+    files.length > 100 && found.length === 0, found.slice(0, 5).join(" | ") + (found.length > 5 ? " | +" + (found.length - 5) : ""));
 })();
 
 console.log("\n  " + pass + " passed, " + fail + " failed   (" + (pass + fail) + " checks)");

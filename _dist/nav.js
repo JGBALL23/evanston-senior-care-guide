@@ -80,7 +80,7 @@
    only: on the homepage "/#..." links are same-page jumps, and app.js
    handles its own /? links. A link that already carries a
    tag is left alone, and a broken href never breaks the click.
-   12 Dec 2026 (ESCG worker, review PR): ONE EXCEPTION. Nine guides put a
+   12 Dec 2026: ONE EXCEPTION. Nine guides put a
    page tag on the "6 questions" line under the short answer
    (/?ref=g-<guide>#assessment, build-guides.py ANSWER_NEXT). When the
    visitor arrived through a TAGGED link (ref or utm_source: a post, an
