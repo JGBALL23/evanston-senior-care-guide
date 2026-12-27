@@ -36,6 +36,9 @@ import * as wtc from "./who_to_call_sheet.mjs";
 import * as dc from "./discharge_questions_sheet.mjs";
 import * as cap from "./check_a_place_sheet.mjs";
 
+// The tour checklist's check date (see its card below).
+export const TOUR_CHECKED = "11 November 2026";
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://evanstonseniorcareguide.com";
 export const DEFAULT_LINE = "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.";
@@ -82,6 +85,25 @@ export const CARDS = [
     checked: cap.CHECKED,
     good: cap.GOOD_THROUGH,
     basis: "Every line is taken from one of the site\u2019s dated guides, each citing its official sources.",
+  },
+  // 27 Dec 2026 (ESCG worker ACQ-1854): the tour checklist
+  // (senior-living-tour-checklist.pdf). Since #569 its footer is the default
+  // line, with no tour line and no tour link, so its card is a general
+  // printable. The code opens a general guide that offers the checklist
+  // (build-guides.py, TOUR_CHECKLIST), never the home page's tour section.
+  // Checked on: the checklist's own footer says "Checked November 2026"; the
+  // file was made on 11 November 2026 (its PDF creation date, and the date
+  // build-guides.py gives the approved PDF), so the card uses that day.
+  {
+    name: "tour-checklist",
+    question: "We\u2019re touring senior living. What do we ask?",
+    what: "One page of questions to ask at every community you tour, with a column for each of up to three, so the answers can be compared side by side. It names no community and ranks none.",
+    slug: "assisted-living-cost-illinois",
+    ref: "card-tour",
+    sheet: "senior-living-tour-checklist.pdf",
+    checked: TOUR_CHECKED,
+    good: goodThrough(TOUR_CHECKED),
+    basis: "Its questions follow the site\u2019s dated guides, each citing its official sources.",
   },
 ];
 export const cardUrl = (c) => `${SITE}/guides/${c.slug}/?ref=${c.ref}`;

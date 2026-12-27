@@ -341,7 +341,7 @@ def build():
   </section>
 
   <section class="res__block" id="independent-disclosure">
-    <h2 class="res__h">One of these is where I work</h2>
+    <h2 class="res__h">About this guide</h2>
     <p><strong>Disclosure:</strong> I work at Westminster Place, but independently created this guide. This is not Westminster's official website, and I receive no referral fees from Westminster Place. Other communities may suit your family better; the state's facility lookup is a neutral place to find alternatives. If you use this site's tour inquiry form, read its disclosure and consent before sending any details.</p>
     <p>Westminster Place is the only community here with a request form on this guide. Every other link on a card opens that community&rsquo;s own site.</p>
   </section>
@@ -395,7 +395,7 @@ def build():
         approved = re.search(r'<p><strong>Disclosure:</strong>.*?</p>', page, re.S).group(0)
         page = held_once(page, r'<section class="res__block" id="independent-disclosure">.*?</section>',
                          '<section class="res__block" id="independent-disclosure">\n'
-                         '    <h2 class="res__h">Who made this</h2>\n    ' + approved + '\n  </section>')
+                         '    <h2 class="res__h">About this guide</h2>\n    ' + approved + '\n  </section>')
         page = held_once(page, r'<h2 class="res__h">How this list was made, and what is not on it</h2>.*?(?=\n    <ul class="res__list">\n        <li>)',
                          '<h2 class="res__h">How this page was made</h2>\n'
                          '    <p>The counts come from two public lists: the State&rsquo;s licensing lookup for assisted living, and '

@@ -134,6 +134,21 @@ async function fillAndSend(page) {
   check("rendering a result is NOT a form view", count(marks, "plan-visit-form-view") === 0, marks.join(" "));
   check("rendering a result is NOT a Westminster card view", count(marks, "westminster-card-view") === 0);
   check("an assessment visitor never gets the direct-inquiry mark", count(marks, "direct-inquiry-form-view") === 0);
+  /* 27 Dec 2026: the card and the form sit in one row that is closed until the visitor asks. */
+  const row0 = await page.evaluate(() => {
+    const d = document.querySelector("#quiz #ask-tour-row");
+    const vis = (e) => !!e && typeof e.checkVisibility === "function" && e.checkVisibility();
+    return { has: !!d, open: !!d && d.open, summary: d ? d.querySelector("summary").innerText.trim() : null,
+      cardIn: !!d && !!d.querySelector(".wp"), formIn: !!d && !!d.querySelector("#plan-form"),
+      cardOut: document.querySelectorAll("#quiz .wp").length - (d ? d.querySelectorAll(".wp").length : 0),
+      cardSeen: vis(document.querySelector("#quiz .wp")), formSeen: vis(document.querySelector("#plan-form")),
+      shown: Array.from(document.querySelectorAll("#quiz *")).filter((e) => vis(e) && e.children.length === 0).map((e) => e.textContent).join(" ") };
+  });
+  check("the result has one row for the tour, closed", row0.has && !row0.open, JSON.stringify({ has: row0.has, open: row0.open }));
+  check("the row's label is 'Ask about a tour' and nothing more", row0.summary === "Ask about a tour", String(row0.summary));
+  check("the card and the form are inside that row, and nowhere else in the result", row0.cardIn && row0.formIn && row0.cardOut === 0);
+  check("neither the card nor the form is shown until the visitor asks", !row0.cardSeen && !row0.formSeen);
+  check("the result as shown names no community", !/westminster|presbyterian/i.test(row0.shown), (row0.shown.match(/.{0,40}westminster.{0,40}/i) || [""])[0]);
 
   const link = page.locator("#quiz .res__next-tour");
   check("the result carries one button to the tour form", (await link.count()) === 1 &&
@@ -147,6 +162,28 @@ async function fillAndSend(page) {
   check("pressing it brings the form section to the top of the screen, below the bar",
     s.section && s.section.top >= s.navH && s.section.top <= s.navH + 60, `section top ${s.section ? s.section.top : "?"}px, bar ${s.navH}px`);
   check("the result is still there afterwards", s.name === "Assisted Living" && s.level === "assisted", `${s.name} / ${s.level}`);
+  check("pressing it opens the row, and the card states the disclosure",
+    await page.evaluate(() => { const d = document.querySelector("#ask-tour-row"); const c = document.querySelector("#quiz .wp");
+      return !!d && d.open && !!c && c.checkVisibility() && /Full disclosure:\s+I work at Westminster Place/.test(c.innerText.replace(/\s+/g, " ")); }));
+  /* 27 Dec 2026: the label names no community, so what opens under it has to:
+     the community by name and the author's employment, both shown, both
+     before the button that sends anything. */
+  const opened = await page.evaluate(() => {
+    const row = document.querySelector("#ask-tour-row"); const send = row.querySelector("#plan-form .plan__submit");
+    const flat = (e) => (e ? e.innerText.replace(/\s+/g, " ").trim() : "");
+    const before = (e) => !!e && !!send && !!(e.compareDocumentPosition(send) & Node.DOCUMENT_POSITION_FOLLOWING);
+    const seen = (e) => !!e && e.checkVisibility();
+    const name = row.querySelector(".wp__name"), disc = row.querySelector(".wp__disclosure");
+    const h = row.querySelector("#plan-visit .plan__h"), fd = row.querySelector("#plan-visit .plan__disclose");
+    return { name: flat(name), nameOk: seen(name) && before(name), disc: flat(disc), discOk: seen(disc) && before(disc),
+      h: flat(h), hOk: seen(h) && before(h), fd: flat(fd), fdOk: seen(fd) && before(fd), send: seen(send) };
+  });
+  check("opened: the community is named before the send button, in the card and in the form's heading",
+    opened.send && opened.nameOk && opened.name === "Westminster Place" && opened.hOk && opened.h === "Ask Westminster Place about a tour",
+    JSON.stringify([opened.name, opened.h]));
+  check("opened: the author's employment is disclosed before the send button, in the card and in the form",
+    opened.discOk && /I work at Westminster Place/.test(opened.disc) && opened.fdOk && /I work at Westminster Place/.test(opened.fd),
+    JSON.stringify([opened.disc.slice(0, 50), opened.fd.slice(0, 60)]));
   check("a form view is counted exactly when the first field is half on screen",
     count(marks, "plan-visit-form-view") === (s.firstHalfSeen ? 1 : 0),
     `first field ${s.firstHalfSeen ? "on" : "not yet on"} screen, ${count(marks, "plan-visit-form-view")} mark(s)`);
@@ -233,6 +270,7 @@ for (const [label, device] of [["phone", PHONE], ["desktop", DESKTOP]]) {
   await finish(page, ASSISTED);
   check("no observer: a result still counts no form view and no card view",
     count(marks, "plan-visit-form-view") === 0 && count(marks, "westminster-card-view") === 0, marks.join(" "));
+  await page.click("#quiz .res__next-tour"); await settle(page);
   await fillAndSend(page);
   const order = ["plan-visit-form-view", "plan-visit-submitted", "plan-visit-saved"].map((m) => marks.indexOf(m));
   check("no observer: using the form counts as seeing it, before the submit mark",
@@ -241,6 +279,55 @@ for (const [label, device] of [["phone", PHONE], ["desktop", DESKTOP]]) {
   check("no observer: the confirmation is still brought on screen", s.done && s.done.top >= s.navH && s.done.bottom <= s.vh * 0.6,
     `headline ${s.done ? s.done.top : "?"}px`);
   check("no observer: no page error", errors.length === 0, errors.join(" | "));
+  await ctx.close();
+}
+
+/* ---- 4b. THE ROW OPENS BY ITS OWN HEADING TOO, AND ONLY THEN ARE CARD AND FORM COUNTED ---- */
+{
+  const { ctx, page, marks, errors } = await open("/", DESKTOP);
+  await finish(page, ASSISTED);
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)); await settle(page);
+  await page.evaluate(() => window.scrollTo(0, 0)); await settle(page);
+  check("scrolling the whole closed result counts neither the card nor the form",
+    count(marks, "westminster-card-view") === 0 && count(marks, "plan-visit-form-view") === 0, marks.join(" "));
+  await page.locator("#ask-tour-row > summary").scrollIntoViewIfNeeded();
+  await page.click("#ask-tour-row > summary"); await settle(page);
+  check("pressing the row's heading opens it", await page.evaluate(() => document.querySelector("#ask-tour-row").open));
+  await page.evaluate(() => document.querySelector("#quiz .wp").scrollIntoView({ block: "start" })); await settle(page);
+  check("the card is counted once it is open and on screen", count(marks, "westminster-card-view") === 1, `${count(marks, "westminster-card-view")} mark(s)`);
+  await showFirstField(page);
+  check("the form view is counted once its first field is on screen", count(marks, "plan-visit-form-view") === 1);
+  check("the address did not change (no jump was made)", new URL(page.url()).hash !== "#plan-visit", page.url());
+  check("opening by the heading: no page error", errors.length === 0, errors.join(" | "));
+  await ctx.close();
+}
+{
+  const { ctx, page, marks } = await open("/", PHONE);
+  await finish(page, [0, 0, 0, 0, 0, 0], "self");
+  const st = await page.evaluate(() => { const d = document.querySelector("#quiz #ask-tour-row");
+    const vis = (e) => !!e && e.checkVisibility();
+    return { has: !!d, open: !!d && d.open,
+      shown: Array.from(document.querySelectorAll("#quiz *")).filter((e) => vis(e) && e.children.length === 0).map((e) => e.textContent).join(" ") }; });
+  check("the no-need result has the same closed row and names no community", st.has && !st.open && !/westminster|presbyterian/i.test(st.shown));
+  await page.click('#quiz a.il__btn[href="#plan-visit"]'); await settle(page);
+  check("its tour button opens the row", await page.evaluate(() => document.querySelector("#ask-tour-row").open && document.querySelector("#plan-form").checkVisibility()));
+  await ctx.close();
+}
+{
+  const { ctx, page } = await open("/?tour=form#plan-visit", PHONE);
+  await page.waitForSelector("#plan-form"); await settle(page, 700);
+  check("a visitor who came by a tour link gets the form with no row around it",
+    await page.evaluate(() => !document.querySelector("#ask-tour-row") && document.querySelector("#plan-form").checkVisibility()));
+  const direct = await page.evaluate(() => {
+    const send = document.querySelector("#plan-form .plan__submit");
+    const flat = (e) => (e ? e.innerText.replace(/\s+/g, " ").trim() : "");
+    const ok = (e) => !!e && e.checkVisibility() && !!send && !!(e.compareDocumentPosition(send) & Node.DOCUMENT_POSITION_FOLLOWING);
+    const h = document.querySelector("#plan-visit .plan__h"), fd = document.querySelector("#plan-visit .plan__disclose");
+    return { h: flat(h), hOk: ok(h), fd: flat(fd), fdOk: ok(fd) };
+  });
+  check("the form standing alone names the community and discloses the author's employment before the send button",
+    direct.hOk && direct.h === "Ask Westminster Place about a tour" && direct.fdOk && /I work at Westminster Place/.test(direct.fd),
+    JSON.stringify([direct.h, direct.fd.slice(0, 60)]));
   await ctx.close();
 }
 

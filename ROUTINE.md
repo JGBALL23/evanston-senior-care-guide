@@ -123,6 +123,20 @@ read off a government page, not absorbed from a search result.
   `check-guides.js` holds the short list of pages that may; do not add a page to it,
   and do not add an affiliation sentence to make a check pass: change the guide, not
   the check. The same holds for every printable (`tools/test_printables_general.py`).
+- After a result, the card for the one community this guide can pass a request to and
+  the tour form sit in one row that opens when the visitor asks (`tourRow` in `app.js`).
+  Nothing outside that row names a community. `tools/test_tour_reach.mjs` and section 6b
+  of `test.js` hold it; do not move the card or the form out of the row.
+- The row's label is "Ask about a tour". What opens under it names the community and
+  states the author's employment before the send button; the form says both again when
+  it stands alone.
+- A label never carries the author's employment: no link, button, heading, row label,
+  navigation item, page title or description says where the author works, and no
+  sentence uses it to introduce or recommend the guide. It is stated in a sentence of
+  its own, marked as a disclosure, at the place it bears on: a tour prompt, a list that
+  includes that community, the About section of the home page (once). Section 6c of
+  `test.js` and `labelsCarryNoEmployment` in `check-guides.js` hold this for every built
+  page. If a draft fails them, change the label; do not remove a disclosure.
 - No claims about Westminster Place. No invented local figures. No marketing
   language. Plain British-English prose, matching the existing guides.
 

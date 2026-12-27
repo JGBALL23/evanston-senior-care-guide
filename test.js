@@ -790,11 +790,75 @@ check("the operator-blog cost source is retired",
   check('retired cost figure absent: "' + stale + '"', COSTS_JSON.indexOf(stale) === -1);
 });
 
-/* 6. STATEWIDE COSTS ARE NEVER PRESENTED AS WESTMINSTER PRICES. */
-check("result cost block carries the Westminster disclaimer",
-  appShown.indexOf("do not represent westminster place&rsquo;s actual") !== -1);
+/* 6. STATEWIDE COSTS ARE NEVER PRESENTED AS A COMMUNITY'S PRICES.
+   27 Dec 2026: the line says "any community" where it named one; what it
+   guards is unchanged. */
+check("result cost block carries the statewide disclaimer",
+  appShown.indexOf("do not represent any community&rsquo;s actual") !== -1);
 check("cost section on the page carries the same disclaimer",
-  pageSrc.indexOf("do not represent westminster place&rsquo;s actual rates") !== -1);
+  pageSrc.indexOf("do not represent any community&rsquo;s actual rates") !== -1);
+check("neither cost line names a community",
+  !/do not represent westminster/.test(appShown) && !/do not represent westminster/.test(pageSrc));
+
+/* 6b. 27 Dec 2026: WHERE THE HOME PAGE AND THE RESULT NAME A COMMUNITY.
+   The home page names Westminster Place in three places and no more: once
+   under "Who made this", in the methodology's note on what the tour form
+   does with a visitor's details, and in the footer. After a result the
+   card and the form sit in one row that opens when asked for
+   (tools/test_tour_reach.mjs checks what a visitor sees). */
+check("the home page names Westminster Place five times, in the three places that need it",
+  (pageSrc.match(/westminster/g) || []).length === 5, String((pageSrc.match(/westminster/g) || []).length));
+/* The About section: one disclosure, worded as a disclosure. The home page
+   says nowhere else where the author works, and no label on it does. */
+check("the About section discloses the author's employment once, labelled as a disclosure",
+  (pageSrc.match(/works at westminster place/g) || []).length === 1 &&
+  /<p class="about__disclosure"> <strong>disclosure:<\/strong> its author works at westminster place, a senior living community in evanston\. tour requests on this site are for that community only\. <\/p>/.test(pageSrc));
+check("the home page speaks of the author's employment nowhere else",
+  !/\bi work\b|where i work|the place i work|the one i work at|work at one of them/.test(pageSrc));
+check("the About section opens on the guide, with the default line word for word",
+  /<h2 class="h2">how this guide is run and funded<\/h2> <p class="about__lead"> evanston senior care guide is an independent educational resource and currently receives no referral fees or commissions\. <\/p>/.test(pageSrc));
+check("the About section carries no story and no defence",
+  pageSrc.indexOf("pretend") === -1 && pageSrc.indexOf("nothing for sale") === -1 && pageSrc.indexOf("kept watching families") === -1);
+check("the tour row's label is 'Ask about a tour'",
+  appSrcRaw.indexOf('<summary><h4 class="res__h">Ask about a tour</h4></summary>') !== -1 &&
+  appSrcRaw.indexOf("community where I work") === -1);
+
+/* 6c. 27 Dec 2026: A LABEL NEVER CARRIES THE AUTHOR'S EMPLOYMENT. A link, a
+   button, a heading, a row's label, the page title and its descriptions say
+   what they open or describe. Where the author works is said in a sentence
+   of its own, as a disclosure, at the place it bears on. This holds the home
+   page and every template in app.js; check-guides.js holds every built page. */
+(function labelsCarryNoEmployment() {
+  const EMPLOY = /\bi work\b|where i work|where (?:he|she|the author|the person who runs this guide) works|(?:author|guide|\bhe|\bshe|\bi) works? (?:at|there)|my employer|employee of westminster|employment relationship/i;
+  const bad = [];
+  [["index.html", require("fs").readFileSync("index.html", "utf8")], ["app.js", appSrcRaw]].forEach(([name, text]) => {
+    const t = text.replace(/<!--[\s\S]*?-->/g, "");
+    const re = /<(a|button|summary|h1|h2|h3|h4|title|label)\b[^>]*>([\s\S]*?)<\/\1>/gi;
+    let m;
+    while ((m = re.exec(t))) {
+      const words = m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+      if (EMPLOY.test(words)) bad.push(name + " <" + m[1] + "> " + words.slice(0, 60));
+    }
+    (t.match(/<meta[^>]+content="[^"]*"/gi) || []).forEach((x) => { if (EMPLOY.test(x)) bad.push(name + " meta " + x.slice(0, 60)); });
+  });
+  check("no link, button, heading, row label, title or description carries the author's employment",
+    bad.length === 0, bad.slice(0, 3).join(" | "));
+  check("that check can fail (it sees the old label)",
+    EMPLOY.test("Ask about a tour at the community where I work") && EMPLOY.test("One of these is where I work") &&
+    !EMPLOY.test("Ask about a tour") && !EMPLOY.test("How this guide is run and funded"));
+})();
+check("the tour-questions section carries no tour line",
+  pageSrc.indexOf("tour-ask") === -1 && pageSrc.indexOf("ask about a tour here") === -1);
+check("the card is drawn only inside the tour row, in both results",
+  (appSrcRaw.match(/<div class="wp">/g) || []).length === 2 &&
+  (appSrcRaw.match(/tourRow\(`\s*<div class="wp">/g) || []).length === 2,
+  String((appSrcRaw.match(/<div class="wp">/g) || []).length));
+check("the tour row is closed until it is opened",
+  appSrcRaw.indexOf('<details class="more" id="ask-tour-row">') !== -1 &&
+  !/<details[^>]*id="ask-tour-row"[^>]*\bopen\b/.test(appSrcRaw));
+check("the general parts of a result name no community",
+  appSrcRaw.indexOf("at Westminster Place\n              or anywhere else") === -1 &&
+  appSrcRaw.indexOf("Westminster Place too") === -1);
 /* The engine must still name no community: the disclaimer lives in the
    templates, never in assessment.js. */
 check("the cost data itself names no community",
@@ -1855,12 +1919,16 @@ check("the one live consent is required on the server",
     check('visit guidance makes no claim: "' + claim + '"',
       vgLower.indexOf(claim) === -1);
   });
+  /* 27 Dec 2026: the visit guidance names no community and no team; the team
+     for each level is named in the card, which opens when asked for. */
   check("the guidance is framed as true anywhere, not only here",
-  src.indexOf("or anywhere else you look") !== -1);
+  src.indexOf("shows you, wherever you look") !== -1 && src.indexOf("at Westminster Place\n              or anywhere") === -1);
   check("the guidance tells families to reuse it elsewhere",
   src.indexOf("just as well somewhere else") !== -1);
-  check("every level routes its questions to a named team",
-    src.indexOf("Worth asking the ${esc(line.label)} team") !== -1);
+  check("the visit guidance names no team; the card routes each level to its named team",
+    src.indexOf("Worth asking on the visit") !== -1 &&
+    src.indexOf("Worth asking the ${esc(line.label)} team") === -1 &&
+    src.indexOf("Yours would be <strong>${esc(line.label)}</strong>") !== -1);
 
   /* The consent sentence and the checkbox must still be identical, and
      the version must have moved with the wording. */
