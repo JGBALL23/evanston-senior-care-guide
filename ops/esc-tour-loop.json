@@ -50730,17 +50730,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdzYvW9x7Knqvx7joa",
-   "utc": "2026-12-27T21:38Z",
+   "utc": "2026-12-27T21:40Z",
    "since_utc": "2026-12-27T21:34Z",
    "stock_ready_start": 65,
    "time_s": {
     "monitor": 187,
-    "tasks": 93
+    "tasks": 93,
+    "lab: nothing found": 103
    },
-   "mark_utc": "2026-12-27T21:38:40Z",
+   "mark_utc": "2026-12-27T21:40:23Z",
    "deliverables": [
     "verification:live.json 205e64c"
-   ]
+   ],
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
@@ -83655,10 +83657,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-26T22:32Z",
-     "run": "cse_014eaiSdBPkdUxWcgiu3UtRP",
+     "last_utc": "2026-12-27T21:40Z",
+     "run": "cse_014eaiSdzYvW9x7Knqvx7joa",
      "project": null,
-     "result": "Lab look, competitors lens, 26 Dec 2026, about 22:50Z (cse_014eaiSdBPkdUxWcgiu3UtRP). Question of my own inside the lens, from the launch payload's Search Console rows (23 Nov to 20 Dec): the local decision query with the most impressions is \"assisted living cost evanston il\", with 47 impressions at position 72.9; /assisted-living-evanston/ has 313 impressions at 72.7. FACT, web search today: the top results are directories (seniorliving.org, caring.com, seniorly.com, aplaceformom.com, a pages.dev aggregator). Each gives an Evanston average or starting price with its own method (from $3,930 t…",
+     "result": "Lens competitors, read 27 Dec 2026 22:0xZ as a family would: the Evanston assisted-living pages of two paid-referral directories (aplaceformom.com and seniorly.com; caring.com answered 403). What visibly brings them families at the moment of choosing: (1) a starting monthly price beside every community (\"From $4,295/mo\", \"Get pricing\", \"pricing promotion expiring soon\"); (2) a first question about budget (\"above or below $1,500 a month?\") that leads straight to a free adviser's call; (3) review counts on every card; (4) \"schedule tours\" as the adviser's job. Does the guide lack them, and can …",
      "marker": null
     },
     "markets": {
@@ -83726,6 +83728,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-27T21:40Z",
+     "run": "cse_014eaiSdzYvW9x7Knqvx7joa",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens competitors, read 27 Dec 2026 22:0xZ as a family would: the Evanston assisted-living pages of two paid-referral directories (aplaceformom.com and seniorly.com; caring.com answered 403). What visibly brings them families at the moment of choosing: (1) a starting monthly price beside every community (\"From $4,295/mo\", \"Get pricing\", \"pricing promotion expiring soon\"); (2) a first question about budget (\"above or below $1,500 a month?\") that leads straight to a free adviser's call; (3) review counts on every card; (4) \"schedule tours\" as the adviser's job. Does the guide lack them, and can it do them inside the limits? (1) needs named communities and their prices: the community pages are held for the owner (owner_review_needed line D), the guide never ranks or recommends communities, and it prints no Westminster Place prices, so it is not the worker's to build. (2) changes what the site collects (a budget answer), which the worker never changes or proposes. (3) reviews are not the guide's to collect or show. (4) is an adviser service, which only the owner can decide on (ledger MODEL). The guide already has the honest form of the rest: a cost guide with official figures, the six questions and the tour form. Result: an empty sprint, said plainly. Nothing was built. What would reopen it: a yes on line D (the community pages, which could then carry each community's own published starting price where the community prints one), or a decision on MODEL."
+    },
     {
      "utc": "2026-12-27T18:28Z",
      "run": "cse_014eaiSc2qXwuceBnybbNvx2",
@@ -84459,18 +84473,6 @@
      "minutes": 0,
      "quick": true,
      "result": "LENS conversion, 24 Dec 15:4xZ. Source chosen: email. In Netlify's last 24 h (browser, URLs with query) the commonest tagged landings were the holiday follow-ups on /guides/noticed-changes-in-parent-holiday-visit/ (hol-fu-bgpd-ss 8, hol-fu-apda-il 8, hol-fu-oflaw 5 requests) and em-1214b (levels-of-care 6, home-care-or-assisted-living 6); ?tour=form had 2 browser requests. Walked the holiday-visit page with Playwright at 390 px and 1280 px today (live, 200): page 12,361 px tall on a phone; tour links only in the nav (/#tour) and at 9,173 px (74% down) via the holiday-week touring guide; the calendar reminder for January tours at 9,708 px; assessment in the nav and the footer card. FACT: the page's reader is at the noticing stage (doctor's memory check, senior helpline), and the follow-up emails went to organisations, so these landings are most likely staff checking the page, not families choosing. Nothing on the path is clearly at fault, so nothing was built. One small gap (HYPOTHESIS, low value now): the memory-check section does not link /guides/dementia-evaluation-parent-illinois/; the page is seasonal and its season ends this week, so a change cannot be read before it stops mattering. WHAT WOULD BE ENOUGH: the ask is judged at the owner's reviews of 25, 50 and 100 genuine tour-form views; at one or two requests per 100 visitors, about 150 family visitors from one source are needed before that source's ask can be judged. Doubling email landings moves visitors, not tour-form views, while the landings are organisations' staff."
-    },
-    {
-     "utc": "2026-12-24T14:32Z",
-     "run": "cse_014eaiSdMANcYEwcJLcakuHB",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "quick": true,
-     "result": "Lab look 24 Dec 2026, lens channels, own question: are there families near Evanston who must choose care now because a home is closing (closure watch, last read 14 Dec)? Sources read today: patch.com (8 town editions), evanstonnow.com, evanstonroundtable.com, journal-topics.com, getstarpro.com deactivated-homes list (updated 2 Dec 2026), data.cms.gov (429). Candidates weighed: (1) an operator packet sending the live closing guide to the ombudsman and township serving a closing home: no closing found, so nothing to send; (2) a correction if a live guide named the Evanston mental-health drop-in service that closes 29 Dec: no page on main or drafts names it, so no defect; (3) a home sold and rebranded in Mar 2026: no resident moves reported, snippet only. Verdict: empty sprint. Nothing passes; WATCH kept, recorded in ops/research/closure-watch-2026-12-13.md. Reopens on the CMS change-of-ownership file of about mid-Jan 2027 or news of a closing."
     }
    ],
    "lenses": [
@@ -84621,9 +84623,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-27T18:28Z",
+    "last_utc": "2026-12-27T21:40Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
