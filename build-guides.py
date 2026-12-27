@@ -172,6 +172,11 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # Ported from drafts with illinois-senior-property-tax-deferral-moving (ESCG worker ACQ-1890, 27 Dec 2026).
+    "idor_pio64": ('Illinois Department of Revenue \u2014 Senior Citizens Real Estate Tax Deferral Program FAQs (PIO-64, November 2025)',
+                   'https://tax.illinois.gov/research/publications/pio-64.html'),
+    "idor_sctd_info": ('Illinois Department of Revenue \u2014 Senior Citizens Real Estate Tax Deferral Program Information (forms)',
+                       'https://tax.illinois.gov/localgovernments/localtaxallocation/sctd-info.html'),
     # Nursing home staffing hours and nurses at night (ESCG worker ACQ-1869, 27 Dec 2026).
     "il_77iac_300_1230": ('77 Ill. Adm. Code 300.1230 \u2014 Direct Care Staffing (IDPH rule for skilled nursing and intermediate care facilities)',
                           'https://ftp.ilga.gov/JCAR/AdminCode/077/077003000F12300R.html'),
@@ -36686,7 +36691,85 @@ GUIDES = [
                 "staffing at night</a>.</p>",
             ]),
         ],
-    }
+    },
+    {
+        "slug": "illinois-senior-property-tax-deferral-moving",
+        "reviewed": "2026-12-27",
+        "title": "Illinois Senior Property Tax Deferral: Putting Off Taxes Until a Sale",
+        "h1": "Could our parent put off their Illinois property taxes until the house is sold, even after a move?",
+        "desc": ("Illinois's tax deferral for owners 65 and older: a loan at 3% against the home, "
+                 "repaid on sale, and what a stay in a nursing home does to it."),
+        "intent": "illinois senior citizens real estate tax deferral program parent property tax defer until sold nursing home moved lien 3 percent income limit 2026 il-1017 county collector",
+        "bridge": ("Deferring a tax bill can free money for care; it does not tell you which kind of "
+                   "care your parent needs."),
+        "answer": ("<strong>Possibly, if your parent qualifies each year, and it is a loan, not a "
+                   "discount.</strong> The Illinois Department of Revenue says the program lets "
+                   "qualified seniors &ldquo;defer all or part of their property tax and special "
+                   "assessment payments on their principal residences.&rdquo; It is &ldquo;similar to a "
+                   "loan against the property&rsquo;s market value&rdquo;: the State pays the bill, "
+                   "charges 3% simple interest (for the 2023 tax year and after) and files a lien. "
+                   "Deferred amounts must be repaid immediately on sale or transfer, or within one year "
+                   "of the taxpayer&rsquo;s death. On a move, the Department says: &ldquo;Deferrals may "
+                   "continue even if the property is unoccupied because the taxpayer is temporarily "
+                   "residing, for not more than one year, in a nursing or sheltered care home.&rdquo; The "
+                   "Department&rsquo;s FAQ does not say the same for assisted living, for a stay longer "
+                   "than one year, or for a move anywhere else, such as to a relative&rsquo;s home; it "
+                   "says only that if the property ceases to qualify, the deferred amount must be repaid "
+                   "within 90 days, so ask the county collector before the move."),
+        "sources": srcs("idor_pio64", "idor_sctd_info"),
+        "body": [
+            ("Who qualifies, each year", [
+                "<p>The Department&rsquo;s FAQ (PIO-64, November 2025) lists qualifications that must "
+                "all be met each year, including:</p>",
+                "<ul>"
+                "<li>age 65 by June 1 of the year the application is filed;</li>"
+                "<li>total annual household income of no more than $75,000 in the 2025 tax year, "
+                "$77,000 in the 2026 tax year and $79,000 in the 2027 tax year and after;</li>"
+                "<li>owned and occupied the property as a residence for at least the last three years, "
+                "except for periods temporarily spent in a licensed facility as defined in the Nursing "
+                "Home Care Act (including a sheltered care home);</li>"
+                "<li>no delinquent property taxes or special assessments, and adequate insurance "
+                "against fire or casualty loss.</li>"
+                "</ul>",
+                "<p>The property must not be income-producing, so check with the county collector "
+                "before renting out a house your parent has left. If the home is held in a trust, the "
+                "FAQ says it must be an Illinois land trust with the deferral applicants as its sole "
+                "beneficiaries.</p>",
+            ]),
+            ("How much, and the cost", [
+                "<p>&ldquo;The maximum deferral each year is limited to $7,500.00.&rdquo; The maximum "
+                "that can be deferred in total, including interest and lien fees, is 80 percent of the "
+                "taxpayer&rsquo;s equity interest in the property. The Department&rsquo;s example: a "
+                "$2,000 tax amount deferred for one year would carry $60 of interest, $120 at the end "
+                "of the second year, and so on. For tax years 2022 and prior, interest continues at six "
+                "percent.</p>",
+            ]),
+            ("When it must be repaid", [
+                "<ul>"
+                "<li>immediately on the sale or transfer of the property;</li>"
+                "<li>within one year of the taxpayer&rsquo;s death;</li>"
+                "<li>within 90 days if the property ceases to qualify.</li>"
+                "</ul>",
+                "<p>The Department adds that a surviving spouse who is at least 55 may continue the "
+                "deferral within six months of the taxpayer&rsquo;s death, and: &ldquo;No sale or "
+                "transfer of property may be legally closed and recorded until all deferred amounts "
+                "have been paid.&rdquo; Any portion can be paid at any time, including by qualifying "
+                "relatives or heirs if the taxpayer does not object. For the payoff amount, the "
+                "Department&rsquo;s program information page links Form PTAX-1306, the payoff request, "
+                "and Form PTAX-1305 for a payment and lien release; the FAQ says to contact the county "
+                "collector for the exact settlement amount, and payments go to the collector&rsquo;s "
+                "office.</p>",
+            ]),
+            ("Applying", [
+                "<p>Applications go to the county collector, on Form IL-1017 and the agreement Form IL-1018. &ldquo;The annual filing period for "
+                "this program is January 1 through March 1.&rdquo; A taxpayer may apply each year for "
+                "that year&rsquo;s bill. The county collector approves or "
+                "denies applications. The exemptions on the same house are separate: see "
+                "<a href=\"/guides/independent-living-evanston/\">independent living in "
+                "Evanston</a>, which covers the senior exemptions when a parent moves.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -37068,6 +37151,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # illinois-senior-property-tax-deferral-moving (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "illinois-senior-property-tax-deferral-moving": [
+        "independent-living-evanston",
+        "selling-parents-house-illinois-medicaid",
+        "illinois-veterans-home-cost-eligibility"],
     # illinois-nursing-home-staffing-hours-night-nurse (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "illinois-nursing-home-staffing-hours-night-nurse": [
         "assisted-living-staffing-night-illinois",
@@ -37077,7 +37165,7 @@ RELATED = {
     "illinois-medicaid-spouse-at-home-ask-for-more": [
         "illinois-medicaid-long-term-care",
         "illinois-medicaid-denied-appeal",
-        "nursing-home-medicaid-what-they-can-charge-illinois"],
+        "illinois-senior-property-tax-deferral-moving"],
     # medicare-hospice-stop-switch-discharge (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "medicare-hospice-stop-switch-discharge": [
         "medicare-hospice-benefit-explained",
@@ -37091,7 +37179,7 @@ RELATED = {
     # illinois-veterans-home-cost-eligibility (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "illinois-veterans-home-cost-eligibility": [
         "va-nursing-home-and-respite-care",
-        "va-aid-and-attendance-benefit",
+        "illinois-senior-property-tax-deferral-moving",
         "nursing-home-charges-notice-refund-after-death"],
     # polst-nursing-home-illinois-honored (ported 27 Dec 2026, ESCG worker ACQ-1890).
     "polst-nursing-home-illinois-honored": [
@@ -39783,6 +39871,11 @@ CARDS = {
         "Nursing home staffing hours and nurses at night",
         "Illinois's 3.8 and 2.5 hours a day, the federal nurse rules, and the staffing a home "
         "must post each shift."),
+    "illinois-senior-property-tax-deferral-moving": (
+        "Costs",
+        "Put off property taxes until the house sells?",
+        "Illinois's deferral for owners 65 and older: the income limits, 3% interest, repayment "
+        "on sale, and a nursing home stay."),
 }
 
 
