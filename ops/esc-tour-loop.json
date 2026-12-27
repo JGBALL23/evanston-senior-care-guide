@@ -686,19 +686,19 @@
    "found_utc": "2026-12-27T19:00Z"
   },
   {
-   "id": "ACQ-1875",
-   "task": "Verify the corrections to hospital-observation-status-medicare-nursing-home",
+   "id": "ACQ-1876",
+   "task": "Review long-term-care-hospital-ltch-medicare under the review rules",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:hospital-observation-status-medicare-nursing-home:39ad2f2",
+   "key": "review:long-term-care-hospital-ltch-medicare",
    "priority": 1,
-   "evidence": "drafts 39ad2f2, per ops/reviews/hospital-observation-status-medicare-nursing-home.md",
+   "evidence": "drafts 73c96ed (build commit, ACQ-1869 row 3 of research/rule-question-build-order-3.md on drafts)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "packet at ops/reviews/long-term-care-hospital-ltch-medicare.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-27T19:00Z"
+   "found_utc": "2026-12-27T19:04Z"
   }
  ],
  "completed": [
@@ -48685,6 +48685,28 @@
     "ref": "ops/reviews/hospital-observation-status-medicare-nursing-home.md (Reader check 2026-12-27; correction drafts 39ad2f2)"
    },
    "done_utc": "2026-12-27T19:00Z"
+  },
+  {
+   "id": "ACQ-1875",
+   "task": "Verify the corrections to hospital-observation-status-medicare-nursing-home",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:hospital-observation-status-medicare-nursing-home:39ad2f2",
+   "priority": 1,
+   "evidence": "drafts 39ad2f2, per ops/reviews/hospital-observation-status-medicare-nursing-home.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-27T19:00Z",
+   "result": "An independent reader (an agent in this session) checked the one sentence that drafts 39ad2f2 changed. The list of SNF conditions now covers all seven on Medicare.gov's 'Who's eligible' list, the source was read today, quotecheck finds 15 of 15, and the scope is the same. Corrections verified. With C1 to C3 verified at 0f23970, the page qualifies for a publish batch ('publish-ready after corrections' with 'Corrections verified'). Recommended additions A1 to A5 are still open.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/hospital-observation-status-medicare-nursing-home.md"
+   },
+   "done_utc": "2026-12-27T19:03Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -48695,7 +48717,7 @@
   "picked": "ACQ-1856 done; ACQ-1863 done; ACQ-1864 done",
   "why": "Worked: review PRs #574 and #575 (served script and stylesheet comments, a check, reader-verified) and SC5 recheck; stopped: no-worthwhile-work; resume: line F or channel-tag PR, or a new Search Console read"
  },
- "last_verified_action": "ACQ-1872 done 2026-12-27T19:00Z: An independent reader (an agent in this session) checked the sentences that drafts 0f23970 changed. C1, C2 and C3 are verified. C4 was reopened: the list of SN…",
+ "last_verified_action": "ACQ-1875 done 2026-12-27T19:03Z: An independent reader (an agent in this session) checked the one sentence that drafts 39ad2f2 changed. The list of SNF conditions now covers all seven on Medic…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49793,10 +49815,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2qXwuceBnybbNvx2",
-   "utc": "2026-12-27T19:00Z",
+   "utc": "2026-12-27T19:04Z",
    "since_utc": "2026-12-27T18:12Z",
    "stock_ready_start": 65,
-   "productive_min": 15,
+   "productive_min": 18,
    "deliverables": [
     "post_text:ops/growth.json fb-wil-1228-q, hol-lf-0103-q, fb-nsh-0109-q, q-reply-shape; ops/operator/NEXT.md section 1",
     "pr:PR #578 (head 8770d3a4); ops/growth.json question_line on 22 items, commit 5e27a54",
@@ -49805,14 +49827,15 @@
     "verification:ops/reviews/question-line-576.md",
     "review_packet:ops/reviews/hospital-observation-status-medicare-nursing-home.md; correction drafts 0f23970",
     "review_packet:ops/reviews/nursing-home-medicaid-what-they-can-charge-illinois.md",
-    "verification:ops/reviews/hospital-observation-status-medicare-nursing-home.md (Reader check 2026-12-27; correction draf…"
+    "verification:ops/reviews/hospital-observation-status-medicare-nursing-home.md (Reader check 2026-12-27; correction draf…",
+    "verification:ops/reviews/hospital-observation-status-medicare-nursing-home.md"
    ],
    "time_s": {
-    "tasks": 2727,
+    "tasks": 2910,
     "planning": 86,
     "lab": 83
    },
-   "mark_utc": "2026-12-27T19:00:16Z"
+   "mark_utc": "2026-12-27T19:03:19Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T08:14Z"

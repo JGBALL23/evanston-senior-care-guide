@@ -89,3 +89,15 @@ Reopened: C4 is still incomplete. The "other conditions Medicare.gov lists" sent
 
 Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
 Corrections applied: drafts 39ad2f2, 2026-12-27, cse_014eaiSc2qXwuceBnybbNvx2 (C4 completed as the reader check gives it).
+
+## Reader check 2026-12-27 (second)
+
+Checked commit 39ad2f2 (branch drafts) in clone /tmp/reader-hospital-observation-status-medicare-nursing-home-v2. Quotecheck: 15 quotations, 15 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 4 cited pages, 0 unreadable. I fetched S2 (https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care) again myself on 2026-12-27 (HTTP 200). The commit changes one sentence, the same way in build-guides.py and in the built page. It adds no links and no quotations, so no link check against main is needed.
+
+- C4 (How the 3 days are counted): "The other conditions Medicare.gov lists still apply as well: Part A with days left in the benefit period, entering the SNF within a short time (generally 30 days) of leaving the hospital, a doctor's decision that daily skilled care is needed, a Medicare-certified SNF, a need for skilled care for a condition that was also treated during the qualifying hospital stay, or a new condition that started while getting SNF care for it, and a need for skilled nursing care or therapy to improve or maintain the current condition, or to prevent or delay it from getting worse." Source (S2, "Who's eligible", "You must meet all of these conditions"): "You have Part A and have days left in your benefit period to use. You have a qualifying inpatient hospital stay. You enter the SNF within a short time (generally 30 days) of leaving the hospital. Your doctor or other health care provider has decided that you need daily skilled care ... You get these skilled services in a Medicare-certified SNF. You need skilled services for one of these: An ongoing condition that was also treated during your qualifying inpatient hospital stay ... A new condition that started while you were getting SNF care for the ongoing condition. You need skilled nursing care or therapy to improve or maintain your current condition, or to prevent or delay it from getting worse." The list now has all seven conditions. The qualifying stay is the subject of the paragraph, and the "generally 30 days" figure matches the source today. Scope is the same: Original Medicare Part A SNF coverage, and the guide says nothing more broadly than the source. Verified.
+
+C1, C2 and C3 were verified in the earlier reader check, and this commit does not touch them. Recommended additions A1 to A5 are still not applied. They are not defects.
+
+Corrections verified
+Reader: agent in cse_014eaiSc2qXwuceBnybbNvx2
+Corrections verified: 2026-12-27, agent in cse_014eaiSc2qXwuceBnybbNvx2 (0f23970 C1-C3; 39ad2f2 C4)
