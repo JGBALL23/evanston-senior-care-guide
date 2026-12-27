@@ -15755,7 +15755,8 @@ GUIDES = [
                 "<p>This is 42 CFR 483.10(g)(2), as CMS prints it in its guidance to state surveyors "
                 "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tag surveyors "
                 "cite is F573). It applies to nursing homes that take Medicare or Medicaid. It is not the "
-                "rule for assisted living.</p>",
+                "rule for assisted living or for a nursing home that takes neither program, and this "
+                "page does not set out the rules for those.</p>",
                 "<ul>"
                 "<li><strong>To see the records:</strong> on an oral or written request, in the form "
                 "and format asked for if it is readily producible (including electronically), otherwise "
@@ -15778,11 +15779,12 @@ GUIDES = [
             ]),
             ("Asking as a son or daughter", [
                 "<p>The right belongs to your parent. Under the same federal rules, a resident who has "
-                "not been found incompetent by a court may designate a representative, and &ldquo;The "
+                "not been found incompetent by a court may designate a representative in accordance "
+                "with state law (here, Illinois law), and &ldquo;The "
                 "resident representative has the right to exercise the resident&rsquo;s rights to the "
                 "extent those rights are delegated to the representative.&rdquo; For a resident a court "
-                "has found incompetent, the rights are exercised by the representative the court "
-                "appointed, to the extent the court judged necessary. The facility may not extend a "
+                "has found incompetent, the rights are exercised by the representative appointed under "
+                "state law, to the extent the court judged necessary. The facility may not extend a "
                 "representative&rsquo;s authority beyond what your parent or the court gave.</p>",
                 "<p>So the practical step is the same in each case: ask in writing (an oral request is "
                 "enough to see the records, but writing gives you a date), say whether you are asking "
@@ -15793,13 +15795,16 @@ GUIDES = [
                 "ask for the records themselves, with you beside them.</p>",
             ]),
             ("The general rule for other providers", [
-                "<p>Outside the nursing home rule, Medicare.gov describes the general right to health "
-                "information from providers that bill Medicare: &ldquo;By law, you or your legal "
-                "representative generally have the right to view and/or get copies of your personal "
-                "health information&rdquo;, and &ldquo;it may take up to 30 days to get a "
-                "response.&rdquo; It says that where the information is electronic, your parent can "
-                "have it sent to a third party they choose, such as a family member. The nursing home "
-                "rule above sets shorter times for a nursing home resident.</p>",
+                "<p>Outside the nursing home rule, Medicare.gov describes, for a person who has Medicare, "
+                "the right to health information from health care providers who treat them and bill "
+                "Medicare for their care, and from health plans that pay for it, including Medicare: "
+                "&ldquo;By law, you or your legal representative generally have the right to view and/or "
+                "get copies of your personal health information&rdquo;, and &ldquo;it may take up to 30 "
+                "days to get a response.&rdquo; It says that if your parent has Medicare and the "
+                "information is electronic, they can have it sent to a third party they choose, such as "
+                "a family member. That page does not say what applies to someone without Medicare. For a "
+                "resident of a nursing home that takes Medicare or Medicaid, the nursing home rule above "
+                "sets shorter times.</p>",
             ]),
             ("If the home will not give access", [
                 "<p>Ask for the refusal in writing, with the reason. A concern can go to the "
