@@ -758,21 +758,6 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-26T23:12Z",
    "waiting_for": "His choice (a) or (b) for a desk card to /senior-living-evanston/, in the next package cut."
-  },
-  {
-   "id": "ACQ-1853",
-   "task": "JANUARY CHECKLIST POSTS FOR THE CHECKLIST ITSELF. The owner, 26 Dec 2026 19:56 Chicago: 'Stop unnecessarily publicizing where I work.' (owner_decisions 2026-12-27T01:56Z; ops/operator/disclosure-policy.md, section 0; posting rule OP4). FACT: the four checklist posts prepared on 26 Dec (fb-edg-0108-chk, 8 Jan; fb-rp-0114-chk, 14 Jan; fb-wil-0125-chk, 25 Jan; fb-wnk-0127-chk, 27 Jan) lead to the home page's tour section and close with the employment sentence. They are on hold since 27 Dec: a general post does neither, and keeping the sentence is not the repair. DO: rewrite each to land on the checklist PDF (https://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf?ref=<tag>) and to say only what the PDF prints (its rows: licence and inspection record; costs, with the base rate and the rate increase in each of the last three years; if care needs change; staff and daily life, with 'Ask two residents'; one column each for up to three communities). Each keeps its own opening question where the PDF bears it; the twelve questions of the home page are not on the PDF and are not promised. Close with the default line; in the Wilmette and Winnetka groups '#affiliated' before it, as fb-wnk-1229-mc closes; no '#employed', no employer's name. hol-lf-1227-chk and fb-nsh-0102-chk are the pattern. Then python3 ops/operator/disclosure_check.py check --kind fb FILE (the rule of 26 Dec), two readers, status ready again, and the rows of ops/operator/NEXT.md. ALSO, the same hour: every text and template you prepare from now on goes through that check before it is 'ready'; python3 ops/tools/stock_check.py runs it over everything that is. If a check asks for the employment sentence or a tour link anywhere, the check is wrong: say so in the task, do not comply. A desk card for the tour checklist was left out on 26 Dec because the checklist 'needs the employment sentence'; from the day #569 is live it does not.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "owner",
-   "key": "january-checklist-posts-for-the-pdf-20261227",
-   "priority": 2,
-   "evidence": "ops/growth.json: the four items, status hold since 27 Dec 2026 with the reason; python3 ops/operator/disclosure_check.py (rule of 26 Dec) fails each on 'links its tour request' and 'employment sentence in a general text'. The checklist PDF's text: tools/test_checklist_pdf.py on branch claude/independent-brand-20261227.",
-   "expected_tour_acquisition_value": "The tour checklist is the kind of post with the best record. These four keep it in the plan for January without a line about where the owner works.",
-   "executor": "worker (the texts, two readers) and supervising session (posting)",
-   "done_when": "The four items are ready again, each passes the check of 26 Dec, lands on the PDF and closes with the default line; NEXT.md's rows say so.",
-   "status": "ready",
-   "found_utc": "2026-12-27T02:32Z"
   }
  ],
  "completed": [
@@ -48079,6 +48064,29 @@
     "pdftotext of _dist/downloads/*.pdf on both sides"
    ],
    "done_utc": "2026-12-27T02:34Z"
+  },
+  {
+   "id": "ACQ-1853",
+   "task": "JANUARY CHECKLIST POSTS FOR THE CHECKLIST ITSELF. The owner, 26 Dec 2026 19:56 Chicago: 'Stop unnecessarily publicizing where I work.' (owner_decisions 2026-12-27T01:56Z; ops/operator/disclosure-policy.md, section 0; posting rule OP4). FACT: the four checklist posts prepared on 26 Dec (fb-edg-0108-chk, 8 Jan; fb-rp-0114-chk, 14 Jan; fb-wil-0125-chk, 25 Jan; fb-wnk-0127-chk, 27 Jan) lead to the home page's tour section and close with the employment sentence. They are on hold since 27 Dec: a general post does neither, and keeping the sentence is not the repair. DO: rewrite each to land on the checklist PDF (https://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf?ref=<tag>) and to say only what the PDF prints (its rows: licence and inspection record; costs, with the base rate and the rate increase in each of the last three years; if care needs change; staff and daily life, with 'Ask two residents'; one column each for up to three communities). Each keeps its own opening question where the PDF bears it; the twelve questions of the home page are not on the PDF and are not promised. Close with the default line; in the Wilmette and Winnetka groups '#affiliated' before it, as fb-wnk-1229-mc closes; no '#employed', no employer's name. hol-lf-1227-chk and fb-nsh-0102-chk are the pattern. Then python3 ops/operator/disclosure_check.py check --kind fb FILE (the rule of 26 Dec), two readers, status ready again, and the rows of ops/operator/NEXT.md. ALSO, the same hour: every text and template you prepare from now on goes through that check before it is 'ready'; python3 ops/tools/stock_check.py runs it over everything that is. If a check asks for the employment sentence or a tour link anywhere, the check is wrong: say so in the task, do not comply. A desk card for the tour checklist was left out on 26 Dec because the checklist 'needs the employment sentence'; from the day #569 is live it does not.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "owner",
+   "key": "january-checklist-posts-for-the-pdf-20261227",
+   "priority": 2,
+   "evidence": "ops/growth.json: the four items, status hold since 27 Dec 2026 with the reason; python3 ops/operator/disclosure_check.py (rule of 26 Dec) fails each on 'links its tour request' and 'employment sentence in a general text'. The checklist PDF's text: tools/test_checklist_pdf.py on branch claude/independent-brand-20261227.",
+   "expected_tour_acquisition_value": "The tour checklist is the kind of post with the best record. These four keep it in the plan for January without a line about where the owner works.",
+   "executor": "worker (the texts, two readers) and supervising session (posting)",
+   "done_when": "The four items are ready again, each passes the check of 26 Dec, lands on the PDF and closes with the default line; NEXT.md's rows say so.",
+   "status": "done",
+   "found_utc": "2026-12-27T02:32Z",
+   "result": "The four January checklist posts (fb-edg-0108-chk, fb-rp-0114-chk, fb-wil-0125-chk, fb-wnk-0127-chk) rewritten and set ready again in ops/growth.json: each lands on the tour checklist PDF with its own ref, says only what the PDF prints (rows read with pdftotext on #569's PDF; the twelve home-page questions are not promised), names no employer, links no tour request and closes with the default line; Wilmette and Winnetka carry #affiliated before it, no #employed. Each opens on a PDF row close to its old question (Edgewater: who helps on a weekday morning and agency staff, replacing the 2am fall question, which the PDF does not carry). disclosure_check.py --kind fb (rule of 26 Dec): 4 PASS. Independent reader agent: three held, Edgewater reopened on one unsupported sentence, corrected and verified. NEXT.md rows rewritten with their timing kept. stock_check.py over the ready emails: one older item (em-1216g06) lacks address_sha256 on a shared domain; not this task's, left for its owner.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/growth.json fb-edg-0108-chk, fb-rp-0114-chk, fb-wil-0125-chk, fb-wnk-0127-chk; ops/reviews/january-checklist-posts-pdf-2026-12-27.md"
+   },
+   "lesson": "A rewrite of a held post keeps the row's timing conditions; edit only the opening and disclosure clauses of a NEXT.md row.",
+   "done_utc": "2026-12-27T02:37Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -48089,7 +48097,7 @@
   "picked": "none",
   "why": "Worked: calendar look, advance-directive registry recheck (statute unchanged, no launch notice); stopped: no-worthwhile-work; resume: SC read past 27 Dec, owner answer or 12:00Z window"
  },
- "last_verified_action": "ACQ-1852 done 2026-12-27T02:34Z: Reader's check of PR #569 (67e50a5) written to ops/reviews/independent-brand-569.md. 24 guides and all 14 printables: no employer name, no 'where the author wo…",
+ "last_verified_action": "ACQ-1853 done 2026-12-27T02:37Z: The four January checklist posts (fb-edg-0108-chk, fb-rp-0114-chk, fb-wil-0125-chk, fb-wnk-0127-chk) rewritten and set ready again in ops/growth.json: each lan…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -49187,24 +49195,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd5zp1gKSy66u8bByN",
-   "utc": "2026-12-27T02:34Z",
+   "utc": "2026-12-27T02:37Z",
    "since_utc": "2026-12-27T02:27Z",
    "stock_ready_start": 65,
    "time_s": {
     "planning": 101,
     "lab: nothing found": 127,
     "stock: nothing found": 90,
-    "tasks": 117
+    "tasks": 317
    },
-   "mark_utc": "2026-12-27T02:34:15Z",
-   "productive_min": 2,
+   "mark_utc": "2026-12-27T02:37:35Z",
+   "productive_min": 6,
    "deliverables": [
-    "verification:ops/reviews/independent-brand-569.md"
-   ],
-   "current": {
-    "what": "ACQ-1853",
-    "since_utc": "2026-12-27T02:34Z"
-   }
+    "verification:ops/reviews/independent-brand-569.md",
+    "post_text:ops/growth.json fb-edg-0108-chk, fb-rp-0114-chk, fb-wil-0125-chk, fb-wnk-0127-chk; ops/reviews/january-checkl…"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-26T20:31Z"
