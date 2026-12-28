@@ -804,25 +804,6 @@
    "found_utc": "2026-12-28T20:50Z"
   },
   {
-   "id": "ACQ-1992",
-   "task": "Verify commit ac0fdf0530c4 on pull request #586 (claude/family-help-notes-20261228) under the review rules, by a session that did not write it. The commit came after the reader check that passed at 2921d417 (ops/reviews/family-help-notes-586.md). It sets ONE note back to the text of #581's checked head 8803717: The Carrington at Lincolnwood's assisted living note in data/help-places.json, the same line in the generated netlify/functions/help-places.mjs, and that place's card in senior-living-prices/index.html with its _dist copy. WHY: #590 corrects that note after its own reader check, and the two pull requests changed the same line in different words; a trial merge of 2921d417 with #590's head 6a7f73c stopped in those four files, and with ac0fdf0 it goes through. CHECK: (1) git diff 2921d417 ac0fdf0 touches those four files only, and each changed line equals the same line at 8803717; (2) the suites at ac0fdf0: check-guides.js, test.js, tools/test_find_help.mjs; (3) a trial merge of ac0fdf0 with the current head of #590 has no conflict. ON PASS: add the verdict with the full head to ops/reviews/family-help-notes-586.md and take 586 off controller/package/excluded.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "priority": 1,
-   "key": "verify:family-help-notes-586:ac0fdf0",
-   "evidence": "Audit session, 28 Dec 2026 21:36Z: pushed ac0fdf0530c4 on top of 2921d417; suites at that head: check-guides.js 12,709 of 12,709, test.js 863 of 863, tools/test_find_help.mjs 91 of 91; trial merge with 6a7f73c clean, and the same trial with 2921d417 stopped in four files.",
-   "expected_tour_acquisition_value": "quality gate before publication; without it #586, #590 and #592 cannot be cut into one package",
-   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
-   "done_when": "the verdict file's last line names the full head, and on a pass 586 is out of the excluded list",
-   "deliverable": {
-    "type": "verification",
-    "ref": "ops/reviews/family-help-notes-586.md"
-   },
-   "status": "ready",
-   "found_utc": "2026-12-28T21:39Z"
-  },
-  {
    "id": "ACQ-1993",
    "task": "Reader check of pull request #592 (/llms.txt and structured data; head 8acd8fca5b23 when written; built on #586's earlier head 2921d417) under the review rules, by a session that did not write it. No reader check was queued for it. READ: (1) every line of /llms.txt against the page it names: the title, the description and the read date are the page's own; the default disclosure line stands word for word; every link opens a built page; nothing in it ranks or recommends a place. (2) Every JSON-LD value on /senior-living-prices/ and on the four Evanston record pages against the visible text of the same page and against data/help-places.json and data/printed-prices.json; no field the page does not show; no price, offer, rating or review. (3) The one changed test in test.js and the six new checks in check-guides.js: each can fail. (4) The four points the pull request lists as not done as ordered: say for each whether it stands. (5) A trial merge with the current heads of #586 and #590, rebuilt: the structured data still equals the cards after #590's label changes. Packet at ops/reviews/answer-engines-592.md with counts and verdict. ON PASS: take 592 off controller/package/excluded.",
    "workstream": "acquisition",
@@ -51429,6 +51410,28 @@
    },
    "done_utc": "2026-12-28T21:43Z",
    "minutes": 28
+  },
+  {
+   "id": "ACQ-1992",
+   "task": "Verify commit ac0fdf0530c4 on pull request #586 (claude/family-help-notes-20261228) under the review rules, by a session that did not write it. The commit came after the reader check that passed at 2921d417 (ops/reviews/family-help-notes-586.md). It sets ONE note back to the text of #581's checked head 8803717: The Carrington at Lincolnwood's assisted living note in data/help-places.json, the same line in the generated netlify/functions/help-places.mjs, and that place's card in senior-living-prices/index.html with its _dist copy. WHY: #590 corrects that note after its own reader check, and the two pull requests changed the same line in different words; a trial merge of 2921d417 with #590's head 6a7f73c stopped in those four files, and with ac0fdf0 it goes through. CHECK: (1) git diff 2921d417 ac0fdf0 touches those four files only, and each changed line equals the same line at 8803717; (2) the suites at ac0fdf0: check-guides.js, test.js, tools/test_find_help.mjs; (3) a trial merge of ac0fdf0 with the current head of #590 has no conflict. ON PASS: add the verdict with the full head to ops/reviews/family-help-notes-586.md and take 586 off controller/package/excluded.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": 1,
+   "key": "verify:family-help-notes-586:ac0fdf0",
+   "evidence": "Audit session, 28 Dec 2026 21:36Z: pushed ac0fdf0530c4 on top of 2921d417; suites at that head: check-guides.js 12,709 of 12,709, test.js 863 of 863, tools/test_find_help.mjs 91 of 91; trial merge with 6a7f73c clean, and the same trial with 2921d417 stopped in four files.",
+   "expected_tour_acquisition_value": "quality gate before publication; without it #586, #590 and #592 cannot be cut into one package",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "the verdict file's last line names the full head, and on a pass 586 is out of the excluded list",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/family-help-notes-586.md"
+   },
+   "status": "done",
+   "found_utc": "2026-12-28T21:39Z",
+   "result": "Reader agent checked ac0fdf0 on #586 (head ac0fdf0530c4558af1853a0db1ebbf7a8179fd8a). The diff touches the 4 named files, one line each, and each equals 8803717. Suites: check-guides 12709/0, test.js 863/863, test_find_help 91/0. git merge-tree with #590's head abce356 shows no conflict, and Carrington's line takes #590's corrected wording. Corrections verified. 586 is off controller/package/excluded; merge order: #586 after #590 or with it.",
+   "done_utc": "2026-12-28T21:47Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -51439,7 +51442,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1991 done 2026-12-28T21:43Z: Reader check of a497b6c, 6a7f73c and f22654a: C2 (town scope; 20 long term care entries opened), C3, C4, C5 and the Carrington assisted living wording were ver…",
+ "last_verified_action": "ACQ-1992 done 2026-12-28T21:47Z: Reader agent checked ac0fdf0 on #586 (head ac0fdf0530c4558af1853a0db1ebbf7a8179fd8a). The diff touches the 4 named files, one line each, and each equals 880371…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52544,7 +52547,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T21:44Z",
+   "utc": "2026-12-28T21:47Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
@@ -52556,18 +52559,15 @@
     "verification:ops/reviews/record-prices-590.md",
     "data:private table row recCjyzHmoYmdSYqa",
     "review_packet:ops/reviews/town-record-pages-591.md",
-    "verification:ops/reviews/town-record-pages-591.md"
+    "verification:ops/reviews/town-record-pages-591.md",
+    "verification:ops/reviews/family-help-notes-586.md"
    ],
    "time_s": {
-    "tasks": 5375,
+    "tasks": 5632,
     "planning": 108
    },
-   "mark_utc": "2026-12-28T21:43:23Z",
-   "productive_min": 35,
-   "current": {
-    "what": "ACQ-1992",
-    "since_utc": "2026-12-28T21:43Z"
-   }
+   "mark_utc": "2026-12-28T21:47:40Z",
+   "productive_min": 40
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -63853,7 +63853,6 @@
     439,
     546,
     577,
-    586,
     591,
     592,
     593
