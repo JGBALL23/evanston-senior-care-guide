@@ -725,6 +725,25 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-28T11:15Z",
    "waiting_for": "The day: 18 Jan 2027, three weeks after the reading of 28 Dec 2026. The records are 31 days old on 28 Jan 2027."
+  },
+  {
+   "id": "ACQ-1969",
+   "task": "RE-READ TWO LICENSES OF THE REQUEST FOR HELP after they end. On or after 30 Dec 2026, read the State's facility lookup (llcs.dph.illinois.gov) for Arbor Terrace Glenview and Arbor Terrace Highland Park: both licenses in data/help-places.json are Probationary, 1 Sep to 29 Dec 2026, and on 28 Dec the State showed no newer block. Enter what the record shows (the new block as license_next or license, with status and dates; or that none is shown yet) in data/help-places.json on the branch that carries #581 (or main once it is merged: then a small review pull request), rebuild (node tools/build_help.mjs; node tools/build_prices.mjs; python3 build-guides.py) and run the suites; the entry needs two readers (a fresh-context reader agent for the second). Until a newer block is entered, both entries tell a family to ask for the license that applies now. No person's name.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-arbor-license-reread-20261230",
+   "priority": 2,
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-30T14:00Z",
+   "evidence": "Release check ACQ-1957 (ops/reviews/family-help-581.md, note 4): State's lookup read 28 Dec 2026, both blocks end 29 Dec 2026, no newer block.",
+   "expected_tour_acquisition_value": "Keeps the two entries' license lines current in the answers families get from /help/ between 30 Dec and the general re-read from 18 Jan (ACQ-1960).",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "both entries carry the license block the State shows on the day read, read by two, suites pass, commit named in the result",
+   "found_utc": "2026-12-28T16:34Z"
   }
  ],
  "completed": [
