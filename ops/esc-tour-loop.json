@@ -802,6 +802,44 @@
    "not_before_utc": "2026-12-29T14:00Z",
    "waiting_for": "#593 merged and the PDF live (GET answers 200)",
    "found_utc": "2026-12-28T20:50Z"
+  },
+  {
+   "id": "ACQ-2001",
+   "task": "ONE NEXT STEP FOR THE THREE OFFICES THAT ANSWERED ON 28 DEC. Three offices that meet older residents and their families answered a check of one line on 28 Dec 2026: the Village of Winnetka's police department, social services staff (em-1224w07; thanked 16:58Z), the Village of Skokie's health and human services department (fu-1228s01, answering in a thread of its own; told at 22:33Z what the page says now) and the Wilmette Public Library's senior services desk (fu-1228L05; a confirmation, nothing to answer). Each thread is closed. Stock at most ONE next step for each office, chosen by what the office keeps (ops/strategy/lessons/2026-12-24-verification-led-acquisition.md, section 4; ops/operator/answerers.md): the candidates are the sentence of task ACQ-1990 once the price sheet is live, or the short note em-help-tmpl of ops/proposals/help-launch-texts-2026-12-28.md once private row recTL1fhIuC3X7SoK says the test went through. Never both, never a second message after it, nothing that asks for a listing. For Skokie the next step goes in the department's own thread (the one with the subject about SHIP appointment contact information), not in the thread of em-1210c61. Each text through ops/operator/disclosure_check.py and ops/tools/stock_check.py; propose a day for each, the operator decides at the send.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "next-step-three-answerers-20261228",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "ops/state.json actions P-em-1224w07 and A-em-1224w07, P-fu-1228s01 and A-fu-1228s01, P-fu-1228L05 (28 Dec 2026). Three answers by a person on the day of the check; ops/operator/NEXT.md, the update of 24 Dec, points 2 and 3.",
+   "expected_tour_acquisition_value": "Three desks that meet families and answered within hours: one fitted next step each is the shortest way from an answer to a desk that hands the list or the price sheet to a family that is choosing.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (preparation in growth.json); the operator sends",
+   "done_when": "three stock items, one per office, each naming its thread and its day, each passing both checks; no person is named in the repository",
+   "found_utc": "2026-12-28T22:38Z"
+  },
+  {
+   "id": "ACQ-2002",
+   "task": "SKOKIE PAGE: THE SENTENCE THAT WAITS FOR THE VILLAGE'S OWN FIX. Since 28 Dec 2026 (site pull request #589, live 22:32Z) /guides/skokie-who-to-call/ gives 847-933-8252 for a SHIP appointment and says that, until the Village updates its page, the SHIP page's own tap-to-call link dials 847-933-8208. The Village wrote on 28 Dec that it is bringing its pages in line. On or after 4 Jan 2027, and then with the weekly freshness reads, read https://www.skokie.org/1542/Senior-Health-Insurance-Program-SHIP: when its link dials 847-933-8252, replace that sentence by one that gives the number alone (the confirmation with its date stays), as a small review pull request with its reader check. No message goes to the Village about it.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "skokie-ship-link-reread-20270104",
+   "priority": 2,
+   "status": "waiting_on_data",
+   "not_before_utc": "2027-01-04T14:00Z",
+   "waiting_for": "the Village's own page: its tap-to-call link still dialled 847-933-8208 on 28 Dec 2026 at 22:09Z",
+   "evidence": "Read by the supervising session on 28 Dec 2026, 22:09Z to 22:10Z: the SHIP page prints 847-933-8252 inside a link that dials 847-933-8208; three other Human Services pages of the Village print 847-933-8208. ops/state.json, actions P-fu-1228s01 and A-fu-1228s01.",
+   "expected_tour_acquisition_value": "Keeps a number a family in Skokie dials right, and takes a dated caveat off the page as soon as it is no longer true.",
+   "impact": 1,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the Village's page read on the day named; if its link is right, the review pull request is open with its reader check; if not, the next read is dated in the result",
+   "found_utc": "2026-12-28T22:38Z"
   }
  ],
  "completed": [
@@ -91527,7 +91565,9 @@
    "note": "Not written in this repository: the private table 'Strategy (private)', rows recXxQMpOxxrjavnN, recxb0BJvVoGohsCK, recczAAau8nywkepd and rec5KC6mX3WhHXY6i. Recorded here 2026-12-28T20:01Z.",
    "words": "In the private table, row recXxQMpOxxrjavnN. Not here.",
    "means": "THREE THINGS. (1) Read the four rows before planning any work; where they differ from an earlier row they apply, and they release no hold. (2) What work is ranked by, the weekly levels with their Monday check and each session's part are in those rows, not here. (3) A new task that names a part of row recczAAau8nywkepd is started only after that part is read. Act on the rows, not on this line.",
-   "applied": {}
+   "applied": {
+    "supervising session": "2026-12-28T22:38Z: the entry's four rows were read whole at the evening block of 28 Dec, before any work was planned, and row recTL1fhIuC3X7SoK again. For this session: work is ranked as row recXxQMpOxxrjavnN says; from go-live the day's counts for the request page are written as point 3b of ops/operator/NEXT.md says, a count that was not read being left out; the check of row rec5KC6mX3WhHXY6i runs in this session's day block from Mon 4 Jan 2027, with its levels file written into the local clone only; reports give results first and apart from what went out. Done the same evening inside that ranking: site pull request #581 pre-reviewed for the cut of 29 Dec (state.json due.merge_581). Nothing held was released."
+   }
   }
  ],
  "strategy": {
