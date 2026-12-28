@@ -44,3 +44,17 @@ Quotations checked: 1 new (35 on page). Claims scope-checked: 4. Scope defects: 
 Corrections verified
 
 Reader: agent in cse_014eaiScE4hrUeb8wF9prcnf
+
+## Reader check 2026-12-28
+
+Check of commit da2ae5c00ad7 (branch claude/winnetka-social-worker-20261228, ACQ-1974), read in /tmp/reader-winnetka-who-to-call. quotecheck: 35 quotations, 35 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 13 cited pages, 0 unreadable. The commit changes one sentence, adds no quotation and no link (diff against origin/main: that sentence in build-guides.py and _dist only, plus a code comment); _dist matches build-guides.py. The source behind the sentence is an email, not a web page: I read it read-only in the guide's mailbox (thread "RE: Medication drop-box and sharps: one line to check", 28 Dec 2026 16:07Z, from the Winnetka Police Department's social services staff, answering the 24 Dec question "can the adult child of a Winnetka resident who lives elsewhere call the social worker on the parent's behalf?"). Nothing sent, nothing changed in the mailbox.
+
+- "The department's social services staff confirmed to this guide on 28 December 2026 that anyone with a concern about a Winnetka resident can contact the social worker, including a son or daughter who lives elsewhere and is worried about a parent in Winnetka." -- source, the department's reply of 28 Dec 2026: "The information you indicated below is correct. Also, anyone can contact the social worker if they have a concern about a Winnetka resident (or elderly parent, as you inquired) that they would like us to follow up with." Same scope: person (anyone, the adult child elsewhere being the case asked about), place (the concern is about a Winnetka resident; the guide says "a parent in Winnetka"), service (the police social worker), date (28 Dec 2026, stated in the sentence). No quotation marks, so the paraphrase is held to meaning, which matches; no person is named on the page. The office is described accurately as the department's social services staff (the reply is signed from the Winnetka Police Department's social services). Cost and number unchanged: the following "Call 847-716-3440" and the earlier "Services are provided without charge." remain FOUND on https://www.villageofwinnetka.org/FAQ.aspx under "Does the Village provide social services?" today.
+- The same reply also confirms the page's two Village lines (the social worker FAQ sentence with 847-716-3440, and the special-needs registry through Records, 847-501-6034): "The information you indicated below is correct." Consistent with the page; no change needed.
+- Footer ("Every figure on this page was read ... on 22 December 2026, except ... 24 December 2026"): the new sentence carries no figure and dates itself, so the footer stays accurate.
+
+Quotations checked: 0 new (35 on page, all FOUND). Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+Reader: independent reader agent, cse_014eaiSaZRjshyKXdEvaoXAg
+
+Corrections verified
+Reader: agent in cse_014eaiSaZRjshyKXdEvaoXAg

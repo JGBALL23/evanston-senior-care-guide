@@ -796,21 +796,6 @@
    "done_when": "the verdict file stands with a last line naming the full head, and on a pass 586 is out of the excluded list.",
    "status": "ready",
    "found_utc": "2026-12-28T17:16Z"
-  },
-  {
-   "id": "ACQ-1974",
-   "task": "Verify the corrections to winnetka-who-to-call (pull request #587, commit da2ae5c00ad7 on claude/winnetka-social-worker-20261228): the one sentence on the police social worker added from the department's answer of 28 Dec 2026.",
-   "workstream": "site",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:winnetka-who-to-call:da2ae5c00ad7",
-   "priority": 1,
-   "evidence": "commit da2ae5c00ad7 (ACQ-1970); the department's answer is state.json P-em-1224w07",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-28T17:41Z"
   }
  ],
  "completed": [
@@ -50938,6 +50923,27 @@
     "state.json P-em-1224w07"
    ],
    "done_utc": "2026-12-28T17:42Z"
+  },
+  {
+   "id": "ACQ-1974",
+   "task": "Verify the corrections to winnetka-who-to-call (pull request #587, commit da2ae5c00ad7 on claude/winnetka-social-worker-20261228): the one sentence on the police social worker added from the department's answer of 28 Dec 2026.",
+   "workstream": "site",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:winnetka-who-to-call:da2ae5c00ad7",
+   "priority": 1,
+   "evidence": "commit da2ae5c00ad7 (ACQ-1970); the department's answer is state.json P-em-1224w07",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T17:41Z",
+   "result": "Independent reader agent (fresh context, this session) checked commit da2ae5c00ad7 of PR #587: the one changed sentence matches the department's reply of 28 Dec 2026 (read in the guide's mailbox, read only) in scope (anyone, an elderly parent included, with a concern about a Winnetka resident); no quotation or link added; quotation checker 35/35 found, 13 cited pages readable. Quotations checked: 0 new. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0. 'Corrections verified' in ops/reviews/live/winnetka-who-to-call.md. #587 is ready for the next package cut.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/winnetka-who-to-call.md"
+   },
+   "done_utc": "2026-12-28T17:44Z"
   }
  ],
  "blocked": [],
@@ -50948,7 +50954,7 @@
   "picked": "none (stock batch fu-1229fh01-07, fu-1230fh08-10 ready; plan partnerships +0; stock township assessor empty)",
   "why": "Worked: 10 funeral-home follow-ups on the new after-death pages for 29-30 Dec; stopped: no-worthwhile-work; resume: a Search Console read after 27 Dec or the #581 merge"
  },
- "last_verified_action": "ACQ-1970 done 2026-12-28T17:42Z: Review pull request #587 (claude/winnetka-social-worker-20261228, commit da2ae5c00ad7, cut from main 34c6634) adds one sentence to /guides/winnetka-who-to-call…",
+ "last_verified_action": "ACQ-1974 done 2026-12-28T17:44Z: Independent reader agent (fresh context, this session) checked commit da2ae5c00ad7 of PR #587: the one changed sentence matches the department's reply of 28 De…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52053,20 +52059,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T17:42Z",
+   "utc": "2026-12-28T17:44Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "current": {
-    "what": "ACQ-1974",
-    "since_utc": "2026-12-28T17:41Z"
+    "what": "ACQ-1973",
+    "since_utc": "2026-12-28T17:42Z"
    },
    "deliverables": [
-    "pr:#587"
+    "pr:#587",
+    "verification:ops/reviews/live/winnetka-who-to-call.md"
    ],
    "time_s": {
-    "tasks": 924
+    "tasks": 1064
    },
-   "mark_utc": "2026-12-28T17:42:24Z"
+   "mark_utc": "2026-12-28T17:44:44Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
