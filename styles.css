@@ -2073,8 +2073,11 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
    Since 11 Dec 2026 every page carries the same six items (one
    navigation on every page), so these bands apply to the
    guides, the library and the search landing page exactly as to home. */
+/* 28 Dec 2026: the button now reads "Help me find a place", about 40px
+   wider than before, so the closer band runs to 1239px: measured, the full
+   size fits beside it from 1200px and wraps below. */
 .nav__short { display: none; }
-@media (min-width: 881px) and (max-width: 1139px) {
+@media (min-width: 881px) and (max-width: 1239px) {
   .nav__links { gap: 16px; }
   .nav__links > a:not(.nav__cta) { font-size: 14.5px; white-space: nowrap; }
   .nav__long { display: none; }
@@ -2957,20 +2960,29 @@ main { overflow-wrap: break-word; }
 }
 .find__opt span { font-weight: 400; font-size: 15.5px; line-height: 1.35; color: #40536a; }
 .find__opt:hover { transform: translateY(-1px); background: #fdf4e4; box-shadow: 0 6px 18px rgba(0,0,0,.22); }
-.find__opt--unsure, .find__opt--help {
+.find__opt--unsure {
   grid-column: 1 / -1; min-height: 66px;
   background: transparent; border-color: rgba(246,207,131,.75); color: var(--sun-2);
   box-shadow: none;
 }
-.find__opt--unsure span, .find__opt--help span { color: #d8e1dd; }
-.find__opt--unsure:hover, .find__opt--help:hover { background: rgba(246,207,131,.12); box-shadow: none; }
-.hero--find .hero__meta--lead { margin: 26px 0 0; max-width: 46ch; }
+.find__opt--unsure span { color: #d8e1dd; }
+.find__opt--unsure:hover { background: rgba(246,207,131,.12); box-shadow: none; }
+/* 28 Dec 2026: the request for help is the one button of the first screen; the kinds of care follow it. */
+.hero--find .hero__actions--help { margin: 22px 0 10px; }
+.hero--find .hero__actions--help .btn--primary { justify-content: center; }
+.hero--find .hero__meta--lead { margin: 0; max-width: 46ch; }
+.hero--find .hero__ask { margin: 26px 0 12px; }
 .hero--find .hero__skip { margin-top: 14px; }
+/* On a wide screen the four kinds stand in one row, so the button, the kinds
+   and the six questions all fit on the first screen. */
+@media (min-width: 1180px) {
+  .find { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: none; }
+}
 @media (max-width: 520px) {
   .find { gap: 10px; }
   .find__opt { min-height: 84px; padding: 12px 14px; font-size: 17.5px; }
   .find__opt span { font-size: 14.5px; }
-  .find__opt--unsure, .find__opt--help { min-height: 64px; }
+  .find__opt--unsure { min-height: 64px; }
 }
 @media (prefers-reduced-motion: reduce) { .find__opt, .find__opt:hover { transition: none; transform: none; } }
 

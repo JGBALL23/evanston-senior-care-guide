@@ -6,16 +6,24 @@
    answers (find-help.mjs), by the page's example (tools/build_help.mjs)
    and by the tests, so what is shown, tested and sent is one text.
 
+   WHICH PLACES. One rule, the same for every town (RULE below): a place
+   is in data/help-places.json when the State's facility lookup shows, at
+   an address in one of the towns, an assisted living or shared housing
+   license, or a long term care license for sheltered care only. Nothing
+   else puts a place on the list and nothing takes one off.
+
    WHAT IT NEVER DOES. It never picks some of the places that fit: every
-   licensed place in the towns named is in the answer. It never ranks:
-   towns and places stand in alphabetical order and each place has the
-   same lines in the same order. A fact that was not found is said to be
-   missing. It stops (Stop) instead of answering when a place's record or
-   its own site has fewer than two readers, or when they were read more
-   than MAX_AGE days before the day of the answer, so that an old fact
-   cannot go out. Whoever calls it then answers by hand. A license whose
-   last day has passed since the record was read is shown as what it is:
-   the record of that day, with the advice to ask for the current one.
+   place in the towns named is in the answer or named as left out, with
+   the reason. It never ranks: towns and places stand in alphabetical
+   order and each place has the same lines in the same order. A fact that
+   was not found is said to be missing. A price is called a starting
+   price, with the day it was read and the page it was read on. It stops
+   (Stop) instead of answering when a place's record or its own site has
+   fewer than two readers, or when they were read more than MAX_AGE days
+   before the day of the answer, so that an old fact cannot go out.
+   Whoever calls it then answers by hand. A license whose last day has
+   passed since the record was read is shown as what it is: the record of
+   that day, with the advice to ask for the current one.
    ============================================================ */
 
 export const SITE = "https://evanstonseniorcareguide.com";
@@ -33,6 +41,18 @@ export const PAY = ["own", "ltci", "va", "medicaid", "unsure"];
 const LOOKUP = "https://llcs.dph.illinois.gov/s/facility-lookup";
 export const DEFAULT_LINE = "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.";
 export const SAID = "Disclosure: the author of this guide works at Westminster Place.";
+/* The rule that decides which places are on the list, and the limits of what a list can tell. The page, the page of
+   printed prices and every answer print these words. */
+export const RULE = "On the list: every place in these towns that the State licenses for assisted living or shared housing, or for sheltered care only. "
+  + "Not on it: nursing homes, supportive living (Medicaid's program) and independent living without care.";
+export const SHELTERED = "Sheltered care is the State's other license for personal care. Its rules are not those of assisted living, so ask each such place what its license covers.";
+export const NOT_TOTAL = "A starting price is not the total cost. It is the lowest price a place prints, usually for its smallest apartment and often before care.";
+export const LIMITS = [
+  "It cannot tell you whether a place has an apartment free, what the total monthly cost will be, how good the care is, or whether a place suits the person. A visit, the place's own assessment and its written quote answer those.",
+  "It shows the license in force and the prices printed on the day they were read. Earlier licenses, every State visit and what inspectors found are on the State's lookup.",
+  "Nothing here is a recommendation, and no place pays to be listed."
+];
+export const NOT_PASSED = "Your request was passed to no community. That would take your own separate permission, naming the community, and this guide does not ask for it.";
 const MADE = "This answer was put together automatically from the State's record and each place's own site, read with AI tools on the days "
   + "shown. Every fact about a place was read twice. It is general information, not medical, legal or financial advice, so confirm "
   + "what matters to you with the place itself.";
@@ -48,26 +68,40 @@ export const sortKey = (name) => name.replace(/^The /, "").toLowerCase();
 const byName = (a, b) => (sortKey(a.name) < sortKey(b.name) ? -1 : 1);
 const usd = (n) => "$" + n.toLocaleString("en-US");
 const cap = (s) => s[0].toUpperCase() + s.slice(1);
+/* kind: "sheltered" is a long term care license for sheltered care only (beds). Every other entry holds an assisted
+   living or shared housing license (units). */
+export const isSheltered = (p) => p.kind === "sheltered";
 const assistedUnits = (p) => (p.units.permanent || 0) + (p.units.floating || 0);
 const memoryUnits = (p) => p.units.alzheimers || 0;
 
-function fits(p, care) {
+export function fits(p, care) {
   if (care === "memory") return p.program === "Yes" || !!p.memory_elsewhere;
-  if (care === "assisted") return assistedUnits(p) > 0 || !!p.sheltered;
+  if (care === "assisted") return isSheltered(p) ? !p.memory_only : (assistedUnits(p) > 0 || !!p.sheltered);
   return true;
 }
 
-export const readTwice = (p) => (p.read_by || []).length > 1 && (p.own_site_by || []).length > 1;
+/* Two readers for the State's record, two for the place's own site and, where an entry also rests on the long term
+   care record of a nursing home on the same campus (sheltered beds, a memory care program), two for that. */
+const campusRecord = (p) => !isSheltered(p) && (!!p.sheltered || !!p.memory_elsewhere);
+export const readTwice = (p) => (p.read_by || []).length > 1 && (p.own_site_by || []).length > 1 && (!campusRecord(p) || (p.ltc_by || []).length > 1);
 export function usable(p, today) {
   if (!readTwice(p)) throw new Stop(p.name + ": one reading only");
   const age = Math.round((at(today) - at(p.read)) / DAY);
   if (age > MAX_AGE || age < 0) throw new Stop(p.name + ": its record was read " + p.read);
 }
 
+/* The license in force on the day of the answer: the one read, or the next one where the record already shows it. */
+function licenseOn(p, today) {
+  const L = p.license, N = p.license_next;
+  if (at(L.to) >= at(today)) return { L, ended: false };
+  if (N && at(N.from) <= at(today) && at(N.to) >= at(today)) return { L: N, ended: false };
+  return { L, ended: true };
+}
+
 /* A line about a place: {k: what it is, v: the words, u: an address, tel: a number to call, after: words after the link}. */
-function price(p) {
+export function priceWords(p) {
   const x = p.price;
-  if (!x) return { k: "Price it publishes", v: "not known: no site of its own was found" };
+  if (!x) return "not known: no site of its own was found";
   const bits = ["assisted", "memory"].filter((k) => x[k]).map((k) => {
     const [n, note, period] = x[k];
     return `${CARE[k]} from ${usd(n)}${period === "" ? "" : " a month"}${note ? ` (${note})` : ""}`;
@@ -76,34 +110,39 @@ function price(p) {
   if (x.fee) bits.push(`a one-time fee of ${usd(x.fee)}`);
   /* A price whose page prints no period is not turned into one "a month": the answer says that it is taken so. */
   const open = ["assisted", "memory"].some((k) => x[k] && x[k][2] === "") || x.other;
-  return { k: "Price it publishes", v: bits.length ? bits.join("; ") + (open ? '. Its page does not say "a month"' : "") : "none" };
+  return bits.length ? bits.join("; ") + (open ? '. Its page does not say "a month"' : "") : "none";
 }
 
 /* One place: the same lines in the same order for every place. "Also licensed" and "Also there" stand where the record or
    the place's own site has something to say under them. */
 function placeLines(p, today) {
-  const L = p.license, a = assistedUnits(p), m = memoryUnits(p), size = [];
-  if (a) size.push(`${a} for assisted living`);
-  if (m) size.push(`${m} for memory care`);
-  const out = [{ k: "Address", v: `${p.address}, ${p.town}` }, { k: "Phone", v: p.phone, tel: true }, price(p),
-    { k: "Licensed apartments", v: size.length ? join(size) : "none given on the record" }];
+  const a = isSheltered(p) ? 0 : assistedUnits(p), m = isSheltered(p) ? 0 : memoryUnits(p), size = [];
+  if (a) size.push(`${a} apartments for assisted living`);
+  if (m) size.push(`${m}${a ? "" : " apartments"} for memory care`);
+  const forWhat = isSheltered(p) ? `${p.beds} sheltered care beds${p.program === "Yes" ? ". The record lists a memory care program" : ""}`
+    : (size.length ? join(size) : "none given on the record");
+  const out = [{ k: "Address", v: `${p.address}, ${p.town}` }, { k: "Phone", v: p.phone, tel: true },
+    { k: "Starting price it prints", v: priceWords(p) },
+    p.price ? { k: "Price read", v: "on its own page", u: p.price.url, after: `, ${words(p.price.read)}` } : { k: "Price read", v: `no site of its own was found (looked ${words(p.read)})` },
+    { k: "Licensed for", v: forWhat }];
   const also = [];
   if (p.sheltered) also.push(`${p.sheltered} sheltered care beds, another State license for personal care`);
   if (p.memory_elsewhere && p.program !== "Yes") also.push("a memory care program");
-  if (also.length) out.push({ k: "Also licensed", v: `${join(also)}, on its nursing home's record. Ask which license covers the room you are shown` });
+  if (also.length) out.push({ k: "Also licensed", v: `${join(also)}, on ${p.campus_record || "its nursing home's record"}. Ask which license covers the room you are shown` });
   if (p.campus && p.campus.length) out.push({ k: "Also there", v: join(p.campus) });
-  const ended = at(L.to) < at(today);
-  out.push({ k: "License", v: `${L.status.toLowerCase()}, ${words(L.from)} to ${words(L.to)}${p.new_holder ? ". Probationary here means a new license holder" : ""}`
+  const { L, ended } = licenseOn(p, today);
+  out.push({ k: "License", v: `${isSheltered(p) ? "sheltered care" : "assisted living"}, ${L.status.toLowerCase()}, ${words(L.from)} to ${words(L.to)}${p.new_holder ? ". Probationary here means a new license holder" : ""}`
     + (ended ? `. That is the record as read on ${words(p.read)}: ask for the license that applies now` : "") });
   const old = p.last_annual && (at(p.read) - at(p.last_annual)) / DAY > 366;
-  out.push({ k: "Last yearly State inspection", v: p.last_annual ? words(p.last_annual) + (old ? ". Illinois calls for one every year, so ask whether there has been a later one" : "") : "none on the record yet" });
+  out.push({ k: "Last yearly State inspection", v: p.last_annual ? words(p.last_annual) + (old ? (isSheltered(p) ? ". Ask whether there has been a later one"
+    : ". Illinois calls for one every year, so ask whether there has been a later one") : "") : "none on the record yet" });
   out.push(p.page ? { k: "Inspection reports", v: "every State visit, and how to open each report", u: SITE + p.page }
     : { k: "Inspection reports", v: "the State's lookup", u: LOOKUP, after: `: type "${p.type_in}" and choose the name` });
   out.push(p.contact ? { k: "Its own site", v: new URL(p.contact).hostname.replace(/^www\./, ""), u: p.contact, own: true } : { k: "Its own site", v: "none found" });
   return out;
 }
 
-/* Where the published starting prices stand against the range the family
+/* Where the printed starting prices stand against the range the family
    gave: a comparison of numbers, with every place named. */
 function againstBudget(fit, care, budget) {
   const ps = fit.filter((p) => fits(p, care)).sort(byName);
@@ -118,7 +157,10 @@ function againstBudget(fit, care, budget) {
       ["starts above your range", has.filter((p) => n(p) > hi)]]
       .forEach(([t, g]) => { if (g.length) out.push(`${cap(CARE[care])} ${t}: ${named(g)}.`); });
   } else if (has.length) out.push(`${cap(CARE[care])}, starting prices: ${named(has)}.`);
-  if (none.length) out.push(`No price published for ${CARE[care]}: ${join(none.map((p) => p.name))}.`);
+  /* A price printed without its kind of care is shown as that, apart from the places that print none. */
+  const loose = none.filter((p) => p.price && p.price.other), silent = none.filter((p) => !loose.includes(p));
+  if (loose.length) out.push(`A starting price printed without saying for which kind of care: ${join(loose.map((p) => `${p.name} (from ${usd(p.price.other)})`))}.`);
+  if (silent.length) out.push(`No price printed for ${CARE[care]}: ${join(silent.map((p) => p.name))}.`);
   return out;
 }
 
@@ -155,29 +197,29 @@ export function sections(places, req, today) {
   const fit = here.filter((p) => fits(p, care)).sort(byName), left = here.filter((p) => !fit.includes(p)).sort(byName);
   const empty = towns.filter((t) => !fit.some((p) => p.town === t));
   const n = fit.length, where = towns.length === TOWNS.length ? "the 17 towns this guide covers" : join(towns);
+  const sheltered = fit.some(isSheltered), s = n === 1 ? "" : "s";
+  const what = { assisted: `place${s} licensed for assisted living${sheltered ? " or sheltered care" : ""}`, memory: `licensed place${s} with a memory care program`,
+    unsure: `place${s} licensed for assisted living${sheltered ? ", sheltered care" : ""} or memory care` }[care];
   const out = [];
   const reads = here.map((p) => p.read).sort(), read = reads.length && (reads[0] === reads[reads.length - 1] ? "on " + words(reads[0])
     : `between ${words(reads[0])} and ${words(reads[reads.length - 1])}`);
   const intro = [`You asked about ${CARE[care]} in ${where}, ${WHEN[when]}${BUDGET[budget] ? ", at " + BUDGET[budget] : ""}.`];
   if (n) {
-    intro.push(`The State's record shows ${n} licensed place${n === 1 ? "" : "s"} for ${CARE[care]} there. ${n === 1 ? "It is" : "Every one of them is"} below, `
+    intro.push(`The State's record shows ${n} ${what} there. ${n === 1 ? "It is" : "Every one of them is"} below, `
       + `${n === 1 ? "with its facts" : "by town and in alphabetical order, with the same facts for each"}. Nothing here is ranked or recommended. The facts were read ${read}.`);
-  } else intro.push(`The State's record shows no licensed place for ${CARE[care]} there. To look further, reply with other towns.`);
+  } else intro.push(`The State's record shows no ${what.replace(/^places/, "place").replace(/^licensed places/, "licensed place")} there. To look further, reply with other towns.`);
   out.push({ lines: [intro.join(" ")] });
   if (n && empty.length && towns.length < TOWNS.length) out.push({ lines: [`The record shows none in ${join(empty)}.`] });
   if (left.length) {
     out.push({ lines: [(care === "memory" ? "Left out, because the record lists no memory care program there: "
-      : "Left out, because the record gives them memory care only: ") + join(left.map((p) => p.name)) + "."] });
+      : "Left out, because they are for memory care only: ") + join(left.map((p) => p.name)) + "."] });
   }
   if (n) {
     const kinds = care === "unsure" ? ["assisted", "memory"] : [care];
     const lines = kinds.flatMap((k) => againstBudget(fit, k, budget));
-    if (lines.some((l) => /from \$/.test(l))) {
-      const open = fit.some((p) => p.price && kinds.some((k) => p.price[k] && p.price[k][2] === ""));
-      lines.push("These are starting prices from their own sites" + (open ? ', taken as monthly where a page does not say "a month"' : "")
-        + ". Care can cost extra, so ask question 2 below.");
-    }
-    out.push({ h: "What they charge, where they publish it", lines });
+    const open = fit.some((p) => p.price && kinds.some((k) => p.price[k] && p.price[k][2] === ""));
+    lines.push(NOT_TOTAL + " Question 2 below asks for the total." + (open ? ' Where a page does not say "a month", the price is taken as monthly here.' : ""));
+    out.push({ h: "Starting prices, as each place prints them", lines });
     towns.forEach((t) => {
       const ps = fit.filter((p) => p.town === t);
       if (ps.length) out.push({ h: t, places: ps.map((p) => ({ name: p.name, lines: placeLines(p, today) })) });
@@ -195,10 +237,11 @@ export function sections(places, req, today) {
   /* Medicaid alone: no place on this list takes it, so that comes before the list. */
   const money = { h: "Paying", lines: paying(pay) };
   if (pay.includes("medicaid") && !pay.includes("own") && !pay.includes("ltci")) out.splice(1, 0, money); else out.push(money);
+  const sister = fit.filter((p) => p.same_operator).map((p) => p.name).sort();
+  out.push({ h: "What this list cannot tell you", lines: [LIMITS[0], LIMITS[1], RULE.replace("these towns", "the towns you chose")]
+    .concat(sheltered ? [SHELTERED] : [], [LIMITS[2]], sister.length ? [`${join(sister)} and Westminster Place have the same operator.`] : [], [NOT_PASSED]) });
   out.push({ lines: ["If something is missing, or a place tells you otherwise, reply to the email and it is looked up again. To have it all deleted, reply DELETE. "
     + (req.followUp ? "As you asked, one more message comes in about two weeks. Nothing else is sent unless you reply." : "Nothing more is sent unless you reply.")] });
-  const sister = fit.filter((p) => p.same_operator).map((p) => p.name).sort();
-  if (sister.length) out.push({ lines: [`${join(sister)} and Westminster Place have the same operator.`] });
   /* The email says who sends it and how it was made. The page /help/ says both itself, so what it shows leaves these out (onPage). */
   out.push({ mail: true, lines: [MADE] });
   out.push({ mail: true, lines: [`${SAID} Full disclosure: ${SITE}/sourcing/#disclosure`] });
@@ -229,7 +272,7 @@ export function toHtml(secs, wrap = true, mark = false) {
   const p = (t, gap = 10) => `<p style="margin:0 0 ${gap}px">${t}</p>`;
   const own = mark ? ' data-own-site target="_blank" rel="noopener"' : "";
   const line = (l) => p(`<strong>${esc(l.k)}:</strong> ` + (l.tel ? `<a href="tel:+1${l.v.replace(/\D/g, "")}">${esc(l.v)}</a>`
-    : l.u ? `<a href="${esc(l.u)}"${l.own ? own : ""}>${esc(l.v)}</a>` : esc(l.v)) + esc(l.after || ""), 5);
+    : l.u ? `<a href="${esc(l.u)}"${l.own || /^Price/.test(l.k) ? own : ""}>${esc(l.v)}</a>` : esc(l.v)) + esc(l.after || ""), 5);
   const place = (x) => `<div style="border-top:1px solid #d5d8da;padding:14px 0 8px"><h3 style="font-size:18px;line-height:1.35;margin:0 0 7px">${esc(x.name)}</h3>${x.lines.map(line).join("")}</div>`;
   const inner = (wrap ? [p("Hello,")] : []).concat(secs.map((s) => {
     if (s.sign) return p(s.sign.map(esc).join("<br>"));

@@ -1553,7 +1553,7 @@ check("the removal section names the guide's own public address",
     flatT.indexOf("A tag names the link, not you") !== -1 &&
     flatT.indexOf("tells us that someone followed the link in that particular email, which we know we sent to a particular recipient, but not who followed it") !== -1);
   check("the notice says the note travels in the links, sits in the host's log, and nothing is stored in the browser",
-    flatT.indexOf("When you go from a guide, from the Evanston list and its record pages, or from the request for help, to the home page or to another of these pages, or follow the home page&rsquo;s own links to its steps or to the request for help") !== -1 &&
+    flatT.indexOf("When you go from a guide, from the Evanston list and its record pages, from the page of printed prices or from the request for help, to the home page or to another of these pages, or follow the home page&rsquo;s own links to its steps or to the request for help") !== -1 &&
     flatT.indexOf("a tag, or the name of the site that sent you") !== -1 &&
     flatT.indexOf("is carried in the address of that link") !== -1 &&
     flatT.indexOf("One kind of link is different: a guide&rsquo;s link to the questions already carries a tag naming that guide.") !== -1 &&
@@ -1598,7 +1598,7 @@ check("the removal section names the guide's own public address",
     noted.join(",") === "checklist,completed,directFormView,landed,planSaved,planSubmit,planView,started,tourQuestions,wpSite",
     noted.join(","));
   check("the notice's sentence on those steps names the saved record",
-    flatT.indexOf("submit the form, when its record is saved, start or finish the payment navigator, click through to Westminster Place, follow a link to a community&rsquo;s own site, make the first choice on the request for help, or when that request is saved. That is the whole list.") !== -1);
+    flatT.indexOf("submit the form, when its record is saved, start or finish the payment navigator, click through to Westminster Place, follow a link to a community&rsquo;s own site, or take one of the six steps on the request for help. That is the whole list.") !== -1);
   /* 27 Dec 2026: opening the tour-inquiry form carries the note too (planView, and
      directFormView for an arrival by a tour link). The sentence names the step, in
      the order a visitor meets it. The confirmed-lead mark stays without a note. */
@@ -1623,7 +1623,7 @@ check("the removal section names the guide's own public address",
      page, links to the home page or to a guide (nav.js). The notice names both. */
   check("the note is carried only where the notice says: the home page's /? links and guide-to-home or guide links",
     appT.indexOf('closest(\'a[href^="/?"], a[href^="/help/"]\')') !== -1 &&
-    navT.indexOf('var LANDINGS = ["/guides/", "/assisted-living-evanston/", "/senior-living-evanston/", "/help/"];') !== -1 &&
+    navT.indexOf('var LANDINGS = ["/guides/", "/assisted-living-evanston/", "/senior-living-evanston/", "/senior-living-prices/", "/help/"];') !== -1 &&
     navT.indexOf('if (url.pathname !== "/" && !isLanding(url.pathname)) { return; }') !== -1);
   check("the notice says what the requests add to the host's log",
     flatT.indexOf("adds nothing to that log beyond the requests themselves, whose addresses name the step and can carry the one-word note of how you arrived") !== -1);

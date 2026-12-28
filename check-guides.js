@@ -1367,8 +1367,9 @@ check("the inspection guide tells families to check every place the same way, an
   const MAY = ["app.js", "assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
     "guides/licensed-assisted-living-evanston-idph-list/index.html", "index.html", "privacy.html",
     "senior-living-evanston/index.html", "sourcing/index.html", "styles.css",
-    /* The request for help lists every licensed place that fits, in its example too. */
-    "help/index.html"]
+    /* The request for help lists every licensed place that fits, in its example too;
+       the page of printed prices lists every place it covers. */
+    "help/index.html", "senior-living-prices/index.html"]
     /* 28 Dec 2026: the record pages, one per licensed assisted living place in
        Evanston, name every one of them, the author's workplace included; each
        carries the disclosure (recordPages below holds it). */
@@ -1398,7 +1399,7 @@ check("the inspection guide tells families to check every place the same way, an
   check("the author's job is said in one sentence, once on a page, with the link to the full disclosure", uneven.length === 0, uneven.slice(0, 5).join(", "));
   check("the pages that say it are the ones that list, describe or offer a tour of that community",
     JSON.stringify(sayers.sort()) === JSON.stringify(["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
-      "guides/licensed-assisted-living-evanston-idph-list/index.html", "help/index.html", "index.html", "privacy.html", "senior-living-evanston/index.html"].concat(RECORD_PAGES).sort()),
+      "guides/licensed-assisted-living-evanston-idph-list/index.html", "help/index.html", "index.html", "privacy.html", "senior-living-evanston/index.html", "senior-living-prices/index.html"].concat(RECORD_PAGES).sort()),
     sayers.join(", "));
   const TOUR_PAGES = ["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html", "index.html"];
   const touring = walkAll(DIST).filter((f) => f.endsWith(".html") && /href="[^"]*(?:tour=|#plan-visit)/.test(read(f)))
@@ -2403,7 +2404,7 @@ if (fs.existsSync(ROUTINE)) {
     navSrc.indexOf('keepalive: true, referrerPolicy: "origin" }') !== -1 &&
     navSrc.indexOf("if (!t || counted || !t.hasAttribute(\"data-own-site\")) { return; }") !== -1 &&
     fs.existsSync(path.join(DIST, "t", "community-click.txt")) &&
-    flat(read(path.join(DIST, "privacy.html"))).indexOf("Following a link from the Evanston list, from one of its record pages or from the answer to a request for help, to a community&rsquo;s own site: one total for all communities, which does not say which one") !== -1);
+    flat(read(path.join(DIST, "privacy.html"))).indexOf("Following a link from the Evanston list, from one of its record pages, from the page of printed prices or from the answer to a request for help, to a community&rsquo;s own site: one total for all communities, which does not say which one") !== -1);
   pages.forEach(({ p, c, h, root }) => {
     const main = h.slice(h.indexOf("<main"), h.indexOf("</main>"));
     const t = strip(main);
@@ -2435,8 +2436,8 @@ if (fs.existsSync(ROUTINE)) {
    Evanston community (/senior-living-evanston/) is a sixth page that is not
    a guide and is listed in the sitemap. */
 check("sitemap has one url per page",
-  /* 28 Dec 2026: + 7, the request for help (/help/). */
-  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 7 + RECORD_PAGES.length,
+  /* 28 Dec 2026: + 8, the request for help (/help/) and the page of printed prices. */
+  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 8 + RECORD_PAGES.length,
   (sitemap.match(/<url>/g) || []).length + " urls for "
     + SLUGS.length + " guides");
 (function forOrganizations() {
@@ -3101,6 +3102,79 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     scanned.css > 50 && scanned.js > 50 && scanned.html > 5, JSON.stringify(scanned));
   check("served comments: no comment in a served .html, .js or .css file says who asked, decided or reviewed, or carries a work-tracking reference",
     files.length > 100 && found.length === 0, found.slice(0, 5).join(" | ") + (found.length > 5 ? " | +" + (found.length - 5) : ""));
+})();
+
+/* 28 Dec 2026. The request for help (/help/) and the page of printed prices
+   (/senior-living-prices/). Held: both are built from data/help-places.json and
+   data/printed-prices.json; no entry is published before two readers have read
+   it; the price page names every place of the data, by town and in alphabetical
+   order, each with the day its price was read and the page it stands on; a
+   starting price is called one and set apart from the total; the pages say which
+   places are on the list and what the list cannot tell; the first screen of the
+   home page, the navigation's button and every guide's strap lead to the request. */
+(function helpAndPrices() {
+  const places = JSON.parse(read(path.join(__dirname, "data", "help-places.json")));
+  const printed = JSON.parse(read(path.join(__dirname, "data", "printed-prices.json")));
+  const two = (xs) => Array.isArray(xs) && xs.length > 1;
+  const once = places.filter((p) => !two(p.read_by) || !two(p.own_site_by) ||
+    (p.kind !== "sheltered" && (p.sheltered || p.memory_elsewhere) && !two(p.ltc_by))).map((p) => p.name);
+  check("PUBLICATION GATE: every place's record, own site and campus record were read by two readers",
+    once.length === 0 && two(printed.read_by),
+    once.length + " of " + places.length + " entries with one reader" + (two(printed.read_by) ? "" : "; the independent living prices too"));
+  const kinds = places.map((p) => p.kind || "assisted");
+  check("the data says for every place which license puts it on the list",
+    places.length >= 20 && kinds.every((k) => k === "assisted" || k === "sheltered") &&
+    places.every((p) => (p.kind === "sheltered") === (typeof p.beds === "number")) &&
+    places.every((p) => p.type_in || p.page));
+  const pricesFile = path.join(DIST, "senior-living-prices", "index.html");
+  const helpFile = path.join(DIST, "help", "index.html");
+  check("both pages are built and served", fs.existsSync(pricesFile) && fs.existsSync(helpFile) &&
+    read(pricesFile) === read(path.join(__dirname, "senior-living-prices", "index.html")));
+  if (!fs.existsSync(pricesFile) || !fs.existsSync(helpFile)) return;
+  const h = read(pricesFile), t = flat(h);
+  const cards = (h.match(/<li class="place" id="[^"]+">[\s\S]*?<\/li>/g) || []).map((c) => ({
+    name: (c.match(/<h3 class="place__name">([^<]+)</) || [])[1].replace(/&amp;/g, "&").replace(/&rsquo;/g, "'"),
+    town: ((c.match(/<p class="place__addr">[^<]*, ([^<,]+)<\/p>/) || [])[1] || ""), html: c }));
+  const want = places.map((p) => p.name).concat(printed.only_independent.map((p) => p.name)).sort();
+  check("the price page names every place of the data, once, and no other",
+    JSON.stringify(cards.map((c) => c.name).sort()) === JSON.stringify(want), cards.length + " cards for " + want.length);
+  const key = (c) => c.town + "|" + c.name.replace(/^The /, "").toLowerCase();
+  check("the price page: towns and places in alphabetical order",
+    JSON.stringify(cards.map(key)) === JSON.stringify(cards.map(key).sort()));
+  check("the price page: every entry says on which day its price was read, and links the page it was read on",
+    cards.every((c) => (/Starting prices as its own site prints them, read [A-Z][a-z]+ \d+, \d{4}\./.test(c.html) &&
+      /<a class="place__go" href="https:\/\/[^"]+" target="_blank" rel="noopener" data-own-site>/.test(c.html)) ||
+      (/Looked for on [A-Z][a-z]+ \d+, \d{4}\./.test(c.html) && /No site of its own was found/.test(c.html))));
+  check("the price page: every line of an entry is a kind of living with its printed price or 'no price printed'",
+    cards.every((c) => { const f = (c.html.match(/<p class="place__fact">([\s\S]*?)<\/p>/) || ["", ""])[1].split(/<br \/>\s*/);
+      return f.length > 0 && f.every((l) => /^(Assisted living|Memory care|Independent living|One-time fee|Without naming the kind|Its own site): /.test(l.trim())); }));
+  const NOT_TOTAL = "A starting price is not the total cost. It is the lowest price a place prints, usually for its smallest apartment and often before care.";
+  check("the price page sets a starting price apart from the total cost, before any figure",
+    t.indexOf(NOT_TOTAL) !== -1 && t.indexOf(NOT_TOTAL) < t.indexOf("$") && /From a starting price to the total cost/.test(t) &&
+    /No place prints what one person will pay in total\./.test(t));
+  const RULE = "On the list: every place in these towns that the State licenses for assisted living or shared housing, or for sheltered care only.";
+  check("both pages say which places are on the list, by one rule",
+    t.indexOf(RULE) !== -1 && flat(read(helpFile)).indexOf(RULE) !== -1 &&
+    /this page is not complete for independent living there/.test(t));
+  check("both pages say what they cannot tell",
+    /What this page cannot tell you/.test(t) && /What the list cannot tell you/.test(read(helpFile)));
+  check("the price page: no ranking or recommending word, and no figure that is not on a card or in the summary",
+    !/\b(best|top-rated|leading|excellent|ideal|perfect|we recommend|our pick|cheapest|most affordable)\b/i.test(
+      t.replace(/href="[^"]*"/g, "")));
+  const home = read(path.join(DIST, "index.html"));
+  const hero = home.slice(home.indexOf('id="top"'), home.indexOf("</header>", home.indexOf('id="top"')));
+  check("home page: the request for help is the one button of the first screen, above the kinds of care",
+    (hero.match(/class="btn btn--primary/g) || []).length === 1 &&
+    /<a class="btn btn--primary btn--xl" href="\/help\/">/.test(hero) &&
+    hero.indexOf('href="/help/"') < hero.indexOf('class="find"'));
+  const everyPage = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? everyPage(path.join(d, e.name)) : (/\.html$/.test(e.name) ? [path.join(d, e.name)] : []));
+  const pagesWithNav = everyPage(DIST).map((f) => read(f)).filter((x) => x.indexOf('class="nav__cta"') !== -1);
+  check("the navigation's one button leads to the request for help on every page that has it",
+    pagesWithNav.length > 100 && pagesWithNav.every((x) => (x.match(/class="nav__cta"/g) || []).length === 1 &&
+      /<a class="nav__cta" href="\/help\/">/.test(x)), String(pagesWithNav.length));
+  check("every guide's strap leads to the request for help",
+    SLUGS.every((s) => /<aside class="strap"[^>]*><a href="\/help\/">/.test(read(path.join(DIST, "guides", s, "index.html")))));
 })();
 
 console.log("\n  " + pass + " passed, " + fail + " failed   (" + (pass + fail) + " checks)");

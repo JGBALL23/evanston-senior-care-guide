@@ -14,7 +14,7 @@
    Evanston, on the day they were read. The consent sentence comes from the function, so
    the page, the function and the stored record cannot differ. */
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { answer, onPage, readTwice, toHtml, words, TOWNS } from "../netlify/functions/help-answer.mjs";
+import { answer, onPage, readTwice, toHtml, words, join, TOWNS, RULE, SHELTERED, LIMITS, NOT_TOTAL } from "../netlify/functions/help-answer.mjs";
 import { CONSENT_STATEMENT, KEEP_DAYS } from "../netlify/functions/find-help.mjs";
 
 const PLACES = JSON.parse(readFileSync("data/help-places.json", "utf8"));
@@ -25,9 +25,10 @@ writeFileSync("netlify/functions/help-places.mjs",
 const nav = readFileSync("senior-living-evanston/index.html", "utf8").match(/<nav class="nav"[\s\S]*?<\/nav>/)[0]
   .replace(/ aria-current="page"/g, "").replace('<a href="/help/">', '<a href="/help/" aria-current="page">');
 const read = PLACES.map((p) => p.read).sort()[0];
-const evanston = PLACES.filter((p) => p.town === "Evanston").map((p) => ({ ...p, read_by: ["1", "2"], own_site_by: ["1", "2"] }));
+const evanston = PLACES.filter((p) => p.town === "Evanston").map((p) => ({ ...p, read_by: ["1", "2"], own_site_by: ["1", "2"], ltc_by: ["1", "2"] }));
 const example = answer(evanston, { care: "assisted", towns: ["Evanston"], when: "soon", budget: "5to7", pay: ["own"] }, read);
 
+const withPlaces = TOWNS.filter((t) => PLACES.some((p) => p.town === t)), without = TOWNS.filter((t) => !withPlaces.includes(t));
 const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;").replace(/'/g, "&rsquo;");
 const radio = (name, opts) => opts.map(([v, t]) =>
   `          <label class="help__opt"><input type="radio" name="${name}" value="${v}" /><span>${t}</span></label>`).join("\n");
@@ -42,7 +43,7 @@ ${body}
       </fieldset>`;
 
 const TITLE = "Help Finding Assisted Living or Memory Care near Evanston, IL";
-const DESC = "Say which towns, what kind of care and what monthly range. You see every licensed place that fits, with the State's record and the prices places publish. Free.";
+const DESC = "Say which towns, what kind of care and what monthly range. You see every licensed place that fits, with the State's record and the starting price each place prints. Free.";
 const URL_ = "https://evanstonseniorcareguide.com/help/";
 
 const page = `<!DOCTYPE html>
@@ -81,10 +82,10 @@ ${nav}
   <div class="wrap hub help">
     <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; Evanston and the North Shore</p>
     <h1 class="h2">Help finding a senior living community</h1>
-    <p class="hub__dek">Say which towns, what kind of care and what monthly range. You see every licensed place that fits, what the State&rsquo;s record shows about each one, the price it publishes and what to ask first.</p>
+    <p class="hub__dek">Say which towns, what kind of care and what monthly range. You see every licensed place that fits, what the State&rsquo;s record shows about each one, the starting price it prints and what to ask first.</p>
     <ul class="help__facts">
       <li>Free. No name and no phone number.</li>
-      <li>No calls. Your request goes to no community.</li>
+      <li>No calls. Your request is passed to no community.</li>
       <li>Every place that fits, in alphabetical order. Nothing is ranked.</li>
     </ul>
     <p class="hub__key"><strong>Disclosure:</strong> the author of this guide works at Westminster Place. <a href="/sourcing/#disclosure">Full disclosure</a></p>
@@ -101,7 +102,7 @@ ${q("towns", "Which towns?", "Choose any number.",
     boxes("towns", TOWNS.map((t) => [t, t])) + `\n          <button type="button" class="help__all" id="all-towns" aria-pressed="false">All 17 towns</button>`)}
 ${q("when", "When might the move be?", "",
     radio("when", [["now", "As soon as possible"], ["soon", "In 1 to 3 months"], ["later", "Later"], ["learning", "No date yet"]]))}
-${q("budget", "About how much a month?", "The answer shows how the prices places publish compare with this.",
+${q("budget", "About how much a month?", "The answer sets the starting prices places print against this.",
     radio("budget", [["u5", "Under $5,000"], ["5to7", "$5,000 to $7,500"], ["7to10", "$7,500 to $10,000"], ["o10", "Over $10,000"], ["unsure", "Not sure"]]))}
 ${q("pay", "How will it be paid?", "Choose all that apply.",
     boxes("pay", [["own", "Own funds"], ["ltci", "Long-term care insurance"], ["va", "A veterans&rsquo; benefit"], ["medicaid", "Medicaid"], ["unsure", "Not sure"]]))}
@@ -118,7 +119,7 @@ ${q("pay", "How will it be paid?", "Choose all that apply.",
         <p class="help__err" id="err-consent" hidden></p>
       </div>
       <p><button class="btn btn--primary btn--xl" type="submit" id="help-send">Show me the places</button></p>
-      <p class="help__hint">What you enter is used to answer you and for nothing else. The site deletes it after ${KEEP_DAYS} days. <a href="/privacy.html#help">How a request is handled</a></p>
+      <p class="help__hint">What you enter is used to answer you and for nothing else. It is passed to no community. The site deletes it after ${KEEP_DAYS} days. <a href="/privacy.html#help">How a request is handled</a></p>
       <p class="help__status" id="help-status" role="status" aria-live="polite"></p>
       <noscript><p class="kind__intro">This form needs JavaScript. You can write to <a href="mailto:hello@evanstonseniorcareguide.com?subject=Help%20finding%20a%20community">hello@evanstonseniorcareguide.com</a> instead: name the towns, the kind of care, the timing and the monthly range.</p></noscript>
     </form>
@@ -139,9 +140,26 @@ ${q("pay", "How will it be paid?", "Choose all that apply.",
       </details>
     </section>
 
+    <section class="kind" id="which" aria-labelledby="which-h">
+      <h2 class="kind__h" id="which-h">Which places are on the list</h2>
+      <p class="kind__intro">${esc(RULE)}</p>
+      <p class="kind__intro">One rule decides it, the same for every town: the State&rsquo;s facility lookup shows the license at an address there. Today that is ${PLACES.length} places in ${withPlaces.length} of the 17 towns. The lookup shows none in ${join(without)}.</p>
+      <p class="kind__intro">${esc(SHELTERED)}</p>
+    </section>
+
+    <section class="kind" id="limits" aria-labelledby="limits-h">
+      <h2 class="kind__h" id="limits-h">What the list cannot tell you</h2>
+      <ul class="res__list">
+        <li>${esc(LIMITS[0])}</li>
+        <li>${esc(NOT_TOTAL)} <a href="/senior-living-prices/">What each place prints, and what a starting price leaves out</a></li>
+        <li>${esc(LIMITS[1])}</li>
+        <li>${esc(LIMITS[2])}</li>
+      </ul>
+    </section>
+
     <section class="kind" aria-labelledby="who-h">
       <h2 class="kind__h" id="who-h">Where the facts come from</h2>
-      <p class="kind__intro">License, apartments and inspection dates come from the State&rsquo;s facility lookup. Prices come from each place&rsquo;s own site. Every fact is read twice before it is used, and the answer says on which day. The answer is put together automatically from those records. <a href="/sourcing/">How these guides are researched, written and checked</a></p>
+      <p class="kind__intro">License, apartments and inspection dates come from the State&rsquo;s facility lookup. Starting prices come from each place&rsquo;s own site, and each one is shown with the page and the day it was read. Every fact is read twice before it is used. The answer is put together automatically from those records. <a href="/sourcing/">How these guides are researched, written and checked</a></p>
       <p class="kind__intro">No public record shows who has an opening. Each place&rsquo;s own office says that and arranges visits: this guide books nothing.</p>
       <p class="kind__intro">Looking for independent living or a nursing home? <a href="/senior-living-evanston/#independent-living">Independent living in Evanston</a> and <a href="/senior-living-evanston/#nursing-homes">nursing homes in Evanston</a> are listed already. In an emergency, call 911.</p>
     </section>

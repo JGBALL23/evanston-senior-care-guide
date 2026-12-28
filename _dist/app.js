@@ -986,13 +986,13 @@ function renderResult() {
         <h4 class="res__h">Considering ${esc(level.name.toLowerCase())} in Evanston?</h4>
         ${/* The result points to this level's section of the page that
              sorts senior living in Evanston by kind of care. */ ""}
+        ${level.id === "assisted" || level.id === "memory" ? `<p class="local__all"><a
+          href="/help/?care=${level.id}">See every licensed place that fits your
+          towns and price range</a>: Evanston and 16 nearby towns, with the
+          starting price each place prints.</p>` : ""}
         <p class="local__all"><a href="/senior-living-evanston/#${HUB_ANCHOR[level.id] || ""}">Looking
           for ${esc(level.name.toLowerCase())} in Evanston? See the places</a>: in
           alphabetical order, with the same facts for each one.</p>
-        ${level.id === "assisted" || level.id === "memory" ? `<p class="local__all"><a
-          href="/help/?care=${level.id}">Looking in other towns too, or comparing
-          prices?</a> Say which towns and what monthly range, and see every
-          licensed place that fits.</p>` : ""}
       </section>
 
       ${tourRow(`

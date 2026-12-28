@@ -22,7 +22,7 @@ const { PLACES } = await import(join(ROOT, "netlify/functions/help-places.mjs"))
 /* The function under test is a copy whose entries are all marked as read twice: whether the real ones are is checked on its own. */
 const COPY = mkdtempSync(join(tmpdir(), "find-help-"));
 cpSync(join(ROOT, "netlify/functions"), COPY, { recursive: true });
-writeFileSync(join(COPY, "help-places.mjs"), "export const PLACES = " + JSON.stringify(PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"] }))) + ";");
+writeFileSync(join(COPY, "help-places.mjs"), "export const PLACES = " + JSON.stringify(PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] }))) + ";");
 const F = await import(join(COPY, "find-help.mjs"));
 let pass = 0, fail = 0;
 function check(name, ok, detail = "") {
@@ -35,7 +35,8 @@ const stops = (f) => { try { f(); return ""; } catch (e) { return e instanceof A
 const data = JSON.parse(readFileSync(join(ROOT, "data/help-places.json"), "utf8"));
 check("the function's places are the data file's", JSON.stringify(PLACES) === JSON.stringify(data));
 check("every entry has the fields an answer prints", PLACES.length >= 20 && PLACES.every((p) => p.name && A.TOWNS.includes(p.town) && p.address
-  && /^\(\d{3}\) \d{3}-\d{4}$/.test(p.phone) && /^(Active|Probationary)$/.test(p.license.status) && p.license.from < p.license.to && ["Yes", "No"].includes(p.program)
+  && /^\(\d{3}\) \d{3}-\d{4}$/.test(p.phone) && /^(Active|Probationary|Unrestricted)$/.test(p.license.status) && p.license.from < p.license.to
+  && (A.isSheltered(p) ? (Number.isInteger(p.beds) && p.beds > 0 && p.license.status === "Unrestricted") : p.license.status !== "Unrestricted") && ["Yes", "No"].includes(p.program)
   && /^\d{4}-\d\d-\d\d$/.test(p.read) && (p.page || p.type_in) && (p.contact === null || /^https:\/\//.test(p.contact))));
 check("a price names the page it was read on, and is a number a month", PLACES.every((p) => !p.price || (/^https:\/\//.test(p.price.url) && p.price.read
   && ["assisted", "memory"].every((k) => !p.price[k] || (Number.isInteger(p.price[k][0]) && p.price[k][0] > 1000 && p.price[k][0] < 40000)))));
@@ -43,7 +44,7 @@ check("no entry holds a person's name or a mail address", !/administrator|@|\bMr
 
 /* ---- 2. THE ANSWER ---- */
 const day = PLACES[0].read;
-const two = PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"] }));
+const two = PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] }));
 const base = { care: "assisted", towns: ["Evanston", "Glenview", "Wilmette"], when: "soon", budget: "5to7", pay: ["own"] };
 const an = (over = {}, places = two, today = day) => A.answer(places, { ...base, ...over }, today);
 {
@@ -56,7 +57,7 @@ const an = (over = {}, places = two, today = day) => A.answer(places, { ...base,
       const names = s.places.map((p) => A.sortKey(p.name));
       if (JSON.stringify(names) !== JSON.stringify([...names].sort())) order.push(s.h);
       s.places.forEach((p) => { const kinds = p.lines.map((l) => l.k).filter((k) => !k.startsWith("Also "));
-        if (kinds.join("|") !== "Address|Phone|Price it publishes|Licensed apartments|License|Last yearly State inspection|Inspection reports|Its own site") uneven.push(p.name + ": " + kinds.join("|")); });
+        if (kinds.join("|") !== "Address|Phone|Starting price it prints|Price read|Licensed for|License|Last yearly State inspection|Inspection reports|Its own site") uneven.push(p.name + ": " + kinds.join("|")); });
     });
     const t = a.secs.filter((s) => s.places).map((s) => s.h);
     if (JSON.stringify(t) !== JSON.stringify([...t].sort())) order.push("towns");
@@ -67,37 +68,65 @@ const an = (over = {}, places = two, today = day) => A.answer(places, { ...base,
 }
 {
   const a = an();
-  const range = a.secs.find((s) => /charge/.test(s.h || "")).lines.join(" ");
+  const range = a.secs.find((s) => /^Starting prices/.test(s.h || "")).lines.join(" ");
   const has = two.filter((p) => base.towns.includes(p.town) && p.price && p.price.assisted);
   check("every published price stands against the range as a number, by name", has.length > 0 && has.every((p) => {
     const n = p.price.assisted[0], word = n < 5000 ? "below" : n > 7500 ? "above" : "inside";
     return new RegExp(`starts ${word} your range: [^.]*${p.name.replace(/[()]/g, "\\$&")} \\(from \\$${n.toLocaleString("en-US")}\\)`).test(range);
   }), range);
   check("a place that publishes no price is said to publish none", two.filter((p) => a.text.includes(p.name + "\n") && !(p.price && p.price.assisted)).every((p) => range.includes(p.name)));
-  check("no ranking or recommending word", !/\b(best|top|leading|great|excellent|ideal|perfect|we recommend|our pick)\b/i.test(a.text));
+  {
+    const wide = an({ towns: A.TOWNS }), r = wide.secs.find((s) => /^Starting prices/.test(s.h || "")).lines.join(" ");
+    const loose = two.filter((p) => wide.text.includes(p.name + "\n") && p.price && p.price.other && !p.price.assisted);
+    check("a price printed without its kind of care is shown as that, not as no price", loose.length > 0 && loose.every((p) =>
+      new RegExp(`printed without saying for which kind of care: [^.]*${p.name.replace(/[()]/g, "\\$&")} \\(from \\$${p.price.other.toLocaleString("en-US")}\\)`).test(r)
+      && !new RegExp(`No price printed for assisted living: [^.]*${p.name.replace(/[()]/g, "\\$&")}`).test(r)), r);
+  }
+  /* A place's own address can hold such a word; the guide's own words are what is tested. */
+  check("no ranking or recommending word", !/\b(best|top|leading|great|excellent|ideal|perfect|we recommend|our pick)\b/i.test(a.text.replace(/https:\/\/\S+/g, "")));
   check("no promise of an opening, a visit or a saving", !/\b(guarantee|available now|has an opening|we will arrange|we can arrange|save you)\b/i.test(a.text.replace("No public record shows who has an opening today.", "")));
   check("the email carries the disclosure once, the default line once and how it was made", a.text.split(A.SAID).length === 2 && a.text.split(A.DEFAULT_LINE).length === 2 && /Every fact about a place was read twice/.test(a.text));
   const page = A.toHtml(A.onPage(a.secs), false, true);
-  check("the page's version leaves those to the page, and marks the links to a place's own site", !page.includes("works at Westminster") && (page.match(/data-own-site/g) || []).length === two.filter((p) => a.text.includes(p.name + "\n") && p.contact).length);
+  check("the page's version leaves those to the page, and marks the links to a place's own site", !page.includes("works at Westminster") && (page.match(/data-own-site/g) || []).length === two.filter((p) => a.text.includes(p.name + "\n") && p.contact).length + two.filter((p) => a.text.includes(p.name + "\n") && p.price).length);
+  const blocks = a.text.split("\n\n").filter((b) => /\nAddress: /.test(b));
+  check("every starting price is dated and sourced: the day it was read and the page it stands on", blocks.length === a.count && blocks.every((b) =>
+    /\nStarting price it prints: /.test(b) && (/\nPrice read: on its own page https:\/\/\S+, [A-Z][a-z]+ \d+, \d{4}\n/.test(b) || /\nPrice read: no site of its own was found \(looked [A-Z][a-z]+ \d+, \d{4}\)\n/.test(b))));
+  check("a starting price is called one and set apart from the total", a.text.includes(A.NOT_TOTAL) && !/\bPrice it publishes\b|\bwhat they charge\b/i.test(a.text) && /Question 2 below asks for the total/.test(a.text));
+  const lim = a.secs.find((s) => s.h === "What this list cannot tell you").lines;
+  check("the answer says what it cannot tell, which places are on it, and that nothing was passed on", A.LIMITS.every((l) => lim.includes(l)) && lim.includes(A.RULE.replace("these towns", "the towns you chose")) && lim.includes(A.NOT_PASSED)
+    && /passed to no community/.test(A.toHtml(A.onPage(a.secs), false, true)));
   check("a number to call is a link that calls it", (page.match(/href="tel:\+1\d{10}"/g) || []).length === two.filter((p) => a.text.includes(p.name + "\n")).length);
   check("the answer says when its facts were read", /The facts were read on [A-Z][a-z]+ \d+, \d{4}\./.test(a.text));
   check("the HTML loads nothing and runs nothing", !/<(img|script|iframe|link|style)|src=|on\w+=/i.test(a.html));
   const late = two.filter((p) => p.last_annual && (Date.parse(p.read) - Date.parse(p.last_annual)) / 864e5 > 366);
   const all = an({ care: "unsure", towns: A.TOWNS }).text;
-  check("a yearly inspection more than a year old is said to be, for every place alike", late.length > 0 && (all.match(/ask whether there has been a later one/g) || []).length === late.length, String(late.length));
+  check("a yearly inspection more than a year old is said to be, for every place alike", late.length > 0 && (all.match(/ask whether there has been a later one/gi) || []).length === late.length, String(late.length));
 }
 {
   const m = an({ pay: ["medicaid"] }), i = m.secs.findIndex((s) => s.h === "Paying"), j = m.secs.findIndex((s) => s.places);
   check("Medicaid alone: what it does not pay for comes before the list", i > 0 && i < j && /does not pay in a licensed assisted living place/.test(m.text));
   check("one more message is announced only when asked for", /one more message comes in about two weeks/.test(an({ followUp: true }).text) && !/two weeks/.test(an().text));
   const none = an({ care: "memory", towns: ["Glencoe", "Kenilworth"] });
-  check("towns without a licensed place: the answer says so", none.count === 0 && /shows no licensed place for memory care there/.test(none.text));
+  check("towns without a licensed place: the answer says so", none.count === 0 && /shows no licensed place with a memory care program there/.test(none.text));
 }
-check("one reading only, of the record or of a place's own site: no answer", ["read_by", "own_site_by"].every((k) => /one reading/.test(stops(() => an({}, two.map((p) => ({ ...p, [k]: ["a"] })))))));
+check("one reading only, of the record, of a place's own site or of its campus record: no answer", ["read_by", "own_site_by", "ltc_by"].every((k) => /one reading/.test(stops(() => an({ towns: A.TOWNS }, two.map((p) => ({ ...p, [k]: ["a"] })))))));
+{
+  /* THE RULE. A sheltered care license (long term care, sheltered care only) puts a place on the list like an assisted living license does. */
+  const sh = two.filter(A.isSheltered), g = an({ towns: ["Glenview"] }), nA = an({ towns: ["Northbrook"] }), nM = an({ care: "memory", towns: ["Northbrook"] });
+  check("the data holds places of both license kinds, and each says which", sh.length >= 2 && sh.every((p) => p.beds > 0) && two.some((p) => !A.isSheltered(p)));
+  const open = sh.find((p) => !p.memory_only && p.town === "Glenview"), mem = sh.find((p) => p.memory_only && p.town === "Northbrook");
+  check("a sheltered care place is listed with its license kind and its beds", !!open && g.text.includes(open.name + "\n") && new RegExp(`Licensed for: ${open.beds} sheltered care beds`).test(g.text) && /\nLicense: sheltered care, unrestricted, /.test(g.text)
+    && /places licensed for assisted living or sheltered care there/.test(g.text) && g.text.includes(A.SHELTERED));
+  check("an answer without one says nothing about sheltered care licenses", !an({ towns: ["Evanston"] }).text.includes(A.SHELTERED) && /\nLicense: assisted living, (active|probationary), /.test(an({ towns: ["Evanston"] }).text));
+  check("a place that is for memory care only is left out of assisted living, with the reason, and listed for memory care", !!mem && !nA.text.includes(mem.name + "\n") && new RegExp("Left out, because they are for memory care only: [^.]*" + mem.name).test(nA.text) && nM.text.includes(mem.name + "\n"));
+  const withNext = two.find((p) => p.license_next), later = new Date(Date.parse(withNext.license.to) + 3 * 864e5).toISOString().slice(0, 10);
+  const fresh = two.map((p) => ({ ...p, read: withNext.license.to }));
+  check("where the record already shows the next license, that one is printed once the first has ended", new RegExp(`${withNext.name}\n[^]*?License: [a-z ]+, [a-z]+, ${A.words(withNext.license_next.from)} to ${A.words(withNext.license_next.to)}\n`).test(A.answer(fresh, { ...base, towns: [withNext.town] }, later).text));
+}
 check("a record older than 31 days: no answer", /was read/.test(stops(() => an({}, two, new Date(Date.parse(day) + 32 * 864e5).toISOString().slice(0, 10)))));
 {
   const gone = an({}, two.map((p) => (p.town === "Glenview" ? { ...p, license: { ...p.license, to: new Date(Date.parse(day) + 864e5).toISOString().slice(0, 10) } } : p)), new Date(Date.parse(day) + 5 * 864e5).toISOString().slice(0, 10));
-  check("a license whose last day has passed is shown as the record of its day", (gone.text.match(/That is the record as read on [A-Z][a-z]+ \d+, \d{4}: ask for the license that applies now/g) || []).length === two.filter((p) => p.town === "Glenview" && gone.text.includes(p.name + "\n")).length && !/That is the record as read/.test(an().text));
+  check("a license whose last day has passed is shown as the record of its day", (gone.text.match(/That is the record as read on [A-Z][a-z]+ \d+, \d{4}: ask for the license that applies now/g) || []).length === two.filter((p) => p.town === "Glenview" && !p.license_next && gone.text.includes(p.name + "\n")).length && !/That is the record as read/.test(an().text));
   const line = "Lake Forest Place and Westminster Place have the same operator.";
   check("an answer with the operator's other place says so, on the page too", !an().text.includes(line) && ((x) => x.text.split(line).length === 2 && A.toHtml(A.onPage(x.secs), false, true).includes(line))(an({ care: "unsure", towns: ["Lake Forest"] })));
 }
@@ -172,6 +201,15 @@ check("the page and the build are the same file", html === readFileSync(join(ROO
 check("the box shows the consent the function stores", flat.includes("<span>" + F.CONSENT_STATEMENT.replace(/'/g, "&rsquo;") + "</span>"));
 check("no field for a name, a phone number or free words", !/<textarea|type="tel"|name="(?:first|last|phone|name|message)/i.test(html) && (html.match(/type="email"/g) || []).length === 1);
 check("both ticks start empty", !/id="help-(?:later|consent)"[^>]*checked/.test(html));
+check("the page says which places are on the list, what the list cannot tell, and that nothing is passed on", flat.includes(A.RULE.replace(/'/g, "&rsquo;")) && A.LIMITS.every((l) => flat.includes(l.replace(/'/g, "&rsquo;")))
+  && flat.includes(A.NOT_TOTAL) && /Your request is passed to no community\./.test(flat) && /It is passed to no community\./.test(flat));
+const notice = readFileSync(join(ROOT, "_dist/privacy.html"), "utf8").replace(/\s+/g, " ");
+check("the privacy notice names the six counts, says nothing is passed to a community, and gives the 30 days", /six steps: the page being opened, the first choice, the email field being reached, the button being pressed, the request being saved, and a link or phone number in the answer being followed/.test(notice)
+  && /Passing anything to a community would take your own separate permission, naming that community\. This guide does not ask for it, and the form has no box for it\./.test(notice) && notice.includes(`deletes it there automatically after ${F.KEEP_DAYS} days`));
+{
+  const js = readFileSync(join(ROOT, "help.js"), "utf8"), sent = [...js.matchAll(/mark\("\/t\/(help-[a-z]+)\.txt"\)/g)].map((m) => m[1]);
+  check("the script sends those six counts and no other", JSON.stringify([...new Set(sent)].sort()) === JSON.stringify(["help-email", "help-out", "help-saved", "help-started", "help-tried", "help-view"]) && !/localStorage|sessionStorage|document\.cookie|indexedDB/.test(js));
+}
 
 const { chromium } = createRequire(import.meta.url)("playwright");
 const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".txt": "text/plain", ".png": "image/png", ".ico": "image/x-icon" };
@@ -223,7 +261,11 @@ reset();
   check("the answer, or the day it comes, shows in place of the form", !seen.form && seen.top >= 0 && seen.top < 300 && (live ? seen.h === "The places that fit" && /Emerald Place/.test(seen.body) : /Your request is in/.test(seen.h)), JSON.stringify([seen.h, seen.top]));
   check("it says where the copy goes, by when, and gives the reference", /family@example\.org by the end of \w+ \d+, \d{4}/.test(seen.when) && /Your reference is [0-9A-F]{6}/.test(seen.foot), seen.when);
   check("the page shows the author's work once", (await page.evaluate(() => (document.body.innerText.match(/works at Westminster Place/g) || []).length)) === 1);
-  check("two counts, each once, with the arrival note and no answer in them", JSON.stringify(marks.sort()) === JSON.stringify(["help-saved.txt?s=harness-tag", "help-started.txt?s=harness-tag"]), marks.join(" "));
+  await page.evaluate(() => { const a = document.querySelector("#answer-body a"); a.addEventListener("click", (e) => e.preventDefault()); a.click(); a.click(); });
+  await page.waitForTimeout(150);
+  const steps = marks.filter((m) => m.startsWith("help-")).sort();
+  check("six counts, each once, with the arrival note and no answer in them", JSON.stringify(steps) === JSON.stringify(["email", "out", "saved", "started", "tried", "view"].map((n) => `help-${n}.txt?s=harness-tag`)), steps.join(" "));
+  check("nothing but the note travels with a count", marks.every((m) => /^[a-z0-9-]+\.txt\?s=[a-z0-9-]+$/.test(m)), marks.join(" "));
   check("no page error", errors.length === 0, errors.join(" | "));
   await ctx.close();
 }

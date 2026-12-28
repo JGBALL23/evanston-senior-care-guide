@@ -71,7 +71,11 @@ export const PLACES = [
   "memory_elsewhere": true,
   "own_site_by": [
    "first reader"
-  ]
+  ],
+  "ltc_by": [
+   "first reader"
+  ],
+  "ltc_read": "2026-12-28"
  },
  {
   "name": "Artis Senior Living of Wilmette",
@@ -150,7 +154,12 @@ export const PLACES = [
   ],
   "own_site_by": [
    "first reader"
-  ]
+  ],
+  "sheltered": 26,
+  "ltc_by": [
+   "first reader"
+  ],
+  "ltc_read": "2026-12-28"
  },
  {
   "name": "Three Crowns Park",
@@ -190,7 +199,11 @@ export const PLACES = [
   "sheltered": 39,
   "own_site_by": [
    "first reader"
-  ]
+  ],
+  "ltc_by": [
+   "first reader"
+  ],
+  "ltc_read": "2026-12-28"
  },
  {
   "name": "Covenant Living of Northbrook (Axelson Assisted Living)",
@@ -228,7 +241,13 @@ export const PLACES = [
   ],
   "own_site_by": [
    "first reader"
-  ]
+  ],
+  "memory_elsewhere": true,
+  "campus_record": "the record of Brandel Health and Rehab, the nursing home on its campus",
+  "ltc_by": [
+   "first reader"
+  ],
+  "ltc_read": "2026-12-28"
  },
  {
   "name": "Northbrook Inn Memory Care",
@@ -826,6 +845,86 @@ export const PLACES = [
    ],
    "read": "2026-12-28",
    "url": "https://www.arborcompany.com/locations/illinois/highland-park"
+  },
+  "campus": [],
+  "own_site_by": [
+   "first reader"
+  ]
+ },
+ {
+  "name": "Belmont Village Glenview",
+  "town": "Glenview",
+  "address": "2200 Golf Road",
+  "phone": "(847) 657-7100",
+  "kind": "sheltered",
+  "beds": 182,
+  "license": {
+   "status": "Unrestricted",
+   "from": "2024-12-29",
+   "to": "2026-12-28"
+  },
+  "license_next": {
+   "status": "Unrestricted",
+   "from": "2026-12-29",
+   "to": "2027-12-31"
+  },
+  "new_holder": false,
+  "units": {
+   "permanent": null,
+   "floating": null,
+   "alzheimers": null,
+   "independent": null
+  },
+  "program": "Yes",
+  "last_annual": "2024-10-03",
+  "read": "2026-12-28",
+  "read_by": [
+   "first reader"
+  ],
+  "type_in": "Belmont Village G",
+  "contact": "https://www.belmontvillage.com/locations/glenview-illinois/",
+  "price": {
+   "read": "2026-12-28",
+   "url": "https://www.belmontvillage.com/locations/glenview-illinois/"
+  },
+  "campus": [
+   "independent living"
+  ],
+  "own_site_by": [
+   "first reader"
+  ]
+ },
+ {
+  "name": "Arden Courts at Northbrook",
+  "town": "Northbrook",
+  "address": "3240 Milwaukee Avenue",
+  "phone": "(847) 795-9000",
+  "kind": "sheltered",
+  "beds": 56,
+  "memory_only": true,
+  "license": {
+   "status": "Unrestricted",
+   "from": "2026-10-01",
+   "to": "2027-09-30"
+  },
+  "new_holder": false,
+  "units": {
+   "permanent": null,
+   "floating": null,
+   "alzheimers": null,
+   "independent": null
+  },
+  "program": "Yes",
+  "last_annual": "2023-02-23",
+  "read": "2026-12-28",
+  "read_by": [
+   "first reader"
+  ],
+  "type_in": "Arden Courts (N",
+  "contact": "https://www.arden-courts.org/communities/northbrook/",
+  "price": {
+   "read": "2026-12-28",
+   "url": "https://www.arden-courts.org/communities/northbrook/"
   },
   "campus": [],
   "own_site_by": [

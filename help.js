@@ -1,8 +1,10 @@
 /* The request for help finding a community (/help/).
    Sends the choices on the form to /api/find-help and shows the answer that
-   comes back. Nothing is stored in the browser. Two counts, each once a page:
-   the first choice made, and the request saved (the privacy notice names
-   both); each carries the one-word arrival note nav.js reads, no answer. */
+   comes back. Nothing is stored in the browser. Six counts, each once a page
+   (the privacy notice names them): the page opened, the first choice made,
+   the email field reached, the button pressed, the request saved, a link or
+   number in the answer followed. Each carries the one-word arrival note
+   nav.js reads and nothing else: no answer, no address. */
 (function () {
   "use strict";
   var form = document.getElementById("help-form");
@@ -19,6 +21,7 @@
         { method: "GET", cache: "no-store", keepalive: true })["catch"](function () {});
     } catch (err) { /* counting must never break the page */ }
   }
+  mark("/t/help-view.txt");
   function checked(name) {
     return Array.prototype.map.call(form.querySelectorAll('input[name="' + name + '"]:checked'), function (i) { return i.value; });
   }
@@ -73,6 +76,10 @@
     if (name === "towns") { showAll(); }
     if (e.target.name) { mark("/t/help-started.txt"); }
   });
+  $("help-email").addEventListener("input", function () { mark("/t/help-email.txt"); });
+  $("answer-body").addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest("a")) { mark("/t/help-out.txt"); }
+  });
 
   function status(text, bad) {
     $("help-status").textContent = text;
@@ -100,6 +107,7 @@
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
+    mark("/t/help-tried.txt");
     var send = $("help-send"), email = $("help-email").value.trim();
     var body = { care: one("care"), towns: checked("towns"), when: one("when"), budget: one("budget"), pay: checked("pay"),
       email: email, followUp: $("help-later").checked, consent: $("help-consent").checked, website: form.elements.website.value };
