@@ -29,6 +29,12 @@ PLACES = os.path.join("data", "evanston-communities.json")
 LOOKUP = "https://llcs.dph.illinois.gov/s/facility-lookup"
 WHY = {"annual": "yearly licensing inspection", "complaint": "complaint investigation",
        "incident": "incident the place reported"}
+HELP = os.path.join("data", "help-places.json")
+PRINTED = os.path.join("data", "printed-prices.json")
+# 28 Dec 2026 (work order P1, part 2): the starting price each place prints, in the words of /senior-living-prices/
+# (tools/build_prices.mjs), with its date and its page, the sentence that it is not the total cost, and one link to /help/.
+NOT_TOTAL = ("A starting price is not the total cost. It is the lowest price a place prints, usually for its smallest "
+             "apartment and often before care.")
 POSTED = {"report": "State report", "plan": "the place&rsquo;s plan of correction"}
 UNIT = [("permanent", "permanent"), ("floating", "floating"),
         ("alzheimers", "Alzheimer&rsquo;s"), ("independent", "independent")]
@@ -73,7 +79,95 @@ def disclosure():
     return "%s %s" % (hub.SAID, hub.FULL)
 
 
-def build_one(p, c, d, others, nav):
+def usd(n):
+    return "${:,}".format(n)
+
+
+def words_iso(s):
+    return datetime.datetime.strptime(s, "%Y-%m-%d").strftime("%-d %B %Y")
+
+
+def fits(p, care):
+    """The same rule as fits() in netlify/functions/help-answer.mjs."""
+    if care == "memory":
+        return p.get("program") == "Yes" or bool(p.get("memory_elsewhere"))
+    u = p["units"]
+    if p.get("kind") == "sheltered":
+        return not p.get("memory_only")
+    return (u.get("permanent") or 0) + (u.get("floating") or 0) > 0 or bool(p.get("sheltered"))
+
+
+def starting(x):
+    return "from %s%s%s" % (usd(x[0]), "" if len(x) > 2 and x[2] == "" else " a month", " (%s)" % x[1] if x[1] else "")
+
+
+def independent(x):
+    if x.get("fee"):
+        return "entrance fee from %s (%s). It also has a monthly fee, amount not printed" % (usd(x["fee"]), x["note"])
+    if x.get("from"):
+        return "from %s%s%s" % (usd(x["from"]), " " + x["period"] if x.get("period") else "",
+                                " (%s)" % x["note"] if x.get("note") else "")
+    return "an entrance fee and a monthly fee, no amount printed" if x.get("entrance") else "no price printed"
+
+
+def esc(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace('"', "&quot;").replace("'", "&rsquo;")
+
+
+def price_section(name, help_places, printed):
+    """The lines of the place's card on /senior-living-prices/, built by the same rules as tools/build_prices.mjs."""
+    p = next(x for x in help_places if x["name"] == name)
+    if name == "Westminster Place":
+        # The worker that built this section shows no Westminster Place price (its rules); the author works there.
+        return """
+
+  <section class="kind" id="price" aria-labelledby="price-h">
+    <h2 class="kind__h" id="price-h">The starting price it prints</h2>
+    <p class="kind__intro">This page shows no figure for it (see the disclosure above). Its own site is the place to read its prices.</p>
+    <p class="kind__note">%s <a href="/senior-living-prices/">The starting price every place near Evanston prints</a></p>
+    <p class="place__acts"><a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>Its own site <span aria-hidden="true">&#8599;</span></a></p>
+    <p class="kind__intro"><a href="/help/">See every licensed place that fits, in 17 towns</a></p>
+  </section>""" % (NOT_TOTAL, (p.get("price") or {}).get("url") or p["contact"])
+    pr = p.get("price") or {}
+    lines = []
+    if fits(p, "assisted"):
+        lines.append(("Assisted living", starting(pr["assisted"]) if pr.get("assisted") else "no price printed"))
+    if fits(p, "memory"):
+        lines.append(("Memory care", starting(pr["memory"]) if pr.get("memory") else "no price printed"))
+    ind = printed["independent"].get(name)
+    if ind:
+        lines.append(("Independent living", independent(ind)))
+    elif any("independent" in c for c in p.get("campus") or []):
+        lines.append(("Independent living", "no price printed"))
+    if pr.get("fee"):
+        lines.append(("One-time fee", "%s for assisted living and memory care" % usd(pr["fee"])))
+    if pr.get("other"):
+        lines.append(("Without naming the kind", "rates starting at %s" % usd(pr["other"])))
+    pages = []
+    for u in [pr.get("url"), ind and ind.get("url")]:
+        if u and u not in pages:
+            pages.append(u)
+    month = (any(pr.get(k) and len(pr[k]) > 2 and pr[k][2] == "" for k in ("assisted", "memory")) or bool(pr.get("other"))
+             or bool(ind and ind.get("from") and not ind.get("period")))
+    read = words_iso(pr.get("read") or p["read"])
+    label = lambda i: (("The page with its independent living price" if i else "The page with its care prices")
+                       if len(pages) > 1 else "The page it was read on")
+    links = "\n      ".join('<a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>%s '
+                            '<span aria-hidden="true">&#8599;</span></a>' % (u, label(i)) for i, u in enumerate(pages))
+    return """
+
+  <section class="kind" id="price" aria-labelledby="price-h">
+    <h2 class="kind__h" id="price-h">The starting price it prints</h2>
+    <p class="kind__intro">%s</p>
+    <p class="kind__note">%s%s %s <a href="/senior-living-prices/">The starting price every place near Evanston prints</a></p>
+    <p class="place__acts">%s</p>
+    <p class="kind__intro"><a href="/help/">See every licensed place that fits, in 17 towns</a></p>
+  </section>""" % ("<br />\n      ".join("%s: %s" % (k, esc(v)) for k, v in lines),
+                   ("Starting prices as its own site prints them, read %s." % read) if pages else ("Looked for on %s." % read),
+                   " Its page does not say &ldquo;a month&rdquo;." if month else "", NOT_TOTAL, links)
+
+
+def build_one(p, c, d, others, nav, price=""):
     read = d["read"]
     name = c["name"]
     slug = "%s/%s" % (hub.SLUG, p["slug"])
@@ -176,7 +270,7 @@ def build_one(p, c, d, others, nav):
         "disclosure": disclosure(), "glance": glance, "notes": notes, "from": d["visits_from"],
         "visits": "\n".join(visit_row(v) for v in p["visits"]),
         "unposted": UNPOSTED if any(not v["posted"] for v in p["visits"]) else "", "lookup": LOOKUP, "type_in": p["type_in"], "twin": twin,
-        "nursing": nursing, "contact": contact, "others": others, "src": src}
+        "price": price, "nursing": nursing, "contact": contact, "others": others, "src": src}
 
 
 # Printed where the table has such a row, for every place alike.
@@ -230,7 +324,7 @@ PAGE = """<!DOCTYPE html>
     <dl class="rec">
 %(glance)s
     </dl>%(notes)s
-  </section>
+  </section>%(price)s
 
   <section class="kind" id="visits" aria-labelledby="visits-h">
     <h2 class="kind__h" id="visits-h">The State&rsquo;s visits</h2>
@@ -305,6 +399,8 @@ PAGE = """<!DOCTYPE html>
 def build():
     d = json.load(io.open(DATA, encoding="utf-8"))
     comms = {c["slug"]: c for c in json.load(io.open(PLACES, encoding="utf-8"))["communities"]}
+    help_places = json.load(io.open(HELP, encoding="utf-8"))
+    printed = json.load(io.open(PRINTED, encoding="utf-8"))
     nav = hub.NAV.replace(' aria-current="page"', "")
     key = lambda s: re.sub(r"^The ", "", comms[s]["name"]).lower()
     order = sorted((p["slug"] for p in d["places"]), key=key)
@@ -314,7 +410,8 @@ def build():
         others = [(s, comms[s]["name"]) for s in order if s != p["slug"]]
         out = os.path.join(hub.SLUG, p["slug"], "index.html")
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        io.open(out, "w", encoding="utf-8", newline="\n").write(build_one(p, comms[p["slug"]], d, others, nav))
+        io.open(out, "w", encoding="utf-8", newline="\n").write(build_one(p, comms[p["slug"]], d, others, nav,
+                                                                            price_section(comms[p["slug"]]["name"], help_places, printed)))
         print("wrote", out)
 
 
