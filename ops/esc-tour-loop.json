@@ -762,8 +762,9 @@
    "executor": "worker (review pull requests; the guide checks)",
    "done_when": "the card carries what the Authority's page prints with its read date, in a review pull request that passes the suites, read by an independent reader",
    "not_before_utc": "2026-12-29T16:00Z",
-   "status": "ready",
-   "found_utc": "2026-12-28T18:12Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-28T18:12Z",
+   "waiting_for": "Pull request #588 merged to main (the card and its link are in #588; this change is cut from main after it, none stacked)."
   }
  ],
  "completed": [
@@ -52173,7 +52174,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T18:14Z",
+   "utc": "2026-12-28T18:15Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "deliverables": [
@@ -52187,10 +52188,10 @@
     "verification:ops/reviews/wording-after-584.md"
    ],
    "time_s": {
-    "tasks": 2666,
-    "planning": 179
+    "tasks": 2676,
+    "planning": 215
    },
-   "mark_utc": "2026-12-28T18:14:25Z",
+   "mark_utc": "2026-12-28T18:15:11Z",
    "productive_min": 22
   },
   "monitor": {
@@ -63609,10 +63610,10 @@
     ],
     "owner_open": 15,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T15:18Z",
-    "last_plan_result": "Read #581's publication gate on head faf8b6e: 3 entries with one reader; one task (ACQ-1968) for their second reading by fresh readers on a new branch. Other build candidates not taken: ACQ-1926's rows wait on the next Search Console read; site links to /help/ wait for #581's merge (ACQ-1959).",
+    "last_planned_utc": "2026-12-28T18:15Z",
+    "last_plan_result": "Build evidence this session: the asset-gaps sweep (both DEMAND.md Open worker topics already answered on main), the Search Console read already used, and the competitor-gaps read (per-place prices are #581's page, awaiting merge). Three build-lane follow-ups made today are done or waiting on #588's…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSdviUe66R3SS4pTtK5"
+    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
    },
    {
     "id": "publish",
@@ -63743,9 +63744,9 @@
     "open_prs": [],
     "owner_open": 29,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T16:59Z",
-    "last_plan_result": "Looked at: the 4 partnerships ACT items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry; all worked, read-replies only) and a new pool: the 27 guides of #585 live since 28 Dec 15:30Z (27 of 27 answer 200, none in growth.json). Their outside links name only federal and state…",
-    "last_plan_run": "cse_014eaiSd2f9cCkB6HEdjdSQG"
+    "last_planned_utc": "2026-12-28T18:15Z",
+    "last_plan_result": "opportunity_map has no open item with verdict ACT (status open_items 0); the referral-class emails run through the operator stock and the ledger plays (EMAIL-VERIFY-LINE, ANSWER-TO-PLACEMENT, KEEPER-ACCURACY-NOTE) whose next steps are the operator's sends and reads from 4 Jan. 0 added.",
+    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
    }
   ],
   "outcomes": [
@@ -64206,6 +64207,8 @@
    }
   ],
   "log": [
+   "2026-12-28T18:15Z build +0: Build evidence this session: the asset-gaps sweep (both DEMAND.md Open worker topics already answered on main), the Search Console read already used, and the c…",
+   "2026-12-28T18:15Z partnerships +0: opportunity_map has no open item with verdict ACT (status open_items 0); the referral-class emails run through the operator stock and the ledger plays (EMAIL-V…",
    "2026-12-28T18:11Z distribution +0: No facebook_post pending within 48 h in state.json; post_text items for 3 and 9 Jan already ready; ledger FB-LINK-POSTS exhausted-market (reopens with a new to…",
    "2026-12-28T18:11Z search +0: Looked at the routine-fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; the store already holds a newer read of 24 Dec) and the lane's done tasks…",
    "2026-12-28T16:59Z partnerships +0: Looked at: the 4 partnerships ACT items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry; all worked, read-replies only) and a new pool…",
@@ -64243,9 +64246,7 @@
    "2026-12-27T02:28Z search +0: Read the Search Console read in this start's payload (read 23 Dec 18:56Z, 23 Nov to 20 Dec; already superseded on file by the read of 24 Dec 23:36Z). Candidate…",
    "2026-12-27T01:27Z build +0: 27 Dec 01:4xZ: checked the launch payload's Search Console queries (read 23 Dec, period to 20 Dec) for a family question with impressions and no asset: every c…",
    "2026-12-27T01:27Z partnerships +0: 27 Dec 01:4xZ: read the 9 opportunity_map items at act (S3, W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14) and the stock…",
-   "2026-12-27T01:00Z demand +0: 27 Dec 01:1xZ: checked the launch payload's Search Console queries (read 23 Dec, older than the 24 Dec read on file) for topics without a guide: complaint look…",
-   "2026-12-27T01:00Z technical +0: 27 Dec 01:0xZ: live crawl of all 167 sitemap URLs and 186 unique internal links: every one 200, robots.txt 200. No defect on a page visitors reach, so no pull …",
-   "2026-12-27T00:28Z search +0: 27 Dec 00:4xZ: this launch's payload carries the Search Console read of 23 Dec (23 Nov-20 Dec), older than the 25 Nov-22 Dec read on file that ACQ-1840/1842 wo…"
+   "2026-12-27T01:00Z demand +0: 27 Dec 01:1xZ: checked the launch payload's Search Console queries (read 23 Dec, older than the 24 Dec read on file) for topics without a guide: complaint look…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
