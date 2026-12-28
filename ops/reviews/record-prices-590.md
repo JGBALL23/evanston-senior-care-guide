@@ -55,3 +55,6 @@ The only quotation in the four sections is the two-word term "a month" (Trulee: 
 
 Quotations checked: 1. Claims scope-checked: 20. Scope defects: 1. Corrections required: 5.
 Verdict: publish-ready after corrections
+
+Reader: agent in cse_014eaiSbXJGWfE9fgJPgjFk3
+Corrections applied: claude/record-prices-20261228 6041d2b, 28 Dec 2026, cse_014eaiSbXJGWfE9fgJPgjFk3 (1 Mather date, 2 and 3 link labels, 4 Westminster Place second page; 5 waits for #581 to merge; recommended additions not applied)

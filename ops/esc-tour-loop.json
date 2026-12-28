@@ -817,21 +817,6 @@
    "found_utc": "2026-12-28T20:01Z"
   },
   {
-   "id": "ACQ-1986",
-   "task": "Reader check of pull request #590 (record pages: the starting price each Evanston place prints). Read every price line on the four Evanston record pages against that place's card on /senior-living-prices/ in #581 and against the page it was read on, and the Westminster Place wording, under the review rules. Packet at ops/reviews/record-prices-590.md with counts and verdict.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "priority": 1,
-   "key": "review:record-prices-590",
-   "evidence": "PR #590, commit 70b77f6 (ESCG worker ACQ-1981 part 2).",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
-   "done_when": "packet at ops/reviews/record-prices-590.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-28T20:39Z"
-  },
-  {
    "id": "ACQ-1987",
    "task": "Reader check of draft pull request #591 (record pages and town pages for the 8 other towns). Second reading of every value the pages take from the State's Facility Lookup that data/help-places.json does not already carry with two readers: each place's visits since 1 January 2025 (date, survey type, what is posted) and its license holder, against the lookup read again; plus the review rules applied to the pages. Packet at ops/reviews/town-record-pages-591.md with counts and verdict; on PASS the reader mark goes into data/town-records.json read_by.",
    "workstream": "acquisition",
@@ -845,6 +830,21 @@
    "done_when": "packet at ops/reviews/town-record-pages-591.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-28T20:39Z"
+  },
+  {
+   "id": "ACQ-1988",
+   "task": "Verify the corrections to the record pages' price section (PR #590, commit 6041d2b) under the review rules.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:record-prices-590:6041d2b",
+   "evidence": "commit 6041d2b on claude/record-prices-20261228, per ops/reviews/record-prices-590.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-28T20:46Z"
   }
  ],
  "completed": [
@@ -51251,6 +51251,27 @@
    "lesson": "Search-backed answers for North Shore senior-living questions draw almost only on referral directories that list communities; a resource guide has no listing route there, so being quoted rests on its own indexed pages.",
    "done_utc": "2026-12-28T20:43Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1986",
+   "task": "Reader check of pull request #590 (record pages: the starting price each Evanston place prints). Read every price line on the four Evanston record pages against that place's card on /senior-living-prices/ in #581 and against the page it was read on, and the Westminster Place wording, under the review rules. Packet at ops/reviews/record-prices-590.md with counts and verdict.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "review:record-prices-590",
+   "evidence": "PR #590, commit 70b77f6 (ESCG worker ACQ-1981 part 2).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "packet at ops/reviews/record-prices-590.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-28T20:39Z",
+   "result": "Reader agent packet ops/reviews/record-prices-590.md: Verdict publish-ready after corrections. Counts: quotations 1, claims 20, scope defects 1, corrections 5. Applied in 6041d2b on #590: The Mather's price now carries 'prices effective 1 January 2026' (data note, so the price page's card takes it too); link labels claim a price only where the page prints one; Westminster Place's section links both its pages. Correction 5 (links to /help/ and /senior-living-prices/ are not on main) is met when #581 merges. Recommended additions (Mather second-person fee, Three Crowns refund options and no entrance fee for care) not applied. Verification task ACQ-1988 started.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/record-prices-590.md"
+   },
+   "done_utc": "2026-12-28T20:46Z"
   }
  ],
  "blocked": [],
@@ -51261,7 +51282,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1982 done 2026-12-28T20:43Z: PR #592 (on #586): /llms.txt is built by tools/build_llms.py from the built pages (two sentences, the default line word for word, /help/, /senior-living-prices…",
+ "last_verified_action": "ACQ-1986 done 2026-12-28T20:46Z: Reader agent packet ops/reviews/record-prices-590.md: Verdict publish-ready after corrections. Counts: quotations 1, claims 20, scope defects 1, corrections 5.…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52366,18 +52387,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T20:43Z",
+   "utc": "2026-12-28T20:46Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
     "publish_pr:#591, #590",
-    "pr:#592; ops/research/answer-sources-2026-12-28.md"
+    "pr:#592; ops/research/answer-sources-2026-12-28.md",
+    "review_packet:ops/reviews/record-prices-590.md"
    ],
    "time_s": {
-    "tasks": 1902
+    "tasks": 2064
    },
-   "mark_utc": "2026-12-28T20:43:42Z",
-   "productive_min": 4
+   "mark_utc": "2026-12-28T20:46:24Z",
+   "productive_min": 4,
+   "current": {
+    "what": "ACQ-1988",
+    "since_utc": "2026-12-28T20:46Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
