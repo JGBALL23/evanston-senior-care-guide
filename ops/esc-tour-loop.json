@@ -770,21 +770,6 @@
    "waiting_for": "Pull request #588 merged to main (the card and its link are in #588; this change is cut from main after it, none stacked)."
   },
   {
-   "id": "ACQ-1984",
-   "task": "PART P4 of the private table's row recczAAau8nywkepd (read it first). Prepare the item it describes as a new row of the private table. Nothing is opened, bought, submitted or sent by a session. The result here gives the new row's id and counts only.",
-   "workstream": "acquisition",
-   "lane": "search",
-   "source": "audit",
-   "priority": 2,
-   "key": "part-p4-prepared-20261228",
-   "evidence": "Private table, row recczAAau8nywkepd, part P4.",
-   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P4.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the new private row holds the five parts the work order names and the result here gives its id.",
-   "status": "ready",
-   "found_utc": "2026-12-28T20:01Z"
-  },
-  {
    "id": "ACQ-1985",
    "task": "PART P5 of the private table's row recczAAau8nywkepd (read it first). On or after 26 Jan 2027: the read it describes, from the totals only, by the note in the link; nothing new is collected. The result gives the counts for each arrival group and, where the row's rule applies, the id of the card written in the private table.",
    "workstream": "acquisition",
@@ -51322,6 +51307,28 @@
     "ref": "ops/reviews/record-prices-590.md"
    },
    "done_utc": "2026-12-28T20:52Z"
+  },
+  {
+   "id": "ACQ-1984",
+   "task": "PART P4 of the private table's row recczAAau8nywkepd (read it first). Prepare the item it describes as a new row of the private table. Nothing is opened, bought, submitted or sent by a session. The result here gives the new row's id and counts only.",
+   "workstream": "acquisition",
+   "lane": "search",
+   "source": "audit",
+   "priority": 2,
+   "key": "part-p4-prepared-20261228",
+   "evidence": "Private table, row recczAAau8nywkepd, part P4.",
+   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P4.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the new private row holds the five parts the work order names and the result here gives its id.",
+   "status": "done",
+   "found_utc": "2026-12-28T20:01Z",
+   "result": "Private table row recCjyzHmoYmdSYqa holds the five parts the order names: (1) searches to buy, 14 exact Evanston choosing searches from Search Console plus phrase groups by town, cost and place name with cost or price; (2) 33 negatives; (3) three ad texts within 30/90 characters, with the housing ad policy named; (4) /help/?ref=ads-search with 5 tags; (5) the read and the stop rule. Nothing was opened, bought or submitted. Held (private row recCjyzHmoYmdSYqa).",
+   "deliverable": {
+    "type": "data",
+    "ref": "private table row recCjyzHmoYmdSYqa"
+   },
+   "done_utc": "2026-12-28T20:52Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -51332,7 +51339,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1989 done 2026-12-28T20:52Z: The reader check of f8feaae verified all 14 changed link labels on /senior-living-prices/ (18 linked pages fetched, each answered 200; the rebuild matches the …",
+ "last_verified_action": "ACQ-1984 done 2026-12-28T20:52Z: Private table row recCjyzHmoYmdSYqa holds the five parts the order names: (1) searches to buy, 14 exact Evanston choosing searches from Search Console plus phr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52446,17 +52453,14 @@
     "review_packet:ops/reviews/record-prices-590.md",
     "verification:ops/reviews/record-prices-590.md",
     "pr:#593",
-    "verification:ops/reviews/record-prices-590.md"
+    "verification:ops/reviews/record-prices-590.md",
+    "data:private table row recCjyzHmoYmdSYqa"
    ],
    "time_s": {
-    "tasks": 2405
+    "tasks": 2432
    },
-   "mark_utc": "2026-12-28T20:52:05Z",
-   "productive_min": 4,
-   "current": {
-    "what": "ACQ-1984",
-    "since_utc": "2026-12-28T20:50Z"
-   }
+   "mark_utc": "2026-12-28T20:52:32Z",
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
