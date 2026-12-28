@@ -747,24 +747,6 @@
    "found_utc": "2026-12-28T16:34Z"
   },
   {
-   "id": "ACQ-1971",
-   "task": "THREE WORDINGS TO SET RIGHT AFTER PACKAGE #584 (live since 28 Dec 16:32Z). (1) /senior-living-evanston/, the card of Avidor Evanston: 'No care services.' stands under 'Each line below is what the community says about itself', and its site does not print those words: say it in the guide's own voice outside that list, or take the line from what the site prints. (2) The same page, the card of Evanston Senior Redevelopment: 'a preference for people 62 and over and for people with disabilities' where HUD's record says 'Partially elderly handicapped'; the word 'preference' is not in the record: use the record's own term and explain it once. Both are the wording notes of ops/reviews/evanston-directory-580.md. (3) /guides/dementia-behavior-assisted-living-illinois/: the sentence quoted from Medicare ('Days 1-60: After you pay the ... deductible (... in 2027), you pay ...') was not matched by the operator's own fetch on 28 Dec (the page was unchanged in the package): read Medicare's page, and if the words in brackets are not Medicare's own, move them outside the quotation marks. One review pull request, through the guide checks; a second reader for the Evanston page as its rule asks.",
-   "workstream": "site",
-   "lane": "build",
-   "source": "followup",
-   "key": "wording-after-584-20261228",
-   "priority": 2,
-   "status": "ready",
-   "evidence": "ops/reviews/evanston-directory-580.md, 'Wording notes (written down, not changed)'; the operator's review comment on pull request #584 names the two card lines as left for a follow-up change; the operator's quotation check of 28 Dec (fresh cache) on the changed guides.",
-   "expected_tour_acquisition_value": "Keeps the Evanston list to its own rule (a line under 'what the community says about itself' is the community's own) and keeps every quotation word for word.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (review pull requests; the guide checks)",
-   "done_when": "the three wordings agree with their sources in a review pull request that passes the suites and is named for the next cut",
-   "found_utc": "2026-12-28T17:07Z"
-  },
-  {
    "id": "ACQ-1972",
    "task": "ROUTES AND RE-READS FOR THE ITEMS THE ROUND OF 28 DEC COULD NOT SEND (growth.json carries the operator's note on each, operator_note_1228). (a) em-1228nem01: the mail domain of the address on the firm's Contact page does not exist (DNS answer NXDOMAIN, 28 Dec 16:19Z): find another published route or drop the item. (b) an-1228dfd, an-1228nbk, an-1228gpl: every item was verified again on 28 Dec (keeper page and sources), but the keeper prints no general address (two take messages only through a request system; the library's contact page lists only its Friends group): find the office's own published address or an ordinary contact form without a CAPTCHA and make a form_message variant (no P.S.). (c) an-1228cev: all five items verified on 28 Dec, but its thread is the City's service-desk thread: name the Senior Services page's own published contact as the route. (d) an-1228w49: on 28 Dec the ward's Seniors page showed section headers only, none of the quoted lines, in a browser and from the shell: find how the detail loads, confirm the lines or drop the note. (e) em-1228lh01, lh03, lh05, lh06: claims verified on 28 Dec; no general address on the named pages (one prints only a webmaster address); lh04: a contact form only; lh02: its site did not answer: find routes or make form variants. (f) em-1228ch02: its site does not say in text what the text says the centre is: correct the text to the site or drop it. (g) fm-1228v01: the form has a CAPTCHA: another route or drop. (h) ans-0106 and ans-0109 may go on the next sending day (their accuracy notes did not go); ans-0113 not before 4 Jan 2027 (its organisation received an-1228mtw on 28 Dec).",
    "workstream": "distribution",
@@ -781,6 +763,21 @@
    "executor": "worker (research and preparation only)",
    "done_when": "each item named has a route read on the organisation's own page that day, or is dropped with the reason in growth.json; stock_check.py shows 0 problems",
    "found_utc": "2026-12-28T17:07Z"
+  },
+  {
+   "id": "ACQ-1975",
+   "task": "Verify the corrections to senior-living-evanston (pull request #588, commit 5ae44c3806f3 on claude/wording-after-584-20261228): the card lines of Avidor Evanston and Evanston Senior Redevelopment.",
+   "workstream": "site",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-living-evanston:5ae44c3806f3",
+   "priority": 1,
+   "evidence": "commit 5ae44c3806f3 (ACQ-1971)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-28T17:53Z"
   }
  ],
  "completed": [
@@ -50954,6 +50951,35 @@
    ],
    "done_utc": "2026-12-28T17:48Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1971",
+   "task": "THREE WORDINGS TO SET RIGHT AFTER PACKAGE #584 (live since 28 Dec 16:32Z). (1) /senior-living-evanston/, the card of Avidor Evanston: 'No care services.' stands under 'Each line below is what the community says about itself', and its site does not print those words: say it in the guide's own voice outside that list, or take the line from what the site prints. (2) The same page, the card of Evanston Senior Redevelopment: 'a preference for people 62 and over and for people with disabilities' where HUD's record says 'Partially elderly handicapped'; the word 'preference' is not in the record: use the record's own term and explain it once. Both are the wording notes of ops/reviews/evanston-directory-580.md. (3) /guides/dementia-behavior-assisted-living-illinois/: the sentence quoted from Medicare ('Days 1-60: After you pay the ... deductible (... in 2027), you pay ...') was not matched by the operator's own fetch on 28 Dec (the page was unchanged in the package): read Medicare's page, and if the words in brackets are not Medicare's own, move them outside the quotation marks. One review pull request, through the guide checks; a second reader for the Evanston page as its rule asks.",
+   "workstream": "site",
+   "lane": "build",
+   "source": "followup",
+   "key": "wording-after-584-20261228",
+   "priority": 2,
+   "status": "done",
+   "evidence": "ops/reviews/evanston-directory-580.md, 'Wording notes (written down, not changed)'; the operator's review comment on pull request #584 names the two card lines as left for a follow-up change; the operator's quotation check of 28 Dec (fresh cache) on the changed guides.",
+   "expected_tour_acquisition_value": "Keeps the Evanston list to its own rule (a line under 'what the community says about itself' is the community's own) and keeps every quotation word for word.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (review pull requests; the guide checks)",
+   "done_when": "the three wordings agree with their sources in a review pull request that passes the suites and is named for the next cut",
+   "found_utc": "2026-12-28T17:07Z",
+   "result": "Review PR #588 (claude/wording-after-584-20261228, 5ae44c3806f3, from main 34c6634). (1) Avidor Evanston card: 'No care services.' was not on its site; the line is now its site's own words, '55 and Over Apartment Rentals' (read 28 Dec). (2) Evanston Senior Redevelopment: 'preference' replaced by HUD's record's own client group 'Partially elderly handicapped' (type Elderly), read in HUD's Multifamily Properties - Assisted layer on 28 Dec, with 'the record does not say who may apply: ask the building'. (3) dementia-behavior guide: no change needed: Medicare.gov's inpatient mental health page, fetched 28 Dec, prints '($1,776 in 2027)' inside its own sentence; quotation checker FOUND. Checks: build 194; test.js 862/862; check-guides 14720/0; all tools tests exit 0. Second reader: ACQ-1975 (agent in this session).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#588"
+   },
+   "sources": [
+    "https://avidorliving.com/evanston/",
+    "https://www.medicare.gov/coverage/mental-health-care-inpatient",
+    "HUD Multifamily Properties - Assisted (ArcGIS layer)"
+   ],
+   "done_utc": "2026-12-28T17:54Z"
   }
  ],
  "blocked": [],
@@ -50964,7 +50990,7 @@
   "picked": "none (stock batch fu-1229fh01-07, fu-1230fh08-10 ready; plan partnerships +0; stock township assessor empty)",
   "why": "Worked: 10 funeral-home follow-ups on the new after-death pages for 29-30 Dec; stopped: no-worthwhile-work; resume: a Search Console read after 27 Dec or the #581 merge"
  },
- "last_verified_action": "ACQ-1973 done 2026-12-28T17:48Z: Reader check of PR #586 at 2921d417a201: VERDICT: PASS (ops/reviews/family-help-notes-586.md). (1) The State's lookup, read in a browser, holds the entries' ad…",
+ "last_verified_action": "ACQ-1971 done 2026-12-28T17:54Z: Review PR #588 (claude/wording-after-584-20261228, 5ae44c3806f3, from main 34c6634). (1) Avidor Evanston card: 'No care services.' was not on its site; the lin…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52069,19 +52095,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T17:48Z",
+   "utc": "2026-12-28T17:54Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "deliverables": [
     "pr:#587",
     "verification:ops/reviews/live/winnetka-who-to-call.md",
-    "verification:ops/reviews/family-help-notes-586.md"
+    "verification:ops/reviews/family-help-notes-586.md",
+    "pr:#588"
    ],
    "time_s": {
-    "tasks": 1264
+    "tasks": 1620
    },
-   "mark_utc": "2026-12-28T17:48:04Z",
-   "productive_min": 6
+   "mark_utc": "2026-12-28T17:54:00Z",
+   "productive_min": 6,
+   "current": {
+    "what": "ACQ-1975",
+    "since_utc": "2026-12-28T17:53Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -63494,9 +63525,10 @@
      560,
      582,
      583,
-     587
+     587,
+     588
     ],
-    "owner_open": 14,
+    "owner_open": 15,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T15:18Z",
     "last_plan_result": "Read #581's publication gate on head faf8b6e: 3 entries with one reader; one task (ACQ-1968) for their second reading by fresh readers on a new branch. Other build candidates not taken: ACQ-1926's rows wait on the next Search Console read; site links to /help/ wait for #581's merge (ACQ-1959).",
