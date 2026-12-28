@@ -678,25 +678,6 @@
    "waiting_for": "The next Search Console read (scoreboard.search_console in ops/cloud.json dated after 2026-12-23T18:56Z), whose queries with impressions on the choosing pages are the source of new rows (the resume condition the session of 28 Dec 02:3xZ recorded)."
   },
   {
-   "id": "ACQ-1957",
-   "task": "RELEASE CHECK OF PULL REQUEST #581 (the request for help /help/, the page of printed prices /senior-living-prices/, the first screen of the home page, the navigation's button, the guides' strap). START ONLY WHEN node check-guides.js on its head passes the check named PUBLICATION GATE (the second readings of ACQ-1950 and ACQ-1955 part A are entered); until then leave this task ready and take other work. NOT YOURS if your session made either reading (loopctl show ACQ-1950 and show ACQ-1955 name the runs): the check is made by a session that neither built the pages nor read the entries. What it is for: private row recTL1fhIuC3X7SoK. Check as a stranger, with your own eyes and not with a script of the builder. (1) EVERY FIELD. For each of the 26 places compare what the two built pages and a printed answer show with the two data files and with the two result rows of the second readings. Every value on which the two readers differed, and at least twelve further values of your own choice spread over towns, kinds of license and kinds of field (address, phone, price with its page and day, units or beds, license dates and status, last yearly inspection, the lookup name), you read again at the source. Every link on both pages and in two printed answers opens and is that place's own page or the State's. The price page's summary (how many print a price, lowest, highest) from the data by your own count. The rule printed on the pages against the data: every entry holds a license the rule names, none is a nursing home, every town is one of the 17. (2) THAT IT WORKS. Serve _dist with the function (tools/test_find_help.mjs shows how): the form at phone and desktop width; each kind of care with each of the five budget answers for three sets of towns; once by keyboard only; an empty form; a wrong address; a request carrying a field the server must refuse; the honeypot; the closed state (FIND_HELP_ENABLED unset: the page says so, nothing is saved); an entry with one reader (the function stays closed); a record older than 31 days (no answer). The answer on the page and the mail text say the same. (3) PRIVACY. What the function stores and mails, sentence by sentence against the notice's section on asking for help; the six counts (each file, each once a page, nothing with it but the arrival note); no cookie, no browser storage, no request to another host; the 30 days; nothing personal in an address. (4) DISCLOSURES. The one short disclosure once on each of the two pages and once in the mail text; the full disclosure reachable; the default line; the sentence that no place pays to be listed; the same-operator sentence wherever a place of that operator is named; no ranking or recommending word; nothing that promises an opening, a price, a visit or a placement; the part on what the list cannot tell. (5) CONSENT. Both ticks start empty; nothing is saved or mailed without the first; the stored consent sentence is word for word the one on the page; only the second tick allows the later message; nothing asks for, or implies, passing a request to a community. THE SUITES on the head you checked: check-guides.js, test.js, tools/test_*.py, tools/test_*.mjs, tools/simple_first_check.mjs, and check-mobile-nav.py where a DevTools browser is at hand. A DIFFERENCE IN A FACT: correct the data file, rebuild, run the suites, push ONE commit to the branch and name every change in the verdict. A question of wording or layout is written down, not changed. No check is edited so that it passes. RESULT: ops/reviews/family-help-581.md: the head, what you read under each of the five headings with counts, every difference and what was done, what you could not check; as its last line 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY' with the reasons. Never a person's name (the State's record shows an administrator); no family is involved and none is contacted. ON A PASS take 581 out of controller/package/excluded (loopctl set controller/package/excluded with the list without 581). The pull request is merged by the supervising session, not by you.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "key": "family-help-release-check-20261228",
-   "priority": 1,
-   "evidence": "Head 834f4f4f3027f1dbf26e01f12209b84b911da509 of claude/family-help-20261228, on top of #580: check-guides.js 12708 of 12709 (the one failure is PUBLICATION GATE, by design, until the second readings are entered), test.js 863 of 863, tools/test_find_help.mjs 89 of 89, Simple First 387 of 387, tools/test_guide_ref_carry.mjs 32 of 32, the payment tool's browser walk 262 of 262, every other tools/test_* passes; the navigation measured at 17 widths. All of it by the session that built the pages, so none of it counts as this check.",
-   "expected_tour_acquisition_value": "These two pages are where a family that is choosing asks for a list; they are published only on this check's pass, and one wrong field about a named place would cost more than the pages can earn.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the verdict file stands with a last line that names the full head, and on a pass 581 is out of the excluded list.",
-   "status": "ready",
-   "found_utc": "2026-12-28T11:15Z",
-   "note": "28 Dec 15:5xZ, cse_014eaiSdviUe66R3SS4pTtK5 (ACQ-1968; this session made the gate reading, so it may not make this check): the head to check is now af47ce97cbcc on claude/family-help-gate-20261228 (faf8b6e plus one commit: Montclair corrected to its own pricing and contact pages and marked). The gate still fails on 2 of 23: Covenant Living of Northbrook (its site never shows Axelson or 2195 Foxglove Dr; no active nursing home license at that address on the State's lookup, an active one nearby that the site does not name) and Belmont Village Glenview (independent living on this campus not shown on its page). Both need a reading that a source settles (for example the campus fields corrected to what the sources show) before this check can start; the Montclair values set by af47ce9 are among those to read again here. | 28 Dec 16:0xZ, cse_014eaiSdviUe66R3SS4pTtK5: SUPERSEDES the line above. Head to check: 04f7a1cbab60aeb72c507e11e70c580c3ba36854 on claude/family-help-gate-20261228 (faf8b6e + af47ce9 Montclair corrected and marked + 04f7a1c Covenant and Belmont marked, Belmont's campus line set to [] as its page shows). check-guides.js 12709/0: the PUBLICATION GATE passes. Read again in this check: the Montclair prices and contact page; Covenant's address (site 2625 Techny Road vs the State's 2195 Foxglove Dr, entry keeps the State's) and phone (site (847) 480-6380 front desk vs the State's (847) 480-6350); Montclair's phone (site 847-410-7369 vs the State's); Belmont's campus line. If it passes, the head merged into #581 or #581 re-pointed is the supervising session's step.",
-   "not_run": [
-    "cse_014eaiSdviUe66R3SS4pTtK5"
-   ]
-  },
-  {
    "id": "ACQ-1958",
    "task": "THE REQUEST FOR HELP ON THE SCOREBOARD, from the first monitoring pass after pull request #581 is live (GET /help/ answers 200). Each pass adds to the day's row six step totals for its window, each the browser-class count of one file from the Netlify totals (URL filter, one call per file), as the daily row's method does for the other steps: help_views (/t/help-view.txt), help_starts (/t/help-started.txt), help_email (/t/help-email.txt), help_tried (/t/help-tried.txt), help_saved (/t/help-saved.txt), help_out (/t/help-out.txt); where the totals show the arrival note (?s=), the note's share goes into the row's note. A step that was not read is left out of the row, never written as 0. A count is a step, never a person; a pass's own checks and the one marked test of the audit session are not counted (own_checks). ops/operator/scorecard.py already prints these keys as line B2 with the days each was read on. Write the method into scoreboard.note in one sentence. Nothing new is collected: these six files and their sentence stand in the privacy notice.",
    "workstream": "acquisition",
@@ -50809,6 +50790,40 @@
    "lesson": "A site that did not open for the first reader hid a price and a contact page: an entry marked 'none printed' needs its page actually read, not inferred.",
    "done_utc": "2026-12-28T15:34Z",
    "minutes": 16
+  },
+  {
+   "id": "ACQ-1957",
+   "task": "RELEASE CHECK OF PULL REQUEST #581 (the request for help /help/, the page of printed prices /senior-living-prices/, the first screen of the home page, the navigation's button, the guides' strap). START ONLY WHEN node check-guides.js on its head passes the check named PUBLICATION GATE (the second readings of ACQ-1950 and ACQ-1955 part A are entered); until then leave this task ready and take other work. NOT YOURS if your session made either reading (loopctl show ACQ-1950 and show ACQ-1955 name the runs): the check is made by a session that neither built the pages nor read the entries. What it is for: private row recTL1fhIuC3X7SoK. Check as a stranger, with your own eyes and not with a script of the builder. (1) EVERY FIELD. For each of the 26 places compare what the two built pages and a printed answer show with the two data files and with the two result rows of the second readings. Every value on which the two readers differed, and at least twelve further values of your own choice spread over towns, kinds of license and kinds of field (address, phone, price with its page and day, units or beds, license dates and status, last yearly inspection, the lookup name), you read again at the source. Every link on both pages and in two printed answers opens and is that place's own page or the State's. The price page's summary (how many print a price, lowest, highest) from the data by your own count. The rule printed on the pages against the data: every entry holds a license the rule names, none is a nursing home, every town is one of the 17. (2) THAT IT WORKS. Serve _dist with the function (tools/test_find_help.mjs shows how): the form at phone and desktop width; each kind of care with each of the five budget answers for three sets of towns; once by keyboard only; an empty form; a wrong address; a request carrying a field the server must refuse; the honeypot; the closed state (FIND_HELP_ENABLED unset: the page says so, nothing is saved); an entry with one reader (the function stays closed); a record older than 31 days (no answer). The answer on the page and the mail text say the same. (3) PRIVACY. What the function stores and mails, sentence by sentence against the notice's section on asking for help; the six counts (each file, each once a page, nothing with it but the arrival note); no cookie, no browser storage, no request to another host; the 30 days; nothing personal in an address. (4) DISCLOSURES. The one short disclosure once on each of the two pages and once in the mail text; the full disclosure reachable; the default line; the sentence that no place pays to be listed; the same-operator sentence wherever a place of that operator is named; no ranking or recommending word; nothing that promises an opening, a price, a visit or a placement; the part on what the list cannot tell. (5) CONSENT. Both ticks start empty; nothing is saved or mailed without the first; the stored consent sentence is word for word the one on the page; only the second tick allows the later message; nothing asks for, or implies, passing a request to a community. THE SUITES on the head you checked: check-guides.js, test.js, tools/test_*.py, tools/test_*.mjs, tools/simple_first_check.mjs, and check-mobile-nav.py where a DevTools browser is at hand. A DIFFERENCE IN A FACT: correct the data file, rebuild, run the suites, push ONE commit to the branch and name every change in the verdict. A question of wording or layout is written down, not changed. No check is edited so that it passes. RESULT: ops/reviews/family-help-581.md: the head, what you read under each of the five headings with counts, every difference and what was done, what you could not check; as its last line 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY' with the reasons. Never a person's name (the State's record shows an administrator); no family is involved and none is contacted. ON A PASS take 581 out of controller/package/excluded (loopctl set controller/package/excluded with the list without 581). The pull request is merged by the supervising session, not by you.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "family-help-release-check-20261228",
+   "priority": 1,
+   "evidence": "Head 834f4f4f3027f1dbf26e01f12209b84b911da509 of claude/family-help-20261228, on top of #580: check-guides.js 12708 of 12709 (the one failure is PUBLICATION GATE, by design, until the second readings are entered), test.js 863 of 863, tools/test_find_help.mjs 89 of 89, Simple First 387 of 387, tools/test_guide_ref_carry.mjs 32 of 32, the payment tool's browser walk 262 of 262, every other tools/test_* passes; the navigation measured at 17 widths. All of it by the session that built the pages, so none of it counts as this check.",
+   "expected_tour_acquisition_value": "These two pages are where a family that is choosing asks for a list; they are published only on this check's pass, and one wrong field about a named place would cost more than the pages can earn.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the verdict file stands with a last line that names the full head, and on a pass 581 is out of the excluded list.",
+   "status": "done",
+   "found_utc": "2026-12-28T11:15Z",
+   "note": "28 Dec 15:5xZ, cse_014eaiSdviUe66R3SS4pTtK5 (ACQ-1968; this session made the gate reading, so it may not make this check): the head to check is now af47ce97cbcc on claude/family-help-gate-20261228 (faf8b6e plus one commit: Montclair corrected to its own pricing and contact pages and marked). The gate still fails on 2 of 23: Covenant Living of Northbrook (its site never shows Axelson or 2195 Foxglove Dr; no active nursing home license at that address on the State's lookup, an active one nearby that the site does not name) and Belmont Village Glenview (independent living on this campus not shown on its page). Both need a reading that a source settles (for example the campus fields corrected to what the sources show) before this check can start; the Montclair values set by af47ce9 are among those to read again here. | 28 Dec 16:0xZ, cse_014eaiSdviUe66R3SS4pTtK5: SUPERSEDES the line above. Head to check: 04f7a1cbab60aeb72c507e11e70c580c3ba36854 on claude/family-help-gate-20261228 (faf8b6e + af47ce9 Montclair corrected and marked + 04f7a1c Covenant and Belmont marked, Belmont's campus line set to [] as its page shows). check-guides.js 12709/0: the PUBLICATION GATE passes. Read again in this check: the Montclair prices and contact page; Covenant's address (site 2625 Techny Road vs the State's 2195 Foxglove Dr, entry keeps the State's) and phone (site (847) 480-6380 front desk vs the State's (847) 480-6350); Montclair's phone (site 847-410-7369 vs the State's); Belmont's campus line. If it passes, the head merged into #581 or #581 re-pointed is the supervising session's step.",
+   "not_run": [
+    "cse_014eaiSdviUe66R3SS4pTtK5"
+   ],
+   "result": "Release check of #581 by a session that built nothing and made neither reading. Received head 04f7a1c (claude/family-help-gate-20261228); one correction commit 8803717: the own-site link of two entries went to an operator's company-wide contact page, now the place's own page. Fields: 39 of 39 State values agree (16 entries, 9 towns), 24 of 29 own-site values agree (2 corrected links; 3 State-vs-site phone/address differences, entries keep the State's values, which the State shows today). 82 links open. Price summary agrees with my count. Function and page: closed state, one-reader closure, 9 refusals, honeypot, stale record, 60 combinations at 390 and 1280 px, keyboard only: all as built. Privacy, disclosures and consent match the notice and the page. Suites at 8803717 pass. 6 notes written, not changed (labels, an Arbor Terrace license ending 29 Dec, a mailbox sentence). VERDICT: PASS at 880371731bdc; 581 taken out of controller/package/excluded.",
+   "verdicts": [
+    "PASS at 880371731bdcca78f4533c106519aed854445aaa"
+   ],
+   "sources": [
+    "llcs.dph.illinois.gov facility lookup (28 Dec 2026)",
+    "each place's own site (28 Dec 2026)",
+    "claude/family-help-gate-20261228 at 8803717"
+   ],
+   "lesson": "A link labelled as a place's own site can resolve to its operator's company-wide page: compare the link's page with the place's name and address, not only its status code.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/family-help-581.md; claude/family-help-gate-20261228 8803717"
+   },
+   "done_utc": "2026-12-28T16:34Z"
   }
  ],
  "blocked": [],
@@ -50819,7 +50834,7 @@
   "picked": "ACQ-1890 done; ACQ-1952 done; ACQ-1968 done; ACQ-1959 waiting_on_data (#581 merge); ACQ-1926 waiting_on_data (next Search Console read); ACQ-492 and ACQ-810 postponed 24h; ACQ-1957 ready, not_run this session; ACQ-1958 ready (needs #581 live)",
   "why": "Worked: publish batch #585 (27 guides) cut into package #584; #581's gate passes at 04f7a1c after a second reading; launch texts held; one congregation request; project steps; PJ34 price-answers test"
  },
- "last_verified_action": "ACQ-1968 done 2026-12-28T15:34Z: Second reading of the three entries holding #581's gate, by a fresh-context reader agent, the key differences re-read by me in a browser (28 Dec). Montclair (M…",
+ "last_verified_action": "ACQ-1957 done 2026-12-28T16:34Z: Release check of #581 by a session that built nothing and made neither reading. Received head 04f7a1c (claude/family-help-gate-20261228); one correction commit…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51925,9 +51940,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSchQWg7Rh5JbBBJzjF",
-   "utc": "2026-12-28T16:23Z",
+   "utc": "2026-12-28T16:34Z",
    "since_utc": "2026-12-28T16:12Z",
-   "stock_ready_start": 66
+   "stock_ready_start": 66,
+   "deliverables": [
+    "verification:ops/reviews/family-help-581.md; claude/family-help-gate-20261228 8803717"
+   ],
+   "time_s": {
+    "tasks": 1325
+   },
+   "mark_utc": "2026-12-28T16:34:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -62989,8 +63011,7 @@
     438,
     439,
     546,
-    577,
-    581
+    577
    ],
    "superseded": [
     90,
