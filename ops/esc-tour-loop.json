@@ -694,19 +694,19 @@
    "waiting_for": ""
   },
   {
-   "id": "ACQ-1945",
-   "task": "Verify the addition to illinois-advance-directive-power-of-attorney (commit a603b62d on claude/accuracy-20261228, PR #579)",
+   "id": "ACQ-1946",
+   "task": "Verify the addition to dementia-behavior-assisted-living-illinois (commit 45376004 on claude/accuracy-20261228, PR #579)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-advance-directive-power-of-attorney:a603b62d",
+   "key": "verify-live:dementia-behavior-assisted-living-illinois:45376004",
    "priority": 1,
-   "evidence": "commit a603b62d, per ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+   "evidence": "commit 45376004, per ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T03:16Z"
+   "found_utc": "2026-12-28T03:19Z"
   }
  ],
  "completed": [
@@ -50273,6 +50273,28 @@
    },
    "done_utc": "2026-12-28T03:16Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1945",
+   "task": "Verify the addition to illinois-advance-directive-power-of-attorney (commit a603b62d on claude/accuracy-20261228, PR #579)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-advance-directive-power-of-attorney:a603b62d",
+   "priority": 1,
+   "evidence": "commit a603b62d, per ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T03:16Z",
+   "result": "Independent reader agent checked a603b62d (755 ILCS 40/25(g)(2),(4): the surrogate right to the medical records and the copy for a transferring provider) on illinois-advance-directive-power-of-attorney: both quotations exact, same scope (40/10 health care facility includes hospitals, nursing homes, rehabilitation centers). Corrections verified; no further additions.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-advance-directive-power-of-attorney.md"
+   },
+   "done_utc": "2026-12-28T03:19Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -50283,7 +50305,7 @@
   "picked": "ACQ-1926 ready (5 questions checked, covered), ACQ-1869 ready (row 29 dropped as covered)",
   "why": "Worked: build order 4 and order 3 rows checked, all covered live; stopped: no-worthwhile-work; resume: 12:00Z window, 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1944 done 2026-12-28T03:16Z: Independent reader agent checked 8369afc6 (11a-4(a-10) notice of the hearing on a petition to revoke a temporary guardian) on illinois-parent-refuses-to-move-g…",
+ "last_verified_action": "ACQ-1945 done 2026-12-28T03:19Z: Independent reader agent checked a603b62d (755 ILCS 40/25(g)(2),(4): the surrogate right to the medical records and the copy for a transferring provider) on il…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51388,18 +51410,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb2CoSaJJrDiku8V3m",
-   "utc": "2026-12-28T03:16Z",
+   "utc": "2026-12-28T03:19Z",
    "since_utc": "2026-12-28T02:57Z",
    "stock_ready_start": 68,
    "time_s": {
-    "tasks": 1146
+    "tasks": 1338
    },
-   "mark_utc": "2026-12-28T03:16:06Z",
-   "productive_min": 11,
+   "mark_utc": "2026-12-28T03:19:18Z",
+   "productive_min": 14,
    "deliverables": [
     "review_packet:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
     "verification:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
-    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md"
+    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
+    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md"
    ]
   },
   "monitor": {
