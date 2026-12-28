@@ -212,8 +212,10 @@ INTRO_CARDS = {
     "assisted": "",
     "memory": "",
     "independent": " Each line below is what the community says about itself.",
-    "nursing": (" Care Compare also puts a red icon with a white hand beside a nursing home cited for abuse: look for it on "
-                "every record."),
+    "nursing": (" Care Compare also puts an abuse icon beside a nursing home recently cited for abuse or neglect that harmed "
+                "a resident (on its latest standard inspection, or a complaint inspection in the past 12 months), or that "
+                "could have harmed residents on each of its last two inspections or 12-month periods: look for it on every "
+                "record."),
     "affordable": ("Apartments with federal rent assistance for older people; one of the four also houses people with "
                    "disabilities. Ask each one whether it is taking applications and how its waiting list works."),
 }

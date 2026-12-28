@@ -2427,7 +2427,9 @@ if (fs.existsSync(ROUTINE)) {
         ((Date.parse(RECORDS.read.idph) - Date.parse(p.visits.find((v) => v.why.indexOf("annual") !== -1).ended)) / 864e5 > 366));
     check("record page " + p.slug + ": no finding, ranking word, person or tour link",
       !/\b(best|top-rated|recommended by|unsubstantiated|substantiated|deficienc|cited|administrator|clean record)\b/i.test(
-        t.replace("Care Compare puts a red icon with a white hand beside a nursing home cited for abuse.", "")) &&
+        /* 28 Dec 2026 (reader check of #591, ops/reviews/town-record-pages-591.md): the abuse icon sentence now in
+           the scope of CMS memo QSO-20-01-NH (harm, or potential harm in two years running), without the icon's look. */
+        t.replace("Care Compare puts an abuse icon beside a nursing home recently cited for abuse or neglect that harmed a resident or could have harmed residents. Under CMS's rule (memo QSO-20-01-NH), that means harm found on its latest standard inspection or a complaint inspection in the past 12 months, or possible harm found both on its latest standard inspection or a complaint inspection in the past 12 months and on the one before it or a complaint inspection in the 12 months before that.", "")) &&
       !/href="[^"]*(?:tour=|#plan-visit)/.test(h));
   });
 })();
@@ -3147,7 +3149,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
       (/Looked for on [A-Z][a-z]+ \d+, \d{4}\./.test(c.html) && /No site of its own was found/.test(c.html))));
   check("the price page: every line of an entry is a kind of living with its printed price or 'no price printed'",
     cards.every((c) => { const f = (c.html.match(/<p class="place__fact">([\s\S]*?)<\/p>/) || ["", ""])[1].split(/<br \/>\s*/);
-      return f.length > 0 && f.every((l) => /^(Assisted living|Memory care|Independent living|One-time fee|Without naming the kind|Its own site): /.test(l.trim())); }));
+      /* 28 Dec 2026 (reader check of #591): the fee line is named as the place's page names it, "Community service fee". */
+      return f.length > 0 && f.every((l) => /^(Assisted living|Memory care|Independent living|Community service fee|Without naming the kind|Its own site): /.test(l.trim())); }));
   const NOT_TOTAL = "A starting price is not the total cost. It is the lowest price a place prints, usually for its smallest apartment and often before care.";
   check("the price page sets a starting price apart from the total cost, before any figure",
     t.indexOf(NOT_TOTAL) !== -1 && t.indexOf(NOT_TOTAL) < t.indexOf("$") && /From a starting price to the total cost/.test(t) &&
