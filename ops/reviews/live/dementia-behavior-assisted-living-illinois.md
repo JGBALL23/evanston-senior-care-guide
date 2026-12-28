@@ -61,3 +61,12 @@ Corrections verified
 Reader: agent in cse_014eaiSb2CoSaJJrDiku8V3m
 
 Recommended addition applied (3-601(b)3): claude/accuracy-20261228 45376004, 2026-12-28, cse_014eaiSb2CoSaJJrDiku8V3m (quotation checker: 39 quotations, 39 found).
+
+## Reader check 2026-12-28
+
+Third independent reader, commit 45376004 on claude/accuracy-20261228, cloned to /tmp/reader3-dementia-behavior-assisted-living-illinois (no file changed). quotecheck: 39 quotations, 39 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 13 cited pages, 0 unreadable; whole output read. 405 ILCS 5/3-601 read in full through ops/tools/ilga.sh on 28 Dec 2026. The commit changed one sentence, in paragraph "An emergency admission against a parent's will"; it adds no quotation and no link; _dist matches build-guides.py.
+
+- "It must also state the petitioner's relationship to your parent, whether the petitioner has a legal or financial interest in the matter or is involved in litigation with your parent, and, if so, why the petitioner believes it would not be practicable for someone else to be the petitioner." Source: 405 ILCS 5/3-601(b)3, "Involuntary admission; petition": "The petitioner's relationship to the respondent and a statement as to whether the petitioner has legal or financial interest in the matter or is involved in litigation with the respondent. If the petitioner has a legal or financial interest in the matter or is involved in litigation with the respondent, a statement of why the petitioner believes it would not be practicable or possible for someone else to be the petitioner." Same scope (any petitioner under 3-601, including the adult child the page addresses; "if so" covers both the interest and the litigation, as the source does). The paraphrase, outside quotation marks, drops "or possible"; "not practicable" covers "not possible", so the meaning holds and this is not a defect.
+
+Corrections verified
+Reader: agent in cse_014eaiSb2CoSaJJrDiku8V3m
