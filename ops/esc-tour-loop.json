@@ -804,21 +804,6 @@
    "found_utc": "2026-12-28T20:50Z"
   },
   {
-   "id": "ACQ-1991",
-   "task": "Verify the corrections to #591 and #590 made per ops/reviews/town-record-pages-591.md (commits a497b6c and 6a7f73c on claude/record-prices-20261228, f22654a on claude/town-record-pages-20261228) under the review rules.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "priority": 1,
-   "key": "verify:town-record-pages-591:f22654a",
-   "evidence": "commits a497b6c, 6a7f73c, f22654a",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-28T21:15Z"
-  },
-  {
    "id": "ACQ-1992",
    "task": "Verify commit ac0fdf0530c4 on pull request #586 (claude/family-help-notes-20261228) under the review rules, by a session that did not write it. The commit came after the reader check that passed at 2921d417 (ops/reviews/family-help-notes-586.md). It sets ONE note back to the text of #581's checked head 8803717: The Carrington at Lincolnwood's assisted living note in data/help-places.json, the same line in the generated netlify/functions/help-places.mjs, and that place's card in senior-living-prices/index.html with its _dist copy. WHY: #590 corrects that note after its own reader check, and the two pull requests changed the same line in different words; a trial merge of 2921d417 with #590's head 6a7f73c stopped in those four files, and with ac0fdf0 it goes through. CHECK: (1) git diff 2921d417 ac0fdf0 touches those four files only, and each changed line equals the same line at 8803717; (2) the suites at ac0fdf0: check-guides.js, test.js, tools/test_find_help.mjs; (3) a trial merge of ac0fdf0 with the current head of #590 has no conflict. ON PASS: add the verdict with the full head to ops/reviews/family-help-notes-586.md and take 586 off controller/package/excluded.",
    "workstream": "acquisition",
@@ -874,6 +859,21 @@
    },
    "status": "ready",
    "found_utc": "2026-12-28T21:39Z"
+  },
+  {
+   "id": "ACQ-1995",
+   "task": "Verify the corrections of commit abce356 on claude/record-prices-20261228 (merged into claude/town-record-pages-20261228 as 227db7f): the abuse icon sentences and Carrington's independent living fee, under the review rules.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:town-record-pages-591:abce356",
+   "evidence": "commit abce356",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-28T21:43Z"
   }
  ],
  "completed": [
@@ -51407,6 +51407,28 @@
     "ref": "ops/reviews/town-record-pages-591.md"
    },
    "done_utc": "2026-12-28T21:15Z"
+  },
+  {
+   "id": "ACQ-1991",
+   "task": "Verify the corrections to #591 and #590 made per ops/reviews/town-record-pages-591.md (commits a497b6c and 6a7f73c on claude/record-prices-20261228, f22654a on claude/town-record-pages-20261228) under the review rules.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:town-record-pages-591:f22654a",
+   "evidence": "commits a497b6c, 6a7f73c, f22654a",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T21:15Z",
+   "result": "Reader check of a497b6c, 6a7f73c and f22654a: C2 (town scope; 20 long term care entries opened), C3, C4, C5 and the Carrington assisted living wording were verified. Reopened: the abuse icon sentence needed 'abuse or neglect' (Medicare.gov Preventing abuse page) and the latest standard survey in both tests; Carrington's independent living fee still said 'one-time'. Both were fixed with the reader's corrected sentences word for word in abce356 (#590) and merged into #591 as 227db7f; test.js 863/863, check-guides 12709/0. C7 waits for #581. Verification ACQ-1992 started.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/town-record-pages-591.md"
+   },
+   "done_utc": "2026-12-28T21:43Z",
+   "minutes": 28
   }
  ],
  "blocked": [],
@@ -51417,7 +51439,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1987 done 2026-12-28T21:15Z: Reader agent packet ops/reviews/town-record-pages-591.md: Verdict publish-ready after corrections. It re-read 24 State records and 19 long term care entries: o…",
+ "last_verified_action": "ACQ-1991 done 2026-12-28T21:43Z: Reader check of a497b6c, 6a7f73c and f22654a: C2 (town scope; 20 long term care entries opened), C3, C4, C5 and the Carrington assisted living wording were ver…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52522,7 +52544,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T21:15Z",
+   "utc": "2026-12-28T21:43Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
@@ -52533,18 +52555,15 @@
     "pr:#593",
     "verification:ops/reviews/record-prices-590.md",
     "data:private table row recCjyzHmoYmdSYqa",
-    "review_packet:ops/reviews/town-record-pages-591.md"
+    "review_packet:ops/reviews/town-record-pages-591.md",
+    "verification:ops/reviews/town-record-pages-591.md"
    ],
    "time_s": {
-    "tasks": 3680,
+    "tasks": 5375,
     "planning": 108
    },
-   "mark_utc": "2026-12-28T21:15:08Z",
-   "productive_min": 7,
-   "current": {
-    "what": "ACQ-1991",
-    "since_utc": "2026-12-28T21:15Z"
-   }
+   "mark_utc": "2026-12-28T21:43:23Z",
+   "productive_min": 35
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"

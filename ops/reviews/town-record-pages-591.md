@@ -231,3 +231,52 @@ Verdict: publish-ready after corrections: the record values on all 16 pages and 
 
 Reader: agent in cse_014eaiSbXJGWfE9fgJPgjFk3
 Corrections applied: C1, C4, C6 on claude/record-prices-20261228 a497b6c and 6a7f73c (also on #590, and the abuse icon sentence on the live Evanston list); C2, C3, C5 on claude/town-record-pages-20261228 f22654a; 28 Dec 2026, cse_014eaiSbXJGWfE9fgJPgjFk3. C7 waits for #581. Recommended additions not applied.
+
+## Reader check 2026-12-28
+
+Independent reader, a fresh clone at /tmp/reader-town-record-pages-591-v (claude/town-record-pages-20261228 at f22654a, which contains a497b6c and 6a7f73c). I changed no repository file, committed nothing and contacted no one. quotecheck.py `--slug town-record-pages-591` again found no built page under /guides/. I then ran it with `--all` on copies of the 18 changed built pages in a scratch tree: 0 quotations of four or more words on the changed sentences. The only flags were short terms already checked, plus two unchanged Evanston list quotations. I fetched both myself: "Life Plan Community for those 62 and better" is on thematherevanston.com/, and "A 62+ Adult Community" is on presbyterianliving.org/our-locations/ten-twenty-grove/ (in the browser; curl gets 403). Both FOUND. I read the IDPH Facility Lookup on 28 Dec 2026 in headless Chromium: facility type, Cook and Lake counties, Search, then paging the list. I opened all 20 Long Term Care entries in the eight towns and Northbrook Inn Memory Care. I read Medicare.gov in the browser, CMS Provider Information (processing date 2026-11-01) through the API, the CMS memo QSO-20-01-NH (PDF), and the Carrington and Covenant pages.
+
+- **Record pages: the abuse icon sentence** (The Mather, Three Crowns Park, Westminster Place, Vi at The Glen, Lincolnwood Place; tools/build_records.py). The sentence: "Care Compare puts an abuse icon beside a nursing home cited for abuse that harmed a resident, on its latest standard inspection or a complaint inspection in the past 12 months, or cited for abuse that could have harmed residents both in the past 12 months and in the 12 months before."
+  - Source 1, QSO-20-01-NH, "Abuse Indicator": "1) Facilities cited for abuse where residents were found to be harmed (Scope/Severity of G or higher) on the most recent standard survey, or on a complaint survey within the past 12 months; or 2) … potentially harmed (Scope/Severity of D or higher) on the most recent standard survey or a complaint survey within the past 12 months, and on the previous (i.e., second most recent) standard survey or on a complaint survey in the prior 12 months".
+  - Source 2, Medicare.gov "Preventing abuse in nursing homes", read today: "When you browse facilities, you'll see this icon by facilities that have been recently cited for resident harm or potential harm for abuse or neglect."
+  - Still wrong, in two ways. The second criterion drops "the most recent standard survey … and the previous standard survey", which can be older than 12 months. The sentence also says "abuse" where Medicare.gov's page as it reads today says "abuse or neglect".
+  - Corrected sentence: "Care Compare puts an abuse icon beside a nursing home recently cited for abuse or neglect that harmed a resident or could have harmed residents. Under CMS's rule (memo QSO-20-01-NH), that means harm found on its latest standard inspection or a complaint inspection in the past 12 months, or possible harm found both on its latest standard inspection or a complaint inspection in the past 12 months and on the one before it or a complaint inspection in the 12 months before that."
+- **Evanston list: the abuse icon sentence** (/senior-living-evanston/; tools/build_hub.py; also on the live page). The sentence: "Care Compare also puts an abuse icon beside a nursing home cited for abuse that harmed a resident in the past 12 months, or that could have harmed residents in each of the past two years".
+  - Source: the same two sources as above.
+  - Still wrong. The first criterion drops "on the most recent standard survey", so a home cited with harm on a standard inspection 13 to 15 months ago carries the icon even though this sentence says it would not. "Abuse" should read "abuse or neglect", as Medicare.gov says.
+  - Corrected sentence: "Care Compare also puts an abuse icon beside a nursing home recently cited for abuse or neglect that harmed a resident (on its latest standard inspection, or a complaint inspection in the past 12 months), or that could have harmed residents on each of its last two inspections or 12-month periods: look for it on every record."
+- **Covenant Living of Northbrook, independent living** (record page and /senior-living-prices/): "Independent living: no price printed".
+  - Source: covlivingnorthbrook.org/independent-living-seniors-northbrook-il/, read today in the browser (curl gets 403). It has no $ figure, no "entrance" and no "monthly". The AL page says "nor will you have to pay an entrance fee" for the areas it names.
+  - Same scope (C4 verified).
+- **Covenant Living of Northbrook, nursing home**: "It has a separate State license and its own entry in the State's lookup. Ask the community for its nursing home's name, so you can open its record on Medicare Care Compare."
+  - Source: IDPH LTC "BRANDEL HEALTH AND REHAB, 2155 PFINGSTEN ROAD, NORTHBROOK", Active, Skilled Nursing Capacity 102. CMS Provider Information, CCN 145527: legal business name "COVENANT HEALTH CARE CENTER, INC.", chain "COVENANT LIVING", overall rating 5, standard inspection 2026-07-02.
+  - Same scope; nothing in it is untrue (C5 verified).
+  - Recommended addition (Improve): name Brandel Health and Rehab with its Care Compare link and the corrected abuse icon sentence, once Covenant confirms that Brandel is its on-site nursing home.
+- **Carrington at Lincolnwood, assisted living** (record page, /senior-living-prices/, data/help-places.json, netlify/functions/help-places.mjs, the /help/ answer): "Assisted living: from $7,100 a month (studio; care options and rates vary based on individual needs)".
+  - Source: srgseniorliving.com/lincolnwood-il-carrington/floor-plans-and-pricing/, read today: "Murphy – From $7,100/mo.* Assisted Living Studio" and "*Assisted Living Care Options and Rates Vary Based on Individual Needs".
+  - Same scope; this is a paraphrase, with no quotation marks.
+- **Carrington at Lincolnwood, the fee line** (record page, /senior-living-prices/): "Community service fee: $6,000 for assisted living and memory care".
+  - Source, the same page: "Assisted Living & Memory Care Community Service Fee: $6,000."
+  - Same scope.
+- **The /help/ answer** (netlify/functions/help-answer.mjs priceWords): "a community service fee of $6,000". It comes after the assisted living and memory care lines.
+  - Source: the same sentence on the same page. Carrington is the only place with a fee in data/help-places.json.
+  - Same scope.
+- **Carrington at Lincolnwood, independent living** (record page and /senior-living-prices/; data/printed-prices.json note): "Independent living: from $4,875 a month (studio; a one-time fee of the first month's rent)".
+  - Source, the same page: "Independent Living Community Service Fee: First Month's Rent".
+  - Still wrong. C6 required this line as well, and none of the three commits changed it. The page does not say "one-time".
+  - Corrected line: "Independent living: from $4,875 a month (studio; a community service fee of the first month's rent)".
+- **Town page deks, all eight** (tools/build_towns.py): "The N places in <town> that the State licenses for assisted living, or for sheltered care alone, … A nursing home can also hold sheltered care beds; nursing homes are not listed here."
+  - Source: the IDPH Long Term Care list for the eight towns (20 entries, read today), Facility Information.
+    - Sheltered care with no other beds: only BELMONT VILLAGE GLENVIEW (Sheltered 182, Skilled 0) and ARDEN COURTS (NORTHBROOK) (Sheltered 56, Skilled 0).
+    - Sheltered care beds inside a nursing home: BELLA TERRA MORTON GROVE (Sheltered 2, Skilled 211) and LINCOLNWOOD PLACE (Sheltered 26, Skilled 40; it is listed through its assisted living license).
+    - Every other entry has no sheltered care beds.
+  - The counts 1, 4, 2, 1, 2, 2, 5, 1 hold. Same scope (C2 verified).
+- **Northbrook Inn Memory Care, row of 1 May 2026**: "1 May 2026 · Yearly licensing inspection · The place's plan of correction".
+  - Source: IDPH lookup, Surveys tab, read today: "Survey ID # CEIG11 … 05/01/2026 … Annual Lic. Only = Annual Licensure Only Survey … View 2567/POC". There is no "View 2567".
+  - Same scope (C3 verified).
+- **Links against main** (origin/main 34c66344): /help/, /senior-living-prices/ and the town pages are still not on main. C7 is still open: these pages publish only together with, or after, #581. The changed sentences add no new links.
+
+Reopened: the abuse icon sentence on the record pages and on the Evanston list does not match its sources (it says abuse where Medicare.gov's page today says "abuse or neglect"; the Evanston list drops "the most recent standard survey" and the record pages drop it from the second criterion), and Carrington's independent living line still says "a one-time fee of the first month's rent" where its page says "Independent Living Community Service Fee: First Month's Rent" (part of C6 not applied); C7 still waits for #581.
+
+Reader: agent in cse_014eaiSbXJGWfE9fgJPgjFk3
+Corrections applied: claude/record-prices-20261228 abce356 (the reader's corrected abuse icon sentences word for word, Medicare.gov Preventing abuse page cited on the record pages; Carrington independent living fee), merged into claude/town-record-pages-20261228 227db7f; 28 Dec 2026, cse_014eaiSbXJGWfE9fgJPgjFk3.
