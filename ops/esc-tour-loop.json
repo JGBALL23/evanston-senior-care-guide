@@ -51145,7 +51145,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDn7vSUmWHKuPBXpv",
-   "utc": "2026-12-28T00:52Z",
+   "utc": "2026-12-28T00:53Z",
    "since_utc": "2026-12-28T00:27Z",
    "stock_ready_start": 68,
    "deliverables": [
@@ -51156,14 +51156,11 @@
    ],
    "time_s": {
     "tasks": 1484,
-    "planning": 57
+    "planning": 57,
+    "lab: nothing found": 44
    },
-   "mark_utc": "2026-12-28T00:52:41Z",
-   "productive_min": 6,
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-28T00:52Z"
-   }
+   "mark_utc": "2026-12-28T00:53:25Z",
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
@@ -84119,10 +84116,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-27T01:01Z",
-     "run": "cse_014eaiSeXbxa6yapJHvoEJ7f",
+     "last_utc": "2026-12-28T00:53Z",
+     "run": "cse_014eaiSdDn7vSUmWHKuPBXpv",
      "project": null,
-     "result": "27 Dec 01:2xZ, lens local-seo, a question not asked before here: does the guide show on Bing or DuckDuckGo for local decision searches (Search Console covers Google only)? Read from this cloud server: DuckDuckGo's html endpoint returned its front page (no results), and Bing returned results unrelated to the query even for site:evanstonseniorcareguide.com (a credit union) and for the queries 'memory care evanston il', 'respite care evanston il', 'adult day care evanston il', 'senior living evanston il' (dictionary and St Louis pages). So no usable reading of either engine is possible from here…",
+     "result": "LENS local-seo, read 28 Dec 2026 (cse_014eaiSdDn7vSUmWHKuPBXpv). QUESTION: which local decision query has a first page weak enough to enter? SOURCES read today: fire payload Search Console rows (23 Nov to 20 Dec); desk read C (68 town searches, referral sites 80% of first-ten places, the guide 0) and desk read D (69 searches about a named place's record: referral sites 47.5%; 'inspection report' 23%, 'complaints' 46%, 'cost' 73.5%; the guide 0) whose counts are in the private table; two first pages read by this session: 'assisted living Evanston IL inspection report' (first page entirely fede…",
      "marker": "2026-12-24T23:36Z"
     },
     "retrospective": {
@@ -84169,6 +84166,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-28T00:53Z",
+     "run": "cse_014eaiSdDn7vSUmWHKuPBXpv",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS local-seo, read 28 Dec 2026 (cse_014eaiSdDn7vSUmWHKuPBXpv). QUESTION: which local decision query has a first page weak enough to enter? SOURCES read today: fire payload Search Console rows (23 Nov to 20 Dec); desk read C (68 town searches, referral sites 80% of first-ten places, the guide 0) and desk read D (69 searches about a named place's record: referral sites 47.5%; 'inspection report' 23%, 'complaints' 46%, 'cost' 73.5%; the guide 0) whose counts are in the private table; two first pages read by this session: 'assisted living Evanston IL inspection report' (first page entirely federal nursing-home data sites; no page answers for assisted living, which the State licenses) and 'licensed assisted living Glenview IL list state' (directories and referral sites only; no page from the State's record). FACT: the live page licensed-assisted-living-evanston-idph-list already answers this for the test town from the State's record (31 impressions, position 48.9 in the payload). HYPOTHESIS: the same page per North Shore town, from the public record, would meet the weakest first pages found so far. WHY NOT BUILT: it names communities in public, which is held for the owner (names_published; the service-area decision of 27 Dec keeps naming closed). OUTCOME: decision card for the owner in the private table (the evidence and what one such page needs); no page, no task. Reopens when the owner releases naming for the service area."
+    },
     {
      "utc": "2026-12-27T23:56Z",
      "run": "cse_014eaiSbCEZCXtdGonSz9XaM",
@@ -84898,18 +84907,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lens operations, 24 Dec. Judging the last change: planner/improve/log's newest entry (22 Dec, question-no-link read) was a read, not a change to keep or undo; nothing of the last day to reverse. The cost found in this session: reading the Illinois statute for a demand topic took six failed calls (WebFetch 403 on www.ilga.gov, curl exit 60 without the Sectigo intermediate, JCAR pages answering Access Denied, guessed section names 404) before using what ops/research/ilga-reading-route-2026-12-01.md already says. The knowledge existed but no tool or method line carried it. Built ops/tools/ilga.sh: one call reads a statute section (ilcs 210 9 90), lists or greps every section of an Administrative Code Part (part 077 295 'regex'), from ftp.ilga.gov only, full TLS, bundle written outside any clone. Tested today: 210 ILCS 9/90 text, 57 sections of Part 295 listed, 'designated representative' found in 295.200 and 295.2030. Method line added. Number it should move: calls per ILGA read from about 6 to 1. Also seen and not fixed (helper/procedure, supervisor's): efficiency shows 67 status calls at 33,622 chars each and 0 digest calls in 24 h while ops/tools/status_digest.py exists; step 3 names the plain status command."
-    },
-    {
-     "utc": "2026-12-24T16:21Z",
-     "run": "cse_014eaiSaf26GXTnB7VsfGHoi",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens experiments, 24 Dec 2026: read every row of ops/experiments.md for a read date that has come. Only X10 (one follow-up to resource-page offices) was due today: 4 follow-ups sent of 9 planned, 2 answers from a person, 0 placements among them (placement_watch.py today: 16 pages, 2 placements, both outside this test), 0 tagged visits. Verdict written in the row: answer rule met, placement rule not; method kept under EMAIL-VERIFY-LINE; no more of this test (pool used). The rest wait for their dates: X04 about 30 Dec, X03 31 Dec, X06 4 Jan, X13 28 days after live, X07 by 28 Feb. Nothing to build from this read."
     }
    ],
    "lenses": [
@@ -85060,9 +85057,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
+    "empty_streak": 4,
     "empty_minutes": 1,
-    "last_utc": "2026-12-27T23:56Z",
+    "last_utc": "2026-12-28T00:53Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
