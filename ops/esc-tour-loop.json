@@ -740,6 +740,25 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-28T11:15Z",
    "waiting_for": "The day: 18 Jan 2027, three weeks after the reading of 28 Dec 2026. The records are 31 days old on 28 Jan 2027."
+  },
+  {
+   "id": "ACQ-1968",
+   "task": "SECOND READING OF THE THREE ENTRIES THAT HOLD #581's PUBLICATION GATE: Covenant Living of Northbrook (Axelson Assisted Living; own site and the campus long term care record), Montclair Senior Living and Memory Care (Morton Grove; own site, which did not open for ACQ-1950), Belmont Village Glenview (own site). By fresh-context readers that made neither earlier reading, each field of the entry (address, phone, printed starting price with its page and day, campus, contact page) against the place's own pages and, for Covenant, the State's long term care record. Where a value differs, the reading says what the source prints; where the source cannot be shown to be the building, the entry gets no mark. Marks and any correction go as ONE commit on a NEW branch claude/family-help-gate-<date> cut from the head of claude/family-help-20261228 (never on another session's branch), with the suites run; the release check ACQ-1957 then reads that head. Results by count in the task; any detail that may not be public in the private row of #581.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:family-help-gate-three-entries-20261228",
+   "evidence": "check-guides.js on claude/family-help-20261228 head faf8b6e, 28 Dec 2026: PUBLICATION GATE fails with 3 of 23 entries with one reader; data/help-places.json shows own_site_by with one reader for these three and ltc_by with one for Covenant; ACQ-1950 result: 'Mark left off, page unclear or not shown to be the building: 3. Site did not open: 1'.",
+   "expected_tour_acquisition_value": "Unblocks the release check of /help/, which the owner made central to acquisition on 28 Dec (private row recTL1fhIuC3X7SoK): the direct step from a visitor to a qualified family request.",
+   "impact": 5,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each of the three entries has a second reading recorded (marked, corrected, or left unmarked with the reason) on a new branch whose suites pass, and ACQ-1957 names that head",
+   "score": 10.0,
+   "status": "ready",
+   "found_utc": "2026-12-28T15:18Z"
   }
  ],
  "completed": [
@@ -51888,13 +51907,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdviUe66R3SS4pTtK5",
-   "utc": "2026-12-28T15:17Z",
+   "utc": "2026-12-28T15:18Z",
    "since_utc": "2026-12-28T14:41Z",
    "stock_ready_start": 65,
    "time_s": {
-    "tasks": 2196
+    "tasks": 2196,
+    "planning": 69
    },
-   "mark_utc": "2026-12-28T15:17:36Z",
+   "mark_utc": "2026-12-28T15:18:45Z",
    "productive_min": 25,
    "deliverables": [
     "publish_pr:#585",
@@ -63151,10 +63171,10 @@
     ],
     "owner_open": 13,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T03:22Z",
-    "last_plan_result": "Checked the Search Console query list carried by this session's launch (read 23 Dec, period 23 Nov-20 Dec, older than the 24 Dec read already planned from) against main's slugs and the task history: advance directive form, assisted living cost Evanston, memory care Evanston, IDPH complaint and Bene…",
+    "last_planned_utc": "2026-12-28T15:18Z",
+    "last_plan_result": "Read #581's publication gate on head faf8b6e: 3 entries with one reader; one task (ACQ-1968) for their second reading by fresh readers on a new branch. Other build candidates not taken: ACQ-1926's rows wait on the next Search Console read; site links to /help/ wait for #581's merge (ACQ-1959).",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSb2CoSaJJrDiku8V3m"
+    "last_plan_run": "cse_014eaiSdviUe66R3SS4pTtK5"
    },
    {
     "id": "publish",
@@ -63748,6 +63768,7 @@
    }
   ],
   "log": [
+   "2026-12-28T15:18Z build +1: Read #581's publication gate on head faf8b6e: 3 entries with one reader; one task (ACQ-1968) for their second reading by fresh readers on a new branch. Other b…",
    "2026-12-28T03:22Z search +0: Largest impression cluster in the 23 Dec read: Medicare and assisted living (medicare assisted living 100 impressions pos 54.7; does medicare cover assisted li…",
    "2026-12-28T03:22Z build +0: Checked the Search Console query list carried by this session's launch (read 23 Dec, period 23 Nov-20 Dec, older than the 24 Dec read already planned from) aga…",
    "2026-12-28T02:33Z distribution +0: Looked at: distribution map items (D1 active, D13 ready for operator with holiday posts from 28 Dec, W1 and L1 act awaiting the owner or operator) and ledger F…",
@@ -63786,8 +63807,7 @@
    "2026-12-26T23:13Z search +0: The fire payload's Search Console read (23 Nov to 20 Dec, read 23 Dec) adds no period beyond the 25 Nov to 22 Dec read that ACQ-1840 and ACQ-1842 already work;…",
    "2026-12-26T23:13Z distribution +0: Looked at the queue's 6 distribution tasks, the last 120 completed and the desk cards: the cards reach desks through ACQ-1827 (due 23:35Z), which #568's third …",
    "2026-12-26T22:31Z search +0: 26 Dec 22:3xZ: I compared the launch payload's Search Console read (read 23 Dec, period 23 Nov to 20 Dec) with the newest read on file (24 Dec, period 25 Nov t…",
-   "2026-12-26T21:58Z partnerships +0: 26 Dec 22:0xZ: ranked by org replies. Since the 16:29Z pass no new organisation reply recorded in state.json, no new act item; ACQ-1811 (Evanston page to the p…",
-   "2026-12-26T21:58Z distribution +0: 26 Dec 22:0xZ: ranked first by lane_visitors (22). Since the 19:58Z pass: no monitor pass (last 20:31Z, no new visitor rows), no new map item, every act item (…"
+   "2026-12-26T21:58Z partnerships +0: 26 Dec 22:0xZ: ranked by org replies. Since the 16:29Z pass no new organisation reply recorded in state.json, no new act item; ACQ-1811 (Evanston page to the p…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
