@@ -735,8 +735,10 @@
    "expected_tour_acquisition_value": "A question that comes up exactly while a family compares places, which the referral sites' pages seen so far do not explain (unverified: check on a results page).",
    "executor": "worker (research and preparation only)",
    "done_when": "a checked draft in a publish batch, or a short addition to the levels-of-care guide with the reason a page of its own was not warranted.",
-   "status": "ready",
-   "found_utc": "2026-12-28T06:24Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-28T06:24Z",
+   "not_before_utc": "2026-12-28T19:00Z",
+   "note": "28 Dec 2026, cse_014eaiSe4Kdj7gPcYiqPQZqF. Step 1 done: three results pages for sheltered care questions (searches of 28 Dec, the session's search tool, not Google's own page) showed statutes, rules, a legal-aid page and the Department on Aging's ombudsman page, and no family asking in its own words. So by the task's own rule the answer is folded into /guides/levels-of-senior-care-explained/ (live on main: a small review pull request from claude/<name>, with an independent reader), not a page of its own. Blocked here: the definition is only in 210 ILCS 45/1-124 and 77 Ill. Adm. Code 330 on ilga.gov, and ilga.gov could not be reached from this environment on 28 Dec (curl: TLS unknown CA from the upstream; browser: 502 upstream request failed; web fetch: 403). IDPH's nursing home licensure page (read 28 Dec) names the Sheltered Care Facilities Code (77 Ill. Adm. Code 330) but not its definition. Retry when ilga.gov opens: one paragraph under 'Assisted living' after shared housing, the source added to SRC as ilcs_nhca_1_124, and the State's lookup named as where the license shows."
   },
   {
    "id": "ACQ-1957",
@@ -51695,7 +51697,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe4Kdj7gPcYiqPQZqF",
-   "utc": "2026-12-28T13:11Z",
+   "utc": "2026-12-28T13:13Z",
    "since_utc": "2026-12-28T12:49Z",
    "stock_ready_start": 65,
    "productive_min": 21,
@@ -51703,9 +51705,13 @@
     "data:private row recECkj4O2ebuwUrx"
    ],
    "time_s": {
-    "tasks": 1332
+    "tasks": 1443
    },
-   "mark_utc": "2026-12-28T13:11:12Z"
+   "mark_utc": "2026-12-28T13:13:03Z",
+   "current": {
+    "what": "ACQ-1956",
+    "since_utc": "2026-12-28T13:11Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
