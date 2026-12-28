@@ -781,21 +781,6 @@
    "executor": "worker (research and preparation only)",
    "done_when": "each item named has a route read on the organisation's own page that day, or is dropped with the reason in growth.json; stock_check.py shows 0 problems",
    "found_utc": "2026-12-28T17:07Z"
-  },
-  {
-   "id": "ACQ-1973",
-   "task": "READER CHECK OF PULL REQUEST #586 (three wordings on the request for help; a follow-up to #581 on top of its checked head 880371731bdc; head 2921d417a201 when written). By a session that did not write it. (1) The sentence on address and phone in the limits part of the answer and on /help/, and the sentence in the price page's sources: for two places whose own site prints another number or address (ops/reviews/family-help-581.md, notes 1 and 2, names them) open the State's lookup and confirm that the entry holds the State's values; confirm that the three Evanston places with independent living only carry the address of their own site. (2) The price note of The Carrington at Lincolnwood against its own pricing page, word for word. (3) The mailbox message of the no-answer case in netlify/functions/find-help.mjs against the code that decides when no answer is shown (help-answer.mjs: the one stop for a record read more than 31 days ago). (4) The diff against 880371731bdc: no other entry's value, no mark and no check is touched or weakened; tools/test_find_help.mjs (91), check-guides.js and test.js pass. Print one answer for Lincolnwood with the command in private row recDOgbmrdSTMtUZd (point 5, another town) and read the changed lines as a family would. A difference in a fact: correct it in ONE commit on the branch and name it. A question of wording is written down, not changed. RESULT: ops/reviews/family-help-notes-586.md, its last line 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY' with the reasons. ON A PASS take 586 out of controller/package/excluded; it then goes with a cut like any other page, after #581. No person's name is copied.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "key": "family-help-notes-reader-check-20261228",
-   "priority": 1,
-   "evidence": "The second reader and the release check of #581 wrote down three wordings and changed none: the answer prints the State's phone and address without saying so (five places print another number on their own site, three another address); one price note was a gloss of the page's words; the mailbox message named a reason that never stops an answer. #586 changes those three and adds two checks. Suites at 2921d417a201: tools/test_find_help.mjs 91 of 91, check-guides.js 12,709 of 12,709, test.js 863 of 863, all run by the session that wrote it.",
-   "expected_tour_acquisition_value": "A family that calls the number or drives to the address printed should know where it comes from; a place named on the list should find its own words beside its price.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the verdict file stands with a last line naming the full head, and on a pass 586 is out of the excluded list.",
-   "status": "ready",
-   "found_utc": "2026-12-28T17:16Z"
   }
  ],
  "completed": [
@@ -50944,6 +50929,31 @@
     "ref": "ops/reviews/live/winnetka-who-to-call.md"
    },
    "done_utc": "2026-12-28T17:44Z"
+  },
+  {
+   "id": "ACQ-1973",
+   "task": "READER CHECK OF PULL REQUEST #586 (three wordings on the request for help; a follow-up to #581 on top of its checked head 880371731bdc; head 2921d417a201 when written). By a session that did not write it. (1) The sentence on address and phone in the limits part of the answer and on /help/, and the sentence in the price page's sources: for two places whose own site prints another number or address (ops/reviews/family-help-581.md, notes 1 and 2, names them) open the State's lookup and confirm that the entry holds the State's values; confirm that the three Evanston places with independent living only carry the address of their own site. (2) The price note of The Carrington at Lincolnwood against its own pricing page, word for word. (3) The mailbox message of the no-answer case in netlify/functions/find-help.mjs against the code that decides when no answer is shown (help-answer.mjs: the one stop for a record read more than 31 days ago). (4) The diff against 880371731bdc: no other entry's value, no mark and no check is touched or weakened; tools/test_find_help.mjs (91), check-guides.js and test.js pass. Print one answer for Lincolnwood with the command in private row recDOgbmrdSTMtUZd (point 5, another town) and read the changed lines as a family would. A difference in a fact: correct it in ONE commit on the branch and name it. A question of wording is written down, not changed. RESULT: ops/reviews/family-help-notes-586.md, its last line 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY' with the reasons. ON A PASS take 586 out of controller/package/excluded; it then goes with a cut like any other page, after #581. No person's name is copied.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "family-help-notes-reader-check-20261228",
+   "priority": 1,
+   "evidence": "The second reader and the release check of #581 wrote down three wordings and changed none: the answer prints the State's phone and address without saying so (five places print another number on their own site, three another address); one price note was a gloss of the page's words; the mailbox message named a reason that never stops an answer. #586 changes those three and adds two checks. Suites at 2921d417a201: tools/test_find_help.mjs 91 of 91, check-guides.js 12,709 of 12,709, test.js 863 of 863, all run by the session that wrote it.",
+   "expected_tour_acquisition_value": "A family that calls the number or drives to the address printed should know where it comes from; a place named on the list should find its own words beside its price.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the verdict file stands with a last line naming the full head, and on a pass 586 is out of the excluded list.",
+   "status": "done",
+   "found_utc": "2026-12-28T17:16Z",
+   "result": "Reader check of PR #586 at 2921d417a201: VERDICT: PASS (ops/reviews/family-help-notes-586.md). (1) The State's lookup, read in a browser, holds the entries' address and phone for both places named in notes 1-2 of #581's release check; the three Evanston independent-living-only places carry their own site's address. (2) The Carrington note agrees with its pricing page's footnote (a faithful paraphrase without quotation marks; noted). (3) While the function is open, the only Stop reaching the no-answer message is a record over 31 days old, which the new line names (an unexpected non-Stop error would carry the same text: noted). (4) Diff touches only the three wordings and adds two checks; test_find_help 91/91, check-guides 12709/12709, test.js 863/863; builders reproduce the pages. (5) Lincolnwood answer read as a family would: clear. No fact differed, no commit. 586 taken out of controller/package/excluded; it goes with a cut after #581.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/family-help-notes-586.md"
+   },
+   "verdicts": [
+    "PASS"
+   ],
+   "done_utc": "2026-12-28T17:48Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -50954,7 +50964,7 @@
   "picked": "none (stock batch fu-1229fh01-07, fu-1230fh08-10 ready; plan partnerships +0; stock township assessor empty)",
   "why": "Worked: 10 funeral-home follow-ups on the new after-death pages for 29-30 Dec; stopped: no-worthwhile-work; resume: a Search Console read after 27 Dec or the #581 merge"
  },
- "last_verified_action": "ACQ-1974 done 2026-12-28T17:44Z: Independent reader agent (fresh context, this session) checked commit da2ae5c00ad7 of PR #587: the one changed sentence matches the department's reply of 28 De…",
+ "last_verified_action": "ACQ-1973 done 2026-12-28T17:48Z: Reader check of PR #586 at 2921d417a201: VERDICT: PASS (ops/reviews/family-help-notes-586.md). (1) The State's lookup, read in a browser, holds the entries' ad…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52059,21 +52069,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T17:44Z",
+   "utc": "2026-12-28T17:48Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
-   "current": {
-    "what": "ACQ-1973",
-    "since_utc": "2026-12-28T17:42Z"
-   },
    "deliverables": [
     "pr:#587",
-    "verification:ops/reviews/live/winnetka-who-to-call.md"
+    "verification:ops/reviews/live/winnetka-who-to-call.md",
+    "verification:ops/reviews/family-help-notes-586.md"
    ],
    "time_s": {
-    "tasks": 1064
+    "tasks": 1264
    },
-   "mark_utc": "2026-12-28T17:44:44Z"
+   "mark_utc": "2026-12-28T17:48:04Z",
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -63233,8 +63241,7 @@
     438,
     439,
     546,
-    577,
-    586
+    577
    ],
    "superseded": [
     90,
