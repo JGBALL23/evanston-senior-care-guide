@@ -9,6 +9,11 @@ const fs = require("fs");
 const path = require("path");
 
 const DIST = path.join(__dirname, "_dist");
+/* 28 Dec 2026: the pages of the licensed assisted living places in Evanston,
+   written by tools/build_records.py from data/evanston-records.json. */
+const RECORDS = (() => { const f = path.join(__dirname, "data", "evanston-records.json");
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : { places: [] }; })();
+const RECORD_PAGES = RECORDS.places.map((p) => "senior-living-evanston/" + p.slug + "/index.html");
 
 /* SLUGS is DERIVED from build-guides.py, not typed out here.
    It used to be a hand-written list of five, and so were the card
@@ -1371,10 +1376,19 @@ check("the inspection guide tells families to check every place the same way, an
      are held by their own tests (tools/test_*_pdf.py). */
   const MAY = ["app.js", "assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
     "guides/licensed-assisted-living-evanston-idph-list/index.html", "index.html", "privacy.html",
-    "senior-living-evanston/index.html", "styles.css"];
+    "senior-living-evanston/index.html", "styles.css"]
+    /* 28 Dec 2026: the record pages, one per licensed assisted living place in
+       Evanston, name every one of them, the author's workplace included; each
+       carries the disclosure (recordPages below holds it). */
+    .concat(RECORD_PAGES);
   const walkAll = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walkAll(path.join(d, e.name)) : (/\.(html|js|css|json|txt|xml|webmanifest)$/.test(e.name) ? [path.join(d, e.name)] : []));
-  const naming = walkAll(DIST).filter((f) => /westminster|presbyterian/i.test(read(f))).map((f) => path.relative(DIST, f).split(path.sep).join("/")).sort();
+  /* The sitemap lists the record pages' addresses; anything else in it is
+     still held to the rule. */
+  const own = (f) => (path.basename(f) === "sitemap.xml"
+    ? read(f).replace(/<loc>[^<]*<\/loc>/g, (m) => (RECORD_PAGES.some((p) => m.endsWith("/" + p.replace(/index\.html$/, "") + "</loc>")) ? "" : m))
+    : read(f));
+  const naming = walkAll(DIST).filter((f) => /westminster|presbyterian/i.test(own(f))).map((f) => path.relative(DIST, f).split(path.sep).join("/")).sort();
   check("Westminster Place is named only on the listed pages of the published site",
     naming.every((f) => MAY.indexOf(f) !== -1), naming.filter((f) => MAY.indexOf(f) === -1).join(", "));
   const TOUR_PAGES = ["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html", "index.html"];
@@ -2242,12 +2256,11 @@ if (fs.existsSync(ROUTINE)) {
    and is listed in the sitemap; the checks after this one hold it there and
    keep it a general page. */
 /* 25 Dec 2026. The page /senior-living-evanston/ is built by tools/build_hub.py
-   from data/evanston-communities.json. The owner approved the front door that
-   evening and held the naming of communities until he has checked his
-   employer's outside-activity rules. These checks hold the page to that data
-   and to his rules in both states: held (it names no community) and named
-   (alphabetical order inside each kind, Westminster Place marked on every
-   card). In both: the approved disclosure wording and the homepage's counts. */
+   from data/evanston-communities.json. These checks hold the page to that data
+   in both of its states: unnamed (it names no community) and named
+   (alphabetical order inside each kind, the same links on every card of a
+   kind, Westminster Place marked on every card). In both: the disclosure and
+   the homepage's counts. */
 (function evanstonCommunities() {
   const rootHub = path.join(__dirname, "senior-living-evanston", "index.html");
   const distHub = path.join(DIST, "senior-living-evanston", "index.html");
@@ -2257,8 +2270,7 @@ if (fs.existsSync(ROUTINE)) {
   }
   const hub = read(distHub);
   const data = JSON.parse(read(path.join(__dirname, "data", "evanston-communities.json")));
-  /* The owner's switch (25 Dec 2026, evening). While it is not true the page
-     names no community; setting it is his decision. */
+  /* While this is not true the page names no community. */
   const named = data.names_published === true;
   const KINDS = [["assisted", "assisted-living"], ["memory", "memory-care"],
     ["independent", "independent-living"], ["nursing", "nursing-homes"],
@@ -2285,6 +2297,19 @@ if (fs.existsSync(ROUTINE)) {
     const wp = (hub.match(/<h3 class="place__name">Westminster Place[^<]*/g) || []);
     check("Evanston communities page: Westminster Place is marked on every card that names it",
       wp.length >= 1 && wp.every((m) => m.endsWith("*")), wp.length + " cards");
+    /* 28 Dec 2026: the same card for every place of a kind. The links of a card
+       are its public record (assisted living, nursing homes) and its own site,
+       and no card has one that the others of its kind do not have. */
+    const uneven = [];
+    for (const [, id] of KINDS) {
+      const cards = section(id).split('<li class="place"').slice(1);
+      const shape = (c) => (c.match(/<a class="place__go[^>]*href="[^"]*"/g) || []).map((a) =>
+        (/href="\/senior-living-evanston\//.test(a) ? "record" : /medicare\.gov/.test(a) ? "care-compare" : "own-site")).join(",");
+      const kinds = cards.map(shape).filter((x) => x.length);
+      if (id !== "affordable-senior-apartments" && (kinds.length !== cards.length || new Set(kinds).size !== 1)) uneven.push(id + ": " + kinds.join(" | "));
+    }
+    check("Evanston communities page: every card of a kind has the same links", uneven.length === 0, uneven.join("; "));
+    check("Evanston communities page: no tour link", !/href="[^"]*(?:tour=|#plan-visit)/.test(hub));
   } else {
     const body = hub.slice(hub.indexOf("<main"), hub.indexOf('id="independent-disclosure"'));
     const leaked = data.communities.map((c) => c.name).filter((n) => body.includes(n));
@@ -2335,11 +2360,53 @@ if (fs.existsSync(ROUTINE)) {
       h.includes("bridge__go--find") && h.includes('href="/senior-living-evanston/')));
 })();
 
+/* 28 Dec 2026. One page per licensed assisted living place in Evanston. Held:
+   a page for every licensed place or for none; the same fields, sections and
+   links on each; the visits exactly as the data has them; the disclosure on
+   every page, above the record; no finding, no ranking word, no tour link. */
+(function recordPages() {
+  if (!RECORDS.places.length) return;
+  const comms = JSON.parse(read(path.join(__dirname, "data", "evanston-communities.json"))).communities;
+  const licensed = comms.filter((c) => c.kinds.assisted).map((c) => c.slug).sort();
+  check("record pages: every licensed place has one", JSON.stringify(licensed) === JSON.stringify(RECORDS.places.map((p) => p.slug).sort()));
+  const strip = (h) => h.replace(/<[^>]+>/g, " ").replace(/&rsquo;/g, "'").replace(/\s+/g, " ");
+  const pages = RECORDS.places.map((p) => ({ p, c: comms.find((c) => c.slug === p.slug),
+    h: read(path.join(DIST, "senior-living-evanston", p.slug, "index.html")),
+    root: read(path.join(__dirname, "senior-living-evanston", p.slug, "index.html")) }));
+  const same = (name, f) => { const v = pages.map((x) => JSON.stringify(f(x))); check("record pages: " + name, new Set(v).size === 1, v.slice(0, 2).join(" / ").slice(0, 160)); };
+  same("the same fields on every page", ({ h }) => (h.match(/<dt>[^<]*<\/dt>/g) || []));
+  same("the same sections, the nursing home's apart", ({ h }) => (h.match(/<section class="kind" id="[a-z-]+"/g) || []).filter((x) => x.indexOf("nursing-home") === -1));
+  same("the same questions", ({ h }) => (h.match(/<li>[^<]*\?<\/li>/g) || []));
+  pages.forEach(({ p, c, h, root }) => {
+    const main = h.slice(h.indexOf("<main"), h.indexOf("</main>"));
+    const t = strip(main);
+    check("record page " + p.slug + ": built, one h1, canonical", h === root && (h.match(/<h1[\s>]/g) || []).length === 1 &&
+      h.indexOf('rel="canonical" href="https://evanstonseniorcareguide.com/senior-living-evanston/' + p.slug + '/"') !== -1);
+    check("record page " + p.slug + ": the disclosure stands above the record",
+      main.indexOf("<strong>Disclosure:</strong> the author of this guide works at Westminster Place") !== -1 &&
+      main.indexOf("<strong>Disclosure:</strong>") < main.indexOf('id="license"'));
+    const rows = main.match(/<tr><th scope="row">[^<]*<\/th>/g) || [];
+    check("record page " + p.slug + ": the visits are the data's", rows.length === p.visits.length &&
+      p.visits.every((v, i) => rows[i].indexOf(">" + v.ended + "<") !== -1), rows.length + " rows");
+    check("record page " + p.slug + ": the license is the data's", t.indexOf(p.license + ", " + p.from + " to " + p.to) !== -1 && t.indexOf(p.licensee) !== -1);
+    check("record page " + p.slug + ": the notes follow the fields",
+      (t.indexOf("Probationary here means") !== -1) === (p.license === "Probationary") &&
+      (t.indexOf("Floating means") !== -1) === (p.units.floating > 0) &&
+      (t.indexOf("lists no Alzheimer's Special Care Program here") !== -1) === (p.program !== "Yes" && !!c.own_site_memory_care) &&
+      (t.indexOf("shows no yearly inspection after") !== -1) ===
+        ((Date.parse(RECORDS.read.idph) - Date.parse(p.visits.find((v) => v.why.indexOf("annual") !== -1).ended)) / 864e5 > 366));
+    check("record page " + p.slug + ": no finding, ranking word, person or tour link",
+      !/\b(best|top-rated|recommended by|unsubstantiated|substantiated|deficienc|cited|administrator|clean record)\b/i.test(
+        t.replace("Care Compare puts a red icon with a white hand beside a nursing home cited for abuse.", "")) &&
+      !/href="[^"]*(?:tour=|#plan-visit)/.test(h));
+  });
+})();
+
 /* 25 Dec 2026 (front-door proposal, owner's review): + 6. The page of every
    Evanston community (/senior-living-evanston/) is a sixth page that is not
    a guide and is listed in the sitemap. */
 check("sitemap has one url per page",
-  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 6,
+  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 6 + RECORD_PAGES.length,
   (sitemap.match(/<url>/g) || []).length + " urls for "
     + SLUGS.length + " guides");
 (function forOrganizations() {

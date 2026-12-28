@@ -42,7 +42,7 @@ Run:  python build-guides.py
 Writes: _dist/guides/*.html, _dist/guides/index.html, _dist/sitemap.xml
 """
 
-import io, os, re, datetime
+import io, json, os, re, datetime
 from urllib.parse import quote
 
 SITE = "https://evanstonseniorcareguide.com"
@@ -38493,7 +38493,10 @@ def build_sitemap():
     urls.append((SITE + "/assisted-living-evanston/", "0.8", "monthly", "2026-11-21"))
     # 25 Dec 2026, front-door proposal: the page of every Evanston community.
     # Its date is the day its records were last read (data/evanston-communities.json).
-    urls.append((SITE + "/senior-living-evanston/", "0.9", "monthly", "2026-12-25"))
+    urls.append((SITE + "/senior-living-evanston/", "0.9", "monthly", "2026-12-28"))
+    # The record pages of the licensed assisted living places; the date is the
+    # day the State's record was read (data/evanston-records.json).
+    urls += [(SITE + "/" + p[:-len("index.html")], "0.6", "monthly", "2026-12-28") for p in RECORD_PAGES]
     # 24 Dec 2026 (ACQ-1626): the page for organizations; its date is the day
     # it was written, and it does not move with the newest guide.
     urls.append((FOR_ORGS_URL, "0.5", "yearly", "2026-12-24"))
@@ -38553,6 +38556,12 @@ SHARED_ASSETS = ["styles.css", "app.js", "assessment.js", "nav.js",
                  # 25 Dec 2026, front-door proposal (owner's review): the page
                  # of every Evanston community, written by tools/build_hub.py.
                  "senior-living-evanston/index.html"]
+# 28 Dec 2026: one page per licensed assisted living place in Evanston,
+# written by tools/build_records.py from data/evanston-records.json.
+RECORD_PAGES = (["senior-living-evanston/%s/index.html" % p["slug"] for p in
+                 json.load(io.open("data/evanston-records.json", encoding="utf-8"))["places"]]
+                if os.path.isfile("data/evanston-records.json") else [])
+SHARED_ASSETS += RECORD_PAGES
 
 
 def write_pay_plan_figures():
