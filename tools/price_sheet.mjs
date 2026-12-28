@@ -92,12 +92,12 @@ function sheet() {
 <style>
 @page { size: Letter; margin: 0.45in 0.55in; }
 * { box-sizing: border-box; }
-body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 8.6pt; line-height: 1.26; margin: 0; }
+body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 8.4pt; line-height: 1.22; margin: 0; }
 a { color: inherit; text-decoration: none; }
 h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 17pt; line-height: 1.12; margin: 0 0 3pt; color: #12324a; }
 .lead { margin: 0 0 5pt; color: #3c4a55; font-size: 9pt; }
 table { width: 100%; border-collapse: collapse; }
-td { padding: 1.6pt 4pt; vertical-align: top; border-bottom: 1px solid #ece6da; }
+td { padding: 1.2pt 4pt; vertical-align: top; border-bottom: 1px solid #ece6da; }
 td.nm { width: 36%; font-weight: 600; color: #12324a; }
 tr.town th { text-align: left; font-size: 8.4pt; letter-spacing: .06em; color: #8a5a12; padding: 5pt 4pt 1pt; border-bottom: 1px solid #d9d2c3; }
 .q { color: #5b6872; }
