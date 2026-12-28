@@ -205,6 +205,9 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K25.htm'),
     "ilcs_poa_2_10": ('Illinois General Assembly \u2014 755 ILCS 45/2-10 (Illinois Power of Attorney Act, Agency-court relationship)',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500450K2-10.htm'),
+    # read on ftp.ilga.gov 28 Dec 2026 (ESCG worker, build order 3 row 30).
+    "ilcs_probate_11a_4": ('Illinois General Assembly \u2014 755 ILCS 5/11a-4 (Probate Act, Temporary guardian)',
+                           'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K11a-4.htm'),
     "ilcs_probate_11a_17": ('Illinois General Assembly \u2014 755 ILCS 5/11a-17 (Probate Act, Duties of personal guardian)',
                             'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K11a-17.htm'),
     # Emergency Contact and Caregiver Advise, Record, and Enable Act (210 ILCS 91, as amended by
@@ -10342,7 +10345,8 @@ GUIDES = [
                            "Elder Law\u2019s address, phone, phone-line hours, help desk room and hours, phone-appointment wait and income rules, read on 16 December 2026"),
         "bridge": ("Whether the law lets you decide for your parent is a separate "
                    "question from what level of care your parent actually needs."),
-        "reviewed": "2026-11-24",
+        "reviewed": "2026-12-28",
+        "listed": "2026-11-24",
         "title": "Parent Refuses to Move? Illinois Options and Guardianship",
         "h1": "My parent isn't safe at home but refuses to move. What can we do in Illinois?",
         "desc": ("Illinois presumes an adult can make their own decisions. What "
@@ -10362,7 +10366,7 @@ GUIDES = [
                    "alternatives should be pursued first."),
         "sources": srcs("gac_fact_sheet", "gac_faq", "idoa_aps_program",
                         "cook_clerk_probate", "cdel_legal_help", "cdel_contact",
-                        "cdel_help_desk", "cdel_qualify"),
+                        "cdel_help_desk", "cdel_qualify", "ilcs_probate_11a_4"),
         "body": [
             ("Where Illinois law starts", [
                 "<p>The Commission&rsquo;s Office of State Guardian is plain that "
@@ -10454,7 +10458,21 @@ GUIDES = [
                 "appointed while the case is pending, and the fact sheet says "
                 "temporary guardianship &ldquo;lasts no longer than 60 "
                 "days&rdquo; and is used &ldquo;only where a demonstrated harm or "
-                "emergency exists.&rdquo;</li>"
+                "emergency exists.&rdquo; "
+                # 28 Dec 2026 (ESCG worker): the statute behind the fact sheet,
+                # 755 ILCS 5/11a-4, read the same day on ftp.ilga.gov.
+                "The statute behind it, Section 11a-4 of the Probate Act, adds "
+                "three things. The hearing on the petition needs notice "
+                "&ldquo;not less than 3 days before the hearing&rdquo; to your "
+                "parent and the others named in the case, unless the court waives "
+                "it for good cause. Before the court has ruled on the disability "
+                "itself, the 60 days may be extended only to protect your parent "
+                "from &ldquo;any potential abuse, neglect, self-neglect, "
+                "exploitation, or other harm&rdquo;, and then for &ldquo;no more "
+                "than 120 days from the date the temporary guardian was originally "
+                "appointed.&rdquo; And your parent keeps &ldquo;the right any time "
+                "after the appointment of a temporary guardian is made to petition "
+                "the court to revoke the appointment&rdquo;.</li>"
                 "<li><strong>Time and cost.</strong> &ldquo;Once the case is "
                 "filed, it usually takes from 14 days to two months for a decision "
                 "to be reached by the court.&rdquo; The petitioner usually pays "
