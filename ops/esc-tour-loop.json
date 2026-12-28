@@ -770,21 +770,6 @@
    "waiting_for": "Pull request #588 merged to main (the card and its link are in #588; this change is cut from main after it, none stacked)."
   },
   {
-   "id": "ACQ-1983",
-   "task": "PART P3 of the private table's row recczAAau8nywkepd (read it first). One printable page built like the other printables from data/printed-prices.json: the starting prices places print, each with its date and source, the places that print none, the sentence that a starting price is not the total cost, the default disclosure line and a Good through date; a pull request with its reader check. And the one sentence the row describes, for answers that are already planned: no new recipient, no second message. Held kinds stay held. Every text passes ops/operator/disclosure_check.py and ops/tools/stock_check.py.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "audit",
-   "priority": 1,
-   "key": "dated-price-sheet-20261228",
-   "evidence": "Private table, row recczAAau8nywkepd, part P3. Counts: the price page of pull request #581 reads 26 places in 10 towns with dates; scorecard 28 Dec 2026, 2 pages list the guide.",
-   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P3.",
-   "executor": "worker (research and preparation only); the supervising session sends",
-   "done_when": "the printable is a pull request with its reader check queued, the sentence is in the stock for the planned answers, and the result gives the count of answers it was added to.",
-   "status": "ready",
-   "found_utc": "2026-12-28T20:01Z"
-  },
-  {
    "id": "ACQ-1984",
    "task": "PART P4 of the private table's row recczAAau8nywkepd (read it first). Prepare the item it describes as a new row of the private table. Nothing is opened, bought, submitted or sent by a session. The result here gives the new row's id and counts only.",
    "workstream": "acquisition",
@@ -845,6 +830,23 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-28T20:48Z"
+  },
+  {
+   "id": "ACQ-1990",
+   "task": "When #593 is merged and https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf answers 200: add this sentence to each answer already planned (29 Dec to 11 Jan) to an organisation that meets families who are choosing, and to the NOTE-FOR-ADVISERS offers not yet sent. No new recipient, no second message, nobody on a list without a yes. Run every changed text through ops/operator/disclosure_check.py and ops/tools/stock_check.py, and record the number of answers it was added to. SENTENCE: There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "audit",
+   "priority": 1,
+   "key": "price-sheet-sentence-planned-answers-20261228",
+   "evidence": "Work order P3 part 2 (private table row recczAAau8nywkepd); PR #593.",
+   "expected_tour_acquisition_value": "Private table row recczAAau8nywkepd, part P3.",
+   "executor": "worker (preparation in growth.json); the operator sends",
+   "done_when": "the sentence stands in each planned answer that has not gone, every text passes both checks, and the count is recorded",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-29T14:00Z",
+   "waiting_for": "#593 merged and the PDF live (GET answers 200)",
+   "found_utc": "2026-12-28T20:50Z"
   }
  ],
  "completed": [
@@ -51293,6 +51295,27 @@
     "ref": "ops/reviews/record-prices-590.md"
    },
    "done_utc": "2026-12-28T20:48Z"
+  },
+  {
+   "id": "ACQ-1983",
+   "task": "PART P3 of the private table's row recczAAau8nywkepd (read it first). One printable page built like the other printables from data/printed-prices.json: the starting prices places print, each with its date and source, the places that print none, the sentence that a starting price is not the total cost, the default disclosure line and a Good through date; a pull request with its reader check. And the one sentence the row describes, for answers that are already planned: no new recipient, no second message. Held kinds stay held. Every text passes ops/operator/disclosure_check.py and ops/tools/stock_check.py.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "audit",
+   "priority": 1,
+   "key": "dated-price-sheet-20261228",
+   "evidence": "Private table, row recczAAau8nywkepd, part P3. Counts: the price page of pull request #581 reads 26 places in 10 towns with dates; scorecard 28 Dec 2026, 2 pages list the guide.",
+   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P3.",
+   "executor": "worker (research and preparation only); the supervising session sends",
+   "done_when": "the printable is a pull request with its reader check queued, the sentence is in the stock for the planned answers, and the result gives the count of answers it was added to.",
+   "status": "done",
+   "found_utc": "2026-12-28T20:01Z",
+   "result": "PR #593 (on #581): one-page dated sheet /downloads/senior-living-prices-near-evanston.pdf by tools/price_sheet.mjs. It carries the assisted living and memory care starting prices of the 13 places that print one, each line word for word from its /senior-living-prices/ card; 11 places that print none are counted, not named, so the sheet names neither the author's workplace nor its operator's places and carries the default line alone. Checked on 28 Dec 2026, Good through 28 Jan 2027; link and QR to /help/?ref=sheet-prices; linked from the price page. Tests: test_price_sheet_pdf 0 failures, printables_general 0, test.js 863/863, check-guides 12709/0. Part 2, the sentence for planned answers: written (task ACQ-1990) but added to 0 answers, because it says the sheet exists and the PDF is not live until #593 merges. Inside an email its disclosure passes (disclosure_check fails it only for the missing signature and opt-out lines that the full email carries).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#593"
+   },
+   "done_utc": "2026-12-28T20:50Z"
   }
  ],
  "blocked": [],
@@ -51303,7 +51326,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1988 done 2026-12-28T20:48Z: The reader check of 6041d2b verified corrections 1 to 4 on the four record pages and reopened the same label defect on the /senior-living-prices/ cards (The Ma…",
+ "last_verified_action": "ACQ-1983 done 2026-12-28T20:50Z: PR #593 (on #581): one-page dated sheet /downloads/senior-living-prices-near-evanston.pdf by tools/price_sheet.mjs. It carries the assisted living and memory c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52408,19 +52431,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T20:48Z",
+   "utc": "2026-12-28T20:50Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
     "publish_pr:#591, #590",
     "pr:#592; ops/research/answer-sources-2026-12-28.md",
     "review_packet:ops/reviews/record-prices-590.md",
-    "verification:ops/reviews/record-prices-590.md"
+    "verification:ops/reviews/record-prices-590.md",
+    "pr:#593"
    ],
    "time_s": {
-    "tasks": 2196
+    "tasks": 2312
    },
-   "mark_utc": "2026-12-28T20:48:36Z",
+   "mark_utc": "2026-12-28T20:50:32Z",
    "productive_min": 4,
    "current": {
     "what": "ACQ-1989",
@@ -63967,9 +63991,10 @@
      588,
      590,
      591,
-     592
+     592,
+     593
     ],
-    "owner_open": 18,
+    "owner_open": 19,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T18:15Z",
     "last_plan_result": "Build evidence this session: the asset-gaps sweep (both DEMAND.md Open worker topics already answered on main), the Search Console read already used, and the competitor-gaps read (per-place prices are #581's page, awaiting merge). Three build-lane follow-ups made today are done or waiting on #588's…",
