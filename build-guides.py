@@ -606,6 +606,9 @@ SRC = {
     "iac_295_2050": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2050 \u2014 '
                      'Incident and Accident Reporting (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20500R.html'),
+    # 28 Dec 2026 (ESCG worker ACQ-1947): small estate affidavit, text before and after P.A. 104-624.
+    "probate_25_1": ('Probate Act of 1975, 755 ILCS 5/25-1 \u2014 small estate affidavit (text before and after P.A. 104-624, ILGA file repository)',
+                     'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200005/075500050K25-1.html'),
     # 28 Dec 2026 (ESCG worker ACQ-1869, build order 3 row 31): Mental Health and
     # Developmental Disabilities Code, read with ops/tools/ilga.sh.
     "mhc_1_129": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/1-129 \u2014 definition of mental illness (text before and after P.A. 104-698) (ILGA file repository)',
@@ -29196,7 +29199,8 @@ GUIDES = [
     },
     {
         "slug": "new-year-changes-older-parents-illinois",
-        "reviewed": "2026-12-19",
+        "reviewed": "2026-12-28",
+        "listed": "2026-12-19",
         "bridge": ("A list of new figures tells you what changes on 1 January; it "
                    "does not tell you which kind of care your parent needs now."),
         "title": "What Changes on 1 January 2027 for Older Parents in Illinois",
@@ -29206,7 +29210,7 @@ GUIDES = [
                  "new figures and shorter retroactive coverage, and two Supportive "
                  "Living and assisted living rules."),
         "intent": "what changes january 2027 medicare medicaid illinois seniors",
-        "answer": ("<strong>Twelve changes, each read on 19 December 2026 at an "
+        "answer": ("<strong>Fourteen changes, each read on 19 or 28 December 2026 at an "
                    "official source.</strong> The standard Part B premium, which a "
                    "parent in a Medicare Advantage Plan also pays, rises from "
                    "$202.90 to $209.40 a month (or more, depending on income). Under "
@@ -29226,7 +29230,8 @@ GUIDES = [
         "sources": srcs("mcosts", "msnf", "extra_help", "cms_cib_20261124",
                         "hfs_fed_changes_retro", "hfs_spousal2027",
                         "idoa_medicaid_limits_2026", "hfs_rb_2027",
-                        "hfs_notice_slp_dcu_u65", "pa_104_0666"),
+                        "hfs_notice_slp_dcu_u65", "pa_104_0666", "mhc_1_129", "mhc_1_119",
+                        "probate_25_1"),
         "body": [
             ("Medicare", [
                 "<p>The Part A and Part B deductibles and the skilled nursing "
@@ -29367,9 +29372,36 @@ GUIDES = [
                 "a private caregiver in assisted living</a>.</li>"
                 "</ul>",
             ]),
+            # 28 Dec 2026 (ESCG worker ACQ-1947, calendar lens): 405 ILCS 5/1-129 and 1-119
+            # and 755 ILCS 5/25-1, read that day with ops/tools/ilga.sh (ftp.ilga.gov).
+            ("Two Illinois laws that change on 1 January 2027", [
+                "<p><strong>The Mental Health Code&rsquo;s definition of mental "
+                "illness.</strong> Public Act 104-698 amends 405 ILCS 5/1-129 from 1 "
+                "January 2027. Before the amendment, the definition does not include "
+                "&ldquo;dementia or Alzheimer's disease absent psychosis&rdquo;; after "
+                "it, the definition does not include &ldquo;a neurocognitive disorder "
+                "absent psychosis&rdquo;. Each of the Code&rsquo;s grounds for "
+                "admitting someone to a mental health facility as an inpatient "
+                "against their will begins with &ldquo;A person with mental "
+                "illness&rdquo; (405 ILCS 5/1-119). What this means when a parent "
+                "with dementia is in assisted living is on <a href=\"/guides/"
+                "dementia-behavior-assisted-living-illinois/\">our page on dementia "
+                "and aggression in assisted living</a>.</p>",
+                "<p><strong>The small estate affidavit and vehicles.</strong> Under "
+                "755 ILCS 5/25-1, one of the conditions for using a small estate "
+                "affidavit after a death is that, excluding motor vehicles registered "
+                "with the Secretary of State, the personal property passing by will "
+                "or without one does not exceed $150,000. Public Act 104-624 adds, "
+                "from 1 January 2027, that &ldquo;the following shall not be "
+                "considered an excluded motor vehicle in determining the value of a "
+                "decedent's personal estate&rdquo;, among them &ldquo;motor vehicles "
+                "used as living quarters&rdquo; and &ldquo;motor homes, mini motor "
+                "homes, and van campers&rdquo;. From that date, such a vehicle counts "
+                "toward the $150,000.</p>",
+            ]),
             ("What this page does not cover", [
                 "<p>This page lists changes read from official sources on 19 "
-                "December 2026. Agencies can publish more before or after 1 "
+                "and 28 December 2026. Agencies can publish more before or after 1 "
                 "January, and a Medicare Advantage or Part D plan&rsquo;s own 2027 "
                 "costs are in that plan&rsquo;s documents, not here. If you are "
                 "still working out which kind of care your parent needs, the free "
