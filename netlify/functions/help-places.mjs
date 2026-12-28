@@ -284,7 +284,7 @@ export const PLACES = [
    "second reader"
   ],
   "type_in": "Northbrook Inn",
-  "contact": "https://koelschseniorcommunities.com/contact/",
+  "contact": "https://koelschseniorcommunities.com/senior-living/il/northbrook/memory-care/northbrook-inn/",
   "price": {
    "read": "2026-12-28",
    "url": "https://koelschseniorcommunities.com/senior-living/il/northbrook/memory-care/northbrook-inn/"
@@ -486,7 +486,7 @@ export const PLACES = [
    "second reader"
   ],
   "type_in": "Emerald",
-  "contact": "https://www.anthemmemorycare.com/contact-us",
+  "contact": "https://www.anthemmemorycare.com/communities/illinois/glenview-il/emerald-place",
   "price": {
    "memory": [
     6999,
