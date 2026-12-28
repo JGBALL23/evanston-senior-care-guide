@@ -1498,7 +1498,7 @@
    "sources": "ops/research/build-order-2026-12-24.md; ops/research/demand-study-2-2026-12-25.md",
    "volume": {
     "attempt": "One reader-verified page answering one row of the build order",
-    "now": "27 Dec 23:2xZ (cse_014eaiSbCEZCXtdGonSz9XaM): build order 3, 24 of 40 rows answered and 4 dropped or covered. This session: rows 36 (Social Security payment after a death) and 27 (nursing home or family as Social Security payee), built from SSA's own manual on secure.ssa.gov by the main-branch route (ssa.gov added to the gate under the owner's source rule of 15 Dec 2026, listed as a test change); both first reviews asked for corrections (3 scope defects each); 1 of 2 checks reopened once, then verified. The batch branch holds 26 pages.",
+    "now": "28 Dec 01:2xZ (cse_014eaiSdDn7vSUmWHKuPBXpv): ftp.ilga.gov opens from sessions through ops/tools/ilga.sh (plain curl lacks the Sectigo intermediate). Row 29 became a correction plus addition to a live page instead of a new page: illinois-advance-directive-power-of-attorney said two doctors must certify lack of capacity (755 ILCS 40/20: the attending physician; a second practitioner only before forgoing life-sustaining treatment); fixed with the 24-hour call and the majority rule from 40/25, reader-verified at first reading, review PR #579.",
     "result": "25 Dec: 26 answers to rows of the merged build order across four sessions, all reader-verified; none live yet. Readers reopened 3 of this session's 11 checks for scope.",
     "ceiling": {
      "what": "Verification capacity per session (an independent reader per page and per correction round). A page whose source is ILGA text is built on a branch from main.",
@@ -1507,18 +1507,10 @@
     "ten_times": "Ten times means about ten pages a day: reader agents make it possible inside sessions; the owner's merge of publish batches is the limit.",
     "scale_when": "Met for this kind of page on the site's own record: about forty such pages, published on this young domain, stood in the first ten in the week to 22 Dec and brought 14 of the 16 clicks. The series continues while new rows exist. The read on or after 23 Jan judges the rows of 24 to 26 Dec and re-sorts the order; it does not gate the next rows.",
     "stop_when": "Pages that stand in the first ten for 56 days and bring no click.",
-    "next_step": "Worker: build the ILGA-only rows still open (29, 30, 31, 39, 40) by the main-branch route when ilga.gov or ftp.ilga.gov opens from a session (both give no connection on 27 Dec 23:xxZ), each with an independent reader; then the 23 Jan Search Console read judges rows of 24-27 Dec.",
+    "next_step": "Worker: rows 40 (210 ILCS 45/2-104.2(b), the potential-surrogate declaration within 30 days of nursing home admission: check senior-living-no-family-nearby-illinois and the nursing home admission pages first), 30 (755 ILCS 5/11a-4 temporary guardian) and 31 (405 ILCS 5) by the main-branch route with ops/tools/ilga.sh, each with an independent reader; the reader's three recommended additions to #579 (40/20(e), 40/25(g), the patient's objection) as one more commit on claude/accuracy-20261228 with its own check.",
     "who": "worker",
-    "updated_utc": "2026-12-27T23:11Z",
+    "updated_utc": "2026-12-28T01:19Z",
     "changes": [
-     {
-      "utc": "2026-12-26T00:06Z",
-      "by": "cse_014eaiSeCos6dvEsELUES7K3",
-      "keys": [
-       "next_step",
-       "now"
-      ]
-     },
      {
       "utc": "2026-12-26T00:32Z",
       "by": "cse_014eaiSeCos6dvEsELUES7K3",
@@ -1574,12 +1566,20 @@
        "next_step",
        "now"
       ]
+     },
+     {
+      "utc": "2026-12-28T01:19Z",
+      "by": "cse_014eaiSdDn7vSUmWHKuPBXpv",
+      "keys": [
+       "next_step",
+       "now"
+      ]
      }
     ],
     "blocked_by": null
    },
-   "updated_utc": "2026-12-27T23:11Z",
-   "updated_by": "cse_014eaiSbCEZCXtdGonSz9XaM",
+   "updated_utc": "2026-12-28T01:19Z",
+   "updated_by": "cse_014eaiSdDn7vSUmWHKuPBXpv",
    "first_utc": "2026-12-25T00:16Z",
    "running_since_utc": "2026-12-25T00:16Z"
   },
