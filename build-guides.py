@@ -38684,6 +38684,19 @@ def build_for_orgs():
         "<p>Sorted by the question a family brings you. Each one is a free "
         "page a family can read tonight.</p>",
         '<ul class="related__list">\n' + "\n".join(items) + "\n</ul>",
+        # 27 Dec 2026 (ESCG worker ACQ-1867): the question line that every
+        # guide carries (ask_line), told to the people who pass a family on.
+        # Plain text: the address is not a mail link here, so the guides stay
+        # the only pages that invite a question (the privacy notice's
+        # section 'If you email a question' says so).
+        "<p>A family whose question is not answered on any of these pages "
+        "can email it to hello@evanstonseniorcareguide.com, from the line at "
+        "the end of each guide, and gets a free answer by email that points "
+        "to the page of this guide or the public office that answers it. No "
+        "name, medical details or account numbers are needed, and it is not "
+        "for emergencies. "
+        '<a href="/privacy.html#questions">How an emailed question is '
+        "handled</a>.</p>",
     ]))
 
     sec.append(("If a line about your service is wrong", [
