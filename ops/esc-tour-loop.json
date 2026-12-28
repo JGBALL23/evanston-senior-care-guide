@@ -770,21 +770,6 @@
    "waiting_for": "Pull request #588 merged to main (the card and its link are in #588; this change is cut from main after it, none stacked)."
   },
   {
-   "id": "ACQ-1982",
-   "task": "PART P2 of the private table's row recczAAau8nywkepd (read it first). One site pull request on top of the branch of #586, with tests and a reader-check task: /llms.txt built by a script from the data the pages use; JSON-LD on the price page and on each record page that states only what the visible page shows (a test compares every value with the page's text); the sitemap. Then the read the row describes, counts only, and the listing stock it names for the supervising session. New URLs are named in the result.",
-   "workstream": "acquisition",
-   "lane": "search",
-   "source": "audit",
-   "priority": 1,
-   "key": "answer-engines-readable-20261228",
-   "evidence": "Private table, row recczAAau8nywkepd, part P2. Counts: curl 28 Dec 2026 19:30Z, /llms.txt answers 404 and the sitemap lists 198 URLs; ledger ANSWER-ENGINES, named in 0 of 5 answers on 11 Dec.",
-   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P2.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the pull request exists with green checks and a reader-check task; the read is made on at least one engine with its counts; the listing stock is prepared or the result says why none could be.",
-   "status": "ready",
-   "found_utc": "2026-12-28T20:01Z"
-  },
-  {
    "id": "ACQ-1983",
    "task": "PART P3 of the private table's row recczAAau8nywkepd (read it first). One printable page built like the other printables from data/printed-prices.json: the starting prices places print, each with its date and source, the places that print none, the sentence that a starting price is not the total cost, the default disclosure line and a Good through date; a pull request with its reader check. And the one sentence the row describes, for answers that are already planned: no new recipient, no second message. Held kinds stay held. Every text passes ops/operator/disclosure_check.py and ops/tools/stock_check.py.",
    "workstream": "acquisition",
@@ -51240,6 +51225,32 @@
    ],
    "lesson": "The State's lookup can be read whole from a worker session: choose the facility type, press Search, page Next 65 times, then open a record by page and position in a fresh browser per record (7 in parallel took under 10 minutes for 26 records).",
    "done_utc": "2026-12-28T20:40Z"
+  },
+  {
+   "id": "ACQ-1982",
+   "task": "PART P2 of the private table's row recczAAau8nywkepd (read it first). One site pull request on top of the branch of #586, with tests and a reader-check task: /llms.txt built by a script from the data the pages use; JSON-LD on the price page and on each record page that states only what the visible page shows (a test compares every value with the page's text); the sitemap. Then the read the row describes, counts only, and the listing stock it names for the supervising session. New URLs are named in the result.",
+   "workstream": "acquisition",
+   "lane": "search",
+   "source": "audit",
+   "priority": 1,
+   "key": "answer-engines-readable-20261228",
+   "evidence": "Private table, row recczAAau8nywkepd, part P2. Counts: curl 28 Dec 2026 19:30Z, /llms.txt answers 404 and the sitemap lists 198 URLs; ledger ANSWER-ENGINES, named in 0 of 5 answers on 11 Dec.",
+   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P2.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the pull request exists with green checks and a reader-check task; the read is made on at least one engine with its counts; the listing stock is prepared or the result says why none could be.",
+   "status": "done",
+   "found_utc": "2026-12-28T20:01Z",
+   "result": "PR #592 (on #586): /llms.txt is built by tools/build_llms.py from the built pages (two sentences, the default line word for word, /help/, /senior-living-prices/ with its read date, the Evanston list, two record guides). JSON-LD of the places on the price page (name, street, town) and on each Evanston record page (name, address, own-site url); no price, offer or rating. 6 new checks compare every value with the visible page; test.js 863/863, check-guides 12715/0. Not as the order asks: the record pages are not named in llms.txt, because naming Westminster Place there fails the disclosure check and a session adds no page to its list (flagged in the PR). Read: the ten questions went through the web search tool, since no answer engine is reachable; the guide appeared in 0 of 10. caring.com, aplaceformom.com and seniorly.com were in 8 to 9 of 10; all twelve domains are community directories, and none offers a listing for a resource (private table row recv6OKFlyDDgda3r). Stock for listings: none.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#592; private table row recv6OKFlyDDgda3r"
+   },
+   "sources": [
+    "https://evanstonseniorcareguide.com/llms.txt"
+   ],
+   "lesson": "Search-backed answers for North Shore senior-living questions draw almost only on referral directories that list communities; a resource guide has no listing route there, so being quoted rests on its own indexed pages.",
+   "done_utc": "2026-12-28T20:43Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -51250,7 +51261,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1981 done 2026-12-28T20:40Z: Draft PR #591 (held, controller/package/excluded): 16 record pages and 8 town pages for the licensed places outside Evanston that /help/ lists. The State's loo…",
+ "last_verified_action": "ACQ-1982 done 2026-12-28T20:43Z: PR #592 (on #586): /llms.txt is built by tools/build_llms.py from the built pages (two sentences, the default line word for word, /help/, /senior-living-prices…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52355,20 +52366,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T20:40Z",
+   "utc": "2026-12-28T20:43Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
-   "current": {
-    "what": "ACQ-1987",
-    "since_utc": "2026-12-28T20:39Z"
-   },
    "deliverables": [
-    "publish_pr:#591, #590"
+    "publish_pr:#591, #590",
+    "pr:#592; ops/research/answer-sources-2026-12-28.md"
    ],
    "time_s": {
-    "tasks": 1690
+    "tasks": 1902
    },
-   "mark_utc": "2026-12-28T20:40:10Z"
+   "mark_utc": "2026-12-28T20:43:42Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -63909,9 +63918,10 @@
      587,
      588,
      590,
-     591
+     591,
+     592
     ],
-    "owner_open": 17,
+    "owner_open": 18,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T18:15Z",
     "last_plan_result": "Build evidence this session: the asset-gaps sweep (both DEMAND.md Open worker topics already answered on main), the Search Console read already used, and the competitor-gaps read (per-place prices are #581's page, awaiting merge). Three build-lane follow-ups made today are done or waiting on #588's…",
