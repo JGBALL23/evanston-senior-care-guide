@@ -692,19 +692,19 @@
    "waiting_for": ""
   },
   {
-   "id": "ACQ-1940",
-   "task": "Verify the corrections to assisted-living-arbitration-agreement-illinois",
+   "id": "ACQ-1941",
+   "task": "Verify the round-2 corrections to assisted-living-arbitration-agreement-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:assisted-living-arbitration-agreement-illinois:0ef4b93",
+   "key": "verify:assisted-living-arbitration-agreement-illinois:f02819e",
    "priority": 1,
-   "evidence": "correction commit 0ef4b93 on claude/arbitration-al-20261228 per ops/reviews/assisted-living-arbitration-agreement-illinois.md",
+   "evidence": "correction commit f02819e on claude/arbitration-al-20261228 per ops/reviews/assisted-living-arbitration-agreement-illinois.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T02:17Z"
+   "found_utc": "2026-12-28T02:20Z"
   }
  ],
  "completed": [
@@ -50157,6 +50157,28 @@
    },
    "done_utc": "2026-12-28T02:17Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1940",
+   "task": "Verify the corrections to assisted-living-arbitration-agreement-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:assisted-living-arbitration-agreement-illinois:0ef4b93",
+   "priority": 1,
+   "evidence": "correction commit 0ef4b93 on claude/arbitration-al-20261228 per ops/reviews/assisted-living-arbitration-agreement-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T02:17Z",
+   "result": "Reader agent checked 0ef4b93: correction 1 (295.2030's own list) verified; the added ombudsman sentence had a scope defect (IDOA page says long-term care facility, not assisted living). Reopened and fixed in f02819e: that sentence removed; the dispute section quotes 20 ILCS 105/4.04(c), which names assisted living and shared housing establishments; quotecheck 10/10. One more check by a reader follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-arbitration-agreement-illinois.md"
+   },
+   "done_utc": "2026-12-28T02:20Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -50167,7 +50189,7 @@
   "picked": "ACQ-1928 done; ACQ-1929 done; ACQ-1933 done; ACQ-1934 done; ACQ-1935 done; ACQ-1936 done; ACQ-1938 done (renumbered from ACQ-1937); ACQ-1937 done (current State records); ACQ-1926 ready; ACQ-1869 ready",
   "why": "Worked: briefs A, B, D and current State records (private table), map widened, two live guides corrected/extended on PR #579 (reader-verified); stopped: context-full; resume: next session continues row 31"
  },
- "last_verified_action": "ACQ-1939 done 2026-12-28T02:17Z: Independent reader agent reviewed assisted-living-arbitration-agreement-illinois at 7bebd6f: 9 quotations found, 25 claims scope-checked, 0 scope defects, 1 co…",
+ "last_verified_action": "ACQ-1940 done 2026-12-28T02:20Z: Reader agent checked 0ef4b93: correction 1 (295.2030's own list) verified; the added ombudsman sentence had a scope defect (IDOA page says long-term care facil…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51272,20 +51294,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaw5yg8H9kmLBedtgd",
-   "utc": "2026-12-28T02:17Z",
+   "utc": "2026-12-28T02:20Z",
    "since_utc": "2026-12-28T02:02Z",
    "stock_ready_start": 68,
-   "productive_min": 5,
+   "productive_min": 9,
    "deliverables": [
-    "review_packet:ops/reviews/assisted-living-arbitration-agreement-illinois.md"
+    "review_packet:ops/reviews/assisted-living-arbitration-agreement-illinois.md",
+    "verification:ops/reviews/assisted-living-arbitration-agreement-illinois.md"
    ],
    "time_s": {
-    "tasks": 918
+    "tasks": 1127
    },
-   "mark_utc": "2026-12-28T02:17:18Z",
+   "mark_utc": "2026-12-28T02:20:47Z",
    "current": {
-    "what": "ACQ-1940",
-    "since_utc": "2026-12-28T02:17Z"
+    "what": "ACQ-1941",
+    "since_utc": "2026-12-28T02:20Z"
    }
   },
   "monitor": {
