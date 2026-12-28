@@ -694,19 +694,19 @@
    "waiting_for": ""
   },
   {
-   "id": "ACQ-1944",
-   "task": "Verify the addition to illinois-parent-refuses-to-move-guardianship (commit 8369afc6 on claude/accuracy-20261228, PR #579)",
+   "id": "ACQ-1945",
+   "task": "Verify the addition to illinois-advance-directive-power-of-attorney (commit a603b62d on claude/accuracy-20261228, PR #579)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:8369afc6",
+   "key": "verify-live:illinois-advance-directive-power-of-attorney:a603b62d",
    "priority": 1,
-   "evidence": "commit 8369afc6, per ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
+   "evidence": "commit a603b62d, per ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T03:13Z"
+   "found_utc": "2026-12-28T03:16Z"
   }
  ],
  "completed": [
@@ -50251,6 +50251,28 @@
    },
    "done_utc": "2026-12-28T03:12Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1944",
+   "task": "Verify the addition to illinois-parent-refuses-to-move-guardianship (commit 8369afc6 on claude/accuracy-20261228, PR #579)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:8369afc6",
+   "priority": 1,
+   "evidence": "commit 8369afc6, per ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T03:13Z",
+   "result": "Independent reader agent checked 8369afc6 (11a-4(a-10) notice of the hearing on a petition to revoke a temporary guardian) on illinois-parent-refuses-to-move-guardianship: quotation exact (read in subsection (a-10) itself), same scope. Corrections verified. The page still needs rereview (no full packet with counts line) before packaging.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md"
+   },
+   "done_utc": "2026-12-28T03:16Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -50261,7 +50283,7 @@
   "picked": "ACQ-1926 ready (5 questions checked, covered), ACQ-1869 ready (row 29 dropped as covered)",
   "why": "Worked: build order 4 and order 3 rows checked, all covered live; stopped: no-worthwhile-work; resume: 12:00Z window, 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1943 done 2026-12-28T03:12Z: Second independent reader agent checked f9d35f8e (the scope correction on 3-400 and the 3-601(b) addition) on dementia-behavior-assisted-living-illinois: all t…",
+ "last_verified_action": "ACQ-1944 done 2026-12-28T03:16Z: Independent reader agent checked 8369afc6 (11a-4(a-10) notice of the hearing on a petition to revoke a temporary guardian) on illinois-parent-refuses-to-move-g…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51366,17 +51388,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb2CoSaJJrDiku8V3m",
-   "utc": "2026-12-28T03:13Z",
+   "utc": "2026-12-28T03:16Z",
    "since_utc": "2026-12-28T02:57Z",
    "stock_ready_start": 68,
    "time_s": {
-    "tasks": 931
+    "tasks": 1146
    },
-   "mark_utc": "2026-12-28T03:12:31Z",
-   "productive_min": 8,
+   "mark_utc": "2026-12-28T03:16:06Z",
+   "productive_min": 11,
    "deliverables": [
     "review_packet:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
-    "verification:ops/reviews/live/dementia-behavior-assisted-living-illinois.md"
+    "verification:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
+    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md"
    ]
   },
   "monitor": {

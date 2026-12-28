@@ -213,3 +213,5 @@ Independent reader (third reader, clone /tmp/reader3-illinois-advance-directive-
 Reader: third reader, clone /tmp/reader3-illinois-advance-directive-power-of-attorney
 Corrections verified
 Reader: agent in cse_014eaiSdDn7vSUmWHKuPBXpv
+
+Recommended addition applied (40/25(g)(2),(4)): claude/accuracy-20261228 a603b62d, 2026-12-28, cse_014eaiSb2CoSaJJrDiku8V3m (quotation checker: 29 quotations, 29 found).
