@@ -105,7 +105,11 @@ def build_one(p, c, d, others, nav):
                      "apartment to another, so a resident may be able to start assisted living services without moving. "
                      "Those services may be given only in an apartment that is licensed at the time: ask about the one "
                      "you are shown.")
-    if p["program"] != "Yes" and c.get("own_site_memory_care"):
+    if p["program"] != "Yes" and (p.get("nursing_home") or {}).get("state", {}).get("program") == "Yes":
+        notes.append("<strong>Memory care.</strong> The State&rsquo;s assisted living record lists no Alzheimer&rsquo;s Special "
+                     "Care Program here. Its long term care record, the nursing home&rsquo;s, lists one. Ask which license "
+                     "covers the apartment or room you are shown.")
+    elif p["program"] != "Yes" and c.get("own_site_memory_care"):
         notes.append("<strong>Memory care.</strong> The community&rsquo;s own site also describes memory care (read %s). The "
                      "State&rsquo;s assisted living record lists no Alzheimer&rsquo;s Special Care Program here, so ask which "
                      "license its memory care is under." % read["own_sites"])
@@ -127,9 +131,13 @@ def build_one(p, c, d, others, nav):
 
   <section class="kind" id="nursing-home" aria-labelledby="nh-h">
     <h2 class="kind__h" id="nh-h">The nursing home at the same community</h2>
-    <p class="kind__intro">It has a separate license and a separate record. Medicare&rsquo;s overall rating: %d of 5. %d certified beds%s. Last standard health inspection: %s. <a href="https://www.medicare.gov/care-compare/details/nursing-home/%s" target="_blank" rel="noopener">Open its record on Medicare Care Compare <span aria-hidden="true">&#8599;</span></a></p>
+    <p class="kind__intro">It has a separate State license, for %s beds, and its own entry in the State&rsquo;s lookup.%s</p>
+    <p class="kind__intro">Medicare&rsquo;s overall rating: %d of 5. %d certified beds%s. Last standard health inspection: %s. <a href="https://www.medicare.gov/care-compare/details/nursing-home/%s" target="_blank" rel="noopener">Open its record on Medicare Care Compare <span aria-hidden="true">&#8599;</span></a></p>
     <p class="kind__intro">Care Compare puts a red icon with a white hand beside a nursing home cited for abuse. Look for it on every nursing home&rsquo;s record.</p>
-  </section>""" % (n["rating"], n["beds"], ", Medicare only" if n["medicare_only"] else "", n["last_inspection"], n["ccn"])
+  </section>""" % (join(hub.beds(n["state"]).split(", ")),
+                    (" Sheltered care is another kind of State license: the law defines it as maintenance and personal care. "
+                     "Ask which license covers the apartment you are shown.") if n["state"]["sheltered"] else "",
+                    n["rating"], n["beds"], ", Medicare only" if n["medicare_only"] else "", n["last_inspection"], n["ccn"])
 
     contact = ('<a class="place__go" href="%s" target="_blank" rel="noopener">%s <span aria-hidden="true">&#8599;</span></a>'
                % (c["contact"]["url"], c["contact"]["label"]))
@@ -141,13 +149,15 @@ def build_one(p, c, d, others, nav):
                     "https://data.cms.gov/provider-data/dataset/4pq5-n9py"))
         src.append(("CMS, the consumer alert icon for abuse citations",
                     "https://www.cms.gov/Medicare/Provider-Enrollment-and-Certification/SurveyCertificationGenInfo/Downloads/QSO-20-01-NH.pdf"))
-    src.append(("77 Ill. Adm. Code 295.1070, the yearly visit", "https://www.ilga.gov/commission/jcar/admincode/077/077002950A10700R.html"))
-    src.append(("77 Ill. Adm. Code 295.2050, reporting incidents", "https://www.ilga.gov/commission/jcar/admincode/077/077002950B20500R.html"))
-    src.append(("77 Ill. Adm. Code 295.1050, the types of violation", "https://www.ilga.gov/commission/jcar/admincode/077/077002950A10500R.html"))
+    src.append(("77 Ill. Adm. Code 295.1070, the yearly visit", "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10700R.html"))
+    src.append(("77 Ill. Adm. Code 295.2050, reporting incidents", "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20500R.html"))
+    src.append(("77 Ill. Adm. Code 295.1050, the types of violation", "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10500R.html"))
+    if n and n["state"]["sheltered"]:
+        src.append(("210 ILCS 45/1-124, sheltered care", "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K1-124.html"))
     if p["license"] == "Probationary":
-        src.append(("77 Ill. Adm. Code 295.800, probationary license", "https://www.ilga.gov/commission/jcar/admincode/077/077002950A08000R.html"))
+        src.append(("77 Ill. Adm. Code 295.800, probationary license", "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A08000R.html"))
     if p["units"]["floating"]:
-        src.append(("210 ILCS 9/32, floating license", "https://www.ilga.gov/legislation/ilcs/documents/021000090K32.htm"))
+        src.append(("210 ILCS 9/32, floating license", "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K32.html"))
     src = "\n".join('      <li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % (u, t) for t, u in src)
 
     plain = lambda t: re.sub(r"&rsquo;", "'", t)

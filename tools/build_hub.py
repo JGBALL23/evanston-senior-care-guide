@@ -100,6 +100,14 @@ NAV = """<nav class="nav" aria-label="Primary">
 </nav>"""
 
 
+BEDS = [("skilled", "skilled nursing"), ("intermediate", "intermediate care"), ("sheltered", "sheltered care")]
+
+
+def beds(state):
+    """The bed counts of a State long term care license, the zero ones left out."""
+    return ", ".join("%d %s" % (state[k], label) for k, label in BEDS if state.get(k))
+
+
 def facts(kind, c, read, rec):
     k = c["kinds"][kind]
     if kind == "assisted":
@@ -113,14 +121,17 @@ def facts(kind, c, read, rec):
             out.append("On the record as %s" % k["record_name"])
         return out, "Illinois Department of Public Health lookup, read %s" % read["idph"]
     if kind == "memory":
-        return ("The State&rsquo;s assisted living record lists an Alzheimer&rsquo;s Special "
-                "Care Program here: %s." % k["units"],
-                "Illinois Department of Public Health lookup, read %s" % read["idph"])
+        if k.get("record") == "long term care":
+            what = "The State&rsquo;s long term care record, the nursing home&rsquo;s, lists an Alzheimer&rsquo;s Special Care Program here."
+        else:
+            what = "The State&rsquo;s assisted living record lists an Alzheimer&rsquo;s Special Care Program here: %s." % k["units"]
+        return what, "Illinois Department of Public Health lookup, read %s" % read["idph"]
     if kind == "nursing":
-        only = " Certified for Medicare only." if k.get("medicare_only") else ""
-        return ("Medicare&rsquo;s overall rating: %d of 5. %d certified beds.%s"
-                % (k["rating"], k["beds"], only),
-                "Medicare&rsquo;s data of %s, read %s" % (read["cms_data"], read["cms"]))
+        only = ", Medicare only" if k.get("medicare_only") else ""
+        return (["Medicare&rsquo;s overall rating: %d of 5" % k["rating"],
+                 "Certified beds: %d%s" % (k["beds"], only),
+                 "State license: %s" % beds(k["state"])],
+                "Medicare&rsquo;s data of %s; the State&rsquo;s lookup; both read %s" % (read["cms_data"], read["cms"]))
     if kind == "independent":
         return (k["fact"], "Its own site, read %s" % read["own_sites"])
     if kind == "affordable":
@@ -179,7 +190,8 @@ INTRO_HELD = {
     "assisted": ("Illinois licenses assisted living. The State&rsquo;s list shows %(n)d licensed establishments with an "
                  "Evanston address (read %(idph)s). Look each one up there before a visit: the record shows its license and its status."),
     "memory": ("On the State&rsquo;s assisted living record, memory care shows as an Alzheimer&rsquo;s Special Care Program. "
-               "The record lists one at %(n)d Evanston establishments (read %(idph)s). A nursing home can also have a dementia "
+               "The record lists one at %(n_al)d Evanston establishments (read %(idph)s). The State&rsquo;s long term care records "
+               "list a program at %(n_ltc)d Evanston nursing home. A nursing home can also have a dementia "
                "unit: ask each place which license its memory care is under."),
     "independent": ("Housing with services, not care. It has no state care license that this guide could find, so there is no "
                     "public list to check. What a community says about itself, and what its contract says, is what there is."),
@@ -214,6 +226,13 @@ FOOT_HELD = FOOT + """ It is not a
 HELD_PUBLIC = {"assisted": ("idph", "The State&rsquo;s facility lookup (Illinois Department of Public Health)"),
                "memory": ("idph", "The State&rsquo;s facility lookup (Illinois Department of Public Health)"),
                "nursing": ("care_compare", "Medicare Care Compare (search Evanston, IL, and choose nursing homes)")}
+
+
+def counts_for(comms, n):
+    """The counts an introduction prints: all places of the kind, and for memory
+    care the ones on each of the State's two records."""
+    ltc = sum(1 for c in comms if c["kinds"].get("memory", {}).get("record") == "long term care")
+    return {"n": n, "n_ltc": ltc, "n_al": sum(1 for c in comms if "memory" in c["kinds"]) - ltc}
 
 
 def held_once(page, pattern, repl):
@@ -260,10 +279,10 @@ def build():
                 '    <ul class="res__list kind__lists">\n%s\n    </ul>\n'
                 '  </section>' % (anchor, anchor, anchor, heading,
                                   (' <span class="kind__n">%d %s</span>' % (count[k], HELD_N[k])) if k in HELD_N else "",
-                                  INTRO_HELD[k] % {"n": count[k], "idph": read["idph"], "cms": read["cms"]},
+                                  INTRO_HELD[k] % dict(counts_for(comms, count[k]), idph=read["idph"], cms=read["cms"]),
                                   "\n".join("      <li>%s</li>" % l for l in links)))
             continue
-        fmt = {"n": count[k], "idph": read["idph"], "cms": read["cms"]}
+        fmt = dict(counts_for(comms, count[k]), idph=read["idph"], cms=read["cms"])
         intro = (INTRO_HELD[k] % fmt if k in INTRO_HELD else "") + INTRO_CARDS[k]
         links = []
         if k in HELD_PUBLIC:
@@ -283,9 +302,15 @@ def build():
         cards = "\n".join(card(k, c, read, rec) for c in comms if k in c["kinds"])
         extra = ""
         if k == "memory":
-            extra = ('    <p class="kind__note">Westminster Place and ALIYA of Evanston also describe memory care on their own '
-                     'sites. Neither appears with an Alzheimer&rsquo;s Special Care Program on the State&rsquo;s assisted living '
-                     'lookup read %s, so ask each one how its memory care is licensed.</p>\n' % read["idph"])
+            extra = ('    <p class="kind__note">ALIYA of Evanston also describes memory care on its own site (read %s). Its State '
+                     'record leaves the program field blank, so ask how its memory care is licensed.</p>\n' % read["own_sites"])
+        if k == "assisted":
+            shel = ["%s%s (%d beds)" % (c["name"], "*" if c.get("employer") or c.get("employer_group") else "", c["kinds"]["nursing"]["state"]["sheltered"])
+                    for c in comms if c["kinds"].get("nursing", {}).get("state", {}).get("sheltered")]
+            extra = ('    <p class="kind__note">Another State license covers personal care: sheltered care, which the law defines as '
+                     'maintenance and personal care. Two Evanston records list it: %s. Ask which license covers the apartment '
+                     'you are shown.</p>\n' % " and ".join(shel))
+            assert len(shel) == 2, shel
         sections.append(
             '  <section class="kind" id="%s" aria-labelledby="%s-h">\n'
             '    <h2 class="kind__h" id="%s-h">%s <span class="kind__n">%d %s</span></h2>\n'

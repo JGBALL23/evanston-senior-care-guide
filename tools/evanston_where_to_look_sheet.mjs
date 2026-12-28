@@ -39,6 +39,8 @@ export const DATA = JSON.parse(readFileSync(join(ROOT, "data", "evanston-communi
 export const HELD = DATA.names_published !== true;
 const count = (k) => DATA.communities.filter((c) => k in c.kinds).length;
 export const N = { assisted: count("assisted"), memory: count("memory"), nursing: count("nursing") };
+// Memory care on each of the State's two records.
+const LTC = DATA.communities.filter((c) => c.kinds.memory && c.kinds.memory.record === "long term care").length;
 const R = DATA.read;
 // 26 Dec 2026 (ESCG worker ACQ-1826): Checked on is the older of the two read
 // dates the counts rest on (the State's list and Medicare's list); Good through
@@ -53,7 +55,7 @@ export const SENTENCES = [
   `The State’s list shows ${N.assisted} licensed establishments with an Evanston address (read ${R.idph}).`,
   "Look each one up there before a visit: the record shows its license and its status.",
   "On the State’s assisted living record, memory care shows as an Alzheimer’s Special Care Program.",
-  `The record lists one at ${N.memory} Evanston establishments (read ${R.idph}).`,
+  `The record lists one at ${N.memory - LTC} Evanston establishments (read ${R.idph}). The State’s long term care records list a program at ${LTC} Evanston nursing home.`,
   "A nursing home can also have a dementia unit: ask each place which license its memory care is under.",
   "Housing with services, not care.",
   "It has no state care license that this guide could find, so there is no public list to check.",

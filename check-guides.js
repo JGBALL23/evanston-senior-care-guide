@@ -2392,7 +2392,9 @@ if (fs.existsSync(ROUTINE)) {
     check("record page " + p.slug + ": the notes follow the fields",
       (t.indexOf("Probationary here means") !== -1) === (p.license === "Probationary") &&
       (t.indexOf("Floating means") !== -1) === (p.units.floating > 0) &&
-      (t.indexOf("lists no Alzheimer's Special Care Program here") !== -1) === (p.program !== "Yes" && !!c.own_site_memory_care) &&
+      (t.indexOf("lists no Alzheimer's Special Care Program here") !== -1) === (p.program !== "Yes" &&
+        (!!c.own_site_memory_care || !!(p.nursing_home && p.nursing_home.state.program === "Yes"))) &&
+      (t.indexOf("Sheltered care is another kind of State license") !== -1) === !!(p.nursing_home && p.nursing_home.state.sheltered) &&
       (t.indexOf("shows no yearly inspection after") !== -1) ===
         ((Date.parse(RECORDS.read.idph) - Date.parse(p.visits.find((v) => v.why.indexOf("annual") !== -1).ended)) / 864e5 > 366));
     check("record page " + p.slug + ": no finding, ranking word, person or tour link",

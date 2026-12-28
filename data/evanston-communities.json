@@ -24,14 +24,14 @@
       "name": "Alden Estates of Evanston",
       "address": "2520 Gross Point Road",
       "contact": {"url": "https://www.aldenestatesofevanston.com/contact/experience-the-difference-and-schedule-a-tour-today/", "label": "Its own tour request page"},
-      "kinds": {"nursing": {"ccn": "145907", "rating": 5, "beds": 99}}
+      "kinds": {"nursing": {"ccn": "145907", "rating": 5, "beds": 99, "state": {"skilled": 99}}}
     },
     {
       "slug": "aliya-of-evanston",
       "name": "ALIYA of Evanston",
       "address": "1300 Oak Avenue",
       "contact": {"url": "https://www.aliyaevanston.com/contact/", "label": "Its own admissions and tours page"},
-      "kinds": {"nursing": {"ccn": "146058", "rating": 4, "beds": 57}}
+      "kinds": {"nursing": {"ccn": "146058", "rating": 4, "beds": 57, "state": {"skilled": 57}}}
     },
     {
       "slug": "alpine-care-of-evanston",
@@ -39,7 +39,7 @@
       "address": "500 Asbury Avenue",
       "address_note": "Medicare&rsquo;s record prints 500 Asbury Street; its own site prints 500 Asbury Ave.",
       "contact": {"url": "https://alpine-evanston.com/contact-us/", "label": "Its own contact and tour page"},
-      "kinds": {"nursing": {"ccn": "145011", "rating": 3, "beds": 124}}
+      "kinds": {"nursing": {"ccn": "145011", "rating": 3, "beds": 124, "state": {"skilled": 124}}}
     },
     {
       "slug": "ann-rainey-apartments",
@@ -60,7 +60,7 @@
       "name": "Dobson Plaza",
       "address": "120 Dodge Avenue",
       "contact": {"url": "https://dobsonplaza.com/contact/", "label": "Its own contact and admissions page"},
-      "kinds": {"nursing": {"ccn": "145122", "rating": 5, "beds": 97}}
+      "kinds": {"nursing": {"ccn": "145122", "rating": 5, "beds": 97, "state": {"skilled": 97}}}
     },
     {
       "slug": "ebenezer-primm-towers",
@@ -91,7 +91,7 @@
         "independent": {"fact": "Its own site: a &ldquo;Life Plan Community for those 62 and better&rdquo;."},
         "assisted": {"units": "10 permanent and 12 Alzheimer&rsquo;s units", "program": "Yes"},
         "memory": {"units": "12 Alzheimer&rsquo;s units"},
-        "nursing": {"ccn": "146145", "rating": 5, "beds": 37, "medicare_only": true}
+        "nursing": {"ccn": "146145", "rating": 5, "beds": 37, "medicare_only": true, "state": {"skilled": 37}}
       }
     },
     {
@@ -106,7 +106,7 @@
       "name": "The Pearl of Evanston",
       "address": "820 Foster Street",
       "contact": {"url": "https://pearlevanston.com/contact/", "label": "Its own contact page"},
-      "kinds": {"nursing": {"ccn": "145803", "rating": 5, "beds": 158}}
+      "kinds": {"nursing": {"ccn": "145803", "rating": 5, "beds": 158, "state": {"skilled": 154}}}
     },
     {
       "slug": "ten-twenty-grove",
@@ -125,7 +125,7 @@
         "independent": {"fact": "Residential (independent) living."},
         "assisted": {"units": "18 Alzheimer&rsquo;s units", "program": "Yes"},
         "memory": {"units": "18 Alzheimer&rsquo;s units"},
-        "nursing": {"ccn": "146199", "rating": 2, "beds": 34, "medicare_only": true}
+        "nursing": {"ccn": "146199", "rating": 2, "beds": 34, "medicare_only": true, "state": {"skilled": 48, "sheltered": 39}}
       }
     },
     {
@@ -149,8 +149,9 @@
       "contact": {"url": "https://www.presbyterianliving.org/our-locations/westminster-place/contact-us/", "label": "Its own tour and inquiry form"},
       "kinds": {
         "independent": {"fact": "Independent living."},
+        "memory": {"record": "long term care"},
         "assisted": {"units": "85 permanent units", "program": "No", "record_name": "Highlands at Westminster Place, 3131 Simpson Street"},
-        "nursing": {"ccn": "145026", "rating": 5, "beds": 105}
+        "nursing": {"ccn": "145026", "rating": 5, "beds": 105, "state": {"skilled": 105, "intermediate": 99, "sheltered": 51}}
       }
     }
   ]
