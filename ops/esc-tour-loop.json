@@ -52731,9 +52731,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScNwkmasXdsLXkZTLw",
-   "utc": "2026-12-28T23:12Z",
+   "utc": "2026-12-28T23:14Z",
    "since_utc": "2026-12-28T23:12Z",
-   "stock_ready_start": 36
+   "stock_ready_start": 36,
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-28T23:14Z"
+   },
+   "time_s": {
+    "planning": 158
+   },
+   "mark_utc": "2026-12-28T23:14:38Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T22:03Z"
@@ -64298,10 +64306,10 @@
     ],
     "owner_open": 19,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T18:15Z",
-    "last_plan_result": "Build evidence this session: the asset-gaps sweep (both DEMAND.md Open worker topics already answered on main), the Search Console read already used, and the competitor-gaps read (per-place prices are #581's page, awaiting merge). Three build-lane follow-ups made today are done or waiting on #588's…",
+    "last_planned_utc": "2026-12-28T23:14Z",
+    "last_plan_result": "Ranked by private row recXxQMpOxxrjavnN. Candidates from the 23 Dec Search Console payload: the statewide topics with impressions (advance directive, power of attorney, ombudsman, Medicaid penalty period, CMS-10106, FIDE-SNP) already have pages; new statewide pages wait by that row. A /help/ link o…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
+    "last_plan_run": "cse_014eaiScNwkmasXdsLXkZTLw"
    },
    {
     "id": "publish",
@@ -64378,9 +64386,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T18:16Z",
-    "last_plan_result": "Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, except /privacy.html (no meta description: the privacy notice is not changed by the worker). 0 added.",
-    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
+    "last_planned_utc": "2026-12-28T23:14Z",
+    "last_plan_result": "Crawled the live sitemap at 23:3xZ 28 Dec: 198 URLs and 228 internal links/assets found on them all answer 200; robots.txt 200. No defect on a page genuine visitors reach, so no pull request (lane output rule). /help/ still 404 as expected until #581 deploys.",
+    "last_plan_run": "cse_014eaiScNwkmasXdsLXkZTLw"
    },
    {
     "id": "conversion",
@@ -64890,6 +64898,8 @@
    }
   ],
   "log": [
+   "2026-12-28T23:14Z build +0: Ranked by private row recXxQMpOxxrjavnN. Candidates from the 23 Dec Search Console payload: the statewide topics with impressions (advance directive, power of …",
+   "2026-12-28T23:14Z technical +0: Crawled the live sitemap at 23:3xZ 28 Dec: 198 URLs and 228 internal links/assets found on them all answer 200; robots.txt 200. No defect on a page genuine vis…",
    "2026-12-28T22:45Z conversion +0: The step that matters now is /help/ (rank of row recXxQMpOxxrjavnN: bring a choosing family to the request or make it likelier to send it). /help/ answers 404 …",
    "2026-12-28T22:45Z distribution +0: Looked at the answerers' table (ops/operator/answerers.md, by mail domain): of 9 desks, 6 have a dated next step (NOTE-FOR-ADVISERS offers, which ACQ-1990 adds…",
    "2026-12-28T20:54Z distribution +0: Looked at stock (short_by 356) and its used-up classes (19, each recorded empty). The prepared texts that carry /help/ wait on its go-live (ACQ-1959). The pric…",
@@ -64927,9 +64937,7 @@
    "2026-12-27T15:00Z distribution +0: 27 Dec 15:0xZ: first by 28-day lane_visitors (18). Evidence since the 12:27Z pass: no new organisation reply (inbox and state.json, 4 days), no new visit tags,…",
    "2026-12-27T14:31Z search +0: 27 Dec 14:4xZ: new fact since the last plan was /senior-living-evanston/ live (#554, 26 Dec 15:17Z). Live check: in sitemap, self-canonical, indexable, title a…",
    "2026-12-27T12:58Z partnerships +0: 27 Dec 13:0xZ: re-read the lane's ACT map items (S3, W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14): all from 1-17 Dec a…",
-   "2026-12-27T12:27Z distribution +0: 27 Dec 12:3xZ: stock holds 64 ready items (47 for 28 Dec), all checked today; 24 classes are recorded as having given nothing, the newest verify-our-line on 27…",
-   "2026-12-27T12:26Z search +0: Read the Search Console rows of the payload (period 23 Nov-20 Dec, read 23 Dec): the local decision queries (memory care/dementia/assisted living cost + Evanst…",
-   "2026-12-27T02:58Z conversion +0: 27 Dec 02:5xZ: 28-day outcomes: 130 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; 2 genuine views on the owner's 25/50/100 review ru…"
+   "2026-12-27T12:27Z distribution +0: 27 Dec 12:3xZ: stock holds 64 ready items (47 for 28 Dec), all checked today; 24 classes are recorded as having given nothing, the newest verify-our-line on 27…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
