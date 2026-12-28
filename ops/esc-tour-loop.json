@@ -50052,6 +50052,28 @@
    },
    "done_utc": "2026-12-28T01:19Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1936",
+   "task": "Verify the corrections to illinois-advance-directive-power-of-attorney (claude/accuracy-20261228, commit 443bf51d): each changed sentence re-read against its source by a reader that did not write it.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-advance-directive-power-of-attorney:443bf51d",
+   "priority": 1,
+   "evidence": "ops/reviews/live/illinois-advance-directive-power-of-attorney.md; PR #579",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T01:28Z",
+   "result": "Two reader agents with fresh contexts: the check of 443bf51d reopened one sentence for scope (210 ILCS 45/2-104.2(b) names a guardian of the person); 2b94890a applied the reader's wording; the check of 2b94890a: Corrections verified. 27 quotations found. PR #579 body updated.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-advance-directive-power-of-attorney.md; PR #579 (2b94890a)"
+   },
+   "done_utc": "2026-12-28T01:32Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -50062,7 +50084,7 @@
   "picked": "ACQ-1869 ready (rows 36, 27 built); ACQ-1921 done; ACQ-1922 done; ACQ-1923 done (reopened, fixed); ACQ-1924 done; ACQ-1925 done; ACQ-1926 waiting_on_data; ACQ-1927 done; ACQ-1928 blocked; ACQ-1929 blocked; ACQ-1930 done; ACQ-1931 done (reopened, fixed); ACQ-1932 done",
   "why": "Worked: 2 SSA rule pages built and reader-verified on the publish batch (26 pages), build order 4 first pass, outreach sort with 3 verification requests, brief C read; stopped: no-worthwhile-work; resume: Search Console read, ilga.gov, Airtable scope"
  },
- "last_verified_action": "ACQ-1935 done 2026-12-28T01:19Z: Reader agent with a fresh context checked every sentence commit a502f7a7 changed on claude/accuracy-20261228 against 755 ILCS 40/20 and 40/25 read on ftp.ilga.…",
+ "last_verified_action": "ACQ-1936 done 2026-12-28T01:32Z: Two reader agents with fresh contexts: the check of 443bf51d reopened one sentence for scope (210 ILCS 45/2-104.2(b) names a guardian of the person); 2b94890a …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51167,7 +51189,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDn7vSUmWHKuPBXpv",
-   "utc": "2026-12-28T01:19Z",
+   "utc": "2026-12-28T01:32Z",
    "since_utc": "2026-12-28T00:27Z",
    "stock_ready_start": 68,
    "deliverables": [
@@ -51175,15 +51197,16 @@
     "research_report:private table, 17 rows titled REGISTER RESULT, 28 Dec 2026",
     "research_report:private table row recy6iWamBm0shtgA",
     "map_item:ops/growth.json orgs (5 entries, 28 Dec 2026)",
-    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md; PR #579"
+    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md; PR #579",
+    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md; PR #579 (2b94890a)"
    ],
    "time_s": {
-    "tasks": 3051,
+    "tasks": 3816,
     "planning": 57,
     "lab: nothing found": 44
    },
-   "mark_utc": "2026-12-28T01:19:32Z",
-   "productive_min": 10
+   "mark_utc": "2026-12-28T01:32:17Z",
+   "productive_min": 14
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
