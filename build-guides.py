@@ -34989,8 +34989,9 @@ GUIDES = [
                 "<p>Section 90 of the Assisted Living and Shared Housing Act lists the 20 things "
                 "an assisted living contract must contain, from the base rate and the fees for "
                 "extra services to the community fee and whether it is refundable. The "
-                "Department of Public Health&rsquo;s rule, Section 295.2030, repeats that list "
-                "and adds to it. Neither mentions arbitration. A search of every section of the "
+                "Department of Public Health&rsquo;s rule, Section 295.2030, has its own list, "
+                "close to the Act&rsquo;s but not the same (it has no item on the community fee, "
+                "for example), and adds more items in subsection (b). Neither mentions arbitration. A search of every section of the "
                 "Act and of Part 295, as they read on the State&rsquo;s file repository on 28 "
                 "December 2026, found no use of the word.</p>",
                 "<p>Two items on that list matter here. The contract must include &ldquo;A "
@@ -35027,6 +35028,11 @@ GUIDES = [
                 "<li>If you sign for your parent, in what capacity are you signing: as their "
                 "agent under a power of attorney, or in your own name?</li>"
                 "</ul>",
+                "<p>You do not have to wait for a dispute to call the Long-Term Care Ombudsman "
+                "Program. Among the people the Illinois Department on Aging says the program "
+                "serves are &ldquo;Individuals and families who are considering long-term care "
+                "facility placement as a long-term care option&rdquo;, and it says the services "
+                "are free of charge.</p>",
                 "<p>A lawyer can tell you what the clause would mean for your parent before you "
                 "sign. The <a href=\"/guides/free-legal-help-older-parent-cook-county/\">guide to "
                 "free and low-cost legal help for an older parent in Cook County</a> lists where "
