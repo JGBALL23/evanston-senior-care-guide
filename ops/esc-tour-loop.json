@@ -747,19 +747,23 @@
    "found_utc": "2026-12-28T16:34Z"
   },
   {
-   "id": "ACQ-1977",
-   "task": "Verify the corrections to senior-living-evanston (pull request #588, commit 6fd4fb34a913 on claude/wording-after-584-20261228): The Mather's link, Ten Twenty Grove's quotation, Evanston Senior Redevelopment's link.",
+   "id": "ACQ-1978",
+   "task": "RECOMMENDED ADDITION FROM THE READER OF #588 (ops/reviews/wording-after-584.md, second reader check, 28 Dec 2026). On /senior-living-evanston/, the Evanston Senior Redevelopment card says 'ask the building' and now links the Housing Authority of Cook County's page for it, which (read 28 Dec) prints its income limits ('subject to change per HUD Guidelines'), a phone for more information and 'No Available Units'. Read the Authority's page again; if it still prints them, say on the card, as the Ann Rainey card does, what the page shows and whom to call, with the read date; add the page to the page's Sources list beside the Ann Rainey one. One review pull request cut from current main (after #588 merges), through the suites; one independent reader for the changed lines.",
    "workstream": "site",
    "lane": "build",
    "source": "followup",
-   "key": "verify-live:senior-living-evanston:6fd4fb34a913",
-   "priority": 1,
-   "evidence": "commit 6fd4fb34a913 (ACQ-1976)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "key": "evanston-senior-redevelopment-hacc-details-20261228",
+   "priority": 3,
+   "evidence": "ops/reviews/wording-after-584.md, Reader check of 6fd4fb34a913, recommended addition",
+   "expected_tour_acquisition_value": "A family looking at affordable senior housing in Evanston gets the income limit and the number to call instead of 'ask the building'.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (review pull requests; the guide checks)",
+   "done_when": "the card carries what the Authority's page prints with its read date, in a review pull request that passes the suites, read by an independent reader",
+   "not_before_utc": "2026-12-29T16:00Z",
    "status": "ready",
-   "found_utc": "2026-12-28T18:10Z"
+   "found_utc": "2026-12-28T18:12Z"
   }
  ],
  "completed": [
@@ -51033,6 +51037,27 @@
     "ref": "#588"
    },
    "done_utc": "2026-12-28T18:10Z"
+  },
+  {
+   "id": "ACQ-1977",
+   "task": "Verify the corrections to senior-living-evanston (pull request #588, commit 6fd4fb34a913 on claude/wording-after-584-20261228): The Mather's link, Ten Twenty Grove's quotation, Evanston Senior Redevelopment's link.",
+   "workstream": "site",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-living-evanston:6fd4fb34a913",
+   "priority": 1,
+   "evidence": "commit 6fd4fb34a913 (ACQ-1976)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T18:10Z",
+   "result": "Independent reader agent (fresh context, this session) checked commit 6fd4fb34a913 of PR #588: The Mather's home page prints its line; Ten Twenty Grove's '62+ adult community' matches its contact page character for character; the Housing Authority link works and HUD's MGMT_AGENT_ORG_NAME names the Authority. 2/2 quotations found; 'Corrections verified' in ops/reviews/wording-after-584.md. #588 (both commits) is ready for the next cut. Recommended addition (the Authority's page gives income limits, a phone and 'No Available Units') queued as a follow-up.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/wording-after-584.md"
+   },
+   "done_utc": "2026-12-28T18:12Z"
   }
  ],
  "blocked": [],
@@ -51043,7 +51068,7 @@
   "picked": "none (stock batch fu-1229fh01-07, fu-1230fh08-10 ready; plan partnerships +0; stock township assessor empty)",
   "why": "Worked: 10 funeral-home follow-ups on the new after-death pages for 29-30 Dec; stopped: no-worthwhile-work; resume: a Search Console read after 27 Dec or the #581 merge"
  },
- "last_verified_action": "ACQ-1976 done 2026-12-28T18:10Z: Second commit on review PR #588 (6fd4fb34a913, same branch, so one PR for the Evanston list): (1) The Mather card now links its home page, which prints 'Life P…",
+ "last_verified_action": "ACQ-1977 done 2026-12-28T18:12Z: Independent reader agent (fresh context, this session) checked commit 6fd4fb34a913 of PR #588: The Mather's home page prints its line; Ten Twenty Grove's '62+ …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52148,7 +52173,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T18:11Z",
+   "utc": "2026-12-28T18:12Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "deliverables": [
@@ -52158,18 +52183,15 @@
     "pr:#588",
     "verification:ops/reviews/wording-after-584.md",
     "data:ops/growth.json ready (note_1228_routes)",
-    "pr:#588"
+    "pr:#588",
+    "verification:ops/reviews/wording-after-584.md"
    ],
    "time_s": {
-    "tasks": 2606,
-    "planning": 67
+    "tasks": 2666,
+    "planning": 81
    },
-   "mark_utc": "2026-12-28T18:11:33Z",
-   "productive_min": 16,
-   "current": {
-    "what": "ACQ-1977",
-    "since_utc": "2026-12-28T18:10Z"
-   }
+   "mark_utc": "2026-12-28T18:12:47Z",
+   "productive_min": 18
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -64238,9 +64260,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-27T23:58Z",
-    "next_check_utc": "2026-12-28T11:58Z",
-    "last_result": "27 Dec 23:5xZ: the fire payload carries the 23 Dec Search Console read already used; build order 4 (private row recf3RYxLGrB3tuNa) checked the choosing questions today: 9 of 12 answered live, the rest need ilga.gov text. Nothing new to add.",
+    "last_checked_utc": "2026-12-28T18:12Z",
+    "next_check_utc": "2026-12-29T06:12Z",
+    "last_result": "Checked DEMAND.md Open on drafts (2 worker topics, both open over 30 h, so buildable under Build (1)) against main: (1) the assisted living contract and responsible-party topic is answered on main by assisted-living-quote-checklist-illinois ('What the state says the contract must show', 'Who signs,…",
     "last_added": 0
    },
    {
@@ -64442,6 +64464,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-28T18:12Z asset-gaps +0: Checked DEMAND.md Open on drafts (2 worker topics, both open over 30 h, so buildable under Build (1)) against main: (1) the assisted living contract and respon…",
    "2026-12-28T16:35Z publish-ready +0: 28 Dec: #585 (27 pages) merged with package #584; the one draft left off main stays in #384 under owner line D. Nothing new qualifies for packaging.",
    "2026-12-28T16:35Z draft-review +0: 28 Dec: drafts head still 522b3ef (unchanged since the 27 Dec sweep, when all 20 drafts not on main had packets); 19 of them went live today in #585. Nothing t…",
    "2026-12-28T16:35Z live-accuracy +0: 28 Dec 16:4xZ: main moved 9bf983b -> 34c6634 (package #584 with publish batch #585). The 27 new guide pages all answer 200 live; each went through a review pac…",
@@ -64500,8 +64523,7 @@
    "2026-12-23T13:16Z asset-gaps +0: 23 Dec 13:3xZ: newest Search Console read is still 19 Dec (already swept); fire payload repeats the 16 Dec read; drafts adds no new evidence (476bda8 DEMAND en…",
    "2026-12-23T12:48Z live-accuracy +0: 23 Dec: quotecheck --all on main d35d50f (141 guides). All non-FOUND results trace to pages the checker cannot read today, not to changed sources: nilestownshi…",
    "2026-12-23T12:15Z operator-next +0: 23 Dec 12:1xZ: re-read growth/state since 22 Dec 12:1xZ. Today's slot hol-rp-1223 holds (landing 200, venue open since 14 Dec, template A). tue-gvnb-1222 decli…",
-   "2026-12-23T00:57Z live-accuracy +8: 23 Dec 00:5xZ: seven live guides with demand audited, the stalest or never audited first: illinois-nursing-home-preadmission-screening, medicare-home-health-ca…",
-   "2026-12-23T00:49Z publish-ready +0: 23 Dec: the only drafts page with a publish-ready packet not on main is licensed-assisted-living-near-evanston-idph-list (PR #384, held for the owner's line D)…"
+   "2026-12-23T00:57Z live-accuracy +8: 23 Dec 00:5xZ: seven live guides with demand audited, the stalest or never audited first: illinois-nursing-home-preadmission-screening, medicare-home-health-ca…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
