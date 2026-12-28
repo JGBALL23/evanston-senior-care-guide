@@ -2,7 +2,7 @@
 
 READ FIRST, 2026-12-28 09:16Z (audit session). This note replaces the one of 27 Dec 16:48Z with all its additions; that one stands word for word in NEXT-ARCHIVE.md.
 
-1. PRIVATE ROWS, table 'Strategy (private)'. Read them before any run, newest first; where two differ the newer one applies: recSNqshsxI8U5qo6 (28 Dec 08:38Z), recPtNEVHQBZsCpJb (28 Dec 05:03Z), recDm5qTr0qF63TO9 with recGjiL02sqWrfhYB, recT2qzIXtCLXiSmm, recXIWLKtey4K8gyt (what work is ranked by), rec3Loy7UqBHchFXV (emailed questions), recPJ1yI1dDCIwwXf (edits of posts that are up), rec4Z8bWQdvBnWK6R, reclrKtKCPQDEom7D (how the watch works).
+1. PRIVATE ROWS, table 'Strategy (private)'. Read them before any run, newest first; where two differ the newer one applies: recSNqshsxI8U5qo6 (28 Dec 08:38Z, next steps of 10:06Z) with recKMrfyL5xzIGhrr and recWY862smsoEYv6G, recPtNEVHQBZsCpJb (28 Dec 05:03Z), recDm5qTr0qF63TO9 with recGjiL02sqWrfhYB, recT2qzIXtCLXiSmm, recXIWLKtey4K8gyt (what work is ranked by), rec3Loy7UqBHchFXV (emailed questions), recPJ1yI1dDCIwwXf (edits of posts that are up), rec4Z8bWQdvBnWK6R, reclrKtKCPQDEom7D (how the watch works).
 
 2. ON HOLD. Every message to a senior living community (cc-1228r, cc-1228m, cc-1228t). Every message to a hospital or a rehabilitation provider (em-1228sf01, fu-1228st01, task ACQ-1073). ans-0114. Pull request #577. The items carry it in growth.json, the kinds stand in growth.json held_kinds, and ops/tools/stock_check.py fails a ready item of such a kind. A hold ends with a row of the private table that ends it, never with a reading of something else.
 
