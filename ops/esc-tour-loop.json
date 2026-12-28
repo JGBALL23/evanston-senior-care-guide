@@ -747,22 +747,19 @@
    "found_utc": "2026-12-28T16:34Z"
   },
   {
-   "id": "ACQ-1976",
-   "task": "EVANSTON LIST, NOTES OF THE READER OF #588 (ops/reviews/wording-after-584.md, 28 Dec 2026). On /senior-living-evanston/, read each against its own source today and correct in ONE review pull request cut from current main (after #588 if it is still open, on top of it): (1) The Mather's line 'Life Plan Community for those 62 and better' is printed on its home page, not on the cited contact page: cite the page that prints it, or take the words from the cited page. (2) Ten Twenty Grove's line ('A 62+ Adult Community') was not found by the quotation checker and its site refused the reader: read it in a browser; correct or confirm. (3) Avidor Evanston's own-site read date (20 Dec) against the line read 28 Dec. (4) Evanston Senior Redevelopment: HUD's record names its manager; whether the card can say whom to ask (only if a public page of that manager names the building). Then one independent reader for the changed lines.",
+   "id": "ACQ-1977",
+   "task": "Verify the corrections to senior-living-evanston (pull request #588, commit 6fd4fb34a913 on claude/wording-after-584-20261228): The Mather's link, Ten Twenty Grove's quotation, Evanston Senior Redevelopment's link.",
    "workstream": "site",
    "lane": "build",
    "source": "followup",
-   "key": "evanston-list-reader-notes-588-20261228",
-   "priority": 2,
-   "evidence": "ops/reviews/wording-after-584.md (reader of #588, notes on lines the commit did not change)",
-   "expected_tour_acquisition_value": "Keeps every line under 'what the community says about itself' on the page it cites, on the guide's highest-intent local page.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (review pull requests; the guide checks)",
-   "done_when": "each of the four points is corrected or confirmed against its source in a review pull request that passes the suites, with an independent reader's check",
+   "key": "verify-live:senior-living-evanston:6fd4fb34a913",
+   "priority": 1,
+   "evidence": "commit 6fd4fb34a913 (ACQ-1976)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T17:56Z"
+   "found_utc": "2026-12-28T18:10Z"
   }
  ],
  "completed": [
@@ -51012,6 +51009,30 @@
    "lesson": "Village and library keepers on CivicPlus/Gravity sites mostly print no general address and put reCAPTCHA on every form; an accuracy note to them needs a phone (the owner's) or nothing.",
    "done_utc": "2026-12-28T18:03Z",
    "minutes": 10
+  },
+  {
+   "id": "ACQ-1976",
+   "task": "EVANSTON LIST, NOTES OF THE READER OF #588 (ops/reviews/wording-after-584.md, 28 Dec 2026). On /senior-living-evanston/, read each against its own source today and correct in ONE review pull request cut from current main (after #588 if it is still open, on top of it): (1) The Mather's line 'Life Plan Community for those 62 and better' is printed on its home page, not on the cited contact page: cite the page that prints it, or take the words from the cited page. (2) Ten Twenty Grove's line ('A 62+ Adult Community') was not found by the quotation checker and its site refused the reader: read it in a browser; correct or confirm. (3) Avidor Evanston's own-site read date (20 Dec) against the line read 28 Dec. (4) Evanston Senior Redevelopment: HUD's record names its manager; whether the card can say whom to ask (only if a public page of that manager names the building). Then one independent reader for the changed lines.",
+   "workstream": "site",
+   "lane": "build",
+   "source": "followup",
+   "key": "evanston-list-reader-notes-588-20261228",
+   "priority": 2,
+   "evidence": "ops/reviews/wording-after-584.md (reader of #588, notes on lines the commit did not change)",
+   "expected_tour_acquisition_value": "Keeps every line under 'what the community says about itself' on the page it cites, on the guide's highest-intent local page.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (review pull requests; the guide checks)",
+   "done_when": "each of the four points is corrected or confirmed against its source in a review pull request that passes the suites, with an independent reader's check",
+   "status": "done",
+   "found_utc": "2026-12-28T17:56Z",
+   "result": "Second commit on review PR #588 (6fd4fb34a913, same branch, so one PR for the Evanston list): (1) The Mather card now links its home page, which prints 'Life Plan Community for those 62 and better' (read 28 Dec); (2) Ten Twenty Grove's quotation now copies its contact page, a '62+ adult community' (read 28 Dec); (4) Evanston Senior Redevelopment links the Housing Authority of Cook County's page for the building (HUD's record names it manager; the Authority's page title names the building), as the Ann Rainey card does. (3) Not changed: 'Its own site, read 20 December 2026' is one date for every own-site line of the page, assisted living and memory care included; it moves only when all are re-read. Suites: build 194, test.js 862/862, check-guides 14720/0, tools tests exit 0. PR body updated. Reader: ACQ-1977 (agent in this session).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#588"
+   },
+   "done_utc": "2026-12-28T18:10Z"
   }
  ],
  "blocked": [],
@@ -51022,7 +51043,7 @@
   "picked": "none (stock batch fu-1229fh01-07, fu-1230fh08-10 ready; plan partnerships +0; stock township assessor empty)",
   "why": "Worked: 10 funeral-home follow-ups on the new after-death pages for 29-30 Dec; stopped: no-worthwhile-work; resume: a Search Console read after 27 Dec or the #581 merge"
  },
- "last_verified_action": "ACQ-1972 done 2026-12-28T18:03Z: Every item of the 28 Dec round that could not go now has a route read on the organisation's own page today, or is dropped with its reason in growth.json (note_…",
+ "last_verified_action": "ACQ-1976 done 2026-12-28T18:10Z: Second commit on review PR #588 (6fd4fb34a913, same branch, so one PR for the Evanston list): (1) The Mather card now links its home page, which prints 'Life P…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52127,7 +52148,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T18:03Z",
+   "utc": "2026-12-28T18:10Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "deliverables": [
@@ -52136,13 +52157,18 @@
     "verification:ops/reviews/family-help-notes-586.md",
     "pr:#588",
     "verification:ops/reviews/wording-after-584.md",
-    "data:ops/growth.json ready (note_1228_routes)"
+    "data:ops/growth.json ready (note_1228_routes)",
+    "pr:#588"
    ],
    "time_s": {
-    "tasks": 2197
+    "tasks": 2606
    },
-   "mark_utc": "2026-12-28T18:03:37Z",
-   "productive_min": 16
+   "mark_utc": "2026-12-28T18:10:26Z",
+   "productive_min": 16,
+   "current": {
+    "what": "ACQ-1977",
+    "since_utc": "2026-12-28T18:10Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
