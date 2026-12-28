@@ -52174,9 +52174,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaf8nSnPJ5pMeFe3Er",
-   "utc": "2026-12-28T18:42Z",
+   "utc": "2026-12-28T18:45Z",
    "since_utc": "2026-12-28T18:42Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "productive_min": 3,
+   "time_s": {
+    "planning": 164,
+    "lab": 68
+   },
+   "mark_utc": "2026-12-28T18:45:52Z",
+   "deliverables": [
+    "lab:operations built packet:ops/improve/proposals/2026-12-28-do-due-within-grace-before-close.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -64332,9 +64341,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-27T18:56Z",
-    "next_check_utc": "2026-12-28T18:56Z",
-    "last_result": "27 Dec: answered by build order 3 (ACQ-1869; research/rule-question-build-order-3.md on drafts). 46 web searches on the questions families ask next after the pages that stand in the first ten, plus subjects that so far had only a section. 40 rows kept, each with an official source opened today; 13 …",
+    "last_checked_utc": "2026-12-28T18:44Z",
+    "next_check_utc": "2026-12-29T18:44Z",
+    "last_result": "28 Dec: DEMAND.md Open on drafts holds 2 worker topics (contract/responsible party; homestead exemption when a parent moves to a facility), room for 1. Searched public questions: a newspaper Q&A on a mother's Medicare Advantage HMO not taken at her nursing home (page refused, 403) and Medicare.gov'…",
     "last_added": 0,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
@@ -64476,6 +64485,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-28T18:44Z demand-questions +0: 28 Dec: DEMAND.md Open on drafts holds 2 worker topics (contract/responsible party; homestead exemption when a parent moves to a facility), room for 1. Searche…",
    "2026-12-28T18:14Z freshness +0: 28 Dec: the three guides with most impressions in the 23 Dec read checked against their sources fetched today: illinois-benefit-access-program (19/19 quotation…",
    "2026-12-28T18:13Z competitor-gaps +0: 28 Dec: 'assisted living cost evanston il' (47 impressions, position 72.9 in the 23 Dec read): the ranking pages are referral directories (seniorliving.org, Ca…",
    "2026-12-28T18:13Z search-console +0: 28 Dec 18:1xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is the 24 Dec read. No newer read:…",
@@ -64534,8 +64544,7 @@
    "2026-12-23T14:58Z publish-ready +0: Only qualifying drafts page, licensed-assisted-living-near-evanston-idph-list, is in open batch #384 (head 5d5bfdb, held for owner line D, conflicts with main)…",
    "2026-12-23T14:58Z draft-review +0: drafts has 1 page not on main (licensed-assisted-living-near-evanston-idph-list); its packet exists with counts, verdict and 'Corrections verified' (agent read…",
    "2026-12-23T14:28Z demand-questions +0: 23 Dec 14:3xZ: two public-question searches in family wording (Illinois parent assisted living Dec 2026 forum; Parkinson's assisted living or nursing home) ret…",
-   "2026-12-23T13:25Z site-health +0: 23 Dec 13:3xZ: live sitemap 145 URLs all 200 with title and canonical; every internal link resolves (sourcing/ and the January .ics load, outside the sitemap b…",
-   "2026-12-23T13:16Z search-presence +0: 23 Dec 13:3xZ: last web-index check 20 Dec (0 of 20); no page affecting the tracked searches changed on main since then except memory-care-evanston and town pa…"
+   "2026-12-23T13:25Z site-health +0: 23 Dec 13:3xZ: live sitemap 145 URLs all 200 with title and canonical; every internal link resolves (sourcing/ and the January .ics load, outside the sitemap b…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -85257,10 +85266,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-27T18:28Z",
-     "run": "cse_014eaiSc2qXwuceBnybbNvx2",
+     "last_utc": "2026-12-28T18:45Z",
+     "run": "cse_014eaiSaf8nSnPJ5pMeFe3Er",
      "project": null,
-     "result": "Lab, lens operations, 27 Dec 2026 (cse_014eaiSc2qXwuceBnybbNvx2). Judging yesterday's change: planner/improve/log was not read for a specific change; no judgment is made of it here (unknown). The costliest defect found this session: ops/tools/stock_check.py section() ended a section only at the next '## ' heading. For a proposal file whose items sit under '### <tag>' headings (14 files in ops/proposals use ###), it returned everything from the item's heading to the end of the file. So outgoing() joined every later item's texts into that item's text. For answerers-to-listings-2026-12-28.md, an…",
+     "result": "Lab, lens operations, 28 Dec 2026 (cse_014eaiSaf8nSnPJ5pMeFe3Er). Yesterday's change judged: the stock_check.py section() fix of 27 Dec is kept; run today over the stock it reads 60 texts, 0 problems (one text not found, nl-host). Costliest habit of the last day, from controller/sessions: a session closes no-worthwhile-work minutes before its own next_due_utc, and the timer starts a whole new session for that one item. 28 Dec: closes at 15:47Z, 16:40Z, 17:06Z, 18:20Z were followed by starts at 16:12Z, 16:57Z, 17:27Z, 18:41Z with 4, 5, 23 and about 5 productive minutes; this session came for o…",
      "marker": null
     },
     "model": {
@@ -85272,6 +85281,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-28T18:45Z",
+     "run": "cse_014eaiSaf8nSnPJ5pMeFe3Er",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/improve/proposals/2026-12-28-do-due-within-grace-before-close.md"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lab, lens operations, 28 Dec 2026 (cse_014eaiSaf8nSnPJ5pMeFe3Er). Yesterday's change judged: the stock_check.py section() fix of 27 Dec is kept; run today over the stock it reads 60 texts, 0 problems (one text not found, nl-host). Costliest habit of the last day, from controller/sessions: a session closes no-worthwhile-work minutes before its own next_due_utc, and the timer starts a whole new session for that one item. 28 Dec: closes at 15:47Z, 16:40Z, 17:06Z, 18:20Z were followed by starts at 16:12Z, 16:57Z, 17:27Z, 18:41Z with 4, 5, 23 and about 5 productive minutes; this session came for one sweep (demand-questions, +0) and was offered all eight lanes again, planned +0 at 18:11-18:16Z with no new input. The fix lies in the helper's close, so it is proposed, not built: ops/improve/proposals/2026-12-28-do-due-within-grace-before-close.md (exit 6 at a no-work close when an item falls due inside grace_minutes; adds no wait or cap, moves work earlier). Number to move: starts within 30 minutes of a no-work close that produce under 10 productive minutes (3 of 4 on 28 Dec)."
+    },
     {
      "utc": "2026-12-28T18:17Z",
      "run": "cse_014eaiSaZRjshyKXdEvaoXAg",
@@ -86000,18 +86023,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, lens search-demand, 25 Dec 2026 (cse_014eaiScDH5y768xSb8jMbkq). Read: ops/research/gsc-2026-12-24-chrome.md (Search Console, 7 days to 22 Dec: by page and by search) against what is now in review. FACT: the 13 Medicare-and-assisted-living searches (73 impressions in the week, positions 58.8 to 86.7, no click) are the cluster PR #522 answers (the page cut to that question, title and first 40 words); PR #503 answers the Medicaid half. FACT: the 18 local choosing searches (138 impressions, 54 to 96) are shown for /assisted-living-evanston/; the pages for them are line D (#432 to #439), held for the owner: no worker test reaches them. FACT: 'illinois nursing home abuse' 19 (85.2), 'idph complaint hotline' 8 (14.1), 'idph complaint lookup' 7 (19.4) fall to illinois-care-facility-complaint, whose title #497 changes; 'home care agency reporting' 15 (77.2) to the new report-illinois-home-care-agency (24 Dec, too new to read); 'parent wants to leave assisted living' 8 (50.6) has its own page. ONE UNANSWERED SEARCH: 'does medicare pay for independent living' 7 (75.4). No page answers it in a sentence. It belongs on the cut Medicare page, which is pending in #522, so no second change to that element now (keep annex e): a one-sentence addition after #522 is merged and has been read once. Result: no new project. What would make one: the first Search Console read 28 days after #522 merges (PAYER-PAGES), or the owner's answer on line D."
-    },
-    {
-     "utc": "2026-12-24T21:32Z",
-     "run": "cse_014eaiSdb6mpuDDZDZ14QRof",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, lens markets, 24 Dec 21:3xZ (cse_014eaiSdb6mpuDDZDZ14QRof). Own question: which families at the moment of choosing near Evanston have no page? Group tested: households where the caregiving parent is suddenly in hospital or has died and the other parent cannot be alone (a classic trigger of a move). Evidence read today: UC Davis study via search (52% of spousal caregivers only somewhat prepared for their own hospitalisation; search result, not cited); 320 ILCS 10 emergency respite definition; main's build-guides.py. Finding: evanston-respite-care already has the section 'If the caregiver is suddenly sick or in the hospital' (Respite Program Act definition, CCU, Senior HelpLine); parent-living-alone-lonely covers the widowed parent; couple-different-care-needs the couple. Also scanned coverage for developmental disability (aging parents of adult children: covered), deaf, low vision, limited English, veterans, LGBTQ, far-away families: all have pages. No group found without a page; no project. Reopens: a Search Console query or a public family question naming a situation no slug covers."
     }
    ],
    "lenses": [
@@ -86162,9 +86173,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-28T18:17Z",
+    "last_utc": "2026-12-28T18:45Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
