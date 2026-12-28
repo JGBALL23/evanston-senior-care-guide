@@ -770,21 +770,6 @@
    "waiting_for": "Pull request #588 merged to main (the card and its link are in #588; this change is cut from main after it, none stacked)."
   },
   {
-   "id": "ACQ-1981",
-   "task": "PART P1 of the private table's row recczAAau8nywkepd (read it first). Record pages for the licensed places outside Evanston that the request for help lists, and one page for each of their towns, built and read twice like Evanston's four: a DRAFT pull request on controller/package/excluded with a reader-check task of its own. The printed starting price with its date on every record page: a second, small pull request for the four live pages, with its reader check. Nothing writes to any community. When the draft is published is not decided here.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "priority": 1,
-   "key": "place-pages-other-towns-prepared-20261228",
-   "evidence": "Private table, row recczAAau8nywkepd, part P1. Counts: 4 record pages live since 28 Dec 2026 (package #584); 23 places in 10 towns read twice for pull request #581 (release check PASS at 8803717).",
-   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P1.",
-   "executor": "worker (research and preparation only); a second reader for every value",
-   "done_when": "the draft pull request exists with its checks green and its reader-check task queued, the small pull request for the four live pages exists, and the result names any place left out and why.",
-   "status": "ready",
-   "found_utc": "2026-12-28T20:01Z"
-  },
-  {
    "id": "ACQ-1982",
    "task": "PART P2 of the private table's row recczAAau8nywkepd (read it first). One site pull request on top of the branch of #586, with tests and a reader-check task: /llms.txt built by a script from the data the pages use; JSON-LD on the price page and on each record page that states only what the visible page shows (a test compares every value with the page's text); the sitemap. Then the read the row describes, counts only, and the listing stock it names for the supervising session. New URLs are named in the result.",
    "workstream": "acquisition",
@@ -845,6 +830,36 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the counts are given for each arrival group and the row's rule is applied in the result.",
    "found_utc": "2026-12-28T20:01Z"
+  },
+  {
+   "id": "ACQ-1986",
+   "task": "Reader check of pull request #590 (record pages: the starting price each Evanston place prints). Read every price line on the four Evanston record pages against that place's card on /senior-living-prices/ in #581 and against the page it was read on, and the Westminster Place wording, under the review rules. Packet at ops/reviews/record-prices-590.md with counts and verdict.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "review:record-prices-590",
+   "evidence": "PR #590, commit 70b77f6 (ESCG worker ACQ-1981 part 2).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "packet at ops/reviews/record-prices-590.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-28T20:39Z"
+  },
+  {
+   "id": "ACQ-1987",
+   "task": "Reader check of draft pull request #591 (record pages and town pages for the 8 other towns). Second reading of every value the pages take from the State's Facility Lookup that data/help-places.json does not already carry with two readers: each place's visits since 1 January 2025 (date, survey type, what is posted) and its license holder, against the lookup read again; plus the review rules applied to the pages. Packet at ops/reviews/town-record-pages-591.md with counts and verdict; on PASS the reader mark goes into data/town-records.json read_by.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "review:town-record-pages-591",
+   "evidence": "PR #591, commit cab68a1 (ESCG worker ACQ-1981 parts 1, 3, 4).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "packet at ops/reviews/town-record-pages-591.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-28T20:39Z"
   }
  ],
  "completed": [
@@ -51199,6 +51214,32 @@
     "ref": "PR 589"
    },
    "done_utc": "2026-12-28T19:52Z"
+  },
+  {
+   "id": "ACQ-1981",
+   "task": "PART P1 of the private table's row recczAAau8nywkepd (read it first). Record pages for the licensed places outside Evanston that the request for help lists, and one page for each of their towns, built and read twice like Evanston's four: a DRAFT pull request on controller/package/excluded with a reader-check task of its own. The printed starting price with its date on every record page: a second, small pull request for the four live pages, with its reader check. Nothing writes to any community. When the draft is published is not decided here.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": 1,
+   "key": "place-pages-other-towns-prepared-20261228",
+   "evidence": "Private table, row recczAAau8nywkepd, part P1. Counts: 4 record pages live since 28 Dec 2026 (package #584); 23 places in 10 towns read twice for pull request #581 (release check PASS at 8803717).",
+   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P1.",
+   "executor": "worker (research and preparation only); a second reader for every value",
+   "done_when": "the draft pull request exists with its checks green and its reader-check task queued, the small pull request for the four live pages exists, and the result names any place left out and why.",
+   "status": "done",
+   "found_utc": "2026-12-28T20:01Z",
+   "result": "Draft PR #591 (held, controller/package/excluded): 16 record pages and 8 town pages for the licensed places outside Evanston that /help/ lists. The State's lookup was read 28 Dec by paging all 657 rows and opening each record. The license, units, program and last yearly inspection agree for all 17 places with help-places.json, which was read twice for #581. The parser reproduces Three Crowns Park's visits in evanston-records.json exactly. Small PR #590 (on #581) adds each Evanston record page's printed starting price, date, page, the not-the-total sentence and a /help/ link. Westminster Place shows no figure. Checks: test.js 863/863, check-guides 12709/0; citations 16-18 dead, all 403/429 on untouched hosts. Left out: Lake Forest Place (same operator's domain as the author's workplace: disclosure held, record kept under held); Belmont Village Glenview and Arden Courts Northbrook (sheltered-care licenses; listed on their town pages). Reader checks ACQ-1986 (#590) and ACQ-1987 (#591) started inside this session.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#591, #590"
+   },
+   "sources": [
+    "https://llcs.dph.illinois.gov/s/facility-lookup",
+    "https://data.cms.gov/provider-data/dataset/4pq5-n9py"
+   ],
+   "lesson": "The State's lookup can be read whole from a worker session: choose the facility type, press Search, page Next 65 times, then open a record by page and position in a fresh browser per record (7 in parallel took under 10 minutes for 26 records).",
+   "done_utc": "2026-12-28T20:40Z"
   }
  ],
  "blocked": [],
@@ -51209,7 +51250,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1979 done 2026-12-28T19:52Z: Review PR #589 against main (branch claude/skokie-ship-number-20261228, e705b29): the Skokie who-to-call page's SHIP line now gives 847-933-8252 as a tap-to-ca…",
+ "last_verified_action": "ACQ-1981 done 2026-12-28T20:40Z: Draft PR #591 (held, controller/package/excluded): 16 record pages and 8 town pages for the licensed places outside Evanston that /help/ lists. The State's loo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52314,9 +52355,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T20:12Z",
+   "utc": "2026-12-28T20:40Z",
    "since_utc": "2026-12-28T20:12Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "current": {
+    "what": "ACQ-1987",
+    "since_utc": "2026-12-28T20:39Z"
+   },
+   "deliverables": [
+    "publish_pr:#591, #590"
+   ],
+   "time_s": {
+    "tasks": 1690
+   },
+   "mark_utc": "2026-12-28T20:40:10Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -63855,9 +63907,11 @@
      582,
      583,
      587,
-     588
+     588,
+     590,
+     591
     ],
-    "owner_open": 15,
+    "owner_open": 17,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T18:15Z",
     "last_plan_result": "Build evidence this session: the asset-gaps sweep (both DEMAND.md Open worker topics already answered on main), the Search Console read already used, and the competitor-gaps read (per-place prices are #581's page, awaiting merge). Three build-lane follow-ups made today are done or waiting on #588's…",
