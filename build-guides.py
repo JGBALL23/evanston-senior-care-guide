@@ -3383,7 +3383,9 @@ GUIDES = [
                 "license tab lists each license period with its dates and its status, "
                 "such as Unrestricted or Conditional. The surveys tab lists each "
                 "survey with its date and its type, such as a yearly licensure survey "
-                "or a complaint investigation. If a license period shows a status "
+                "or a complaint investigation, and a View 2567 link that downloads the "
+                "survey&rsquo;s statement of deficiencies and plan of correction "
+                "as a PDF. If a license period shows a status "
                 "other than Unrestricted, ask the community on your visit what it "
                 "was for and what changed.</p>",
                 "<p>The same steps work anywhere in Illinois. Only the town you search "
