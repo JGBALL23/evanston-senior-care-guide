@@ -52174,7 +52174,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T18:15Z",
+   "utc": "2026-12-28T18:16Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "deliverables": [
@@ -52189,9 +52189,9 @@
    ],
    "time_s": {
     "tasks": 2676,
-    "planning": 215
+    "planning": 277
    },
-   "mark_utc": "2026-12-28T18:15:11Z",
+   "mark_utc": "2026-12-28T18:16:13Z",
    "productive_min": 22
   },
   "monitor": {
@@ -63630,11 +63630,11 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T20:54Z",
-    "last_plan_result": "Publish lane: the 18 reader-passed pages are on branch claude/publish-batch-20261227-1 (e7755df). ACQ-1890 (waiting until the 28 Dec cut) holds the one decision, a new batch PR versus #384 (line D, excluded). A second publish task would duplicate it, so 0 added.",
+    "last_planned_utc": "2026-12-28T18:16Z",
+    "last_plan_result": "Drafts pages not on main: 1 (licensed-assisted-living-near-evanston-idph-list, publish-ready, corrections verified); it is in batch #384, which stands in controller/package/excluded and carries a recorded source conflict with main (ACQ-1488). Nothing else qualifies. 0 added.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiScboASAMpJ8PTKB1Qe"
+    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
    },
    {
     "id": "demand",
@@ -63649,9 +63649,9 @@
     "open_prs": [],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T23:45Z",
-    "last_plan_result": "27 Dec 23:4xZ: DEMAND.md Open holds 2 (assisted living contract and responsible party, 24 Dec; senior exemption when the house is empty, 25 Dec); the choosing questions read today (build order 4, 68 local results pages) map to live pages, to those open topics or to rows that need ilga.gov text, whi…",
-    "last_plan_run": "cse_014eaiSbCEZCXtdGonSz9XaM"
+    "last_planned_utc": "2026-12-28T18:16Z",
+    "last_plan_result": "DEMAND.md Open holds 2 worker topics, both already answered on main (asset-gaps sweep this session). The payload's queries with impressions (advance directive forms, Medicare and assisted living, PCAFC, preadmission screening, home care agency reporting, IDPH complaint lookup, incontinence supplies…",
+    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
    },
    {
     "id": "search",
@@ -63693,9 +63693,9 @@
     ],
     "owner_open": 3,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T15:28Z",
-    "last_plan_result": "27 Dec 15:4xZ: crawl of live sitemap (167 URLs) and every internal href on them (20 extra targets): all 200, robots.txt 200; no defect on a page visitors reach, so no PR. Clean crawl is a complete result.",
-    "last_plan_run": "cse_014eaiSatG4JT69td9RhtXGP"
+    "last_planned_utc": "2026-12-28T18:16Z",
+    "last_plan_result": "Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, except /privacy.html (no meta description: the privacy notice is not changed by the worker). 0 added.",
+    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
    },
    {
     "id": "conversion",
@@ -63709,9 +63709,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T23:45Z",
-    "last_plan_result": "27 Dec 23:4xZ: outcomes 21-27 Dec: 0 tour-form views, 0 assessment starts, 0 inquiries, so no measured step to repair; the emailed-question line from #576 went live today and has no reading yet; the tour form and assessment are held until the owner's reviews at 25 genuine views. Queued conversion i…",
-    "last_plan_run": "cse_014eaiSbCEZCXtdGonSz9XaM",
+    "last_planned_utc": "2026-12-28T18:16Z",
+    "last_plan_result": "5 tour-form views and 4 assessment starts in 28 days (constraint numbers); the owner's reviews come at 25, 50 and 100 genuine tour-form views and no defect was found on the path (sitemap crawl all 200). Nothing to change on evidence. 0 added.",
+    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -64207,6 +64207,10 @@
    }
   ],
   "log": [
+   "2026-12-28T18:16Z conversion +0: 5 tour-form views and 4 assessment starts in 28 days (constraint numbers); the owner's reviews come at 25, 50 and 100 genuine tour-form views and no defect was…",
+   "2026-12-28T18:16Z demand +0: DEMAND.md Open holds 2 worker topics, both already answered on main (asset-gaps sweep this session). The payload's queries with impressions (advance directive …",
+   "2026-12-28T18:16Z technical +0: Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, exc…",
+   "2026-12-28T18:16Z publish +0: Drafts pages not on main: 1 (licensed-assisted-living-near-evanston-idph-list, publish-ready, corrections verified); it is in batch #384, which stands in contr…",
    "2026-12-28T18:15Z build +0: Build evidence this session: the asset-gaps sweep (both DEMAND.md Open worker topics already answered on main), the Search Console read already used, and the c…",
    "2026-12-28T18:15Z partnerships +0: opportunity_map has no open item with verdict ACT (status open_items 0); the referral-class emails run through the operator stock and the ledger plays (EMAIL-V…",
    "2026-12-28T18:11Z distribution +0: No facebook_post pending within 48 h in state.json; post_text items for 3 and 9 Jan already ready; ledger FB-LINK-POSTS exhausted-market (reopens with a new to…",
@@ -64242,11 +64246,7 @@
    "2026-12-27T02:58Z publish +0: 27 Dec 02:5xZ: compared every ops/reviews packet with verdict publish-ready against main's and drafts' sitemaps. 22 are not on main; 21 of them are not drafts …",
    "2026-12-27T02:38Z partnerships +0: Read the lane's ACT map items: four, all from 3-4 Dec (CAI chapter, estate-sale firm, Medicare home health list, Stephen Ministry), each already worked in its …",
    "2026-12-27T02:38Z build +1: Second pass. Candidate from ACQ-1853 and the reader's check of #569: a desk card for the tour checklist, left out on 26 Dec only because the sheet needed the e…",
-   "2026-12-27T02:28Z distribution +0: Read the lane's live tasks (ACQ-1073, 1811, 1819, 1827, 1841), the operator stock (65 ready, short 146; 25 classes used up) and growth.json ready items against…",
-   "2026-12-27T02:28Z search +0: Read the Search Console read in this start's payload (read 23 Dec 18:56Z, 23 Nov to 20 Dec; already superseded on file by the read of 24 Dec 23:36Z). Candidate…",
-   "2026-12-27T01:27Z build +0: 27 Dec 01:4xZ: checked the launch payload's Search Console queries (read 23 Dec, period to 20 Dec) for a family question with impressions and no asset: every c…",
-   "2026-12-27T01:27Z partnerships +0: 27 Dec 01:4xZ: read the 9 opportunity_map items at act (S3, W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14) and the stock…",
-   "2026-12-27T01:00Z demand +0: 27 Dec 01:1xZ: checked the launch payload's Search Console queries (read 23 Dec, older than the 24 Dec read on file) for topics without a guide: complaint look…"
+   "2026-12-27T02:28Z distribution +0: Read the lane's live tasks (ACQ-1073, 1811, 1819, 1827, 1841), the operator stock (65 ready, short 146; 25 classes used up) and growth.json ready items against…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
