@@ -51931,11 +51931,11 @@
    "time_s": {
     "tasks": 3124,
     "planning": 69,
-    "projects": 596,
+    "projects": 630,
     "lab": 110
    },
-   "mark_utc": "2026-12-28T15:45:59Z",
-   "productive_min": 42,
+   "mark_utc": "2026-12-28T15:46:33Z",
+   "productive_min": 43,
    "deliverables": [
     "publish_pr:#585",
     "email_draft:em-1228rp01",
@@ -51944,12 +51944,9 @@
     "project:PJ23 investigate",
     "project:PJ05 measure",
     "project:PJ29 build",
-    "project:PJ34 found (lens open-field)"
-   ],
-   "current": {
-    "what": "project:PJ34",
-    "since_utc": "2026-12-28T15:46Z"
-   }
+    "project:PJ34 found (lens open-field)",
+    "project:PJ34 measure"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -84662,7 +84659,7 @@
     "metric": "Panel of five price questions (the three of 28 Dec plus 'Wilmette assisted living starting price' and 'Highland Park memory care monthly cost'), run with the worker's web search tool: guide cited yes/no per question; plus Netlify referrer totals from answer-engine hosts and search to /senior-living-prices/ and /help/ (names of sites only).",
     "why": "28 Dec 2026 lab look (lens open-field): a U.S. News survey reported by Vision Monday on 6 Nov 2026 says 70% use generative AI in the search and 35% of AI errors are outdated prices; the baseline panel of 28 Dec cites the guide in 0 of 3 and shows directory prices that disagree. The price page of #581 is the one dated, sourced alternative.",
     "plan": "1 (28 Dec) baseline panel recorded here (0 of 3). 2 When #581 is live (private row recTL1fhIuC3X7SoK says TEST PASSED): run the five-question panel at +14 and +28 days; read referrer totals to the two pages weekly. 3 If cited in 2 or more of 5 at +28 days, or 10 or more search arrivals to the price page in 28 days: extend the price page's reading cadence and add the guides' links to it (ACQ-1959 part 5). 4 If 0 of 5 at +28 days and under 5 arrivals: record it under ANSWER-ENGINES and stop this test.",
-    "next_step": "After the launch line: the five-question panel at +14 days.",
+    "next_step": "After the launch line in private row recTL1fhIuC3X7SoK: the five-question panel at +14 days and referrer totals to /senior-living-prices/ and /help/.",
     "kill_when": "0 of 5 citations at +28 days after launch and fewer than 5 search or answer-engine arrivals to /senior-living-prices/.",
     "experiment": {
      "hypothesis": "A dated, sourced starting-price page for every licensed place in 17 towns gets cited by answer engines and search for North Shore price questions within 28 days of going live.",
@@ -84676,11 +84673,20 @@
     "stage": "measure",
     "priority": 2,
     "id": "PJ34",
-    "status": "active",
+    "status": "waiting",
     "added_utc": "2026-12-28T15:45Z",
     "added_by": "cse_014eaiSdviUe66R3SS4pTtK5",
-    "log": [],
-    "lens": "open-field"
+    "log": [
+     {
+      "utc": "2026-12-28T15:46Z",
+      "run": "cse_014eaiSdviUe66R3SS4pTtK5",
+      "result": "Step 1, 28 Dec 2026: baseline panel of three price questions with the worker's web search tool: the guide cited in 0 of 3; answers drew on referral directories (several), one builder's blog and one statewide average; prices disagree between directories for the same community and several are 2023-2025 figures. The two further panel questions are fixed for the +14 day read. Nothing to build before the launch: the price page itself is #581 (private row recTL1fhIuC3X7SoK); its release check is ACQ-1957 (gate passes at 04f7a1c).",
+      "stage": "measure"
+     }
+    ],
+    "lens": "open-field",
+    "not_before_utc": "2027-01-11T15:00Z",
+    "updated_utc": "2026-12-28T15:46Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
