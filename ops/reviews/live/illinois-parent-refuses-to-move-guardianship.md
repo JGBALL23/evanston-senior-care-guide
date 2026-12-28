@@ -153,3 +153,5 @@ Commit 167dab71 (branch claude/accuracy-20261228), page illinois-parent-refuses-
 - Note: this file still holds no review packet with a counts line, so rereview:illinois-parent-refuses-to-move-guardianship still stands before packaging.
 Corrections verified
 Reader: agent in cse_014eaiSdDn7vSUmWHKuPBXpv
+
+Recommended addition applied (11a-4(a-10)): claude/accuracy-20261228 8369afc6, 2026-12-28, cse_014eaiSb2CoSaJJrDiku8V3m (quotation checker: 29 quotations, 29 found).

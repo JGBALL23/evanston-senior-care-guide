@@ -694,19 +694,19 @@
    "waiting_for": ""
   },
   {
-   "id": "ACQ-1943",
-   "task": "Verify the corrections to dementia-behavior-assisted-living-illinois (commit f9d35f8e on claude/accuracy-20261228, PR #579)",
+   "id": "ACQ-1944",
+   "task": "Verify the addition to illinois-parent-refuses-to-move-guardianship (commit 8369afc6 on claude/accuracy-20261228, PR #579)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:dementia-behavior-assisted-living-illinois:f9d35f8e",
+   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:8369afc6",
    "priority": 1,
-   "evidence": "commit f9d35f8e, per ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
+   "evidence": "commit 8369afc6, per ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T03:10Z"
+   "found_utc": "2026-12-28T03:13Z"
   }
  ],
  "completed": [
@@ -50229,6 +50229,28 @@
    ],
    "done_utc": "2026-12-28T03:10Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1943",
+   "task": "Verify the corrections to dementia-behavior-assisted-living-illinois (commit f9d35f8e on claude/accuracy-20261228, PR #579)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:dementia-behavior-assisted-living-illinois:f9d35f8e",
+   "priority": 1,
+   "evidence": "commit f9d35f8e, per ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T03:10Z",
+   "result": "Second independent reader agent checked f9d35f8e (the scope correction on 3-400 and the 3-601(b) addition) on dementia-behavior-assisted-living-illinois: all three changed sentences same scope, 39/39 quotations found. Corrections verified. One further recommended addition (3-601(b)3: litigation with the respondent and why someone else could not be petitioner) left for a later round.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/dementia-behavior-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-28T03:12Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -50239,7 +50261,7 @@
   "picked": "ACQ-1926 ready (5 questions checked, covered), ACQ-1869 ready (row 29 dropped as covered)",
   "why": "Worked: build order 4 and order 3 rows checked, all covered live; stopped: no-worthwhile-work; resume: 12:00Z window, 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1942 done 2026-12-28T03:10Z: Independent reader agent checked commit 6d2d585 (three paragraphs from 405 ILCS 5/1-129, 1-119, 3-400, 3-401, 3-601 on dementia-behavior-assisted-living-illino…",
+ "last_verified_action": "ACQ-1943 done 2026-12-28T03:12Z: Second independent reader agent checked f9d35f8e (the scope correction on 3-400 and the 3-601(b) addition) on dementia-behavior-assisted-living-illinois: all t…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51344,16 +51366,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb2CoSaJJrDiku8V3m",
-   "utc": "2026-12-28T03:10Z",
+   "utc": "2026-12-28T03:13Z",
    "since_utc": "2026-12-28T02:57Z",
    "stock_ready_start": 68,
    "time_s": {
-    "tasks": 796
+    "tasks": 931
    },
-   "mark_utc": "2026-12-28T03:10:16Z",
-   "productive_min": 5,
+   "mark_utc": "2026-12-28T03:12:31Z",
+   "productive_min": 8,
    "deliverables": [
-    "review_packet:ops/reviews/live/dementia-behavior-assisted-living-illinois.md"
+    "review_packet:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
+    "verification:ops/reviews/live/dementia-behavior-assisted-living-illinois.md"
    ]
   },
   "monitor": {
