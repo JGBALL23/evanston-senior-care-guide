@@ -37202,7 +37202,128 @@ GUIDES = [
                 "Program</a>.</p>",
             ]),
         ],
-    }
+    },
+    # assisted-living-arbitration-agreement-illinois (28 Dec 2026, ESCG worker ACQ-1926, build order 4):
+    # 210 ILCS 9/90 and 9/95 and 77 Ill. Adm. Code 295.2030 read on ftp.ilga.gov with ops/tools/ilga.sh;
+    # every section file of the Act (58) and of Part 295 searched for "arbitrat" the same day: no match.
+    # CMS QSO-25-14-NH (F847, 42 CFR 483.70(m)) and Medicare publication 12217 read the same day.
+    {
+        "slug": "assisted-living-arbitration-agreement-illinois",
+        "reviewed": "2026-12-28",
+        "title": "Assisted Living Arbitration Agreement in Illinois: Must Mom Sign?",
+        "h1": "The assisted living contract comes with an arbitration agreement. Does my parent have to sign it?",
+        "desc": ("What Illinois assisted living law and the federal nursing home rule say about "
+                 "binding arbitration agreements, and what to ask before your parent signs."),
+        "intent": "assisted living arbitration agreement illinois must sign binding arbitration clause contract admission parent nursing home",
+        "bridge": ("Whether to sign one clause of a contract is a different question from whether "
+                   "this kind of place is the right level of care for your parent."),
+        "answer": ("<strong>Illinois assisted living law does not answer the question directly.</strong> "
+                   "The federal rule that stops a nursing home from making a binding arbitration "
+                   "agreement a condition of admission is written for nursing homes. The Illinois "
+                   "law that lists what an assisted living contract must contain (210 ILCS 9/90) "
+                   "and the Department of Public Health&rsquo;s contract rule (77 Ill. Adm. Code "
+                   "295.2030) do not mention arbitration, and this guide found no other Illinois "
+                   "assisted living rule that does. What Illinois law does say is that by signing "
+                   "the contract your parent does not give up the rights listed in Section 95 of "
+                   "the Act. Before signing, ask the community in writing whether the arbitration "
+                   "agreement is required to move in, and have a lawyer read it."),
+        "sources": srcs("ilcs_al_90_current", "iac_295_2030", "ilcs_al_95_cur",
+                        "cms_qso2514_nh", "medicare_nh_guide", "idoa_ombudsman", "ilcs_aoa_404"),
+        "body": [
+            ("What an arbitration agreement is", [
+                "<p>CMS&rsquo;s surveyor guidance for nursing homes defines arbitration as "
+                "&ldquo;a private process where disputing parties agree that one or several "
+                "other individuals can make a decision about the dispute after receiving "
+                "evidence and hearing arguments.&rdquo; Medicare&rsquo;s guide for nursing home "
+                "residents describes it as an agreement &ldquo;to resolve issues outside of "
+                "state or federal courts&rdquo;. In a care contract, it usually means that a "
+                "later dispute with the community would go to an arbitrator instead of a "
+                "court. It may be a clause inside the contract or a separate paper handed over "
+                "with it.</p>",
+            ]),
+            ("The federal rule is written for nursing homes", [
+                "<p>For nursing homes, the rule is in the federal requirements every facility "
+                "taking part in Medicare and Medicaid must meet. CMS&rsquo;s guidance "
+                "(QSO-25-14-NH, tag F847) quotes the regulation, 42 CFR 483.70(m): &ldquo;The "
+                "facility must not require any resident or his or her representative to sign an "
+                "agreement for binding arbitration as a condition of admission to, or as a "
+                "requirement to continue to receive care at, the facility&rdquo;. The same "
+                "section says the agreement must give the resident or representative &ldquo;the "
+                "right to rescind the agreement within 30 calendar days of signing it&rdquo;, "
+                "must be explained in a language they understand, and may not stop anyone from "
+                "talking to inspectors or the Long-Term Care Ombudsman.</p>",
+                "<p>Medicare&rsquo;s own guide puts it in plain words: a nursing home "
+                "isn&rsquo;t allowed to &ldquo;Require you to sign an agreement to resolve "
+                "issues outside of state or federal courts&rdquo; to be admitted or get "
+                "care.</p>",
+                "<p>Both texts are about nursing homes. An assisted living establishment is "
+                "licensed under a different Illinois law, so do not assume these protections "
+                "come with an assisted living contract.</p>",
+            ]),
+            ("What Illinois assisted living law says, and does not say", [
+                "<p>Section 90 of the Assisted Living and Shared Housing Act lists the 20 things "
+                "an assisted living contract must contain, from the base rate and the fees for "
+                "extra services to the community fee and whether it is refundable. The "
+                "Department of Public Health&rsquo;s rule, Section 295.2030, has its own list, "
+                "close to the Act&rsquo;s but not the same (it has no item on the community fee, "
+                "for example), and adds more items in subsection (b). Neither mentions arbitration. A search of every section of the "
+                "Act and of Part 295, as they read on the State&rsquo;s file repository on 28 "
+                "December 2026, found no use of the word.</p>",
+                "<p>Two items on that list matter here. The contract must include &ldquo;A "
+                "description of the establishment&rsquo;s complaint resolution process available "
+                "to residents and notice of the availability of the Department on Aging&rsquo;s "
+                "Senior Helpline and the Long-Term Care Ombudsman Program for assistance with "
+                "complaint resolution&rdquo; (295.2030(a)(11)). And it must include a written "
+                "explanation, prepared by the Office of State Long Term Care Ombudsman, of the "
+                "rights in Sections 80 and 95, &ldquo;including an acknowledgment by the "
+                "establishment that, by contracting with the assisted living or shared housing "
+                "establishment, the resident does not forfeit those rights&rdquo; "
+                "(210 ILCS 9/90(18)).</p>",
+                "<p>Section 95 opens by saying that no resident may be deprived of rights, "
+                "benefits or privileges secured by law or by the Illinois and United States "
+                "Constitutions solely because he or she lives in an establishment. Its list of "
+                "rights a resident shall not forfeit includes "
+                "&ldquo;the right to uncensored access to the State Ombudsman or his or her "
+                "designee&rdquo; and &ldquo;the right to be free of retaliation for criticizing "
+                "the establishment or making complaints to appropriate agencies&rdquo;. Whether, "
+                "and how far, a particular arbitration agreement can be enforced is a legal "
+                "question this guide does not answer.</p>",
+            ]),
+            ("What to ask before your parent signs", [
+                "<ul>"
+                "<li>Is the arbitration agreement required to move in, or to stay? Ask for the "
+                "answer in writing.</li>"
+                "<li>Is it a clause in the contract or a separate document? Can it be left "
+                "unsigned while the rest of the contract is signed?</li>"
+                "<li>Can it be cancelled after signing, and by when?</li>"
+                "<li>Who chooses the arbitrator, where would it take place, and who pays its "
+                "costs?</li>"
+                "<li>Does it limit what can be claimed, or say that the result must be kept "
+                "confidential?</li>"
+                "<li>If you sign for your parent, in what capacity are you signing: as their "
+                "agent under a power of attorney, or in your own name?</li>"
+                "</ul>",
+                "<p>A lawyer can tell you what the clause would mean for your parent before you "
+                "sign. The <a href=\"/guides/free-legal-help-older-parent-cook-county/\">guide to "
+                "free and low-cost legal help for an older parent in Cook County</a> lists where "
+                "to start.</p>",
+            ]),
+            ("If a dispute comes later", [
+                "<p>The contract itself must say how the establishment resolves complaints and "
+                "must give notice of the Senior Helpline and the Long-Term Care Ombudsman "
+                "Program. The Illinois Act on Aging says the program&rsquo;s rules include its "
+                "responsibility &ldquo;to investigate and resolve complaints made by or on behalf "
+                "of residents of long term care facilities, supportive living facilities, and "
+                "assisted living and shared housing establishments&rdquo; (20 ILCS 105/4.04(c)). "
+                "The Illinois Department on Aging says the ombudsman program&rsquo;s "
+                "services are free of charge, and lists the Senior HelpLine as 1-800-252-8966 "
+                "(711 TRS). The <a href=\"/guides/illinois-long-term-care-ombudsman/\">ombudsman "
+                "guide</a> explains what an ombudsman does. For the other terms to check before "
+                "signing, see the <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "assisted living quote checklist</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -37584,6 +37705,11 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # assisted-living-arbitration-agreement-illinois (28 Dec 2026, ESCG worker ACQ-1926).
+    "assisted-living-arbitration-agreement-illinois": [
+        "assisted-living-quote-checklist-illinois",
+        "illinois-long-term-care-ombudsman",
+        "free-legal-help-older-parent-cook-county"],
     # nursing-home-social-security-payee-family (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
     "nursing-home-social-security-payee-family": [
         "illinois-nursing-home-resident-rights",
@@ -38382,7 +38508,8 @@ RELATED = {
     # here (it keeps five other inbound links).
     "couple-different-care-needs-assisted-living-illinois": [
         "assisted-living-medication-help-illinois",
-        "illinois-assisted-living-involuntary-move-out",
+        # 28 Dec 2026 (ESCG worker ACQ-1926): the arbitration guide replaces illinois-assisted-living-involuntary-move-out here.
+        "assisted-living-arbitration-agreement-illinois",
         "assisted-living-quote-checklist-illinois"],
     # 2026-12-03 (ESCG worker, ACQ-469): parent's driving guide; named from
     # the guardianship guide (replacing the advance directive guide, which
@@ -38450,7 +38577,8 @@ RELATED = {
     "parent-lease-moving-into-care-evanston": [
         "how-long-to-move-into-assisted-living-illinois",
         "parent-belongings-moving-assisted-living-evanston",
-        "evanston-who-to-call"],
+        # 28 Dec 2026 (ESCG worker ACQ-1926): the arbitration guide replaces evanston-who-to-call here.
+        "assisted-living-arbitration-agreement-illinois"],
     # 4 Dec 2026 (ESCG worker ACQ-601): the lonely-parent guide, named from
     # the home-delivered meals guide (replacing the caregiver support
     # program guide, which keeps 3 inbound) and the adult day guide
@@ -39372,6 +39500,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "assisted-living-arbitration-agreement-illinois": (
+        "Checking a community",
+        "An arbitration agreement in the contract?",
+        "What Illinois assisted living law and the federal nursing home rule say about binding "
+        "arbitration, and what to ask before your parent signs."),
     "senior-parent-snap-illinois": (
         "Costs",
         "Can your parent get SNAP food help?",
