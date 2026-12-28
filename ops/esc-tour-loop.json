@@ -804,24 +804,6 @@
    "found_utc": "2026-12-28T20:50Z"
   },
   {
-   "id": "ACQ-2001",
-   "task": "ONE NEXT STEP FOR THE THREE OFFICES THAT ANSWERED ON 28 DEC. Three offices that meet older residents and their families answered a check of one line on 28 Dec 2026: the Village of Winnetka's police department, social services staff (em-1224w07; thanked 16:58Z), the Village of Skokie's health and human services department (fu-1228s01, answering in a thread of its own; told at 22:33Z what the page says now) and the Wilmette Public Library's senior services desk (fu-1228L05; a confirmation, nothing to answer). Each thread is closed. Stock at most ONE next step for each office, chosen by what the office keeps (ops/strategy/lessons/2026-12-24-verification-led-acquisition.md, section 4; ops/operator/answerers.md): the candidates are the sentence of task ACQ-1990 once the price sheet is live, or the short note em-help-tmpl of ops/proposals/help-launch-texts-2026-12-28.md once private row recTL1fhIuC3X7SoK says the test went through. Never both, never a second message after it, nothing that asks for a listing. For Skokie the next step goes in the department's own thread (the one with the subject about SHIP appointment contact information), not in the thread of em-1210c61. Each text through ops/operator/disclosure_check.py and ops/tools/stock_check.py; propose a day for each, the operator decides at the send.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "followup",
-   "key": "next-step-three-answerers-20261228",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "ops/state.json actions P-em-1224w07 and A-em-1224w07, P-fu-1228s01 and A-fu-1228s01, P-fu-1228L05 (28 Dec 2026). Three answers by a person on the day of the check; ops/operator/NEXT.md, the update of 24 Dec, points 2 and 3.",
-   "expected_tour_acquisition_value": "Three desks that meet families and answered within hours: one fitted next step each is the shortest way from an answer to a desk that hands the list or the price sheet to a family that is choosing.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (preparation in growth.json); the operator sends",
-   "done_when": "three stock items, one per office, each naming its thread and its day, each passing both checks; no person is named in the repository",
-   "found_utc": "2026-12-28T22:38Z"
-  },
-  {
    "id": "ACQ-2002",
    "task": "SKOKIE PAGE: THE SENTENCE THAT WAITS FOR THE VILLAGE'S OWN FIX. Since 28 Dec 2026 (site pull request #589, live 22:32Z) /guides/skokie-who-to-call/ gives 847-933-8252 for a SHIP appointment and says that, until the Village updates its page, the SHIP page's own tap-to-call link dials 847-933-8208. The Village wrote on 28 Dec that it is bringing its pages in line. On or after 4 Jan 2027, and then with the weekly freshness reads, read https://www.skokie.org/1542/Senior-Health-Insurance-Program-SHIP: when its link dials 847-933-8252, replace that sentence by one that gives the number alone (the confirmation with its date stays), as a small review pull request with its reader check. No message goes to the Village about it.",
    "workstream": "technical",
@@ -51608,6 +51590,32 @@
    },
    "done_utc": "2026-12-28T22:23Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-2001",
+   "task": "ONE NEXT STEP FOR THE THREE OFFICES THAT ANSWERED ON 28 DEC. Three offices that meet older residents and their families answered a check of one line on 28 Dec 2026: the Village of Winnetka's police department, social services staff (em-1224w07; thanked 16:58Z), the Village of Skokie's health and human services department (fu-1228s01, answering in a thread of its own; told at 22:33Z what the page says now) and the Wilmette Public Library's senior services desk (fu-1228L05; a confirmation, nothing to answer). Each thread is closed. Stock at most ONE next step for each office, chosen by what the office keeps (ops/strategy/lessons/2026-12-24-verification-led-acquisition.md, section 4; ops/operator/answerers.md): the candidates are the sentence of task ACQ-1990 once the price sheet is live, or the short note em-help-tmpl of ops/proposals/help-launch-texts-2026-12-28.md once private row recTL1fhIuC3X7SoK says the test went through. Never both, never a second message after it, nothing that asks for a listing. For Skokie the next step goes in the department's own thread (the one with the subject about SHIP appointment contact information), not in the thread of em-1210c61. Each text through ops/operator/disclosure_check.py and ops/tools/stock_check.py; propose a day for each, the operator decides at the send.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "next-step-three-answerers-20261228",
+   "priority": 1,
+   "status": "done",
+   "evidence": "ops/state.json actions P-em-1224w07 and A-em-1224w07, P-fu-1228s01 and A-fu-1228s01, P-fu-1228L05 (28 Dec 2026). Three answers by a person on the day of the check; ops/operator/NEXT.md, the update of 24 Dec, points 2 and 3.",
+   "expected_tour_acquisition_value": "Three desks that meet families and answered within hours: one fitted next step each is the shortest way from an answer to a desk that hands the list or the price sheet to a family that is choosing.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (preparation in growth.json); the operator sends",
+   "done_when": "three stock items, one per office, each naming its thread and its day, each passing both checks; no person is named in the repository",
+   "found_utc": "2026-12-28T22:38Z",
+   "result": "Three stock items in ops/growth.json, one per office, texts in ops/proposals/next-step-three-answerers-2026-12-28.md. Each fitted to a desk that meets families (lesson file section 4): Skokie health and human services and the Wilmette library's senior services desk get the price-sheet note (ACQ-1990's sentence, link tagged ps-1230s01 / ps-1230L05), gated on #593 merged and the PDF answering 200, proposed 30 Dec; the Winnetka police social services staff get em-help-tmpl word for word (tag em-help-1231w07), gated on #581 merged, /help/ 200 and private row recTL1fhIuC3X7SoK TEST PASSED, proposed 31 Dec. Skokie's goes in the department's own thread. Each: disclosure_check --kind email PASS; stock_check 0 problems. One message per office, never both, nothing asks for a listing; no person named. Verified: texts and checks. Not yet true: both gates (at 22:50Z /help/ answers 404 and #581 is open).",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/next-step-three-answerers-2026-12-28.md"
+   },
+   "lesson": "A next step for an answering desk is held on the live asset it points to; the operator re-reads the asset on the send day.",
+   "done_utc": "2026-12-28T22:43Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -51618,7 +51626,7 @@
   "picked": "ACQ-1999 done, ACQ-2000 done",
   "why": "Worked: monitor (site ok, 0 tour requests, +4 org replies); #591 additions A1-A5 applied and verified"
  },
- "last_verified_action": "ACQ-2000 done 2026-12-28T22:23Z: Independent reader (agent in this session) re-read every sentence commit 8f03d30 changed on #591 against its source read today: 77 Ill. Adm. Code 295.800 (ILGA…",
+ "last_verified_action": "ACQ-2001 done 2026-12-28T22:43Z: Three stock items in ops/growth.json, one per office, texts in ops/proposals/next-step-three-answerers-2026-12-28.md. Each fitted to a desk that meets families…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52723,9 +52731,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb4dQfhKYxJrKPaXox",
-   "utc": "2026-12-28T22:42Z",
+   "utc": "2026-12-28T22:43Z",
    "since_utc": "2026-12-28T22:42Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "productive_min": 2,
+   "deliverables": [
+    "email_draft:ops/proposals/next-step-three-answerers-2026-12-28.md"
+   ],
+   "time_s": {
+    "tasks": 116
+   },
+   "mark_utc": "2026-12-28T22:43:56Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T22:03Z"
