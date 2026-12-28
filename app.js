@@ -396,6 +396,14 @@ function westminsterLine(levelId) {
    switch collection off again, both must move. */
 const COLLECTING = true;
 
+/* ---------- THE DISCLOSURE ---------------------------------
+   One short sentence, word for word the same on every page of the
+   site (build-guides.py, tools/build_hub.py), with the link to the
+   one full disclosure. Said once in whatever a visitor has open: in
+   the card when the tour row is opened after a result, in the form
+   when the form stands alone. check-guides.js and test.js hold it. */
+const DISCLOSURE = `<strong>Disclosure:</strong> the author of this guide works at Westminster Place. <a href="/sourcing/#disclosure">Full disclosure</a>`;
+
 /* ---------- WHAT A VISIT ACTUALLY TELLS YOU -----------------
    The gap this closes: a family finishes the assessment knowing
    their care level and still has no idea what visiting would
@@ -620,8 +628,7 @@ function planFormBlock(levelId, variant, interestOverride) {
           They decide whether and when a tour happens; this form
           doesn&rsquo;t book anything.</p>
 
-        <p class="plan__disclose">To be specific about who you are writing
-          to: I work at Westminster Place. This isn&rsquo;t an official
+        <p class="plan__disclose">${noAssessment ? DISCLOSURE + ". " : ""}This isn&rsquo;t an official
           Westminster site, I&rsquo;m not paid for referrals, and ${
             noAssessment
               ? "nothing on this site has asked for your name until now"
@@ -719,8 +726,8 @@ function planFormBlock(levelId, variant, interestOverride) {
                 My goal is to make complicated decisions easier by explaining
                 different levels of care, helping families know what questions to
                 ask, and giving them a clearer starting point.</p>
-              <p>I work in senior living, but this guide is an independent project
-                I created to help families make informed decisions.</p>
+              <p>This guide is an independent project I created to help families
+                make informed decisions.</p>
             </div>
           </details>
         </div>
@@ -866,13 +873,7 @@ function renderResult() {
         <div class="wp">
           <p class="wp__name">Westminster Place</p>
           <p class="wp__meta">3200 Grant Street, Evanston, IL 60201</p>
-          <p class="wp__disclosure">
-            <strong>Full disclosure:</strong> I work at Westminster Place. I
-            independently developed this resource to help families better
-            understand senior-care options. This is not an official Westminster
-            Place website. Because of my employment relationship, I do not rank
-            Westminster Place against other communities.
-          </p>
+          <p class="wp__disclosure">${DISCLOSURE}</p>
           <p class="wp__disclosure wp__disclosure--sub">
             I receive no referral fees. Your contact information is not shared
             with Westminster Place unless you ask for it to be, by ticking the
@@ -985,8 +986,8 @@ function renderResult() {
         ${/* The result points to this level's section of the page that
              sorts senior living in Evanston by kind of care. */ ""}
         <p class="local__all"><a href="/senior-living-evanston/#${HUB_ANCHOR[level.id] || ""}">Looking
-          for ${esc(level.name.toLowerCase())} in Evanston? Start here</a>: where
-          the public list is, and what to check before a visit.</p>
+          for ${esc(level.name.toLowerCase())} in Evanston? See the places</a>: in
+          alphabetical order, with the same facts for each one.</p>
       </section>
 
       ${tourRow(`
@@ -994,13 +995,7 @@ function renderResult() {
           <p class="wp__name">Westminster Place</p>
           <p class="wp__meta">3200 Grant Street, Evanston, IL 60201</p>
 
-          <p class="wp__disclosure">
-            <strong>Full disclosure:</strong> I work at Westminster Place. I
-            independently developed this resource to help families better
-            understand senior-care options. This is not an official Westminster
-            Place website. Because of my employment relationship, I do not rank
-            Westminster Place against other communities.
-          </p>
+          <p class="wp__disclosure">${DISCLOSURE}</p>
           <p class="wp__disclosure wp__disclosure--sub">
             I receive no referral fees. Your contact information is not shared
             with Westminster Place unless you ask for it to be, by ticking the

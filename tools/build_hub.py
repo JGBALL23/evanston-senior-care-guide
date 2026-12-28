@@ -142,7 +142,7 @@ def facts(kind, c, read, rec):
 
 def card(kind, c, read, rec):
     """One place in one kind of care. The same lines and links for every place
-    of the kind; "*" marks the places of the organization the disclosure names."""
+    of the kind; "*" marks the places the disclosure at the top of the page is about."""
     fact, src = facts(kind, c, read, rec)
     if isinstance(fact, list):
         fact = "<br />\n          ".join(fact)
@@ -160,7 +160,7 @@ def card(kind, c, read, rec):
         acts.append('<a class="place__go" href="https://www.medicare.gov/care-compare/details/nursing-home/%s" target="_blank" rel="noopener">'
                     'Its record on Care Compare <span aria-hidden="true">&#8599;</span></a>' % c["kinds"]["nursing"]["ccn"])
     if c.get("contact"):
-        acts.append('<a class="place__go" href="%s" target="_blank" rel="noopener">%s <span aria-hidden="true">&#8599;</span></a>'
+        acts.append('<a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>%s <span aria-hidden="true">&#8599;</span></a>'
                     % (c["contact"]["url"], c["contact"]["label"]))
     elif c.get("phone_record"):
         acts.append('<span class="place__tel">Telephone on HUD&rsquo;s record: %s</span>' % c["phone_record"])
@@ -170,9 +170,11 @@ def card(kind, c, read, rec):
     return "\n".join(out)
 
 
-DISCLOSURE = ("<p><strong>Disclosure:</strong> I work at Westminster Place in Evanston. Ten Twenty Grove is another "
-              "location of the same organization. The guide is my own independent project; it is not a Westminster "
-              "Place website and does not speak for Westminster Place.</p>")
+# The short disclosure, word for word as on every other page of the site
+# (build-guides.py, DISCLOSURE). It is said once on a page; the full one is
+# on the methodology page.
+SAID = "<strong>Disclosure:</strong> the author of this guide works at Westminster Place."
+FULL = '<a href="/sourcing/#disclosure">Full disclosure</a>'
 FOOT = """Evanston Senior Care Guide is an independent educational resource
       and currently receives no referral fees or commissions."""
 
@@ -214,15 +216,6 @@ INTRO_CARDS = {
     "affordable": ("Apartments with federal rent assistance for older people; one of the four also houses people with "
                    "disabilities. Ask each one whether it is taking applications and how its waiting list works."),
 }
-DISCLOSURE_HELD = ("<p><strong>Disclosure:</strong> I work at Westminster Place, but independently created this guid"
-                   "e. This is not Westminster's official website, and I receive no referral fees from Westminster P"
-                   "lace. Other communities may suit your family better; the state's facility lookup is a neutral pl"
-                   "ace to find alternatives. If you use this site's tour inquiry form, read its disclosure and cons"
-                   "ent before sending any details.</p>")
-FOOT_HELD = FOOT + """ It is not a
-      Westminster Place website and does not speak for Westminster Place.
-      Nothing is passed to them unless you tick the
-      permission box on the tour form."""
 HELD_PUBLIC = {"assisted": ("idph", "The State&rsquo;s facility lookup (Illinois Department of Public Health)"),
                "memory": ("idph", "The State&rsquo;s facility lookup (Illinois Department of Public Health)"),
                "nursing": ("care_compare", "Medicare Care Compare (search Evanston, IL, and choose nursing homes)")}
@@ -379,7 +372,7 @@ def build():
 %(chips)s
     </nav>
     <p class="hub__key">Not sure which kind of care fits? <a href="/#assessment">Six questions, about two minutes</a>. No name, no email and no phone number.</p>
-    <p class="hub__key">* Run by the organization the author of this guide works for, and listed by the same rules as every other place. <a href="#independent-disclosure">Disclosure</a></p>
+    <p class="hub__key">* %(said)s Ten Twenty Grove has the same operator. %(full)s</p>
 
 %(sections)s
 
@@ -390,11 +383,6 @@ def build():
     <p class="visit__fine"><a href="/downloads/senior-living-evanston-where-to-look.pdf" download="Senior-Living-in-Evanston-Where-to-Look.pdf">Where the public lists are, on one sheet</a>, to print or to hand to a family.</p>
     <p class="visit__fine"><a href="/downloads/check-a-place-yourself.pdf" download="Check-a-Place-Yourself.pdf">How to check a nursing home or assisted living yourself</a>: where each kind of place&rsquo;s public record is and how to read it, on one sheet.</p>
     <p class="visit__fine">A PDF to print. No email or sign-up. <a href="/#cost">What each kind of care costs in Illinois</a> &middot; <a href="/#paying-nav">Programs that may help pay</a></p>
-  </section>
-
-  <section class="res__block" id="independent-disclosure">
-    <h2 class="res__h">About this guide</h2>
-    %(disclosure)s
   </section>
 
   <section class="res__block">
@@ -416,7 +404,7 @@ def build():
     <p class="foot__fine">These guides are educational and are not medical,
       legal or financial advice. Confirm anything that matters with the agency,
       plan or provider directly. <a class="foot__link" href="/privacy.html">Privacy
-      notice</a></p>
+      notice</a> &middot; <a class="foot__link" href="/sourcing/#disclosure">Disclosure</a></p>
   </div>
 </footer>
 
@@ -430,7 +418,7 @@ def build():
         "sections": "\n\n".join(sections), "src_items": src_items,
         "both": read["idph"] if read["idph"] == read["cms"] else "%s and %s" % (read["idph"], read["cms"]),
         "own": read["own_sites"],
-        "disclosure": DISCLOSURE_HELD if held else DISCLOSURE, "foot": FOOT_HELD if held else FOOT,
+        "foot": FOOT, "said": SAID, "full": FULL,
     }
     if held:
         page = page.replace(TITLE, TITLE_HELD).replace(DESC, DESC_HELD)
@@ -440,11 +428,7 @@ def build():
         page = held_once(page, r'<p class="hub__dek">.*?</p>',
                          '<p class="hub__dek">Four kinds of senior living. For each one: where the public list is, this '
                          'guide&rsquo;s own page on it for Evanston, and what to check before a visit. Nothing here is ranked.</p>')
-        page = held_once(page, r'    <p class="hub__key">\* Run by the organization.*?</p>\n', '')
-        approved = re.search(r'<p><strong>Disclosure:</strong>.*?</p>', page, re.S).group(0)
-        page = held_once(page, r'<section class="res__block" id="independent-disclosure">.*?</section>',
-                         '<section class="res__block" id="independent-disclosure">\n'
-                         '    <h2 class="res__h">About this guide</h2>\n    ' + approved + '\n  </section>')
+        page = held_once(page, r'    <p class="hub__key">\* <strong>Disclosure:.*?</p>\n', '')
         page = held_once(page, r'<h2 class="res__h">How this list was made, and what is not on it</h2>.*?(?=\n    <ul class="res__list">\n        <li>)',
                          '<h2 class="res__h">How this page was made</h2>\n'
                          '    <p>The counts come from two public lists: the State&rsquo;s licensing lookup for assisted living, and '
@@ -461,7 +445,7 @@ def build():
         page = held_once(page, r'("publishingPrinciples": "[^"]*"),', '"publishingPrinciples": "%s/sourcing/"' % SITE)
         for c in comms:
             name = c["name"]
-            body = page[page.index("<main"):page.index('id="independent-disclosure"')]
+            body = page[page.index("<main"):page.index("</main>")]
             assert name not in body, "held page names " + name
     os.makedirs(SLUG, exist_ok=True)
     io.open(OUT, "w", encoding="utf-8", newline="\n").write(page)

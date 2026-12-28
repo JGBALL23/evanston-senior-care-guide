@@ -164,7 +164,7 @@ async function fillAndSend(page) {
   check("the result is still there afterwards", s.name === "Assisted Living" && s.level === "assisted", `${s.name} / ${s.level}`);
   check("pressing it opens the row, and the card states the disclosure",
     await page.evaluate(() => { const d = document.querySelector("#ask-tour-row"); const c = document.querySelector("#quiz .wp");
-      return !!d && d.open && !!c && c.checkVisibility() && /Full disclosure:\s+I work at Westminster Place/.test(c.innerText.replace(/\s+/g, " ")); }));
+      return !!d && d.open && !!c && c.checkVisibility() && /Disclosure: the author of this guide works at Westminster Place\. Full disclosure/.test(c.innerText.replace(/\s+/g, " ")); }));
   /* 27 Dec 2026: the label names no community, so what opens under it has to:
      the community by name and the author's employment, both shown, both
      before the button that sends anything. */
@@ -181,8 +181,12 @@ async function fillAndSend(page) {
   check("opened: the community is named before the send button, in the card and in the form's heading",
     opened.send && opened.nameOk && opened.name === "Westminster Place" && opened.hOk && opened.h === "Ask Westminster Place about a tour",
     JSON.stringify([opened.name, opened.h]));
-  check("opened: the author's employment is disclosed before the send button, in the card and in the form",
-    opened.discOk && /I work at Westminster Place/.test(opened.disc) && opened.fdOk && /I work at Westminster Place/.test(opened.fd),
+  /* 28 Dec 2026: said once in what is open. The card has it, so the form under
+     it does not say it again; the form standing alone does (section 4). */
+  check("opened: the author's employment is disclosed once before the send button, at the top of the row",
+    opened.discOk && opened.disc === "Disclosure: the author of this guide works at Westminster Place. Full disclosure" &&
+    opened.fdOk && /^This isn\u2019t an official Westminster site/.test(opened.fd) &&
+    await page.evaluate(() => (document.querySelector("#ask-tour-row").innerText.match(/works at Westminster Place|I work at/g) || []).length) === 1,
     JSON.stringify([opened.disc.slice(0, 50), opened.fd.slice(0, 60)]));
   check("a form view is counted exactly when the first field is half on screen",
     count(marks, "plan-visit-form-view") === (s.firstHalfSeen ? 1 : 0),
@@ -326,7 +330,8 @@ for (const [label, device] of [["phone", PHONE], ["desktop", DESKTOP]]) {
     return { h: flat(h), hOk: ok(h), fd: flat(fd), fdOk: ok(fd) };
   });
   check("the form standing alone names the community and discloses the author's employment before the send button",
-    direct.hOk && direct.h === "Ask Westminster Place about a tour" && direct.fdOk && /I work at Westminster Place/.test(direct.fd),
+    direct.hOk && direct.h === "Ask Westminster Place about a tour" && direct.fdOk &&
+      direct.fd.indexOf("Disclosure: the author of this guide works at Westminster Place. Full disclosure. This isn\u2019t an official Westminster site") === 0,
     JSON.stringify([direct.h, direct.fd.slice(0, 60)]));
   await ctx.close();
 }

@@ -68,17 +68,14 @@ def visit_row(v):
     return ('        <tr><th scope="row">%s</th><td>%s</td><td>%s</td></tr>' % (v["ended"], why, posted))
 
 
-def disclosure(own):
-    where = "Westminster Place" if own else "Westminster Place, another senior living community in Evanston"
-    return ("<strong>Disclosure:</strong> the author of this guide works at %s. So these pages list the State&rsquo;s "
-            "visits and do not describe what inspectors found, here or at any other place. The reports are there to "
-            "read in full." % where)
+def disclosure():
+    """The same sentence on every record page; the full disclosure is one tap away."""
+    return "%s %s" % (hub.SAID, hub.FULL)
 
 
 def build_one(p, c, d, others, nav):
     read = d["read"]
     name = c["name"]
-    own = bool(c.get("employer"))
     slug = "%s/%s" % (hub.SLUG, p["slug"])
     title = "%s: State License and Inspection Record" % name
     desc = ("What Illinois&rsquo;s public record shows for %s in Evanston: its license, its licensed units, the "
@@ -139,7 +136,7 @@ def build_one(p, c, d, others, nav):
                      "Ask which license covers the apartment you are shown.") if n["state"]["sheltered"] else "",
                     n["rating"], n["beds"], ", Medicare only" if n["medicare_only"] else "", n["last_inspection"], n["ccn"])
 
-    contact = ('<a class="place__go" href="%s" target="_blank" rel="noopener">%s <span aria-hidden="true">&#8599;</span></a>'
+    contact = ('<a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>%s <span aria-hidden="true">&#8599;</span></a>'
                % (c["contact"]["url"], c["contact"]["label"]))
     others = "\n".join('      <li><a href="/%s/%s/">%s</a></li>' % (hub.SLUG, s, nm) for s, nm in others)
 
@@ -176,7 +173,7 @@ def build_one(p, c, d, others, nav):
     return PAGE % {
         "title": title, "desc": desc, "site": hub.SITE, "slug": slug, "hub": hub.SLUG, "nav": nav,
         "jsonld": json.dumps(ld, indent=2, ensure_ascii=False), "name": name, "read": read["idph"],
-        "disclosure": disclosure(own), "glance": glance, "notes": notes, "from": d["visits_from"],
+        "disclosure": disclosure(), "glance": glance, "notes": notes, "from": d["visits_from"],
         "visits": "\n".join(visit_row(v) for v in p["visits"]),
         "unposted": UNPOSTED if any(not v["posted"] for v in p["visits"]) else "", "lookup": LOOKUP, "type_in": p["type_in"], "twin": twin,
         "nursing": nursing, "contact": contact, "others": others, "src": src}
@@ -237,7 +234,7 @@ PAGE = """<!DOCTYPE html>
 
   <section class="kind" id="visits" aria-labelledby="visits-h">
     <h2 class="kind__h" id="visits-h">The State&rsquo;s visits</h2>
-    <p class="kind__intro">Every visit the record lists since %(from)s, newest first. The number is not a score: the State makes an unannounced visit to every place each year, a place must report a serious incident within 24 hours, and a report or a complaint can bring another visit.</p>
+    <p class="kind__intro">Every visit the record lists since %(from)s, newest first, shown the same way for every place. What inspectors found is in each report: open it below. The number of visits is not a score: the State makes an unannounced visit to every place each year, a place must report a serious incident within 24 hours, and a report or a complaint can bring another visit.</p>
     <table class="visits">
       <thead><tr><th scope="col">Visit ended</th><th scope="col">Why the State came</th><th scope="col">Posted on the State&rsquo;s site</th></tr></thead>
       <tbody>
@@ -295,7 +292,7 @@ PAGE = """<!DOCTYPE html>
     <p class="foot__fine">These guides are educational and are not medical,
       legal or financial advice. Confirm anything that matters with the agency,
       plan or provider directly. <a class="foot__link" href="/privacy.html">Privacy
-      notice</a></p>
+      notice</a> &middot; <a class="foot__link" href="/sourcing/#disclosure">Disclosure</a></p>
   </div>
 </footer>
 

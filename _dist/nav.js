@@ -76,8 +76,8 @@
    token app.js would compute (utm_source, else ref, else the external
    referrer's host name; never a path, query or anything personal) onto
    same-site links to the homepage and to other guides.
-   Guide pages and the /assisted-living-evanston/ search landing page
-   only: on the homepage "/#..." links are same-page jumps, and app.js
+   Guide pages, the /assisted-living-evanston/ search landing page and
+   (28 Dec 2026) the Evanston list with its record pages only: on the homepage "/#..." links are same-page jumps, and app.js
    handles its own /? links. A link that already carries a
    tag is left alone, and a broken href never breaks the click.
    12 Dec 2026: ONE EXCEPTION. Nine guides put a
@@ -90,7 +90,7 @@
    referrer arrival and a direct visit keep the g- tag as before. */
 (function () {
   "use strict";
-  var LANDINGS = ["/guides/", "/assisted-living-evanston/"];
+  var LANDINGS = ["/guides/", "/assisted-living-evanston/", "/senior-living-evanston/"];
   function isLanding(p) {
     for (var i = 0; i < LANDINGS.length; i++) {
       if (p.indexOf(LANDINGS[i]) === 0) { return true; }
@@ -117,6 +117,26 @@
     }
   }
   var SOURCE = token();
+
+  /* 28 Dec 2026. ONE TOTAL: A COMMUNITY'S OWN SITE WAS OPENED. The links to
+     a community's own site on the Evanston list and its record pages carry
+     data-own-site. The first such click on a page adds one mark to one
+     count for all communities, with the same one-word note as every other
+     step. It does not say which community or which page (the request names
+     this site alone as the page it came from). The privacy notice names this
+     count. */
+  var counted = false;
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    while (t && t.tagName !== "A") { t = t.parentNode; }
+    if (!t || counted || !t.hasAttribute("data-own-site")) { return; }
+    counted = true;
+    try {
+      fetch("/t/community-click.txt" + "?s=" + (SOURCE || "direct"),
+        { method: "GET", cache: "no-store", keepalive: true, referrerPolicy: "origin" })["catch"](function () {});
+    } catch (err) { /* counting must never break the click */ }
+  }, true);
+
   if (!SOURCE || SOURCE === "direct") { return; }
 
   document.addEventListener("click", function (e) {
