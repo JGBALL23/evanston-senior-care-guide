@@ -724,21 +724,6 @@
    "found_utc": "2026-12-28T03:43Z"
   },
   {
-   "id": "ACQ-1951",
-   "task": "RELEASE CHECK OF PULL REQUEST #580 AT HEAD 661b1314e24b, BEFORE THE DAY'S CUT. You did not build these pages: check them as a stranger, with your own reading and not with a script of the builder. (1) EVERY FIELD. For each of the four record pages read the State's facility lookup and compare: name and address on the record, license status and dates, license holder, units by kind, the Alzheimer's program field, the last yearly inspection, and every visit since 1 January 2025 (day it ended, reason, whether a document is posted and which: 'View 2567', 'View 2567/POC'). For the three that also have a nursing home: the State's beds by kind, its program field, Medicare's overall rating, certified beds, last standard inspection. Then the 16 cards of the list against the source each card names: Medicare's Care Compare (eight nursing homes), the State's lookup (assisted living, memory care), HUD or the housing authority (apartments), each community's own site (independent living, and every contact link: it opens and is that place's own page). (2) THE SAME FOR EVERY PLACE. Alphabetical inside every kind, a leading 'The' not counted; the same fields, links and sentences on every card and page of a kind; a sentence that depends on a field stands on every page whose record has that field; the same words about inspections everywhere; no ranking or recommending word. (3) THE DISCLOSURE. The one short sentence once on each of the ten pages check-guides.js lists and on no other; every sentence of /sourcing/#disclosure is true; no footer names a community. (4) THE COUNT. A click on a community's own link sends one request to /t/community-click.txt with the arrival note and nothing else, the first click on a page only; the privacy notice's sentences on it say exactly that. (5) THE SUITES on the head you checked: check-guides.js, test.js, tools/test_*.py, tools/test_*.mjs, tools/simple_first_check.mjs. HOW TO READ THE LOOKUP: type the first letters under Facility Name and choose the name from the list that opens; Search with part of a name answers 'No Results!' even for a licensed place; two entries can carry one name (an earlier license holder, or the nursing home). A DIFFERENCE: where the source says otherwise, correct data/evanston-communities.json or data/evanston-records.json, rebuild (tools/build_hub.py, tools/build_records.py, build-guides.py), run the suites, push ONE commit to the branch of #580 and name every change in the verdict. A question of wording or layout is written down, not changed. RESULT: ops/reviews/evanston-directory-580.md: the head, the day and hour each source was read, for each page 'agrees' or what differed and what was done, and as its last line 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY' with the reason. Never a person's name (the State's record shows an administrator). ON A PASS take 580 out of controller/package/excluded (loopctl set controller/package/excluded with the list without 580), so that the day's cut carries it.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "key": "community-pages-for-review-20261228",
-   "priority": 0,
-   "evidence": "Head 661b1314e24b8a2e3bf9d547f2b6b26c0fdab901 of claude/evanston-directory-20261228: check-guides.js 12695 of 12695, test.js 863 of 863, Simple First 383 of 383, all tools/test_* pass; a test merge with #573, #578 and #579 is clean and passes both suites. The license fields were read by two readers on 28 Dec and agree; the visit lists, the nursing homes' State records and the communities' own sites were read once.",
-   "expected_tour_acquisition_value": "The list and the record pages answer the searches of a family that is choosing; one wrong field about a named place would cost more than the pages can earn.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the verdict file stands with a last line that names the full head, and on a pass 580 is out of the excluded list before the cut.",
-   "status": "ready",
-   "found_utc": "2026-12-28T03:45Z"
-  },
-  {
    "id": "ACQ-1952",
    "task": "A TEST, NOT A VERDICT. ACQ-1934 read eleven first-tier kinds of organisation in the added towns and found most already written to; that is one pass and closes nothing. Read the kinds it did not: congregations, senior centers, libraries, township and municipal offices, caregiver organisations, healthcare practices, nonprofits and community organisations, in the sixteen added towns. Prepare a verification request only where a live guide has a line in the organisation's field (never manufactured). Record the organisations read, the lines found, and for the rest why not. Brief: private row recDm5qTr0qF63TO9.",
    "workstream": "distribution",
@@ -50539,6 +50524,39 @@
    "found_utc": "2026-12-28T03:58Z",
    "result": "Not needed: #307 is contained in #576, merged and live since 27 Dec 22:32Z. #307 is to be closed, not refreshed.",
    "done_utc": "2026-12-28T09:16Z"
+  },
+  {
+   "id": "ACQ-1951",
+   "task": "RELEASE CHECK OF PULL REQUEST #580 AT HEAD 661b1314e24b, BEFORE THE DAY'S CUT. You did not build these pages: check them as a stranger, with your own reading and not with a script of the builder. (1) EVERY FIELD. For each of the four record pages read the State's facility lookup and compare: name and address on the record, license status and dates, license holder, units by kind, the Alzheimer's program field, the last yearly inspection, and every visit since 1 January 2025 (day it ended, reason, whether a document is posted and which: 'View 2567', 'View 2567/POC'). For the three that also have a nursing home: the State's beds by kind, its program field, Medicare's overall rating, certified beds, last standard inspection. Then the 16 cards of the list against the source each card names: Medicare's Care Compare (eight nursing homes), the State's lookup (assisted living, memory care), HUD or the housing authority (apartments), each community's own site (independent living, and every contact link: it opens and is that place's own page). (2) THE SAME FOR EVERY PLACE. Alphabetical inside every kind, a leading 'The' not counted; the same fields, links and sentences on every card and page of a kind; a sentence that depends on a field stands on every page whose record has that field; the same words about inspections everywhere; no ranking or recommending word. (3) THE DISCLOSURE. The one short sentence once on each of the ten pages check-guides.js lists and on no other; every sentence of /sourcing/#disclosure is true; no footer names a community. (4) THE COUNT. A click on a community's own link sends one request to /t/community-click.txt with the arrival note and nothing else, the first click on a page only; the privacy notice's sentences on it say exactly that. (5) THE SUITES on the head you checked: check-guides.js, test.js, tools/test_*.py, tools/test_*.mjs, tools/simple_first_check.mjs. HOW TO READ THE LOOKUP: type the first letters under Facility Name and choose the name from the list that opens; Search with part of a name answers 'No Results!' even for a licensed place; two entries can carry one name (an earlier license holder, or the nursing home). A DIFFERENCE: where the source says otherwise, correct data/evanston-communities.json or data/evanston-records.json, rebuild (tools/build_hub.py, tools/build_records.py, build-guides.py), run the suites, push ONE commit to the branch of #580 and name every change in the verdict. A question of wording or layout is written down, not changed. RESULT: ops/reviews/evanston-directory-580.md: the head, the day and hour each source was read, for each page 'agrees' or what differed and what was done, and as its last line 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY' with the reason. Never a person's name (the State's record shows an administrator). ON A PASS take 580 out of controller/package/excluded (loopctl set controller/package/excluded with the list without 580), so that the day's cut carries it.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "community-pages-for-review-20261228",
+   "priority": 0,
+   "evidence": "Head 661b1314e24b8a2e3bf9d547f2b6b26c0fdab901 of claude/evanston-directory-20261228: check-guides.js 12695 of 12695, test.js 863 of 863, Simple First 383 of 383, all tools/test_* pass; a test merge with #573, #578 and #579 is clean and passes both suites. The license fields were read by two readers on 28 Dec and agree; the visit lists, the nursing homes' State records and the communities' own sites were read once.",
+   "expected_tour_acquisition_value": "The list and the record pages answer the searches of a family that is choosing; one wrong field about a named place would cost more than the pages can earn.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the verdict file stands with a last line that names the full head, and on a pass 580 is out of the excluded list before the cut.",
+   "status": "done",
+   "found_utc": "2026-12-28T03:45Z",
+   "result": "Release check of #580 at head 661b1314e24b done as a stranger: the four record pages and the 16 cards against the State's lookup (AL entries, the earlier Trulee entry, the LTC entries of all eight nursing homes, the Cook County AL list), Medicare's data by CCN and by city, HUD's assisted list, HACC and each community's own site, all read 28 Dec. Every field agrees; every own-site link opens on that place's page; the order, the one disclosure on the ten listed pages, and the count (one request on the first own-site click, origin-only referrer) hold; suites pass (12695/12695, 863/863, every tools test). Four wording notes written down, nothing changed. VERDICT: PASS; 580 taken out of controller/package/excluded.",
+   "verdicts": {
+    "580": "PASS at 661b1314e24b8a2e3bf9d547f2b6b26c0fdab901"
+   },
+   "sources": [
+    "llcs.dph.illinois.gov facility lookup",
+    "data.cms.gov 4pq5-n9py",
+    "HUD Multifamily Properties - Assisted",
+    "thehacc.org",
+    "ftp.ilga.gov 77 IAC 295 and 210 ILCS 9/32, 45/1-124",
+    "CMS QSO-20-01-NH"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/evanston-directory-580.md"
+   },
+   "done_utc": "2026-12-28T12:31Z",
+   "minutes": 18
   }
  ],
  "blocked": [],
@@ -50549,7 +50567,7 @@
   "picked": "none (outside the operating window only the monitoring pass is eligible)",
   "why": "Worked: night-watch monitoring pass (site 4/4 200, 0 tour requests, 0 org replies, no merges); stopped: time (operating window closed until 12:00Z); resume: window opens 2026-12-28T12:00Z"
  },
- "last_verified_action": "ACQ-1953 dropped 2026-12-28T09:16Z: Not needed: #307 is contained in #576, merged and live since 27 Dec 22:32Z. #307 is to be closed, not refreshed.",
+ "last_verified_action": "ACQ-1951 done 2026-12-28T12:31Z: Release check of #580 at head 661b1314e24b done as a stranger: the four record pages and the 16 cards against the State's lookup (AL entries, the earlier Trule…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51654,13 +51672,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdMR1d39zc8BJDZtYD",
-   "utc": "2026-12-28T12:12Z",
+   "utc": "2026-12-28T12:31Z",
    "since_utc": "2026-12-28T12:12Z",
    "stock_ready_start": 65,
    "time_s": {
-    "tasks": 41
+    "tasks": 1142
    },
-   "mark_utc": "2026-12-28T12:12:41Z"
+   "mark_utc": "2026-12-28T12:31:02Z",
+   "productive_min": 18,
+   "deliverables": [
+    "verification:ops/reviews/evanston-directory-580.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -62706,7 +62728,6 @@
     439,
     546,
     577,
-    580,
     581
    ],
    "superseded": [
