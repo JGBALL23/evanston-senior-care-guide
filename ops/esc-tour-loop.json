@@ -823,25 +823,6 @@
    "found_utc": "2026-12-28T21:39Z"
   },
   {
-   "id": "ACQ-1994",
-   "task": "Reader check of pull request #593 (the dated one-page price sheet; head bcaaf710c2cd when written; built on #581) under the review rules, by a session that did not write it. No reader check was queued for it. FIRST, as the pull request's own note says: the sheet copies the price page, and #590 changes two of that page's lines (Carrington at Lincolnwood's note and the name of its fee, Covenant's line), so bring #590's current head into this branch, set the fee label in tools/price_sheet.mjs to the page's, rebuild the PDF and run tools/test_price_sheet_pdf.py; without that the two cannot be cut into one package. THEN READ the rebuilt PDF: (1) every price line against that place's card on /senior-living-prices/ and against the page the price was read on; (2) the read date and the Good through date; (3) the count of places that print no care price against the page; (4) the not-the-total sentence and the questions, word for word from the page; (5) the default disclosure line word for word, and that the sheet names no place the disclosure policy's section 1 lists; (6) the link and the QR code open /help/ with the tag the pull request names; (7) one printed page, readable in black and white. Packet at ops/reviews/price-sheet-593.md with counts and verdict. ON PASS: take 593 off controller/package/excluded; task ACQ-1990 then waits only for the merge.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "priority": 1,
-   "key": "review:price-sheet-593",
-   "evidence": "PR #593, commit bcaaf71 (ESCG worker ACQ-1983). The work order asked for a reader check; at 21:38Z on 28 Dec 2026 the queue held none for #593. The pull request's own text says its test fails while the sheet and the page differ.",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
-   "done_when": "packet at ops/reviews/price-sheet-593.md with its counts and verdict, and on a pass 593 is out of the excluded list",
-   "deliverable": {
-    "type": "review_packet",
-    "ref": "ops/reviews/price-sheet-593.md"
-   },
-   "status": "ready",
-   "found_utc": "2026-12-28T21:39Z"
-  },
-  {
    "id": "ACQ-1995",
    "task": "Verify the corrections of commit abce356 on claude/record-prices-20261228 (merged into claude/town-record-pages-20261228 as 227db7f): the abuse icon sentences and Carrington's independent living fee, under the review rules.",
    "workstream": "acquisition",
@@ -855,6 +836,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-28T21:43Z"
+  },
+  {
+   "id": "ACQ-1996",
+   "task": "Verify the corrections of commits a3cf2b2 and f86501f on claude/price-sheet-20261228 (#593: the count sentence of the price sheet, and the sheet back to one page) under the review rules. ON PASS: take 593 off controller/package/excluded.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:price-sheet-593:f86501f",
+   "evidence": "commits a3cf2b2, f86501f",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-28T21:51Z"
   }
  ],
  "completed": [
@@ -51432,6 +51428,27 @@
    "result": "Reader agent checked ac0fdf0 on #586 (head ac0fdf0530c4558af1853a0db1ebbf7a8179fd8a). The diff touches the 4 named files, one line each, and each equals 8803717. Suites: check-guides 12709/0, test.js 863/863, test_find_help 91/0. git merge-tree with #590's head abce356 shows no conflict, and Carrington's line takes #590's corrected wording. Corrections verified. 586 is off controller/package/excluded; merge order: #586 after #590 or with it.",
    "done_utc": "2026-12-28T21:47Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1994",
+   "task": "Reader check of pull request #593 (the dated one-page price sheet; head bcaaf710c2cd when written; built on #581) under the review rules, by a session that did not write it. No reader check was queued for it. FIRST, as the pull request's own note says: the sheet copies the price page, and #590 changes two of that page's lines (Carrington at Lincolnwood's note and the name of its fee, Covenant's line), so bring #590's current head into this branch, set the fee label in tools/price_sheet.mjs to the page's, rebuild the PDF and run tools/test_price_sheet_pdf.py; without that the two cannot be cut into one package. THEN READ the rebuilt PDF: (1) every price line against that place's card on /senior-living-prices/ and against the page the price was read on; (2) the read date and the Good through date; (3) the count of places that print no care price against the page; (4) the not-the-total sentence and the questions, word for word from the page; (5) the default disclosure line word for word, and that the sheet names no place the disclosure policy's section 1 lists; (6) the link and the QR code open /help/ with the tag the pull request names; (7) one printed page, readable in black and white. Packet at ops/reviews/price-sheet-593.md with counts and verdict. ON PASS: take 593 off controller/package/excluded; task ACQ-1990 then waits only for the merge.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": 1,
+   "key": "review:price-sheet-593",
+   "evidence": "PR #593, commit bcaaf71 (ESCG worker ACQ-1983). The work order asked for a reader check; at 21:38Z on 28 Dec 2026 the queue held none for #593. The pull request's own text says its test fails while the sheet and the page differ.",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "packet at ops/reviews/price-sheet-593.md with its counts and verdict, and on a pass 593 is out of the excluded list",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/price-sheet-593.md"
+   },
+   "status": "done",
+   "found_utc": "2026-12-28T21:39Z",
+   "result": "Before the read, #590 was merged into #593 and the sheet's fee label set to the page's (f8471d3). The reader agent's packet ops/reviews/price-sheet-593.md: all 24 price lines, both dates, the questions, the default line, the link and the decoded QR code hold; one page, readable in black and white. One scope defect: the count sentence. Corrected with the reader's sentence word for word in a3cf2b2; f86501f brings the sheet back to one page, since a3cf2b2 had made it two (its message wrongly said 0 failures; corrected in f86501f's message). The verify task was added; 593 stays on the excluded list until it passes.",
+   "done_utc": "2026-12-28T21:51Z"
   }
  ],
  "blocked": [],
@@ -51442,7 +51459,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1992 done 2026-12-28T21:47Z: Reader agent checked ac0fdf0 on #586 (head ac0fdf0530c4558af1853a0db1ebbf7a8179fd8a). The diff touches the 4 named files, one line each, and each equals 880371…",
+ "last_verified_action": "ACQ-1994 done 2026-12-28T21:51Z: Before the read, #590 was merged into #593 and the sheet's fee label set to the page's (f8471d3). The reader agent's packet ops/reviews/price-sheet-593.md: all…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52547,7 +52564,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T21:47Z",
+   "utc": "2026-12-28T21:51Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
@@ -52560,13 +52577,14 @@
     "data:private table row recCjyzHmoYmdSYqa",
     "review_packet:ops/reviews/town-record-pages-591.md",
     "verification:ops/reviews/town-record-pages-591.md",
-    "verification:ops/reviews/family-help-notes-586.md"
+    "verification:ops/reviews/family-help-notes-586.md",
+    "review_packet:ops/reviews/price-sheet-593.md"
    ],
    "time_s": {
-    "tasks": 5632,
+    "tasks": 5835,
     "planning": 108
    },
-   "mark_utc": "2026-12-28T21:47:40Z",
+   "mark_utc": "2026-12-28T21:51:03Z",
    "productive_min": 40
   },
   "monitor": {
