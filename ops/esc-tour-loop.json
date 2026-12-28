@@ -93,8 +93,8 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-03T10:07Z",
-   "not_before_utc": "2026-12-28T15:00Z",
-   "note": "Titles and descriptions of both pages changed 29-30 Nov; the 28-day rule holds this until the Search Console reads after 28 Dec measure the first change."
+   "not_before_utc": "2026-12-29T15:00Z",
+   "note": "28 Dec 14:5xZ, cse_014eaiSdviUe66R3SS4pTtK5: recheck; no Search Console read dated after 28 Dec 15:00Z in the files yet (the 28-day window closes today). Postponed 24 hours (1st postponement). Earlier: titles and descriptions of both pages changed 29-30 Nov; the 28-day rule holds this until the Search Console reads after 28 Dec measure the first change."
   },
   {
    "id": "ACQ-515",
@@ -175,10 +175,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the worked example from the 2027 OPM Chicago table and the VA fact sheet, all suites pass, quotecheck FOUND, an independent reader's 'Corrections verified', and the PR in lanes search open_prs",
    "status": "waiting_on_data",
-   "not_before_utc": "2026-12-28T15:00Z",
+   "not_before_utc": "2026-12-29T15:00Z",
    "score": 3.0,
    "priority": 2,
-   "found_utc": "2026-12-10T05:17Z"
+   "found_utc": "2026-12-10T05:17Z",
+   "note": "28 Dec 14:5xZ, cse_014eaiSdviUe66R3SS4pTtK5: recheck; web search found no 2027 General Schedule locality tables from OPM (the opm.gov 2027 path refused the fetch with 403; only 2026 tables are listed). Postponed 24 hours."
   },
   {
    "id": "ACQ-837",
@@ -670,8 +671,8 @@
    "expected_tour_acquisition_value": "Nine decision-stage nursing home and hospital-discharge pages reach main in one merge. Pages of this kind brought 14 of 16 clicks in the week to 22 Dec.",
    "executor": "worker (research and preparation only)",
    "done_when": "the batch is in a review PR included in a package cut, or the cut records why it waits",
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-28T14:00Z",
+   "status": "ready",
+   "not_before_utc": null,
    "found_utc": "2026-12-27T20:00Z",
    "note": "27 Dec 22:3xZ, cse_014eaiSbZ8Q3oTBooDGhNwdH: a 24th page joined the branch, cook-county-senior-exemption-parent-died (f86db07, corrected a37af17, reviewed and corrections verified; packet ops/reviews/cook-county-senior-exemption-parent-died.md). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain cookcountyassessoril.gov, and the sourcing page names the Cook County Assessor, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the two SRC entries and the guide. Head now a37af17; test.js 853/853, check-guides 14631/0, simple_first 383/383. | 27 Dec 23:2xZ, cse_014eaiSbCEZCXtdGonSz9XaM: pages 25 and 26 joined the branch: social-security-payment-after-parent-died (fb8a61f, corrected f42a89b, 905c406) and nursing-home-social-security-payee-family (ea9f103, corrected 088955b), each reviewed and its corrections verified (packets under ops/reviews/). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain ssa.gov, and the sourcing page names the Social Security Administration, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the SSA SRC entries and the two guides. Head now 905c406; test.js 853/853, check-guides 14783/0, simple_first 383/383. Main has moved since the branch was cut (#576 merged): merge main and rebuild before opening. | 27 Dec 23:5xZ, cse_014eaiSbCEZCXtdGonSz9XaM: social-security-payment-after-parent-died gained the joint-account section (1a95825, corrected ab6dfcf, verified; GN 02408.615 added to its sources). Head now ab6dfcf; test.js 853/853, check-guides 14783/0, simple_first 383/383."
   },
@@ -51864,9 +51865,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdviUe66R3SS4pTtK5",
-   "utc": "2026-12-28T14:41Z",
+   "utc": "2026-12-28T14:43Z",
    "since_utc": "2026-12-28T14:41Z",
-   "stock_ready_start": 65
+   "stock_ready_start": 65,
+   "time_s": {
+    "tasks": 125
+   },
+   "mark_utc": "2026-12-28T14:43:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -90265,7 +90270,10 @@
    "recorded_by": "Claude, the audit session",
    "note": "Not written in this repository: the private table 'Strategy (private)', row recTL1fhIuC3X7SoK. Recorded here 2026-12-28T10:18Z.",
    "words": "In the private table, row recTL1fhIuC3X7SoK. Not here.",
-   "means": "THREE THINGS. (1) Read the row before planning any work or sending anything; it applies over every earlier row and entry. (2) The item cc-1228r is dropped and is never sent; cc-1228m and cc-1228t stay on hold. (3) A site pull request that adds two pages is on its way; it is merged only on a release check that ends 'VERDICT: PASS at <head>' for the head that is merged, and nothing about it is posted or sent before the row says so. What may be done, by whom and in what order is in the row: act on the row, not on this line."
+   "means": "THREE THINGS. (1) Read the row before planning any work or sending anything; it applies over every earlier row and entry. (2) The item cc-1228r is dropped and is never sent; cc-1228m and cc-1228t stay on hold. (3) A site pull request that adds two pages is on its way; it is merged only on a release check that ends 'VERDICT: PASS at <head>' for the head that is merged, and nothing about it is posted or sent before the row says so. What may be done, by whom and in what order is in the row: act on the row, not on this line.",
+   "applied": {
+    "worker": "2026-12-28T14:5xZ, cse_014eaiSdviUe66R3SS4pTtK5: row read. (2) cc-1228r already dropped in growth.json and NEXT.md; cc-1228m and cc-1228t remain on hold. (3) Release check ACQ-1957 stands ready; it waits for the PUBLICATION GATE (check-guides.js on head faf8b6e: 3 of 23 entries with one reader), and #581 stays in controller/package/excluded. Nothing posted or sent."
+   }
   }
  ],
  "strategy": {
