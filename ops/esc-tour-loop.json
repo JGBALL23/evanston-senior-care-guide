@@ -804,38 +804,34 @@
    "found_utc": "2026-12-28T20:50Z"
   },
   {
-   "id": "ACQ-1993",
-   "task": "Reader check of pull request #592 (/llms.txt and structured data; head 8acd8fca5b23 when written; built on #586's earlier head 2921d417) under the review rules, by a session that did not write it. No reader check was queued for it. READ: (1) every line of /llms.txt against the page it names: the title, the description and the read date are the page's own; the default disclosure line stands word for word; every link opens a built page; nothing in it ranks or recommends a place. (2) Every JSON-LD value on /senior-living-prices/ and on the four Evanston record pages against the visible text of the same page and against data/help-places.json and data/printed-prices.json; no field the page does not show; no price, offer, rating or review. (3) The one changed test in test.js and the six new checks in check-guides.js: each can fail. (4) The four points the pull request lists as not done as ordered: say for each whether it stands. (5) A trial merge with the current heads of #586 and #590, rebuilt: the structured data still equals the cards after #590's label changes. Packet at ops/reviews/answer-engines-592.md with counts and verdict. ON PASS: take 592 off controller/package/excluded.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "priority": 1,
-   "key": "review:answer-engines-592",
-   "evidence": "PR #592, commits 0056d64 and 8acd8fc (ESCG worker ACQ-1982). The work order asked for a reader check; at 21:38Z on 28 Dec 2026 the queue held none for #592.",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
-   "done_when": "packet at ops/reviews/answer-engines-592.md with its counts and verdict, and on a pass 592 is out of the excluded list",
-   "deliverable": {
-    "type": "review_packet",
-    "ref": "ops/reviews/answer-engines-592.md"
-   },
-   "status": "ready",
-   "found_utc": "2026-12-28T21:39Z"
-  },
-  {
-   "id": "ACQ-1995",
-   "task": "Verify the corrections of commit abce356 on claude/record-prices-20261228 (merged into claude/town-record-pages-20261228 as 227db7f): the abuse icon sentences and Carrington's independent living fee, under the review rules.",
+   "id": "ACQ-1997",
+   "task": "Verify commit 5dda3db on claude/record-prices-20261228 (the Evanston list's abuse icon sentence and its two new source lines) under the review rules.",
    "workstream": "acquisition",
    "lane": "build",
    "source": "followup",
    "priority": 1,
-   "key": "verify:town-record-pages-591:abce356",
-   "evidence": "commit abce356",
+   "key": "verify:town-record-pages-591:5dda3db",
+   "evidence": "commit 5dda3db",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker, independent reader (a reviewer agent with a fresh context)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T21:43Z"
+   "found_utc": "2026-12-28T21:55Z"
+  },
+  {
+   "id": "ACQ-1998",
+   "task": "Verify commit 203a7a4 on claude/answer-engines-20261228 (#592: the llms.txt summary sentence, and the merge of #586's head) under the review rules. ON PASS: take 592 off controller/package/excluded.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:answer-engines-592:203a7a4",
+   "evidence": "commit 203a7a4",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-28T21:55Z"
   }
  ],
  "completed": [
@@ -51456,6 +51452,48 @@
    },
    "done_utc": "2026-12-28T21:53Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1995",
+   "task": "Verify the corrections of commit abce356 on claude/record-prices-20261228 (merged into claude/town-record-pages-20261228 as 227db7f): the abuse icon sentences and Carrington's independent living fee, under the review rules.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:town-record-pages-591:abce356",
+   "evidence": "commit abce356",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T21:43Z",
+   "result": "Reader check of abce356: the record pages' abuse icon sentence, the new Medicare.gov source line and Carrington's independent living line were verified. Reopened: the Evanston list's sentence, whose second criterion was not the memo's and which cited no source. Fixed in 5dda3db: the sentence now says only what both sources say and names the memo, and Medicare.gov and QSO-20-01-NH are added to the list's sources (both answer 200). Merged into #591 as 6804984; test.js 863/863, check-guides 12709/0. Verification task added.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/town-record-pages-591.md"
+   },
+   "done_utc": "2026-12-28T21:55Z"
+  },
+  {
+   "id": "ACQ-1993",
+   "task": "Reader check of pull request #592 (/llms.txt and structured data; head 8acd8fca5b23 when written; built on #586's earlier head 2921d417) under the review rules, by a session that did not write it. No reader check was queued for it. READ: (1) every line of /llms.txt against the page it names: the title, the description and the read date are the page's own; the default disclosure line stands word for word; every link opens a built page; nothing in it ranks or recommends a place. (2) Every JSON-LD value on /senior-living-prices/ and on the four Evanston record pages against the visible text of the same page and against data/help-places.json and data/printed-prices.json; no field the page does not show; no price, offer, rating or review. (3) The one changed test in test.js and the six new checks in check-guides.js: each can fail. (4) The four points the pull request lists as not done as ordered: say for each whether it stands. (5) A trial merge with the current heads of #586 and #590, rebuilt: the structured data still equals the cards after #590's label changes. Packet at ops/reviews/answer-engines-592.md with counts and verdict. ON PASS: take 592 off controller/package/excluded.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": 1,
+   "key": "review:answer-engines-592",
+   "evidence": "PR #592, commits 0056d64 and 8acd8fc (ESCG worker ACQ-1982). The work order asked for a reader check; at 21:38Z on 28 Dec 2026 the queue held none for #592.",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "packet at ops/reviews/answer-engines-592.md with its counts and verdict, and on a pass 592 is out of the excluded list",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/answer-engines-592.md"
+   },
+   "status": "done",
+   "found_utc": "2026-12-28T21:39Z",
+   "result": "Reader agent packet ops/reviews/answer-engines-592.md: Verdict publish-ready after corrections. llms.txt titles, descriptions and links hold; the JSON-LD equals the cards before and after a trial merge with #586 and #590; the changed test and the six checks can fail; the four not-done points stand. One correction: the summary sentence's scope (every licensed place; a price for each). Applied with the reader's sentence word for word in 203a7a4, with #586's head ac0fdf0 merged in. Test gaps the reader listed are left open (packet). Verification task added; 592 stays excluded until it passes.",
+   "done_utc": "2026-12-28T21:55Z"
   }
  ],
  "blocked": [],
@@ -51466,7 +51504,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1996 done 2026-12-28T21:53Z: A reader agent checked a3cf2b2 and f86501f at head f86501f. The count sentence holds: 23 places, 12 with a price, 11 without, all 11 in the 17 towns, and none …",
+ "last_verified_action": "ACQ-1993 done 2026-12-28T21:55Z: Reader agent packet ops/reviews/answer-engines-592.md: Verdict publish-ready after corrections. llms.txt titles, descriptions and links hold; the JSON-LD equal…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52571,7 +52609,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T21:53Z",
+   "utc": "2026-12-28T21:55Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
@@ -52586,13 +52624,15 @@
     "verification:ops/reviews/town-record-pages-591.md",
     "verification:ops/reviews/family-help-notes-586.md",
     "review_packet:ops/reviews/price-sheet-593.md",
-    "verification:ops/reviews/price-sheet-593.md"
+    "verification:ops/reviews/price-sheet-593.md",
+    "verification:ops/reviews/town-record-pages-591.md",
+    "review_packet:ops/reviews/answer-engines-592.md"
    ],
    "time_s": {
-    "tasks": 5958,
+    "tasks": 6085,
     "planning": 108
    },
-   "mark_utc": "2026-12-28T21:53:06Z",
+   "mark_utc": "2026-12-28T21:55:13Z",
    "productive_min": 42
   },
   "monitor": {
