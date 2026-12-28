@@ -26183,6 +26183,10 @@ GUIDES = [
         # "and", as the Supportive Living guide's footnote joins two; each date
         # stays as read. 22 Dec 2026 (ACQ-1542, re-cut of #461 on main d35d50f):
         # Elderwerks' line, read that day, is the third.
+        # 28 Dec 2026 (ESCG worker ACQ-1979): the SHIP sentence now gives
+        # 847-933-8252, which the Village's Health and Human Services department
+        # confirmed to the guide that day in answer to its note on the mismatch
+        # between the SHIP page's printed number and its tap-to-call link.
         "figures_except": ("North Shore Senior Center&rsquo;s, read on 18 December 2026, "
                            "the Illinois Department of Public Health&rsquo;s "
                            "complaint hotline hours, read on 19 December 2026, "
@@ -26334,10 +26338,14 @@ GUIDES = [
                 "<p><strong>Medicare counseling (SHIP).</strong> The Village "
                 "says &ldquo;The Senior Health Insurance Program (SHIP) provides "
                 "free, year-round health insurance counseling and community "
-                "education for Medicare beneficiaries.&rdquo; Its SHIP page prints "
-                "847-933-8252 to schedule a session, while the page&rsquo;s "
-                "tap-to-call link and the Village&rsquo;s other Human Services "
-                "pages use 847-933-8208.</p>",
+                "education for Medicare beneficiaries.&rdquo; To schedule a "
+                "session, call <a href=\"tel:+18479338252\">847-933-8252</a>: "
+                "the Village&rsquo;s Health and Human Services department "
+                "confirmed to this guide on 28 December 2026 that this is the "
+                "number for a SHIP appointment. Until the Village updates its "
+                "page, the SHIP page&rsquo;s own tap-to-call link dials "
+                "847-933-8208, the number its other Human Services pages give, "
+                "so dial 847-933-8252 yourself.</p>",
                 "<p><strong>Niles Township.</strong> The township&rsquo;s own "
                 "answer to which communities it covers begins &ldquo;Serving "
                 "Skokie, Lincolnwood, Golf&rdquo;. Its Social Services Office is "
