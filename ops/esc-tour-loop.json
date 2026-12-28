@@ -724,22 +724,6 @@
    "found_utc": "2026-12-28T03:45Z"
   },
   {
-   "id": "ACQ-1955",
-   "task": "PART A FIRST, NEEDED FOR PULL REQUEST #581: SECOND READING OF THE STATE'S LONG TERM CARE FACTS OF SIX ENTRIES, from the form in private row recVKap52QaGz1zQE (two places licensed for sheltered care only, read in full; the sheltered care beds and the program field on the nursing home record of four campuses; whether a third place in the 17 towns licenses sheltered care only). Your own reading is written before you open the data file. ENTER IT as the row says: one commit on the branch claude/family-help-20261228 (data/help-places.json: ltc_by of four entries, read_by of two), rebuild, run the suites; no check is edited. RESULT of part A: a row of the private table titled 'SECOND READING 28 Dec: long term care facts of six entries', with the hash of your commit; here counts only. THEN PART B, as before and not needed for the launch: READ THE STATE'S LONG TERM CARE RECORD OF EACH NURSING HOME IN THE SERVICE AREA (those on Medicare's list in the private table of communities; Evanston's eight are done): beds licensed as skilled nursing, intermediate care and sheltered care; whether the record lists an Alzheimer's Special Care Program; license dates; facility status. Same lookup, facility type Long Term Care Facility; choose the name from the list that opens while typing. No person's name is copied. Result of part B as a row of the private table titled 'LONG TERM CARE RECORDS: 28 Dec', one line per home; the audit session copies it into the table of communities.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "key": "ltc-state-records-20261228",
-   "priority": 1,
-   "evidence": "Read 28 Dec for Evanston: two of eight homes hold sheltered care beds (a State license for personal care that the assisted living record does not show), and one lists an Alzheimer's program that is not on its assisted living record. Read 28 Dec, once, for the service area: two places hold a long term care license for sheltered care only and are on the list of pull request #581 under its one rule; their records and the campus facts of four entries wait for a second reader.",
-   "expected_tour_acquisition_value": "Every answer to a family and every list page rests on which license covers which rooms; today that is known for Evanston only.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "part A: the six entries have a second reading entered in one commit and the result row stands. Part B: each nursing home of the service area has its State beds by kind, the program field and the license dates in its result row, with the day read.",
-   "status": "ready",
-   "found_utc": "2026-12-28T06:24Z",
-   "note": "28 Dec 2026: part A done by cse_014eaiSdMR1d39zc8BJDZtYD: 6 entries read a second time from the State's lookup; 5 agree, 1 campus tie not confirmed and removed; no third sheltered-care-only place in the 17 towns; commit faf8b6e on claude/family-help-20261228; private row recmxFSVxI4GgTh2n. Part B (the other nursing homes of the service area) remains."
-  },
-  {
    "id": "ACQ-1956",
    "task": "A GUIDE: WHAT 'SHELTERED CARE' IS IN ILLINOIS, AND HOW IT DIFFERS FROM ASSISTED LIVING AND A NURSING HOME. For a family that is shown an apartment described as assisted living and finds no assisted living license for it. From the law and the rules, opened that day: the Nursing Home Care Act's definition (210 ILCS 45/1-124: maintenance and personal care), 77 Ill. Adm. Code 330, the Assisted Living and Shared Housing Act and 77 Ill. Adm. Code 295; where each license shows in the State's lookup; who inspects and how often; who can pay; what to ask on a visit ('which license covers this apartment?'). No community is named. First look for people's own words for it on a results page; if nobody asks it in any form, fold the answer into the guide on the levels of care and say so.",
    "workstream": "acquisition",
@@ -50569,6 +50553,33 @@
    },
    "done_utc": "2026-12-28T12:48Z",
    "minutes": 17
+  },
+  {
+   "id": "ACQ-1955",
+   "task": "PART A FIRST, NEEDED FOR PULL REQUEST #581: SECOND READING OF THE STATE'S LONG TERM CARE FACTS OF SIX ENTRIES, from the form in private row recVKap52QaGz1zQE (two places licensed for sheltered care only, read in full; the sheltered care beds and the program field on the nursing home record of four campuses; whether a third place in the 17 towns licenses sheltered care only). Your own reading is written before you open the data file. ENTER IT as the row says: one commit on the branch claude/family-help-20261228 (data/help-places.json: ltc_by of four entries, read_by of two), rebuild, run the suites; no check is edited. RESULT of part A: a row of the private table titled 'SECOND READING 28 Dec: long term care facts of six entries', with the hash of your commit; here counts only. THEN PART B, as before and not needed for the launch: READ THE STATE'S LONG TERM CARE RECORD OF EACH NURSING HOME IN THE SERVICE AREA (those on Medicare's list in the private table of communities; Evanston's eight are done): beds licensed as skilled nursing, intermediate care and sheltered care; whether the record lists an Alzheimer's Special Care Program; license dates; facility status. Same lookup, facility type Long Term Care Facility; choose the name from the list that opens while typing. No person's name is copied. Result of part B as a row of the private table titled 'LONG TERM CARE RECORDS: 28 Dec', one line per home; the audit session copies it into the table of communities.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "ltc-state-records-20261228",
+   "priority": 1,
+   "evidence": "Read 28 Dec for Evanston: two of eight homes hold sheltered care beds (a State license for personal care that the assisted living record does not show), and one lists an Alzheimer's program that is not on its assisted living record. Read 28 Dec, once, for the service area: two places hold a long term care license for sheltered care only and are on the list of pull request #581 under its one rule; their records and the campus facts of four entries wait for a second reader.",
+   "expected_tour_acquisition_value": "Every answer to a family and every list page rests on which license covers which rooms; today that is known for Evanston only.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "part A: the six entries have a second reading entered in one commit and the result row stands. Part B: each nursing home of the service area has its State beds by kind, the program field and the license dates in its result row, with the day read.",
+   "status": "done",
+   "found_utc": "2026-12-28T06:24Z",
+   "note": "28 Dec 2026: part A done by cse_014eaiSdMR1d39zc8BJDZtYD: 6 entries read a second time from the State's lookup; 5 agree, 1 campus tie not confirmed and removed; no third sheltered-care-only place in the 17 towns; commit faf8b6e on claude/family-help-20261228; private row recmxFSVxI4GgTh2n. Part B (the other nursing homes of the service area) remains.",
+   "result": "Part A was done earlier by cse_014eaiSdMR1d39zc8BJDZtYD (commit faf8b6e). Part B done 28 Dec 2026: the State's long term care record of every nursing home on Medicare's list in the 16 towns outside Evanston was read (19 homes, 20 records, Lake and Cook lists of the State's facility lookup), with beds by kind, the Alzheimer's Special Care Program field, license blocks with the one in force on 28 Dec, and facility status. Counts: 2 homes list the program; 1 more holds sheltered care beds (2); 4 hold intermediate care beds; 6 have a Conditional block in force; 1 shows no block covering 14-31 Dec 2026; 1 address has two records after a change of ownership. One reader; no person's name copied. Values in private row recECkj4O2ebuwUrx.",
+   "sources": [
+    "llcs.dph.illinois.gov/s/facility-lookup"
+   ],
+   "lesson": "The lookup can be read with a scripted browser: choose the type and county, page the results, open View Details, then the License Information tab. Capture the whole survey list if the newest yearly survey is needed.",
+   "deliverable": {
+    "type": "data",
+    "ref": "private row recECkj4O2ebuwUrx"
+   },
+   "done_utc": "2026-12-28T13:11Z",
+   "minutes": 21
   }
  ],
  "blocked": [],
@@ -50579,7 +50590,7 @@
   "picked": "ACQ-1951 done; ACQ-1950 done; ACQ-1955 part A done, part B ready; ACQ-515 recheck postponed to 2027-01-04",
   "why": "Worked: #580 release check PASS at 661b1314e24b (taken out of the package exclusions); second readings for #581 entered (48c4692, faf8b6e), gate red on 3 entries for the audit session; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1950 done 2026-12-28T12:48Z: Second reading of the own sites of the 26 places of #581, made apart from the first by four fresh-context readers (12:32Z-12:39Z), then compared with the branc…",
+ "last_verified_action": "ACQ-1955 done 2026-12-28T13:11Z: Part A was done earlier by cse_014eaiSdMR1d39zc8BJDZtYD (commit faf8b6e). Part B done 28 Dec 2026: the State's long term care record of every nursing home on M…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51684,13 +51695,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe4Kdj7gPcYiqPQZqF",
-   "utc": "2026-12-28T12:57Z",
+   "utc": "2026-12-28T13:11Z",
    "since_utc": "2026-12-28T12:49Z",
    "stock_ready_start": 65,
-   "current": {
-    "what": "ACQ-1955",
-    "since_utc": "2026-12-28T12:50Z"
-   }
+   "productive_min": 21,
+   "deliverables": [
+    "data:private row recECkj4O2ebuwUrx"
+   ],
+   "time_s": {
+    "tasks": 1332
+   },
+   "mark_utc": "2026-12-28T13:11:12Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
