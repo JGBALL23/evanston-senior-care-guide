@@ -2092,6 +2092,9 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-112.htm'),
     "ilcs_nh_2_104_1": ('Nursing Home Care Act, 210 ILCS 45/2-104.1 \u2014 resident evaluations after a transfer that follows a suspension or revocation',
                         'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-104.1.htm'),
+    # read on ftp.ilga.gov 28 Dec 2026 (ESCG worker, build order 3 row 40).
+    "ilcs_nh_2_104_2": ('Nursing Home Care Act, 210 ILCS 45/2-104.2 \u2014 do-not-resuscitate orders, the POLST form and potential health care surrogates',
+                        'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-104.2.htm'),
     "ilcs_al_145": ('Assisted Living and Shared Housing Act, 210 ILCS 9/145 \u2014 conversion of facilities',
                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K145.htm'),
     "iac_al_6030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6030 \u2014 resident\u2019s representative in assisted living',
@@ -6780,7 +6783,8 @@ GUIDES = [
                         "ilaging_legal_assistance", "idph_poa_form",
                         "lac_how_we_help", "lac_eligible",
                         "ilcs_sos_34", "ilcs_poa_4_5_1", "ilcs_poa_4_10",
-                        "ilcs_probate_4_3", "ilcs_hcsa_20", "ilcs_hcsa_25"),
+                        "ilcs_probate_4_3", "ilcs_hcsa_20", "ilcs_hcsa_25",
+                        "ilcs_nh_2_104_2"),
         "body": [
             ("The four advance directives Illinois recognizes", [
                 "<p>The Illinois Department of Public Health describes four "
@@ -6913,6 +6917,33 @@ GUIDES = [
                 "treatment is carried out, &ldquo;at least one other qualified health "
                 "care practitioner must concur&rdquo; that your parent lacks "
                 "decisional capacity.</p>",
+                # 28 Dec 2026 (ESCG worker): the reader's recommended additions
+                # (755 ILCS 40/20(c), (e); 40/25(g)) and build order 3 row 40
+                # (210 ILCS 45/2-104.2(b)), read the same day on ftp.ilga.gov.
+                "<p>The same rule applies to the qualifying condition itself: the "
+                "attending physician documents it in writing in the medical record, "
+                "and under Section 20 &ldquo;The written concurrence of another "
+                "qualified health care practitioner is also required.&rdquo; Once a "
+                "surrogate is identified, Section 25 has the facility give that "
+                "person written information, including the name of the attending "
+                "physician and the date of the determination. And if your parent "
+                "objects to a surrogate chosen this way (one who is not a "
+                "court-appointed guardian), or to that surrogate&rsquo;s decision, "
+                "Section 20 says &ldquo;then the provisions of this Act shall not "
+                "apply&rdquo;.</p>",
+                "<p><strong>If your parent moves into a nursing home without a Power "
+                "of Attorney for Health Care or a guardian</strong>, the Nursing Home "
+                "Care Act gives them a chance to say ahead of time whom they would want. Under "
+                "Section 2-104.2, within 30 days after admission the home must give "
+                "written notice of their &ldquo;right to provide the name of one or "
+                "more potential health care surrogates that a treating physician "
+                "should consider&rdquo;, with a form of declaration. The signed "
+                "declaration goes into the clinical record. It is not a Power of "
+                "Attorney: the Act says it &ldquo;shall be used only for informational "
+                "purposes in the selection of a surrogate pursuant to the Health Care "
+                "Surrogate Act.&rdquo; If your parent can still sign a Power of "
+                "Attorney for Health Care, that remains the way to choose the "
+                "decision-maker.</p>",
                 "<p>That order has real limits built into it, too. A surrogate <strong>cannot</strong> tell your parent&rsquo;s health care professional to withdraw or withhold life-sustaining treatment unless your parent has a qualifying condition &mdash; a terminal condition, permanent unconsciousness, or an incurable or irreversible condition. A surrogate other than a court-appointed guardian also cannot consent to electroconvulsive therapy, psychotropic medication, or admission to a mental health facility; a surrogate may petition a court for those. A Power of Attorney for Health Care is what lets your parent choose their own decision-maker instead of relying on this default order.</p>",
             ]),
             ("The living will and the POLST answer narrower questions", [
