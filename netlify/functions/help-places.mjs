@@ -649,7 +649,7 @@ export const PLACES = [
   "price": {
    "assisted": [
     7100,
-    "studio; its page says care options and rates vary with individual needs"
+    "studio, care charges extra"
    ],
    "memory": [
     9100,
