@@ -817,21 +817,6 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-28T21:55Z"
-  },
-  {
-   "id": "ACQ-1998",
-   "task": "Verify commit 203a7a4 on claude/answer-engines-20261228 (#592: the llms.txt summary sentence, and the merge of #586's head) under the review rules. ON PASS: take 592 off controller/package/excluded.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "priority": 1,
-   "key": "verify:answer-engines-592:203a7a4",
-   "evidence": "commit 203a7a4",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-28T21:55Z"
   }
  ],
  "completed": [
@@ -51494,6 +51479,28 @@
    "found_utc": "2026-12-28T21:39Z",
    "result": "Reader agent packet ops/reviews/answer-engines-592.md: Verdict publish-ready after corrections. llms.txt titles, descriptions and links hold; the JSON-LD equals the cards before and after a trial merge with #586 and #590; the changed test and the six checks can fail; the four not-done points stand. One correction: the summary sentence's scope (every licensed place; a price for each). Applied with the reader's sentence word for word in 203a7a4, with #586's head ac0fdf0 merged in. Test gaps the reader listed are left open (packet). Verification task added; 592 stays excluded until it passes.",
    "done_utc": "2026-12-28T21:55Z"
+  },
+  {
+   "id": "ACQ-1998",
+   "task": "Verify commit 203a7a4 on claude/answer-engines-20261228 (#592: the llms.txt summary sentence, and the merge of #586's head) under the review rules. ON PASS: take 592 off controller/package/excluded.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:answer-engines-592:203a7a4",
+   "evidence": "commit 203a7a4",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T21:55Z",
+   "result": "A reader agent checked 203a7a4. The llms.txt summary sentence copies the list rule of /help/ and /senior-living-prices/ word for word, and data/help-places.json matches it. The merge of #586's head leaves the structured data equal to the 26 cards and to the four record pages. A clean rebuild shows no diff; test.js 863/863, check-guides 12715/0. Corrections verified. 592 is off controller/package/excluded. llms.txt goes live with or after #581. Two disclosure points are held in private row rec98rVz6W9bX5E5c.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/answer-engines-592.md"
+   },
+   "done_utc": "2026-12-28T21:58Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -51504,7 +51511,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1993 done 2026-12-28T21:55Z: Reader agent packet ops/reviews/answer-engines-592.md: Verdict publish-ready after corrections. llms.txt titles, descriptions and links hold; the JSON-LD equal…",
+ "last_verified_action": "ACQ-1998 done 2026-12-28T21:58Z: A reader agent checked 203a7a4. The llms.txt summary sentence copies the list rule of /help/ and /senior-living-prices/ word for word, and data/help-places.jso…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52609,7 +52616,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T21:55Z",
+   "utc": "2026-12-28T21:58Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
@@ -52626,14 +52633,15 @@
     "review_packet:ops/reviews/price-sheet-593.md",
     "verification:ops/reviews/price-sheet-593.md",
     "verification:ops/reviews/town-record-pages-591.md",
-    "review_packet:ops/reviews/answer-engines-592.md"
+    "review_packet:ops/reviews/answer-engines-592.md",
+    "verification:ops/reviews/answer-engines-592.md"
    ],
    "time_s": {
-    "tasks": 6085,
+    "tasks": 6276,
     "planning": 108
    },
-   "mark_utc": "2026-12-28T21:55:13Z",
-   "productive_min": 42
+   "mark_utc": "2026-12-28T21:58:24Z",
+   "productive_min": 45
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -63919,8 +63927,7 @@
     439,
     546,
     577,
-    591,
-    592
+    591
    ],
    "superseded": [
     90,
