@@ -149,3 +149,15 @@ Recommended additions (not defects; apply as Improve, verify in a later session)
 Quotations checked: 2. Claims scope-checked: 9. Scope defects: 0. Corrections required: 0.
 Corrections verified
 Reader: agent in cse_014eaiSe4Kdj7gPcYiqPQZqF
+
+## Reader check 2026-12-28
+
+Commit 446de1b on claude/levels-sheltered-care-20261228. quotecheck: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 11 cited pages, 0 unreadable.
+
+- "Some campuses hold sheltered care beds beside a nursing home, and the assisted living law says a facility licensed under the Nursing Home Care Act “may convert distinct parts of the facility to assisted living”, so one campus can hold more than one license." Source: 210 ILCS 9/10, "Assisted living establishment" ... "does not mean any of the following: ... (2) A long term care facility licensed under the Nursing Home Care Act, ... However, a facility licensed under any of those Acts may convert distinct parts of the facility to assisted living. If the facility elects to do so, the facility shall retain the Certificate of Need for its nursing and sheltered care beds that were converted." Quotation FOUND character-exact. Same scope: the source's "any of those Acts" includes the Nursing Home Care Act, and the guide names only that Act (a narrower, correct subset); Illinois; "may" kept as permission, not stated as what every campus does. "One campus can hold more than one license" follows from a converted distinct part becoming an assisted living establishment beside the remaining nursing home license, and matches the linked inspection-records page ("One campus can hold more than one license."). The following advice ("ask which license covers it") is right for an Illinois family touring a campus. Same.
+- Sources entry added: "Nursing Home Care Act, 210 ILCS 45/1-113 — "Facility" or "long-term care facility"", https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-113.htm. Source as read today (ftp.ilga.gov mirror, same text): Sec. 1-113. ""Facility" or "long-term care facility" means a private home, institution, building, residence, or any other place, ... which provides, through its ownership or management, personal care, sheltered care or nursing for 3 or more persons, not related to the applicant or owner by blood or marriage." Title in the entry matches the section heading character for character; it now supports "It is licensed under a different Illinois law, the Nursing Home Care Act". Same scope (Illinois). Same.
+- Unchanged by the commit and still holding: link /guides/check-illinois-inspection-records/ present on origin/main; footer "Every figure on this page was read ... on 18 October 2026, except the shared housing definition ..., read on 25 December 2026" (the new clause adds no figure).
+
+Both recommended additions of the earlier review are applied as suggested. Quotations checked: 12. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSe4Kdj7gPcYiqPQZqF
