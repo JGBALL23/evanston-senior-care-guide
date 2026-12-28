@@ -313,3 +313,4 @@ Independent reader, a fresh clone at /tmp/reader-town-record-pages-591-x (claude
 - Recommended addition (Improve; not a defect). The list tells a family to look for the icon but not whom to call about suspected abuse. Medicare.gov, Preventing abuse in nursing homes, third paragraph, says: "If you feel that you, or someone you know, has been abused, please contact your state survey agency. If there is an emergency, including a suspected crime, you should call 911 or your local emergency number immediately." Its scope is any nursing home resident, or someone who knows one, in any state. For Evanston the state survey agency is the Illinois Department of Public Health, and a later session must check its complaint line before adding it.
 
 Corrections verified
+Reader: agent in cse_014eaiSbXJGWfE9fgJPgjFk3. Corrections verified at 5dda3db (third check). All corrections of this packet are verified; open only C7 (publish with or after #581) and the recommended additions.

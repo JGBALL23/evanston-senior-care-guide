@@ -802,21 +802,6 @@
    "not_before_utc": "2026-12-29T14:00Z",
    "waiting_for": "#593 merged and the PDF live (GET answers 200)",
    "found_utc": "2026-12-28T20:50Z"
-  },
-  {
-   "id": "ACQ-1997",
-   "task": "Verify commit 5dda3db on claude/record-prices-20261228 (the Evanston list's abuse icon sentence and its two new source lines) under the review rules.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "priority": 1,
-   "key": "verify:town-record-pages-591:5dda3db",
-   "evidence": "commit 5dda3db",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-28T21:55Z"
   }
  ],
  "completed": [
@@ -51501,6 +51486,27 @@
    },
    "done_utc": "2026-12-28T21:58Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1997",
+   "task": "Verify commit 5dda3db on claude/record-prices-20261228 (the Evanston list's abuse icon sentence and its two new source lines) under the review rules.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:town-record-pages-591:5dda3db",
+   "evidence": "commit 5dda3db",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T21:55Z",
+   "result": "A reader agent checked 5dda3db. The Evanston list's abuse icon sentence matches Medicare.gov's Preventing abuse page and CMS memo QSO-20-01-NH in scope; both source lines answer 200; the rebuild is identical. Corrections verified. Every correction of ops/reviews/town-record-pages-591.md is now verified. Open: C7 (#590 and #591 publish with or after #581); #591 stays a held draft (private row recczAAau8nywkepd). Recommended additions are not applied: second probationary license, earlier-holder notes, Vi, Montclair, Lincolnwood sheltered beds, and whom to call about abuse (IDPH complaint line, to be confirmed).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/town-record-pages-591.md"
+   },
+   "done_utc": "2026-12-28T21:58Z"
   }
  ],
  "blocked": [],
@@ -51511,7 +51517,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1998 done 2026-12-28T21:58Z: A reader agent checked 203a7a4. The llms.txt summary sentence copies the list rule of /help/ and /senior-living-prices/ word for word, and data/help-places.jso…",
+ "last_verified_action": "ACQ-1997 done 2026-12-28T21:58Z: A reader agent checked 5dda3db. The Evanston list's abuse icon sentence matches Medicare.gov's Preventing abuse page and CMS memo QSO-20-01-NH in scope; both s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52634,13 +52640,14 @@
     "verification:ops/reviews/price-sheet-593.md",
     "verification:ops/reviews/town-record-pages-591.md",
     "review_packet:ops/reviews/answer-engines-592.md",
-    "verification:ops/reviews/answer-engines-592.md"
+    "verification:ops/reviews/answer-engines-592.md",
+    "verification:ops/reviews/town-record-pages-591.md"
    ],
    "time_s": {
-    "tasks": 6276,
+    "tasks": 6293,
     "planning": 108
    },
-   "mark_utc": "2026-12-28T21:58:24Z",
+   "mark_utc": "2026-12-28T21:58:41Z",
    "productive_min": 45
   },
   "monitor": {
