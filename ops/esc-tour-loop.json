@@ -691,7 +691,10 @@
    "done_when": "the verdict file stands with a last line that names the full head, and on a pass 581 is out of the excluded list.",
    "status": "ready",
    "found_utc": "2026-12-28T11:15Z",
-   "note": "28 Dec 15:5xZ, cse_014eaiSdviUe66R3SS4pTtK5 (ACQ-1968; this session made the gate reading, so it may not make this check): the head to check is now af47ce97cbcc on claude/family-help-gate-20261228 (faf8b6e plus one commit: Montclair corrected to its own pricing and contact pages and marked). The gate still fails on 2 of 23: Covenant Living of Northbrook (its site never shows Axelson or 2195 Foxglove Dr; no active nursing home license at that address on the State's lookup, an active one nearby that the site does not name) and Belmont Village Glenview (independent living on this campus not shown on its page). Both need a reading that a source settles (for example the campus fields corrected to what the sources show) before this check can start; the Montclair values set by af47ce9 are among those to read again here."
+   "note": "28 Dec 15:5xZ, cse_014eaiSdviUe66R3SS4pTtK5 (ACQ-1968; this session made the gate reading, so it may not make this check): the head to check is now af47ce97cbcc on claude/family-help-gate-20261228 (faf8b6e plus one commit: Montclair corrected to its own pricing and contact pages and marked). The gate still fails on 2 of 23: Covenant Living of Northbrook (its site never shows Axelson or 2195 Foxglove Dr; no active nursing home license at that address on the State's lookup, an active one nearby that the site does not name) and Belmont Village Glenview (independent living on this campus not shown on its page). Both need a reading that a source settles (for example the campus fields corrected to what the sources show) before this check can start; the Montclair values set by af47ce9 are among those to read again here. | 28 Dec 16:0xZ, cse_014eaiSdviUe66R3SS4pTtK5: SUPERSEDES the line above. Head to check: 04f7a1cbab60aeb72c507e11e70c580c3ba36854 on claude/family-help-gate-20261228 (faf8b6e + af47ce9 Montclair corrected and marked + 04f7a1c Covenant and Belmont marked, Belmont's campus line set to [] as its page shows). check-guides.js 12709/0: the PUBLICATION GATE passes. Read again in this check: the Montclair prices and contact page; Covenant's address (site 2625 Techny Road vs the State's 2195 Foxglove Dr, entry keeps the State's) and phone (site (847) 480-6380 front desk vs the State's (847) 480-6350); Montclair's phone (site 847-410-7369 vs the State's); Belmont's campus line. If it passes, the head merged into #581 or #581 re-pointed is the supervising session's step.",
+   "not_run": [
+    "cse_014eaiSdviUe66R3SS4pTtK5"
+   ]
   },
   {
    "id": "ACQ-1958",
@@ -50792,10 +50795,10 @@
    "score": 10.0,
    "status": "done",
    "found_utc": "2026-12-28T15:18Z",
-   "result": "Second reading of the three entries holding #581's gate, by a fresh-context reader agent, the key differences re-read by me in a browser (28 Dec). Montclair (Morton Grove): own site opens; address agrees; its pricing page prints assisted living from $4,800 a month and memory care from $7,700 a month (studios, community fee $5,500) and it has a contact page, where the data had none -> corrected and marked (one commit af47ce9 on new branch claude/family-help-gate-20261228, cut from faf8b6e). Covenant Living of Northbrook (Axelson): NOT marked: its site prints 2625 Techny Road and never Axelson or the State's 2195 Foxglove Dr; the State's lookup (llcs.dph.illinois.gov facility lookup) shows only an inactive nursing home record at that address and an active one nearby (Brandel Health and Rehab, Covenant licensee, same phone) that the site does not name, so 'a nursing home with its own license' on the campus is not shown by a source. Belmont Village Glenview: NOT marked: all fields agree except that independent living at this campus is not shown on its page. Suites at af47ce9: test.js 863/863, check-guides 12708/1 (gate: 2 of 23 by design), test_find_help 89/89, Simple First 387/387. The gate still fails; ACQ-1957 now names this head and the two open entries.",
+   "result": "Second reading of the three entries holding #581's gate, by a fresh-context reader agent, the key differences re-read by me in a browser (28 Dec). Montclair (Morton Grove): own site opens; address agrees; its pricing page prints assisted living from $4,800 a month and memory care from $7,700 a month (studios, community fee $5,500) and it has a contact page, where the data had none -> corrected and marked (one commit af47ce9 on new branch claude/family-help-gate-20261228, cut from faf8b6e). Covenant Living of Northbrook (Axelson): NOT marked: its site prints 2625 Techny Road and never Axelson or the State's 2195 Foxglove Dr; the State's lookup (llcs.dph.illinois.gov facility lookup) shows only an inactive nursing home record at that address and an active one nearby (Brandel Health and Rehab, Covenant licensee, same phone) that the site does not name, so 'a nursing home with its own license' on the campus is not shown by a source. Belmont Village Glenview: NOT marked: all fields agree except that independent living at this campus is not shown on its page. Suites at af47ce9: test.js 863/863, check-guides 12708/1 (gate: 2 of 23 by design), test_find_help 89/89, Simple First 387/387. The gate still fails; ACQ-1957 now names this head and the two open entries. UPDATE 16:0xZ: Covenant and Belmont then marked in 04f7a1c (Covenant's own-site facts, contact page and price, agree; Belmont's campus set to [] as its page shows); the gate passes.",
    "deliverable": {
     "type": "verification",
-    "ref": "claude/family-help-gate-20261228 af47ce9"
+    "ref": "claude/family-help-gate-20261228 04f7a1c"
    },
    "sources": [
     "montclairalmc.com /pricing/ and /contact/ (28 Dec)",
@@ -51922,7 +51925,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdviUe66R3SS4pTtK5",
-   "utc": "2026-12-28T15:34Z",
+   "utc": "2026-12-28T15:42Z",
    "since_utc": "2026-12-28T14:41Z",
    "stock_ready_start": 65,
    "time_s": {
