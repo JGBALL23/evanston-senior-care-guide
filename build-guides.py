@@ -435,6 +435,8 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-124.htm'),
     "ilcs_nh_1_120": ('Nursing Home Care Act, 210 ILCS 45/1-120 \u2014 "Personal care"',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-120.htm'),
+    "ilcs_nh_1_113": ('Nursing Home Care Act, 210 ILCS 45/1-113 \u2014 "Facility" or "long-term care facility"',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-113.htm'),
     "idph_llcs_lookup_ltc_sc": ('Illinois Department of Public Health \u2014 Facility Lookup (Long Term Care Facility), read 28 Dec 2026',
                                 'https://llcs.dph.illinois.gov/s/facility-lookup'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
@@ -3446,7 +3448,7 @@ GUIDES = [
                    "nursing</strong> is licensed nursing care around the clock. "
                    "<strong>Short-term rehabilitation</strong> is therapy after a hospital "
                    "stay, measured in weeks, with going home as the goal."),
-        "sources": srcs("carescout", "msnf", "idph", "mirf", "idoa_ccp", "hfs_slp", "ilcs_al_10", "ilcs_nh_1_124", "ilcs_nh_1_120", "idph_llcs_lookup_ltc_sc"),
+        "sources": srcs("carescout", "msnf", "idph", "mirf", "idoa_ccp", "hfs_slp", "ilcs_al_10", "ilcs_nh_1_124", "ilcs_nh_1_120", "ilcs_nh_1_113", "idph_llcs_lookup_ltc_sc"),
         "body": [
             ("Assisted living", [
                 "<p>Hands-on help with the things that happen every day — bathing, "
@@ -3493,7 +3495,10 @@ GUIDES = [
                 "facility type Long Term Care Facility, not under assisted living, "
                 "and its record counts sheltered care beds apart from skilled nursing "
                 "and intermediate care beds. Some campuses hold sheltered care beds "
-                "beside a nursing home. If an apartment you are shown is called "
+                "beside a nursing home, and the assisted living law says a facility "
+                "licensed under the Nursing Home Care Act &ldquo;may convert distinct "
+                "parts of the facility to assisted living&rdquo;, so one campus can "
+                "hold more than one license. If an apartment you are shown is called "
                 "assisted living, ask which license covers it, and see "
                 '<a href="/guides/check-illinois-inspection-records/">how to check '
                 "an Illinois care community&rsquo;s inspection record</a>.</p>",
