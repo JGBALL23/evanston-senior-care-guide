@@ -3149,7 +3149,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
       (/Looked for on [A-Z][a-z]+ \d+, \d{4}\./.test(c.html) && /No site of its own was found/.test(c.html))));
   check("the price page: every line of an entry is a kind of living with its printed price or 'no price printed'",
     cards.every((c) => { const f = (c.html.match(/<p class="place__fact">([\s\S]*?)<\/p>/) || ["", ""])[1].split(/<br \/>\s*/);
-      return f.length > 0 && f.every((l) => /^(Assisted living|Memory care|Independent living|One-time fee|Without naming the kind|Its own site): /.test(l.trim())); }));
+      /* 28 Dec 2026 (reader check of #591): the fee line is named as the place's page names it, "Community service fee". */
+      return f.length > 0 && f.every((l) => /^(Assisted living|Memory care|Independent living|Community service fee|Without naming the kind|Its own site): /.test(l.trim())); }));
   const NOT_TOTAL = "A starting price is not the total cost. It is the lowest price a place prints, usually for its smallest apartment and often before care.";
   check("the price page sets a starting price apart from the total cost, before any figure",
     t.indexOf(NOT_TOTAL) !== -1 && t.indexOf(NOT_TOTAL) < t.indexOf("$") && /From a starting price to the total cost/.test(t) &&

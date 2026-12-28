@@ -143,7 +143,7 @@ def price_section(name, help_places, printed):
     elif any("independent" in c for c in p.get("campus") or []):
         lines.append(("Independent living", "no price printed"))
     if pr.get("fee"):
-        lines.append(("One-time fee", "%s for assisted living and memory care" % usd(pr["fee"])))
+        lines.append(("Community service fee", "%s for assisted living and memory care" % usd(pr["fee"])))
     if pr.get("other"):
         lines.append(("Without naming the kind", "rates starting at %s" % usd(pr["other"])))
     pages = []

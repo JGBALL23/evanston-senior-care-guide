@@ -34,7 +34,7 @@ const all = PLACES.map((p) => {
   if (has.memory) lines.push(["Memory care", pr.memory ? starting(pr.memory) : "no price printed"]);
   const ind = IND.independent[p.name], offers = (p.campus || []).some((c) => c.includes("independent"));
   if (ind) lines.push(["Independent living", independent(ind)]); else if (offers) lines.push(["Independent living", "no price printed"]);
-  if (pr.fee) lines.push(["One-time fee", `${usd(pr.fee)} for assisted living and memory care`]);
+  if (pr.fee) lines.push(["Community service fee", `${usd(pr.fee)} for assisted living and memory care`]);
   if (pr.other) lines.push(["Without naming the kind", `rates starting at ${usd(pr.other)}`]);
   if (!p.price) lines.push(["Its own site", "none found"]);
   const pages = [...new Set([pr.url, ind && ind.url].filter(Boolean))];
