@@ -671,26 +671,11 @@
    "expected_tour_acquisition_value": "Pages that a family reads while it is choosing a community are the ones from which a request for help can come; the question line on each is the way to ask.",
    "executor": "worker",
    "done_when": "ops/research/build-order-4-2026-12-28.md holds the rows with sources and reasons, the first pages from it are in a publish batch with their readers' checks, and the open rows of orders 1 to 3 are re-sorted.",
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-27T23:12Z",
-   "not_before_utc": "2026-12-28T23:30Z",
-   "note": "27 Dec 23:1xZ, cse_014eaiSbCEZCXtdGonSz9XaM: row recXIWLKtey4K8gyt read first. First pass of the order is in the private table, row recf3RYxLGrB3tuNa (the push check refused it as a file under ops/research/). 5 rows so far; 9 of the task's 12 examples are answered by live pages. Rows whose rule is 210 ILCS 9, Part 295 or 210 ILCS 40 wait for their text: no ilga.gov host (www, ftp, lrb, my, witnessslips) opens from this environment (no connection or TLS failure through the proxy; not routed around). No page built. Step 3 done in the same row (order 3's open rows re-sorted; all need ilga.gov). Resume: a session that can open ilga.gov, or more choosing results pages read to grow the order. | 28 Dec 00:5xZ, cse_014eaiSdDn7vSUmWHKuPBXpv: the resume condition holds. ftp.ilga.gov opens from this environment through the repository's own route (bash ops/tools/ilga.sh ilcs 210 9 75 returned the section text; it adds the Sectigo intermediate under ops/certs, which plain curl lacks). Rows 1 and 2 of the first pass (what the contract must say; whether the community fee is refundable) are answered live by assisted-living-quote-checklist-illinois, section 'What the state says the contract must show' (quotes 210 ILCS 9/90 and 77 IAC 295.2030 on fees, refunds and the community fee): drop both as covered. Open: row 3 (trial stay), row 4 (independent to assisted in one community), row 5 (likely covered), and more choosing results pages to reach 30 rows. Row 4 (independent to assisted in one community): answered live by independent-living-evanston (the floating-license section, 210 ILCS 9/32, build order row 23 of 25 Dec): drop as covered. Row 3 (trial stay): Part 295 read today with ops/tools/ilga.sh for 'respite', 'trial stay', 'short-term stay', 'temporary stay': no match in any of its 57 section files, so no State rule to build it from (an official source would have to be another one). | 28 Dec 02:1x-03:0xZ, cse_014eaiSaw5yg8H9kmLBedtgd: five next choosing results pages read (waiting-list deposit, second-person fee, monthly fee contents, independent living with home care vs assisted living, signing as power of attorney, move-in assessment): all covered by live pages, recorded in the private row recf3RYxLGrB3tuNa. New row 6 (arbitration agreement in an assisted living contract) built as assisted-living-arbitration-agreement-illinois (branch claude/arbitration-al-20261228), reviewed by a reader agent (ACQ-1939, publish-ready after corrections), corrected twice, verified (ACQ-1940, ACQ-1941), ported to claude/publish-batch-20261227-1 as 421df79. Order: 6 rows, 1 built. Resume: more choosing results pages (next queries in the private row). | 28 Dec 02:3xZ, cse_014eaiSdsewXVs4UMHsqvLfa: four more choosing questions and order 3 row 29 checked against main and the batch branch with sources read today (77 IAC 295.2010 and 755 ILCS 40/25 via ilga.sh; three results pages): all five already answered by live pages; row 29 dropped as covered. Order 4: 6 rows, 1 built; about 15 of 16 choosing questions read since 27 Dec are answered live. Detail in the private row recf3RYxLGrB3tuNa. Resume: the next Search Console read (queries with impressions on the choosing pages) as the source of new rows.",
-   "waiting_for": ""
-  },
-  {
-   "id": "ACQ-1952",
-   "task": "A TEST, NOT A VERDICT. ACQ-1934 read eleven first-tier kinds of organisation in the added towns and found most already written to; that is one pass and closes nothing. Read the kinds it did not: congregations, senior centers, libraries, township and municipal offices, caregiver organisations, healthcare practices, nonprofits and community organisations, in the sixteen added towns. Prepare a verification request only where a live guide has a line in the organisation's field (never manufactured). Record the organisations read, the lines found, and for the rest why not. Brief: private row recDm5qTr0qF63TO9.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "audit",
-   "key": "outreach-second-tier-test-20261228",
-   "priority": 2,
-   "evidence": "ACQ-1934 (43 read, 35 already written to, 0 requests): one pass over eleven kinds. Private row recDm5qTr0qF63TO9.",
-   "expected_tour_acquisition_value": "Verification requests are the outreach shape with the highest reply rate on record; whether the second-tier kinds carry it is unknown until tried.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the kinds above are read for the sixteen towns, every genuine request is in the ready stock with the usual checks, and the counts are in the result; the channel is judged later by replies, not by this count.",
-   "status": "ready",
-   "found_utc": "2026-12-28T03:45Z"
+   "not_before_utc": "2026-12-30T19:00Z",
+   "note": "27 Dec 23:1xZ, cse_014eaiSbCEZCXtdGonSz9XaM: row recXIWLKtey4K8gyt read first. First pass of the order is in the private table, row recf3RYxLGrB3tuNa (the push check refused it as a file under ops/research/). 5 rows so far; 9 of the task's 12 examples are answered by live pages. Rows whose rule is 210 ILCS 9, Part 295 or 210 ILCS 40 wait for their text: no ilga.gov host (www, ftp, lrb, my, witnessslips) opens from this environment (no connection or TLS failure through the proxy; not routed around). No page built. Step 3 done in the same row (order 3's open rows re-sorted; all need ilga.gov). Resume: a session that can open ilga.gov, or more choosing results pages read to grow the order. | 28 Dec 00:5xZ, cse_014eaiSdDn7vSUmWHKuPBXpv: the resume condition holds. ftp.ilga.gov opens from this environment through the repository's own route (bash ops/tools/ilga.sh ilcs 210 9 75 returned the section text; it adds the Sectigo intermediate under ops/certs, which plain curl lacks). Rows 1 and 2 of the first pass (what the contract must say; whether the community fee is refundable) are answered live by assisted-living-quote-checklist-illinois, section 'What the state says the contract must show' (quotes 210 ILCS 9/90 and 77 IAC 295.2030 on fees, refunds and the community fee): drop both as covered. Open: row 3 (trial stay), row 4 (independent to assisted in one community), row 5 (likely covered), and more choosing results pages to reach 30 rows. Row 4 (independent to assisted in one community): answered live by independent-living-evanston (the floating-license section, 210 ILCS 9/32, build order row 23 of 25 Dec): drop as covered. Row 3 (trial stay): Part 295 read today with ops/tools/ilga.sh for 'respite', 'trial stay', 'short-term stay', 'temporary stay': no match in any of its 57 section files, so no State rule to build it from (an official source would have to be another one). | 28 Dec 02:1x-03:0xZ, cse_014eaiSaw5yg8H9kmLBedtgd: five next choosing results pages read (waiting-list deposit, second-person fee, monthly fee contents, independent living with home care vs assisted living, signing as power of attorney, move-in assessment): all covered by live pages, recorded in the private row recf3RYxLGrB3tuNa. New row 6 (arbitration agreement in an assisted living contract) built as assisted-living-arbitration-agreement-illinois (branch claude/arbitration-al-20261228), reviewed by a reader agent (ACQ-1939, publish-ready after corrections), corrected twice, verified (ACQ-1940, ACQ-1941), ported to claude/publish-batch-20261227-1 as 421df79. Order: 6 rows, 1 built. Resume: more choosing results pages (next queries in the private row). | 28 Dec 02:3xZ, cse_014eaiSdsewXVs4UMHsqvLfa: four more choosing questions and order 3 row 29 checked against main and the batch branch with sources read today (77 IAC 295.2010 and 755 ILCS 40/25 via ilga.sh; three results pages): all five already answered by live pages; row 29 dropped as covered. Order 4: 6 rows, 1 built; about 15 of 16 choosing questions read since 27 Dec are answered live. Detail in the private row recf3RYxLGrB3tuNa. Resume: the next Search Console read (queries with impressions on the choosing pages) as the source of new rows. | 28 Dec 15:1xZ, cse_014eaiSdviUe66R3SS4pTtK5: resume condition checked: the newest Search Console read in ops/cloud.json is of 2026-12-23 (period to 20 Dec); none newer. The order's first page is in publish batch #585 (inside package #584 since today's third cut). Nothing else built; waiting on the read.",
+   "waiting_for": "The next Search Console read (scoreboard.search_console in ops/cloud.json dated after 2026-12-23T18:56Z), whose queries with impressions on the choosing pages are the source of new rows (the resume condition the session of 28 Dec 02:3xZ recorded)."
   },
   {
    "id": "ACQ-1957",
@@ -50759,6 +50744,34 @@
    "lesson": "The batch had grown to 27 pages (ACQ-1926 added the assisted living arbitration page on 28 Dec) after the task text said 23; count from the branch, not the task.",
    "done_utc": "2026-12-28T14:55Z",
    "minutes": 13
+  },
+  {
+   "id": "ACQ-1952",
+   "task": "A TEST, NOT A VERDICT. ACQ-1934 read eleven first-tier kinds of organisation in the added towns and found most already written to; that is one pass and closes nothing. Read the kinds it did not: congregations, senior centers, libraries, township and municipal offices, caregiver organisations, healthcare practices, nonprofits and community organisations, in the sixteen added towns. Prepare a verification request only where a live guide has a line in the organisation's field (never manufactured). Record the organisations read, the lines found, and for the rest why not. Brief: private row recDm5qTr0qF63TO9.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "audit",
+   "key": "outreach-second-tier-test-20261228",
+   "priority": 2,
+   "evidence": "ACQ-1934 (43 read, 35 already written to, 0 requests): one pass over eleven kinds. Private row recDm5qTr0qF63TO9.",
+   "expected_tour_acquisition_value": "Verification requests are the outreach shape with the highest reply rate on record; whether the second-tier kinds carry it is unknown until tried.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the kinds above are read for the sixteen towns, every genuine request is in the ready stock with the usual checks, and the counts are in the result; the channel is judged later by replies, not by this count.",
+   "status": "done",
+   "found_utc": "2026-12-28T03:45Z",
+   "result": "Second-tier read for the 16 added towns, from the live guides outward. (A) Every organisation of the second-tier kinds that a live guide names in those towns (libraries, township and village offices, senior centers, park districts, caregiver and community organisations): 25 domains, pool-check 25 of 25 already written to, in stock or screened before; no new request possible. (B) Lines of live guides in a kind's own field where no organisation is named: congregations (religious-practice-assisted-living-illinois: kosher, halal and Sabbath questions for a tour). 13 congregations read on their own sites by a reader agent (synagogues of four movements, the Muslim Community Center's Morton Grove mosque, one church): 9 already written to or screened, 4 new; of these, 1 reachable and re-read by me in a browser (Moriah Congregation, Deerfield: general address and a Chesed Committee that visits members in care facilities) -> one verification request em-1228rp01 in stock (ops/proposals/second-tier-congregations-2026-12-28.md; disclosure PASS, guard none held, stock_check 0 problems). Rejected with pool-add: 2 no general address, 1 site unreadable here. Medical practices: no live line in a practice's own field outside hospitals and rehabilitation (held, ACQ-1073); nonprofits: the two guides naming nonprofits name legal aid groups already written to. Channel to be judged by replies, not by this count.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "em-1228rp01"
+   },
+   "sources": [
+    "live guide religious-practice-assisted-living-illinois (28 Dec)",
+    "moriahcong.org/contact and /chesed-committee (28 Dec, browser)",
+    "13 congregation sites via reader agent (28 Dec)"
+   ],
+   "lesson": "In the added towns the second tier is nearly as used up as the first: of 38 organisations with a reason in a live guide's line, 34 were already reached; new reach here needs new lines (new guides in an organisation's field), not new lists.",
+   "done_utc": "2026-12-28T15:17Z",
+   "minutes": 12
   }
  ],
  "blocked": [],
@@ -50769,7 +50782,7 @@
   "picked": "ACQ-1955 done, ACQ-1949 done (#582), ACQ-1961 done, ACQ-1956 done (#583), ACQ-1962 done, ACQ-1963 done (package #584), ACQ-1964 done (#578 verified), ACQ-1965 done (reopened, corrected e772a76), ACQ-1966 done, ACQ-1967 done; ACQ-1957 not started (PUBLICATION GATE of #581 still fails: 3 own-site readings missing)",
   "why": "Worked: State LTC records of 19 service-area nursing homes read (private row); review PRs #582 and #583 reader verified; package #584 cut twice (579, 573, 578, 580, 582, 583). stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1890 done 2026-12-28T14:55Z: Opened review PR #585 'Publish batch: 27 guides' from claude/publish-batch-20261227-1 (head 220ba566). Merged main 9bf983b into the branch (clean), rebuilt (19…",
+ "last_verified_action": "ACQ-1952 done 2026-12-28T15:17Z: Second-tier read for the 16 added towns, from the live guides outward. (A) Every organisation of the second-tier kinds that a live guide names in those towns (…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51875,21 +51888,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdviUe66R3SS4pTtK5",
-   "utc": "2026-12-28T15:05Z",
+   "utc": "2026-12-28T15:17Z",
    "since_utc": "2026-12-28T14:41Z",
    "stock_ready_start": 65,
    "time_s": {
-    "tasks": 1497
+    "tasks": 2196
    },
-   "mark_utc": "2026-12-28T15:05:57Z",
-   "productive_min": 13,
+   "mark_utc": "2026-12-28T15:17:36Z",
+   "productive_min": 25,
    "deliverables": [
-    "publish_pr:#585"
-   ],
-   "current": {
-    "what": "ACQ-1959",
-    "since_utc": "2026-12-28T15:03Z"
-   }
+    "publish_pr:#585",
+    "email_draft:em-1228rp01"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -87818,6 +87828,21 @@
      "v": "no route",
      "c": "verify-our-line",
      "utc": "2026-12-27"
+    },
+    "8050857e576607ec": {
+     "v": "no route: no general address printed (role addres…",
+     "c": "congregation",
+     "utc": "2026-12-28"
+    },
+    "a6620254bf83a1fa": {
+     "v": "no route: staff addresses only",
+     "c": "congregation",
+     "utc": "2026-12-28"
+    },
+    "ac99865587f21b7f": {
+     "v": "not read: site refuses automated reads (406) and …",
+     "c": "congregation",
+     "utc": "2026-12-28"
     }
    },
    "classes": {
