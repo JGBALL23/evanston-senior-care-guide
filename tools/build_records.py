@@ -125,9 +125,12 @@ def price_section(name, help_places, printed):
     <h2 class="kind__h" id="price-h">The starting price it prints</h2>
     <p class="kind__intro">This page shows no figure for it (see the disclosure above). Its own site is the place to read its prices.</p>
     <p class="kind__note">%s <a href="/senior-living-prices/">The starting price every place near Evanston prints</a></p>
-    <p class="place__acts"><a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>Its own site <span aria-hidden="true">&#8599;</span></a></p>
+    <p class="place__acts"><a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>Its own site <span aria-hidden="true">&#8599;</span></a>%s</p>
     <p class="kind__intro"><a href="/help/">See every licensed place that fits, in 17 towns</a></p>
-  </section>""" % (NOT_TOTAL, (p.get("price") or {}).get("url") or p["contact"])
+  </section>""" % (NOT_TOTAL, (p.get("price") or {}).get("url") or p["contact"],
+                    ('\n      <a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>Its independent living floor plans '
+                     'and pricing page <span aria-hidden="true">&#8599;</span></a>' % printed["independent"][name]["url"])
+                    if printed["independent"].get(name) else "")
     pr = p.get("price") or {}
     lines = []
     if fits(p, "assisted"):
@@ -150,8 +153,15 @@ def price_section(name, help_places, printed):
     month = (any(pr.get(k) and len(pr[k]) > 2 and pr[k][2] == "" for k in ("assisted", "memory")) or bool(pr.get("other"))
              or bool(ind and ind.get("from") and not ind.get("period")))
     read = words_iso(pr.get("read") or p["read"])
-    label = lambda i: (("The page with its independent living price" if i else "The page with its care prices")
-                       if len(pages) > 1 else "The page it was read on")
+    # Reader check of #590: a label says the page holds a price only where it prints one.
+    care_price = any(pr.get(k) for k in ("assisted", "memory", "other", "fee"))
+    ind_price = bool(ind and (ind.get("fee") or ind.get("from")))
+    def label(i):
+        if len(pages) == 1:
+            return "The page it was read on" if (care_price or ind_price) else "Its own site"
+        if i:
+            return "The page with its independent living price" if ind_price else "The page on its independent living"
+        return "The page with its care prices" if care_price else "Its own site"
     links = "\n      ".join('<a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>%s '
                             '<span aria-hidden="true">&#8599;</span></a>' % (u, label(i)) for i, u in enumerate(pages))
     return """
