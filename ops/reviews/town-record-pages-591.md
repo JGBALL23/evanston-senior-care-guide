@@ -315,3 +315,60 @@ Independent reader, a fresh clone at /tmp/reader-town-record-pages-591-x (claude
 Corrections verified
 Reader: agent in cse_014eaiSbXJGWfE9fgJPgjFk3. Corrections verified at 5dda3db (third check). All corrections of this packet are verified; open only C7 (publish with or after #581) and the recommended additions.
 Additions applied: A1-A5 on claude/town-record-pages-20261228 8f03d30 (by field: holder_since, second_probationary, no_annual_on_record, nursing_home.state.skilled, printed-prices care_included/care_url); sources read 28 Dec 2026; 28 Dec 2026, cse_014eaiSdPyYy59BHQ7FrFEtR. The A1 sentence also prints on the Evanston probationary page (trulee-evanston), by the same rule.
+
+## Reader check 2026-12-28
+
+(Fourth check: the recommended additions A1-A5 as applied in 8f03d30.) Independent reader, a fresh clone at /tmp/reader-town-record-pages-591 (claude/town-record-pages-20261228 at 8f03d30). I changed no repository file, committed nothing, pushed nothing and contacted no one. quotecheck.py `--slug town-record-pages-591` found no built page under /guides/. Run with `--all` on scratch copies of the 11 changed built pages, it found 0 quotations of four or more words. The only flags were short terms in unchanged sentences, and the changed sentences hold no quotation marks. The root and _dist copies of every changed page are identical. I read these today, 28 Dec 2026:
+- 77 Ill. Adm. Code 295.800 on ftp.ilga.gov (200).
+- The IDPH Facility Lookup in headless Chromium: the License tab of Trulee, both Arbor Terrace places, Carrington, Modena and Sheridan at Green Oaks, Inspirations, both Emerald Place entries, both North Shore Place entries, and both Lincolnwood Place entries (assisted living and Long Term Care), plus Montclair's Surveys tab.
+- viliving.com, "How Our Pricing Works" for Vi at The Glen (200).
+
+- A1, the probationary pages (Trulee Evanston, Arbor Terrace Glenview, Arbor Terrace Highland Park, Carrington): "If the State finds the place does not yet meet the rules but has made substantial progress, it may issue one more probationary license of up to 120 days. Check which kind follows this one."
+  - Source: 295.800(d), "Probationary License": "If the Department finds that the establishment does not meet the requirements for licensure but has made substantial progress toward meeting those requirements, the license may be renewed once for a second probationary license for a period not to exceed 120 days from the expiration date of the initial probationary license."
+  - Same scope: Illinois assisted living, Part 295.
+  - Each of the four is on its first probationary license, the only entry on its License tab:
+    - Trulee: 11/01/2026 to 02/28/2027.
+    - Both Arbor Terrace places: 09/01/2026 to 12/29/2026.
+    - Carrington: 09/29/2026 to 01/26/2027.
+  - So "one more" holds, and every page already cites 295.800.
+- A2, Modena Green Oaks: "The record shows the current holder's first license from 27 February 2026, a probationary one … The State then issued a second probationary license, which Illinois allows once when a place does not yet meet the rules but has made substantial progress. It now holds a regular license. The visits below that ended before 27 February 2026 were made under the earlier holder."
+  - Source, the License tab of TLREOF Chicago Operator LLC:
+    - Probationary 02/27/2026 to 06/26/2026.
+    - Probationary 06/26/2026 to 10/23/2026 (119 days).
+    - Active 02/27/2026 to 02/26/2027.
+  - The earlier entry, SHERIDAN AT GREEN OAKS (licensee THE SHERIDAN AT GREEN OAKS), has its own licenses up to 08/07/2026.
+  - 295.800(d) as above.
+  - Same scope.
+- A2, Inspirations of Northbrook: the same sentences with 1 October 2025.
+  - Source, the License tab of VOP Northbrook LLC:
+    - Probationary 10/01/2025 to 03/28/2026.
+    - Probationary 03/28/2026 to 07/25/2026 (119 days).
+    - Active 10/01/2025 to 09/30/2026, then Active 09/30/2026 to 09/29/2027.
+  - Same scope.
+  - The first probationary term ran about 178 days, not 120. The guide states the rule's 120 days, not this license's term, so this is not a defect.
+- A2, Emerald Place: "The record shows the current holder's first license from 1 May 2025, a probationary one … It now holds a regular license. The visits below that ended before 1 May 2025 were made under the earlier holder."
+  - Source, the License tab of Glenview 1879 LLC:
+    - Probationary 05/01/2025 to 08/29/2025.
+    - Active 05/01/2025 to 05/01/2026, then Active 05/01/2026 to 04/30/2027.
+  - The earlier EMERALD PLACE entry belongs to ANTHEM GLENVIEW MANAGEMENT LLC.
+  - Same scope. The visits on 20 Feb and 3 Feb 2025 come before that date.
+- A2, North Shore Place: the same sentences with 1 February 2026.
+  - Source, the License tab of BlueStone North Shore OpCo LLC:
+    - Probationary 02/01/2026 to 05/31/2026.
+    - Active 02/01/2026 to 01/31/2027.
+  - The earlier entry belongs to BMSH I NORTHBROOK IL LLC.
+  - Same scope.
+- A3, Vi at The Glen: "With an entrance-fee contract: its page says the contract includes the cost of assisted living, memory support and skilled nursing, and that those fees do not increase on a move to its supportive or skilled care". The link text is "Its page on how its pricing works".
+  - Source, "How Our Pricing Works", intro: "plus the cost of assisted living, memory support and skilled nursing rolled into your contract".
+  - Source, "Understanding our pricing structure": "Those fees will not increase if you need to transition into our supportive or skilled care environments". The page describes the entrance-fee ("Inclusive Care, or Type A") contract.
+  - Same scope: limited to an entrance-fee contract, a paraphrase without quotation marks. The lines "Assisted living / Memory care: no price printed" stand for direct admission.
+- A4, Montclair: "The record lists no yearly inspection at all, so ask when the last one was."
+  - Source, the Surveys tab: ZJ0C11 08/26/2026 "7D COI = Complaint Original Investigation"; QQDQ11 10/03/2025 "30D FRI"; Q7Q411 01/24/2025 "7D FRI". No annual survey.
+  - Same scope.
+- A5, Lincolnwood Place: "It has a separate State license, for 40 skilled nursing and 26 sheltered care beds, and its own entry in the State's lookup."
+  - Source, the IDPH Long Term Care entry LINCOLNWOOD PLACE, Facility ID 6013213, Long Term Care Details: "Sheltered Care Capacity 26", "Skilled Nursing Capacity 40", "Total Licensed Beds 66", CCN 14-5786. It is Unrestricted to 01/31/2027, and the next license runs 02/01/2027 to 01/31/2028.
+  - Same scope (this campus's nursing home license).
+- Links against main (origin/main 79b28e8): the changed sentences add two external links, 295.800 and Vi's how-pricing-works page. Both answer 200 and are the cited pages. They add no internal link. C7 is unchanged: /help/ and /senior-living-prices/ are still not on main, so these pages publish only with or after #581.
+
+Corrections verified
+Reader: agent in cse_014eaiSdPyYy59BHQ7FrFEtR. Corrections verified at 8f03d30 (additions A1-A5). Open only C7 (publish with or after #581).
