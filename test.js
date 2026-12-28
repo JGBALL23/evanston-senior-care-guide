@@ -408,10 +408,13 @@ check("assessment wording is transparent, not confrontational",
    there, not in index.html. Scan everything a visitor can be shown. */
 const wpNamed = shownSrc.indexOf("westminster place") !== -1;
 if (wpNamed) {
-  [["employment is disclosed",          "i work at westminster place"],
-   ["not-official is stated",           "not an official westminster place website"],
-   ["independently developed is stated", "i independently developed this resource"],
-   ["employment relationship is named",  "because of my employment relationship"],
+  /* 28 Dec 2026: one short disclosure, word for word the same on every page of
+     the site, with the link to the full one. It is one constant in app.js, used
+     by the card and by the form when the form stands alone. */
+  [["employment is disclosed, in the one short sentence",
+      'const disclosure = `<strong>disclosure:</strong> the author of this guide works at westminster place. <a href="/sourcing/#disclosure">full disclosure</a>`;'],
+   ["not-official is stated",           "this isn&rsquo;t an official westminster site"],
+   ["independent project is stated",    "this guide is an independent project i created"],
    ["no referral fees is stated",       "no referral fees"],
    /* Two rewrites got here. "I do not collect prospective residents'
       contact information" was made false by the visit form. Its
@@ -428,7 +431,7 @@ if (wpNamed) {
       the organisation. Same gate, corrected sentence. */
    ["the recipient is named",           "your details come to me, and i may pass them to westminster place so they can contact you about a tour"],
    ["purpose of collection is stated",  "a record is kept that your inquiry came through this resource"],
-   ["refusal to rank is stated",        "do not rank westminster place"],
+   ["refusal to rank is stated",        "no community is ranked or scored"],
    /* 2026-11-05: was the Illinois Hospital Report Card, which covers
       hospitals and surgery centres only. Owner-approved fix in PR #12: the
       result card links the corrected inspection-records guide instead. */
@@ -444,7 +447,7 @@ if (wpNamed) {
      nothing now. The requirement is that the disclosure sits WITH the
      endorsement, which is the form. Asserted by position. */
   check("the disclosure appears before the form it qualifies",
-    card.indexOf("i work at westminster place") !== -1);
+    card.indexOf('<p class="wp__disclosure">${disclosure}</p>') !== -1);
 
   /* The engine must still be clean: the decision logic never names anybody. */
   check("the assessment engine still names no community",
@@ -616,9 +619,10 @@ check("success shows the server reference back to the visitor",
  "personally operated"].forEach((gone) => {
   check('retired phrase absent: "' + gone + '"', shownSrc.indexOf(gone) === -1);
 });
-check("replaced by the employment disclosure",
-  shownSrc.indexOf("i independently developed this resource") !== -1 &&
-  shownSrc.indexOf("because of my employment relationship") !== -1);
+check("replaced by the one short disclosure, and no other words of its own for it",
+  (shownSrc.match(/the author of this guide works at westminster place\./g) || []).length === 2 &&
+  shownSrc.indexOf("i work at") === -1 && shownSrc.indexOf("i work in") === -1 &&
+  shownSrc.indexOf("employment relationship") === -1);
 
 /* ---- NO UNVERIFIED CLAIMS ABOUT WESTMINSTER ----
    Only three facts about Westminster are stated anywhere: the
@@ -801,18 +805,18 @@ check("neither cost line names a community",
   !/do not represent westminster/.test(appShown) && !/do not represent westminster/.test(pageSrc));
 
 /* 6b. 27 Dec 2026: WHERE THE HOME PAGE AND THE RESULT NAME A COMMUNITY.
-   The home page names Westminster Place in three places and no more: once
-   under "Who made this", in the methodology's note on what the tour form
-   does with a visitor's details, and in the footer. After a result the
+   The home page names Westminster Place in two places and no more: once in
+   the About section's disclosure, and in the methodology's note on what the
+   tour form does with a visitor's details. After a result the
    card and the form sit in one row that opens when asked for
    (tools/test_tour_reach.mjs checks what a visitor sees). */
-check("the home page names Westminster Place five times, in the three places that need it",
-  (pageSrc.match(/westminster/g) || []).length === 5, String((pageSrc.match(/westminster/g) || []).length));
+check("the home page names Westminster Place three times, in the two places that need it",
+  (pageSrc.match(/westminster/g) || []).length === 3, String((pageSrc.match(/westminster/g) || []).length));
 /* The About section: one disclosure, worded as a disclosure. The home page
    says nowhere else where the author works, and no label on it does. */
 check("the About section discloses the author's employment once, labelled as a disclosure",
   (pageSrc.match(/works at westminster place/g) || []).length === 1 &&
-  /<p class="about__disclosure"> <strong>disclosure:<\/strong> its author works at westminster place, a senior living community in evanston\. tour requests on this site are for that community only\. <\/p>/.test(pageSrc));
+  /<p class="about__disclosure"> <strong>disclosure:<\/strong> the author of this guide works at westminster place\. <a href="\/sourcing\/#disclosure">full disclosure<\/a> <\/p>/.test(pageSrc));
 check("the home page speaks of the author's employment nowhere else",
   !/\bi work\b|where i work|the place i work|the one i work at|work at one of them/.test(pageSrc));
 check("the About section opens on the guide, with the default line word for word",
@@ -1104,7 +1108,7 @@ const ORDER = [
   ["what it costs",                            "usually costs"],
   ["how to pay for it",                        "paymentEntry(level.id)"],
   ["what a visit would tell you",              "visitBlock(level.id, line)"],
-  ["the Westminster card with its disclosure", "I work at Westminster Place"],
+  ["the Westminster card with its disclosure", '<p class="wp__disclosure">${DISCLOSURE}</p>'],
   ["our own tour-inquiry form",                "COLLECTING ? planFormBlock("],
   ["questions to ask when evaluating options", "Questions to ask when evaluating options"],
   ["how to check any community's record",      'href="/guides/check-illinois-inspection-records/">How to check any']
@@ -1518,8 +1522,14 @@ check("the notice says the email also carries the interest",
    sends, stores and counts nothing for it; the checks further down pin each claim
    of the section to the code or to the built pages. (2) The arrival note is also
    attached when the tour-inquiry form is opened; the list of steps below follows. */
-check("the notice carries the 27 December 2026 review date",
-  priv.indexOf("Last updated: 27 December 2026") !== -1);
+/* 2026-12-28: three changes to the notice, so by its own promise the date moved and
+   this check replaces "the notice carries the 27 December 2026 review date".
+   (1) Who operates the site: the short disclosure and its link, as on every page.
+   (2) The Evanston list and its record pages carry the arrival note on, like the
+   guides (nav.js, LANDINGS). (3) One new count: a link to a community's own site
+   was followed, one total for all communities (nav.js). */
+check("the notice carries the 28 December 2026 review date",
+  priv.indexOf("Last updated: 28 December 2026") !== -1);
 check("the removal section names the guide's own public address",
   /Asking to be removed[\s\S]{0,400}hello@evanstonseniorcareguide\.com/.test(priv));
 {
@@ -1543,7 +1553,7 @@ check("the removal section names the guide's own public address",
     flatT.indexOf("A tag names the link, not you") !== -1 &&
     flatT.indexOf("tells us that someone followed the link in that particular email, which we know we sent to a particular recipient, but not who followed it") !== -1);
   check("the notice says the note travels in the links, sits in the host's log, and nothing is stored in the browser",
-    flatT.indexOf("When you go from a guide to the home page or to another guide, or follow the home page&rsquo;s own links to its steps") !== -1 &&
+    flatT.indexOf("When you go from a guide, or from the Evanston list and its record pages, to the home page or to another of these pages, or follow the home page&rsquo;s own links to its steps") !== -1 &&
     flatT.indexOf("a tag, or the name of the site that sent you") !== -1 &&
     flatT.indexOf("is carried in the address of that link") !== -1 &&
     flatT.indexOf("One kind of link is different: a guide&rsquo;s link to the questions already carries a tag naming that guide.") !== -1 &&
@@ -1588,7 +1598,7 @@ check("the removal section names the guide's own public address",
     noted.join(",") === "checklist,completed,directFormView,landed,planSaved,planSubmit,planView,started,tourQuestions,wpSite",
     noted.join(","));
   check("the notice's sentence on those steps names the saved record",
-    flatT.indexOf("submit the form, when its record is saved, start or finish the payment navigator, or click through to Westminster Place") !== -1);
+    flatT.indexOf("submit the form, when its record is saved, start or finish the payment navigator, click through to Westminster Place, or follow a link to a community&rsquo;s own site. That is the whole list.") !== -1);
   /* 27 Dec 2026: opening the tour-inquiry form carries the note too (planView, and
      directFormView for an arrival by a tour link). The sentence names the step, in
      the order a visitor meets it. The confirmed-lead mark stays without a note. */
@@ -1603,7 +1613,7 @@ check("the removal section names the guide's own public address",
       payT.indexOf('return base ? base + "?s=" + channel(w) : null;') !== -1 &&
       payT.indexOf("const path = beaconUrl(name, root);") !== -1 &&
       (payT.match(/\bfetch\(/g) || []).length === 1 &&
-      flatT.indexOf("start or finish the payment navigator, or click through to Westminster Place") !== -1);
+      flatT.indexOf("start or finish the payment navigator, click through to Westminster Place") !== -1);
   }
   check("the confirmed-lead mark still carries no note",
     appT.indexOf("beacon(FUNNEL.inquirySubmitted)") !== -1 &&
@@ -1613,7 +1623,7 @@ check("the removal section names the guide's own public address",
      page, links to the home page or to a guide (nav.js). The notice names both. */
   check("the note is carried only where the notice says: the home page's /? links and guide-to-home or guide links",
     appT.indexOf('closest(\'a[href^="/?"]\')') !== -1 &&
-    navT.indexOf('var LANDINGS = ["/guides/", "/assisted-living-evanston/"];') !== -1 &&
+    navT.indexOf('var LANDINGS = ["/guides/", "/assisted-living-evanston/", "/senior-living-evanston/"];') !== -1 &&
     navT.indexOf('if (url.pathname !== "/" && !isLanding(url.pathname)) { return; }') !== -1);
   check("the notice says what the requests add to the host's log",
     flatT.indexOf("adds nothing to that log beyond the requests themselves, whose addresses name the step and can carry the one-word note of how you arrived") !== -1);
@@ -1775,12 +1785,13 @@ check("the one live consent is required on the server",
    0x08 backspace byte. The regex then still parses and still
    runs — it just never matches, so a gate reports PASS while
    protecting nothing. This happened on 2026-10-08 inside
-   browser-test.mjs and was only caught by probing the live DOM.
+   browser-test.mjs (a harness removed on 27 Dec 2026) and was only
+   caught by probing the live DOM.
 
    Every source file is scanned, harnesses included. A test file
    left out of this list is a test file that can rot unnoticed. */
 ["app.js", "assessment.js", "test.js", "index.html", "styles.css",
- "browser-test.mjs", "shots.mjs", "netlify/functions/plan-visit.mjs",
+ "shots.mjs", "netlify/functions/plan-visit.mjs",
  "netlify/functions/plan-visit-export.mjs",
  "netlify/functions/retention.mjs", "netlify/functions/retention-daily.mjs",
  "staged/privacy.html"].forEach((file) => {
@@ -1839,10 +1850,9 @@ check("the one live consent is required on the server",
   const noNeed = appSrc.slice(appSrc.indexOf('result.status === "no_need"'),
                               appSrc.indexOf("wireResult();"));
   check("the no-need result carries the employment disclosure",
-    noNeed.indexOf("I work at Westminster Place") !== -1 &&
-    noNeed.indexOf("not an official Westminster") !== -1);
+    noNeed.indexOf('<p class="wp__disclosure">${DISCLOSURE}</p>') !== -1);
   check("the no-need disclosure sits before its form",
-    noNeed.indexOf("I work at Westminster Place") <
+    noNeed.indexOf('<p class="wp__disclosure">${DISCLOSURE}</p>') <
       noNeed.indexOf("COLLECTING ? planFormBlock("));
   check("the no-need disclosure states no referral fees",
     noNeed.indexOf("no referral fees") !== -1);
@@ -2116,17 +2126,19 @@ check("still no persistent identifier storage",
      an edit cannot quietly reword what he said about himself. */
   [ "I created Evanston Senior Care Guide to help families better understand their senior-care options without feeling overwhelmed.",
     "My goal is to make complicated decisions easier by explaining different levels of care, helping families know what questions to ask, and giving them a clearer starting point.",
-    "I work in senior living, but this guide is an independent project I created to help families make informed decisions."
+    /* 28 Dec 2026: the clause on his work left this sentence; the one short
+       disclosure says it, where it bears on what is shown. */
+    "This guide is an independent project I created to help families make informed decisions."
   ].forEach((sent, n) => {
     check("intro sentence " + (n + 1) + " is verbatim",
       flat.indexOf(sent.replace(/\s+/g, " ")) !== -1, sent.slice(0, 34) + "...");
   });
 
-  /* The introduction says "senior living" generally. The FTC-relevant
-     connection is the SPECIFIC one, so it must still appear. Warm first,
-     precise second — both, never one instead of the other. */
-  check("the specific employer is still named at the form",
-    flat.indexOf("I work at Westminster Place") !== -1);
+  /* The connection that matters is the specific one, so it is said by name
+     where someone is about to write to that community: in the card when the
+     row is opened, in the form when the form stands alone. */
+  check("the specific employer is named at the form when the form stands alone",
+    flat.indexOf('<p class="plan__disclose">${noAssessment ? DISCLOSURE + ". " : ""}This isn&rsquo;t an official Westminster site') !== -1);
   check("not-official and no-fees survive the rewrite",
     flat.indexOf("isn&rsquo;t an official Westminster site") !== -1 &&
     flat.indexOf("not paid for referrals") !== -1);
@@ -2458,10 +2470,11 @@ const homeRaw = fsW.readFileSync("index.html", "utf8");
 check("the homepage names the one place that asks for contact details",
   /only part of this site that asks for contact details/.test(homeRaw) &&
   /nothing\s+is sent unless you tick its consent box/.test(homeRaw));
-check("the guide fork says which route asks for what",
-  /One asks for\s*nothing at all; the other asks how to reach you/
-    .test(ilGuide.replace(/\s+/g, " ")) ||
-  /the other asks how to reach you/.test(ilGuide));
+/* 28 Dec 2026: the fork's second route leads to the list of places instead of
+   the tour form, so neither route asks for anything. */
+check("the guide fork says neither route asks for a name",
+  /Neither is required to finish reading, and neither asks for your name\./
+    .test(ilGuide.replace(/\s+/g, " ")));
 
 /* 3. Visitor copy explains what happens to them, not how the backend
       records it. These four phrases described storage and notifications
@@ -2657,66 +2670,39 @@ check("the two notification tails are mutually exclusive",
       text.indexOf("admissions") === -1, String(text.length) + " chars");
   });
 
-  /* 5. The independent-living guide's tour option names Westminster
-        Place, and the employment disclosure sits with it. */
+  /* 5. The independent-living guide's one tour line names the community and
+        carries the disclosure; its fork leads to every place in Evanston. */
   const ilRaw = fsD.readFileSync(
     "_dist/guides/independent-living-evanston/index.html", "utf8");
-  const tourOpt = (ilRaw.match(
-    /<a class="fork__opt" href="\/\?tour=independent#plan-visit">[\s\S]*?<\/a>/) || [""])[0];
-  const tourHead = flatLc((tourOpt.match(
-    /<span class="fork__h">([\s\S]*?)<\/span>/) || ["", ""])[1]);
-  check("inquiry copy: IL guide tour heading names Westminster Place",
-    tourHead.indexOf("westminster place") !== -1, tourHead);
-  check("inquiry copy: IL guide tour option discloses the employment where it asks",
-    flatLc(tourOpt).indexOf("he works at westminster place") !== -1);
-  check("inquiry copy: IL guide tour option says may, as the consent does",
-    flatLc(tourOpt).indexOf("may pass your details to them to arrange a tour") !== -1);
-  check("inquiry copy: IL guide tour option still sends nothing before the tick",
-    flatLc(tourOpt).indexOf("sends nothing until you tick the box") !== -1);
+  const tourLine = (flatLc(ilRaw).match(/<p>this site can pass on a tour request[\s\S]*?<\/p>/) || [""])[0];
+  check("inquiry copy: IL guide's tour line names the community and says pass on",
+    tourLine.indexOf('for one community, westminster place: <a href="/?tour=independent#plan-visit">ask about a tour</a>.') !== -1, tourLine.slice(0, 80));
+  check("inquiry copy: IL guide's tour line carries the one short disclosure",
+    tourLine.indexOf('<strong>disclosure:</strong> the author of this guide works at westminster place. <a href="/sourcing/#disclosure">full disclosure</a>') !== -1);
+  check("inquiry copy: IL guide's fork leads to every place, not to one",
+    /<a class="fork__opt" href="\/senior-living-evanston\/#independent-living">/.test(ilRaw) &&
+    !/<a class="fork__opt" href="\/\?tour=/.test(ilRaw));
 
-  /* 6. Guide footers say what the homepage footer says. */
-  const OPT_IN = "nothing is passed to them unless you tick the permission box on the tour form";
-  check("inquiry copy: homepage footer carries the opt-in line", home.indexOf(OPT_IN) !== -1);
-  check("inquiry copy: guide footer source carries the same line",
-    guideSrc.indexOf(OPT_IN) !== -1 &&
-    guideSrc.indexOf("are passed to westminster place because") === -1);
+  /* 6. 28 Dec 2026: every footer is the guide's own line and a link to the full
+        disclosure, on every page alike. No footer names a community, so none
+        needs a sentence on what is passed to "them": that is said where the
+        form is described (the methodology) and on the form itself. */
+  const OPT_IN = "nothing is sent unless you tick its consent box";
+  const footOf = (page) => (page.match(/<footer class="foot">[\s\S]*?<\/footer>/) || [""])[0];
+  const DISC_LINK = '<a class="foot__link" href="/sourcing/#disclosure">disclosure</a>';
+  const footOk = (page) => footOf(page).indexOf("independent educational resource and currently receives no referral fees or commissions.</p>") !== -1 &&
+    footOf(page).indexOf(DISC_LINK) !== -1 && footOf(page).indexOf("westminster") === -1 && footOf(page).indexOf("nothing is passed") === -1;
+  check("inquiry copy: the home page says nothing is sent without the tick", home.indexOf(OPT_IN) !== -1);
+  check("inquiry copy: the home page's footer is the guide's own line and the disclosure link", footOk(home));
   check("inquiry copy: all built guide pages found", guidePages.length >= 16,
     String(guidePages.length));
-  /* 7 Dec 2026 (owner's disclosure rule, adjusted the same day): the opt-in
-     line speaks of "them", Westminster Place, so it stands in the footer of
-     every guide page that names Westminster Place outside the footer or
-     links the tour request, next to the sentence that the guide is not a
-     Westminster Place website. A guide page that does neither is a general
-     page: it does not mention Westminster Place, and its footer carries
-     neither line. No page of either kind says details "are passed". The
-     form's own consent sentence (7 below) is untouched. */
-  const footOf = (page) => (page.match(/<footer class="foot">[\s\S]*?<\/footer>/) || [""])[0];
-  const namesWp = (page) => {
-    const outside = page.replace(/<footer class="foot">[\s\S]*?<\/footer>/, "");
-    return outside.indexOf("westminster") !== -1 || /href="[^"]*(?:tour=form|#plan-visit)/.test(outside);
-  };
   const guideTexts = guidePages.map((f) => [f, flatLc(fsD.readFileSync(f, "utf8"))]);
+  const badFoot = guideTexts.filter(([, page]) => !footOk(page)).map(([f]) => f);
+  check("inquiry copy: every guide page has the same footer", badFoot.length === 0, badFoot.slice(0, 4).join(" "));
+  const namesWp = (page) => page.indexOf("westminster") !== -1 || /href="[^"]*(?:tour=form|#plan-visit)/.test(page);
   const relatedGuides = guideTexts.filter(([, page]) => namesWp(page));
-  const generalGuides = guideTexts.filter(([, page]) => !namesWp(page));
-  /* 27 Dec 2026: the tour line left the 24 general guides, so the guide pages
-     that name Westminster Place or link the tour request are the two that
-     check-guides.js lists. */
   check("inquiry copy: the guide pages that name Westminster Place are the two listed ones", relatedGuides.length === 2,
     relatedGuides.map(([f]) => f).join(" "));
-  check("inquiry copy: general guide pages were found", generalGuides.length >= 40,
-    String(generalGuides.length));
-  const badGuides = relatedGuides.filter(([, page]) =>
-    footOf(page).indexOf(OPT_IN) === -1 ||
-    footOf(page).indexOf("it is not a westminster place website and does not speak for westminster place") === -1)
-    .map(([f]) => f);
-  check("inquiry copy: every guide page that names Westminster Place carries the homepage's opt-in line",
-    badGuides.length === 0, badGuides.join(" "));
-  const badGeneral = generalGuides.filter(([, page]) =>
-    page.indexOf("westminster") !== -1 || footOf(page).indexOf("nothing is passed") !== -1 ||
-    footOf(page).indexOf("independent educational resource and currently receives no referral fees or commissions.</p>") === -1)
-    .map(([f]) => f);
-  check("inquiry copy: a general guide page carries the default line alone and does not mention Westminster Place",
-    badGeneral.length === 0, badGeneral.join(" "));
   const passedCopy = guideTexts.filter(([, page]) => page.indexOf("your details are passed") !== -1).map(([f]) => f);
   check("inquiry copy: no guide page says details are passed", passedCopy.length === 0, passedCopy.join(" "));
 
@@ -3085,7 +3071,7 @@ check("the two notification tails are mutually exclusive",
   ".gitattributes", ".gitignore", ".inqtest.py", ".prodtrace.py", "ACQUISITION-EXECUTION.md", "ACQUISITION-PLAN.md",
   "ENV-SETUP.md", "INQUIRY-E2E-TEST-PLAN.md", "LAUNCH-CHECKLIST.md", "PLAN-VISIT-READINESS.md", "ROUTINE.md", "SIMPLE-FIRST.md",
   "TOP-PRIORITIES.md", "VISIT-ATTRIBUTION.md", "WHAT-I-CAN-PROVE.md", "_dist", "_headers", "app.js",
-  "assessment.js", "assisted-living-evanston", "browser-test.mjs", "build-guides.py", "build-visual-proposal.py", "calc.js",
+  "assessment.js", "assisted-living-evanston", "build-guides.py", "build-visual-proposal.py", "calc.js",
   "certs", "check-citations.sh", "check-guides.js", "check-mobile-nav.py", "claim-audit.mjs", "data",
   "diagrams.py", "favicon-180.png", "favicon-32.png", "favicon-512.png", "favicon.ico", "fixtures",
   "guides.js", "index.html", "nav.js", "netlify.toml", "netlify", "og-card.png",

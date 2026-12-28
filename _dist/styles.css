@@ -3051,3 +3051,27 @@ main { overflow-wrap: break-word; }
 }
 .ask__body > .res__block.plan:not(.plan--primary) { border-top: 1px solid var(--line-soft); padding-top: 26px; }
 
+/* ============================================================
+   RECORD PAGES (28 Dec 2026): one page per licensed assisted living
+   place, /senior-living-evanston/<slug>/. The license as a list of
+   fields, the State's visits as a table that stacks on a phone.
+   ============================================================ */
+.hub__dek + .hub__key { margin-top: 16px; }
+.hub .eyebrow a, .hub p:not(.place__acts) > a:not(.btn), .hub .res__list a { color: var(--navy-3); text-underline-offset: 3px; }
+.rec { margin: 14px 0 20px; max-width: 760px; border-top: 1px solid var(--line-soft); }
+.rec > div { display: grid; grid-template-columns: minmax(180px, 250px) 1fr; gap: 4px 20px; padding: 11px 0; border-bottom: 1px solid var(--line-soft); }
+.rec dt { font-size: 16.5px; line-height: 1.45; color: var(--ink-faint); margin: 0; }
+.rec dd { font-size: 17.5px; line-height: 1.45; font-weight: 600; color: var(--ink); margin: 0; }
+.visits { width: 100%; max-width: 760px; border-collapse: collapse; margin: 16px 0 14px; }
+.visits th, .visits td { text-align: left; vertical-align: top; padding: 11px 16px 11px 0; border-bottom: 1px solid var(--line-soft); font-size: 17px; line-height: 1.45; }
+.visits thead th { font-size: 15.5px; font-weight: 600; color: var(--ink-faint); }
+.visits tbody th { font-weight: 600; color: var(--ink); white-space: nowrap; }
+.visits td { color: var(--ink-soft); }
+.kind .more--wide { margin-top: 18px; }
+@media (max-width: 640px) {
+  .rec > div { grid-template-columns: 1fr; }
+  .visits thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .visits, .visits tbody, .visits tr, .visits th, .visits td { display: block; }
+  .visits tbody tr { padding: 11px 0; border-bottom: 1px solid var(--line-soft); }
+  .visits tbody th, .visits td { padding: 1px 0; border-bottom: none; }
+}

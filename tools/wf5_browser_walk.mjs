@@ -85,7 +85,7 @@ function serveDist(port) {
   return new Promise((ok) => server.listen(port, "127.0.0.1", () => ok(server)));
 }
 
-/* ---------- CDP client (same shape as browser-test.mjs) ---------- */
+/* ---------- CDP client ---------- */
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let id = 0;
 function makeClient(ws) {
