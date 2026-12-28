@@ -2427,7 +2427,9 @@ if (fs.existsSync(ROUTINE)) {
         ((Date.parse(RECORDS.read.idph) - Date.parse(p.visits.find((v) => v.why.indexOf("annual") !== -1).ended)) / 864e5 > 366));
     check("record page " + p.slug + ": no finding, ranking word, person or tour link",
       !/\b(best|top-rated|recommended by|unsubstantiated|substantiated|deficienc|cited|administrator|clean record)\b/i.test(
-        t.replace("Care Compare puts a red icon with a white hand beside a nursing home cited for abuse.", "")) &&
+        /* 28 Dec 2026 (reader check of #591, ops/reviews/town-record-pages-591.md): the abuse icon sentence now in
+           the scope of CMS memo QSO-20-01-NH (harm, or potential harm in two years running), without the icon's look. */
+        t.replace("Care Compare puts an abuse icon beside a nursing home cited for abuse that harmed a resident, on its latest standard inspection or a complaint inspection in the past 12 months, or cited for abuse that could have harmed residents both in the past 12 months and in the 12 months before.", "")) &&
       !/href="[^"]*(?:tour=|#plan-visit)/.test(h));
   });
 })();
