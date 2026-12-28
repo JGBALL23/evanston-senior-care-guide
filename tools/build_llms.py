@@ -16,9 +16,10 @@ DIST = "_dist"
 DEFAULT_LINE = ("Evanston Senior Care Guide is an independent educational resource and currently receives no referral "
                 "fees or commissions.")
 ABOUT = ("Evanston Senior Care Guide is an independent educational guide for families choosing assisted living, memory "
-         "care and other senior care in Evanston, Illinois, and the towns around it. It lists every licensed place "
-         "with the same facts from the State's record and the starting price each place prints on its own site, and "
-         "it does not rank or recommend any place.")
+         "care and other senior care in Evanston, Illinois, and the towns around it. It lists every place in these towns that the State "
+         "licenses for assisted living or shared housing, or for sheltered care only, with the same facts from the "
+         "State's record and the starting price each place prints on its own site where it prints one, and it does "
+         "not rank or recommend any place.")
 
 
 def page(path):
