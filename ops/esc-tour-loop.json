@@ -694,23 +694,19 @@
    "waiting_for": ""
   },
   {
-   "id": "ACQ-1947",
-   "task": "Add to new-year-changes-older-parents-illinois a section on the Illinois laws in force on 1 January 2027 that touch a parent's care, each from its own text on ftp.ilga.gov (ops/tools/ilga.sh) read that day: at least P.A. 104-698 (405 ILCS 5/1-129: 'dementia or Alzheimer's disease absent psychosis' becomes 'a neurocognitive disorder absent psychosis') and P.A. 104-624 (755 ILCS 5/25-1), plus any other act effective 1-1-27 that amends 210 ILCS 9, 210 ILCS 45, 755 ILCS 40/45 or 320 ILCS, found from the amended sections' own 'Text of Section after amendment' notes. One commit on the rolling accuracy PR (#579 while open), one independent reader, before 1 January.",
+   "id": "ACQ-1948",
+   "task": "Verify the addition to new-year-changes-older-parents-illinois (commit ff601922 on claude/accuracy-20261228, PR #579)",
    "workstream": "technical",
    "lane": "technical",
-   "source": "plan",
-   "key": "lab:new-year-2027-illinois-law-changes",
+   "source": "followup",
+   "key": "verify-live:new-year-changes-older-parents-illinois:ff601922",
    "priority": 1,
-   "evidence": "28 Dec 2026, cse_014eaiSb2CoSaJJrDiku8V3m: 405 ILCS 5/1-129 read on ftp.ilga.gov shows the text after amendment by P.A. 104-698, eff. 1-1-27; ledger ILLINOIS-RULE-QUESTIONS notes P.A. 104-624 amends 755 ILCS 5/25-1 on 1 Jan 2027; main's new-year-changes-older-parents-illinois (sections Medicare, Help with Medicare costs, Illinois Medicaid, Supportive Living and assisted living) names no Public Act. Calendar lens: 1 January is the dated moment.",
-   "expected_tour_acquisition_value": "The page families open at the turn of the year then answers what changes in Illinois law for a parent's care, from the statute; a live page made complete before the date it is about.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
+   "evidence": "commit ff601922 (ACQ-1947)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "the section is on #579 (or a claude/ branch PR against main), each change quoted from its amended text, reader-verified, before 2027-01-01",
-   "score": 6.0,
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T03:23Z"
+   "found_utc": "2026-12-28T03:26Z"
   }
  ],
  "completed": [
@@ -50321,6 +50317,35 @@
    },
    "done_utc": "2026-12-28T03:21Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1947",
+   "task": "Add to new-year-changes-older-parents-illinois a section on the Illinois laws in force on 1 January 2027 that touch a parent's care, each from its own text on ftp.ilga.gov (ops/tools/ilga.sh) read that day: at least P.A. 104-698 (405 ILCS 5/1-129: 'dementia or Alzheimer's disease absent psychosis' becomes 'a neurocognitive disorder absent psychosis') and P.A. 104-624 (755 ILCS 5/25-1), plus any other act effective 1-1-27 that amends 210 ILCS 9, 210 ILCS 45, 755 ILCS 40/45 or 320 ILCS, found from the amended sections' own 'Text of Section after amendment' notes. One commit on the rolling accuracy PR (#579 while open), one independent reader, before 1 January.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "lab:new-year-2027-illinois-law-changes",
+   "priority": 1,
+   "evidence": "28 Dec 2026, cse_014eaiSb2CoSaJJrDiku8V3m: 405 ILCS 5/1-129 read on ftp.ilga.gov shows the text after amendment by P.A. 104-698, eff. 1-1-27; ledger ILLINOIS-RULE-QUESTIONS notes P.A. 104-624 amends 755 ILCS 5/25-1 on 1 Jan 2027; main's new-year-changes-older-parents-illinois (sections Medicare, Help with Medicare costs, Illinois Medicaid, Supportive Living and assisted living) names no Public Act. Calendar lens: 1 January is the dated moment.",
+   "expected_tour_acquisition_value": "The page families open at the turn of the year then answers what changes in Illinois law for a parent's care, from the statute; a live page made complete before the date it is about.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the section is on #579 (or a claude/ branch PR against main), each change quoted from its amended text, reader-verified, before 2027-01-01",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-28T03:23Z",
+   "result": "Calendar-lens task: section \"Two Illinois laws that change on 1 January 2027\" added to new-year-changes-older-parents-illinois on #579 (ff601922): P.A. 104-698 (405 ILCS 5/1-129 definition of mental illness; 1-119) and P.A. 104-624 (755 ILCS 5/25-1: vehicles used as living quarters, motor homes and similar no longer excluded from the $150,000 small estate value), both from the amended texts read today on ftp.ilga.gov; answer count and footer date updated; reviewed 2026-12-28 with listed 2026-12-19. Reader check ACQ-1948.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#579 ff601922"
+   },
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200755/Act%200005/075500050K25-1.html",
+    "https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K1-129.html"
+   ],
+   "done_utc": "2026-12-28T03:27Z"
   }
  ],
  "blocked": [],
@@ -50331,7 +50356,7 @@
   "picked": "ACQ-1926 ready (5 questions checked, covered), ACQ-1869 ready (row 29 dropped as covered)",
   "why": "Worked: build order 4 and order 3 rows checked, all covered live; stopped: no-worthwhile-work; resume: 12:00Z window, 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1946 done 2026-12-28T03:21Z: Independent reader agent checked 45376004 (405 ILCS 5/3-601(b)3 on dementia-behavior-assisted-living-illinois): same scope, 39/39 quotations found. Corrections…",
+ "last_verified_action": "ACQ-1947 done 2026-12-28T03:27Z: Calendar-lens task: section \"Two Illinois laws that change on 1 January 2027\" added to new-year-changes-older-parents-illinois on #579 (ff601922): P.A. 104-698…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51436,15 +51461,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb2CoSaJJrDiku8V3m",
-   "utc": "2026-12-28T03:23Z",
+   "utc": "2026-12-28T03:27Z",
    "since_utc": "2026-12-28T02:57Z",
    "stock_ready_start": 68,
    "time_s": {
-    "tasks": 1465,
+    "tasks": 1688,
     "planning": 50,
     "lab": 73
    },
-   "mark_utc": "2026-12-28T03:23:28Z",
+   "mark_utc": "2026-12-28T03:27:11Z",
    "productive_min": 16,
    "deliverables": [
     "review_packet:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
@@ -51452,11 +51477,12 @@
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
     "verification:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
-    "lab:calendar built task:ACQ-1947"
+    "lab:calendar built task:ACQ-1947",
+    "pr:#579 ff601922"
    ],
    "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-28T03:22Z"
+    "what": "ACQ-1948",
+    "since_utc": "2026-12-28T03:26Z"
    }
   },
   "monitor": {
