@@ -52640,12 +52640,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdPyYy59BHQ7FrFEtR",
-   "utc": "2026-12-28T22:00Z",
+   "utc": "2026-12-28T22:03Z",
    "since_utc": "2026-12-28T22:00Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "time_s": {
+    "monitor": 226
+   },
+   "mark_utc": "2026-12-28T22:03:46Z"
   },
   "monitor": {
-   "last_utc": "2026-12-28T08:43Z"
+   "last_utc": "2026-12-28T22:03Z"
   },
   "sessions": [
    {
@@ -64218,8 +64222,6 @@
     "open_prs": [
      518,
      560,
-     582,
-     583,
      587,
      588,
      590,
@@ -64244,10 +64246,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     584
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T18:16Z",
     "last_plan_result": "Drafts pages not on main: 1 (licensed-assisted-living-near-evanston-idph-list, publish-ready, corrections verified); it is in batch #384, which stands in controller/package/excluded and carries a recorded source conflict with main (ACQ-1488). Nothing else qualifies. 0 added.",
@@ -64266,7 +64266,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 24,
     "open_prs": [],
-    "owner_open": 1,
+    "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T18:16Z",
     "last_plan_result": "DEMAND.md Open holds 2 worker topics, both already answered on main (asset-gaps sweep this session). The payload's queries with impressions (advance directive forms, Medicare and assisted living, PCAFC, preadmission screening, home care agency reporting, IDPH complaint lookup, incontinence supplies…",
@@ -64291,7 +64291,7 @@
      437,
      438
     ],
-    "owner_open": 9,
+    "owner_open": 8,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T20:54Z",
     "last_plan_result": "Looked at the Search Console cluster of the 28 Dec payload. The largest choosing searches either already have a task or will be served by pages waiting to go live. The does-medicare-pay-for-assisted-living group (about 600 impressions, 0 clicks) lands on does-medicare-pay-for-senior-care, which has…",
@@ -64307,11 +64307,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     307,
-     579,
      589
     ],
-    "owner_open": 4,
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T18:16Z",
     "last_plan_result": "Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, except /privacy.html (no meta description: the privacy notice is not changed by the worker). 0 added.",
@@ -64343,10 +64341,8 @@
     "outcome": "genuine visitors by ref tag",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     578
-    ],
-    "owner_open": 25,
+    "open_prs": [],
+    "owner_open": 22,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T20:54Z",
     "last_plan_result": "Looked at stock (short_by 356) and its used-up classes (19, each recorded empty). The prepared texts that carry /help/ wait on its go-live (ACQ-1959). The price-sheet sentence for planned answers waits on #593 (ACQ-1990). The answer-source read (private row recv6OKFlyDDgda3r) found no listing route…",
@@ -64362,7 +64358,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [],
-    "owner_open": 29,
+    "owner_open": 36,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T18:15Z",
     "last_plan_result": "opportunity_map has no open item with verdict ACT (status open_items 0); the referral-class emails run through the operator stock and the ledger plays (EMAIL-VERIFY-LINE, ANSWER-TO-PLACEMENT, KEEPER-ACCURACY-NOTE) whose next steps are the operator's sends and reads from 4 Jan. 0 added.",
@@ -64370,6 +64366,24 @@
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-12-28",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 89,
+    "by_source": {
+     "facebook": 6,
+     "referral": 0,
+     "search": 23,
+     "other": 60
+    },
+    "inquiries": 0,
+    "tour_form_views": 0,
+    "org_replies_total": 65,
+    "placements_live_total": 2,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-12-28T22:03Z"
+   },
    {
     "to": "2026-12-27",
     "days": 7,
@@ -64806,24 +64820,6 @@
     "placements_live_total": 0,
     "tours_confirmed": "unverified",
     "recorded_utc": "2026-11-27T18:25Z"
-   },
-   {
-    "to": "2026-11-26",
-    "days": 7,
-    "days_with_rows": 5,
-    "qualified_visitors": 25,
-    "by_source": {
-     "facebook": 16,
-     "referral": 0,
-     "other": 7,
-     "search": 2
-    },
-    "inquiries": 0,
-    "tour_form_views": 0,
-    "org_replies_total": 0,
-    "placements_live_total": 0,
-    "tours_confirmed": "unverified",
-    "recorded_utc": "2026-11-26T17:33Z"
    }
   ],
   "log": [
