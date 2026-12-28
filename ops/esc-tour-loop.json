@@ -51960,7 +51960,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSchQWg7Rh5JbBBJzjF",
-   "utc": "2026-12-28T16:35Z",
+   "utc": "2026-12-28T16:37Z",
    "since_utc": "2026-12-28T16:12Z",
    "stock_ready_start": 66,
    "deliverables": [
@@ -51968,10 +51968,11 @@
    ],
    "time_s": {
     "tasks": 1343,
-    "planning": 113
+    "planning": 113,
+    "lab: nothing found": 79
    },
-   "mark_utc": "2026-12-28T16:36:16Z",
-   "productive_min": 3
+   "mark_utc": "2026-12-28T16:37:35Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -84911,10 +84912,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-27T02:59Z",
-     "run": "cse_014eaiSbWnFzc73U8wmVXmFm",
+     "last_utc": "2026-12-28T16:37Z",
+     "run": "cse_014eaiSchQWg7Rh5JbBBJzjF",
      "project": null,
-     "result": "LAB, lens assumptions, 27 Dec 2026 (cse_014eaiSbWnFzc73U8wmVXmFm). Took assumption 11 (a line on an office's resource page is worth more than that office's own visitors, because answer engines quote such pages): its failure would move outreach effort away from keeper placements. What would show it false: today's answers to local family questions citing directories and the guide, not keeper pages. Looked (web search with answer, 27 Dec 02:5xZ): 'senior care resources Evanston IL who to call for an aging parent' and 'assisted living help Evanston Illinois family resource guide'. Cited: caring.c…",
+     "result": "Lens assumptions, 28 Dec 2026: assumption 24 (the 'other' visits are families), second of three package-day reads asked for on 26 Dec; Netlify keeps 24 h, so today's hours could only be read today. Read: one hourly timeseries of browser-class /styles.css loads, 27 Dec 17:00Z to 28 Dec 16:36Z: 22 loads, 11 of them (50%) in 16:00-16:36Z, the half hour package #584 went live (16:32Z record). Same share as 26 Dec (13 of 26). KEEP the change of 26 Dec, hypothesis strengthened: about half of a package day's browser visits may be our own checks; the 28 Dec daily row reads 16:00Z as possibly ours. Th…",
      "marker": null
     },
     "operations": {
@@ -84933,6 +84934,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-28T16:37Z",
+     "run": "cse_014eaiSchQWg7Rh5JbBBJzjF",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens assumptions, 28 Dec 2026: assumption 24 (the 'other' visits are families), second of three package-day reads asked for on 26 Dec; Netlify keeps 24 h, so today's hours could only be read today. Read: one hourly timeseries of browser-class /styles.css loads, 27 Dec 17:00Z to 28 Dec 16:36Z: 22 loads, 11 of them (50%) in 16:00-16:36Z, the half hour package #584 went live (16:32Z record). Same share as 26 Dec (13 of 26). KEEP the change of 26 Dec, hypothesis strengthened: about half of a package day's browser visits may be our own checks; the 28 Dec daily row reads 16:00Z as possibly ours. Third read at the next package day, then the proposal (mark own live checks) goes back to the supervising session with all three. File: private row recctJrKw2qan2DV3."
+    },
     {
      "utc": "2026-12-28T15:45Z",
      "run": "cse_014eaiSdviUe66R3SS4pTtK5",
@@ -85661,18 +85674,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lens competitors, own question: which practice brings families at the point of choosing over the holiday-to-January window, and does the guide lack it? Read first (not re-researched): ops/research holiday first-visit practices near Evanston (14 Dec), page-one local searches (3 Dec), local-intent search (3 Dec), high-intent local searches (21 Dec), the CareScout cost page note (F723). The practices those notes found (holiday-visit warning-sign content, a holiday-week tour page, local cost and community-list pages) are already built: noticed-changes-in-parent-holiday-visit, tour-assisted-living-holiday-week-evanston and new-year-changes-older-parents-illinois are live, and the local cost and community pages wait on owner line D. New evidence today: the Search Console read of 23 Dec (to 20 Dec) shows noticed-changes-in-parent-holiday-visit with no impressions and the holiday-week tour page with 1, while local decision queries ('assisted living cost evanston il' 47 impressions at position 72.9, 'memory care evanston il' 24 at 78.1) still land on pages far below page one. Finding: the gap that wins others tours is ranking local decision pages, which the guide has built and the owner holds; no new practice found that a worker can build inside the limits. Empty sprint, said plainly. Reopens with: the first read after 27 Dec (holiday pages crawled), or a yes on line D."
-    },
-    {
-     "utc": "2026-12-24T18:29Z",
-     "run": "cse_014eaiSeGaZxCquxt4qJJLTD",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 24 Dec 2026 18:3x-18:5xZ (cse_014eaiSeGaZxCquxt4qJJLTD). Offered lens assets; taken with a question of my own because the lens's evidence (Make Search Console read of 23 Dec 18:56Z, the same read this launch carries) was answered under this lens on 23 Dec 22:14Z: did anything arrive since the 17:59Z close that changes a play or opens a page-one title fix? Read today: the launch payload (period 23 Nov-20 Dec, identical to ops/research/gsc-2026-12-23-make.md); ops/research/gsc-2026-12-23-chrome.md (days 15-21 Dec: position 32.6 to 17.4, already noted there); git log of ops/state.json and ops/growth.json since 15:00Z (last change 17:27Z, stock items only; no send, reply or post read); Gmail search, last day, subjects with tour, inquiry or plan a visit: 0 threads. Candidates weighed: (1) titles on page-one pages with no click (unsafe-driving 50 imp at 5.9, come-and-go 31 at 7.1, staffing-night 30 at 7.1, camera 28 at 8.8, must-provide 27 at 7.6): FACT about one click expected at these counts, so zero is no evidence of a title fault; same verdict as 23 Dec, same reopen rule. (2) filling stock for 30 Dec: the classes that answer were stocked today (congregations cg01-05, two verify-line follow-ups); 33 classes recorded used up; no new list, route or page since. Verdict: empty sprint, no new evidence. Reopens: a Search Console read whose period ends after 27 Dec; an organisation reply or a tour-form event; a package that makes a page naming a new organisation live."
     }
    ],
    "lenses": [
@@ -85823,9 +85824,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-28T15:45Z",
+    "last_utc": "2026-12-28T16:37Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
