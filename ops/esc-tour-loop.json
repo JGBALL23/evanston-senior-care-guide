@@ -836,21 +836,6 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-28T21:43Z"
-  },
-  {
-   "id": "ACQ-1996",
-   "task": "Verify the corrections of commits a3cf2b2 and f86501f on claude/price-sheet-20261228 (#593: the count sentence of the price sheet, and the sheet back to one page) under the review rules. ON PASS: take 593 off controller/package/excluded.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "priority": 1,
-   "key": "verify:price-sheet-593:f86501f",
-   "evidence": "commits a3cf2b2, f86501f",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-28T21:51Z"
   }
  ],
  "completed": [
@@ -51449,6 +51434,28 @@
    "found_utc": "2026-12-28T21:39Z",
    "result": "Before the read, #590 was merged into #593 and the sheet's fee label set to the page's (f8471d3). The reader agent's packet ops/reviews/price-sheet-593.md: all 24 price lines, both dates, the questions, the default line, the link and the decoded QR code hold; one page, readable in black and white. One scope defect: the count sentence. Corrected with the reader's sentence word for word in a3cf2b2; f86501f brings the sheet back to one page, since a3cf2b2 had made it two (its message wrongly said 0 failures; corrected in f86501f's message). The verify task was added; 593 stays on the excluded list until it passes.",
    "done_utc": "2026-12-28T21:51Z"
+  },
+  {
+   "id": "ACQ-1996",
+   "task": "Verify the corrections of commits a3cf2b2 and f86501f on claude/price-sheet-20261228 (#593: the count sentence of the price sheet, and the sheet back to one page) under the review rules. ON PASS: take 593 off controller/package/excluded.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:price-sheet-593:f86501f",
+   "evidence": "commits a3cf2b2, f86501f",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T21:51Z",
+   "result": "A reader agent checked a3cf2b2 and f86501f at head f86501f. The count sentence holds: 23 places, 12 with a price, 11 without, all 11 in the 17 towns, and none of them named. The policy cite in the generator's head holds. The sheet is one US Letter page, with test_price_sheet_pdf at 0 failures. Corrections verified. 593 is off controller/package/excluded, and ACQ-1990 now waits only for the merge. Hold distribution until #581 and #593 are live. Open recommended addition: Montclair's 'All-Inclusive Studio' (the price page first).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/price-sheet-593.md"
+   },
+   "done_utc": "2026-12-28T21:53Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -51459,7 +51466,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1994 done 2026-12-28T21:51Z: Before the read, #590 was merged into #593 and the sheet's fee label set to the page's (f8471d3). The reader agent's packet ops/reviews/price-sheet-593.md: all…",
+ "last_verified_action": "ACQ-1996 done 2026-12-28T21:53Z: A reader agent checked a3cf2b2 and f86501f at head f86501f. The count sentence holds: 23 places, 12 with a price, 11 without, all 11 in the 17 towns, and none …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52564,7 +52571,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T21:51Z",
+   "utc": "2026-12-28T21:53Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
@@ -52578,14 +52585,15 @@
     "review_packet:ops/reviews/town-record-pages-591.md",
     "verification:ops/reviews/town-record-pages-591.md",
     "verification:ops/reviews/family-help-notes-586.md",
-    "review_packet:ops/reviews/price-sheet-593.md"
+    "review_packet:ops/reviews/price-sheet-593.md",
+    "verification:ops/reviews/price-sheet-593.md"
    ],
    "time_s": {
-    "tasks": 5835,
+    "tasks": 5958,
     "planning": 108
    },
-   "mark_utc": "2026-12-28T21:51:03Z",
-   "productive_min": 40
+   "mark_utc": "2026-12-28T21:53:06Z",
+   "productive_min": 42
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -63872,8 +63880,7 @@
     546,
     577,
     591,
-    592,
-    593
+    592
    ],
    "superseded": [
     90,
