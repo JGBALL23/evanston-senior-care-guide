@@ -2429,7 +2429,7 @@ if (fs.existsSync(ROUTINE)) {
       !/\b(best|top-rated|recommended by|unsubstantiated|substantiated|deficienc|cited|administrator|clean record)\b/i.test(
         /* 28 Dec 2026 (reader check of #591, ops/reviews/town-record-pages-591.md): the abuse icon sentence now in
            the scope of CMS memo QSO-20-01-NH (harm, or potential harm in two years running), without the icon's look. */
-        t.replace("Care Compare puts an abuse icon beside a nursing home cited for abuse that harmed a resident, on its latest standard inspection or a complaint inspection in the past 12 months, or cited for abuse that could have harmed residents both in the past 12 months and in the 12 months before.", "")) &&
+        t.replace("Care Compare puts an abuse icon beside a nursing home recently cited for abuse or neglect that harmed a resident or could have harmed residents. Under CMS's rule (memo QSO-20-01-NH), that means harm found on its latest standard inspection or a complaint inspection in the past 12 months, or possible harm found both on its latest standard inspection or a complaint inspection in the past 12 months and on the one before it or a complaint inspection in the 12 months before that.", "")) &&
       !/href="[^"]*(?:tour=|#plan-visit)/.test(h));
   });
 })();
