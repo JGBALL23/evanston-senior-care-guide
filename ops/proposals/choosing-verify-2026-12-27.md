@@ -34,6 +34,7 @@ P.S. If you would rather I not write again, reply no.
 - Send to: chicagohh@yahoo.com (https://www.chicagohomehealth.org/contact-us)
 - Page: /guides/adult-day-care-evanston/
 - Tag: em-1228ch02; not before 2026-12-28T14:30Z; credibility line: no
+- Corrected 28 Dec 2026 (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg): the site does not call itself a day centre; its home page (read 28 Dec) says "our senior center", gives 6625 N. Milwaukee Avenue, Niles, "Monday-Friday 8:30am-3:30pm" and "Our on-site staff includes a registered nurse and certified dementia care specialist." The sentence now says only that.
 
 Subject: Adult day: is our opening line fair?
 
@@ -44,7 +45,7 @@ My free guide helps families near Evanston find senior living, by kind of care, 
 
 "Adult day is for a parent who lives at home but should not be alone during the day; it does not cover evenings or nights."
 
-Your day centre in Niles sees these families every weekday. Is that a fair description of who comes to you? And one question for the page: when a family tells you day care is no longer enough, what do they ask you about next?
+Your Alyce Senior Center in Niles is open Monday to Friday, with a registered nurse and a certified dementia care specialist on site. Is that line a fair description of the families who come to you? And one question for the page: when a family tells you day care is no longer enough, what do they ask you about next?
 
 https://evanstonseniorcareguide.com/guides/adult-day-care-evanston/?ref=em-1228ch02
 

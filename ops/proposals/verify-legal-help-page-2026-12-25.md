@@ -133,3 +133,26 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
+## CARPLS (Cook County Legal Hotline) (em-1228lh01), FORM VARIANT (28 Dec 2026, ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg)
+
+Route: the contact form on https://carpls.org/contact-us/ (read 28 Dec 2026 in a browser: fields Name, Email, Telephone, Organization, Message; a hidden field to leave empty; no CAPTCHA). The page prints no general email address. The form asks that no details of a legal problem be sent: this message carries none.
+Fields: Name: Joseph Gonzales. Email: the guide's address. Organization: Evanston Senior Care Guide. Telephone: leave empty. Message: the text below. It keeps the P.S. opt-out line, which ops/operator/disclosure_check.py --kind form requires as the last line.
+
+```
+Hello,
+
+My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a new page on free and low-cost legal help for an older parent in Cook County. On the CARPLS hotline it says:
+
+"We serve low- and moderate-income residents of Cook County." and "CARPLS attorneys give free legal advice; our attorneys do not represent clients in the courtroom." It gives (312) 738-9200, Monday to Friday, 9 a.m. to 4:30 p.m., and lists guardianship, estates, public benefits and health care among the issues you help with.
+
+Is that right as written? One thing your page does not say: may an adult child call about a parent's matter, or must the parent call? A line back would let me say so.
+
+https://evanstonseniorcareguide.com/guides/free-legal-help-older-parent-cook-county/?ref=em-1228lh01
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```

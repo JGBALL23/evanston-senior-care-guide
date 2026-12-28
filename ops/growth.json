@@ -1095,7 +1095,6 @@
   ]
  },
  "log": [
-  "2026-12-04T09:35Z worker cse_014eaiSbcjSX3eRNbA8Dc6fv: PJ08 planner offer ready for SUAA NEIU chapter (em-1210u, new class retiree associations), ops/proposals/suaa-neiu-chapter-planner.md",
   "2026-12-04T10:01Z ESCG worker (F774): the 19 unsent first referrer emails in ops/proposals now carry subjects of five words or fewer (Dietrich, Spin Sucks: one to five words, one call to action); each file keeps its earlier subject on a line marked not part of the email. Use the new Subject line when sending; replies and tagged visits of the next 15 sends are compared with the 23 sent 17 Nov-3 Dec (kill 31 Dec).",
   "2026-12-04T11:42Z worker cse_014eaiScoimJbJCcLene6TNS: daily brief written (32 email drafts and 20 post texts ready)",
   "2026-12-04T11:55Z worker (F830): FOR THE OPERATOR: fb-rp-1130, fb-evsk-1202 and fb-nsh-1203 have no visible-outcome record after 24-96 h and 0 genuine visitors; check each group and record published/pending/declined in state.json (a pending post is not shipped)",
@@ -1138,7 +1137,8 @@
   },
   "2026-12-26T16:25Z ESCG worker cse_014eaiScHteNNaCw6nFC8pZ9: ACQ-1814, two post texts for /senior-living-evanston/ (P-HUB-EVSK, P-HUB-RP), disclosure_check fb PASS, status ready",
   "2026-12-26T16:29Z ESCG worker cse_014eaiScHteNNaCw6nFC8pZ9: ACQ-1811, em-1228nem01 (care manager, Evanston, never written) ready for 28 Dec; em-1129d superseded",
-  "2026-12-28T15:3xZ cse_014eaiSdviUe66R3SS4pTtK5: +1 ready (em-1228rp01), +5 hold (help launch texts)"
+  "2026-12-28T15:3xZ cse_014eaiSdviUe66R3SS4pTtK5: +1 ready (em-1228rp01), +5 hold (help launch texts)",
+  "2026-12-28 ACQ-1972: routes for the 28 Dec unsent items: 3 routes found (CBA address, CARPLS form, City Senior Services address), 1 note confirmed (49th Ward), 1 text corrected (Alyce Senior Center), 9 dropped with reasons (no published address, CAPTCHA, NXDOMAIN, 403)."
  ],
  "held_kinds": [
   {
@@ -20719,7 +20719,8 @@
    "condition": "Before sending, re-read the keeper page: if it already matches the source, skip; skip if the organisation has declined or opted out.",
    "created_utc": "2026-12-24T20:45Z",
    "note": "Findings in ops/research/keeper-accuracy-audit-2026-12-24.md, primary sources fetched 24 Dec; disclosure_check reply PASS; similarity_guard none held.",
-   "operator_note_1228": "28 Dec: NOT SENT. The ward's Seniors page showed section headers only on this day's read, in a browser and from the shell; none of the quoted lines was on the page as read. To confirm how the detail loads, or drop."
+   "operator_note_1228": "28 Dec: NOT SENT. The ward's Seniors page showed section headers only on this day's read, in a browser and from the shell; none of the quoted lines was on the page as read. To confirm how the detail loads, or drop.",
+   "note_1228_routes": "CONFIRMED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): the ward's Seniors page loads its tab text by script (Wix); the page's own data for /seniors (siteassets.parastorage.com, read by curl) still holds 'Seniors must reapply annually for both the Senior Citizen Exemption and the Senior Freeze Exemptions', 'for Tax Year 2018' and 'been born prior to or in the year 1953'. The note holds; send as written in its thread. The page also prints office@49thward.org."
   },
   {
    "type": "reply_draft",
@@ -20729,9 +20730,9 @@
    "class": "keeper accuracy note",
    "frame": "accuracy note: what their page says, what the source says today, nothing asked",
    "route": "email",
-   "in_thread": true,
+   "in_thread": false,
    "follow_up_to": "em-1207ve",
-   "send_to": "reply in the thread of em-1207ve",
+   "send_to": "aging@cityofevanston.org",
    "tag": "an-1228cev",
    "org": "City of Evanston Senior Services (Dementia Friendly Evanston resources page)",
    "domain_sha256": "412e2fc2c04346ee",
@@ -20745,7 +20746,9 @@
    "condition": "Before sending, re-read the keeper page: if it already matches the source, skip; skip if the organisation has declined or opted out.",
    "created_utc": "2026-12-24T20:45Z",
    "note": "Findings in ops/research/keeper-accuracy-audit-2026-12-24.md, primary sources fetched 24 Dec; disclosure_check reply PASS; similarity_guard none held.",
-   "operator_note_1228": "28 Dec: NOT SENT. All five items verified again this day (the two dead links, the redirect, the new programme page, the institute's new name). Its thread is the City's service-desk thread, so a reply there opens a request with a desk, not the page's keeper: a route to the Senior Services page's own contact is needed."
+   "operator_note_1228": "28 Dec: NOT SENT. All five items verified again this day (the two dead links, the redirect, the new programme page, the institute's new name). Its thread is the City's service-desk thread, so a reply there opens a request with a desk, not the page's keeper: a route to the Senior Services page's own contact is needed.",
+   "send_to_page": "https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php",
+   "note_1228_routes": "ROUTE (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): the Dementia Friendly Evanston resources page itself (the keeper page) and the Senior Social Services page print aging@cityofevanston.org; send as a new email to that address, not in the service-desk thread. Gmail in:sent to that address (this mailbox): none."
   },
   {
    "type": "reply_draft",
@@ -20805,7 +20808,7 @@
   },
   {
    "type": "form_message",
-   "status": "ready",
+   "status": "dropped",
    "source": "ACQ-1628 (verify-our-line, never-asked pool; cse_014eaiSf3scpLm3ecZUYqzhj)",
    "class": "verify-our-line",
    "version": "verify",
@@ -20828,7 +20831,8 @@
    "note": "Fields read 24 Dec: name, email, message, and a CAPTCHA. If the CAPTCHA cannot be passed, the item waits with the owner's PLATFORM line; nothing is sent around it. Our line re-read against the District's S.T.A.R. membership page 24 Dec (holds). Gmail both mailboxes, state.json, growth.json: no earlier contact. disclosure_check PASS; similarity_guard PASS. Name and the guide's address only; no telephone number.",
    "chars": 0,
    "positioning_edit": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC, ACQ-1810): the sentence describing the guide now says first what it helps a family do (owner, 25 Dec). Nothing else in the text changed.",
-   "operator_note_1228": "28 Dec: NOT SENT. The form carries a CAPTCHA; none is completed. Another route or drop (queue task round-1228-routes-20261228)."
+   "operator_note_1228": "28 Dec: NOT SENT. The form carries a CAPTCHA; none is completed. Another route or drop (queue task round-1228-routes-20261228).",
+   "note_1228_routes": "DROPPED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): no route: the Park District's only contact route is the form with a visible reCAPTCHA; its Centennial Activity Center and Active Adults pages print no address."
   },
   {
    "type": "form_message",
@@ -21089,7 +21093,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "dropped",
    "source": "KEEPER-ACCURACY-NOTE audit of uncontacted village and library keepers (cse_014eaiSePAhrhqSwj5CEHPvV)",
    "class": "keeper accuracy note",
    "frame": "accuracy note: what their page says, what the source says today, nothing asked",
@@ -21114,12 +21118,13 @@
    "condition": "Before sending, re-read the keeper page: if every item named already matches the source, skip; skip if the domain was written to meanwhile, or the office declined or opted out.",
    "created_utc": "2026-12-25",
    "note": "Findings in ops/research/keeper-accuracy-audit-2026-12-25b.md; re-read by the worker 25 Dec (keeper page and primary sources, all as quoted); Gmail in:sent clear in both mailboxes; ops/state.json shows no email to the domain; disclosure_check email PASS.",
-   "operator_note_1228": "28 Dec: NOT SENT. Every item verified again this day (five dead links, two current pages). The village's site prints no general address (staff directory and a contact page without one): no route yet."
+   "operator_note_1228": "28 Dec: NOT SENT. Every item verified again this day (five dead links, two current pages). The village's site prints no general address (staff directory and a contact page without one): no route yet.",
+   "note_1228_routes": "DROPPED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): no route: the Village's Senior Transit page and contact block print phones only; its directory lists only named staff and two department addresses unrelated to the page; its Village Manager's Office form carries a reCAPTCHA (invisible). Nothing sent around it."
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "dropped",
    "source": "KEEPER-ACCURACY-NOTE audit of uncontacted village and library keepers (cse_014eaiSePAhrhqSwj5CEHPvV)",
    "class": "keeper accuracy note",
    "frame": "accuracy note: what their page says, what the source says today, nothing asked",
@@ -21144,12 +21149,13 @@
    "condition": "Before sending, re-read the keeper page: if every item named already matches the source, skip; skip if the domain was written to meanwhile, or the office declined or opted out.",
    "created_utc": "2026-12-25",
    "note": "Findings in ops/research/keeper-accuracy-audit-2026-12-25b.md; re-read by the worker 25 Dec (keeper page and primary sources, all as quoted); Gmail in:sent clear in both mailboxes; ops/state.json shows no email to the domain; disclosure_check email PASS.",
-   "operator_note_1228": "28 Dec: NOT SENT. The keeper page and the source verified again this day. The library's contact page lists only its Friends group; no general address found on five of its pages: no route yet."
+   "operator_note_1228": "28 Dec: NOT SENT. The keeper page and the source verified again this day. The library's contact page lists only its Friends group; no general address found on five of its pages: no route yet.",
+   "note_1228_routes": "DROPPED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): no route: the library's Contact Us form has a visible reCAPTCHA checkbox; its contact page prints no address of the library's own (only its Friends group's); the Community Resources page lists other bodies' addresses only."
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "dropped",
    "source": "KEEPER-ACCURACY-NOTE audit of uncontacted village and library keepers (cse_014eaiSePAhrhqSwj5CEHPvV)",
    "class": "keeper accuracy note",
    "frame": "accuracy note: what their page says, what the source says today, nothing asked",
@@ -21174,7 +21180,8 @@
    "condition": "Before sending, re-read the keeper page: if every item named already matches the source, skip; skip if the domain was written to meanwhile, or the office declined or opted out.",
    "created_utc": "2026-12-25",
    "note": "Findings in ops/research/keeper-accuracy-audit-2026-12-25b.md; re-read by the worker 25 Dec (keeper page and primary sources, all as quoted); Gmail in:sent clear in both mailboxes; ops/state.json shows no email to the domain; disclosure_check email PASS.",
-   "operator_note_1228": "28 Dec: NOT SENT. Both dead links are still in the directory listing (read in a browser) and both current pages answer. The village takes messages only through its request system: no route yet."
+   "operator_note_1228": "28 Dec: NOT SENT. Both dead links are still in the directory listing (read in a browser) and both current pages answer. The village takes messages only through its request system: no route yet.",
+   "note_1228_routes": "DROPPED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): no route: the Senior Services page and Contact Us print phones only; the Contact Us form (Manager's Office) carries a reCAPTCHA (invisible); messages otherwise go through the request system."
   },
   {
    "type": "email_draft",
@@ -21209,13 +21216,13 @@
    "shipped_note": "sent from the Gmail address, round of 28 Dec; to the general address on the village's Contact page (state.json, E-an-1228lbf)"
   },
   {
-   "type": "email_draft",
+   "type": "form_message",
    "for": "operator",
    "status": "ready",
    "source": "operator stock, verify-our-line (ACQ-1776, cse_014eaiSdindUWXQ3LzjxsLSA)",
    "class": "verify-our-line",
    "frame": "verify one line of ours that names the organisation",
-   "route": "email",
+   "route": "form",
    "in_thread": false,
    "follow_up": false,
    "org": "CARPLS (Cook County Legal Hotline)",
@@ -21223,7 +21230,7 @@
    "tag": "em-1228lh01",
    "subject": "CARPLS on our legal-help page: is our line right?",
    "send_to_page": "https://carpls.org/contact-us/",
-   "send_to": "read at send time: the published general address on send_to_page (for the Attorney General, not the fraud helpline's address); if none is printed, skip and record 'no route'",
+   "send_to": "the contact form on https://carpls.org/contact-us/",
    "page": "/guides/free-legal-help-older-parent-cook-county/",
    "requires_live": "https://evanstonseniorcareguide.com/guides/free-legal-help-older-parent-cook-county/",
    "lane": "partnerships",
@@ -21240,12 +21247,14 @@
    "note": "Our lines from the page at commit c7f124b (corrections applied, reader check pending at the time of writing); source sentences read on the organisation's own pages by curl 25 Dec.",
    "positioning_edit": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC, ACQ-1810): the sentence describing the guide now says first what it helps a family do (owner, 25 Dec). Nothing else in the text changed.",
    "live_check": "26 Dec 2026 16:3xZ (cse_014eaiScHteNNaCw6nFC8pZ9): #547 merged 15:17Z; the page answers 200 and carries the quoted line word for word (lh04: the page sentence it restates). requires_live met.",
-   "operator_note_1228": "28 Dec: NOT SENT. Claims verified this day; the named page prints no general address: no route yet."
+   "operator_note_1228": "28 Dec: NOT SENT. Claims verified this day; the named page prints no general address: no route yet.",
+   "form_url": "https://carpls.org/contact-us/",
+   "note_1228_routes": "ROUTE (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): CARPLS's contact page prints no general address; its form (Name, Email, Telephone, Organization, Message; a hidden field left empty; no CAPTCHA, read in a browser) is the route. Form text: the FORM VARIANT section of the file (disclosure_check --kind form PASS; keeps the opt-out line, which the check requires). No legal problem is described, as the form asks."
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "dropped",
    "source": "operator stock, verify-our-line (ACQ-1776, cse_014eaiSdindUWXQ3LzjxsLSA)",
    "class": "verify-our-line",
    "frame": "verify one line of ours that names the organisation",
@@ -21274,7 +21283,8 @@
    "note": "Our lines from the page at commit c7f124b (corrections applied, reader check pending at the time of writing); source sentences read on the organisation's own pages by curl 25 Dec.",
    "positioning_edit": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC, ACQ-1810): the sentence describing the guide now says first what it helps a family do (owner, 25 Dec). Nothing else in the text changed.",
    "live_check": "26 Dec 2026 16:3xZ (cse_014eaiScHteNNaCw6nFC8pZ9): #547 merged 15:17Z; the page answers 200 and carries the quoted line word for word (lh04: the page sentence it restates). requires_live met.",
-   "operator_note_1228": "28 Dec: NOT SENT. Its site did not answer the shell on this day; not read."
+   "operator_note_1228": "28 Dec: NOT SENT. Its site did not answer the shell on this day; not read.",
+   "note_1228_routes": "DROPPED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): no route: CVLS's contact page answered on 28 Dec; it prints no general address ('DO NOT email us' for legal questions) and its form has a visible reCAPTCHA."
   },
   {
    "type": "email_draft",
@@ -21290,8 +21300,8 @@
    "domain_sha256": "ab69361dae051c9d",
    "tag": "em-1228lh03",
    "subject": "Your Lawyer Referral Service on our legal-help page",
-   "send_to_page": "https://www.chicagobar.org/CBA/Legal_Help_for_the_Public/Lawyer_Referral_Service.aspx",
-   "send_to": "read at send time: the published general address on send_to_page (for the Attorney General, not the fraud helpline's address); if none is printed, skip and record 'no route'",
+   "send_to_page": "https://www.chicagobar.org/CBA/About/Contact_Us.aspx",
+   "send_to": "info@chicagobar.org",
    "page": "/guides/free-legal-help-older-parent-cook-county/",
    "requires_live": "https://evanstonseniorcareguide.com/guides/free-legal-help-older-parent-cook-county/",
    "lane": "partnerships",
@@ -21308,12 +21318,13 @@
    "note": "Our lines from the page at commit c7f124b (corrections applied, reader check pending at the time of writing); source sentences read on the organisation's own pages by curl 25 Dec.",
    "positioning_edit": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC, ACQ-1810): the sentence describing the guide now says first what it helps a family do (owner, 25 Dec). Nothing else in the text changed.",
    "live_check": "26 Dec 2026 16:3xZ (cse_014eaiScHteNNaCw6nFC8pZ9): #547 merged 15:17Z; the page answers 200 and carries the quoted line word for word (lh04: the page sentence it restates). requires_live met.",
-   "operator_note_1228": "28 Dec: NOT SENT. Claims verified this day; the named page prints no general address: no route yet."
+   "operator_note_1228": "28 Dec: NOT SENT. Claims verified this day; the named page prints no general address: no route yet.",
+   "note_1228_routes": "ROUTE (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): the Chicago Bar Association's own Contact Us page prints 'General Email Inquiries: info@chicagobar.org' (read in a browser). Operator: copy it from that page; in:sent check on the domain first."
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "dropped",
    "source": "operator stock, verify-our-line (ACQ-1776, cse_014eaiSdindUWXQ3LzjxsLSA)",
    "class": "verify-our-line",
    "frame": "verify one line of ours that names the organisation",
@@ -21342,12 +21353,13 @@
    "note": "Our lines from the page at commit c7f124b (corrections applied, reader check pending at the time of writing); source sentences read on the organisation's own pages by curl 25 Dec. The contact page answers 403 to automated reading (25 Dec): the operator reads it in the browser; no route found = skip.",
    "positioning_edit": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC, ACQ-1810): the sentence describing the guide now says first what it helps a family do (owner, 25 Dec). Nothing else in the text changed.",
    "live_check": "26 Dec 2026 16:3xZ (cse_014eaiScHteNNaCw6nFC8pZ9): #547 merged 15:17Z; the page answers 200 and carries the quoted line word for word (lh04: the page sentence it restates). requires_live met.",
-   "operator_note_1228": "28 Dec: NOT SENT. Its contact page offers a form only (read in a browser): a form variant is needed."
+   "operator_note_1228": "28 Dec: NOT SENT. Its contact page offers a form only (read in a browser): a form variant is needed.",
+   "note_1228_routes": "DROPPED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): not readable: Illinois Legal Aid Online's contact page answered HTTP 403 to this session's browser; the operator read it as a form only on 28 Dec; nothing confirms a form without CAPTCHA."
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "dropped",
    "source": "operator stock, verify-our-line (ACQ-1776, cse_014eaiSdindUWXQ3LzjxsLSA)",
    "class": "verify-our-line",
    "frame": "verify one line of ours that names the organisation",
@@ -21376,12 +21388,13 @@
    "note": "Our lines from the page at commit c7f124b (corrections applied, reader check pending at the time of writing); source sentences read on the organisation's own pages by curl 25 Dec.",
    "positioning_edit": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC, ACQ-1810): the sentence describing the guide now says first what it helps a family do (owner, 25 Dec). Nothing else in the text changed.",
    "live_check": "26 Dec 2026 16:3xZ (cse_014eaiScHteNNaCw6nFC8pZ9): #547 merged 15:17Z; the page answers 200 and carries the quoted line word for word (lh04: the page sentence it restates). requires_live met.",
-   "operator_note_1228": "28 Dec: NOT SENT. Claims verified this day; the named page prints no general address: no route yet."
+   "operator_note_1228": "28 Dec: NOT SENT. Claims verified this day; the named page prints no general address: no route yet.",
+   "note_1228_routes": "DROPPED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): no route: the Guardianship and Advocacy Commission's home and Regional Offices pages print phones and addresses of offices but no email address and no form."
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "dropped",
    "source": "operator stock, verify-our-line (ACQ-1776, cse_014eaiSdindUWXQ3LzjxsLSA)",
    "class": "verify-our-line",
    "frame": "verify one line of ours that names the organisation",
@@ -21410,7 +21423,8 @@
    "note": "Our lines from the page at commit c7f124b (corrections applied, reader check pending at the time of writing); source sentences read on the organisation's own pages by curl 25 Dec.",
    "positioning_edit": "26 Dec 2026 (cse_014eaiScwLQZz6cy1GwqXWcC, ACQ-1810): the sentence describing the guide now says first what it helps a family do (owner, 25 Dec). Nothing else in the text changed.",
    "live_check": "26 Dec 2026 16:3xZ (cse_014eaiScHteNNaCw6nFC8pZ9): #547 merged 15:17Z; the page answers 200 and carries the quoted line word for word (lh04: the page sentence it restates). requires_live met.",
-   "operator_note_1228": "28 Dec: NOT SENT. Claims verified this day; the page prints only a webmaster address: no route yet."
+   "operator_note_1228": "28 Dec: NOT SENT. Claims verified this day; the page prints only a webmaster address: no route yet.",
+   "note_1228_routes": "DROPPED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): no route: the Attorney General's Contact page sends general email through its 'Submit an Email' form, which carries a CAPTCHA; no general address printed."
   },
   {
    "type": "email_draft",
@@ -21761,7 +21775,8 @@
     "utc": "2026-12-27T18:3xZ",
     "by": "ACQ-1867, cse_014eaiSc2qXwuceBnybbNvx2"
    },
-   "operator_note_1228": "28 Dec: not sent with the other answerer notes: it was kept back for the accuracy note an-1228w49, which then did not go. It may go on the next sending day."
+   "operator_note_1228": "28 Dec: not sent with the other answerer notes: it was kept back for the accuracy note an-1228w49, which then did not go. It may go on the next sending day.",
+   "note_1228_routes": "ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026: may go on the next sending day (its accuracy note an-1228w49 is confirmed and goes too; keep the 7-day thread rule)."
   },
   {
    "type": "followup_draft",
@@ -21915,7 +21930,8 @@
     "utc": "2026-12-27T18:3xZ",
     "by": "ACQ-1867, cse_014eaiSc2qXwuceBnybbNvx2"
    },
-   "operator_note_1228": "28 Dec: not sent with the other answerer notes: it was kept back for the accuracy note an-1228cev, which then did not go. Its thread is the City's service-desk thread: read the route question on an-1228cev first."
+   "operator_note_1228": "28 Dec: not sent with the other answerer notes: it was kept back for the accuracy note an-1228cev, which then did not go. Its thread is the City's service-desk thread: read the route question on an-1228cev first.",
+   "note_1228_routes": "ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026: may go on the next sending day; its accuracy note an-1228cev now goes to aging@cityofevanston.org as a new email, so this reply in the service-desk thread is unaffected."
   },
   {
    "type": "followup_draft",
@@ -22115,7 +22131,8 @@
     "utc": "2026-12-27T18:3xZ",
     "by": "ACQ-1867, cse_014eaiSc2qXwuceBnybbNvx2"
    },
-   "operator_note_1228": "28 Dec: not sent: its organisation received the accuracy note an-1228mtw on this day; not before 4 Jan 2027 (one next step per organisation)."
+   "operator_note_1228": "28 Dec: not sent: its organisation received the accuracy note an-1228mtw on this day; not before 4 Jan 2027 (one next step per organisation).",
+   "note_1228_routes": "ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026: not before 2027-01-04 (its organisation received an-1228mtw on 28 Dec); not_before_utc already says so."
   },
   {
    "type": "followup_draft",
@@ -22260,7 +22277,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "dropped",
    "class": "high-intent referrer: care manager",
    "org": "Northshore Eldercare Management, Inc. (geriatric care management, Evanston)",
    "tag": "em-1228nem01",
@@ -22284,7 +22301,8 @@
    "created_utc": "2026-12-26T16:29Z",
    "chars": 1029,
    "text": "Hello Northshore Eldercare Management team,\n\nYour site says families often call when an elderly parent \"assures them that everything is just fine.\" For the families who then come to choosing a place in Evanston, I made a free page for that step: for assisted living, memory care and nursing homes, where the State's or Medicare's public list is, how many places it shows with an Evanston address, and what to ask each one before a visit. It ranks and recommends nothing.\n\nhttps://evanstonseniorcareguide.com/senior-living-evanston/?ref=em-1228nem01\n\nOne question, if you have a minute: is there anything that would keep you from putting a page like this in a client's folder?\n\nEvanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.\n\nJoseph Gonzales\nEvanston Senior Care Guide\nPublicly cited by the Office of Illinois State Representative Kevin Olickal.\nhttps://staterepkevinolickal.com/seniors-older-adults/\n\nP.S. If you would rather I not write again, reply no.",
-   "operator_note_1228": "28 Dec: NOT SENT. The mail domain of the address on the firm's Contact page does not exist (DNS answer NXDOMAIN at 16:19Z), so a send would have come back. Its home page still carries the quoted words and the credibility page still names the guide. No route until another published address is found (queue task round-1228-routes-20261228)."
+   "operator_note_1228": "28 Dec: NOT SENT. The mail domain of the address on the firm's Contact page does not exist (DNS answer NXDOMAIN at 16:19Z), so a send would have come back. Its home page still carries the quoted words and the credibility page still names the guide. No route until another published address is found (queue task round-1228-routes-20261228).",
+   "note_1228_routes": "DROPPED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): the firm's Contact page (read in a browser) prints only one address, on nseldercare.com; a public DNS lookup answers NXDOMAIN for that domain (and for ns-eldercare.com); no other address or form on its Contact or Staff pages. Its phone is a call (the owner's own)."
   },
   {
    "type": "post_text",
@@ -22710,7 +22728,8 @@
    "requires_live": "https://evanstonseniorcareguide.com/guides/adult-day-care-evanston/",
    "note": "Address printed on the organisation's own page (curl 27 Dec 2026). Quoted line re-read on the live page 27 Dec. disclosure_check PASS; similarity_guard PASS. Operator: Gmail in:sent to the address first.",
    "chars": 840,
-   "operator_note_1228": "28 Dec: NOT SENT. Its site does not say in text what the text says the centre is: correct the text to the site or drop."
+   "operator_note_1228": "28 Dec: NOT SENT. Its site does not say in text what the text says the centre is: correct the text to the site or drop.",
+   "note_1228_routes": "CORRECTED (ACQ-1972, cse_014eaiSaZRjshyKXdEvaoXAg, 28 Dec 2026): the text called it a 'day centre'; its home page says 'our senior center', Niles address, 'Monday-Friday 8:30am-3:30pm' and an on-site registered nurse and certified dementia care specialist. The sentence now says only that (file updated); disclosure_check PASS."
   },
   {
    "type": "email_draft",

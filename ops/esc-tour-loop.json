@@ -747,24 +747,6 @@
    "found_utc": "2026-12-28T16:34Z"
   },
   {
-   "id": "ACQ-1972",
-   "task": "ROUTES AND RE-READS FOR THE ITEMS THE ROUND OF 28 DEC COULD NOT SEND (growth.json carries the operator's note on each, operator_note_1228). (a) em-1228nem01: the mail domain of the address on the firm's Contact page does not exist (DNS answer NXDOMAIN, 28 Dec 16:19Z): find another published route or drop the item. (b) an-1228dfd, an-1228nbk, an-1228gpl: every item was verified again on 28 Dec (keeper page and sources), but the keeper prints no general address (two take messages only through a request system; the library's contact page lists only its Friends group): find the office's own published address or an ordinary contact form without a CAPTCHA and make a form_message variant (no P.S.). (c) an-1228cev: all five items verified on 28 Dec, but its thread is the City's service-desk thread: name the Senior Services page's own published contact as the route. (d) an-1228w49: on 28 Dec the ward's Seniors page showed section headers only, none of the quoted lines, in a browser and from the shell: find how the detail loads, confirm the lines or drop the note. (e) em-1228lh01, lh03, lh05, lh06: claims verified on 28 Dec; no general address on the named pages (one prints only a webmaster address); lh04: a contact form only; lh02: its site did not answer: find routes or make form variants. (f) em-1228ch02: its site does not say in text what the text says the centre is: correct the text to the site or drop it. (g) fm-1228v01: the form has a CAPTCHA: another route or drop. (h) ans-0106 and ans-0109 may go on the next sending day (their accuracy notes did not go); ans-0113 not before 4 Jan 2027 (its organisation received an-1228mtw on 28 Dec).",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "followup",
-   "key": "round-1228-routes-20261228",
-   "priority": 2,
-   "status": "ready",
-   "evidence": "The operator's round of 28 Dec: 35 emails and one form went out with no delivery failure; these items passed their text checks and failed on the route or on the re-read. ops/tools/stock_check.py counts them as ready until their notes are read.",
-   "expected_tour_acquisition_value": "Keeps the operator's stock true: an item counted ready can be sent on the next sending day.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each item named has a route read on the organisation's own page that day, or is dropped with the reason in growth.json; stock_check.py shows 0 problems",
-   "found_utc": "2026-12-28T17:07Z"
-  },
-  {
    "id": "ACQ-1976",
    "task": "EVANSTON LIST, NOTES OF THE READER OF #588 (ops/reviews/wording-after-584.md, 28 Dec 2026). On /senior-living-evanston/, read each against its own source today and correct in ONE review pull request cut from current main (after #588 if it is still open, on top of it): (1) The Mather's line 'Life Plan Community for those 62 and better' is printed on its home page, not on the cited contact page: cite the page that prints it, or take the words from the cited page. (2) Ten Twenty Grove's line ('A 62+ Adult Community') was not found by the quotation checker and its site refused the reader: read it in a browser; correct or confirm. (3) Avidor Evanston's own-site read date (20 Dec) against the line read 28 Dec. (4) Evanston Senior Redevelopment: HUD's record names its manager; whether the card can say whom to ask (only if a public page of that manager names the building). Then one independent reader for the changed lines.",
    "workstream": "site",
@@ -51004,6 +50986,32 @@
     "ref": "ops/reviews/wording-after-584.md"
    },
    "done_utc": "2026-12-28T17:56Z"
+  },
+  {
+   "id": "ACQ-1972",
+   "task": "ROUTES AND RE-READS FOR THE ITEMS THE ROUND OF 28 DEC COULD NOT SEND (growth.json carries the operator's note on each, operator_note_1228). (a) em-1228nem01: the mail domain of the address on the firm's Contact page does not exist (DNS answer NXDOMAIN, 28 Dec 16:19Z): find another published route or drop the item. (b) an-1228dfd, an-1228nbk, an-1228gpl: every item was verified again on 28 Dec (keeper page and sources), but the keeper prints no general address (two take messages only through a request system; the library's contact page lists only its Friends group): find the office's own published address or an ordinary contact form without a CAPTCHA and make a form_message variant (no P.S.). (c) an-1228cev: all five items verified on 28 Dec, but its thread is the City's service-desk thread: name the Senior Services page's own published contact as the route. (d) an-1228w49: on 28 Dec the ward's Seniors page showed section headers only, none of the quoted lines, in a browser and from the shell: find how the detail loads, confirm the lines or drop the note. (e) em-1228lh01, lh03, lh05, lh06: claims verified on 28 Dec; no general address on the named pages (one prints only a webmaster address); lh04: a contact form only; lh02: its site did not answer: find routes or make form variants. (f) em-1228ch02: its site does not say in text what the text says the centre is: correct the text to the site or drop it. (g) fm-1228v01: the form has a CAPTCHA: another route or drop. (h) ans-0106 and ans-0109 may go on the next sending day (their accuracy notes did not go); ans-0113 not before 4 Jan 2027 (its organisation received an-1228mtw on 28 Dec).",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "round-1228-routes-20261228",
+   "priority": 2,
+   "status": "done",
+   "evidence": "The operator's round of 28 Dec: 35 emails and one form went out with no delivery failure; these items passed their text checks and failed on the route or on the re-read. ops/tools/stock_check.py counts them as ready until their notes are read.",
+   "expected_tour_acquisition_value": "Keeps the operator's stock true: an item counted ready can be sent on the next sending day.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each item named has a route read on the organisation's own page that day, or is dropped with the reason in growth.json; stock_check.py shows 0 problems",
+   "found_utc": "2026-12-28T17:07Z",
+   "result": "Every item of the 28 Dec round that could not go now has a route read on the organisation's own page today, or is dropped with its reason in growth.json (note_1228_routes). Routes: em-1228lh03 to the CBA's printed general address (Contact Us page); em-1228lh01 becomes a form message on CARPLS's contact form (no CAPTCHA; form variant in the proposals file, disclosure_check --kind form PASS, keeping the opt-out line the check requires); an-1228cev to the address printed on the City's Dementia Friendly Evanston page itself, as a new email. Confirmed: an-1228w49 (the lines are in the ward site's own page data for /seniors; the tab loads by script). Corrected: em-1228ch02 (the site calls it a senior center, open Monday to Friday, with an RN and dementia care specialist on site). Dropped (9): em-1228nem01 (NXDOMAIN, no other address), an-1228dfd, an-1228nbk, an-1228gpl, em-1228lh02, em-1228lh05, em-1228lh06, fm-1228v01 (no printed address; forms with CAPTCHA), em-1228lh04 (page 403). ans-0106/0109 may go next sending day; ans-0113 not before 4 Jan. stock_check.py: 0 problems.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/growth.json ready (note_1228_routes)"
+   },
+   "lesson": "Village and library keepers on CivicPlus/Gravity sites mostly print no general address and put reCAPTCHA on every form; an accuracy note to them needs a phone (the owner's) or nothing.",
+   "done_utc": "2026-12-28T18:03Z",
+   "minutes": 10
   }
  ],
  "blocked": [],
@@ -51014,7 +51022,7 @@
   "picked": "none (stock batch fu-1229fh01-07, fu-1230fh08-10 ready; plan partnerships +0; stock township assessor empty)",
   "why": "Worked: 10 funeral-home follow-ups on the new after-death pages for 29-30 Dec; stopped: no-worthwhile-work; resume: a Search Console read after 27 Dec or the #581 merge"
  },
- "last_verified_action": "ACQ-1975 done 2026-12-28T17:56Z: Independent reader agent (fresh context, this session) checked commit 5ae44c3806f3 of PR #588: both changed card lines hold (Avidor's line found on its own sit…",
+ "last_verified_action": "ACQ-1972 done 2026-12-28T18:03Z: Every item of the 28 Dec round that could not go now has a route read on the organisation's own page today, or is dropped with its reason in growth.json (note_…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52119,7 +52127,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T17:56Z",
+   "utc": "2026-12-28T18:03Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "deliverables": [
@@ -52127,17 +52135,14 @@
     "verification:ops/reviews/live/winnetka-who-to-call.md",
     "verification:ops/reviews/family-help-notes-586.md",
     "pr:#588",
-    "verification:ops/reviews/wording-after-584.md"
+    "verification:ops/reviews/wording-after-584.md",
+    "data:ops/growth.json ready (note_1228_routes)"
    ],
    "time_s": {
-    "tasks": 1776
+    "tasks": 2197
    },
-   "mark_utc": "2026-12-28T17:56:36Z",
-   "productive_min": 6,
-   "current": {
-    "what": "ACQ-1972",
-    "since_utc": "2026-12-28T17:54Z"
-   }
+   "mark_utc": "2026-12-28T18:03:37Z",
+   "productive_min": 16
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
