@@ -51059,6 +51059,66 @@
     "ref": "ops/reviews/wording-after-584.md"
    },
    "done_utc": "2026-12-28T18:12Z"
+  },
+  {
+   "id": "ACQ-1980",
+   "task": "Verify the corrections to skokie-who-to-call (commit e705b29 on claude/skokie-ship-number-20261228)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:skokie-who-to-call:e705b29",
+   "priority": 1,
+   "evidence": "commit e705b29 on branch claude/skokie-ship-number-20261228 (ACQ-1979)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T19:49Z",
+   "result": "Independent reader (agent in cse_014eaiSamfgpevNy1Pqqxhyq) checked the changed SHIP sentences of commit e705b29 against skokie.org/1542 and the Village's other Human Services pages as read 28 Dec: number 847-933-8252 printed on the SHIP page under its own heading, tap-to-call link still tel:847-933-8208, other pages give 8208; same scope. 'Corrections verified'. Recommended addition noted (Open Enrollment one-on-one counseling, 15 Oct to 7 Dec). The checker's 8 NOT FOUND are Niles Township pages that served a bot-check page to the checker; the reader found all 8 word for word.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://www.skokie.org/1542/Senior-Health-Insurance-Program-SHIP"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/skokie-who-to-call.md"
+   },
+   "done_utc": "2026-12-28T19:52Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1979",
+   "task": "Skokie who-to-call page, Medicare counseling (SHIP): replace the sentence that says the Village's SHIP page and its tap-to-call link disagree (847-933-8252 vs 847-933-8208) with the number the Village's Health and Human Services department confirmed by email on 28 Dec 2026 (847-933-8252 to schedule a SHIP appointment), as one small tested review pull request against main, read by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "technical:skokie-ship-number-confirmed-20261228",
+   "evidence": "Organisation reply received 2026-12-28T17:44Z in the thread of the guide's discrepancy note (counted by hash only); live line at /guides/skokie-who-to-call/ (build-guides.py, 'Its SHIP page prints 847-933-8252 ... use 847-933-8208'), main 34c6634",
+   "expected_tour_acquisition_value": "A family in Skokie calling for Medicare counseling before a care decision reaches the right desk the first time; an accuracy fix the organisation itself confirmed keeps the page trustworthy to the office that now knows it",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request open against main with the five checks and the quotation checker in its body, and an independent reader's verdict recorded",
+   "score": 10.0,
+   "status": "done",
+   "found_utc": "2026-12-28T19:44Z",
+   "result": "Review PR #589 against main (branch claude/skokie-ship-number-20261228, e705b29): the Skokie who-to-call page's SHIP line now gives 847-933-8252 as a tap-to-call link, which the Village's Health and Human Services department confirmed in its reply of 28 Dec 17:44Z (counted by hash only, no text kept), and says the Village's own link still dials 847-933-8208 until it updates its page. Checks: build 194 URLs; test.js 862/862; check-guides.js 14720/0; citations 17 dead as on main, none changed; quotecheck 17/25 found, 8 Niles Township quotations unreadable to the checker (bot-check page), found by the reader. Independent reader: Corrections verified (ACQ-1980).",
+   "sources": [
+    "https://www.skokie.org/1542/Senior-Health-Insurance-Program-SHIP"
+   ],
+   "lesson": "A reply that confirms which of two printed numbers is right turns a 'the pages disagree' sentence into one number a family can call; the reply arrived 17:44Z and two sessions after it closed with no work because they checked state.json, not the mailbox.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR 589"
+   },
+   "done_utc": "2026-12-28T19:52Z"
   }
  ],
  "blocked": [],
@@ -51069,7 +51129,7 @@
   "picked": "none",
   "why": "Worked: lab look on how the guide earns (private table updated); inputs unchanged since 18:46Z; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1977 done 2026-12-28T18:12Z: Independent reader agent (fresh context, this session) checked commit 6fd4fb34a913 of PR #588: The Mather's home page prints its line; Ten Twenty Grove's '62+ …",
+ "last_verified_action": "ACQ-1979 done 2026-12-28T19:52Z: Review PR #589 against main (branch claude/skokie-ship-number-20261228, e705b29): the Skokie who-to-call page's SHIP line now gives 847-933-8252 as a tap-to-ca…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52174,9 +52234,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSamfgpevNy1Pqqxhyq",
-   "utc": "2026-12-28T19:42Z",
+   "utc": "2026-12-28T19:52Z",
    "since_utc": "2026-12-28T19:42Z",
-   "stock_ready_start": 33
+   "stock_ready_start": 33,
+   "productive_min": 4,
+   "deliverables": [
+    "verification:ops/reviews/live/skokie-who-to-call.md",
+    "pr:PR 589"
+   ],
+   "time_s": {
+    "tasks": 639
+   },
+   "mark_utc": "2026-12-28T19:52:39Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -63750,9 +63819,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     579
+     579,
+     589
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T18:16Z",
     "last_plan_result": "Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, except /privacy.html (no meta description: the privacy notice is not changed by the worker). 0 added.",
