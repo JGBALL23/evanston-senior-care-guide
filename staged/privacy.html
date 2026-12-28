@@ -106,6 +106,14 @@
   paying-nav.js, which reads the note the way channel() in app.js
   does). The sentence that lists the steps carrying the note names
   both. The confirmed-lead mark stays without a note.
+  (3) Disclosure only. 'Where it is stored, and who else touches it'
+  now names two companies it left out: the provider of the mailbox the
+  notification email arrives in, and the maker of the AI assistant that
+  keeps watch on that mailbox so that the operator is told when a
+  notification has arrived. The count of outside companies is four.
+  The retention paragraph names the mailbox provider too. Nothing in
+  the handling changed. The same paragraph points to the place that says
+  how a deleted message leaves a Google mailbox.
 
   If the notification ever changes again, THIS FILE CHANGES IN THE
   SAME COMMIT. test.js asserts the notice and the code agree.
@@ -203,7 +211,7 @@
     </p>
 
     <h3 class="h3">Where it is stored, and who else touches it</h3>
-    <p>Three outside companies are involved, and no others:</p>
+    <p>Four outside companies are involved, and no others:</p>
     <ul class="res__list">
       <li><strong>Netlify</strong> hosts the site and stores the submission
         records. Records are held in a private store that is not reachable from
@@ -212,6 +220,15 @@
         site operator a submission arrived. That email contains your name,
         contact details and care level, so Resend processes and retains those
         under their own terms, which this site does not control.</li>
+      <li><strong>Google</strong> provides the mailbox that notification
+        email arrives in, and <strong>Anthropic</strong> makes the AI
+        assistant (Claude) that the person who runs this guide uses to run
+        it. The assistant keeps watch on that mailbox so that he is told
+        when a notification has arrived, which means it can see that email.
+        It notes only that one arrived and when. It does not contact you
+        and does not pass your details to anyone. Google and Anthropic
+        process the email under their own terms, which this site does not
+        control.</li>
       <li><strong>Every request you make</strong> &mdash; opening a page,
         submitting the form, or one of the step counts described below &mdash;
         reaches Netlify's servers, which keep the standard log that any web
@@ -400,10 +417,12 @@
       email is also sent to the operator, and <strong>that email contains your
       name, phone number, email address and care level</strong> (or a note that
       the assessment was not taken), and the type of care you said you were
-      interested in, so he can follow up without a lookup. That message sits in his mailbox and with the
-      email provider, Resend &mdash; neither of which the automatic 180-day
+      interested in, so he can follow up without a lookup. That message sits in his mailbox, which Google
+      provides, and with the email provider, Resend &mdash; neither of which the automatic 180-day
       deletion can reach. He clears it manually once he has followed up. If
-      you ask to be removed, say so and the mailbox copy is deleted too.
+      you ask to be removed, say so and the mailbox copy is deleted too. How
+      a deleted message leaves a Google mailbox is described under
+      <a href="#questions">If you email a question</a>.
     </p>
     <p>
       <strong>A second honest limit.</strong> If your details are passed to
