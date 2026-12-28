@@ -314,3 +314,4 @@ Independent reader, a fresh clone at /tmp/reader-town-record-pages-591-x (claude
 
 Corrections verified
 Reader: agent in cse_014eaiSbXJGWfE9fgJPgjFk3. Corrections verified at 5dda3db (third check). All corrections of this packet are verified; open only C7 (publish with or after #581) and the recommended additions.
+Additions applied: A1-A5 on claude/town-record-pages-20261228 8f03d30 (by field: holder_since, second_probationary, no_annual_on_record, nursing_home.state.skilled, printed-prices care_included/care_url); sources read 28 Dec 2026; 28 Dec 2026, cse_014eaiSdPyYy59BHQ7FrFEtR. The A1 sentence also prints on the Evanston probationary page (trulee-evanston), by the same rule.

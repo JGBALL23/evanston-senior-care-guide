@@ -804,22 +804,22 @@
    "found_utc": "2026-12-28T20:50Z"
   },
   {
-   "id": "ACQ-1999",
-   "task": "Apply the recommended additions of ops/reviews/town-record-pages-591.md to draft #591 (branch claude/town-record-pages-20261228) in one commit under ANNEX build, then one verify task: (1) the second probationary license (77 Ill. Adm. Code 295.800) on the probationary pages; (2) the earlier-holder sentence for Modena Green Oaks, Inspirations of Northbrook, Emerald Place and North Shore Place, by the same rule as Evanston's probationary note (the field decides, not the page); (3) Montclair: 'no yearly inspection on the record' when the record lists none at all; (4) Lincolnwood Place: its long term care license includes 26 sheltered care beds (data/help-places.json); (5) Vi at The Glen: what its own page says entrance-fee contracts include, only if read on its page today. Each with its source read today; no finding, ranking or person's name.",
-   "workstream": "acquisition",
+   "id": "ACQ-2000",
+   "task": "Verify the additions to the record pages of #591 (commit 8f03d30 on claude/town-record-pages-20261228): each changed sentence re-read against its source under the review rules; packet line added to ops/reviews/town-record-pages-591.md",
+   "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "priority": 2,
-   "key": "improve:town-record-pages-591:additions",
-   "evidence": "ops/reviews/town-record-pages-591.md (reader checks of 28 Dec 2026), recommended additions",
-   "expected_tour_acquisition_value": "Private table row recczAAau8nywkepd, part P1: the record pages a family about to visit a place finds, complete before publication.",
+   "priority": 1,
+   "key": "verify:town-record-pages-591:8f03d30",
+   "evidence": "commit 8f03d30 (ACQ-1999), ops/reviews/town-record-pages-591.md recommended additions A1-A5",
+   "expected_tour_acquisition_value": "quality gate before publication of the record pages a family about to visit a place finds",
    "impact": 3,
    "confidence": 4,
-   "effort": 2,
+   "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "one commit on #591 with the additions and the suites green, and its verify task queued",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T21:59Z"
+   "found_utc": "2026-12-28T22:17Z"
   }
  ],
  "completed": [
@@ -51525,6 +51525,37 @@
     "ref": "ops/reviews/town-record-pages-591.md"
    },
    "done_utc": "2026-12-28T21:58Z"
+  },
+  {
+   "id": "ACQ-1999",
+   "task": "Apply the recommended additions of ops/reviews/town-record-pages-591.md to draft #591 (branch claude/town-record-pages-20261228) in one commit under ANNEX build, then one verify task: (1) the second probationary license (77 Ill. Adm. Code 295.800) on the probationary pages; (2) the earlier-holder sentence for Modena Green Oaks, Inspirations of Northbrook, Emerald Place and North Shore Place, by the same rule as Evanston's probationary note (the field decides, not the page); (3) Montclair: 'no yearly inspection on the record' when the record lists none at all; (4) Lincolnwood Place: its long term care license includes 26 sheltered care beds (data/help-places.json); (5) Vi at The Glen: what its own page says entrance-fee contracts include, only if read on its page today. Each with its source read today; no finding, ranking or person's name.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 2,
+   "key": "improve:town-record-pages-591:additions",
+   "evidence": "ops/reviews/town-record-pages-591.md (reader checks of 28 Dec 2026), recommended additions",
+   "expected_tour_acquisition_value": "Private table row recczAAau8nywkepd, part P1: the record pages a family about to visit a place finds, complete before publication.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on #591 with the additions and the suites green, and its verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-28T21:59Z",
+   "result": "Applied the five recommended additions of ops/reviews/town-record-pages-591.md to #591 in one commit, 8f03d30 on claude/town-record-pages-20261228, as field-driven rules in tools/build_records.py (shared by the Evanston and town record pages): A1 295.800(d) second probationary sentence on every probationary page (3 town pages and trulee-evanston); A2 a new-license-holder note for Modena Green Oaks, Inspirations of Northbrook (both with the second probationary license), Emerald Place and North Shore Place, dates from the IDPH lookup License tab read today; A3 Vi at The Glen's entrance-fee contract line from its How Our Pricing Works page read today, with a link to it; A4 Montclair 'no yearly inspection at all' (Surveys tab read today); A5 Lincolnwood Place's long term care license 40 skilled nursing and 26 sheltered care beds (IDPH LTC entry read today). Only the 11 expected pages changed; /senior-living-prices/ unchanged. Suites green. Verify task queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "8f03d30 on #591"
+   },
+   "sources": [
+    "https://llcs.dph.illinois.gov/s/facility-lookup",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A08000R.html",
+    "https://www.viliving.com/locations/il/chicago-glenview/how-pricing-works"
+   ],
+   "lesson": "The IDPH lookup's License and Surveys tabs read with headless Playwright: type part of the name, click the option, read the tab panel's text nodes (the status labels are separate text nodes, not in innerText of the table).",
+   "done_utc": "2026-12-28T22:17Z",
+   "minutes": 13
   }
  ],
  "blocked": [],
@@ -51535,7 +51566,7 @@
   "picked": "ACQ-1981 done, ACQ-1982 done, ACQ-1983 done, ACQ-1984 done, ACQ-1986 done, ACQ-1987 done, ACQ-1988 done, ACQ-1989 done, ACQ-1991 done, ACQ-1992 done, ACQ-1993 done, ACQ-1994 done, ACQ-1995 done, ACQ-1996 done, ACQ-1997 done, ACQ-1998 done, ACQ-1990 waiting_on_data (added), ACQ-1999 ready (added)",
   "why": "Worked: P1-P4 done: draft #591 (16 record + 8 town pages, held), #590 Evanston prices, #592 llms.txt and JSON-LD, #593 price sheet, ad test in private row; all reader-checked; stopped: context-full; resume: ACQ-1999 ready"
  },
- "last_verified_action": "ACQ-1997 done 2026-12-28T21:58Z: A reader agent checked 5dda3db. The Evanston list's abuse icon sentence matches Medicare.gov's Preventing abuse page and CMS memo QSO-20-01-NH in scope; both s…",
+ "last_verified_action": "ACQ-1999 done 2026-12-28T22:17Z: Applied the five recommended additions of ops/reviews/town-record-pages-591.md to #591 in one commit, 8f03d30 on claude/town-record-pages-20261228, as field-dr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52640,13 +52671,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdPyYy59BHQ7FrFEtR",
-   "utc": "2026-12-28T22:03Z",
+   "utc": "2026-12-28T22:17Z",
    "since_utc": "2026-12-28T22:00Z",
    "stock_ready_start": 33,
    "time_s": {
-    "monitor": 226
+    "monitor": 226,
+    "tasks": 798
    },
-   "mark_utc": "2026-12-28T22:03:46Z"
+   "mark_utc": "2026-12-28T22:17:04Z",
+   "productive_min": 13,
+   "deliverables": [
+    "correction:8f03d30 on #591"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-28T22:03Z"
