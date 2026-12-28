@@ -52148,7 +52148,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T18:10Z",
+   "utc": "2026-12-28T18:11Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "deliverables": [
@@ -52161,9 +52161,10 @@
     "pr:#588"
    ],
    "time_s": {
-    "tasks": 2606
+    "tasks": 2606,
+    "planning": 67
    },
-   "mark_utc": "2026-12-28T18:10:26Z",
+   "mark_utc": "2026-12-28T18:11:33Z",
    "productive_min": 16,
    "current": {
     "what": "ACQ-1977",
@@ -63650,9 +63651,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T16:35Z",
-    "last_plan_result": "Evidence: the Search Console data in this run's payload (period 23 Nov-20 Dec, read 23 Dec) is older than the read on file (24 Dec, period to 22 Dec); its largest pages by impressions (Medicare-and-senior-care, Benefit Access, VA caregiver, the assisted living hub) carry titles already changed in P…",
-    "last_plan_run": "cse_014eaiSchQWg7Rh5JbBBJzjF"
+    "last_planned_utc": "2026-12-28T18:11Z",
+    "last_plan_result": "Looked at the routine-fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; the store already holds a newer read of 24 Dec) and the lane's done tasks: the pages with most impressions and no clicks (Medicare senior care, VA caregiver, Evanston assisted living, FIDE-SNP) had title/descripti…",
+    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
    },
    {
     "id": "technical",
@@ -63704,9 +63705,9 @@
     ],
     "owner_open": 25,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T16:35Z",
-    "last_plan_result": "Evidence: operator stock 66 ready (by_day 29 Dec 62), the launch texts for /help/ already prepared and held for TEST PASSED (ACQ-1959), FB-LINK-POSTS exhausted-market with posts stocked to 5 Jan. #581 passed its release check this session (ACQ-1957), so the next distribution step is pointing existi…",
-    "last_plan_run": "cse_014eaiSchQWg7Rh5JbBBJzjF"
+    "last_planned_utc": "2026-12-28T18:11Z",
+    "last_plan_result": "No facebook_post pending within 48 h in state.json; post_text items for 3 and 9 Jan already ready; ledger FB-LINK-POSTS exhausted-market (reopens with a new town landing or a hook read at +48 h: neither arrived); the 28 Dec round's unsent items were routed this session (ACQ-1972). Operator stock is…",
+    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
    },
    {
     "id": "partnerships",
@@ -64183,6 +64184,8 @@
    }
   ],
   "log": [
+   "2026-12-28T18:11Z distribution +0: No facebook_post pending within 48 h in state.json; post_text items for 3 and 9 Jan already ready; ledger FB-LINK-POSTS exhausted-market (reopens with a new to…",
+   "2026-12-28T18:11Z search +0: Looked at the routine-fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; the store already holds a newer read of 24 Dec) and the lane's done tasks…",
    "2026-12-28T16:59Z partnerships +0: Looked at: the 4 partnerships ACT items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry; all worked, read-replies only) and a new pool…",
    "2026-12-28T16:35Z distribution +0: Evidence: operator stock 66 ready (by_day 29 Dec 62), the launch texts for /help/ already prepared and held for TEST PASSED (ACQ-1959), FB-LINK-POSTS exhausted…",
    "2026-12-28T16:35Z search +0: Evidence: the Search Console data in this run's payload (period 23 Nov-20 Dec, read 23 Dec) is older than the read on file (24 Dec, period to 22 Dec); its larg…",
@@ -64220,9 +64223,7 @@
    "2026-12-27T01:27Z partnerships +0: 27 Dec 01:4xZ: read the 9 opportunity_map items at act (S3, W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, R14) and the stock…",
    "2026-12-27T01:00Z demand +0: 27 Dec 01:1xZ: checked the launch payload's Search Console queries (read 23 Dec, older than the 24 Dec read on file) for topics without a guide: complaint look…",
    "2026-12-27T01:00Z technical +0: 27 Dec 01:0xZ: live crawl of all 167 sitemap URLs and 186 unique internal links: every one 200, robots.txt 200. No defect on a page visitors reach, so no pull …",
-   "2026-12-27T00:28Z search +0: 27 Dec 00:4xZ: this launch's payload carries the Search Console read of 23 Dec (23 Nov-20 Dec), older than the 25 Nov-22 Dec read on file that ACQ-1840/1842 wo…",
-   "2026-12-27T00:28Z distribution +0: 27 Dec 00:4xZ: ranked first by lane_visitors (22). Evidence unchanged since the 23:13Z pass: last monitor 20:31Z, no new visitor rows or org replies; desk card…",
-   "2026-12-26T23:13Z search +0: The fire payload's Search Console read (23 Nov to 20 Dec, read 23 Dec) adds no period beyond the 25 Nov to 22 Dec read that ACQ-1840 and ACQ-1842 already work;…"
+   "2026-12-27T00:28Z search +0: 27 Dec 00:4xZ: this launch's payload carries the Search Console read of 23 Dec (23 Nov-20 Dec), older than the 25 Nov-22 Dec read on file that ACQ-1840/1842 wo…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
