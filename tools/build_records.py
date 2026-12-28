@@ -145,7 +145,7 @@ def price_section(name, help_places, printed):
     elif any("independent" in c for c in p.get("campus") or []):
         lines.append(("Independent living", "no price printed"))
     if pr.get("fee"):
-        lines.append(("One-time fee", "%s for assisted living and memory care" % usd(pr["fee"])))
+        lines.append(("Community service fee", "%s for assisted living and memory care" % usd(pr["fee"])))
     if pr.get("other"):
         lines.append(("Without naming the kind", "rates starting at %s" % usd(pr["other"])))
     pages = []
@@ -237,8 +237,8 @@ def build_one(p, c, d, others, nav, price=""):
 
   <section class="kind" id="nursing-home" aria-labelledby="nh-h">
     <h2 class="kind__h" id="nh-h">The nursing home at the same community</h2>
-    <p class="kind__intro">It has a separate State license and its own entry in the State&rsquo;s lookup. Medicare&rsquo;s nursing home data of %s has no entry at this address.</p>
-  </section>""" % read["cms_data"]
+    <p class="kind__intro">It has a separate State license and its own entry in the State&rsquo;s lookup. Ask the community for its nursing home&rsquo;s name, so you can open its record on Medicare Care Compare.</p>
+  </section>"""
         n = None
     elif n:
         nursing = """
@@ -247,7 +247,7 @@ def build_one(p, c, d, others, nav, price=""):
     <h2 class="kind__h" id="nh-h">The nursing home at the same community</h2>
     <p class="kind__intro">It has a separate State license%s and its own entry in the State&rsquo;s lookup.%s</p>
     <p class="kind__intro">Medicare&rsquo;s overall rating: %d of 5. %d certified beds%s. Last standard health inspection: %s. <a href="https://www.medicare.gov/care-compare/details/nursing-home/%s" target="_blank" rel="noopener">Open its record on Medicare Care Compare <span aria-hidden="true">&#8599;</span></a></p>
-    <p class="kind__intro">Care Compare puts a red icon with a white hand beside a nursing home cited for abuse. Look for it on every nursing home&rsquo;s record.</p>
+    <p class="kind__intro">Care Compare puts an abuse icon beside a nursing home cited for abuse that harmed a resident, on its latest standard inspection or a complaint inspection in the past 12 months, or cited for abuse that could have harmed residents both in the past 12 months and in the 12 months before. Look for it on every nursing home&rsquo;s record.</p>
   </section>""" % ((", for %s beds," % join(hub.beds(n["state"]).split(", "))) if n["state"].get("skilled") is not None else "",
                     (" Sheltered care is another kind of State license: the law defines it as maintenance and personal care. "
                      "Ask which license covers the apartment you are shown.") if n["state"]["sheltered"] else "",

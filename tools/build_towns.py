@@ -101,7 +101,7 @@ def town_page(town, recs, help_places, shell, d):
   <div class="wrap hub">
     <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; <a href="/help/">Help finding a community</a></p>
     <h1 class="h2">Assisted living and memory care in %(town)s: every licensed place</h1>
-    <p class="hub__dek">The %(count)s the State licenses in %(town)s for assisted living or sheltered care, in alphabetical order, each with the same facts from the State&rsquo;s record. Nothing here is ranked or recommended. Read on %(read)s.</p>
+    <p class="hub__dek">The %(count)s in %(town)s that the State licenses for assisted living, or for sheltered care alone, in alphabetical order, each with the same facts from the State&rsquo;s record. A nursing home can also hold sheltered care beds; nursing homes are not listed here. Nothing here is ranked or recommended. Read on %(read)s.</p>
 
   <section class="kind" id="places" aria-labelledby="places-h">
     <h2 class="kind__h" id="places-h">The licensed places in %(town)s</h2>
