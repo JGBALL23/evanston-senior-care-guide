@@ -752,6 +752,21 @@
    "done_when": "the kinds above are read for the sixteen towns, every genuine request is in the ready stock with the usual checks, and the counts are in the result; the channel is judged later by replies, not by this count.",
    "status": "ready",
    "found_utc": "2026-12-28T03:45Z"
+  },
+  {
+   "id": "ACQ-1953",
+   "task": "REFRESH PR #307 (mergeable_state dirty after #574, #575 and #576 merged 27 Dec 22:10Z): in a clone, check out its branch and git merge origin/main; a conflict in built files only (_dist/, sitemaps) is resolved by taking either side and running python build-guides.py, then the checks, then a push without force; a conflict in a source file goes under OUT in the next package with which two changes collide (ANNEX monitor d).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:307",
+   "priority": 1,
+   "evidence": "gh api pulls/307 --jq .mergeable_state = dirty, 28 Dec 04:0xZ (clean at the 27 Dec 21:36Z monitor); main moved with #574-#576.",
+   "expected_tour_acquisition_value": "Keeps a tracking-fix pull request mergeable for the next daily cut.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #307 shows mergeable_state clean, or its source conflict is named for the package.",
+   "status": "ready",
+   "found_utc": "2026-12-28T03:58Z"
   }
  ],
  "completed": [
@@ -51528,12 +51543,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScqg65bFJkmvb9jqMB",
-   "utc": "2026-12-28T03:57Z",
+   "utc": "2026-12-28T03:58Z",
    "since_utc": "2026-12-28T03:57Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "time_s": {
+    "monitor": 116
+   },
+   "mark_utc": "2026-12-28T03:58:56Z"
   },
   "monitor": {
-   "last_utc": "2026-12-27T21:37Z"
+   "last_utc": "2026-12-28T03:58Z"
   },
   "sessions": [
    {
@@ -62900,11 +62919,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      518,
-     560,
-     574,
-     575
+     560
     ],
-    "owner_open": 13,
+    "owner_open": 11,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T03:22Z",
     "last_plan_result": "Checked the Search Console query list carried by this session's launch (read 23 Dec, period 23 Nov-20 Dec, older than the 24 Dec read already planned from) against main's slugs and the task history: advance directive form, assisted living cost Evanston, memory care Evanston, IDPH complaint and Bene…",
