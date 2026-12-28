@@ -234,7 +234,7 @@ def build_one(p, c, d, others, nav, price=""):
     <h2 class="kind__h" id="nh-h">The nursing home at the same community</h2>
     <p class="kind__intro">It has a separate State license, for %s beds, and its own entry in the State&rsquo;s lookup.%s</p>
     <p class="kind__intro">Medicare&rsquo;s overall rating: %d of 5. %d certified beds%s. Last standard health inspection: %s. <a href="https://www.medicare.gov/care-compare/details/nursing-home/%s" target="_blank" rel="noopener">Open its record on Medicare Care Compare <span aria-hidden="true">&#8599;</span></a></p>
-    <p class="kind__intro">Care Compare puts an abuse icon beside a nursing home cited for abuse that harmed a resident, on its latest standard inspection or a complaint inspection in the past 12 months, or cited for abuse that could have harmed residents both in the past 12 months and in the 12 months before. Look for it on every nursing home&rsquo;s record.</p>
+    <p class="kind__intro">Care Compare puts an abuse icon beside a nursing home recently cited for abuse or neglect that harmed a resident or could have harmed residents. Under CMS&rsquo;s rule (memo QSO-20-01-NH), that means harm found on its latest standard inspection or a complaint inspection in the past 12 months, or possible harm found both on its latest standard inspection or a complaint inspection in the past 12 months and on the one before it or a complaint inspection in the 12 months before that. Look for it on every nursing home&rsquo;s record.</p>
   </section>""" % (join(hub.beds(n["state"]).split(", ")),
                     (" Sheltered care is another kind of State license: the law defines it as maintenance and personal care. "
                      "Ask which license covers the apartment you are shown.") if n["state"]["sheltered"] else "",
@@ -248,6 +248,8 @@ def build_one(p, c, d, others, nav, price=""):
     if n:
         src.append(("Medicare (CMS), nursing home Provider Information of %s, read %s" % (read["cms_data"], read["cms"]),
                     "https://data.cms.gov/provider-data/dataset/4pq5-n9py"))
+        src.append(("Medicare.gov, Preventing abuse in nursing homes",
+                    "https://www.medicare.gov/care-compare/resources/nursing-home/preventing-abuse"))
         src.append(("CMS, the consumer alert icon for abuse citations",
                     "https://www.cms.gov/Medicare/Provider-Enrollment-and-Certification/SurveyCertificationGenInfo/Downloads/QSO-20-01-NH.pdf"))
     src.append(("77 Ill. Adm. Code 295.1070, the yearly visit", "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10700R.html"))
