@@ -817,21 +817,6 @@
    "found_utc": "2026-12-28T20:39Z"
   },
   {
-   "id": "ACQ-1989",
-   "task": "Verify the corrections of commit f8feaae on PR #590 (the link labels of the /senior-living-prices/ cards) under the review rules.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "priority": 1,
-   "key": "verify:record-prices-590:f8feaae",
-   "evidence": "commit f8feaae on claude/record-prices-20261228, per ops/reviews/record-prices-590.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-28T20:48Z"
-  },
-  {
    "id": "ACQ-1990",
    "task": "When #593 is merged and https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf answers 200: add this sentence to each answer already planned (29 Dec to 11 Jan) to an organisation that meets families who are choosing, and to the NOTE-FOR-ADVISERS offers not yet sent. No new recipient, no second message, nobody on a list without a yes. Run every changed text through ops/operator/disclosure_check.py and ops/tools/stock_check.py, and record the number of answers it was added to. SENTENCE: There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.",
    "workstream": "acquisition",
@@ -51316,6 +51301,27 @@
     "ref": "#593"
    },
    "done_utc": "2026-12-28T20:50Z"
+  },
+  {
+   "id": "ACQ-1989",
+   "task": "Verify the corrections of commit f8feaae on PR #590 (the link labels of the /senior-living-prices/ cards) under the review rules.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:record-prices-590:f8feaae",
+   "evidence": "commit f8feaae on claude/record-prices-20261228, per ops/reviews/record-prices-590.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T20:48Z",
+   "result": "The reader check of f8feaae verified all 14 changed link labels on /senior-living-prices/ (18 linked pages fetched, each answered 200; the rebuild matches the commit). No sentence needs rewording. Open only: correction 5, ordering, because #590 must merge after #581. The reader noted one point for a later look: Avidor Evanston's floor-plans page prints rents only in script data, so its 'no price printed' line stands as written.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/record-prices-590.md"
+   },
+   "done_utc": "2026-12-28T20:52Z"
   }
  ],
  "blocked": [],
@@ -51326,7 +51332,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1983 done 2026-12-28T20:50Z: PR #593 (on #581): one-page dated sheet /downloads/senior-living-prices-near-evanston.pdf by tools/price_sheet.mjs. It carries the assisted living and memory c…",
+ "last_verified_action": "ACQ-1989 done 2026-12-28T20:52Z: The reader check of f8feaae verified all 14 changed link labels on /senior-living-prices/ (18 linked pages fetched, each answered 200; the rebuild matches the …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52431,7 +52437,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T20:50Z",
+   "utc": "2026-12-28T20:52Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
@@ -52439,16 +52445,17 @@
     "pr:#592; ops/research/answer-sources-2026-12-28.md",
     "review_packet:ops/reviews/record-prices-590.md",
     "verification:ops/reviews/record-prices-590.md",
-    "pr:#593"
+    "pr:#593",
+    "verification:ops/reviews/record-prices-590.md"
    ],
    "time_s": {
-    "tasks": 2312
+    "tasks": 2405
    },
-   "mark_utc": "2026-12-28T20:50:32Z",
+   "mark_utc": "2026-12-28T20:52:05Z",
    "productive_min": 4,
    "current": {
-    "what": "ACQ-1989",
-    "since_utc": "2026-12-28T20:48Z"
+    "what": "ACQ-1984",
+    "since_utc": "2026-12-28T20:50Z"
    }
   },
   "monitor": {
