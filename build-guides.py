@@ -34953,7 +34953,7 @@ GUIDES = [
                    "the Act. Before signing, ask the community in writing whether the arbitration "
                    "agreement is required to move in, and have a lawyer read it."),
         "sources": srcs("ilcs_al_90_current", "iac_295_2030", "ilcs_al_95_cur",
-                        "cms_qso2514_nh", "medicare_nh_guide", "idoa_ombudsman"),
+                        "cms_qso2514_nh", "medicare_nh_guide", "idoa_ombudsman", "ilcs_aoa_404"),
         "body": [
             ("What an arbitration agreement is", [
                 "<p>CMS&rsquo;s surveyor guidance for nursing homes defines arbitration as "
@@ -35028,11 +35028,6 @@ GUIDES = [
                 "<li>If you sign for your parent, in what capacity are you signing: as their "
                 "agent under a power of attorney, or in your own name?</li>"
                 "</ul>",
-                "<p>You do not have to wait for a dispute to call the Long-Term Care Ombudsman "
-                "Program. Among the people the Illinois Department on Aging says the program "
-                "serves are &ldquo;Individuals and families who are considering long-term care "
-                "facility placement as a long-term care option&rdquo;, and it says the services "
-                "are free of charge.</p>",
                 "<p>A lawyer can tell you what the clause would mean for your parent before you "
                 "sign. The <a href=\"/guides/free-legal-help-older-parent-cook-county/\">guide to "
                 "free and low-cost legal help for an older parent in Cook County</a> lists where "
@@ -35041,7 +35036,11 @@ GUIDES = [
             ("If a dispute comes later", [
                 "<p>The contract itself must say how the establishment resolves complaints and "
                 "must give notice of the Senior Helpline and the Long-Term Care Ombudsman "
-                "Program. The Illinois Department on Aging says the ombudsman program&rsquo;s "
+                "Program. The Illinois Act on Aging says the program&rsquo;s rules include its "
+                "responsibility &ldquo;to investigate and resolve complaints made by or on behalf "
+                "of residents of long term care facilities, supportive living facilities, and "
+                "assisted living and shared housing establishments&rdquo; (20 ILCS 105/4.04(c)). "
+                "The Illinois Department on Aging says the ombudsman program&rsquo;s "
                 "services are free of charge, and lists the Senior HelpLine as 1-800-252-8966 "
                 "(711 TRS). The <a href=\"/guides/illinois-long-term-care-ombudsman/\">ombudsman "
                 "guide</a> explains what an ombudsman does. For the other terms to check before "
