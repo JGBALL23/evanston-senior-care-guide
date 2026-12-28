@@ -765,19 +765,22 @@
    "found_utc": "2026-12-28T17:07Z"
   },
   {
-   "id": "ACQ-1975",
-   "task": "Verify the corrections to senior-living-evanston (pull request #588, commit 5ae44c3806f3 on claude/wording-after-584-20261228): the card lines of Avidor Evanston and Evanston Senior Redevelopment.",
+   "id": "ACQ-1976",
+   "task": "EVANSTON LIST, NOTES OF THE READER OF #588 (ops/reviews/wording-after-584.md, 28 Dec 2026). On /senior-living-evanston/, read each against its own source today and correct in ONE review pull request cut from current main (after #588 if it is still open, on top of it): (1) The Mather's line 'Life Plan Community for those 62 and better' is printed on its home page, not on the cited contact page: cite the page that prints it, or take the words from the cited page. (2) Ten Twenty Grove's line ('A 62+ Adult Community') was not found by the quotation checker and its site refused the reader: read it in a browser; correct or confirm. (3) Avidor Evanston's own-site read date (20 Dec) against the line read 28 Dec. (4) Evanston Senior Redevelopment: HUD's record names its manager; whether the card can say whom to ask (only if a public page of that manager names the building). Then one independent reader for the changed lines.",
    "workstream": "site",
    "lane": "build",
    "source": "followup",
-   "key": "verify-live:senior-living-evanston:5ae44c3806f3",
-   "priority": 1,
-   "evidence": "commit 5ae44c3806f3 (ACQ-1971)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "key": "evanston-list-reader-notes-588-20261228",
+   "priority": 2,
+   "evidence": "ops/reviews/wording-after-584.md (reader of #588, notes on lines the commit did not change)",
+   "expected_tour_acquisition_value": "Keeps every line under 'what the community says about itself' on the page it cites, on the guide's highest-intent local page.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (review pull requests; the guide checks)",
+   "done_when": "each of the four points is corrected or confirmed against its source in a review pull request that passes the suites, with an independent reader's check",
    "status": "ready",
-   "found_utc": "2026-12-28T17:53Z"
+   "found_utc": "2026-12-28T17:56Z"
   }
  ],
  "completed": [
@@ -50980,6 +50983,27 @@
     "HUD Multifamily Properties - Assisted (ArcGIS layer)"
    ],
    "done_utc": "2026-12-28T17:54Z"
+  },
+  {
+   "id": "ACQ-1975",
+   "task": "Verify the corrections to senior-living-evanston (pull request #588, commit 5ae44c3806f3 on claude/wording-after-584-20261228): the card lines of Avidor Evanston and Evanston Senior Redevelopment.",
+   "workstream": "site",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:senior-living-evanston:5ae44c3806f3",
+   "priority": 1,
+   "evidence": "commit 5ae44c3806f3 (ACQ-1971)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T17:53Z",
+   "result": "Independent reader agent (fresh context, this session) checked commit 5ae44c3806f3 of PR #588: both changed card lines hold (Avidor's line found on its own site under 'Discover Our 55 and Over Apartment Rentals'; Evanston Senior Redevelopment's line matches HUD record 800241804, updated 6 Oct 2026, which has no field on who may apply). 'Corrections verified' in ops/reviews/wording-after-584.md. #588 ready for the next cut. Recommended additions and notes on unchanged lines (The Mather's quotation is on its home page, not the cited contact page; Ten Twenty Grove's '62+' line unconfirmed, site refused the reader; Avidor's read date; HUD names the manager of 1900 Sherman) queued as ACQ follow-up task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/wording-after-584.md"
+   },
+   "done_utc": "2026-12-28T17:56Z"
   }
  ],
  "blocked": [],
@@ -50990,7 +51014,7 @@
   "picked": "none (stock batch fu-1229fh01-07, fu-1230fh08-10 ready; plan partnerships +0; stock township assessor empty)",
   "why": "Worked: 10 funeral-home follow-ups on the new after-death pages for 29-30 Dec; stopped: no-worthwhile-work; resume: a Search Console read after 27 Dec or the #581 merge"
  },
- "last_verified_action": "ACQ-1971 done 2026-12-28T17:54Z: Review PR #588 (claude/wording-after-584-20261228, 5ae44c3806f3, from main 34c6634). (1) Avidor Evanston card: 'No care services.' was not on its site; the lin…",
+ "last_verified_action": "ACQ-1975 done 2026-12-28T17:56Z: Independent reader agent (fresh context, this session) checked commit 5ae44c3806f3 of PR #588: both changed card lines hold (Avidor's line found on its own sit…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52095,23 +52119,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T17:54Z",
+   "utc": "2026-12-28T17:56Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "deliverables": [
     "pr:#587",
     "verification:ops/reviews/live/winnetka-who-to-call.md",
     "verification:ops/reviews/family-help-notes-586.md",
-    "pr:#588"
+    "pr:#588",
+    "verification:ops/reviews/wording-after-584.md"
    ],
    "time_s": {
-    "tasks": 1620
+    "tasks": 1776
    },
-   "mark_utc": "2026-12-28T17:54:00Z",
+   "mark_utc": "2026-12-28T17:56:36Z",
    "productive_min": 6,
    "current": {
-    "what": "ACQ-1975",
-    "since_utc": "2026-12-28T17:53Z"
+    "what": "ACQ-1972",
+    "since_utc": "2026-12-28T17:54Z"
    }
   },
   "monitor": {
