@@ -660,23 +660,6 @@
    "waiting_for": "a Search Console read dated on or after 23 Jan 2027 (step 3), or new rows from another source"
   },
   {
-   "id": "ACQ-1890",
-   "task": "AT THE PACKAGE CUT OF 28 DEC: the publish batch branch claude/publish-batch-20261227-1 (head 5089ab2, from main 205e64c) holds TWENTY-THREE pages and has no PR, because the only open 'Publish batch' PR, #384, is line D and stands in controller/package/excluded. Eighteen were ported from drafts, each in its own 'Publish guide' commit from its verified drafts commit: observation status, SNF ABN, LTCH, Medicaid charges, trust account, falls, records, care plan, grievance, arbitration, charges and refunds, doctor visits, visiting, room changes, POLST, Veterans' Homes, showers, hospice. The tax deferral page was also ported from drafts. Four were built on the branch by the main-branch route because their rule is ILGA text: spouse at home, staffing, and burial or cremation (all verified), and a deceased parent's medical records; all four are verified. Every one of the 23 pages has passed its independent reader. RELATED is set within the batch, and several pages link to each other, so the batch ships whole. Checks: test.js 853/853, check-guides 14479/0, simple_first 383/383, quotecheck 182/182 on 22 pages at 6d80fef, and 5/5 on the burial page at 530b1fb; check-citations 18 dead, none on a batch page. Decide per ANNEX package: (a) open this branch as its own review PR against main and include it in the cut (recommended: #384 is a held owner-review page, not a batch for merging), or (b) another route the annex gives. Before opening, merge current main if it moved, rebuild, and rerun the suites and quotecheck on all 22.",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "followup",
-   "key": "publish:batch-20261227-1-pr",
-   "priority": 1,
-   "evidence": "ACQ-1885 result; controller/package/excluded holds 384",
-   "expected_tour_acquisition_value": "Nine decision-stage nursing home and hospital-discharge pages reach main in one merge. Pages of this kind brought 14 of 16 clicks in the week to 22 Dec.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the batch is in a review PR included in a package cut, or the cut records why it waits",
-   "status": "ready",
-   "not_before_utc": null,
-   "found_utc": "2026-12-27T20:00Z",
-   "note": "27 Dec 22:3xZ, cse_014eaiSbZ8Q3oTBooDGhNwdH: a 24th page joined the branch, cook-county-senior-exemption-parent-died (f86db07, corrected a37af17, reviewed and corrections verified; packet ops/reviews/cook-county-senior-exemption-parent-died.md). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain cookcountyassessoril.gov, and the sourcing page names the Cook County Assessor, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the two SRC entries and the guide. Head now a37af17; test.js 853/853, check-guides 14631/0, simple_first 383/383. | 27 Dec 23:2xZ, cse_014eaiSbCEZCXtdGonSz9XaM: pages 25 and 26 joined the branch: social-security-payment-after-parent-died (fb8a61f, corrected f42a89b, 905c406) and nursing-home-social-security-payee-family (ea9f103, corrected 088955b), each reviewed and its corrections verified (packets under ops/reviews/). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain ssa.gov, and the sourcing page names the Social Security Administration, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the SSA SRC entries and the two guides. Head now 905c406; test.js 853/853, check-guides 14783/0, simple_first 383/383. Main has moved since the branch was cut (#576 merged): merge main and rebuild before opening. | 27 Dec 23:5xZ, cse_014eaiSbCEZCXtdGonSz9XaM: social-security-payment-after-parent-died gained the joint-account section (1a95825, corrected ab6dfcf, verified; GN 02408.615 added to its sources). Head now ab6dfcf; test.js 853/853, check-guides 14783/0, simple_first 383/383."
-  },
-  {
    "id": "ACQ-1926",
    "task": "BUILD ORDER 4: PAGES FOR A FAMILY THAT IS CHOOSING A SENIOR LIVING COMMUNITY AND PAYING PRIVATELY. What work is ranked by stands in the private table, row recXIWLKtey4K8gyt: read it first. The three build orders so far followed questions about rules. The read of 24 Dec shows which of their pages earn clicks: seven of the fourteen pages with a click that week answer a question about assisted living (help with medication, staff at night, a camera in the room, hospice, move-in specials, smoking, a closing), more than those about a publicly paid stay. This order goes further the same way and one step earlier: the family that is still choosing between assisted living, memory care and independent living and pays from its own funds. The rules are the State's, so the pages are written for Illinois. STEP 1, THE ORDER (ops/research/build-order-4-2026-12-28.md): 30 rows or more, each a question such a family asks before or while choosing, found by reading what a results page shows for choosing searches (the query and date kept; no names, no posts) and from the questions the six-question tool and the tour checklist already raise. To be checked against live pages first, as examples and not as the list: what an assisted living contract in Illinois must state and what to check before signing; deposits, community fees and what is refunded; how level-of-care charges are set and raised; what the State's inspection record of an assisted living establishment shows and how to read it; what a memory care unit must disclose in Illinois; what long-term care insurance pays in assisted living and how a claim starts; the veterans' pension with aid and attendance in assisted living; a respite stay as a trial; a couple with different needs; moving from independent to assisted living in the same community; what to ask on a tour about staffing at night; when an establishment may end a contract. EACH ROW: the question in a family's words; the official source opened that day; the nearest live page and why it does not answer; the evidence; whether the page serves a family that pays privately (a row that serves only a publicly paid stay is dropped from this order and stays in the earlier ones). NO COMMUNITY IS NAMED ON ANY PAGE and none is compared or recommended: the rule on naming stands. STEP 2, THE PAGES: in the order's sequence, each through the usual route (build, an independent reader, the scope check, the publish batch). No number a day is asked for: as many as pass their reader. STEP 3, THE EARLIER ORDERS: the rows of orders 1 to 3 that are still open are re-sorted by the same question (does the page serve a family that is choosing and paying privately), those that do first; nothing built is taken down and nothing queued is cancelled. Every page carries the question line from the template.",
    "workstream": "acquisition",
@@ -50749,6 +50732,31 @@
    },
    "done_utc": "2026-12-28T14:33Z",
    "minutes": 13
+  },
+  {
+   "id": "ACQ-1890",
+   "task": "AT THE PACKAGE CUT OF 28 DEC: the publish batch branch claude/publish-batch-20261227-1 (head 5089ab2, from main 205e64c) holds TWENTY-THREE pages and has no PR, because the only open 'Publish batch' PR, #384, is line D and stands in controller/package/excluded. Eighteen were ported from drafts, each in its own 'Publish guide' commit from its verified drafts commit: observation status, SNF ABN, LTCH, Medicaid charges, trust account, falls, records, care plan, grievance, arbitration, charges and refunds, doctor visits, visiting, room changes, POLST, Veterans' Homes, showers, hospice. The tax deferral page was also ported from drafts. Four were built on the branch by the main-branch route because their rule is ILGA text: spouse at home, staffing, and burial or cremation (all verified), and a deceased parent's medical records; all four are verified. Every one of the 23 pages has passed its independent reader. RELATED is set within the batch, and several pages link to each other, so the batch ships whole. Checks: test.js 853/853, check-guides 14479/0, simple_first 383/383, quotecheck 182/182 on 22 pages at 6d80fef, and 5/5 on the burial page at 530b1fb; check-citations 18 dead, none on a batch page. Decide per ANNEX package: (a) open this branch as its own review PR against main and include it in the cut (recommended: #384 is a held owner-review page, not a batch for merging), or (b) another route the annex gives. Before opening, merge current main if it moved, rebuild, and rerun the suites and quotecheck on all 22.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "publish:batch-20261227-1-pr",
+   "priority": 1,
+   "evidence": "ACQ-1885 result; controller/package/excluded holds 384",
+   "expected_tour_acquisition_value": "Nine decision-stage nursing home and hospital-discharge pages reach main in one merge. Pages of this kind brought 14 of 16 clicks in the week to 22 Dec.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the batch is in a review PR included in a package cut, or the cut records why it waits",
+   "status": "done",
+   "not_before_utc": null,
+   "found_utc": "2026-12-27T20:00Z",
+   "note": "27 Dec 22:3xZ, cse_014eaiSbZ8Q3oTBooDGhNwdH: a 24th page joined the branch, cook-county-senior-exemption-parent-died (f86db07, corrected a37af17, reviewed and corrections verified; packet ops/reviews/cook-county-senior-exemption-parent-died.md). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain cookcountyassessoril.gov, and the sourcing page names the Cook County Assessor, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the two SRC entries and the guide. Head now a37af17; test.js 853/853, check-guides 14631/0, simple_first 383/383. | 27 Dec 23:2xZ, cse_014eaiSbCEZCXtdGonSz9XaM: pages 25 and 26 joined the branch: social-security-payment-after-parent-died (fb8a61f, corrected f42a89b, 905c406) and nursing-home-social-security-payee-family (ea9f103, corrected 088955b), each reviewed and its corrections verified (packets under ops/reviews/). Tests changed: check-guides.js PRIMARY_HOSTS and NAMED gain ssa.gov, and the sourcing page names the Social Security Administration, under the owner's source rule of 15 Dec 2026; to drop it, remove those lines, the SSA SRC entries and the two guides. Head now 905c406; test.js 853/853, check-guides 14783/0, simple_first 383/383. Main has moved since the branch was cut (#576 merged): merge main and rebuild before opening. | 27 Dec 23:5xZ, cse_014eaiSbCEZCXtdGonSz9XaM: social-security-payment-after-parent-died gained the joint-account section (1a95825, corrected ab6dfcf, verified; GN 02408.615 added to its sources). Head now ab6dfcf; test.js 853/853, check-guides 14783/0, simple_first 383/383.",
+   "result": "Opened review PR #585 'Publish batch: 27 guides' from claude/publish-batch-20261227-1 (head 220ba566). Merged main 9bf983b into the branch (clean), rebuilt (194 URLs), suites: test.js 867/867, check-guides 14872/0, simple_first 383/383, tools/test_* 26/26, quotecheck 211/211 FOUND on the 27 new pages; check-citations 18 dead, all 403/429 refusals on hosts cited by main pages, none cited by a batch page; check-mobile-nav SKIP (no DevTools browser). Every page has a packet with the counts line and a publish-ready verdict; corrections verified where required (POLST needed none). Tests changed: PRIMARY_HOSTS/NAMED gain cookcountyassessoril.gov and ssa.gov (owner's source rule of 15 Dec). controller/package/batch = 585. The day's cut (#584, 14:39Z) predates the PR; it goes into the next cut.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#585"
+   },
+   "lesson": "The batch had grown to 27 pages (ACQ-1926 added the assisted living arbitration page on 28 Dec) after the task text said 23; count from the branch, not the task.",
+   "done_utc": "2026-12-28T14:55Z",
+   "minutes": 13
   }
  ],
  "blocked": [],
@@ -50759,7 +50767,7 @@
   "picked": "ACQ-1955 done, ACQ-1949 done (#582), ACQ-1961 done, ACQ-1956 done (#583), ACQ-1962 done, ACQ-1963 done (package #584), ACQ-1964 done (#578 verified), ACQ-1965 done (reopened, corrected e772a76), ACQ-1966 done, ACQ-1967 done; ACQ-1957 not started (PUBLICATION GATE of #581 still fails: 3 own-site readings missing)",
   "why": "Worked: State LTC records of 19 service-area nursing homes read (private row); review PRs #582 and #583 reader verified; package #584 cut twice (579, 573, 578, 580, 582, 583). stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1967 done 2026-12-28T14:33Z: Independent reader (agent, fresh context) checked the sentence e772a76 corrected: most surveys have a View 2567 button (55 of 89 and 33 of 48 on two records re…",
+ "last_verified_action": "ACQ-1890 done 2026-12-28T14:55Z: Opened review PR #585 'Publish batch: 27 guides' from claude/publish-batch-20261227-1 (head 220ba566). Merged main 9bf983b into the branch (clean), rebuilt (19…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51865,13 +51873,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdviUe66R3SS4pTtK5",
-   "utc": "2026-12-28T14:43Z",
+   "utc": "2026-12-28T14:55Z",
    "since_utc": "2026-12-28T14:41Z",
    "stock_ready_start": 65,
    "time_s": {
-    "tasks": 125
+    "tasks": 887
    },
-   "mark_utc": "2026-12-28T14:43:05Z"
+   "mark_utc": "2026-12-28T14:55:47Z",
+   "productive_min": 13,
+   "deliverables": [
+    "publish_pr:#585"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -62818,7 +62830,7 @@
     582,
     583
    ],
-   "batch": null,
+   "batch": 585,
    "accuracy": 579,
    "out": [
     {
@@ -63138,9 +63150,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     584
+     584,
+     585
     ],
-    "owner_open": 0,
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-27T20:54Z",
     "last_plan_result": "Publish lane: the 18 reader-passed pages are on branch claude/publish-batch-20261227-1 (e7755df). ACQ-1890 (waiting until the 28 Dec cut) holds the one decision, a new batch PR versus #384 (line D, excluded). A second publish task would duplicate it, so 0 added.",
