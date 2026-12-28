@@ -799,6 +799,21 @@
    "executor": "worker (research and preparation only)",
    "done_when": "each item named has a route read on the organisation's own page that day, or is dropped with the reason in growth.json; stock_check.py shows 0 problems",
    "found_utc": "2026-12-28T17:07Z"
+  },
+  {
+   "id": "ACQ-1973",
+   "task": "READER CHECK OF PULL REQUEST #586 (three wordings on the request for help; a follow-up to #581 on top of its checked head 880371731bdc; head 2921d417a201 when written). By a session that did not write it. (1) The sentence on address and phone in the limits part of the answer and on /help/, and the sentence in the price page's sources: for two places whose own site prints another number or address (ops/reviews/family-help-581.md, notes 1 and 2, names them) open the State's lookup and confirm that the entry holds the State's values; confirm that the three Evanston places with independent living only carry the address of their own site. (2) The price note of The Carrington at Lincolnwood against its own pricing page, word for word. (3) The mailbox message of the no-answer case in netlify/functions/find-help.mjs against the code that decides when no answer is shown (help-answer.mjs: the one stop for a record read more than 31 days ago). (4) The diff against 880371731bdc: no other entry's value, no mark and no check is touched or weakened; tools/test_find_help.mjs (91), check-guides.js and test.js pass. Print one answer for Lincolnwood with the command in private row recDOgbmrdSTMtUZd (point 5, another town) and read the changed lines as a family would. A difference in a fact: correct it in ONE commit on the branch and name it. A question of wording is written down, not changed. RESULT: ops/reviews/family-help-notes-586.md, its last line 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY' with the reasons. ON A PASS take 586 out of controller/package/excluded; it then goes with a cut like any other page, after #581. No person's name is copied.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "family-help-notes-reader-check-20261228",
+   "priority": 1,
+   "evidence": "The second reader and the release check of #581 wrote down three wordings and changed none: the answer prints the State's phone and address without saying so (five places print another number on their own site, three another address); one price note was a gloss of the page's words; the mailbox message named a reason that never stops an answer. #586 changes those three and adds two checks. Suites at 2921d417a201: tools/test_find_help.mjs 91 of 91, check-guides.js 12,709 of 12,709, test.js 863 of 863, all run by the session that wrote it.",
+   "expected_tour_acquisition_value": "A family that calls the number or drives to the address printed should know where it comes from; a place named on the list should find its own words beside its price.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the verdict file stands with a last line naming the full head, and on a pass 586 is out of the excluded list.",
+   "status": "ready",
+   "found_utc": "2026-12-28T17:16Z"
   }
  ],
  "completed": [
@@ -63173,7 +63188,8 @@
     438,
     439,
     546,
-    577
+    577,
+    586
    ],
    "superseded": [
     90,
