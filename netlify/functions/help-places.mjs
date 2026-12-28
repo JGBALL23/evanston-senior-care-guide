@@ -25,11 +25,15 @@ export const PLACES = [
    "second reader"
   ],
   "type_in": "Wellshire",
-  "contact": null,
-  "price": null,
+  "contact": "https://www.the-wellshire.com/locations/the-wellshire-morton-grove/",
+  "price": {
+   "read": "2026-12-28",
+   "url": "https://www.the-wellshire.com/locations/the-wellshire-morton-grove/"
+  },
   "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -70,7 +74,8 @@ export const PLACES = [
   "sheltered": 51,
   "memory_elsewhere": true,
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ],
   "ltc_by": [
    "first reader"
@@ -114,7 +119,8 @@ export const PLACES = [
   },
   "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -153,7 +159,8 @@ export const PLACES = [
    "a nursing home with its own license"
   ],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ],
   "sheltered": 26,
   "ltc_by": [
@@ -198,7 +205,8 @@ export const PLACES = [
   "page": "/senior-living-evanston/three-crowns-park/",
   "sheltered": 39,
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ],
   "ltc_by": [
    "first reader"
@@ -281,7 +289,8 @@ export const PLACES = [
   },
   "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -311,14 +320,20 @@ export const PLACES = [
   "type_in": "Weinberg",
   "contact": "https://weinbergcommunity.net/contact/",
   "price": {
+   "assisted": [
+    7875,
+    "one bedroom",
+    ""
+   ],
    "read": "2026-12-28",
-   "url": "https://weinbergcommunity.net/"
+   "url": "https://weinbergcommunity.net/floor-plans/"
   },
   "campus": [
    "adult day services"
   ],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -356,7 +371,8 @@ export const PLACES = [
    "a nursing home with its own license"
   ],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -395,7 +411,8 @@ export const PLACES = [
   ],
   "page": "/senior-living-evanston/the-mather/",
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -466,7 +483,8 @@ export const PLACES = [
   },
   "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -503,7 +521,8 @@ export const PLACES = [
    "independent living"
   ],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -539,7 +558,8 @@ export const PLACES = [
   },
   "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -582,7 +602,8 @@ export const PLACES = [
   },
   "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -628,7 +649,8 @@ export const PLACES = [
    "independent living"
   ],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -676,7 +698,8 @@ export const PLACES = [
   ],
   "page": "/senior-living-evanston/trulee-evanston/",
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -719,7 +742,8 @@ export const PLACES = [
   },
   "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -757,7 +781,8 @@ export const PLACES = [
    "a nursing home with its own license"
   ],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ],
   "same_operator": true
  },
@@ -805,7 +830,8 @@ export const PLACES = [
    "independent living"
   ],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -848,7 +874,8 @@ export const PLACES = [
   },
   "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
@@ -928,7 +955,8 @@ export const PLACES = [
   },
   "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  }
 ];
