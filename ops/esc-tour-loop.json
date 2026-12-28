@@ -50089,6 +50089,28 @@
    },
    "done_utc": "2026-12-28T01:32Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1937",
+   "task": "Verify the corrections to illinois-parent-refuses-to-move-guardianship (claude/accuracy-20261228, commit 167dab71): each changed sentence re-read against its source by a reader that did not write it.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:167dab71",
+   "priority": 1,
+   "evidence": "ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md; PR #579",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T01:37Z",
+   "result": "Reader agent with a fresh context checked every sentence of 167dab71 against 755 ILCS 5/11a-4 (read via ilga.sh) and the cited pages: 29/29 quotations found, scope the same, 0 defects, 1 recommended addition ((a-10) notice of a hearing to revoke). Corrections verified. PR #579 updated.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md; PR #579 (167dab71)"
+   },
+   "done_utc": "2026-12-28T01:39Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -50099,7 +50121,7 @@
   "picked": "ACQ-1869 ready (rows 36, 27 built); ACQ-1921 done; ACQ-1922 done; ACQ-1923 done (reopened, fixed); ACQ-1924 done; ACQ-1925 done; ACQ-1926 waiting_on_data; ACQ-1927 done; ACQ-1928 blocked; ACQ-1929 blocked; ACQ-1930 done; ACQ-1931 done (reopened, fixed); ACQ-1932 done",
   "why": "Worked: 2 SSA rule pages built and reader-verified on the publish batch (26 pages), build order 4 first pass, outreach sort with 3 verification requests, brief C read; stopped: no-worthwhile-work; resume: Search Console read, ilga.gov, Airtable scope"
  },
- "last_verified_action": "ACQ-1936 done 2026-12-28T01:32Z: Two reader agents with fresh contexts: the check of 443bf51d reopened one sentence for scope (210 ILCS 45/2-104.2(b) names a guardian of the person); 2b94890a …",
+ "last_verified_action": "ACQ-1937 done 2026-12-28T01:39Z: Reader agent with a fresh context checked every sentence of 167dab71 against 755 ILCS 5/11a-4 (read via ilga.sh) and the cited pages: 29/29 quotations found, s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51204,7 +51226,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDn7vSUmWHKuPBXpv",
-   "utc": "2026-12-28T01:32Z",
+   "utc": "2026-12-28T01:39Z",
    "since_utc": "2026-12-28T00:27Z",
    "stock_ready_start": 68,
    "deliverables": [
@@ -51213,15 +51235,16 @@
     "research_report:private table row recy6iWamBm0shtgA",
     "map_item:ops/growth.json orgs (5 entries, 28 Dec 2026)",
     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md; PR #579",
-    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md; PR #579 (2b94890a)"
+    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md; PR #579 (2b94890a)",
+    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md; PR #579 (167dab71)"
    ],
    "time_s": {
-    "tasks": 3816,
+    "tasks": 4249,
     "planning": 57,
     "lab: nothing found": 44
    },
-   "mark_utc": "2026-12-28T01:32:17Z",
-   "productive_min": 14
+   "mark_utc": "2026-12-28T01:39:30Z",
+   "productive_min": 16
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
