@@ -769,6 +769,36 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-28T11:15Z",
    "waiting_for": "The day: 18 Jan 2027, three weeks after the reading of 28 Dec 2026. The records are 31 days old on 28 Jan 2027."
+  },
+  {
+   "id": "ACQ-1965",
+   "task": "Verify the sentences commit 23f7e5e on branch claude/inspection-records-lookup-20261228 changed in check-illinois-inspection-records (recommended addition)",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:check-illinois-inspection-records:23f7e5e",
+   "priority": 1,
+   "evidence": "commit 23f7e5e on claude/inspection-records-lookup-20261228",
+   "expected_tour_acquisition_value": "quality gate before the review pull request goes to the owner",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-28T14:07Z"
+  },
+  {
+   "id": "ACQ-1966",
+   "task": "Verify the sentences commit 446de1b on branch claude/levels-sheltered-care-20261228 changed in levels-of-senior-care-explained (recommended addition)",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:levels-of-senior-care-explained:446de1b",
+   "priority": 1,
+   "evidence": "commit 446de1b on claude/levels-sheltered-care-20261228",
+   "expected_tour_acquisition_value": "quality gate before the review pull request goes to the owner",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-28T14:07Z"
   }
  ],
  "completed": [
@@ -50661,6 +50691,28 @@
    },
    "done_utc": "2026-12-28T14:00Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1964",
+   "task": "Verify the sentences commit 8770d3a on branch claude/for-orgs-question-line-20261227 changed in the page for-organizations (#578)",
+   "workstream": "build",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "verify-live:for-organizations:8770d3a",
+   "priority": 1,
+   "evidence": "commit 8770d3a on claude/for-orgs-question-line-20261227; the package of 28 Dec left #578 out for want of a reader check",
+   "expected_tour_acquisition_value": "quality gate before the review pull request goes to the owner",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T14:01Z",
+   "result": "Independent reader (agent with a fresh context, inside this session) checked the paragraph commit 8770d3a adds to /for-organizations/ (#578) against main's question line on every guide (ask_line, 161 guides) and the privacy notice section 'If you email a question'. Every claim has the same scope; the link /privacy.html#questions resolves. The quotation checker has no built guide at that path; a copy found 0 quotations. Corrections verified. Recommended addition: the reply aim of one working day and the 'not a decision' sentence. Note: the branch is behind main by two privacy-notice commits.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/for-organizations.md"
+   },
+   "done_utc": "2026-12-28T14:04Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -50671,7 +50723,7 @@
   "picked": "ACQ-1951 done; ACQ-1950 done; ACQ-1955 part A done, part B ready; ACQ-515 recheck postponed to 2027-01-04",
   "why": "Worked: #580 release check PASS at 661b1314e24b (taken out of the package exclusions); second readings for #581 entered (48c4692, faf8b6e), gate red on 3 entries for the audit session; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1963 done 2026-12-28T14:00Z: Package #584 (claude/package-20261228, head c83bd5c) cut at 14:01Z from main. It holds #579, #573, #580, #582 and #583, with the Look-at-these lines for #580 (…",
+ "last_verified_action": "ACQ-1964 done 2026-12-28T14:04Z: Independent reader (agent with a fresh context, inside this session) checked the paragraph commit 8770d3a adds to /for-organizations/ (#578) against main's que…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51777,22 +51829,27 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe4Kdj7gPcYiqPQZqF",
-   "utc": "2026-12-28T14:00Z",
+   "utc": "2026-12-28T14:08Z",
    "since_utc": "2026-12-28T12:49Z",
    "stock_ready_start": 65,
-   "productive_min": 32,
+   "productive_min": 35,
    "deliverables": [
     "data:private row recECkj4O2ebuwUrx",
     "verification:ops/reviews/live/check-illinois-inspection-records.md",
     "pr:#582",
     "verification:ops/reviews/live/levels-of-senior-care-explained.md",
     "pr:#583",
-    "publish_pr:#584"
+    "publish_pr:#584",
+    "verification:ops/reviews/for-organizations.md"
    ],
    "time_s": {
-    "tasks": 4308
+    "tasks": 4510
    },
-   "mark_utc": "2026-12-28T14:00:48Z"
+   "mark_utc": "2026-12-28T14:04:10Z",
+   "current": {
+    "what": "ACQ-1965",
+    "since_utc": "2026-12-28T14:07Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
