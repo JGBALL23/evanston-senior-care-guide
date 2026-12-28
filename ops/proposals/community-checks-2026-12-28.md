@@ -1,5 +1,7 @@
 # One public-record line, checked with the place it names (28 Dec 2026)
 
+DROPPED 2026-12-28T10:18Z: this message was never sent and is not to be sent (private table, row recTL1fhIuC3X7SoK). The text below is kept as a record of what was prepared, not as a template.
+
 Authority, limits and the reasons for the choice: private table, row recPtNEVHQBZsCpJb. Sent by the supervising session under the usual rules (sent folder first, one message, a decline ends it). `disclosure_check.py check --material --line-on /guides/licensed-assisted-living-evanston-idph-list/` and `stock_check.py`: PASS for the text below.
 
 ## cc-1228r, Trulee Evanston
