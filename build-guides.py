@@ -606,6 +606,18 @@ SRC = {
     "iac_295_2050": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2050 \u2014 '
                      'Incident and Accident Reporting (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20500R.html'),
+    # 28 Dec 2026 (ESCG worker ACQ-1869, build order 3 row 31): Mental Health and
+    # Developmental Disabilities Code, read with ops/tools/ilga.sh.
+    "mhc_1_129": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/1-129 \u2014 definition of mental illness (text before and after P.A. 104-698) (ILGA file repository)',
+              'https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K1-129.html'),
+    "mhc_1_119": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/1-119 \u2014 person subject to involuntary admission on an inpatient basis (ILGA file repository)',
+              'https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K1-119.html'),
+    "mhc_3_400": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/3-400 \u2014 voluntary admission to a mental health facility (ILGA file repository)',
+              'https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K3-400.html'),
+    "mhc_3_401": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/3-401 \u2014 application for voluntary admission (ILGA file repository)',
+              'https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K3-401.html'),
+    "mhc_3_601": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/3-601 \u2014 involuntary admission; petition (ILGA file repository)',
+              'https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K3-601.html'),
     # 25 Dec 2026 (ESCG worker, build order row 31): read with ops/tools/ilga.sh.
     "ilcs_al_76_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/76 \u2014 vaccinations (current text, ILGA file repository)',
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K76.html'),
@@ -23288,7 +23300,7 @@ GUIDES = [
         "slug": "dementia-behavior-assisted-living-illinois",
         "bridge": ("Whether a parent with dementia can stay depends on what the "
                    "community has tried, not only on what happened."),
-        "reviewed": "2026-12-16",
+        "reviewed": "2026-12-28",
         "listed": "2026-12-13",
         "title": "Dementia and Aggression: Must My Parent Leave Assisted Living?",
         "h1": "My parent with dementia has become aggressive: can an Illinois assisted living or memory care make them leave?",
@@ -23313,7 +23325,8 @@ GUIDES = [
                    "a hospital stay the Act limits when a community may refuse to take "
                    "a resident back."),
         "sources": srcs("ilcs_al_150", "ilcs_al_75", "ilcs_al_80_cur",
-                        "ilcs_al_10_repo", "mh_inpatient", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
+                        "ilcs_al_10_repo", "mh_inpatient", "mhc_1_129", "mhc_1_119", "mhc_3_400",
+                        "mhc_3_401", "mhc_3_601", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
         "body": [
             ("Who this page covers", [
                 "<p>This page is about assisted living and shared housing "
@@ -23460,6 +23473,51 @@ GUIDES = [
                 "mental health services you get from providers while you&rsquo;re a "
                 "hospital inpatient.&rdquo; If your parent is in a Medicare Advantage plan, "
                 "ask the plan what it pays and which hospitals it uses.</p>",
+                # 28 Dec 2026 (ESCG worker ACQ-1869, build order 3 row 31): 405 ILCS
+                # 5/1-129, 1-119, 3-400, 3-401, 3-600 and 3-601, read that day with
+                # ops/tools/ilga.sh (ftp.ilga.gov).
+                "<p><strong>What the Illinois Mental Health Code says about "
+                "dementia.</strong> The Code&rsquo;s definition of mental illness "
+                "does not include &ldquo;dementia or Alzheimer's disease absent "
+                "psychosis&rdquo; (405 ILCS 5/1-129, in the text before its amendment "
+                "by Public Act 104-698). From 1 January 2027 the amended definition "
+                "instead leaves out &ldquo;a neurocognitive disorder absent "
+                "psychosis&rdquo;. Each of the Code&rsquo;s grounds for admitting "
+                "someone to a mental health facility as an inpatient against their "
+                "will begins with &ldquo;A person with mental illness&rdquo; (405 ILCS "
+                "5/1-119). Whether your parent&rsquo;s symptoms meet that definition is "
+                "for the clinicians, and for an admission against their will, the "
+                "court.</p>",
+                "<p><strong>A voluntary admission.</strong> Under 405 ILCS 5/3-400, a "
+                "person 16 or older may be admitted as a voluntary recipient if the "
+                "facility director documents that the person is clinically suitable "
+                "and &ldquo;has the capacity to consent to voluntary admission&rdquo;. "
+                "Part of that is understanding how to leave: the request &ldquo;must "
+                "be in writing, and discharge is not automatic&rdquo;, and within 5 "
+                "business days after receiving it the facility must either discharge "
+                "the person or start commitment proceedings. The application may be "
+                "signed by the person, if 18 or older, or by &ldquo;Any interested "
+                "person, 18 or older, at the request of the person seeking "
+                "admission&rdquo; (405 ILCS 5/3-401). A copy of the application form "
+                "is given to the person and to any &ldquo;parent, guardian, relative, "
+                "attorney, or friend who accompanied the recipient to the "
+                "facility&rdquo;.</p>",
+                "<p><strong>An emergency admission against a parent&rsquo;s "
+                "will.</strong> Under 405 ILCS 5/3-601, when a person is asserted to "
+                "be subject to involuntary admission and &ldquo;immediate "
+                "hospitalization is necessary for the protection of such person or "
+                "others from physical harm&rdquo;, any person 18 or older may present "
+                "a petition to the facility director of a mental health facility in "
+                "the county where the person lives or is present. The petition must "
+                "describe the signs and symptoms of a mental illness and the behavior "
+                "behind the request, and give the names and addresses of the spouse, "
+                "guardian and close relatives and of the witnesses. &ldquo;Knowingly "
+                "making a material false statement in the petition is a Class A "
+                "misdemeanor.&rdquo; Since the Code&rsquo;s definition leaves out "
+                "dementia without psychosis, ask the doctor what diagnosis an "
+                "admission would rest on. The Code&rsquo;s later steps (certificates, "
+                "examination and the court hearing) are not set out on this "
+                "page.</p>",
             ]),
             ("Who can help, free", [
                 "<p>The Illinois Long-Term Care Ombudsman Program is one of the "
