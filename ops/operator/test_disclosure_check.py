@@ -32,7 +32,9 @@ expect('belongings guide: no employment', 'Westminster' not in t and D.check(t) 
 #   3a the guide's own front door and the tour checklist are general links: the default line alone
 for u in ("https://evanstonseniorcareguide.com/?ref=em-x", "https://evanstonseniorcareguide.com/#assessment", "https://evanstonseniorcareguide.com",
           "https://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf?ref=em-x",
-          "https://evanstonseniorcareguide.com/senior-living-evanston/?ref=em-x"):
+          "https://evanstonseniorcareguide.com/senior-living-evanston/?ref=em-x",
+          # 28 Dec 2026: the request for help and the page of printed prices list every place under one rule
+          "https://evanstonseniorcareguide.com/help/?ref=em-x", "https://evanstonseniorcareguide.com/senior-living-prices/?ref=em-x"):
     t, ch = D.fix(email(u))
     expect('general link, default line alone: ' + u[35:], 'Westminster' not in t and D.check(t) == [])
 #   3b the tour request and the pages that offer the employer's tour: flagged, and NOT repaired by the sentence

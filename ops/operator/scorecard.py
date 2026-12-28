@@ -40,6 +40,28 @@ def journey():
         return json.loads(out).get("journey") or {}
     except Exception: return {}
 
+# The request for help (/help/), from the day it is live. Six step totals, each the browser-class count of one /t/ file
+# (a step, never a person), and five numbers the operator writes when a request is handled. A key that a row does not
+# carry is a day not read: it is never printed as 0.
+HELP_STEPS = ("help_views", "help_starts", "help_email", "help_tried", "help_saved", "help_out")
+HELP_HANDLED = ("help_requests", "help_copies_in_time", "help_later_sent", "help_replies", "help_outcomes")
+HELP_WORDS = {"help_views": "page opened", "help_starts": "first choice made", "help_email": "email field reached", "help_tried": "button pressed",
+              "help_saved": "request saved", "help_out": "a link or number in the answer followed", "help_requests": "genuine requests (tests left out)",
+              "help_copies_in_time": "copies sent within a working day", "help_later_sent": "later messages sent", "help_replies": "replies",
+              "help_outcomes": "said they visited or chose a place"}
+
+
+def help_line(w):
+    """One line for the request for help. Every number carries the days it was read on; a count read on no day says so."""
+    if not any(w[k + "_days_read"] for k in HELP_STEPS + HELP_HANDLED):
+        return "B2. The request for help (/help/): no day read yet (not live, or the first pass after go-live has not run)."
+    def part(k):
+        n = w[k + "_days_read"]
+        return "%s %s" % (HELP_WORDS[k], ("%s (read on %s of %s days)" % (w[k], n, w["days"])) if n else "not read")
+    return ("B2. The request for help (/help/), %s days. Steps (counts of steps, not of people): %s. Handled: %s." % (
+        w["days"], "; ".join(part(k) for k in HELP_STEPS), "; ".join(part(k) for k in HELP_HANDLED)))
+
+
 def window(daily, days, end=None):
     """Sums over the `days` Chicago dates ending on `end` (default: today's Chicago date); a None is an unread day for
     that count. 26 Dec 2026 (ACQ-1837): one window for every report, the helper's (ops/loopctl.py outcomes_view),
@@ -47,7 +69,7 @@ def window(daily, days, end=None):
     rows = tagrecord.last_rows(daily, days, end)      # the one definition, shared with verify_funnel.py and metrics_check.py
     out = {"from": rows[0]["date_chicago"] if rows else None, "to": rows[-1]["date_chicago"] if rows else None}
     for k in ("genuine_visitors", "assessment_starts", "assessment_completions", "tour_form_views", "tour_requests", "checklist_opens",
-              "evanston_page_loads", "community_site_clicks"):
+              "evanston_page_loads", "community_site_clicks") + HELP_STEPS + HELP_HANDLED:
         vals = [r.get(k) for r in rows]
         out[k] = sum(v for v in vals if isinstance(v, (int, float)))
         out[k + "_days_read"] = sum(1 for v in vals if isinstance(v, (int, float)))
@@ -221,6 +243,7 @@ def main():
          "; sent by other organisations: %s visits from other sites in 28 days, %s pages that list the guide" % (j.get("visits_from_other_sites", "unread"), listings)),
      "B. Are those families exploring and taking a next step? Loads of /senior-living-evanston/: %s; assessment starts %s, completions %s; tour-form views %s; clicks on to a community's own site: %s; inquiries %s. Handed on by others, week by week: %s.%s" % (
          page_loads, rd("assessment_starts"), "%s (read on %s of %s days)" % (rd("assessment_completions"), w["assessment_completions_days_read"], w["days"]), rd("tour_form_views"), site_clicks, inquiries_total, handed_on, steps_tied(sb)),
+     help_line(w),
      "C. Can that demand become sustainable revenue? " + money + ".",
      "Reading (an aid, not a verdict): " + reading,
      milestones,

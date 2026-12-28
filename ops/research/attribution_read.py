@@ -25,7 +25,8 @@ from urllib.parse import urlparse, parse_qs
 
 STEPS = ["checklist_opens", "assessment_starts", "tour_form_views", "tour_requests"]
 # Beacons that carry the arrival note today (app.js on main, 15 Dec 2026) and those that do not.
-NOTED = {"landed", "assessment-started", "assessment-completed", "plan-visit-submitted", "plan-visit-saved",
+NOTED = {"help-view", "help-started", "help-email", "help-tried", "help-saved", "help-out",   # the request for help (28 Dec 2026)
+         "landed", "assessment-started", "assessment-completed", "plan-visit-submitted", "plan-visit-saved",
          "viewed-tour-questions", "westminster-website-click", "checklist-click"}
 
 
