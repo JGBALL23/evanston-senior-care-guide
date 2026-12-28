@@ -52174,7 +52174,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T18:16Z",
+   "utc": "2026-12-28T18:17Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "deliverables": [
@@ -52189,10 +52189,15 @@
    ],
    "time_s": {
     "tasks": 2676,
-    "planning": 277
+    "planning": 277,
+    "lab: nothing found": 71
    },
-   "mark_utc": "2026-12-28T18:16:13Z",
-   "productive_min": 22
+   "mark_utc": "2026-12-28T18:17:24Z",
+   "productive_min": 22,
+   "current": {
+    "what": "stock:verify-our-line",
+    "since_utc": "2026-12-28T18:17Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -85127,10 +85132,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-27T12:29Z",
-     "run": "cse_014eaiScKbqTMi9BK6SxkY6J",
+     "last_utc": "2026-12-28T18:17Z",
+     "run": "cse_014eaiSaZRjshyKXdEvaoXAg",
      "project": null,
-     "result": "Lens search-demand, own question: does the choosing-stage query in the 23 Nov-20 Dec Search Console read, \"memory care facilities that accept medicaid in illinois\" (9 impressions, position 40.3), expose a local need the site does not answer? Read today (27 Dec 2026): HFS Supportive Living pages hfs.illinois.gov/medicalprograms/slf.html, slf/table.html and slf/cook.html. Cook County list: 45 entries; none in Evanston, Skokie, Wilmette, Glenview, Niles, Morton Grove, Park Ridge, Northbrook or Lincolnwood; the nearest are two in Chicago 60640 (not marked dementia care settings) and one Des Plain…",
+     "result": "Lens search-demand, 28 Dec 2026 (session cse_014eaiSaZRjshyKXdEvaoXAg). Evidence: the newest Search Console page read in ops/cloud.json (audit session, period 25 Nov-22 Dec, read 26 Dec) and the query read (same period); the routine-fire payload's Make read (to 20 Dec, older); today's first results page for 'assisted living cost evanston il'. FACT: 19 pages sit at positions 8 to 40 with 40 or more impressions. 9 are inside active projects; 7 more had their title or description changed in #497 (merged 25 Dec 15:33Z), which is read 28 days after its merge, so a second change now would only blur…",
      "marker": "2026-12-24T23:36Z"
     },
     "local-intent": {
@@ -85261,6 +85266,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-28T18:17Z",
+     "run": "cse_014eaiSaZRjshyKXdEvaoXAg",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens search-demand, 28 Dec 2026 (session cse_014eaiSaZRjshyKXdEvaoXAg). Evidence: the newest Search Console page read in ops/cloud.json (audit session, period 25 Nov-22 Dec, read 26 Dec) and the query read (same period); the routine-fire payload's Make read (to 20 Dec, older); today's first results page for 'assisted living cost evanston il'. FACT: 19 pages sit at positions 8 to 40 with 40 or more impressions. 9 are inside active projects; 7 more had their title or description changed in #497 (merged 25 Dec 15:33Z), which is read 28 days after its merge, so a second change now would only blur that read. The rest: illinois-fide-snp-explained (313 impressions, position 20.2, 0 clicks) is the largest uncovered page; its queries ('fide-snp', 'fide dsnp', 'medicare fide', 'illinois dsnp') sit at 23 to 43, so the gain needs position, not a title, and the need is a Medicare plan question, not a family choosing care (the constraint). elder-abuse-reporting (127, 35.3) and va-home-based-primary-care-and-aide (78, 27.8) are the same: statewide or national, not decision-stage. The Evanston-named cluster (assisted living, memory care, nursing homes 'evanston il') sits at 53 to 91: not reachable in the 8 to 40 sense, and held by paid-referral directories whose answer is a per-community price, which #581's price page gives once it merges. HYPOTHESIS: none with a reachable gain that bears on the constraint. RESULT: no project. WHAT WOULD REOPEN IT: the first Search Console read whose period ends after 27 Dec (the 27 town and topic pages of #585 and the Evanston list of #580 then have impressions of their own), or #497's 28-day read on or after 22 Jan 2027."
+    },
     {
      "utc": "2026-12-28T17:06Z",
      "run": "cse_014eaiSd2f9cCkB6HEdjdSQG",
@@ -85989,20 +86006,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, lens markets, 24 Dec 21:3xZ (cse_014eaiSdb6mpuDDZDZ14QRof). Own question: which families at the moment of choosing near Evanston have no page? Group tested: households where the caregiving parent is suddenly in hospital or has died and the other parent cannot be alone (a classic trigger of a move). Evidence read today: UC Davis study via search (52% of spousal caregivers only somewhat prepared for their own hospitalisation; search result, not cited); 320 ILCS 10 emergency respite definition; main's build-guides.py. Finding: evanston-respite-care already has the section 'If the caregiver is suddenly sick or in the hospital' (Respite Program Act definition, CCU, Senior HelpLine); parent-living-alone-lonely covers the widowed parent; couple-different-care-needs the couple. Also scanned coverage for developmental disability (aging parents of adult children: covered), deaf, low vision, limited English, veterans, LGBTQ, far-away families: all have pages. No group found without a page; no project. Reopens: a Search Console query or a public family question naming a situation no slug covers."
-    },
-    {
-     "utc": "2026-12-24T21:02Z",
-     "run": "cse_014eaiSeT19A2rAvWQeUwmo2",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:488"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lab look, lens objectives, 24 Dec 21:1xZ. Read: strategy/quarters Q1 objectives against the scoreboard as STATUS gives it (23 Dec Search Console read, 23 Nov-20 Dec: 5,607 impressions, 36 clicks, position 31.8; 85 qualified visitors in 28 days, 0 inquiries). FACT: Q1-2 (local-intent impressions) has no measured movement in 14 days: the local decision searches sit at positions 65-90, and the pages built to answer them (#432-#439) wait on owner line D; no cheaper worker test reaches that number without his yes. Q1-3 (page ladder, pages at position 10 or better for a query with 10+ impressions) is the objective a worker step can move today: the 23 Dec read shows home care agency reporting queries (22 impressions) with no live page answering them; the verified guide report-illinois-home-care-agency was on drafts and in no batch. Built: publish batch PR #488 (reader-verified port). Test: once live, read the first Search Console read whose period starts after the live date (number: impressions and position for those queries and the page; baseline: 22 impressions, no answering page; read about 14 days after merge). HYPOTHESIS: the page enters the top 20 for those queries within 4 weeks. No new project: the read is a step of the existing page ladder."
     }
    ],
    "lenses": [
@@ -86153,9 +86156,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-28T17:06Z",
+    "last_utc": "2026-12-28T18:17Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
