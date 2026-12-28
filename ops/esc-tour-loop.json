@@ -51417,13 +51417,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb2CoSaJJrDiku8V3m",
-   "utc": "2026-12-28T03:21Z",
+   "utc": "2026-12-28T03:22Z",
    "since_utc": "2026-12-28T02:57Z",
    "stock_ready_start": 68,
    "time_s": {
-    "tasks": 1465
+    "tasks": 1465,
+    "planning": 50
    },
-   "mark_utc": "2026-12-28T03:21:25Z",
+   "mark_utc": "2026-12-28T03:22:15Z",
    "productive_min": 16,
    "deliverables": [
     "review_packet:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
@@ -51431,7 +51432,11 @@
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
     "verification:ops/reviews/live/dementia-behavior-assisted-living-illinois.md"
-   ]
+   ],
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-28T03:22Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
@@ -62791,10 +62796,10 @@
     ],
     "owner_open": 13,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T02:33Z",
-    "last_plan_result": "Looked at: build order 4 candidates on three choosing results pages plus the death-and-lease question (77 IAC 295.2010 via ilga.sh) and order 3 row 29 (755 ILCS 40/25): all answered by live pages (parent-lease-moving-into-care-evanston, who-qualifies-for-assisted-living-illinois, how-long-to-move-i…",
+    "last_planned_utc": "2026-12-28T03:22Z",
+    "last_plan_result": "Checked the Search Console query list carried by this session's launch (read 23 Dec, period 23 Nov-20 Dec, older than the 24 Dec read already planned from) against main's slugs and the task history: advance directive form, assisted living cost Evanston, memory care Evanston, IDPH complaint and Bene…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSdsewXVs4UMHsqvLfa"
+    "last_plan_run": "cse_014eaiSb2CoSaJJrDiku8V3m"
    },
    {
     "id": "publish",
@@ -62853,9 +62858,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T00:52Z",
-    "last_plan_result": "Looked at: Search Console rows in the fire payload (23 Nov to 20 Dec) and desk reads C and D of this session (counts: town searches 80% referral sites, named-place record searches 47.5%). Candidate 1: public-record pages for named North Shore communities (weakest competition found, 'inspection repo…",
-    "last_plan_run": "cse_014eaiSdDn7vSUmWHKuPBXpv"
+    "last_planned_utc": "2026-12-28T03:22Z",
+    "last_plan_result": "Largest impression cluster in the 23 Dec read: Medicare and assisted living (medicare assisted living 100 impressions pos 54.7; does medicare cover assisted living 61; how much does medicare pay for assisted living 70; does-medicare-pay-for-senior-care 969 impressions pos 45.7, 0 clicks). The page …",
+    "last_plan_run": "cse_014eaiSb2CoSaJJrDiku8V3m"
    },
    {
     "id": "technical",
@@ -63386,6 +63391,8 @@
    }
   ],
   "log": [
+   "2026-12-28T03:22Z search +0: Largest impression cluster in the 23 Dec read: Medicare and assisted living (medicare assisted living 100 impressions pos 54.7; does medicare cover assisted li…",
+   "2026-12-28T03:22Z build +0: Checked the Search Console query list carried by this session's launch (read 23 Dec, period 23 Nov-20 Dec, older than the 24 Dec read already planned from) aga…",
    "2026-12-28T02:33Z distribution +0: Looked at: distribution map items (D1 active, D13 ready for operator with holiday posts from 28 Dec, W1 and L1 act awaiting the owner or operator) and ledger F…",
    "2026-12-28T02:33Z build +0: Looked at: build order 4 candidates on three choosing results pages plus the death-and-lease question (77 IAC 295.2010 via ilga.sh) and order 3 row 29 (755 ILC…",
    "2026-12-28T00:52Z build +0: Looked at: build order 4 rows (private row recf3RYxLGrB3tuNa) with ilga.gov now readable via ops/tools/ilga.sh, and order 3's open rows. Rows 1, 2 and 4 are an…",
@@ -63423,9 +63430,7 @@
    "2026-12-26T23:13Z distribution +0: Looked at the queue's 6 distribution tasks, the last 120 completed and the desk cards: the cards reach desks through ACQ-1827 (due 23:35Z), which #568's third …",
    "2026-12-26T22:31Z search +0: 26 Dec 22:3xZ: I compared the launch payload's Search Console read (read 23 Dec, period 23 Nov to 20 Dec) with the newest read on file (24 Dec, period 25 Nov t…",
    "2026-12-26T21:58Z partnerships +0: 26 Dec 22:0xZ: ranked by org replies. Since the 16:29Z pass no new organisation reply recorded in state.json, no new act item; ACQ-1811 (Evanston page to the p…",
-   "2026-12-26T21:58Z distribution +0: 26 Dec 22:0xZ: ranked first by lane_visitors (22). Since the 19:58Z pass: no monitor pass (last 20:31Z, no new visitor rows), no new map item, every act item (…",
-   "2026-12-26T21:28Z build +0: Checked the payload's searches without a matching page against the 192 guides on main (build-guides.py, main of 26 Dec): 'assisted living responsible party' (1…",
-   "2026-12-26T21:28Z search +0: Read the Search Console rows in this start's payload (period 23 Nov to 20 Dec, read 23 Dec: older than the 24 Dec read already on file and acted on). Candidate…"
+   "2026-12-26T21:58Z distribution +0: 26 Dec 22:0xZ: ranked first by lane_visitors (22). Since the 19:58Z pass: no monitor pass (last 20:31Z, no new visitor rows), no new map item, every act item (…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
