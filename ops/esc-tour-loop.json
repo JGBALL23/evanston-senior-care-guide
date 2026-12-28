@@ -817,6 +817,63 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-28T21:15Z"
+  },
+  {
+   "id": "ACQ-1992",
+   "task": "Verify commit ac0fdf0530c4 on pull request #586 (claude/family-help-notes-20261228) under the review rules, by a session that did not write it. The commit came after the reader check that passed at 2921d417 (ops/reviews/family-help-notes-586.md). It sets ONE note back to the text of #581's checked head 8803717: The Carrington at Lincolnwood's assisted living note in data/help-places.json, the same line in the generated netlify/functions/help-places.mjs, and that place's card in senior-living-prices/index.html with its _dist copy. WHY: #590 corrects that note after its own reader check, and the two pull requests changed the same line in different words; a trial merge of 2921d417 with #590's head 6a7f73c stopped in those four files, and with ac0fdf0 it goes through. CHECK: (1) git diff 2921d417 ac0fdf0 touches those four files only, and each changed line equals the same line at 8803717; (2) the suites at ac0fdf0: check-guides.js, test.js, tools/test_find_help.mjs; (3) a trial merge of ac0fdf0 with the current head of #590 has no conflict. ON PASS: add the verdict with the full head to ops/reviews/family-help-notes-586.md and take 586 off controller/package/excluded.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": 1,
+   "key": "verify:family-help-notes-586:ac0fdf0",
+   "evidence": "Audit session, 28 Dec 2026 21:36Z: pushed ac0fdf0530c4 on top of 2921d417; suites at that head: check-guides.js 12,709 of 12,709, test.js 863 of 863, tools/test_find_help.mjs 91 of 91; trial merge with 6a7f73c clean, and the same trial with 2921d417 stopped in four files.",
+   "expected_tour_acquisition_value": "quality gate before publication; without it #586, #590 and #592 cannot be cut into one package",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "the verdict file's last line names the full head, and on a pass 586 is out of the excluded list",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/family-help-notes-586.md"
+   },
+   "status": "ready",
+   "found_utc": "2026-12-28T21:39Z"
+  },
+  {
+   "id": "ACQ-1993",
+   "task": "Reader check of pull request #592 (/llms.txt and structured data; head 8acd8fca5b23 when written; built on #586's earlier head 2921d417) under the review rules, by a session that did not write it. No reader check was queued for it. READ: (1) every line of /llms.txt against the page it names: the title, the description and the read date are the page's own; the default disclosure line stands word for word; every link opens a built page; nothing in it ranks or recommends a place. (2) Every JSON-LD value on /senior-living-prices/ and on the four Evanston record pages against the visible text of the same page and against data/help-places.json and data/printed-prices.json; no field the page does not show; no price, offer, rating or review. (3) The one changed test in test.js and the six new checks in check-guides.js: each can fail. (4) The four points the pull request lists as not done as ordered: say for each whether it stands. (5) A trial merge with the current heads of #586 and #590, rebuilt: the structured data still equals the cards after #590's label changes. Packet at ops/reviews/answer-engines-592.md with counts and verdict. ON PASS: take 592 off controller/package/excluded.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": 1,
+   "key": "review:answer-engines-592",
+   "evidence": "PR #592, commits 0056d64 and 8acd8fc (ESCG worker ACQ-1982). The work order asked for a reader check; at 21:38Z on 28 Dec 2026 the queue held none for #592.",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "packet at ops/reviews/answer-engines-592.md with its counts and verdict, and on a pass 592 is out of the excluded list",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/answer-engines-592.md"
+   },
+   "status": "ready",
+   "found_utc": "2026-12-28T21:39Z"
+  },
+  {
+   "id": "ACQ-1994",
+   "task": "Reader check of pull request #593 (the dated one-page price sheet; head bcaaf710c2cd when written; built on #581) under the review rules, by a session that did not write it. No reader check was queued for it. FIRST, as the pull request's own note says: the sheet copies the price page, and #590 changes two of that page's lines (Carrington at Lincolnwood's note and the name of its fee, Covenant's line), so bring #590's current head into this branch, set the fee label in tools/price_sheet.mjs to the page's, rebuild the PDF and run tools/test_price_sheet_pdf.py; without that the two cannot be cut into one package. THEN READ the rebuilt PDF: (1) every price line against that place's card on /senior-living-prices/ and against the page the price was read on; (2) the read date and the Good through date; (3) the count of places that print no care price against the page; (4) the not-the-total sentence and the questions, word for word from the page; (5) the default disclosure line word for word, and that the sheet names no place the disclosure policy's section 1 lists; (6) the link and the QR code open /help/ with the tag the pull request names; (7) one printed page, readable in black and white. Packet at ops/reviews/price-sheet-593.md with counts and verdict. ON PASS: take 593 off controller/package/excluded; task ACQ-1990 then waits only for the merge.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": 1,
+   "key": "review:price-sheet-593",
+   "evidence": "PR #593, commit bcaaf71 (ESCG worker ACQ-1983). The work order asked for a reader check; at 21:38Z on 28 Dec 2026 the queue held none for #593. The pull request's own text says its test fails while the sheet and the page differ.",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "packet at ops/reviews/price-sheet-593.md with its counts and verdict, and on a pass 593 is out of the excluded list",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/price-sheet-593.md"
+   },
+   "status": "ready",
+   "found_utc": "2026-12-28T21:39Z"
   }
  ],
  "completed": [
@@ -63772,7 +63829,11 @@
     438,
     439,
     546,
-    577
+    577,
+    586,
+    591,
+    592,
+    593
    ],
    "superseded": [
     90,
