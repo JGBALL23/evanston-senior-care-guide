@@ -148,8 +148,11 @@ def price_section(name, help_places, printed):
         lines.append(("Community service fee", "%s for assisted living and memory care" % usd(pr["fee"])))
     if pr.get("other"):
         lines.append(("Without naming the kind", "rates starting at %s" % usd(pr["other"])))
+    if ind and ind.get("care_included"):
+        # 28 Dec 2026 (packet A3): what the place's own page says an entrance-fee contract includes, in its words' scope.
+        lines.append(("With an entrance-fee contract", ind["care_included"]))
     pages = []
-    for u in [pr.get("url"), ind and ind.get("url")]:
+    for u in [pr.get("url"), ind and ind.get("url"), ind and ind.get("care_url")]:
         if u and u not in pages:
             pages.append(u)
     month = (any(pr.get(k) and len(pr[k]) > 2 and pr[k][2] == "" for k in ("assisted", "memory")) or bool(pr.get("other"))
@@ -161,6 +164,8 @@ def price_section(name, help_places, printed):
     def label(i):
         if len(pages) == 1:
             return "The page it was read on" if (care_price or ind_price) else "Its own site"
+        if ind and ind.get("care_url") and pages[i] == ind["care_url"]:
+            return "Its page on how its pricing works"
         if i:
             return "The page with its independent living price" if ind_price else "The page on its independent living"
         return "The page with its care prices" if care_price else "Its own site"
@@ -202,7 +207,21 @@ def build_one(p, c, d, others, nav, price=""):
         notes.append("<strong>Probationary</strong> here means a new license holder. Illinois lists a change of ownership "
                      "among the reasons it issues a 120-day license, reviews the place in the last 30 days, and then "
                      "issues a regular license if the place meets the rules. The visits below that ended before %s were "
-                     "made under the earlier holder." % p["from"])
+                     "made under the earlier holder." % p["from"]
+                     # 28 Dec 2026 (reader packet ops/reviews/town-record-pages-591.md, A1): 77 Ill. Adm. Code 295.800(d).
+                     + " If the State finds the place does not yet meet the rules but has made substantial progress, it "
+                     "may issue one more probationary license of up to 120 days. Check which kind follows this one.")
+    elif p.get("holder_since"):
+        # 28 Dec 2026 (packet A2): the same rule for a place whose record shows a new holder but whose license is now
+        # a regular one. The field decides, not the page: holder_since is the first day of the current holder's first
+        # license on the record; second_probationary says the record lists a second probationary license.
+        notes.append("<strong>New license holder.</strong> The record shows the current holder&rsquo;s first license from "
+                     "%s, a probationary one: Illinois lists a change of ownership among the reasons it issues a 120-day "
+                     "license.%s It now holds a regular license. The visits below that ended before %s were made under "
+                     "the earlier holder." % (p["holder_since"],
+                     (" The State then issued a second probationary license, which Illinois allows once when a place does "
+                      "not yet meet the rules but has made substantial progress.") if p.get("second_probationary") else "",
+                     p["holder_since"]))
     if p["units"]["floating"]:
         notes.append("<strong>Floating</strong> means the license covers a set number of apartments and can move from one "
                      "apartment to another, so a resident may be able to start assisted living services without moving. "
@@ -216,7 +235,11 @@ def build_one(p, c, d, others, nav, price=""):
         notes.append("<strong>Memory care.</strong> The community&rsquo;s own site also describes memory care (read %s). The "
                      "State&rsquo;s assisted living record lists no Alzheimer&rsquo;s Special Care Program here, so ask which "
                      "license its memory care is under." % read["own_sites"])
-    if not last:
+    if not last and p.get("no_annual_on_record"):
+        # 28 Dec 2026 (packet A4): the Surveys tab lists no yearly inspection at all, not only none since visits_from.
+        notes.append("<strong>Yearly inspection.</strong> Illinois calls for a visit to every assisted living place each "
+                     "year. The record lists no yearly inspection at all, so ask when the last one was.")
+    elif not last:
         notes.append("<strong>Yearly inspection.</strong> Illinois calls for a visit to every assisted living place each "
                      "year. The record lists no yearly inspection since %s, so ask when the last one was." % d["visits_from"])
     elif (date(read["idph"]) - date(last)).days > 366:
@@ -270,7 +293,7 @@ def build_one(p, c, d, others, nav, price=""):
     src.append(("77 Ill. Adm. Code 295.1050, the types of violation", "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10500R.html"))
     if n and n["state"]["sheltered"]:
         src.append(("210 ILCS 45/1-124, sheltered care", "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200045/021000450K1-124.html"))
-    if p["license"] == "Probationary":
+    if p["license"] == "Probationary" or p.get("holder_since"):
         src.append(("77 Ill. Adm. Code 295.800, probationary license", "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A08000R.html"))
     if p["units"]["floating"]:
         src.append(("210 ILCS 9/32, floating license", "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K32.html"))
