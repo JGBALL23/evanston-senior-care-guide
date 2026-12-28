@@ -832,19 +832,19 @@
    "found_utc": "2026-12-28T20:39Z"
   },
   {
-   "id": "ACQ-1988",
-   "task": "Verify the corrections to the record pages' price section (PR #590, commit 6041d2b) under the review rules.",
+   "id": "ACQ-1989",
+   "task": "Verify the corrections of commit f8feaae on PR #590 (the link labels of the /senior-living-prices/ cards) under the review rules.",
    "workstream": "acquisition",
    "lane": "build",
    "source": "followup",
    "priority": 1,
-   "key": "verify:record-prices-590:6041d2b",
-   "evidence": "commit 6041d2b on claude/record-prices-20261228, per ops/reviews/record-prices-590.md",
+   "key": "verify:record-prices-590:f8feaae",
+   "evidence": "commit f8feaae on claude/record-prices-20261228, per ops/reviews/record-prices-590.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker, independent reader (a reviewer agent with a fresh context)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T20:46Z"
+   "found_utc": "2026-12-28T20:48Z"
   }
  ],
  "completed": [
@@ -51272,6 +51272,27 @@
     "ref": "ops/reviews/record-prices-590.md"
    },
    "done_utc": "2026-12-28T20:46Z"
+  },
+  {
+   "id": "ACQ-1988",
+   "task": "Verify the corrections to the record pages' price section (PR #590, commit 6041d2b) under the review rules.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:record-prices-590:6041d2b",
+   "evidence": "commit 6041d2b on claude/record-prices-20261228, per ops/reviews/record-prices-590.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T20:46Z",
+   "result": "The reader check of 6041d2b verified corrections 1 to 4 on the four record pages and reopened the same label defect on the /senior-living-prices/ cards (The Mather, Three Crowns Park, Westminster Place). Correction 5 (/help/ and /senior-living-prices/ not on main) waits for #581. The card labels were fixed in f8feaae by the record pages' rule (test.js 863/863, check-guides 12709/0), and verification task ACQ-1989 was started.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/record-prices-590.md"
+   },
+   "done_utc": "2026-12-28T20:48Z"
   }
  ],
  "blocked": [],
@@ -51282,7 +51303,7 @@
   "picked": "ACQ-1979 done; ACQ-1980 done",
   "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
  },
- "last_verified_action": "ACQ-1986 done 2026-12-28T20:46Z: Reader agent packet ops/reviews/record-prices-590.md: Verdict publish-ready after corrections. Counts: quotations 1, claims 20, scope defects 1, corrections 5.…",
+ "last_verified_action": "ACQ-1988 done 2026-12-28T20:48Z: The reader check of 6041d2b verified corrections 1 to 4 on the four record pages and reopened the same label defect on the /senior-living-prices/ cards (The Ma…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52387,22 +52408,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T20:46Z",
+   "utc": "2026-12-28T20:48Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
     "publish_pr:#591, #590",
     "pr:#592; ops/research/answer-sources-2026-12-28.md",
-    "review_packet:ops/reviews/record-prices-590.md"
+    "review_packet:ops/reviews/record-prices-590.md",
+    "verification:ops/reviews/record-prices-590.md"
    ],
    "time_s": {
-    "tasks": 2064
+    "tasks": 2196
    },
-   "mark_utc": "2026-12-28T20:46:24Z",
+   "mark_utc": "2026-12-28T20:48:36Z",
    "productive_min": 4,
    "current": {
-    "what": "ACQ-1988",
-    "since_utc": "2026-12-28T20:46Z"
+    "what": "ACQ-1989",
+    "since_utc": "2026-12-28T20:48Z"
    }
   },
   "monitor": {
