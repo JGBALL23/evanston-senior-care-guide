@@ -692,6 +692,25 @@
    "not_before_utc": "2026-12-28T23:30Z",
    "note": "27 Dec 23:1xZ, cse_014eaiSbCEZCXtdGonSz9XaM: row recXIWLKtey4K8gyt read first. First pass of the order is in the private table, row recf3RYxLGrB3tuNa (the push check refused it as a file under ops/research/). 5 rows so far; 9 of the task's 12 examples are answered by live pages. Rows whose rule is 210 ILCS 9, Part 295 or 210 ILCS 40 wait for their text: no ilga.gov host (www, ftp, lrb, my, witnessslips) opens from this environment (no connection or TLS failure through the proxy; not routed around). No page built. Step 3 done in the same row (order 3's open rows re-sorted; all need ilga.gov). Resume: a session that can open ilga.gov, or more choosing results pages read to grow the order. | 28 Dec 00:5xZ, cse_014eaiSdDn7vSUmWHKuPBXpv: the resume condition holds. ftp.ilga.gov opens from this environment through the repository's own route (bash ops/tools/ilga.sh ilcs 210 9 75 returned the section text; it adds the Sectigo intermediate under ops/certs, which plain curl lacks). Rows 1 and 2 of the first pass (what the contract must say; whether the community fee is refundable) are answered live by assisted-living-quote-checklist-illinois, section 'What the state says the contract must show' (quotes 210 ILCS 9/90 and 77 IAC 295.2030 on fees, refunds and the community fee): drop both as covered. Open: row 3 (trial stay), row 4 (independent to assisted in one community), row 5 (likely covered), and more choosing results pages to reach 30 rows. Row 4 (independent to assisted in one community): answered live by independent-living-evanston (the floating-license section, 210 ILCS 9/32, build order row 23 of 25 Dec): drop as covered. Row 3 (trial stay): Part 295 read today with ops/tools/ilga.sh for 'respite', 'trial stay', 'short-term stay', 'temporary stay': no match in any of its 57 section files, so no State rule to build it from (an official source would have to be another one). | 28 Dec 02:1x-03:0xZ, cse_014eaiSaw5yg8H9kmLBedtgd: five next choosing results pages read (waiting-list deposit, second-person fee, monthly fee contents, independent living with home care vs assisted living, signing as power of attorney, move-in assessment): all covered by live pages, recorded in the private row recf3RYxLGrB3tuNa. New row 6 (arbitration agreement in an assisted living contract) built as assisted-living-arbitration-agreement-illinois (branch claude/arbitration-al-20261228), reviewed by a reader agent (ACQ-1939, publish-ready after corrections), corrected twice, verified (ACQ-1940, ACQ-1941), ported to claude/publish-batch-20261227-1 as 421df79. Order: 6 rows, 1 built. Resume: more choosing results pages (next queries in the private row). | 28 Dec 02:3xZ, cse_014eaiSdsewXVs4UMHsqvLfa: four more choosing questions and order 3 row 29 checked against main and the batch branch with sources read today (77 IAC 295.2010 and 755 ILCS 40/25 via ilga.sh; three results pages): all five already answered by live pages; row 29 dropped as covered. Order 4: 6 rows, 1 built; about 15 of 16 choosing questions read since 27 Dec are answered live. Detail in the private row recf3RYxLGrB3tuNa. Resume: the next Search Console read (queries with impressions on the choosing pages) as the source of new rows.",
    "waiting_for": ""
+  },
+  {
+   "id": "ACQ-1947",
+   "task": "Add to new-year-changes-older-parents-illinois a section on the Illinois laws in force on 1 January 2027 that touch a parent's care, each from its own text on ftp.ilga.gov (ops/tools/ilga.sh) read that day: at least P.A. 104-698 (405 ILCS 5/1-129: 'dementia or Alzheimer's disease absent psychosis' becomes 'a neurocognitive disorder absent psychosis') and P.A. 104-624 (755 ILCS 5/25-1), plus any other act effective 1-1-27 that amends 210 ILCS 9, 210 ILCS 45, 755 ILCS 40/45 or 320 ILCS, found from the amended sections' own 'Text of Section after amendment' notes. One commit on the rolling accuracy PR (#579 while open), one independent reader, before 1 January.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "lab:new-year-2027-illinois-law-changes",
+   "priority": 1,
+   "evidence": "28 Dec 2026, cse_014eaiSb2CoSaJJrDiku8V3m: 405 ILCS 5/1-129 read on ftp.ilga.gov shows the text after amendment by P.A. 104-698, eff. 1-1-27; ledger ILLINOIS-RULE-QUESTIONS notes P.A. 104-624 amends 755 ILCS 5/25-1 on 1 Jan 2027; main's new-year-changes-older-parents-illinois (sections Medicare, Help with Medicare costs, Illinois Medicaid, Supportive Living and assisted living) names no Public Act. Calendar lens: 1 January is the dated moment.",
+   "expected_tour_acquisition_value": "The page families open at the turn of the year then answers what changes in Illinois law for a parent's care, from the statute; a live page made complete before the date it is about.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the section is on #579 (or a claude/ branch PR against main), each change quoted from its amended text, reader-verified, before 2027-01-01",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-28T03:23Z"
   }
  ],
  "completed": [
@@ -51417,21 +51436,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb2CoSaJJrDiku8V3m",
-   "utc": "2026-12-28T03:22Z",
+   "utc": "2026-12-28T03:23Z",
    "since_utc": "2026-12-28T02:57Z",
    "stock_ready_start": 68,
    "time_s": {
     "tasks": 1465,
-    "planning": 50
+    "planning": 50,
+    "lab": 73
    },
-   "mark_utc": "2026-12-28T03:22:15Z",
+   "mark_utc": "2026-12-28T03:23:28Z",
    "productive_min": 16,
    "deliverables": [
     "review_packet:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
     "verification:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
-    "verification:ops/reviews/live/dementia-behavior-assisted-living-illinois.md"
+    "verification:ops/reviews/live/dementia-behavior-assisted-living-illinois.md",
+    "lab:calendar built task:ACQ-1947"
    ],
    "current": {
     "what": "plan:search",
@@ -84267,10 +84288,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-27T01:59Z",
-     "run": "cse_014eaiSdP5xkW2xbpHaEeoDP",
+     "last_utc": "2026-12-28T03:23Z",
+     "run": "cse_014eaiSb2CoSaJJrDiku8V3m",
      "project": null,
-     "result": "Calendar lens, 27 Dec 2026 (last two hours of the window). Read: strategy/calendar (all moments and notes); 15 ILCS 305/34 on ftp.ilga.gov (unchanged: POLST registry by 1 Jan 2027, promotion in 2026); a web search for a Secretary of State launch or delay notice (none found); ilsos.gov unreachable from this server (HTTP/2 error). Every dated moment in the next 75 days (1 Jan figures, MA open enrollment, General Enrollment, tax season, Lunar New Year, CJE and Wilmette library events, federal office turnover, Alzheimer treatment coverage, tax deferral) already has an asset, a banked post or a re…",
+     "result": "Calendar lens, 28 Dec 2026: the dated moment is 1 January 2027. Read today on ftp.ilga.gov: 405 ILCS 5/1-129 carries its text after amendment by P.A. 104-698, eff. 1-1-27 (the Mental Health Code's definition of mental illness changes 'dementia or Alzheimer's disease absent psychosis' to 'a neurocognitive disorder absent psychosis'); the ledger notes P.A. 104-624 amends 755 ILCS 5/25-1 on the same day. Main's new-year-changes-older-parents-illinois covers Medicare, Medicare cost help, Illinois Medicaid and Supportive Living, and names no Illinois law change. Built: task ACQ-1947 (a section fro…",
      "marker": null
     },
     "assets": {
@@ -84380,6 +84401,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-28T03:23Z",
+     "run": "cse_014eaiSb2CoSaJJrDiku8V3m",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1947"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Calendar lens, 28 Dec 2026: the dated moment is 1 January 2027. Read today on ftp.ilga.gov: 405 ILCS 5/1-129 carries its text after amendment by P.A. 104-698, eff. 1-1-27 (the Mental Health Code's definition of mental illness changes 'dementia or Alzheimer's disease absent psychosis' to 'a neurocognitive disorder absent psychosis'); the ledger notes P.A. 104-624 amends 755 ILCS 5/25-1 on the same day. Main's new-year-changes-older-parents-illinois covers Medicare, Medicare cost help, Illinois Medicaid and Supportive Living, and names no Illinois law change. Built: task ACQ-1947 (a section from the amended texts, one reader, before 1 Jan). The dementia page already carries the 1-129 change (6d2d585 on #579)."
+    },
     {
      "utc": "2026-12-28T02:34Z",
      "run": "cse_014eaiSdsewXVs4UMHsqvLfa",
@@ -85104,21 +85139,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens local-seo, 24 Dec 2026 (cse_014eaiScmoBXKyuRXTQk71jX). Look made today outside the repository. Sources read today: web results page for \"adult day care Evanston IL\" (caring.com, bbb.org, epl.org, cje.net, care.com, cityofevanston.org); web results page for \"memory care Evanston IL\" (aplaceformom.com, caring.com, seniorly.com, alzheimers.net, visitingangels.com, assistedlivingmagazine.com, cityofevanston.org); epl.org community organizations directory (HTTP 404 on both the category and the root path today, curl); Make Search Console read of 23 Dec (ops/research/gsc-2026-12-23-make.md). Candidates weighed: 1) Adult day near Evanston: FACT the first page is thin (one national directory, BBB category lists, the library's directory, the provider's own pages; no editorial local answer). Our /guides/adult-day-care-evanston/ had 18 impressions at position 29.9 in the 23 Dec read. It is the \"ten_times\" of EASIER-LOCAL-SEARCHES, whose scale_when (respite or groups page moving) has not been met; the read that decides it is the first one ending after 27 Dec. Recorded as evidence for that play, not built. 2) Memory care Evanston: FACT page one is held by three national directories and a home-care franchise; not weak. /guides/memory-care-evanston/ went live 22 Dec, after the read's window. Nothing to build before a read. 3) Evanston Public Library community organizations directory as a listing route: FACT its pages answer 404 today (the search index still lists them). DROP for now; reopen if the library republishes a directory. Verdict: empty sprint. The weak first page found (adult day) belongs to a running experiment whose own scale rule waits for the next Search Console read; nothing new was worth building today."
-    },
-    {
-     "utc": "2026-12-24T17:31Z",
-     "run": "cse_014eaiSaX5778zpeDRK667vo",
-     "lens": "operations",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:485",
-      "task:ACQ-1612"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Question of my own, in place of the offered lens local-seo (whose evidence, the Search Console read of 23 Dec, was already planned by SC3 and three passes today; the next read is due 30 Dec): do the lines that send a family to a named service still hold today, and which of the organisations we named are owed the one follow-up? Looked: (1) EMAIL-VERIFY-LINE pool (2), never counted before: 165 single-email organisations unanswered; about 9 named on a live page; 2 follow-ups written (fu-1228c01 CJE SeniorLife, fu-1229m01 Metropolitan Family Services after #485). (2) That check found a wrong line: the hoarding guide's Evanston APS hours (8:30 vs the provider's own 9 am) and a missing age scope; corrected from the provider's page, reader-verified twice, PR #485. (3) Generalised as a tool: ops/tools/phones_vs_sources.py, 464 numbers on 143 live guides against their own sources: 451 hold, 11 sit on walled sites (Niles Township, Des Plaines, the HFS app), 0 new defects. Strategy moved: EMAIL-VERIFY-LINE's ceiling is now a number (pool 2 is about 9, grows only with new live pages naming organisations); the play's next step is tied to each package that names an organisation."
     }
    ],
    "lenses": [
@@ -85269,9 +85289,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 5,
-    "empty_minutes": 1,
-    "last_utc": "2026-12-28T02:34Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-28T03:23Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
