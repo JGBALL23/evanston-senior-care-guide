@@ -429,6 +429,14 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
                          'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    # 2026-12-28 (ESCG worker ACQ-1956): the definitions of sheltered care and of
+    # personal care in the Nursing Home Care Act, read on ftp.ilga.gov that day.
+    "ilcs_nh_1_124": ('Nursing Home Care Act, 210 ILCS 45/1-124 \u2014 "Sheltered care"',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-124.htm'),
+    "ilcs_nh_1_120": ('Nursing Home Care Act, 210 ILCS 45/1-120 \u2014 "Personal care"',
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-120.htm'),
+    "idph_llcs_lookup_ltc_sc": ('Illinois Department of Public Health \u2014 Facility Lookup (Long Term Care Facility), read 28 Dec 2026',
+                                'https://llcs.dph.illinois.gov/s/facility-lookup'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -3438,7 +3446,7 @@ GUIDES = [
                    "nursing</strong> is licensed nursing care around the clock. "
                    "<strong>Short-term rehabilitation</strong> is therapy after a hospital "
                    "stay, measured in weeks, with going home as the goal."),
-        "sources": srcs("carescout", "msnf", "idph", "mirf", "idoa_ccp", "hfs_slp", "ilcs_al_10"),
+        "sources": srcs("carescout", "msnf", "idph", "mirf", "idoa_ccp", "hfs_slp", "ilcs_al_10", "ilcs_nh_1_124", "ilcs_nh_1_120", "idph_llcs_lookup_ltc_sc"),
         "body": [
             ("Assisted living", [
                 "<p>Hands-on help with the things that happen every day — bathing, "
@@ -3464,6 +3472,31 @@ GUIDES = [
                 "and see "
                 '<a href="/guides/licensed-assisted-living-evanston-idph-list/">the '
                 "state&rsquo;s list of licensed establishments in Evanston</a>.</p>",
+                # 28 Dec 2026 (ESCG worker ACQ-1956, cse_014eaiSe4Kdj7gPcYiqPQZqF):
+                # 210 ILCS 45/1-124 and 1-120 read on ftp.ilga.gov that day; the
+                # State's Facility Lookup read that day (sheltered care beds are a
+                # separate line on long term care records). No family asked it in
+                # its own words on three results pages, so a paragraph, not a page.
+                "<p><strong>Sheltered care</strong> is a third name you may meet, "
+                "and it is not assisted living. It is licensed under a different "
+                "Illinois law, the Nursing Home Care Act, the law that licenses "
+                "nursing homes. That Act says sheltered care &ldquo;means "
+                "maintenance and personal care&rdquo;, and it defines personal care "
+                "as &ldquo;assistance with meals, dressing, movement, bathing or "
+                "other personal needs or maintenance, or general supervision and "
+                "oversight of the physical and mental well-being of an individual, "
+                "who is incapable of maintaining a private, independent residence or "
+                "who is incapable of managing his person&rdquo;. In the Illinois "
+                "Department of Public Health&rsquo;s "
+                '<a href="https://llcs.dph.illinois.gov/s/facility-lookup">Facility '
+                "Lookup</a>, a place licensed for sheltered care is listed under the "
+                "facility type Long Term Care Facility, not under assisted living, "
+                "and its record counts sheltered care beds apart from skilled nursing "
+                "and intermediate care beds. Some campuses hold sheltered care beds "
+                "beside a nursing home. If an apartment you are shown is called "
+                "assisted living, ask which license covers it, and see "
+                '<a href="/guides/check-illinois-inspection-records/">how to check '
+                "an Illinois care community&rsquo;s inspection record</a>.</p>",
             ]),
             ("Memory care", [
                 "<p>Structured support for significant memory or cognitive change, "
