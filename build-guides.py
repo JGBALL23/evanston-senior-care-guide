@@ -6931,8 +6931,9 @@ GUIDES = [
                 "court-appointed guardian), or to that surrogate&rsquo;s decision, "
                 "Section 20 says &ldquo;then the provisions of this Act shall not "
                 "apply&rdquo;.</p>",
-                "<p><strong>If your parent moves into a nursing home without a Power "
-                "of Attorney for Health Care or a guardian</strong>, the Nursing Home "
+                "<p><strong>If your parent moves into a nursing home without a signed "
+                "Power of Attorney for Health Care or a guardian of the "
+                "person</strong>, the Nursing Home "
                 "Care Act gives them a chance to say ahead of time whom they would want. Under "
                 "Section 2-104.2, within 30 days after admission the home must give "
                 "written notice of their &ldquo;right to provide the name of one or "
