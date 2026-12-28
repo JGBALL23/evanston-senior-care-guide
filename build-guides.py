@@ -205,6 +205,9 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/075000950K25.htm'),
     "ilcs_poa_2_10": ('Illinois General Assembly \u2014 755 ILCS 45/2-10 (Illinois Power of Attorney Act, Agency-court relationship)',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500450K2-10.htm'),
+    # read on ftp.ilga.gov 28 Dec 2026 (ESCG worker, build order 3 row 30).
+    "ilcs_probate_11a_4": ('Illinois General Assembly \u2014 755 ILCS 5/11a-4 (Probate Act, Temporary guardian)',
+                           'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K11a-4.htm'),
     "ilcs_probate_11a_17": ('Illinois General Assembly \u2014 755 ILCS 5/11a-17 (Probate Act, Duties of personal guardian)',
                             'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K11a-17.htm'),
     # Emergency Contact and Caregiver Advise, Record, and Enable Act (210 ILCS 91, as amended by
@@ -524,6 +527,14 @@ SRC = {
     "ilcs_poa_4_10": ('Illinois Power of Attorney Act, 755 ILCS 45/4-10 \u2014 '
                       'statutory short form power of attorney for health care',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500450K4-10.htm'),
+    # read on ftp.ilga.gov 28 Dec 2026 (ESCG worker, accuracy audit of
+    # illinois-advance-directive-power-of-attorney).
+    "ilcs_hcsa_20": ('Health Care Surrogate Act, 755 ILCS 40/20 \u2014 '
+                     'determination of lack of decisional capacity',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500400K20.htm'),
+    "ilcs_hcsa_25": ('Health Care Surrogate Act, 755 ILCS 40/25 \u2014 '
+                     'surrogate decision making',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500400K25.htm'),
     "ilcs_probate_4_3": ('Probate Act of 1975, 755 ILCS 5/4-3 \u2014 '
                          'signing and attestation of a will',
                          'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K4-3.htm'),
@@ -595,6 +606,21 @@ SRC = {
     "iac_295_2050": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2050 \u2014 '
                      'Incident and Accident Reporting (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20500R.html'),
+    # 28 Dec 2026 (ESCG worker ACQ-1947): small estate affidavit, text before and after P.A. 104-624.
+    "probate_25_1": ('Probate Act of 1975, 755 ILCS 5/25-1 \u2014 small estate affidavit (text before and after P.A. 104-624, ILGA file repository)',
+                     'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200005/075500050K25-1.html'),
+    # 28 Dec 2026 (ESCG worker ACQ-1869, build order 3 row 31): Mental Health and
+    # Developmental Disabilities Code, read with ops/tools/ilga.sh.
+    "mhc_1_129": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/1-129 \u2014 definition of mental illness (text before and after P.A. 104-698) (ILGA file repository)',
+              'https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K1-129.html'),
+    "mhc_1_119": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/1-119 \u2014 person subject to involuntary admission on an inpatient basis (ILGA file repository)',
+              'https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K1-119.html'),
+    "mhc_3_400": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/3-400 \u2014 voluntary admission to a mental health facility (ILGA file repository)',
+              'https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K3-400.html'),
+    "mhc_3_401": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/3-401 \u2014 application for voluntary admission (ILGA file repository)',
+              'https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K3-401.html'),
+    "mhc_3_601": ('Mental Health and Developmental Disabilities Code, 405 ILCS 5/3-601 \u2014 involuntary admission; petition (ILGA file repository)',
+              'https://ftp.ilga.gov/ILCS/Ch%200405/Act%200005/040500050K3-601.html'),
     # 25 Dec 2026 (ESCG worker, build order row 31): read with ops/tools/ilga.sh.
     "ilcs_al_76_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/76 \u2014 vaccinations (current text, ILGA file repository)',
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K76.html'),
@@ -2084,6 +2110,9 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-112.htm'),
     "ilcs_nh_2_104_1": ('Nursing Home Care Act, 210 ILCS 45/2-104.1 \u2014 resident evaluations after a transfer that follows a suspension or revocation',
                         'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-104.1.htm'),
+    # read on ftp.ilga.gov 28 Dec 2026 (ESCG worker, build order 3 row 40).
+    "ilcs_nh_2_104_2": ('Nursing Home Care Act, 210 ILCS 45/2-104.2 \u2014 do-not-resuscitate orders, the POLST form and potential health care surrogates',
+                        'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-104.2.htm'),
     "ilcs_al_145": ('Assisted Living and Shared Housing Act, 210 ILCS 9/145 \u2014 conversion of facilities',
                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K145.htm'),
     "iac_al_6030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6030 \u2014 resident\u2019s representative in assisted living',
@@ -6747,7 +6776,7 @@ GUIDES = [
         "bridge": ("Naming who decides your parent&rsquo;s medical care is a "
                "different question from knowing what kind of care they "
                "actually need right now."),
-        "reviewed": "2026-12-19",
+        "reviewed": "2026-12-28",
         "listed": "2026-11-17",
         "title": "Illinois Advance Directive Forms and Health Care Power of Attorney",
         "h1": "Does my parent need a power of attorney for health care in Illinois?",
@@ -6772,7 +6801,8 @@ GUIDES = [
                         "ilaging_legal_assistance", "idph_poa_form",
                         "lac_how_we_help", "lac_eligible",
                         "ilcs_sos_34", "ilcs_poa_4_5_1", "ilcs_poa_4_10",
-                        "ilcs_probate_4_3"),
+                        "ilcs_probate_4_3", "ilcs_hcsa_20", "ilcs_hcsa_25",
+                        "ilcs_nh_2_104_2"),
         "body": [
             ("The four advance directives Illinois recognizes", [
                 "<p>The Illinois Department of Public Health describes four "
@@ -6872,9 +6902,13 @@ GUIDES = [
                 "it. If your parent has no Power of Attorney for Health Care and "
                 "loses the ability to decide, Illinois does not leave the "
                 "decision to whichever relative is in the room. Under the "
-                "Health Care Surrogate Act, <strong>two doctors must first "
-                "certify</strong> that your parent cannot make their own "
-                "decisions. Only then is a surrogate decision-maker identified "
+                # 28 Dec 2026 (ESCG worker, accuracy audit): 755 ILCS 40/20 has the
+                # attending physician make the determination; a second practitioner
+                # concurs only before a decision to forgo life-sustaining treatment.
+                "Health Care Surrogate Act, <strong>your parent&rsquo;s attending "
+                "physician must first determine</strong>, in writing in the "
+                "medical record, that your parent lacks decisional capacity. "
+                "Only then is a surrogate decision-maker identified "
                 "&mdash; and the law picks that person from a fixed order, not "
                 "from family agreement:</p>",
                 "<ol class=\"res__list\">"
@@ -6886,6 +6920,55 @@ GUIDES = [
                 "<li>Adult grandchildren</li>"
                 "<li>A close friend</li>"
                 "<li>Guardian of the estate</li></ol>",
+                # 28 Dec 2026 (ESCG worker): the call, the tie and the second
+                # practitioner, read the same day in 755 ILCS 40/20 and 40/25.
+                "<p>Three details of the same Act matter when a family is at the "
+                "hospital. If the provider identifies a family member, Section 25 "
+                "says &ldquo;an attempt to contact that person by telephone must be "
+                "made within 24 hours&rdquo; after the provider decides your parent "
+                "lacks decisional capacity. If two or more people in the same place "
+                "in the order, such as two adult children, tell the attending "
+                "physician they disagree, the decision goes to &ldquo;a majority of "
+                "the available persons in that category&rdquo;, unless the minority "
+                "starts guardianship proceedings in court. And under Section 20, "
+                "before a surrogate&rsquo;s decision to forgo life-sustaining "
+                "treatment is carried out, &ldquo;at least one other qualified health "
+                "care practitioner must concur&rdquo; that your parent lacks "
+                "decisional capacity.</p>",
+                # 28 Dec 2026 (ESCG worker): the reader's recommended additions
+                # (755 ILCS 40/20(c), (e); 40/25(g)) and build order 3 row 40
+                # (210 ILCS 45/2-104.2(b)), read the same day on ftp.ilga.gov.
+                "<p>The same rule applies to the qualifying condition itself: the "
+                "attending physician documents it in writing in the medical record, "
+                "and under Section 20 &ldquo;The written concurrence of another "
+                "qualified health care practitioner is also required.&rdquo; Once a "
+                "surrogate is identified, Section 25 has the facility give that "
+                "person written information, including the name of the attending "
+                "physician and the date of the determination. The same information "
+                "states that the surrogate has &ldquo;the right to obtain the "
+                "patient's medical records&rdquo;, and that a copy of it &ldquo;shall "
+                "be placed in the patient's medical record and be provided to any "
+                "transferring health care provider or health care facility&rdquo;, "
+                "so ask for that copy if your parent moves from the hospital to "
+                "rehab or a nursing home. And if your parent "
+                "objects to a surrogate chosen this way (one who is not a "
+                "court-appointed guardian), or to that surrogate&rsquo;s decision, "
+                "Section 20 says &ldquo;then the provisions of this Act shall not "
+                "apply&rdquo;.</p>",
+                "<p><strong>If your parent moves into a nursing home without a signed "
+                "Power of Attorney for Health Care or a guardian of the "
+                "person</strong>, the Nursing Home "
+                "Care Act gives them a chance to say ahead of time whom they would want. Under "
+                "Section 2-104.2, within 30 days after admission the home must give "
+                "written notice of their &ldquo;right to provide the name of one or "
+                "more potential health care surrogates that a treating physician "
+                "should consider&rdquo;, with a form of declaration. The signed "
+                "declaration goes into the clinical record. It is not a Power of "
+                "Attorney: the Act says it &ldquo;shall be used only for informational "
+                "purposes in the selection of a surrogate pursuant to the Health Care "
+                "Surrogate Act.&rdquo; If your parent can still sign a Power of "
+                "Attorney for Health Care, that remains the way to choose the "
+                "decision-maker.</p>",
                 "<p>That order has real limits built into it, too. A surrogate <strong>cannot</strong> tell your parent&rsquo;s health care professional to withdraw or withhold life-sustaining treatment unless your parent has a qualifying condition &mdash; a terminal condition, permanent unconsciousness, or an incurable or irreversible condition. A surrogate other than a court-appointed guardian also cannot consent to electroconvulsive therapy, psychotropic medication, or admission to a mental health facility; a surrogate may petition a court for those. A Power of Attorney for Health Care is what lets your parent choose their own decision-maker instead of relying on this default order.</p>",
             ]),
             ("The living will and the POLST answer narrower questions", [
@@ -10283,7 +10366,8 @@ GUIDES = [
                            "Elder Law\u2019s address, phone, phone-line hours, help desk room and hours, phone-appointment wait and income rules, read on 16 December 2026"),
         "bridge": ("Whether the law lets you decide for your parent is a separate "
                    "question from what level of care your parent actually needs."),
-        "reviewed": "2026-11-24",
+        "reviewed": "2026-12-28",
+        "listed": "2026-11-24",
         "title": "Parent Refuses to Move? Illinois Options and Guardianship",
         "h1": "My parent isn't safe at home but refuses to move. What can we do in Illinois?",
         "desc": ("Illinois presumes an adult can make their own decisions. What "
@@ -10303,7 +10387,7 @@ GUIDES = [
                    "alternatives should be pursued first."),
         "sources": srcs("gac_fact_sheet", "gac_faq", "idoa_aps_program",
                         "cook_clerk_probate", "cdel_legal_help", "cdel_contact",
-                        "cdel_help_desk", "cdel_qualify"),
+                        "cdel_help_desk", "cdel_qualify", "ilcs_probate_11a_4"),
         "body": [
             ("Where Illinois law starts", [
                 "<p>The Commission&rsquo;s Office of State Guardian is plain that "
@@ -10395,7 +10479,26 @@ GUIDES = [
                 "appointed while the case is pending, and the fact sheet says "
                 "temporary guardianship &ldquo;lasts no longer than 60 "
                 "days&rdquo; and is used &ldquo;only where a demonstrated harm or "
-                "emergency exists.&rdquo;</li>"
+                "emergency exists.&rdquo; "
+                # 28 Dec 2026 (ESCG worker): the statute behind the fact sheet,
+                # 755 ILCS 5/11a-4, read the same day on ftp.ilga.gov.
+                "The statute behind it, Section 11a-4 of the Probate Act, adds "
+                "three things. The hearing on the petition needs notice "
+                "&ldquo;not less than 3 days before the hearing&rdquo; to your "
+                "parent and the others named in the case, unless the court waives "
+                "it for good cause. Before the court has ruled on the disability "
+                "itself, the 60 days may be extended only to protect your parent "
+                "from &ldquo;any potential abuse, neglect, self-neglect, "
+                "exploitation, or other harm&rdquo;, and then for &ldquo;no more "
+                "than 120 days from the date the temporary guardian was originally "
+                "appointed.&rdquo; And your parent keeps &ldquo;the right any time "
+                "after the appointment of a temporary guardian is made to petition "
+                "the court to revoke the appointment&rdquo;. Notice of the hearing "
+                "on that petition goes, &ldquo;not less than 3 days before the "
+                "hearing&rdquo;, to the temporary guardian, to the person on whose "
+                "petition the temporary guardian was appointed (often the family "
+                "member who filed) and to the others listed in the guardianship "
+                "petition, unless the court waives it for good cause.</li>"
                 "<li><strong>Time and cost.</strong> &ldquo;Once the case is "
                 "filed, it usually takes from 14 days to two months for a decision "
                 "to be reached by the court.&rdquo; The petitioner usually pays "
@@ -23211,7 +23314,7 @@ GUIDES = [
         "slug": "dementia-behavior-assisted-living-illinois",
         "bridge": ("Whether a parent with dementia can stay depends on what the "
                    "community has tried, not only on what happened."),
-        "reviewed": "2026-12-16",
+        "reviewed": "2026-12-28",
         "listed": "2026-12-13",
         "title": "Dementia and Aggression: Must My Parent Leave Assisted Living?",
         "h1": "My parent with dementia has become aggressive: can an Illinois assisted living or memory care make them leave?",
@@ -23236,7 +23339,8 @@ GUIDES = [
                    "a hospital stay the Act limits when a community may refuse to take "
                    "a resident back."),
         "sources": srcs("ilcs_al_150", "ilcs_al_75", "ilcs_al_80_cur",
-                        "ilcs_al_10_repo", "mh_inpatient", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
+                        "ilcs_al_10_repo", "mh_inpatient", "mhc_1_129", "mhc_1_119", "mhc_3_400",
+                        "mhc_3_401", "mhc_3_601", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
         "body": [
             ("Who this page covers", [
                 "<p>This page is about assisted living and shared housing "
@@ -23383,6 +23487,58 @@ GUIDES = [
                 "mental health services you get from providers while you&rsquo;re a "
                 "hospital inpatient.&rdquo; If your parent is in a Medicare Advantage plan, "
                 "ask the plan what it pays and which hospitals it uses.</p>",
+                # 28 Dec 2026 (ESCG worker ACQ-1869, build order 3 row 31): 405 ILCS
+                # 5/1-129, 1-119, 3-400, 3-401, 3-600 and 3-601, read that day with
+                # ops/tools/ilga.sh (ftp.ilga.gov).
+                "<p><strong>What the Illinois Mental Health Code says about "
+                "dementia.</strong> The Code&rsquo;s definition of mental illness "
+                "does not include &ldquo;dementia or Alzheimer's disease absent "
+                "psychosis&rdquo; (405 ILCS 5/1-129, in the text before its amendment "
+                "by Public Act 104-698). From 1 January 2027 the amended definition "
+                "instead leaves out &ldquo;a neurocognitive disorder absent "
+                "psychosis&rdquo;. Each of the Code&rsquo;s grounds for admitting "
+                "someone to a mental health facility as an inpatient against their "
+                "will begins with &ldquo;A person with mental illness&rdquo; (405 ILCS "
+                "5/1-119). Whether your parent&rsquo;s symptoms meet that definition is "
+                "for the clinicians, and for an admission against their will, the "
+                "court.</p>",
+                "<p><strong>A voluntary admission.</strong> Under 405 ILCS 5/3-400, a "
+                "person 16 or older may be admitted to a mental health facility as a "
+                "voluntary recipient for treatment of a mental illness if the "
+                "facility director documents that the person is clinically suitable "
+                "and &ldquo;has the capacity to consent to voluntary admission&rdquo;. "
+                "Part of that is understanding how to leave: the request &ldquo;must "
+                "be in writing, and discharge is not automatic&rdquo;, and within 5 "
+                "business days after receiving it the facility must either discharge "
+                "the person or start commitment proceedings. The application may be "
+                "signed by the person, if 18 or older, or by &ldquo;Any interested "
+                "person, 18 or older, at the request of the person seeking "
+                "admission&rdquo; (405 ILCS 5/3-401). A copy of the application form "
+                "is given to the person and to any &ldquo;parent, guardian, relative, "
+                "attorney, or friend who accompanied the recipient to the "
+                "facility&rdquo;.</p>",
+                "<p><strong>An emergency admission against a parent&rsquo;s "
+                "will.</strong> Under 405 ILCS 5/3-601, when a person is asserted to "
+                "be subject to involuntary admission and &ldquo;immediate "
+                "hospitalization is necessary for the protection of such person or "
+                "others from physical harm&rdquo;, any person 18 or older may present "
+                "a petition to the facility director of a mental health facility in "
+                "the county where the person lives or is present. The petition must "
+                "describe the signs and symptoms of a mental illness and the behavior "
+                "behind the request, and give the names and addresses of the spouse, "
+                "guardian, any substitute decision maker (such as an agent under a "
+                "Power of Attorney for Health Care) and close relatives and of the "
+                "witnesses. It must also state the petitioner&rsquo;s relationship to "
+                "your parent, whether the petitioner has a legal or financial "
+                "interest in the matter or is involved in litigation with your parent, "
+                "and, if so, why the petitioner believes it would not be practicable "
+                "for someone else to be the petitioner. &ldquo;Knowingly "
+                "making a material false statement in the petition is a Class A "
+                "misdemeanor.&rdquo; Since the Code&rsquo;s definition leaves out "
+                "dementia without psychosis, ask the doctor what diagnosis an "
+                "admission would rest on. The Code&rsquo;s later steps (certificates, "
+                "examination and the court hearing) are not set out on this "
+                "page.</p>",
             ]),
             ("Who can help, free", [
                 "<p>The Illinois Long-Term Care Ombudsman Program is one of the "
@@ -29043,7 +29199,8 @@ GUIDES = [
     },
     {
         "slug": "new-year-changes-older-parents-illinois",
-        "reviewed": "2026-12-19",
+        "reviewed": "2026-12-28",
+        "listed": "2026-12-19",
         "bridge": ("A list of new figures tells you what changes on 1 January; it "
                    "does not tell you which kind of care your parent needs now."),
         "title": "What Changes on 1 January 2027 for Older Parents in Illinois",
@@ -29053,7 +29210,7 @@ GUIDES = [
                  "new figures and shorter retroactive coverage, and two Supportive "
                  "Living and assisted living rules."),
         "intent": "what changes january 2027 medicare medicaid illinois seniors",
-        "answer": ("<strong>Twelve changes, each read on 19 December 2026 at an "
+        "answer": ("<strong>Fourteen changes, each read on 19 or 28 December 2026 at an "
                    "official source.</strong> The standard Part B premium, which a "
                    "parent in a Medicare Advantage Plan also pays, rises from "
                    "$202.90 to $209.40 a month (or more, depending on income). Under "
@@ -29073,7 +29230,8 @@ GUIDES = [
         "sources": srcs("mcosts", "msnf", "extra_help", "cms_cib_20261124",
                         "hfs_fed_changes_retro", "hfs_spousal2027",
                         "idoa_medicaid_limits_2026", "hfs_rb_2027",
-                        "hfs_notice_slp_dcu_u65", "pa_104_0666"),
+                        "hfs_notice_slp_dcu_u65", "pa_104_0666", "mhc_1_129", "mhc_1_119",
+                        "probate_25_1"),
         "body": [
             ("Medicare", [
                 "<p>The Part A and Part B deductibles and the skilled nursing "
@@ -29214,9 +29372,36 @@ GUIDES = [
                 "a private caregiver in assisted living</a>.</li>"
                 "</ul>",
             ]),
+            # 28 Dec 2026 (ESCG worker ACQ-1947, calendar lens): 405 ILCS 5/1-129 and 1-119
+            # and 755 ILCS 5/25-1, read that day with ops/tools/ilga.sh (ftp.ilga.gov).
+            ("Two Illinois laws that change on 1 January 2027", [
+                "<p><strong>The Mental Health Code&rsquo;s definition of mental "
+                "illness.</strong> Public Act 104-698 amends 405 ILCS 5/1-129 from 1 "
+                "January 2027. Before the amendment, the definition does not include "
+                "&ldquo;dementia or Alzheimer's disease absent psychosis&rdquo;; after "
+                "it, the definition does not include &ldquo;a neurocognitive disorder "
+                "absent psychosis&rdquo;. Each of the Code&rsquo;s grounds for "
+                "admitting someone to a mental health facility as an inpatient "
+                "against their will begins with &ldquo;A person with mental "
+                "illness&rdquo; (405 ILCS 5/1-119). What this means when a parent "
+                "with dementia is in assisted living is on <a href=\"/guides/"
+                "dementia-behavior-assisted-living-illinois/\">our page on dementia "
+                "and aggression in assisted living</a>.</p>",
+                "<p><strong>The small estate affidavit and vehicles.</strong> Under "
+                "755 ILCS 5/25-1, one of the conditions for using a small estate "
+                "affidavit after a death is that, excluding motor vehicles registered "
+                "with the Secretary of State, the personal property passing by will "
+                "or without one does not exceed $150,000. Public Act 104-624 adds, "
+                "from 1 January 2027, that &ldquo;the following shall not be "
+                "considered an excluded motor vehicle in determining the value of a "
+                "decedent's personal estate&rdquo;, among them &ldquo;motor vehicles "
+                "used as living quarters&rdquo; and &ldquo;motor homes, mini motor "
+                "homes, and van campers&rdquo;. From that date, such a vehicle counts "
+                "toward the $150,000.</p>",
+            ]),
             ("What this page does not cover", [
                 "<p>This page lists changes read from official sources on 19 "
-                "December 2026. Agencies can publish more before or after 1 "
+                "and 28 December 2026. Agencies can publish more before or after 1 "
                 "January, and a Medicare Advantage or Part D plan&rsquo;s own 2027 "
                 "costs are in that plan&rsquo;s documents, not here. If you are "
                 "still working out which kind of care your parent needs, the free "
