@@ -51,7 +51,7 @@ export const ROWS = PLACES.filter((p) => p.price && (p.price.assisted || p.price
   const pr = p.price, lines = [];
   if (fits(p, "assisted")) lines.push(["Assisted living", pr.assisted ? starting(pr.assisted) : "no price printed"]);
   if (fits(p, "memory")) lines.push(["Memory care", pr.memory ? starting(pr.memory) : "no price printed"]);
-  if (pr.fee) lines.push(["One-time fee", `${usd(pr.fee)} for assisted living and memory care`]);
+  if (pr.fee) lines.push(["Community service fee", `${usd(pr.fee)} for assisted living and memory care`]);
   if (pr.other) lines.push(["Without naming the kind", `rates starting at ${usd(pr.other)}`]);
   return { name: p.name, town: p.town, lines, read: pr.read || p.read,
     month: ["assisted", "memory"].some((k) => pr[k] && pr[k][2] === "") || !!pr.other };
