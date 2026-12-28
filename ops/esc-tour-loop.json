@@ -51925,15 +51925,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdviUe66R3SS4pTtK5",
-   "utc": "2026-12-28T15:44Z",
+   "utc": "2026-12-28T15:46Z",
    "since_utc": "2026-12-28T14:41Z",
    "stock_ready_start": 65,
    "time_s": {
     "tasks": 3124,
     "planning": 69,
-    "projects": 596
+    "projects": 596,
+    "lab": 110
    },
-   "mark_utc": "2026-12-28T15:44:09Z",
+   "mark_utc": "2026-12-28T15:45:59Z",
    "productive_min": 42,
    "deliverables": [
     "publish_pr:#585",
@@ -51942,8 +51943,13 @@
     "project:PJ15 measure",
     "project:PJ23 investigate",
     "project:PJ05 measure",
-    "project:PJ29 build"
-   ]
+    "project:PJ29 build",
+    "project:PJ34 found (lens open-field)"
+   ],
+   "current": {
+    "what": "project:PJ34",
+    "since_utc": "2026-12-28T15:46Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -84649,6 +84655,32 @@
     ],
     "not_before_utc": "2026-12-31T15:00Z",
     "updated_utc": "2026-12-24T14:34Z"
+   },
+   {
+    "name": "Price answers: the dated starting-price page cited where AI and search answers give stale or conflicting prices",
+    "goal": "Families who ask an answer engine or a search page what assisted living or memory care costs on the North Shore meet the guide's dated, sourced starting prices and its request for help, instead of directory averages.",
+    "metric": "Panel of five price questions (the three of 28 Dec plus 'Wilmette assisted living starting price' and 'Highland Park memory care monthly cost'), run with the worker's web search tool: guide cited yes/no per question; plus Netlify referrer totals from answer-engine hosts and search to /senior-living-prices/ and /help/ (names of sites only).",
+    "why": "28 Dec 2026 lab look (lens open-field): a U.S. News survey reported by Vision Monday on 6 Nov 2026 says 70% use generative AI in the search and 35% of AI errors are outdated prices; the baseline panel of 28 Dec cites the guide in 0 of 3 and shows directory prices that disagree. The price page of #581 is the one dated, sourced alternative.",
+    "plan": "1 (28 Dec) baseline panel recorded here (0 of 3). 2 When #581 is live (private row recTL1fhIuC3X7SoK says TEST PASSED): run the five-question panel at +14 and +28 days; read referrer totals to the two pages weekly. 3 If cited in 2 or more of 5 at +28 days, or 10 or more search arrivals to the price page in 28 days: extend the price page's reading cadence and add the guides' links to it (ACQ-1959 part 5). 4 If 0 of 5 at +28 days and under 5 arrivals: record it under ANSWER-ENGINES and stop this test.",
+    "next_step": "After the launch line: the five-question panel at +14 days.",
+    "kill_when": "0 of 5 citations at +28 days after launch and fewer than 5 search or answer-engine arrivals to /senior-living-prices/.",
+    "experiment": {
+     "hypothesis": "A dated, sourced starting-price page for every licensed place in 17 towns gets cited by answer engines and search for North Shore price questions within 28 days of going live.",
+     "evidence": "U.S. News survey via Vision Monday, 6 Nov 2026 (70% use AI; 35% of AI errors outdated pricing); baseline panel 28 Dec: guide cited 0 of 3.",
+     "test": "the five-question panel at +14 and +28 days after launch; referrer totals to the page",
+     "metric": "citations of 5; arrivals to /senior-living-prices/ from search and answer-engine hosts",
+     "read_when": "+14 and +28 days after the launch line",
+     "stop_rule": "0 of 5 and under 5 arrivals at +28 days",
+     "scale_rule": "2 of 5 or 10 arrivals: more frequent price readings and links from the cost guides; any volume beyond that (paid, press) is the owner's"
+    },
+    "stage": "measure",
+    "priority": 2,
+    "id": "PJ34",
+    "status": "active",
+    "added_utc": "2026-12-28T15:45Z",
+    "added_by": "cse_014eaiSdviUe66R3SS4pTtK5",
+    "log": [],
+    "lens": "open-field"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -84776,10 +84808,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-27T02:30Z",
-     "run": "cse_014eaiSd5zp1gKSy66u8bByN",
-     "project": null,
-     "result": "LAB, lens open-field, 27 Dec 2026 (cse_014eaiSd5zp1gKSy66u8bByN). A records look, prompted by the owner's direction of 26 Dec 19:56 Chicago (no employer named in general communications). QUESTION (new, in no file): did the employment sentence in our first emails cost answers? If it did, the new rule would reopen classes marked used up and justify new texts to them; if not, the direction stands on its own grounds (brand) and no class reopens on this account. READ: ops/state.json actions (598 emails, 31 forms, 61 replies from a person, by tag), ops/growth.json ready (each item's text or its fil…",
+     "last_utc": "2026-12-28T15:45Z",
+     "run": "cse_014eaiSdviUe66R3SS4pTtK5",
+     "project": "PJ34",
+     "result": "Lens open-field, 28 Dec 2026. Read today: Vision Monday's report of a U.S. News & World Report survey (published 6 Nov 2026): 70% of respondents used generative AI tools in their senior living search; 51% of those who could judge met incorrect AI data, outdated pricing in 35% of cases and misstated care levels in 60%; 52% call clear pricing and fees essential on a website. Retirement Living's coverage of a national survey: 71% of older adults open to senior living want costs and pricing first. Zion & Zion (1,021 seniors 75+ and adult children): cost first; showing 'starting at' prices recomme…",
      "marker": null
     },
     "assumptions": {
@@ -84805,6 +84837,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-28T15:45Z",
+     "run": "cse_014eaiSdviUe66R3SS4pTtK5",
+     "lens": "open-field",
+     "added": 1,
+     "project": "PJ34",
+     "built": [
+      "project:PJ34"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens open-field, 28 Dec 2026. Read today: Vision Monday's report of a U.S. News & World Report survey (published 6 Nov 2026): 70% of respondents used generative AI tools in their senior living search; 51% of those who could judge met incorrect AI data, outdated pricing in 35% of cases and misstated care levels in 60%; 52% call clear pricing and fees essential on a website. Retirement Living's coverage of a national survey: 71% of older adults open to senior living want costs and pricing first. Zion & Zion (1,021 seniors 75+ and adult children): cost first; showing 'starting at' prices recommended. Baseline panel, this worker's web search tool, three price questions (assisted living prices in Evanston by community; memory care cost in Glenview, Northbrook, Wilmette; licensed North Shore assisted living with prices and inspections): the guide is cited in 0 of 3; all answers draw on referral directories, with prices that disagree (one community at $5,995 on one directory and $8,065 on another), averages from 2023-2025, and one Evanston community filed under another town. The transfer: the dated, sourced starting-price page of #581 (/senior-living-prices/, every place under one rule, each price with its page and day) is the one thing these answers lack. That is a hypothesis about an existing asset, not a new build: the ledger entry ANSWER-ENGINES (running, 0 of 5 citations, general pages) gets a price-specific test with its own panel."
+    },
     {
      "utc": "2026-12-28T03:23Z",
      "run": "cse_014eaiSb2CoSaJJrDiku8V3m",
@@ -85531,18 +85577,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, 24 Dec 2026 18:3x-18:5xZ (cse_014eaiSeGaZxCquxt4qJJLTD). Offered lens assets; taken with a question of my own because the lens's evidence (Make Search Console read of 23 Dec 18:56Z, the same read this launch carries) was answered under this lens on 23 Dec 22:14Z: did anything arrive since the 17:59Z close that changes a play or opens a page-one title fix? Read today: the launch payload (period 23 Nov-20 Dec, identical to ops/research/gsc-2026-12-23-make.md); ops/research/gsc-2026-12-23-chrome.md (days 15-21 Dec: position 32.6 to 17.4, already noted there); git log of ops/state.json and ops/growth.json since 15:00Z (last change 17:27Z, stock items only; no send, reply or post read); Gmail search, last day, subjects with tour, inquiry or plan a visit: 0 threads. Candidates weighed: (1) titles on page-one pages with no click (unsafe-driving 50 imp at 5.9, come-and-go 31 at 7.1, staffing-night 30 at 7.1, camera 28 at 8.8, must-provide 27 at 7.6): FACT about one click expected at these counts, so zero is no evidence of a title fault; same verdict as 23 Dec, same reopen rule. (2) filling stock for 30 Dec: the classes that answer were stocked today (congregations cg01-05, two verify-line follow-ups); 33 classes recorded used up; no new list, route or page since. Verdict: empty sprint, no new evidence. Reopens: a Search Console read whose period ends after 27 Dec; an organisation reply or a tour-form event; a package that makes a page naming a new organisation live."
-    },
-    {
-     "utc": "2026-12-24T17:59Z",
-     "run": "cse_014eaiScmoBXKyuRXTQk71jX",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens local-seo, 24 Dec 2026 (cse_014eaiScmoBXKyuRXTQk71jX). Look made today outside the repository. Sources read today: web results page for \"adult day care Evanston IL\" (caring.com, bbb.org, epl.org, cje.net, care.com, cityofevanston.org); web results page for \"memory care Evanston IL\" (aplaceformom.com, caring.com, seniorly.com, alzheimers.net, visitingangels.com, assistedlivingmagazine.com, cityofevanston.org); epl.org community organizations directory (HTTP 404 on both the category and the root path today, curl); Make Search Console read of 23 Dec (ops/research/gsc-2026-12-23-make.md). Candidates weighed: 1) Adult day near Evanston: FACT the first page is thin (one national directory, BBB category lists, the library's directory, the provider's own pages; no editorial local answer). Our /guides/adult-day-care-evanston/ had 18 impressions at position 29.9 in the 23 Dec read. It is the \"ten_times\" of EASIER-LOCAL-SEARCHES, whose scale_when (respite or groups page moving) has not been met; the read that decides it is the first one ending after 27 Dec. Recorded as evidence for that play, not built. 2) Memory care Evanston: FACT page one is held by three national directories and a home-care franchise; not weak. /guides/memory-care-evanston/ went live 22 Dec, after the read's window. Nothing to build before a read. 3) Evanston Public Library community organizations directory as a listing route: FACT its pages answer 404 today (the search index still lists them). DROP for now; reopen if the library republishes a directory. Verdict: empty sprint. The weak first page found (adult day) belongs to a running experiment whose own scale rule waits for the next Search Console read; nothing new was worth building today."
     }
    ],
    "lenses": [
@@ -85695,7 +85729,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-28T03:23Z",
+    "last_utc": "2026-12-28T15:45Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
