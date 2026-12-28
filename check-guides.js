@@ -9,6 +9,15 @@ const fs = require("fs");
 const path = require("path");
 
 const DIST = path.join(__dirname, "_dist");
+/* 28 Dec 2026: the pages of the licensed assisted living places in Evanston,
+   written by tools/build_records.py from data/evanston-records.json. */
+const RECORDS = (() => { const f = path.join(__dirname, "data", "evanston-records.json");
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : { places: [] }; })();
+const RECORD_PAGES = RECORDS.places.map((p) => "senior-living-evanston/" + p.slug + "/index.html");
+/* 28 Dec 2026. THE ONE SHORT DISCLOSURE, word for word the same wherever the author's job bears on what a page
+   shows, and the link to the one full disclosure. It is said once on a page. */
+const SAID = "<strong>Disclosure:</strong> the author of this guide works at Westminster Place.";
+const FULL_LINK = '<a href="/sourcing/#disclosure">Full disclosure</a>';
 
 /* SLUGS is DERIVED from build-guides.py, not typed out here.
    It used to be a hand-written list of five, and so were the card
@@ -928,15 +937,16 @@ check("IL guide: Evanston section names no listing site",
   !/(caring|carescout|seniorly|place for mom|seniorhousingnet|senior housing net|livingpath)/i.test(ilEv));
 const ilArt = ilPage.slice(ilPage.indexOf("<h1"), ilPage.indexOf("<footer") === -1 ? ilPage.length : ilPage.indexOf("<footer"));
 const tourLinks = ilArt.match(/href="\/\?tour=independent#plan-visit"/g) || [];
-check("IL guide: exactly two tour links in the article", tourLinks.length === 2, String(tourLinks.length));
-/* 27 Dec 2026: the button under the short answer is gone (it stood there
-   from 6 Nov 2026). The tour pathway is the fork lower on the page and the
-   plain link after the visit questions; both are unchanged. */
+check("IL guide: exactly one tour link in the article", tourLinks.length === 1, String(tourLinks.length));
+/* 28 Dec 2026: the fork's second option leads to every place in Evanston.
+   The tour request is one plain link after the visit questions, with the
+   community named and the disclosure beside it. */
 const tourTags = ilArt.match(/<a [^>]*href="\/\?tour=independent#plan-visit"[^>]*>/g) || [];
-check("IL guide: no tour button, one plain link, one fork option",
+check("IL guide: no tour button, one plain link, no fork option for a tour",
   tourTags.filter((t) => t === '<a class="btn btn--dark" href="/?tour=independent#plan-visit">').length === 0 &&
   tourTags.filter((t) => t === '<a href="/?tour=independent#plan-visit">').length === 1 &&
-  tourTags.filter((t) => t === '<a class="fork__opt" href="/?tour=independent#plan-visit">').length === 1,
+  tourTags.filter((t) => t === '<a class="fork__opt" href="/?tour=independent#plan-visit">').length === 0 &&
+  ilArt.indexOf('<a class="fork__opt" href="/senior-living-evanston/#independent-living">') !== -1,
   tourTags.join(" "));
 check("IL guide: the gold button is still the assessment's alone",
   (ilPage.match(/class="btn btn--primary"/g) || []).length === 1 &&
@@ -950,8 +960,8 @@ check("IL guide: the #two-ways anchor is the fork's own section, which keeps bot
   /<section class="res__block" id="two-ways">\s*<h2 class="res__h">Two ways to go from here<\/h2>\s*<p>Neither is required[^<]*<\/p>\s*<div class="fork">/.test(ilArt) &&
   ilArt.indexOf('href="/?from=il-guide#assessment"') !== -1 &&
   (ilArt.match(/id="two-ways"/g) || []).length === 1);
-check("IL guide: the visiting tour line carries the disclosure",
-  /If one of those visits is to Westminster Place, where the person who runs this guide works/.test(ilFlat));
+check("IL guide: the tour line names the community and carries the disclosure",
+  ilFlat.indexOf('This site can pass on a tour request for one community, Westminster Place: <a href="/?tour=independent#plan-visit">ask about a tour</a>. ' + SAID + " " + FULL_LINK) !== -1);
 /* Re-pinned 2026-12-07 (ESCG worker ACQ-705): D-009 kept Evanston in the
    title until queries were examined. The 2 Dec Search Console read showed the
    page once, at position 5.0, and no local query with 3 or more impressions,
@@ -1213,60 +1223,33 @@ check("the live CareScout host is cited",
   check("banned claim absent: " + b, lc(all + indexPage).indexOf(b) === -1);
 });
 SLUGS.forEach((s) => {
-  /* 7 Dec 2026 (owner's disclosure rule, ops/operator/disclosure-policy.md on
-     the loop branch): the footer's first sentences became the guide's own
-     default line plus "It is not a Westminster Place website and does not
-     speak for Westminster Place." The footer no longer states the author's
-     employment. That sentence stands where a page offers or describes
-     Westminster Place, and only there:
-     - a guide that names Westminster Place anywhere outside the footer (the
-       tour ask, the list note, a passage) must say "where I work", "I work at
-       Westminster Place" or "works at Westminster Place" on that page;
-     - a guide that does not name it outside the footer carries no employment
-       sentence at all (a general page: the default line is its disclosure). */
+  /* 28 Dec 2026. The footer of every guide is the guide's own line and a link
+     to the full disclosure; it names no community. A guide that names
+     Westminster Place says the one short sentence once; a guide that does not
+     name it says nothing about the author's job. */
   const outsideFooter = flat(page[s].replace(/<footer class="foot">[\s\S]*?<\/footer>/, ""));
-  const employmentWords = /where i work|i work at westminster place|works at westminster place/i;
+  const employmentWords = /where i work|\bi work (?:at|in)\b|works at westminster place|employee of westminster/gi;
+  const saidHere = outsideFooter.split(SAID).length - 1;
   if (/westminster/i.test(outsideFooter)) {
-    check("employment stated where Westminster Place is named: " + s,
-      employmentWords.test(outsideFooter));
+    check("the short disclosure, once, where Westminster Place is named: " + s,
+      saidHere === 1 && outsideFooter.indexOf(SAID + " " + FULL_LINK) !== -1 && (outsideFooter.match(employmentWords) || []).length === 1);
   } else {
     check("no employment sentence on a page that does not name Westminster Place: " + s,
-      !employmentWords.test(flat(page[s])));
+      saidHere === 0 && !(flat(page[s]).match(employmentWords) || []).length);
   }
-  /* 7 Dec 2026, the owner's adjustment of the same day: the sentence that the
-     guide is not a Westminster Place website stands only on a page that
-     names Westminster Place outside the footer or links the tour request,
-     together with the opt-in line that refers to it. A general page does not
-     mention Westminster Place anywhere: its footer is the default line
-     alone. */
   const footer = flat((page[s].match(/<footer class="foot">[\s\S]*?<\/footer>/) || [""])[0]);
   const DEFAULT_LINE = "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.";
-  const NOT_WP_LINE = "It is not a Westminster Place website and does not speak for Westminster Place.";
-  const OPT_IN_LINE = "Nothing is passed to them unless you tick the permission box on the tour form.";
-  const related = /westminster/i.test(outsideFooter) || /href="[^"]*(?:tour=form|#plan-visit)/.test(outsideFooter);
-  check("default disclosure line in the footer: " + s, footer.indexOf(DEFAULT_LINE) !== -1);
-  if (related) {
-    check("not-official and opt-in lines on a page that names Westminster Place: " + s,
-      footer.indexOf("<p>" + DEFAULT_LINE + " " + NOT_WP_LINE + " " + OPT_IN_LINE + "</p>") !== -1);
-  } else {
-    check("general page: footer is the default line alone, Westminster Place not mentioned: " + s,
-      footer.indexOf("<p>" + DEFAULT_LINE + "</p>") !== -1 &&
-      !/westminster/i.test(page[s]) && footer.indexOf("Nothing is passed") === -1);
-  }
+  check("the footer is the guide's own line alone, and links the full disclosure: " + s,
+    footer.indexOf("<p>" + DEFAULT_LINE + "</p>") !== -1 && !/westminster/i.test(footer) &&
+    footer.indexOf("Nothing is passed") === -1 &&
+    footer.indexOf('<a class="foot__link" href="/sourcing/#disclosure">Disclosure</a>') !== -1);
   check("no-referral-fees disclosure: " + s,
     lc(page[s]).indexOf("no referral fees") !== -1);
   check("advice disclaimer: " + s,
     lc(page[s]).indexOf("not medical, legal or financial advice") !== -1);
 });
-/* 7 Dec 2026 (owner's disclosure rule, added with the footer change): the
-   employment sentence stays wherever a Westminster Place tour is offered.
-   Every built page with a link to the tour request (the homepage form,
-   ?tour=form or #plan-visit) must say "where I work" or "I work at
-   Westminster Place" on the same page; the licensed-list page says it in
-   its note ("the author of this guide works at Westminster Place") and the
-   independent living guide at each of its tour buttons ("The person who runs
-   this guide works at Westminster Place."). The footer does not count: it no
-   longer carries the sentence. */
+/* 28 Dec 2026: every built page with a link to the tour request says where the
+   author works, in the one short sentence. */
 (function namedPagesCounted() {
   /* Guard for the two checks above: both kinds of page exist. On 7 Dec 2026
      11 of the 80 guides named Westminster Place outside the footer and 69
@@ -1276,7 +1259,7 @@ SLUGS.forEach((s) => {
   /* 27 Dec 2026. A guide is general educational content: it does not name
      Westminster Place and does not link the tour request. Two guides may: the
      state's list of licensed establishments in Evanston (it is one of the four
-     on the record) and the independent living guide (it carries a tour block).
+     on the record) and the independent living guide (it carries a tour line).
      Do not add a third name to this list, and do not add an affiliation
      sentence to a guide to make this pass: change the guide. */
   const MAY_NAME_WP = ["independent-living-evanston", "licensed-assisted-living-evanston-idph-list"];
@@ -1294,11 +1277,8 @@ SLUGS.forEach((s) => {
      description says what it opens or describes. Where the author works is
      said in a sentence of its own, as a disclosure, at the place it bears on
      (a tour prompt, the list that includes that community, the About
-     section). One such sentence sits inside a link on purpose: the second
-     line of the independent living guide's tour option (fork__p), which a
-     reader sees before choosing it; the option's own label (fork__h) is held
-     like every other label. Do not move a disclosure into a label to make a
-     page pass, and do not delete a disclosure to make this pass. */
+     section). Do not move a disclosure into a label to make a page pass, and
+     do not delete a disclosure to make this pass. */
   (function labelsCarryNoEmployment() {
     const EMPLOY = /\bi work\b|where i work|where (?:he|she|the author|the person who runs this guide) works|(?:author|guide|\bhe|\bshe|\bi) works? (?:at|there)|my employer|employee of westminster|employment relationship/i;
     const pages = [];
@@ -1310,8 +1290,7 @@ SLUGS.forEach((s) => {
     })(DIST);
     const bad = [];
     pages.forEach((p) => {
-      const t = read(p).replace(/<!--[\s\S]*?-->/g, "").replace(/<script[\s\S]*?<\/script>/g, "")
-        .replace(/<span class="fork__p">[\s\S]*?<\/span>/g, "");
+      const t = read(p).replace(/<!--[\s\S]*?-->/g, "").replace(/<script[\s\S]*?<\/script>/g, "");
       const re = /<(a|button|summary|h1|h2|h3|h4|title|label)\b[^>]*>([\s\S]*?)<\/\1>/gi;
       let m;
       while ((m = re.exec(t))) {
@@ -1329,29 +1308,45 @@ SLUGS.forEach((s) => {
       EMPLOY.test("Visiting Westminster Place, where I work?") && !EMPLOY.test("About this guide") &&
       !EMPLOY.test("Ask about a Westminster Place tour"));
   })();
-  /* The page that sorts senior living in Evanston by kind of care heads its
-     disclosure "About this guide", in both of its states. */
-  (function hubHeading() {
+  /* The page that lists senior living in Evanston says it once, above the first
+     kind of care, beside the mark that the cards carry. */
+  (function hubSaysItOnce() {
     const hub = read(path.join(DIST, "senior-living-evanston", "index.html"));
     const builder = read(path.join(__dirname, "tools", "build_hub.py"));
-    check("the Evanston page heads its disclosure 'About this guide'",
-      /<section class="res__block" id="independent-disclosure">\s*<h2 class="res__h">About this guide<\/h2>\s*<p><strong>Disclosure:<\/strong>/.test(hub));
-    check("neither state of that page uses the older headings",
-      builder.indexOf("One of these is where I work") === -1 && builder.indexOf(">Who made this<") === -1);
+    check("the Evanston page says the disclosure once, above the first card",
+      hub.split(SAID).length === 2 && hub.indexOf("* " + SAID + " Ten Twenty Grove has the same operator. " + FULL_LINK) !== -1 &&
+      hub.indexOf(SAID) < hub.indexOf('<section class="kind"'));
+    check("neither state of that page uses the older headings or a disclosure of its own",
+      builder.indexOf("One of these is where I work") === -1 && builder.indexOf(">Who made this<") === -1 && builder.indexOf("I work at") === -1);
   })();
-  /* The guide index and the sourcing page are general pages too. */
-  ["guides/index.html", "sourcing/index.html"].forEach((f) => {
+  /* The guide index is a general page too. */
+  ["guides/index.html"].forEach((f) => {
     const h = read(path.join(DIST, f));
     check("general page: footer is the default line alone, Westminster Place not mentioned: " + f,
       !/westminster/i.test(h) && flat(h).indexOf("<p>Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.</p>") !== -1 &&
       h.indexOf("Nothing is passed") === -1);
   });
+  /* 28 Dec 2026: THE FULL DISCLOSURE has one address, on the methodology page. */
+  (function fullDisclosure() {
+    const h = flat(read(path.join(DIST, "sourcing", "index.html")));
+    const at = h.indexOf('<section class="res__block" id="disclosure">');
+    const d = at < 0 ? "" : h.slice(at, h.indexOf("</section>", at));
+    check("the full disclosure has one address, /sourcing/#disclosure", at !== -1 && (h.match(/id="disclosure"/g) || []).length === 1);
+    check("the full disclosure says who, where, the other place, the rules, no fee, the tour request and where to write",
+      ["works at Westminster Place, a senior living community in Evanston", "also runs Ten Twenty Grove in Evanston",
+        "in alphabetical order, with the same facts from the same sources, without a ranking or a recommendation",
+        "A fact is shown whichever community it favors.", "It is not a Westminster Place website and does not speak for Westminster Place.",
+        "receives no referral fees or commissions, and no community pays to be listed", "This site can pass on a tour request for one community, Westminster Place.",
+        "hello@evanstonseniorcareguide.com"].every((x) => d.indexOf(x) !== -1));
+    check("the methodology page names Westminster Place in its disclosure and nowhere else",
+      !/westminster/i.test(h.replace(d, "")));
+  })();
 })();
 (function tourPagesCarryEmployment() {
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walk(path.join(d, e.name)) : (e.name.endsWith(".html") ? [path.join(d, e.name)] : []));
   const tourLink = /href="[^"]*(tour=form|#plan-visit)/;
-  const said = /where I work|I work at Westminster Place|works at Westminster Place|where the person who runs this guide works/;
+  const said = { test: (h) => h.indexOf(SAID + " " + FULL_LINK) !== -1 };
   const pages = walk(DIST).filter((f) => tourLink.test(read(f)));
   check("tour-link pages found to check", pages.length >= 3, String(pages.length));
   pages.forEach((f) => {
@@ -1371,12 +1366,38 @@ check("the inspection guide tells families to check every place the same way, an
      are held by their own tests (tools/test_*_pdf.py). */
   const MAY = ["app.js", "assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
     "guides/licensed-assisted-living-evanston-idph-list/index.html", "index.html", "privacy.html",
-    "senior-living-evanston/index.html", "styles.css"];
+    "senior-living-evanston/index.html", "sourcing/index.html", "styles.css"]
+    /* 28 Dec 2026: the record pages, one per licensed assisted living place in
+       Evanston, name every one of them, the author's workplace included; each
+       carries the disclosure (recordPages below holds it). */
+    .concat(RECORD_PAGES);
   const walkAll = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walkAll(path.join(d, e.name)) : (/\.(html|js|css|json|txt|xml|webmanifest)$/.test(e.name) ? [path.join(d, e.name)] : []));
-  const naming = walkAll(DIST).filter((f) => /westminster|presbyterian/i.test(read(f))).map((f) => path.relative(DIST, f).split(path.sep).join("/")).sort();
+  /* The sitemap lists the record pages' addresses; anything else in it is
+     still held to the rule. */
+  const own = (f) => (path.basename(f) === "sitemap.xml"
+    ? read(f).replace(/<loc>[^<]*<\/loc>/g, (m) => (RECORD_PAGES.some((p) => m.endsWith("/" + p.replace(/index\.html$/, "") + "</loc>")) ? "" : m))
+    : read(f));
+  const naming = walkAll(DIST).filter((f) => /westminster|presbyterian/i.test(own(f))).map((f) => path.relative(DIST, f).split(path.sep).join("/")).sort();
   check("Westminster Place is named only on the listed pages of the published site",
     naming.every((f) => MAY.indexOf(f) !== -1), naming.filter((f) => MAY.indexOf(f) === -1).join(", "));
+  /* 28 Dec 2026: ONE SENTENCE. Every page that says where the author works says
+     it in the same words, once, with the link; no page has words of its own for
+     it. The full disclosure and the tour form (app.js) are the two exceptions. */
+  const OWN_WORDS = /where i work|\bi work (?:at|in|for)\b|\b(?:author|he|who runs this guide)\b[^.<]{0,30} works? (?:at westminster|for westminster|there)\b|works? at westminster|employee of westminster|employment relationship/gi;
+  const uneven = [], sayers = [];
+  walkAll(DIST).filter((f) => f.endsWith(".html")).forEach((f) => {
+    const rel = path.relative(DIST, f).split(path.sep).join("/"), h = flat(read(f)).replace(/<!--[\s\S]*?-->/g, "");
+    const n = h.split(SAID).length - 1;
+    if (n) sayers.push(rel);
+    if (rel === "sourcing/index.html") { if (n) uneven.push(rel); return; }
+    if (n > 1 || (n === 1 && h.indexOf(FULL_LINK) === -1) || (h.split(SAID).join("").match(OWN_WORDS) || []).length) uneven.push(rel);
+  });
+  check("the author's job is said in one sentence, once on a page, with the link to the full disclosure", uneven.length === 0, uneven.slice(0, 5).join(", "));
+  check("the pages that say it are the ones that list, describe or offer a tour of that community",
+    JSON.stringify(sayers.sort()) === JSON.stringify(["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
+      "guides/licensed-assisted-living-evanston-idph-list/index.html", "index.html", "privacy.html", "senior-living-evanston/index.html"].concat(RECORD_PAGES).sort()),
+    sayers.join(", "));
   const TOUR_PAGES = ["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html", "index.html"];
   const touring = walkAll(DIST).filter((f) => f.endsWith(".html") && /href="[^"]*(?:tour=|#plan-visit)/.test(read(f)))
     .map((f) => path.relative(DIST, f).split(path.sep).join("/")).sort();
@@ -2242,12 +2263,11 @@ if (fs.existsSync(ROUTINE)) {
    and is listed in the sitemap; the checks after this one hold it there and
    keep it a general page. */
 /* 25 Dec 2026. The page /senior-living-evanston/ is built by tools/build_hub.py
-   from data/evanston-communities.json. The owner approved the front door that
-   evening and held the naming of communities until he has checked his
-   employer's outside-activity rules. These checks hold the page to that data
-   and to his rules in both states: held (it names no community) and named
-   (alphabetical order inside each kind, Westminster Place marked on every
-   card). In both: the approved disclosure wording and the homepage's counts. */
+   from data/evanston-communities.json. These checks hold the page to that data
+   in both of its states: unnamed (it names no community) and named
+   (alphabetical order inside each kind, the same links on every card of a
+   kind, Westminster Place marked on every card). In both: the disclosure and
+   the homepage's counts. */
 (function evanstonCommunities() {
   const rootHub = path.join(__dirname, "senior-living-evanston", "index.html");
   const distHub = path.join(DIST, "senior-living-evanston", "index.html");
@@ -2257,8 +2277,7 @@ if (fs.existsSync(ROUTINE)) {
   }
   const hub = read(distHub);
   const data = JSON.parse(read(path.join(__dirname, "data", "evanston-communities.json")));
-  /* The owner's switch (25 Dec 2026, evening). While it is not true the page
-     names no community; setting it is his decision. */
+  /* While this is not true the page names no community. */
   const named = data.names_published === true;
   const KINDS = [["assisted", "assisted-living"], ["memory", "memory-care"],
     ["independent", "independent-living"], ["nursing", "nursing-homes"],
@@ -2285,6 +2304,19 @@ if (fs.existsSync(ROUTINE)) {
     const wp = (hub.match(/<h3 class="place__name">Westminster Place[^<]*/g) || []);
     check("Evanston communities page: Westminster Place is marked on every card that names it",
       wp.length >= 1 && wp.every((m) => m.endsWith("*")), wp.length + " cards");
+    /* 28 Dec 2026: the same card for every place of a kind. The links of a card
+       are its public record (assisted living, nursing homes) and its own site,
+       and no card has one that the others of its kind do not have. */
+    const uneven = [];
+    for (const [, id] of KINDS) {
+      const cards = section(id).split('<li class="place"').slice(1);
+      const shape = (c) => (c.match(/<a class="place__go[^>]*href="[^"]*"/g) || []).map((a) =>
+        (/href="\/senior-living-evanston\//.test(a) ? "record" : /medicare\.gov/.test(a) ? "care-compare" : "own-site")).join(",");
+      const kinds = cards.map(shape).filter((x) => x.length);
+      if (id !== "affordable-senior-apartments" && (kinds.length !== cards.length || new Set(kinds).size !== 1)) uneven.push(id + ": " + kinds.join(" | "));
+    }
+    check("Evanston communities page: every card of a kind has the same links", uneven.length === 0, uneven.join("; "));
+    check("Evanston communities page: no tour link", !/href="[^"]*(?:tour=|#plan-visit)/.test(hub));
   } else {
     const body = hub.slice(hub.indexOf("<main"), hub.indexOf('id="independent-disclosure"'));
     const leaked = data.communities.map((c) => c.name).filter((n) => body.includes(n));
@@ -2304,7 +2336,7 @@ if (fs.existsSync(ROUTINE)) {
   check("Evanston page: one h1, canonical, disclosure and sources",
     (hub.match(/<h1[\s>]/g) || []).length === 1 &&
     hub.includes('rel="canonical" href="https://evanstonseniorcareguide.com/senior-living-evanston/"') &&
-    hub.includes("I work at Westminster Place") &&
+    hub.includes(SAID) &&
     hub.includes("currently receives no referral fees or commissions") &&
     hub.includes("Illinois Department of Public Health") &&
     hub.includes("Care Compare"));
@@ -2335,11 +2367,73 @@ if (fs.existsSync(ROUTINE)) {
       h.includes("bridge__go--find") && h.includes('href="/senior-living-evanston/')));
 })();
 
+/* 28 Dec 2026. One page per licensed assisted living place in Evanston. Held:
+   a page for every licensed place or for none; the same fields, sections and
+   links on each; the visits exactly as the data has them; the disclosure on
+   every page, above the record; no finding, no ranking word, no tour link. */
+(function recordPages() {
+  if (!RECORDS.places.length) return;
+  const comms = JSON.parse(read(path.join(__dirname, "data", "evanston-communities.json"))).communities;
+  const licensed = comms.filter((c) => c.kinds.assisted).map((c) => c.slug).sort();
+  check("record pages: every licensed place has one", JSON.stringify(licensed) === JSON.stringify(RECORDS.places.map((p) => p.slug).sort()));
+  const strip = (h) => h.replace(/<[^>]+>/g, " ").replace(/&rsquo;/g, "'").replace(/\s+/g, " ");
+  const pages = RECORDS.places.map((p) => ({ p, c: comms.find((c) => c.slug === p.slug),
+    h: read(path.join(DIST, "senior-living-evanston", p.slug, "index.html")),
+    root: read(path.join(__dirname, "senior-living-evanston", p.slug, "index.html")) }));
+  const same = (name, f) => { const v = pages.map((x) => JSON.stringify(f(x))); check("record pages: " + name, new Set(v).size === 1, v.slice(0, 2).join(" / ").slice(0, 160)); };
+  same("the same fields on every page", ({ h }) => (h.match(/<dt>[^<]*<\/dt>/g) || []));
+  same("the same sections, the nursing home's apart", ({ h }) => (h.match(/<section class="kind" id="[a-z-]+"/g) || []).filter((x) => x.indexOf("nursing-home") === -1));
+  same("the same questions", ({ h }) => (h.match(/<li>[^<]*\?<\/li>/g) || []));
+  /* The same rule for every place, whichever of them it favors: the State's list as it stands, and the finding in
+     the State's own report. */
+  same("the same words on what the list of visits is", ({ h }) => (h.match(/<p class="kind__intro">Every visit the record lists[^<]*<\/p>/g) || []));
+  check("record pages: the rule on visits and findings is stated on every page",
+    pages.every(({ h }) => h.indexOf("shown the same way for every place. What inspectors found is in each report: open it below.") !== -1));
+  /* 28 Dec 2026: one total for the clicks to a community's own site. */
+  const hubPage = read(path.join(DIST, "senior-living-evanston", "index.html"));
+  const ownSite = (h) => (h.match(/<a class="place__go" href="https?:[^>]*>/g) || []).filter((a) => a.indexOf("medicare.gov") === -1);
+  check("the links to a community's own site carry the mark that is counted, and no other link does",
+    [hubPage].concat(pages.map((x) => x.h)).every((h) => ownSite(h).length > 0 && ownSite(h).every((a) => / data-own-site>$/.test(a)) &&
+      (h.match(/data-own-site/g) || []).length === ownSite(h).length));
+  const navSrc = read(path.join(__dirname, "nav.js"));
+  check("that count is one address for all communities, sent once a page, and the privacy notice names it",
+    (navSrc.match(/\bfetch\(/g) || []).length === 1 && navSrc.indexOf('fetch("/t/community-click.txt" + "?s=" + (SOURCE || "direct"),') !== -1 &&
+    navSrc.indexOf('keepalive: true, referrerPolicy: "origin" }') !== -1 &&
+    navSrc.indexOf("if (!t || counted || !t.hasAttribute(\"data-own-site\")) { return; }") !== -1 &&
+    fs.existsSync(path.join(DIST, "t", "community-click.txt")) &&
+    flat(read(path.join(DIST, "privacy.html"))).indexOf("Following a link from the Evanston list, or from one of its record pages, to a community&rsquo;s own site: one total for all communities, which does not say which one") !== -1);
+  pages.forEach(({ p, c, h, root }) => {
+    const main = h.slice(h.indexOf("<main"), h.indexOf("</main>"));
+    const t = strip(main);
+    check("record page " + p.slug + ": built, one h1, canonical", h === root && (h.match(/<h1[\s>]/g) || []).length === 1 &&
+      h.indexOf('rel="canonical" href="https://evanstonseniorcareguide.com/senior-living-evanston/' + p.slug + '/"') !== -1);
+    check("record page " + p.slug + ": the disclosure stands above the record",
+      main.split(SAID + " " + FULL_LINK).length === 2 && main.indexOf(SAID) < main.indexOf('id="license"'));
+    const rows = main.match(/<tr><th scope="row">[^<]*<\/th>/g) || [];
+    check("record page " + p.slug + ": the visits are the data's", rows.length === p.visits.length &&
+      p.visits.every((v, i) => rows[i].indexOf(">" + v.ended + "<") !== -1), rows.length + " rows");
+    check("record page " + p.slug + ": the license is the data's", t.indexOf(p.license + ", " + p.from + " to " + p.to) !== -1 && t.indexOf(p.licensee) !== -1);
+    check("record page " + p.slug + ": the notes follow the fields",
+      (t.indexOf("Probationary here means") !== -1) === (p.license === "Probationary") &&
+      (t.indexOf("Floating means") !== -1) === (p.units.floating > 0) &&
+      (t.indexOf("lists no Alzheimer's Special Care Program here") !== -1) === (p.program !== "Yes" &&
+        (!!c.own_site_memory_care || !!(p.nursing_home && p.nursing_home.state.program === "Yes"))) &&
+      (t.indexOf("Sheltered care is another kind of State license") !== -1) === !!(p.nursing_home && p.nursing_home.state.sheltered) &&
+      (t.indexOf("means the record shows no document for that visit") !== -1) === p.visits.some((v) => !v.posted.length) &&
+      (t.indexOf("shows no yearly inspection after") !== -1) ===
+        ((Date.parse(RECORDS.read.idph) - Date.parse(p.visits.find((v) => v.why.indexOf("annual") !== -1).ended)) / 864e5 > 366));
+    check("record page " + p.slug + ": no finding, ranking word, person or tour link",
+      !/\b(best|top-rated|recommended by|unsubstantiated|substantiated|deficienc|cited|administrator|clean record)\b/i.test(
+        t.replace("Care Compare puts a red icon with a white hand beside a nursing home cited for abuse.", "")) &&
+      !/href="[^"]*(?:tour=|#plan-visit)/.test(h));
+  });
+})();
+
 /* 25 Dec 2026 (front-door proposal, owner's review): + 6. The page of every
    Evanston community (/senior-living-evanston/) is a sixth page that is not
    a guide and is listed in the sitemap. */
 check("sitemap has one url per page",
-  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 6,
+  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 6 + RECORD_PAGES.length,
   (sitemap.match(/<url>/g) || []).length + " urls for "
     + SLUGS.length + " guides");
 (function forOrganizations() {
@@ -2371,7 +2465,7 @@ check("local assisted living landing page is canonical and disclosed", (() => {
   return local === source &&
     local.includes('rel="canonical" href="https://evanstonseniorcareguide.com/assisted-living-evanston/"') &&
     local.includes('href="/?tour=assisted#plan-visit"') &&
-    local.includes("I work at Westminster Place") &&
+    local.includes(SAID) &&
     local.includes("Illinois Department of Public Health") &&
     (local.match(/<h1[\s>]/g) || []).length === 1 &&
     sitemap.includes("https://evanstonseniorcareguide.com/assisted-living-evanston/") &&

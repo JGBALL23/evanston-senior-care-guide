@@ -42,10 +42,26 @@ Run:  python build-guides.py
 Writes: _dist/guides/*.html, _dist/guides/index.html, _dist/sitemap.xml
 """
 
-import io, os, re, datetime
+import io, json, os, re, datetime
 from urllib.parse import quote
 
 SITE = "https://evanstonseniorcareguide.com"
+
+# THE DISCLOSURE (28 Dec 2026). One short sentence, word for word the same on
+# every page where the author's job bears on what the page shows: the Evanston
+# list, a community's record page, the State's list, a tour request. It links
+# the one full disclosure, on the methodology page (/sourcing/#disclosure),
+# and so does the footer of every page. It is said once on a page and nowhere
+# else: a general guide does not name the community and does not say where the
+# author works. The tour form keeps its own words above its first field.
+# The footer is the guide's own line, the same on every page.
+# "About this guide" leads to the section of the home page that says how the
+# guide is run and funded. Next to it, since 9 Dec 2026, the footer of every
+# generated page links the methodology page, where the use of AI tools is
+# stated.
+DISCLOSURE = ('<strong>Disclosure:</strong> the author of this guide works at '
+              'Westminster Place. <a href="/sourcing/#disclosure">Full disclosure</a>')
+
 OUT = "_dist/guides"
 
 # REVIEWED is the date the ORIGINAL five were verified against their sources.
@@ -4936,8 +4952,8 @@ GUIDES = [
                 "for a house in Evanston, that is Cook County&rsquo;s.</p>"
             ]),
             ("Two ways to go from here", [
-                "<p>Neither is required to finish reading. One asks for "
-                "nothing at all; the other asks how to reach you.</p>"
+                "<p>Neither is required to finish reading, and neither asks "
+                "for your name.</p>"
                 '<div class="fork">'
                 '<a class="fork__opt" href="/?from=il-guide#assessment">'
                 '<span class="fork__h">Help me explore my options</span>'
@@ -4945,15 +4961,12 @@ GUIDES = [
                 'suggests which level of living fits and explains why. No '
                 'name, no email, no phone number, and your answers never '
                 'leave your device.</span></a>'
-                '<a class="fork__opt" href="/?tour=independent#plan-visit">'
-                '<span class="fork__h">I&rsquo;d like to explore a tour of '
-                'Westminster Place</span>'
-                '<span class="fork__p">Skip the questions entirely. This one '
-                'asks for your name and one way to reach you, and sends '
-                'nothing until you tick the box. It reaches the person who '
-                'runs this guide, who reads every one himself. He works at '
-                'Westminster Place and may pass your details to them to '
-                'arrange a tour.</span></a>'
+                '<a class="fork__opt" href="/senior-living-evanston/#independent-living">'
+                '<span class="fork__h">See the places in Evanston</span>'
+                '<span class="fork__p">Independent living and 55+ apartments '
+                'with an Evanston address, in alphabetical order: what each '
+                'one says about itself, and a link to its own contact '
+                'page.</span></a>'
                 '</div>',
             ]),
             ("Who it tends to suit", [
@@ -5180,10 +5193,10 @@ GUIDES = [
                 "went.</li></ul>",
                 "<p>Visiting before you need to is the cheapest version of this "
                 "decision. Nothing obliges anyone to move.</p>",
-                "<p>If one of those visits is to Westminster Place, where the person "
-                "who runs this guide works, you can "
-                '<a href="/?tour=independent#plan-visit">ask about a tour</a> '
-                "without the six questions.</p>"
+                "<p>This site can pass on a tour request for one community, "
+                "Westminster Place: "
+                '<a href="/?tour=independent#plan-visit">ask about a tour</a>. '
+                + DISCLOSURE + "</p>"
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>If the question is whether someone needs help rather than wants "
@@ -19077,30 +19090,29 @@ GUIDES = [
                    "This page does not rank, rate or recommend any of them, and the "
                    "lookup itself is always the current record."),
         "sources": srcs("idph_al_div", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf",
-                        "iac_295_1080", "iac_295_1020_ftp"),
+                        "iac_295_1080", "iac_295_1020_ftp", "ilcs_al_32"),
         "body": [
             ("The four establishments on the state&rsquo;s record", [
                 "<p>Read from IDPH&rsquo;s Facility Lookup, facility type Assisted "
-                "Living/Shared Housing Establishment, on 5 December 2026. Alphabetical "
-                "by the name on the record. Each row gives the same fields.</p>",
+                "Living/Shared Housing Establishment, on 5 December 2026, and again on "
+                "28 December 2026: no field below had changed. Alphabetical by the "
+                "name on the record. Each row gives the same fields.</p>",
+                "<p>" + DISCLOSURE + "</p>",
                 "<ul class=\"res__list\">"
-                + '<li><strong>Highlands at Westminster Place</strong> (the author of this guide works at Westminster Place; see the note below the list)<br>3131 Simpson Street, Evanston, IL 60201<br>Licensee on the record: Presbyterian Homes<br>License expires: April 9, 2027<br>Units on the record: 85 permanent<br>Alzheimer&rsquo;s Special Care Program on the record: No<br>Most recent annual licensure survey: June 5, 2025</li><li><strong>Mather Evanston (The)</strong><br>425 Davis St, Evanston, IL 60201<br>Licensee on the record: The Mather Evanston<br>License expires: July 21, 2027<br>Units on the record: 10 permanent; 12 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: July 28, 2026</li><li><strong>Three Crowns Park</strong><br>2323 McDaniel, Evanston, IL 60201<br>Licensee on the record: Three Crowns Park<br>License expires: March 10, 2027<br>Units on the record: 18 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: April 7, 2026</li><li><strong>Trulee Evanston</strong><br>1815 Norwood Court, Evanston, IL 60201<br>Licensee on the record: Evanston Opco 1 LLC<br>License expires: February 28, 2027<br>Units on the record: 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: February 4, 2026</li>' +
+                + '<li><strong>Highlands at Westminster Place</strong><br>3131 Simpson Street, Evanston, IL 60201<br>Licensee on the record: Presbyterian Homes<br>License expires: April 9, 2027<br>Units on the record: 85 permanent<br>Alzheimer&rsquo;s Special Care Program on the record: No<br>Most recent annual licensure survey: June 5, 2025<br><a href="/senior-living-evanston/westminster-place/">Its license, inspection dates and reports</a></li><li><strong>Mather Evanston (The)</strong><br>425 Davis St, Evanston, IL 60201<br>Licensee on the record: The Mather Evanston<br>License expires: July 21, 2027<br>Units on the record: 10 permanent; 12 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: July 28, 2026<br><a href="/senior-living-evanston/the-mather/">Its license, inspection dates and reports</a></li><li><strong>Three Crowns Park</strong><br>2323 McDaniel, Evanston, IL 60201<br>Licensee on the record: Three Crowns Park<br>License expires: March 10, 2027<br>Units on the record: 18 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: April 7, 2026<br><a href="/senior-living-evanston/three-crowns-park/">Its license, inspection dates and reports</a></li><li><strong>Trulee Evanston</strong><br>1815 Norwood Court, Evanston, IL 60201<br>Licensee on the record: Evanston Opco 1 LLC<br>License expires: February 28, 2027<br>Units on the record: 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: February 4, 2026<br><a href="/senior-living-evanston/trulee-evanston/">Its license, inspection dates and reports</a></li>' +
                 "</ul>",
-                "<p><strong>A note on Westminster Place.</strong> This guide is "
-                "independently developed by an employee of Westminster Place. It is "
-                "not an official Westminster Place website, and I receive no "
-                "referral fees from Westminster Place. Highlands at Westminster Place "
-                "is listed here like the others: the state&rsquo;s record, nothing "
-                "more.</p>",
             ]),
             ("What the record shows, and what it does not", [
                 "<p>The units line uses the field names on IDPH&rsquo;s record "
                 "(permanent, floating, Alzheimer&rsquo;s and independent units) and "
                 "the numbers as the record gives them; where the record leaves a "
-                "field empty, it is left out here. This guide could not find an "
-                "explanation of those field names on IDPH&rsquo;s pages, so it does "
-                "not interpret them: ask the community what its units mean for your "
-                "parent.</p>",
+                "field empty, it is left out here. State law explains one of them: a "
+                "floating license covers a set number of apartments and can move from "
+                "one apartment to another, and assisted living services may be given "
+                "only in an apartment that is licensed at the time. This guide found "
+                "no explanation of the other names on IDPH&rsquo;s pages: ask the "
+                "community what its units mean for your parent, and whether the "
+                "apartment you are shown is licensed today.</p>",
                 "<p>The lookup has one facility type for assisted living and shared "
                 "housing, and these records do not say which of the two an "
                 "establishment is. Memory care is not a separate license: the record "
@@ -35210,10 +35222,7 @@ FOOT = """  </div>
   <div class="wrap">
     <p class="foot__name">Evanston Senior Care Guide</p>
     <p>Evanston Senior Care Guide is an independent educational resource
-      and currently receives no referral fees or commissions. It is not a
-      Westminster Place website and does not speak for Westminster Place.
-      Nothing is passed to them unless you tick the
-      permission box on the tour form.</p>
+      and currently receives no referral fees or commissions.</p>
     <p class="foot__fine">Questions or a correction? Write to
       <a class="foot__link" href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>
       &middot; <a class="foot__link" href="/#about">About this guide</a>
@@ -35222,7 +35231,7 @@ FOOT = """  </div>
     <p class="foot__fine">These guides are educational and are not medical,
       legal or financial advice. Confirm anything that matters with the agency,
       plan or provider directly. <a class="foot__link" href="/privacy.html">Privacy
-      notice</a></p>
+      notice</a> &middot; <a class="foot__link" href="/sourcing/#disclosure">Disclosure</a></p>
   </div>
 </footer>
 
@@ -35232,51 +35241,17 @@ FOOT = """  </div>
 """
 
 
-# Owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md on
-# the loop branch), as he adjusted it the same day. Two footers:
-#
-# - A page that names Westminster Place anywhere outside the footer, or links
-#   the tour request, keeps the full footer: the guide's own default line, the
-#   sentence that this is not a Westminster Place website and does not speak
-#   for it, and the opt-in line ("Nothing is passed to them unless you tick
-#   the permission box on the tour form."). Such a page also states the
-#   author's employment where it names Westminster Place (the tour ask
-#   "where I work", the note on the licensed-list page, the passages in the
-#   guides); check-guides.js holds every such page to that.
-# - Every other page is a general page: it does not mention Westminster
-#   Place, so its footer is the default line alone. The opt-in line goes with
-#   the sentence it refers to ("them" is Westminster Place); the tour form
-#   and its own consent sentence live on the home page and are unchanged.
-#
-# "About this guide" in every guide footer leads to the section of the
-# home page that says how the guide is run and funded and carries its disclosure. Next to it, since 9 Dec 2026,
-# the footer of every generated page links the methodology page, where the
-# use of AI tools is stated.
-FOOT_FULL = ("    <p>Evanston Senior Care Guide is an independent educational resource\n"
-             "      and currently receives no referral fees or commissions. It is not a\n"
-             "      Westminster Place website and does not speak for Westminster Place.\n"
-             "      Nothing is passed to them unless you tick the\n"
-             "      permission box on the tour form.</p>\n")
-FOOT_GENERAL = ("    <p>Evanston Senior Care Guide is an independent educational resource\n"
-                "      and currently receives no referral fees or commissions.</p>\n")
-FOOTER_RE = re.compile(r'<footer class="foot">[\s\S]*?</footer>')
-TOUR_LINK_RE = re.compile(r'href="[^"]*(?:tour=form|#plan-visit)')
-
-
-def names_westminster_place(html):
-    """True when the page names Westminster Place outside its footer or links
-    the tour request: the pages that keep the full footer."""
-    outside = FOOTER_RE.sub("", html)
-    return bool(re.search(r"westminster", outside, re.I) or TOUR_LINK_RE.search(outside))
+# The footer: see THE DISCLOSURE near the top of this file.
+FOOT_LINE = ("    <p>Evanston Senior Care Guide is an independent educational resource\n"
+             "      and currently receives no referral fees or commissions.</p>\n")
 
 
 def foot_disclosure(html):
-    """Give a general page (one that does not mention Westminster Place) the
-    footer with the default line alone; leave every other page's footer whole."""
-    assert html.count(FOOT_FULL) == 1, "footer disclosure not found"
-    if names_westminster_place(html):
-        return html
-    return html.replace(FOOT_FULL, FOOT_GENERAL)
+    """Every generated page carries the guide's own line in its footer, once,
+    and the link to the full disclosure."""
+    assert html.count(FOOT_LINE) == 1, "footer line not found"
+    assert html.count('<a class="foot__link" href="/sourcing/#disclosure">Disclosure</a>') == 1, "footer disclosure link not found"
+    return html
 
 
 def article_jsonld(g, canon):
@@ -38315,6 +38290,27 @@ SOURCING_BODY = [
 ]
 
 
+FULL_DISCLOSURE = (
+    '<section class="res__block" id="disclosure">\n<h2 class="res__h">Disclosure</h2>\n'
+    '<p>Joseph Gonzales, the author of this guide, works at Westminster Place, a '
+    'senior living community in Evanston. The organization that runs it also runs '
+    'Ten Twenty Grove in Evanston.</p>\n'
+    '<ul class="res__list">\n'
+    '<li>Every community of a kind is listed by the same rules: in alphabetical order, with '
+    'the same facts from the same sources, without a ranking or a recommendation. '
+    'A fact is shown whichever community it favors.</li>\n'
+    '<li>The guide is the author&rsquo;s own project. It is not a Westminster Place '
+    'website and does not speak for Westminster Place.</li>\n'
+    '<li>The guide currently receives no referral fees or commissions, and no '
+    'community pays to be listed.</li>\n'
+    '<li>This site can pass on a tour request for one community, Westminster Place. '
+    'The form says so before anything is sent.</li>\n'
+    '</ul>\n'
+    '<p>If a page has a fact wrong or treats a community unfairly, write to '
+    '<a href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>.</p>\n'
+    '</section>\n')
+
+
 def build_sourcing():
     canon = SOURCING_URL
     jsonld = ('<script type="application/ld+json">\n{\n'
@@ -38336,6 +38332,7 @@ def build_sourcing():
     for heading, paras in SOURCING_BODY:
         parts.append('<section class="res__block">\n<h2 class="res__h">%s</h2>\n%s\n</section>\n'
                      % (heading, "\n".join(paras)))
+    parts.append(FULL_DISCLOSURE)
     # 24 Dec 2026 (ACQ-1626): organizations that share the guides find the
     # words, the sheets and how corrections work on one page.
     parts.append('<p>Sharing the guides with the families you serve? See '
@@ -38678,7 +38675,10 @@ def build_sitemap():
     urls.append((SITE + "/assisted-living-evanston/", "0.8", "monthly", "2026-11-21"))
     # 25 Dec 2026, front-door proposal: the page of every Evanston community.
     # Its date is the day its records were last read (data/evanston-communities.json).
-    urls.append((SITE + "/senior-living-evanston/", "0.9", "monthly", "2026-12-25"))
+    urls.append((SITE + "/senior-living-evanston/", "0.9", "monthly", "2026-12-28"))
+    # The record pages of the licensed assisted living places; the date is the
+    # day the State's record was read (data/evanston-records.json).
+    urls += [(SITE + "/" + p[:-len("index.html")], "0.6", "monthly", "2026-12-28") for p in RECORD_PAGES]
     # 24 Dec 2026 (ACQ-1626): the page for organizations; its date is the day
     # it was written, and it does not move with the newest guide.
     urls.append((FOR_ORGS_URL, "0.5", "yearly", "2026-12-24"))
@@ -38738,6 +38738,12 @@ SHARED_ASSETS = ["styles.css", "app.js", "assessment.js", "nav.js",
                  # 25 Dec 2026, front-door proposal (owner's review): the page
                  # of every Evanston community, written by tools/build_hub.py.
                  "senior-living-evanston/index.html"]
+# 28 Dec 2026: one page per licensed assisted living place in Evanston,
+# written by tools/build_records.py from data/evanston-records.json.
+RECORD_PAGES = (["senior-living-evanston/%s/index.html" % p["slug"] for p in
+                 json.load(io.open("data/evanston-records.json", encoding="utf-8"))["places"]]
+                if os.path.isfile("data/evanston-records.json") else [])
+SHARED_ASSETS += RECORD_PAGES
 
 
 def write_pay_plan_figures():
@@ -38782,7 +38788,8 @@ def write_beacons():
     runtime, so adding a beacon in code creates its file on the next build
     and nobody has to remember."""
     src = (io.open("app.js", encoding="utf-8").read() + "\n" +
-           io.open("paying-nav.js", encoding="utf-8").read())
+           io.open("paying-nav.js", encoding="utf-8").read() + "\n" +
+           io.open("nav.js", encoding="utf-8").read())
     names = set(re.findall(r'"/t/([a-z0-9-]+)\.txt"', src))
     for lvl in BEACON_LEVELS:
         names.add("result-" + lvl)

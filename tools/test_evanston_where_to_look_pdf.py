@@ -2,8 +2,8 @@
 """The Evanston where-to-look printable (tools/evanston_where_to_look_sheet.mjs)
 says nothing the page /senior-living-evanston/ does not: every sentence on it
 is on the built page word for word, its counts are the page's counts, its
-lists are the page's links, it names no community while names_published is
-false, it carries the default disclosure line and no tour line, and it is one
+lists are the page's links, it names no community in either state of the page,
+it gives the page's own heading, it carries the default disclosure line and no tour line, and it is one
 US Letter page linked from the page. Task ACQ-1812, 26 Dec 2026."""
 import html, json, os, re, subprocess, sys
 
@@ -22,7 +22,7 @@ def check(name, ok, detail=""):
 
 
 js = ("import('" + os.path.join(ROOT, "tools", "evanston_where_to_look_sheet.mjs") + "').then(m => console.log(JSON.stringify("
-      "{html: m.html(), sentences: m.SENTENCES, lists: m.LISTS, n: m.N, url: m.PAGE_URL, disc: m.DISCLOSURE})))")
+      "{html: m.html(), sentences: m.SENTENCES, lists: m.LISTS, n: m.N, url: m.PAGE_URL, disc: m.DISCLOSURE, heading: m.PAGE_HEADING})))")
 r = subprocess.run(["node", "-e", js], capture_output=True, text=True)
 if r.returncode != 0:
     print("FAIL could not load the generator:", (r.stderr.strip().splitlines() or [""])[-1])
@@ -35,7 +35,8 @@ norm = lambda t: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
 page = norm(page_raw)
 sheet_text = norm(sheet)
 
-check("the page is in its held state", DATA.get("names_published") is not True)
+h1 = norm(re.search(r"<h1[^>]*>(.*?)</h1>", page_raw, re.S).group(1)).strip()
+check("the sheet gives the page's own heading", m["heading"] == h1 and h1 in sheet_text, h1)
 for q in m["sentences"]:
     check("sentence is on the page: " + q[:50], q in page)
     check("sentence is on the sheet: " + q[:50], q in sheet_text)

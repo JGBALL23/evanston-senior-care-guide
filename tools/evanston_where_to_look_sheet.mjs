@@ -3,18 +3,16 @@
 // Evanston, Illinois: where to look, by kind of care"), for a referrer to hand
 // a family that is choosing a place.
 //
-// Why (task ACQ-1812, 26 Dec 2026): the owner, 25 Dec, "Now prioritize
-// acquiring families actively searching for facilities." A discharge planner,
-// a senior center desk or a library hands a family paper; a link in an email
+// Why (task ACQ-1812, 26 Dec 2026): a senior center desk or a library hands a
+// family paper; a link in an email
 // is read once. The page sorts senior living in Evanston by kind of care, with
 // the public list and the count on it for each; this sheet carries the same.
 //
 // What it says: every sentence below is printed on the built page word for
 // word (the test checks each one), and every count is computed from
 // data/evanston-communities.json the way tools/build_hub.py computes it, with
-// the same read dates. It names no community while names_published is false
-// (the page's own switch); the generator refuses to write while it is true,
-// because the named page and its sheet are the owner's decision.
+// the same read dates. It names no community, whether or not the page lists
+// them: the generator refuses to write a sheet that carries a community's name.
 //
 // What it is: a US Letter, one-page PDF, built from the HTML below by Chromium
 // (as tools/move_out_notice_sheet.mjs). No form, no script, no tracking pixel.
@@ -41,6 +39,8 @@ export const DATA = JSON.parse(readFileSync(join(ROOT, "data", "evanston-communi
 export const HELD = DATA.names_published !== true;
 const count = (k) => DATA.communities.filter((c) => k in c.kinds).length;
 export const N = { assisted: count("assisted"), memory: count("memory"), nursing: count("nursing") };
+// Memory care on each of the State's two records.
+const LTC = DATA.communities.filter((c) => c.kinds.memory && c.kinds.memory.record === "long term care").length;
 const R = DATA.read;
 // 26 Dec 2026 (ESCG worker ACQ-1826): Checked on is the older of the two read
 // dates the counts rest on (the State's list and Medicare's list); Good through
@@ -49,13 +49,13 @@ export const CHECKED = oldestDay(R.idph, R.cms);
 export const GOOD_THROUGH = goodThrough(CHECKED);
 export const DISCLOSURE = "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.";
 
-// Sentences as the page prints them (tools/build_hub.py, held mode).
+// Sentences as the page prints them in both of its states (tools/build_hub.py).
 export const SENTENCES = [
   "Illinois licenses assisted living.",
   `The State’s list shows ${N.assisted} licensed establishments with an Evanston address (read ${R.idph}).`,
   "Look each one up there before a visit: the record shows its license and its status.",
   "On the State’s assisted living record, memory care shows as an Alzheimer’s Special Care Program.",
-  `The record lists one at ${N.memory} Evanston establishments (read ${R.idph}).`,
+  `The record lists one at ${N.memory - LTC} Evanston establishments (read ${R.idph}). The State’s long term care records list a program at ${LTC} Evanston nursing home.`,
   "A nursing home can also have a dementia unit: ask each place which license its memory care is under.",
   "Housing with services, not care.",
   "It has no state care license that this guide could find, so there is no public list to check.",
@@ -76,8 +76,18 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, 
 const s = (i) => esc(SENTENCES[i]);
 const list = (k) => `<p class="where"><b>Where:</b> ${esc(LISTS[k][0])}<br><span class="url">${esc(LISTS[k][1].replace(/^https:\/\//, ""))}</span></p>`;
 
+// The page's own heading (its <h1>), which differs between its two states.
+export const PAGE_HEADING = HELD ? "Senior living in Evanston, Illinois: where to look, by kind of care"
+  : "Senior living in Evanston, Illinois: the communities, by kind of care";
+
 export function html() {
-  if (!HELD) throw new Error("names_published is true: the named sheet is the owner's decision; this generator writes only the held sheet");
+  const doc = sheet();
+  const named = DATA.communities.map((c) => c.name).filter((n) => doc.includes(n));
+  if (named.length) throw new Error("the sheet names a community: " + named.join(", "));
+  return doc;
+}
+
+function sheet() {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=block" rel="stylesheet">
 <title>Senior Living in Evanston: Where to Look, by Kind of Care</title>
@@ -99,7 +109,7 @@ p { margin: 0 0 3pt; }
 .site { color: #12324a; font-size: 10pt; font-weight: 600; }
 </style></head><body>
 <h1>Senior living in Evanston: where to look, by kind of care</h1>
-<p class="lead">Four kinds of senior living, and for each one the public list to check. From this guide&rsquo;s page &ldquo;Senior living in Evanston, Illinois: where to look, by kind of care&rdquo;. ${s(13)}</p>
+<p class="lead">Four kinds of senior living, and for each one the public list to check. From this guide&rsquo;s page &ldquo;${esc(PAGE_HEADING)}&rdquo;. ${s(13)}</p>
 
 <h2>ASSISTED LIVING <span class="n">${N.assisted} on the State&rsquo;s list</span></h2>
 <p>${s(0)} ${s(1)} ${s(2)}</p>
