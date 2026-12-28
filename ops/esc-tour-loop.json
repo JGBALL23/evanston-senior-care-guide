@@ -709,21 +709,6 @@
    "found_utc": "2026-12-28T03:43Z"
   },
   {
-   "id": "ACQ-1950",
-   "task": "SECOND READING OF THE OWN SITES OF THE 26 PLACES OF PULL REQUEST #581 (23 on the list of /help/, three in Evanston with independent living only), from the form in private row recDOgbmrdSTMtUZd. Read 'Next step' of that row first: where it differs from 'Details' it governs (five more places than the 21 of 'Details', one more column, the comparison is made with the pull request's two data files, and the reading is entered there). Public pages only: no form, no chat window, no message, no call. Your own reading is written before you open the first one; two readings that were not made apart count as one. Whether a page prints 'a month' beside a price is part of the reading. ENTER IT as the row says: one commit on the branch claude/family-help-20261228 (data/help-places.json: own_site_by; data/printed-prices.json: read_by), rebuild, run the suites; the check named PUBLICATION GATE stays red until ACQ-1955 part A is entered too, no other check may fail, and no check is edited. Then print the two answers with the command in the row and read them, and both pages, as a family would. RESULT: a row of the private table titled 'SECOND READING 28 Dec: own sites of the 26 places', with the hash of your commit. Here counts only: how many agree, how many differ, how many sites did not open, how many marks entered. Nothing is sent, published or offered. A person's name on the State's record is never copied.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "key": "own-sites-second-reading-20261228",
-   "priority": 1,
-   "evidence": "Pull request #581 at 834f4f4f3027: the State's assisted living record of 21 entries has two readers; every place's own site (contact page, printed starting price, what else is on the campus) and the independent living prices have one. check-guides.js fails on purpose on PUBLICATION GATE until both second readings are entered.",
-   "expected_tour_acquisition_value": "The request for help and the page of printed prices are published only when every entry has two readers; this reading is one of the two they wait for.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "all 26 places have a second reading, every difference is settled with the page's words, the marks are entered in one commit on the branch, and the answers and both pages have a strict reader's notes in the result row.",
-   "status": "ready",
-   "found_utc": "2026-12-28T03:43Z"
-  },
-  {
    "id": "ACQ-1952",
    "task": "A TEST, NOT A VERDICT. ACQ-1934 read eleven first-tier kinds of organisation in the added towns and found most already written to; that is one pass and closes nothing. Read the kinds it did not: congregations, senior centers, libraries, township and municipal offices, caregiver organisations, healthcare practices, nonprofits and community organisations, in the sixteen added towns. Prepare a verification request only where a live guide has a line in the organisation's field (never manufactured). Record the organisations read, the lines found, and for the rest why not. Brief: private row recDm5qTr0qF63TO9.",
    "workstream": "distribution",
@@ -751,7 +736,8 @@
    "executor": "worker (research and preparation only)",
    "done_when": "part A: the six entries have a second reading entered in one commit and the result row stands. Part B: each nursing home of the service area has its State beds by kind, the program field and the license dates in its result row, with the day read.",
    "status": "ready",
-   "found_utc": "2026-12-28T06:24Z"
+   "found_utc": "2026-12-28T06:24Z",
+   "note": "28 Dec 2026: part A done by cse_014eaiSdMR1d39zc8BJDZtYD: 6 entries read a second time from the State's lookup; 5 agree, 1 campus tie not confirmed and removed; no third sheltered-care-only place in the 17 towns; commit faf8b6e on claude/family-help-20261228; private row recmxFSVxI4GgTh2n. Part B (the other nursing homes of the service area) remains."
   },
   {
    "id": "ACQ-1956",
@@ -50557,6 +50543,32 @@
    },
    "done_utc": "2026-12-28T12:31Z",
    "minutes": 18
+  },
+  {
+   "id": "ACQ-1950",
+   "task": "SECOND READING OF THE OWN SITES OF THE 26 PLACES OF PULL REQUEST #581 (23 on the list of /help/, three in Evanston with independent living only), from the form in private row recDOgbmrdSTMtUZd. Read 'Next step' of that row first: where it differs from 'Details' it governs (five more places than the 21 of 'Details', one more column, the comparison is made with the pull request's two data files, and the reading is entered there). Public pages only: no form, no chat window, no message, no call. Your own reading is written before you open the first one; two readings that were not made apart count as one. Whether a page prints 'a month' beside a price is part of the reading. ENTER IT as the row says: one commit on the branch claude/family-help-20261228 (data/help-places.json: own_site_by; data/printed-prices.json: read_by), rebuild, run the suites; the check named PUBLICATION GATE stays red until ACQ-1955 part A is entered too, no other check may fail, and no check is edited. Then print the two answers with the command in the row and read them, and both pages, as a family would. RESULT: a row of the private table titled 'SECOND READING 28 Dec: own sites of the 26 places', with the hash of your commit. Here counts only: how many agree, how many differ, how many sites did not open, how many marks entered. Nothing is sent, published or offered. A person's name on the State's record is never copied.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "own-sites-second-reading-20261228",
+   "priority": 1,
+   "evidence": "Pull request #581 at 834f4f4f3027: the State's assisted living record of 21 entries has two readers; every place's own site (contact page, printed starting price, what else is on the campus) and the independent living prices have one. check-guides.js fails on purpose on PUBLICATION GATE until both second readings are entered.",
+   "expected_tour_acquisition_value": "The request for help and the page of printed prices are published only when every entry has two readers; this reading is one of the two they wait for.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "all 26 places have a second reading, every difference is settled with the page's words, the marks are entered in one commit on the branch, and the answers and both pages have a strict reader's notes in the result row.",
+   "status": "done",
+   "found_utc": "2026-12-28T03:43Z",
+   "result": "Second reading of the own sites of the 26 places of #581, made apart from the first by four fresh-context readers (12:32Z-12:39Z), then compared with the branch's two data files. Agree: 20. Corrected to what the page prints: 2. Mark left off, page unclear or not shown to be the building: 3. Site did not open: 1 (one of the three). Independent living lines: all agree, one note added. Marks entered: 20 own-site marks plus read_by of the independent living file, in commit 48c4692 on claude/family-help-20261228; suites pass except the expected PUBLICATION GATE (3 entries). The two answers and both pages were read strictly; 5 notes. Details in private row recx13f5vQXjk2CqN.",
+   "sources": [
+    "each place's own public site",
+    "private row recDOgbmrdSTMtUZd"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "48c4692"
+   },
+   "done_utc": "2026-12-28T12:48Z",
+   "minutes": 17
   }
  ],
  "blocked": [],
@@ -50567,7 +50579,7 @@
   "picked": "none (outside the operating window only the monitoring pass is eligible)",
   "why": "Worked: night-watch monitoring pass (site 4/4 200, 0 tour requests, 0 org replies, no merges); stopped: time (operating window closed until 12:00Z); resume: window opens 2026-12-28T12:00Z"
  },
- "last_verified_action": "ACQ-1951 done 2026-12-28T12:31Z: Release check of #580 at head 661b1314e24b done as a stranger: the four record pages and the 16 cards against the State's lookup (AL entries, the earlier Trule…",
+ "last_verified_action": "ACQ-1950 done 2026-12-28T12:48Z: Second reading of the own sites of the 26 places of #581, made apart from the first by four fresh-context readers (12:32Z-12:39Z), then compared with the branc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51672,16 +51684,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdMR1d39zc8BJDZtYD",
-   "utc": "2026-12-28T12:31Z",
+   "utc": "2026-12-28T12:48Z",
    "since_utc": "2026-12-28T12:12Z",
    "stock_ready_start": 65,
    "time_s": {
-    "tasks": 1142
+    "tasks": 2186
    },
-   "mark_utc": "2026-12-28T12:31:02Z",
-   "productive_min": 18,
+   "mark_utc": "2026-12-28T12:48:26Z",
+   "productive_min": 35,
    "deliverables": [
-    "verification:ops/reviews/evanston-directory-580.md"
+    "verification:ops/reviews/evanston-directory-580.md",
+    "verification:48c4692"
    ]
   },
   "monitor": {
