@@ -51301,17 +51301,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdsewXVs4UMHsqvLfa",
-   "utc": "2026-12-28T02:32Z",
+   "utc": "2026-12-28T02:33Z",
    "since_utc": "2026-12-28T02:30Z",
    "stock_ready_start": 68,
    "current": {
-    "what": "ACQ-1926",
-    "since_utc": "2026-12-28T02:32Z"
+    "what": "plan:distribution",
+    "since_utc": "2026-12-28T02:33Z"
    },
    "time_s": {
-    "tasks": 162
+    "tasks": 162,
+    "planning": 64
    },
-   "mark_utc": "2026-12-28T02:32:42Z"
+   "mark_utc": "2026-12-28T02:33:46Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
@@ -62661,10 +62662,10 @@
     ],
     "owner_open": 13,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T00:52Z",
-    "last_plan_result": "Looked at: build order 4 rows (private row recf3RYxLGrB3tuNa) with ilga.gov now readable via ops/tools/ilga.sh, and order 3's open rows. Rows 1, 2 and 4 are answered live (assisted-living-quote-checklist-illinois; independent-living-evanston floating-license section); an arbitration row is answered…",
+    "last_planned_utc": "2026-12-28T02:33Z",
+    "last_plan_result": "Looked at: build order 4 candidates on three choosing results pages plus the death-and-lease question (77 IAC 295.2010 via ilga.sh) and order 3 row 29 (755 ILCS 40/25): all answered by live pages (parent-lease-moving-into-care-evanston, who-qualifies-for-assisted-living-illinois, how-long-to-move-i…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSdDn7vSUmWHKuPBXpv"
+    "last_plan_run": "cse_014eaiSdsewXVs4UMHsqvLfa"
    },
    {
     "id": "publish",
@@ -62777,9 +62778,9 @@
     ],
     "owner_open": 25,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-27T15:00Z",
-    "last_plan_result": "27 Dec 15:0xZ: first by 28-day lane_visitors (18). Evidence since the 12:27Z pass: no new organisation reply (inbox and state.json, 4 days), no new visit tags, posts and stock unchanged (64 ready, classes used up), desk card #571 not live until package #572 merges. No candidate with new evidence; 0…",
-    "last_plan_run": "cse_014eaiSfC1X9VhPUZKTVHMEB"
+    "last_planned_utc": "2026-12-28T02:33Z",
+    "last_plan_result": "Looked at: distribution map items (D1 active, D13 ready for operator with holiday posts from 28 Dec, W1 and L1 act awaiting the owner or operator) and ledger FB-LINK-POSTS (posts stocked day by day to 5 Jan). No new venue or hook with evidence; nothing to prepare that is not already in growth.json.…",
+    "last_plan_run": "cse_014eaiSdsewXVs4UMHsqvLfa"
    },
    {
     "id": "partnerships",
@@ -63256,6 +63257,8 @@
    }
   ],
   "log": [
+   "2026-12-28T02:33Z distribution +0: Looked at: distribution map items (D1 active, D13 ready for operator with holiday posts from 28 Dec, W1 and L1 act awaiting the owner or operator) and ledger F…",
+   "2026-12-28T02:33Z build +0: Looked at: build order 4 candidates on three choosing results pages plus the death-and-lease question (77 IAC 295.2010 via ilga.sh) and order 3 row 29 (755 ILC…",
    "2026-12-28T00:52Z build +0: Looked at: build order 4 rows (private row recf3RYxLGrB3tuNa) with ilga.gov now readable via ops/tools/ilga.sh, and order 3's open rows. Rows 1, 2 and 4 are an…",
    "2026-12-28T00:52Z search +0: Looked at: Search Console rows in the fire payload (23 Nov to 20 Dec) and desk reads C and D of this session (counts: town searches 80% referral sites, named-p…",
    "2026-12-27T23:45Z conversion +0: 27 Dec 23:4xZ: outcomes 21-27 Dec: 0 tour-form views, 0 assessment starts, 0 inquiries, so no measured step to repair; the emailed-question line from #576 went…",
@@ -63293,9 +63296,7 @@
    "2026-12-26T21:58Z partnerships +0: 26 Dec 22:0xZ: ranked by org replies. Since the 16:29Z pass no new organisation reply recorded in state.json, no new act item; ACQ-1811 (Evanston page to the p…",
    "2026-12-26T21:58Z distribution +0: 26 Dec 22:0xZ: ranked first by lane_visitors (22). Since the 19:58Z pass: no monitor pass (last 20:31Z, no new visitor rows), no new map item, every act item (…",
    "2026-12-26T21:28Z build +0: Checked the payload's searches without a matching page against the 192 guides on main (build-guides.py, main of 26 Dec): 'assisted living responsible party' (1…",
-   "2026-12-26T21:28Z search +0: Read the Search Console rows in this start's payload (period 23 Nov to 20 Dec, read 23 Dec: older than the 24 Dec read already on file and acted on). Candidate…",
-   "2026-12-26T21:00Z conversion +0: Walked the three landings of the next Facebook checklist and memory care posts (27 Dec /#tour, 29 Dec memory-care-evanston, 2 Jan checklist PDF) live at 390/12…",
-   "2026-12-26T19:58Z distribution +0: Read opportunity_map (8 act items, all with prepared handoffs or owner lines: W1, L1, D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry, …"
+   "2026-12-26T21:28Z search +0: Read the Search Console rows in this start's payload (period 23 Nov to 20 Dec, read 23 Dec: older than the 24 Dec read already on file and acted on). Candidate…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
