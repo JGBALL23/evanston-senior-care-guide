@@ -524,6 +524,14 @@ SRC = {
     "ilcs_poa_4_10": ('Illinois Power of Attorney Act, 755 ILCS 45/4-10 \u2014 '
                       'statutory short form power of attorney for health care',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500450K4-10.htm'),
+    # read on ftp.ilga.gov 28 Dec 2026 (ESCG worker, accuracy audit of
+    # illinois-advance-directive-power-of-attorney).
+    "ilcs_hcsa_20": ('Health Care Surrogate Act, 755 ILCS 40/20 \u2014 '
+                     'determination of lack of decisional capacity',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500400K20.htm'),
+    "ilcs_hcsa_25": ('Health Care Surrogate Act, 755 ILCS 40/25 \u2014 '
+                     'surrogate decision making',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500400K25.htm'),
     "ilcs_probate_4_3": ('Probate Act of 1975, 755 ILCS 5/4-3 \u2014 '
                          'signing and attestation of a will',
                          'https://www.ilga.gov/Documents/legislation/ilcs/documents/075500050K4-3.htm'),
@@ -6747,7 +6755,7 @@ GUIDES = [
         "bridge": ("Naming who decides your parent&rsquo;s medical care is a "
                "different question from knowing what kind of care they "
                "actually need right now."),
-        "reviewed": "2026-12-19",
+        "reviewed": "2026-12-28",
         "listed": "2026-11-17",
         "title": "Illinois Advance Directive Forms and Health Care Power of Attorney",
         "h1": "Does my parent need a power of attorney for health care in Illinois?",
@@ -6772,7 +6780,7 @@ GUIDES = [
                         "ilaging_legal_assistance", "idph_poa_form",
                         "lac_how_we_help", "lac_eligible",
                         "ilcs_sos_34", "ilcs_poa_4_5_1", "ilcs_poa_4_10",
-                        "ilcs_probate_4_3"),
+                        "ilcs_probate_4_3", "ilcs_hcsa_20", "ilcs_hcsa_25"),
         "body": [
             ("The four advance directives Illinois recognizes", [
                 "<p>The Illinois Department of Public Health describes four "
@@ -6872,9 +6880,13 @@ GUIDES = [
                 "it. If your parent has no Power of Attorney for Health Care and "
                 "loses the ability to decide, Illinois does not leave the "
                 "decision to whichever relative is in the room. Under the "
-                "Health Care Surrogate Act, <strong>two doctors must first "
-                "certify</strong> that your parent cannot make their own "
-                "decisions. Only then is a surrogate decision-maker identified "
+                # 28 Dec 2026 (ESCG worker, accuracy audit): 755 ILCS 40/20 has the
+                # attending physician make the determination; a second practitioner
+                # concurs only before a decision to forgo life-sustaining treatment.
+                "Health Care Surrogate Act, <strong>your parent&rsquo;s attending "
+                "physician must first determine</strong>, in writing in the "
+                "medical record, that your parent lacks decisional capacity. "
+                "Only then is a surrogate decision-maker identified "
                 "&mdash; and the law picks that person from a fixed order, not "
                 "from family agreement:</p>",
                 "<ol class=\"res__list\">"
@@ -6886,6 +6898,21 @@ GUIDES = [
                 "<li>Adult grandchildren</li>"
                 "<li>A close friend</li>"
                 "<li>Guardian of the estate</li></ol>",
+                # 28 Dec 2026 (ESCG worker): the call, the tie and the second
+                # practitioner, read the same day in 755 ILCS 40/20 and 40/25.
+                "<p>Three details of the same Act matter when a family is at the "
+                "hospital. If the provider identifies a family member, Section 25 "
+                "says &ldquo;an attempt to contact that person by telephone must be "
+                "made within 24 hours&rdquo; after the provider decides your parent "
+                "lacks decisional capacity. If two or more people in the same place "
+                "in the order, such as two adult children, tell the attending "
+                "physician they disagree, the decision goes to &ldquo;a majority of "
+                "the available persons in that category&rdquo;, unless the minority "
+                "starts guardianship proceedings in court. And under Section 20, "
+                "before a surrogate&rsquo;s decision to forgo life-sustaining "
+                "treatment is carried out, &ldquo;at least one other qualified health "
+                "care practitioner must concur&rdquo; that your parent lacks "
+                "decisional capacity.</p>",
                 "<p>That order has real limits built into it, too. A surrogate <strong>cannot</strong> tell your parent&rsquo;s health care professional to withdraw or withhold life-sustaining treatment unless your parent has a qualifying condition &mdash; a terminal condition, permanent unconsciousness, or an incurable or irreversible condition. A surrogate other than a court-appointed guardian also cannot consent to electroconvulsive therapy, psychotropic medication, or admission to a mental health facility; a surrogate may petition a court for those. A Power of Attorney for Health Care is what lets your parent choose their own decision-maker instead of relying on this default order.</p>",
             ]),
             ("The living will and the POLST answer narrower questions", [
