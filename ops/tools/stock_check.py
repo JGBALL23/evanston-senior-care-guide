@@ -70,10 +70,15 @@ OWN_PLACES = re.compile(r"westminster", re.I)      # the author's own workplace 
 
 
 def community_problems(i, body, D):
-    """A message to a senior living community (private table, row recPtNEVHQBZsCpJb): the only kind that may be ready is a
-    request to check a line that a public record gives about that community. It is a material text (it says where the author
-    works, in the policy's sentence), it links the page its line stands on, and nothing in it is commercial."""
+    """A message to a senior living community waits until its exact words have been released in the private table (row
+    recSNqshsxI8U5qo6); the item then names the row of the release in 'released_row'. The only kind that may be ready is
+    a request to check a line that a public record gives about that community. It links the page its line stands on (the
+    disclosure stands on that page), and nothing in it is commercial. With 'material' it carries the policy's sentence
+    on where the author works; without it, it does not say so. Which of the two is settled with the release."""
     out = []
+    if not str(i.get('released_row') or '').startswith('rec'):
+        return ["a message to a senior living community: on hold until its exact words are released (private table, row "
+                "recSNqshsxI8U5qo6); the item then names the row of the release in released_row"]
     if i.get('credibility_rule') != 'resource verification request' or i.get('version') != 'verify':
         return ["a message to another senior living community that is not a request to check a public-record line: that stays on "
                 "hold (private table, row recPtNEVHQBZsCpJb)"]
@@ -81,12 +86,19 @@ def community_problems(i, body, D):
     if i.get('type') != 'email_draft': out.append("a community check is an email to an address the place prints; its sales forms are not used")
     if not i.get('send_to_page'): out.append('send_to_page is missing: the page that prints the address')
     if not i.get('line_on'): out.append('line_on is missing: the page the line stands on')
-    if not i.get('material'): out.append("material is not set: a message to a community says where the author works")
     if body is None: return out + ['the text was not found, so it was not checked']
-    out += D.check(body, 'email', False, True, i.get('line_on'))
+    out += D.check(body, 'email', False, bool(i.get('material')), i.get('line_on'))
     m = COMMERCIAL.search(D._norm(body).replace(D.DEFAULT, ''))
     if m: out.append('a word of an offer or an arrangement in a community check: ' + m.group(0))
     return out
+
+
+def held_kind(i, kinds):
+    """growth.json, held_kinds: kinds of recipient that nothing goes to. A kind is released by taking its line out, on a
+    row of the private table that says so; one item is released by naming that row in its 'released_row'."""
+    if str(i.get('released_row') or '').startswith('rec'): return []
+    t = ' '.join(str(i.get(k) or '') for k in ('org', 'class'))
+    return ['kind of recipient on hold (private table, row %s)' % k['row'] for k in kinds if re.search(k['match'], t, re.I)]
 
 
 def main():
@@ -144,6 +156,7 @@ def main():
                      if 'employ' in p or 'tour request' in p or 'Westminster' in p]
         if i.get('class') == 'senior living community':
             probs = community_problems(i, body, D)
+        probs = probs + held_kind(i, g.get('held_kinds') or [])
         if probs:
             r = seen.get(i.get('tag'))
             if r is None:
