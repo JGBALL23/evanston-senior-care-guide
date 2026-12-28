@@ -325,7 +325,7 @@
    "row_deploy_utc": "2026-12-27T15:32Z",
    "views_since_row_deploy": 0,
    "note_1227_row": "From 2026-12-27T15:32Z (main 205e64ce live; site pull request #570 inside #572) the card view and the tour-form view are marked only after a visitor opens the row 'Ask about a tour' or arrives by a tour link. Counts from before that hour are a different measure: never added to the new ones and never compared with them. The marks 25, 50 and 100 count from that hour. views_on_record, views_certain and views_up_to above belong to the time before it. The first read of the new count is the evening block of 27 Dec; until a read is entered it is 'not read', not 0.",
-   "views_since_row_deploy_read": "READ 2026-12-27T22:49Z (Netlify totals, counts filtered on each mark's own path, from 15:32Z): browser class 0 for the card-view mark and 0 for the form-view mark. Other classes, which are sessions' checks and tools: 2 and 3. /?tour=form was requested 3 times by browser-class agents in that time without a form-view mark (2 of them in the half hour after the deploy). No POST on /api/plan-visit in the 24 hours to 22:49Z (GET 2). So 0 is a read, not a gap. Next read: the daily check of 28 Dec."
+   "views_since_row_deploy_read": "READ 2026-12-28T09:47Z (Netlify totals, counts filtered on each mark's own path, from 2026-12-27T15:32Z): browser class 0 for the card-view mark, 0 for plan-visit-form-view and 0 for direct-inquiry-form-view. Other classes, which are sessions' tools: 2, 4 and 4. No POST on /api/plan-visit in the 24 hours to 09:47Z (GET 1). So 0 is a read, not a gap. Earlier read: 2026-12-27T22:49Z, the same result. Next read: the daily check of 29 Dec."
   },
   "genuine_detail_note_1218": "supervising session, 18 Dec 2026 22:1xZ: one clause of today's text followed one reader across three pages; it now gives the totals only. The owner's rule of 16 Dec: aggregate-only monitoring, no path, place, device or clock time of a single visit in any file. Counts by tag and by page are totals and stay.",
   "payment_tool": {
@@ -404,6 +404,15 @@
      "guide_choice_pay": 0,
      "read_by": "supervising session, daily check",
      "note": "the complete list of addresses requested in the window was read (177 addresses); no pay-nav step and no guide-choice step is in it"
+    },
+    {
+     "window_utc": "2026-12-27T09:49Z/2026-12-28T09:47Z",
+     "traffic": "browser class",
+     "started": 0,
+     "completed": 0,
+     "guide_choice_pay": 0,
+     "read_by": "supervising session, daily check",
+     "note": "counts filtered on each mark's own path, which takes every ?s= key: pay-nav-started browser 0 (other classes 3), pay-nav-completed browser 0 (other classes 3), guide-choice-pay browser 0 (other classes 4). The other classes are sessions' tools."
     }
    ]
   },
