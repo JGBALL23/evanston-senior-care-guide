@@ -441,11 +441,23 @@ export const PLACES = [
    "second reader"
   ],
   "type_in": "Montclair",
-  "contact": null,
-  "price": null,
+  "contact": "https://montclairalmc.com/contact/",
+  "price": {
+   "assisted": [
+    4800,
+    "studio; a community fee of $5,500"
+   ],
+   "memory": [
+    7700,
+    "studio; a community fee of $5,500"
+   ],
+   "read": "2026-12-28",
+   "url": "https://montclairalmc.com/pricing/"
+  },
   "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
