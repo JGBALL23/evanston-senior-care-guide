@@ -694,21 +694,6 @@
    "waiting_for": ""
   },
   {
-   "id": "ACQ-1949",
-   "task": "A GUIDE ON THE STATE'S RECORD OF ASSISTED LIVING AND THE INSPECTION REPORTS OF A NURSING HOME: where each record is, how to find a place in it, what a survey and a violation are, what the record does not tell (build order 4 lists this guide: write it first). NO COMMUNITY IS NAMED ON IT; it may link /senior-living-evanston/ for the places themselves. (The second half of this task, the live list guide's links to each record and what a floating license is, is built in #580.)",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "key": "inspection-record-guides-20261228",
-   "priority": 2,
-   "evidence": "Desk read D (private row recYPrNxMucRXBe8t): referral sites hold 23.0% of first-ten places for 'inspection report' and 46.1% for 'complaints' against 80% for town searches; a read by a tool that is not Google's own page. GOOGLE'S OWN DATA, read 28 Dec through Make (Search Console, 28 Nov to 25 Dec): queries on the State's lookup and complaints stand far nearer the first page than town searches: 'idph complaint hotline' 12.9, 'idph report' 14.3, 'idph complaint form' 16.3, 'idph complaint lookup' 19.6 (18 impressions, 1 click), against about 69 for searches with Evanston in them. So the guide should answer those words plainly: what the IDPH facility lookup is and how to use it. FACTS CHECKED 28 DEC, FOR BOTH PARTS: (a) in the lookup, typing the first letters under Facility Name opens a list of names, and choosing one opens its record; pressing Search with part of a name answers 'No Results!' even for a licensed place; (b) two entries can carry one name: an earlier license holder ('Inactive - CHOW') or the nursing home of the same community; (c) Surveys tab: 'View 2567' opens the State's report and 'View 2567/POC' the plan of correction; (d) 77 Ill. Adm. Code 295.1050 defines Type 1, 2 and 3 violations, 295.1070 the yearly unannounced visit and the statement of correction within 15 days, 295.2050 the 24-hour report of a serious incident; (e) A CORRECTION FOR THE LIVE LIST: it says no explanation of the unit fields was found. 'Floating' is explained by law: 210 ILCS 9/32 and 77 Ill. Adm. Code 295.1110 (the license covers a set number of apartments and can move from one to another; services only in an apartment licensed at the time). 'Permanent' was not found explained.",
-   "expected_tour_acquisition_value": "The test of the inspection-record searches that needs no new kind of page: impressions and clicks for these queries are read in Search Console from the day the pages are live.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the guide is a checked draft in a publish batch, with its sources read that day.",
-   "status": "ready",
-   "found_utc": "2026-12-28T03:43Z"
-  },
-  {
    "id": "ACQ-1952",
    "task": "A TEST, NOT A VERDICT. ACQ-1934 read eleven first-tier kinds of organisation in the added towns and found most already written to; that is one pass and closes nothing. Read the kinds it did not: congregations, senior centers, libraries, township and municipal offices, caregiver organisations, healthcare practices, nonprofits and community organisations, in the sixteen added towns. Prepare a verification request only where a live guide has a line in the organisation's field (never manufactured). Record the organisations read, the lines found, and for the rest why not. Brief: private row recDm5qTr0qF63TO9.",
    "workstream": "distribution",
@@ -803,19 +788,19 @@
    "waiting_for": "The day: 18 Jan 2027, three weeks after the reading of 28 Dec 2026. The records are 31 days old on 28 Jan 2027."
   },
   {
-   "id": "ACQ-1961",
-   "task": "Verify the sentences commit 4779c6f changed in check-illinois-inspection-records on branch claude/inspection-records-lookup-20261228 (the Facility Lookup paragraph, ACQ-1949)",
+   "id": "ACQ-1962",
+   "task": "Verify the sentences commit e49f207 on branch claude/levels-sheltered-care-20261228 changed in levels-of-senior-care-explained (the sheltered care paragraph, ACQ-1956)",
    "workstream": "build",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:check-illinois-inspection-records:4779c6f",
+   "key": "verify-live:levels-of-senior-care-explained:e49f207",
    "priority": 1,
-   "evidence": "commit 4779c6f on claude/inspection-records-lookup-20261228",
+   "evidence": "commit e49f207 on claude/levels-sheltered-care-20261228",
    "expected_tour_acquisition_value": "quality gate before the review pull request goes to the owner",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T13:19Z"
+   "found_utc": "2026-12-28T13:31Z"
   }
  ],
  "completed": [
@@ -50597,6 +50582,49 @@
    },
    "done_utc": "2026-12-28T13:11Z",
    "minutes": 21
+  },
+  {
+   "id": "ACQ-1961",
+   "task": "Verify the sentences commit 4779c6f changed in check-illinois-inspection-records on branch claude/inspection-records-lookup-20261228 (the Facility Lookup paragraph, ACQ-1949)",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:check-illinois-inspection-records:4779c6f",
+   "priority": 1,
+   "evidence": "commit 4779c6f on claude/inspection-records-lookup-20261228",
+   "expected_tour_acquisition_value": "quality gate before the review pull request goes to the owner",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-28T13:19Z",
+   "result": "Independent reader (agent with a fresh context, inside this session) checked the one paragraph commit 4779c6f added to check-illinois-inspection-records, against the Facility Lookup read by the reader itself on 28 Dec 2026. Quotecheck 18/18 found. Every changed sentence has the same scope as the source. Result: Corrections verified. One recommended addition (not a defect): the View 2567 link on each survey. One note: one record shows a license period with status Inactive, which the guide does not explain.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/check-illinois-inspection-records.md"
+   },
+   "done_utc": "2026-12-28T13:32Z"
+  },
+  {
+   "id": "ACQ-1949",
+   "task": "A GUIDE ON THE STATE'S RECORD OF ASSISTED LIVING AND THE INSPECTION REPORTS OF A NURSING HOME: where each record is, how to find a place in it, what a survey and a violation are, what the record does not tell (build order 4 lists this guide: write it first). NO COMMUNITY IS NAMED ON IT; it may link /senior-living-evanston/ for the places themselves. (The second half of this task, the live list guide's links to each record and what a floating license is, is built in #580.)",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "inspection-record-guides-20261228",
+   "priority": 2,
+   "evidence": "Desk read D (private row recYPrNxMucRXBe8t): referral sites hold 23.0% of first-ten places for 'inspection report' and 46.1% for 'complaints' against 80% for town searches; a read by a tool that is not Google's own page. GOOGLE'S OWN DATA, read 28 Dec through Make (Search Console, 28 Nov to 25 Dec): queries on the State's lookup and complaints stand far nearer the first page than town searches: 'idph complaint hotline' 12.9, 'idph report' 14.3, 'idph complaint form' 16.3, 'idph complaint lookup' 19.6 (18 impressions, 1 click), against about 69 for searches with Evanston in them. So the guide should answer those words plainly: what the IDPH facility lookup is and how to use it. FACTS CHECKED 28 DEC, FOR BOTH PARTS: (a) in the lookup, typing the first letters under Facility Name opens a list of names, and choosing one opens its record; pressing Search with part of a name answers 'No Results!' even for a licensed place; (b) two entries can carry one name: an earlier license holder ('Inactive - CHOW') or the nursing home of the same community; (c) Surveys tab: 'View 2567' opens the State's report and 'View 2567/POC' the plan of correction; (d) 77 Ill. Adm. Code 295.1050 defines Type 1, 2 and 3 violations, 295.1070 the yearly unannounced visit and the statement of correction within 15 days, 295.2050 the 24-hour report of a serious incident; (e) A CORRECTION FOR THE LIVE LIST: it says no explanation of the unit fields was found. 'Floating' is explained by law: 210 ILCS 9/32 and 77 Ill. Adm. Code 295.1110 (the license covers a set number of apartments and can move from one to another; services only in an apartment licensed at the time). 'Permanent' was not found explained.",
+   "expected_tour_acquisition_value": "The test of the inspection-record searches that needs no new kind of page: impressions and clicks for these queries are read in Search Console from the day the pages are live.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the guide is a checked draft in a publish batch, with its sources read that day.",
+   "status": "done",
+   "found_utc": "2026-12-28T03:43Z",
+   "result": "Not built as a new page: the live guide check-illinois-inspection-records already covers where each kind of record is kept, Care Compare, the violation types and how to read a record, so a second guide would be a near-duplicate. The gap it left, the State's own record of each license (IDPH Facility Lookup: how to open it, the record's tabs, beds by kind, the program field, license periods with their status, surveys with their type), was read on 28 Dec 2026 for 20 long term care records and written as one paragraph. Review pull request #582 from claude/inspection-records-lookup-20261228 (commit 4779c6f): all suites pass, quotecheck 18/18, reader verified (ACQ-1961). Never merged by the worker.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#582"
+   },
+   "lesson": "Check main's GUIDES by the whole dict, not only by slug and h1 near each other: a related guide was there under a title about nursing homes.",
+   "done_utc": "2026-12-28T13:32Z"
   }
  ],
  "blocked": [],
@@ -50607,7 +50635,7 @@
   "picked": "ACQ-1951 done; ACQ-1950 done; ACQ-1955 part A done, part B ready; ACQ-515 recheck postponed to 2027-01-04",
   "why": "Worked: #580 release check PASS at 661b1314e24b (taken out of the package exclusions); second readings for #581 entered (48c4692, faf8b6e), gate red on 3 entries for the audit session; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1955 done 2026-12-28T13:11Z: Part A was done earlier by cse_014eaiSdMR1d39zc8BJDZtYD (commit faf8b6e). Part B done 28 Dec 2026: the State's long term care record of every nursing home on M…",
+ "last_verified_action": "ACQ-1949 done 2026-12-28T13:32Z: Not built as a new page: the live guide check-illinois-inspection-records already covers where each kind of record is kept, Care Compare, the violation types a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51712,20 +51740,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe4Kdj7gPcYiqPQZqF",
-   "utc": "2026-12-28T13:26Z",
+   "utc": "2026-12-28T13:32Z",
    "since_utc": "2026-12-28T12:49Z",
    "stock_ready_start": 65,
    "productive_min": 21,
    "deliverables": [
-    "data:private row recECkj4O2ebuwUrx"
+    "data:private row recECkj4O2ebuwUrx",
+    "verification:ops/reviews/live/check-illinois-inspection-records.md",
+    "pr:#582"
    ],
    "time_s": {
-    "tasks": 1443
+    "tasks": 2590
    },
-   "mark_utc": "2026-12-28T13:13:03Z",
+   "mark_utc": "2026-12-28T13:32:10Z",
    "current": {
-    "what": "ACQ-1956",
-    "since_utc": "2026-12-28T13:26Z"
+    "what": "ACQ-1962",
+    "since_utc": "2026-12-28T13:31Z"
    }
   },
   "monitor": {
@@ -62986,9 +63016,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      518,
-     560
+     560,
+     582
     ],
-    "owner_open": 11,
+    "owner_open": 12,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T03:22Z",
     "last_plan_result": "Checked the Search Console query list carried by this session's launch (read 23 Dec, period 23 Nov-20 Dec, older than the 24 Dec read already planned from) against main's slugs and the task history: advance directive form, assisted living cost Evanston, memory care Evanston, IDPH complaint and Bene…",
