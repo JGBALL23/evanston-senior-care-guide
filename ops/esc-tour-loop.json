@@ -747,24 +747,6 @@
    "found_utc": "2026-12-28T16:34Z"
   },
   {
-   "id": "ACQ-1970",
-   "task": "ANSWER TO PUT ON THE WINNETKA PAGE. On 28 Dec 2026 (16:07Z) the Village of Winnetka's police department, social services staff, answered the second request of 24 Dec (em-1224w07) in the Village's thread: the two lines the page gives (the police social worker, quoted from the Village's FAQ; the registration for a person with Alzheimer's who may walk away) are correct, and anyone with a concern about a Winnetka resident, an elderly parent included, can contact the social worker. Add one sentence to /guides/winnetka-who-to-call/ saying that a son or daughter who lives elsewhere can contact the social worker about a parent in Winnetka, attributed as confirmed to the guide by the department's social services staff on 28 December 2026 (no person named), through the guide checks, in a review pull request for the next cut. The office was thanked in the thread at 16:58Z (state.json, A-em-1224w07); nothing was promised, and no further message goes to it after the change.",
-   "workstream": "site",
-   "lane": "build",
-   "source": "followup",
-   "key": "winnetka-social-worker-answer-20261228",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "state.json actions P-em-1224w07 (the answer, 28 Dec 16:07Z) and A-em-1224w07 (the thanks, 16:58Z). The request of 24 Dec asked exactly this and said a line back would let the page say so.",
-   "expected_tour_acquisition_value": "Closes a verification answer the same working day; the page gains a line families of Winnetka residents ask about, confirmed by the office itself.",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (review pull requests; the guide checks)",
-   "done_when": "the sentence stands on the page in a review pull request that passes the guide checks and is named for the next cut; no person is named on the page or in the repository",
-   "found_utc": "2026-12-28T17:07Z"
-  },
-  {
    "id": "ACQ-1971",
    "task": "THREE WORDINGS TO SET RIGHT AFTER PACKAGE #584 (live since 28 Dec 16:32Z). (1) /senior-living-evanston/, the card of Avidor Evanston: 'No care services.' stands under 'Each line below is what the community says about itself', and its site does not print those words: say it in the guide's own voice outside that list, or take the line from what the site prints. (2) The same page, the card of Evanston Senior Redevelopment: 'a preference for people 62 and over and for people with disabilities' where HUD's record says 'Partially elderly handicapped'; the word 'preference' is not in the record: use the record's own term and explain it once. Both are the wording notes of ops/reviews/evanston-directory-580.md. (3) /guides/dementia-behavior-assisted-living-illinois/: the sentence quoted from Medicare ('Days 1-60: After you pay the ... deductible (... in 2027), you pay ...') was not matched by the operator's own fetch on 28 Dec (the page was unchanged in the package): read Medicare's page, and if the words in brackets are not Medicare's own, move them outside the quotation marks. One review pull request, through the guide checks; a second reader for the Evanston page as its rule asks.",
    "workstream": "site",
@@ -814,6 +796,21 @@
    "done_when": "the verdict file stands with a last line naming the full head, and on a pass 586 is out of the excluded list.",
    "status": "ready",
    "found_utc": "2026-12-28T17:16Z"
+  },
+  {
+   "id": "ACQ-1974",
+   "task": "Verify the corrections to winnetka-who-to-call (pull request #587, commit da2ae5c00ad7 on claude/winnetka-social-worker-20261228): the one sentence on the police social worker added from the department's answer of 28 Dec 2026.",
+   "workstream": "site",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:winnetka-who-to-call:da2ae5c00ad7",
+   "priority": 1,
+   "evidence": "commit da2ae5c00ad7 (ACQ-1970); the department's answer is state.json P-em-1224w07",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-28T17:41Z"
   }
  ],
  "completed": [
@@ -50913,6 +50910,34 @@
     "ref": "ops/reviews/family-help-581.md; claude/family-help-gate-20261228 8803717"
    },
    "done_utc": "2026-12-28T16:34Z"
+  },
+  {
+   "id": "ACQ-1970",
+   "task": "ANSWER TO PUT ON THE WINNETKA PAGE. On 28 Dec 2026 (16:07Z) the Village of Winnetka's police department, social services staff, answered the second request of 24 Dec (em-1224w07) in the Village's thread: the two lines the page gives (the police social worker, quoted from the Village's FAQ; the registration for a person with Alzheimer's who may walk away) are correct, and anyone with a concern about a Winnetka resident, an elderly parent included, can contact the social worker. Add one sentence to /guides/winnetka-who-to-call/ saying that a son or daughter who lives elsewhere can contact the social worker about a parent in Winnetka, attributed as confirmed to the guide by the department's social services staff on 28 December 2026 (no person named), through the guide checks, in a review pull request for the next cut. The office was thanked in the thread at 16:58Z (state.json, A-em-1224w07); nothing was promised, and no further message goes to it after the change.",
+   "workstream": "site",
+   "lane": "build",
+   "source": "followup",
+   "key": "winnetka-social-worker-answer-20261228",
+   "priority": 1,
+   "status": "done",
+   "evidence": "state.json actions P-em-1224w07 (the answer, 28 Dec 16:07Z) and A-em-1224w07 (the thanks, 16:58Z). The request of 24 Dec asked exactly this and said a line back would let the page say so.",
+   "expected_tour_acquisition_value": "Closes a verification answer the same working day; the page gains a line families of Winnetka residents ask about, confirmed by the office itself.",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (review pull requests; the guide checks)",
+   "done_when": "the sentence stands on the page in a review pull request that passes the guide checks and is named for the next cut; no person is named on the page or in the repository",
+   "found_utc": "2026-12-28T17:07Z",
+   "result": "Review pull request #587 (claude/winnetka-social-worker-20261228, commit da2ae5c00ad7, cut from main 34c6634) adds one sentence to /guides/winnetka-who-to-call/ under 'The police social worker': the department's social services staff confirmed to this guide on 28 December 2026 that anyone with a concern about a Winnetka resident can contact the social worker, including a son or daughter who lives elsewhere and is worried about a parent in Winnetka. In the guide's own voice, no quotation marks, no person named; the answer was read in Gmail this session (read only). Checks: build 194 URLs; test.js 862/862; check-guides.js 14720/14720; check-citations 14 dead, all HTTP 403 to automated requests, none on this page; quotation checker 35 of 35 found. Independent reader: ACQ-1974 (agent in this session). For the next cut once the reader verifies.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#587"
+   },
+   "sources": [
+    "https://www.villageofwinnetka.org/FAQ.aspx",
+    "state.json P-em-1224w07"
+   ],
+   "done_utc": "2026-12-28T17:42Z"
   }
  ],
  "blocked": [],
@@ -50923,7 +50948,7 @@
   "picked": "none (stock batch fu-1229fh01-07, fu-1230fh08-10 ready; plan partnerships +0; stock township assessor empty)",
   "why": "Worked: 10 funeral-home follow-ups on the new after-death pages for 29-30 Dec; stopped: no-worthwhile-work; resume: a Search Console read after 27 Dec or the #581 merge"
  },
- "last_verified_action": "ACQ-1957 done 2026-12-28T16:34Z: Release check of #581 by a session that built nothing and made neither reading. Received head 04f7a1c (claude/family-help-gate-20261228); one correction commit…",
+ "last_verified_action": "ACQ-1970 done 2026-12-28T17:42Z: Review pull request #587 (claude/winnetka-social-worker-20261228, commit da2ae5c00ad7, cut from main 34c6634) adds one sentence to /guides/winnetka-who-to-call…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52028,9 +52053,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T17:27Z",
+   "utc": "2026-12-28T17:42Z",
    "since_utc": "2026-12-28T17:27Z",
-   "stock_ready_start": 42
+   "stock_ready_start": 42,
+   "current": {
+    "what": "ACQ-1974",
+    "since_utc": "2026-12-28T17:41Z"
+   },
+   "deliverables": [
+    "pr:#587"
+   ],
+   "time_s": {
+    "tasks": 924
+   },
+   "mark_utc": "2026-12-28T17:42:24Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -63443,9 +63479,10 @@
      518,
      560,
      582,
-     583
+     583,
+     587
     ],
-    "owner_open": 13,
+    "owner_open": 14,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-28T15:18Z",
     "last_plan_result": "Read #581's publication gate on head faf8b6e: 3 entries with one reader; one task (ACQ-1968) for their second reading by fresh readers on a new branch. Other build candidates not taken: ACQ-1926's rows wait on the next Search Console read; site links to /help/ wait for #581's merge (ACQ-1959).",
