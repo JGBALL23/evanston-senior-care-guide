@@ -448,6 +448,10 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
                          'https://llcs.dph.illinois.gov/s/facility-lookup'),
+    # 2026-12-28 (ESCG worker ACQ-1949): the same lookup, read for both facility
+    # types (Long Term Care Facility and Assisted Living/Shared Housing).
+    "idph_llcs_lookup_ltc": ('Illinois Department of Public Health \u2014 Facility Lookup (Long Term Care Facility and Assisted Living/Shared Housing Establishment), read 28 Dec 2026',
+                             'https://llcs.dph.illinois.gov/s/facility-lookup'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -3253,7 +3257,7 @@ GUIDES = [
         "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "medicare_choose_nh", "cms_sff_list", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210", "ilcs_nh_3_304_2", "ilcs_nh_3_304_1",
                         "ilcs_nh_aa", "ilcs_nh_a", "ilcs_nh_b", "ilcs_nh_c",
                         "ilcs_al_10", "idph_al_div", "ilcs_al_110", "iac_al_1020",
-                        "ilcs_alz_15", "idph_ltc_report_2025", "hfs_slp"),
+                        "ilcs_alz_15", "idph_ltc_report_2025", "hfs_slp", "idph_llcs_lookup_ltc"),
         "body": [
             ("Start with what each part is licensed as", [
                 "<p>Illinois licenses nursing homes and assisted living under "
@@ -3406,6 +3410,27 @@ GUIDES = [
                 '<a href="/guides/independent-living-evanston/">independent living '
                 "guide</a> explains why.</li>"
                 "</ul>",
+                # 2026-12-28 (ESCG worker ACQ-1949, cse_014eaiSe4Kdj7gPcYiqPQZqF): the
+                # State's Facility Lookup read that day for both facility types; the
+                # page named the list and the quarterly reports but not the lookup.
+                "<p><strong>The state&rsquo;s own record of each license.</strong> "
+                "The Illinois Department of Public Health&rsquo;s "
+                '<a href="https://llcs.dph.illinois.gov/s/facility-lookup">Facility '
+                "Lookup</a> holds a record for each assisted living or shared housing "
+                "establishment and for each long term care facility, the facility "
+                "type a nursing home is listed under. Choose the facility type and a "
+                "county, search, and open the record with View Details. A long term "
+                "care facility&rsquo;s record has tabs for the facility, its "
+                "ownership, its surveys and its license. Its facility tab gives the "
+                "licensed beds by kind, such as skilled nursing, intermediate care "
+                "and sheltered care, and has a field for an Alzheimer&rsquo;s special "
+                "care program. The "
+                "license tab lists each license period with its dates and its status, "
+                "such as Unrestricted or Conditional. The surveys tab lists each "
+                "survey with its date and its type, such as a yearly licensure survey "
+                "or a complaint investigation. If a license period shows a status "
+                "other than Unrestricted, ask the community on your visit what it "
+                "was for and what changed.</p>",
                 "<p>The same steps work anywhere in Illinois. Only the town you search "
                 "for changes.</p>",
             ]),
