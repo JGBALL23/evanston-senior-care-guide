@@ -722,21 +722,6 @@
    "note": "27 Dec 2026, 23:59Z, audit session: UNBLOCKED WITHOUT CHANGING THE WORKER'S SCOPE. The list this task works from is now in row recI8zWu4ML4S4Mxh of the table the worker may use, and its results are written as rows of that same table (that row says how). The other table is the audit session's to keep; the worker does not open it."
   },
   {
-   "id": "ACQ-1933",
-   "task": "DESK READ D. Brief D in row recI8zWu4ML4S4Mxh of the private table 'Strategy (private)'. It follows from desk read C (ACQ-1930), whose counts are in row recH37azG6rcaxw5j. Public records and public pages only: nobody is contacted, no form is filled, reading is not outreach. A host that refuses this environment is recorded and not routed around. Every fact carries its page and the day it was read, and the reader who gathers is not the reader who checks. THE RESULTS GO INTO THE PRIVATE TABLE 'Strategy (private)' AS ROWS, the way row recI8zWu4ML4S4Mxh says, AND NOT INTO THIS REPOSITORY: here the result is a count and nothing else (no list of places, no names of towns, no findings). No other table is opened.",
-   "workstream": "acquisition",
-   "lane": "search",
-   "source": "audit",
-   "key": "desk-read-d-20261227",
-   "priority": 2,
-   "evidence": "The private table, rows recH37azG6rcaxw5j (the result of desk read C) and recI8zWu4ML4S4Mxh (brief D and the audit session's three-search sample of 27 Dec).",
-   "expected_tour_acquisition_value": "Desk read C found the pages a family reaches by a search for a kind of care and a place held by others in every search read. This read says whether another kind of search is open, before any page is built for it.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the brief's three searches are read and classified for every place it names, one of them read again by a second reader, the result stands in one row of the private table with what could not be read, and this task's result gives counts.",
-   "status": "ready",
-   "found_utc": "2026-12-28T00:01Z"
-  },
-  {
    "id": "ACQ-1934",
    "task": "THE OUTREACH MAP, WIDENED. ACQ-1927 found the first-tier pool nearly used up (about 6 in 10 organisations already written to, 3 verification requests found of the 10 asked). Row recT2qzIXtCLXiSmm of the private table 'Strategy (private)' names more places. For those places build the map as it was built before: the classes that planner/stock/choosing_fit puts first (who meets a family while it chooses), each organisation with its public page, its printed general address or 'none printed', and whether a line of a live guide gives a GENUINE reason for a verification request (a line in its own field that it can confirm or correct). NOT ON THE MAP, because the owner holds them: senior living communities, placement advisers, hospital and rehabilitation discharge staff. Prepare a verification request only where that reason is real; the disclosure check and the similarity guard as always; the worker sends nothing; the pace and the stop rules of ops/operator/send-pass.txt are unchanged and no number is set here. The map and the stock go where the earlier ones are, with no sentence about why the places were chosen.",
    "workstream": "acquisition",
@@ -50000,6 +49985,28 @@
    },
    "done_utc": "2026-12-27T23:55Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1933",
+   "task": "DESK READ D. Brief D in row recI8zWu4ML4S4Mxh of the private table 'Strategy (private)'. It follows from desk read C (ACQ-1930), whose counts are in row recH37azG6rcaxw5j. Public records and public pages only: nobody is contacted, no form is filled, reading is not outreach. A host that refuses this environment is recorded and not routed around. Every fact carries its page and the day it was read, and the reader who gathers is not the reader who checks. THE RESULTS GO INTO THE PRIVATE TABLE 'Strategy (private)' AS ROWS, the way row recI8zWu4ML4S4Mxh says, AND NOT INTO THIS REPOSITORY: here the result is a count and nothing else (no list of places, no names of towns, no findings). No other table is opened.",
+   "workstream": "acquisition",
+   "lane": "search",
+   "source": "audit",
+   "key": "desk-read-d-20261227",
+   "priority": 2,
+   "evidence": "The private table, rows recH37azG6rcaxw5j (the result of desk read C) and recI8zWu4ML4S4Mxh (brief D and the audit session's three-search sample of 27 Dec).",
+   "expected_tour_acquisition_value": "Desk read C found the pages a family reaches by a search for a kind of care and a place held by others in every search read. This read says whether another kind of search is open, before any page is built for it.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the brief's three searches are read and classified for every place it names, one of them read again by a second reader, the result stands in one row of the private table with what could not be read, and this task's result gives counts.",
+   "status": "done",
+   "found_utc": "2026-12-28T00:01Z",
+   "result": "Desk read D done. 23 places, 69 searches counted (12 superseded), 690 first-ten places classified; referral sites 328 (47.5%) against 80% in desk read C; by search 73.5% / 46.1% / 23.0%; the guide 0 of 69. One search read again by this session as second reader: same counts. Advertisements and related questions not readable with this search tool. Findings are in the private table, row recYPrNxMucRXBe8t; nothing else here.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "private table row recYPrNxMucRXBe8t"
+   },
+   "lesson": "Searches about a named place's record are far less held by referral sites than town searches; whether a page there is wanted is the owner's (naming hold).",
+   "done_utc": "2026-12-28T00:35Z"
   }
  ],
  "blocked": [],
@@ -50010,7 +50017,7 @@
   "picked": "ACQ-1869 ready (rows 36, 27 built); ACQ-1921 done; ACQ-1922 done; ACQ-1923 done (reopened, fixed); ACQ-1924 done; ACQ-1925 done; ACQ-1926 waiting_on_data; ACQ-1927 done; ACQ-1928 blocked; ACQ-1929 blocked; ACQ-1930 done; ACQ-1931 done (reopened, fixed); ACQ-1932 done",
   "why": "Worked: 2 SSA rule pages built and reader-verified on the publish batch (26 pages), build order 4 first pass, outreach sort with 3 verification requests, brief C read; stopped: no-worthwhile-work; resume: Search Console read, ilga.gov, Airtable scope"
  },
- "last_verified_action": "ACQ-1932 done 2026-12-27T23:55Z: Reader agent checked the two sentences ab6dfcf changed (joint-account section): Treasury reclamation and the bank's death notice now match GN 02408.615 C.1 and…",
+ "last_verified_action": "ACQ-1933 done 2026-12-28T00:35Z: Desk read D done. 23 places, 69 searches counted (12 superseded), 690 first-ten places classified; referral sites 328 (47.5%) against 80% in desk read C; by se…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51115,9 +51122,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDn7vSUmWHKuPBXpv",
-   "utc": "2026-12-28T00:27Z",
+   "utc": "2026-12-28T00:35Z",
    "since_utc": "2026-12-28T00:27Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "current": {
+    "what": "ACQ-1928",
+    "since_utc": "2026-12-28T00:28Z"
+   },
+   "deliverables": [
+    "research_report:private table row recYPrNxMucRXBe8t"
+   ],
+   "time_s": {
+    "tasks": 509
+   },
+   "mark_utc": "2026-12-28T00:35:29Z"
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
