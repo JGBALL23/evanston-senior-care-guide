@@ -78,7 +78,8 @@ export const PLACES = [
    "second reader"
   ],
   "ltc_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ],
   "ltc_read": "2026-12-28"
  },
@@ -164,7 +165,8 @@ export const PLACES = [
   ],
   "sheltered": 26,
   "ltc_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ],
   "ltc_read": "2026-12-28"
  },
@@ -209,7 +211,8 @@ export const PLACES = [
    "second reader"
   ],
   "ltc_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ],
   "ltc_read": "2026-12-28"
  },
@@ -250,8 +253,6 @@ export const PLACES = [
   "own_site_by": [
    "first reader"
   ],
-  "memory_elsewhere": true,
-  "campus_record": "the record of Brandel Health and Rehab, the nursing home on its campus",
   "ltc_by": [
    "first reader"
   ],
@@ -906,7 +907,8 @@ export const PLACES = [
   "last_annual": "2024-10-03",
   "read": "2026-12-28",
   "read_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ],
   "type_in": "Belmont Village G",
   "contact": "https://www.belmontvillage.com/locations/glenview-illinois/",
@@ -945,7 +947,8 @@ export const PLACES = [
   "last_annual": "2023-02-23",
   "read": "2026-12-28",
   "read_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ],
   "type_in": "Arden Courts (N",
   "contact": "https://www.arden-courts.org/communities/northbrook/",
