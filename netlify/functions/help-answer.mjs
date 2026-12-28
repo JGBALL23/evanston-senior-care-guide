@@ -134,8 +134,11 @@ function placeLines(p, today) {
   out.push({ k: "License", v: `${isSheltered(p) ? "sheltered care" : "assisted living"}, ${L.status.toLowerCase()}, ${words(L.from)} to ${words(L.to)}${p.new_holder ? ". Probationary here means a new license holder" : ""}`
     + (ended ? `. That is the record as read on ${words(p.read)}: ask for the license that applies now` : "") });
   const old = p.last_annual && (at(p.read) - at(p.last_annual)) / DAY > 366;
+  /* An old date is not the State's last visit: the lookup lists visits made for other reasons too, and the line says so
+     for every place alike. */
   out.push({ k: "Last yearly State inspection", v: p.last_annual ? words(p.last_annual) + (old ? (isSheltered(p) ? ". Ask whether there has been a later one"
-    : ". Illinois calls for one every year, so ask whether there has been a later one") : "") : "none on the record yet" });
+    : ". Illinois calls for one every year, so ask whether there has been a later one") + ". The State's lookup also lists visits made for other reasons" : "")
+    : "none on the record yet" });
   out.push(p.page ? { k: "Inspection reports", v: "every State visit, and how to open each report", u: SITE + p.page }
     : { k: "Inspection reports", v: "the State's lookup", u: LOOKUP, after: `: type "${p.type_in}" and choose the name` });
   out.push(p.contact ? { k: "Its own site", v: new URL(p.contact).hostname.replace(/^www\./, ""), u: p.contact, own: true } : { k: "Its own site", v: "none found" });

@@ -100,7 +100,8 @@ const an = (over = {}, places = two, today = day) => A.answer(places, { ...base,
   check("the HTML loads nothing and runs nothing", !/<(img|script|iframe|link|style)|src=|on\w+=/i.test(a.html));
   const late = two.filter((p) => p.last_annual && (Date.parse(p.read) - Date.parse(p.last_annual)) / 864e5 > 366);
   const all = an({ care: "unsure", towns: A.TOWNS }).text;
-  check("a yearly inspection more than a year old is said to be, for every place alike", late.length > 0 && (all.match(/ask whether there has been a later one/gi) || []).length === late.length, String(late.length));
+  check("a yearly inspection more than a year old is said to be, for every place alike", late.length > 0 && (all.match(/ask whether there has been a later one/gi) || []).length === late.length
+    && (all.match(/later one\. The State's lookup also lists visits made for other reasons/g) || []).length === late.length, String(late.length));
 }
 {
   const m = an({ pay: ["medicaid"] }), i = m.secs.findIndex((s) => s.h === "Paying"), j = m.secs.findIndex((s) => s.places);
