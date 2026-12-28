@@ -126,8 +126,9 @@ export async function quarantineReport(ctx, store) {
 }
 
 /* Returns the keys removed. Never throws: housekeeping must not be
-   able to break a submission. */
-export async function purgeExpired(ctx, store, now = Date.now()) {
+   able to break a submission. DAYS is the tour form's period; another
+   store passes its own (requests for help: 30 days, find-help.mjs). */
+export async function purgeExpired(ctx, store, now = Date.now(), days = DAYS) {
   if (!ctx) return [];
   const base = blobBase(ctx, store);
   const auth = { authorization: "Bearer " + ctx.token };
@@ -142,9 +143,9 @@ export async function purgeExpired(ctx, store, now = Date.now()) {
     const { blobs = [] } = await listed.json();
     examined = blobs.length;
 
-    if (DAYS > 0) {
+    if (days > 0) {
       for (const b of blobs) {
-        if (!isExpired(b.key, now)) continue;
+        if (!isExpired(b.key, now, days)) continue;
         const res = await fetch(base + "/" + b.key, { method: "DELETE", headers: auth });
         if (res.ok || res.status === 404) removed.push(b.key);
       }
@@ -171,14 +172,14 @@ export async function purgeExpired(ctx, store, now = Date.now()) {
      distinguish "nothing was due" from "the purge is dead". */
   await writePurgeReceipt(ctx, store, {
     lastRunAt: new Date(now).toISOString(),
-    policyDays: DAYS,
+    policyDays: days,
     examined,
     removed: removed.length,
     oldestRemainingDays,
     unreadableDates: unreadable,
-    withinPolicy: DAYS <= 0 || oldestRemainingDays === null
+    withinPolicy: days <= 0 || oldestRemainingDays === null
       ? null
-      : oldestRemainingDays <= DAYS
+      : oldestRemainingDays <= days
   });
 
   if (removed.length) {

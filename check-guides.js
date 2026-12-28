@@ -1366,7 +1366,9 @@ check("the inspection guide tells families to check every place the same way, an
      are held by their own tests (tools/test_*_pdf.py). */
   const MAY = ["app.js", "assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
     "guides/licensed-assisted-living-evanston-idph-list/index.html", "index.html", "privacy.html",
-    "senior-living-evanston/index.html", "sourcing/index.html", "styles.css"]
+    "senior-living-evanston/index.html", "sourcing/index.html", "styles.css",
+    /* The request for help lists every licensed place that fits, in its example too. */
+    "help/index.html"]
     /* 28 Dec 2026: the record pages, one per licensed assisted living place in
        Evanston, name every one of them, the author's workplace included; each
        carries the disclosure (recordPages below holds it). */
@@ -1396,7 +1398,7 @@ check("the inspection guide tells families to check every place the same way, an
   check("the author's job is said in one sentence, once on a page, with the link to the full disclosure", uneven.length === 0, uneven.slice(0, 5).join(", "));
   check("the pages that say it are the ones that list, describe or offer a tour of that community",
     JSON.stringify(sayers.sort()) === JSON.stringify(["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
-      "guides/licensed-assisted-living-evanston-idph-list/index.html", "index.html", "privacy.html", "senior-living-evanston/index.html"].concat(RECORD_PAGES).sort()),
+      "guides/licensed-assisted-living-evanston-idph-list/index.html", "help/index.html", "index.html", "privacy.html", "senior-living-evanston/index.html"].concat(RECORD_PAGES).sort()),
     sayers.join(", "));
   const TOUR_PAGES = ["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html", "index.html"];
   const touring = walkAll(DIST).filter((f) => f.endsWith(".html") && /href="[^"]*(?:tour=|#plan-visit)/.test(read(f)))
@@ -2401,7 +2403,7 @@ if (fs.existsSync(ROUTINE)) {
     navSrc.indexOf('keepalive: true, referrerPolicy: "origin" }') !== -1 &&
     navSrc.indexOf("if (!t || counted || !t.hasAttribute(\"data-own-site\")) { return; }") !== -1 &&
     fs.existsSync(path.join(DIST, "t", "community-click.txt")) &&
-    flat(read(path.join(DIST, "privacy.html"))).indexOf("Following a link from the Evanston list, or from one of its record pages, to a community&rsquo;s own site: one total for all communities, which does not say which one") !== -1);
+    flat(read(path.join(DIST, "privacy.html"))).indexOf("Following a link from the Evanston list, from one of its record pages or from the answer to a request for help, to a community&rsquo;s own site: one total for all communities, which does not say which one") !== -1);
   pages.forEach(({ p, c, h, root }) => {
     const main = h.slice(h.indexOf("<main"), h.indexOf("</main>"));
     const t = strip(main);
@@ -2433,7 +2435,8 @@ if (fs.existsSync(ROUTINE)) {
    Evanston community (/senior-living-evanston/) is a sixth page that is not
    a guide and is listed in the sitemap. */
 check("sitemap has one url per page",
-  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 6 + RECORD_PAGES.length,
+  /* 28 Dec 2026: + 7, the request for help (/help/). */
+  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 7 + RECORD_PAGES.length,
   (sitemap.match(/<url>/g) || []).length + " urls for "
     + SLUGS.length + " guides");
 (function forOrganizations() {

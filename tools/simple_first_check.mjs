@@ -298,12 +298,15 @@ async function main() {
          senior living to become the primary purpose of the business"; "Proceed
          with the homepage"). The h1 now says what the site is for, and the
          first choice is four kinds of care with the six questions as the
-         fifth. The word budgets are unchanged and the new screen fits them. */
+         fifth. The word budgets are unchanged and the new screen fits them.
+         28 Dec 2026: a sixth, the request for help (/help/), stands between
+         them; the budgets are unchanged again and the screen still fits. */
       check("the h1 says what the site is for", (await ev(`document.querySelector('h1').textContent`)).replace(/\s+/g, " ").includes("Find senior living in Evanston"));
       check("the h1 is inclusive, not parent-only", !/\b(parent|mom|dad|mother|father)\b/i.test(await ev(`document.querySelector('h1').textContent`)));
       check("the h1 is on the first screen", (await ev(IN_VIEW("h1"))) === "in", await ev(IN_VIEW("h1")));
       check("the first choice is on the first screen", (await ev(IN_VIEW(".find"))) === "in", await ev(IN_VIEW(".find")));
-      check("the first choice has four kinds of care and the six questions", (await ev(`document.querySelectorAll('.find__opt').length`)) === 5);
+      check("the first choice has four kinds of care, the request for help and the six questions", (await ev(`document.querySelectorAll('.find__opt').length`)) === 6
+        && (await ev(`document.querySelectorAll('.find__opt--help[href="/help/"]').length`)) === 1);
       check("the way to the six questions says what happens next", (await ev(`document.querySelector('.find__opt--unsure').textContent`)).includes("6 questions"));
       check("every choice is at least 56px tall", (await ev(HEIGHTS(".find__opt"))).every((h) => h >= 56), String(await ev(HEIGHTS(".find__opt"))));
       check("the hero offers the three shortcuts", await ev(`!!document.querySelector('.hero__skip a[href="#cost"]') && !!document.querySelector('.hero__skip a[href="#paying-nav"]') && !!document.querySelector('.hero__skip a[href="/?tour=form#plan-visit"]')`));

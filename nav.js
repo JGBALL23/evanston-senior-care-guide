@@ -77,8 +77,9 @@
    referrer's host name; never a path, query or anything personal) onto
    same-site links to the homepage and to other guides.
    Guide pages, the /assisted-living-evanston/ search landing page and
-   (28 Dec 2026) the Evanston list with its record pages only: on the homepage "/#..." links are same-page jumps, and app.js
-   handles its own /? links. A link that already carries a
+   (28 Dec 2026) the Evanston list with its record pages and the request for
+   help (/help/) only: on the homepage "/#..." links are same-page jumps, and app.js
+   handles its own links. A link that already carries a
    tag is left alone, and a broken href never breaks the click.
    12 Dec 2026: ONE EXCEPTION. Nine guides put a
    page tag on the "6 questions" line under the short answer
@@ -90,7 +91,7 @@
    referrer arrival and a direct visit keep the g- tag as before. */
 (function () {
   "use strict";
-  var LANDINGS = ["/guides/", "/assisted-living-evanston/", "/senior-living-evanston/"];
+  var LANDINGS = ["/guides/", "/assisted-living-evanston/", "/senior-living-evanston/", "/help/"];
   function isLanding(p) {
     for (var i = 0; i < LANDINGS.length; i++) {
       if (p.indexOf(LANDINGS[i]) === 0) { return true; }
@@ -117,6 +118,7 @@
     }
   }
   var SOURCE = token();
+  window.ESCG_NOTE = SOURCE || "direct";   // read by help.js for its two counts
 
   /* 28 Dec 2026. ONE TOTAL: A COMMUNITY'S OWN SITE WAS OPENED. The links to
      a community's own site on the Evanston list and its record pages carry

@@ -35016,6 +35016,7 @@ HEAD = """<!DOCTYPE html>
     <div class="wrap">
       <a href="/">Home</a>
       <a href="/senior-living-evanston/">Senior living in Evanston</a>
+      <a href="/help/">Help finding a community</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav">Paying for care</a>
       <a href="/#tour">Tour questions</a>
@@ -38029,6 +38030,11 @@ SOURCING_BODY = [
         "sourced pages and the public office&rsquo;s own page, and it names "
         "the office to confirm with. A question the tools should not answer "
         "goes to the author.</p>",
+        '<p>The answer to a <a href="/help/">request for help finding a '
+        "community</a> is put together automatically from records that AI tools "
+        "read beforehand, each fact twice: the State&rsquo;s record and each "
+        "place&rsquo;s own site. It lists every licensed place that fits and "
+        "ranks none.</p>",
     ]),
     ("Where the facts come from", [
         "<p>Every figure, deadline and eligibility rule in a guide comes from a "
@@ -38109,7 +38115,7 @@ FULL_DISCLOSURE = (
     '<section class="res__block" id="disclosure">\n<h2 class="res__h">Disclosure</h2>\n'
     '<p>Joseph Gonzales, the author of this guide, works at Westminster Place, a '
     'senior living community in Evanston. The organization that runs it also runs '
-    'Ten Twenty Grove in Evanston.</p>\n'
+    'Ten Twenty Grove in Evanston and Lake Forest Place in Lake Forest.</p>\n'
     '<ul class="res__list">\n'
     '<li>Every community of a kind is listed by the same rules: in alphabetical order, with '
     'the same facts from the same sources, without a ranking or a recommendation. '
@@ -38491,6 +38497,8 @@ def build_sitemap():
     # 25 Dec 2026, front-door proposal: the page of every Evanston community.
     # Its date is the day its records were last read (data/evanston-communities.json).
     urls.append((SITE + "/senior-living-evanston/", "0.9", "monthly", "2026-12-28"))
+    if os.path.isfile("help/index.html"):
+        urls.append((SITE + "/help/", "0.9", "monthly", "2026-12-28"))
     # The record pages of the licensed assisted living places; the date is the
     # day the State's record was read (data/evanston-records.json).
     urls += [(SITE + "/" + p[:-len("index.html")], "0.6", "monthly", "2026-12-28") for p in RECORD_PAGES]
@@ -38552,7 +38560,9 @@ SHARED_ASSETS = ["styles.css", "app.js", "assessment.js", "nav.js",
                  "assisted-living-evanston/index.html",
                  # 25 Dec 2026, front-door proposal (owner's review): the page
                  # of every Evanston community, written by tools/build_hub.py.
-                 "senior-living-evanston/index.html"]
+                 "senior-living-evanston/index.html",
+                 # the request for help and its script (tools/build_help.mjs)
+                 "help/index.html", "help.js"]
 # 28 Dec 2026: one page per licensed assisted living place in Evanston,
 # written by tools/build_records.py from data/evanston-records.json.
 RECORD_PAGES = (["senior-living-evanston/%s/index.html" % p["slug"] for p in
@@ -38604,7 +38614,8 @@ def write_beacons():
     and nobody has to remember."""
     src = (io.open("app.js", encoding="utf-8").read() + "\n" +
            io.open("paying-nav.js", encoding="utf-8").read() + "\n" +
-           io.open("nav.js", encoding="utf-8").read())
+           io.open("nav.js", encoding="utf-8").read() + "\n" +
+           (io.open("help.js", encoding="utf-8").read() if os.path.isfile("help.js") else ""))
     names = set(re.findall(r'"/t/([a-z0-9-]+)\.txt"', src))
     for lvl in BEACON_LEVELS:
         names.add("result-" + lvl)

@@ -82,11 +82,12 @@ const SOURCE = channel();
    ref and a same-site referrer, and a family who arrived from a tagged
    post is counted as "direct" at the form view and the submission.
    Only the same short, sanitised token is carried (never the referrer
-   URL or anything personal), only on same-site /? links, only when the
+   URL or anything personal), only on same-site /? links and the links to the
+   request for help (/help/), only when the
    visitor arrived tagged, and never over a tag the link already has. */
 document.addEventListener("click", (event) => {
   if (SOURCE === "direct") return;
-  const link = event.target.closest && event.target.closest('a[href^="/?"]');
+  const link = event.target.closest && event.target.closest('a[href^="/?"], a[href^="/help/"]');
   if (!link) return;
   try {
     const url = new URL(link.getAttribute("href"), window.location.origin);
@@ -988,6 +989,10 @@ function renderResult() {
         <p class="local__all"><a href="/senior-living-evanston/#${HUB_ANCHOR[level.id] || ""}">Looking
           for ${esc(level.name.toLowerCase())} in Evanston? See the places</a>: in
           alphabetical order, with the same facts for each one.</p>
+        ${level.id === "assisted" || level.id === "memory" ? `<p class="local__all"><a
+          href="/help/?care=${level.id}">Looking in other towns too, or comparing
+          prices?</a> Say which towns and what monthly range, and see every
+          licensed place that fits.</p>` : ""}
       </section>
 
       ${tourRow(`
