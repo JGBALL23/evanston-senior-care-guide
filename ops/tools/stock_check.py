@@ -62,6 +62,33 @@ def outgoing(item):
     return '\n\n'.join(blocks) if blocks else None
 
 
+# Words that belong to an offer or an arrangement. The default line is taken out before they are looked for.
+COMMERCIAL = re.compile(r"\b(refer(?:s|red|ral|rals|ring)?|fees?|commissions?|compensat\w*|partner\w*|agreements?|contracts?|"
+                        r"sponsor\w*|advertis\w*|pay(?:s|ing|ment|ments)?|paid|leads?|move-ins?|tours?|vacanc\w*|availability|"
+                        r"discounts?|offers?|recommend\w*|clients?)\b", re.I)
+OWN_PLACES = re.compile(r"westminster", re.I)      # the author's own workplace is never written to; its sister places: private table
+
+
+def community_problems(i, body, D):
+    """A message to a senior living community (private table, row recPtNEVHQBZsCpJb): the only kind that may be ready is a
+    request to check a line that a public record gives about that community. It is a material text (it says where the author
+    works, in the policy's sentence), it links the page its line stands on, and nothing in it is commercial."""
+    out = []
+    if i.get('credibility_rule') != 'resource verification request' or i.get('version') != 'verify':
+        return ["a message to another senior living community that is not a request to check a public-record line: that stays on "
+                "hold (private table, row recPtNEVHQBZsCpJb)"]
+    if OWN_PLACES.search((i.get('org') or '') + ' ' + (i.get('send_to') or '')): out.append('the author never writes to his own workplace')
+    if i.get('type') != 'email_draft': out.append("a community check is an email to an address the place prints; its sales forms are not used")
+    if not i.get('send_to_page'): out.append('send_to_page is missing: the page that prints the address')
+    if not i.get('line_on'): out.append('line_on is missing: the page the line stands on')
+    if not i.get('material'): out.append("material is not set: a message to a community says where the author works")
+    if body is None: return out + ['the text was not found, so it was not checked']
+    out += D.check(body, 'email', False, True, i.get('line_on'))
+    m = COMMERCIAL.search(D._norm(body).replace(D.DEFAULT, ''))
+    if m: out.append('a word of an offer or an arrangement in a community check: ' + m.group(0))
+    return out
+
+
 def main():
     until = sys.argv[sys.argv.index('--until') + 1] if '--until' in sys.argv else '9999'
     quotes = '--quotes' in sys.argv
@@ -97,7 +124,8 @@ def main():
         out.append(r)
     # Every text that is ready to go (a post, an email, a form message, a reply) is a general text: it does not name
     # Westminster Place, carries no employment sentence and links no tour request (ops/operator/disclosure_check.py).
-    # A message to another senior living community is never 'ready': that class stays on hold.
+    # A message to another senior living community is 'ready' only as a request to check a public-record line
+    # (community_problems below); every other message of that class stays on hold.
     sys.path.insert(0, os.path.join(ROOT, 'ops', 'operator'))
     import disclosure_check as D
     KIND = {'post_text': 'fb', 'email_draft': 'email', 'form_message': 'form', 'reply_draft': 'reply',
@@ -115,7 +143,7 @@ def main():
             probs = [p for p in D.check(body, KIND[i['type']], i.get('credibility'), False, i.get('line_on'))
                      if 'employ' in p or 'tour request' in p or 'Westminster' in p]
         if i.get('class') == 'senior living community':
-            probs.append("a message to another senior living community is marked ready: that class stays on hold (private table, row reclrKtKCPQDEom7D)")
+            probs = community_problems(i, body, D)
         if probs:
             r = seen.get(i.get('tag'))
             if r is None:

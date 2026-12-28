@@ -701,7 +701,7 @@
    "source": "audit",
    "key": "inspection-record-guides-20261228",
    "priority": 1,
-   "evidence": "Desk read D (private row recYPrNxMucRXBe8t): referral sites hold 23.0% of first-ten places for 'inspection report' and 46.1% for 'complaints' against 80% for town searches; one publisher prints the State's assisted living inspection data. A read by a tool that is not Google's own page: a hypothesis to test with a live page.",
+   "evidence": "Desk read D (private row recYPrNxMucRXBe8t): referral sites hold 23.0% of first-ten places for 'inspection report' and 46.1% for 'complaints' against 80% for town searches; a read by a tool that is not Google's own page. GOOGLE'S OWN DATA, read 28 Dec through Make (Search Console, 28 Nov to 25 Dec): queries on the State's lookup and complaints stand far nearer the first page than town searches: 'idph complaint hotline' 12.9, 'idph report' 14.3, 'idph complaint form' 16.3, 'idph complaint lookup' 19.6 (18 impressions, 1 click), against about 69 for searches with Evanston in them. So the guide should answer those words plainly: what the IDPH facility lookup is and how to use it. FACTS CHECKED 28 DEC, FOR BOTH PARTS: (a) in the lookup, typing the first letters under Facility Name opens a list of names, and choosing one opens its record; pressing Search with part of a name answers 'No Results!' even for a licensed place; (b) two entries can carry one name: an earlier license holder ('Inactive - CHOW') or the nursing home of the same community; (c) Surveys tab: 'View 2567' opens the State's report and 'View 2567/POC' the plan of correction; (d) 77 Ill. Adm. Code 295.1050 defines Type 1, 2 and 3 violations, 295.1070 the yearly unannounced visit and the statement of correction within 15 days, 295.2050 the 24-hour report of a serious incident; (e) A CORRECTION FOR THE LIVE LIST: it says no explanation of the unit fields was found. 'Floating' is explained by law: 210 ILCS 9/32 and 77 Ill. Adm. Code 295.1110 (the license covers a set number of apartments and can move from one to another; services only in an apartment licensed at the time). 'Permanent' was not found explained.",
    "expected_tour_acquisition_value": "The test of the inspection-record searches that needs no new kind of page: impressions and clicks for these queries are read in Search Console from the day the pages are live.",
    "executor": "worker (research and preparation only)",
    "done_when": "the guide is a checked draft in a publish batch and the addition to the live guide is a review pull request, each with its sources read that day.",
@@ -725,16 +725,16 @@
   },
   {
    "id": "ACQ-1951",
-   "task": "PREPARE AS REVIEW DRAFTS: (a) the Evanston directory cut again on today's main; (b) ONE page on a single establishment's public record, as the sample of its kind. The brief, and what happens with the drafts, are in the private table 'Strategy (private)', row recDm5qTr0qF63TO9 ('Next step', FOR THE WORKER; 'Evidence', H1), with the register described in row recT2qzIXtCLXiSmm. Draft pull requests only, kept out of every package; nothing is published by this task and nobody is contacted. Every fact from a public record, read by two readers, with the day it was read; never ranked, no adjectives, the same shape for every place. No further record page is built until that row says so.",
+   "task": "SECOND READING OF THE REVIEW DRAFT #580, NO CHANGE TO ITS PAGES. The directory and the record pages were built on 28 Dec as draft pull request #580 (kept out of every package). For each of the four record pages read the State's facility lookup again and compare, field by field: license status and dates, license holder, units, program, every visit since 1 January 2025 (day, reason, whether a document is posted), and for the three with a nursing home the State's bed counts and Medicare's line. Then read the 16 cards of the list the same way against the source each one names, the communities' own sites included (those were last read on 20 December). HOW TO READ THE LOOKUP: type the first letters under Facility Name and choose the name from the list that opens; pressing Search with part of a name answers 'No Results!' even for a licensed place; two entries can carry one name (an earlier license holder, or the nursing home). Result: a row of the private table titled 'SECOND READING OF #580: 28 Dec' with each difference, or 'none'; the audit session corrects the draft. Never copy a person's name. Nothing is published by this task.",
    "workstream": "acquisition",
    "lane": "build",
    "source": "audit",
    "key": "community-pages-for-review-20261228",
    "priority": 1,
-   "evidence": "Desk read D (private row recYPrNxMucRXBe8t): searches for a named place and its inspection record are far less held by referral sites than town searches. Private row recDm5qTr0qF63TO9.",
-   "expected_tour_acquisition_value": "A family that is choosing searches a place by name; a page on its public record is the one kind of search the national sites do not hold, and the directory is what the request for help will answer from.",
+   "evidence": "Draft pull request #580. The license fields were read by two readers on 28 Dec and agree on all 30 records of the service area; the visit lists and the nursing homes' State records were read once.",
+   "expected_tour_acquisition_value": "The list and the record pages answer the searches of a family that is choosing; one wrong field about a named place would cost more than the pages can earn.",
    "executor": "worker (research and preparation only)",
-   "done_when": "one draft pull request with the directory and one with the sample record page exist, each fact read twice, both named in a result row of the private table so that one link can be shown to the owner.",
+   "done_when": "every field of the four record pages and the 16 cards has a second reading, and the differences stand in a result row of the private table.",
    "status": "ready",
    "found_utc": "2026-12-28T03:45Z"
   },
@@ -767,6 +767,51 @@
    "done_when": "PR #307 shows mergeable_state clean, or its source conflict is named for the package.",
    "status": "ready",
    "found_utc": "2026-12-28T03:58Z"
+  },
+  {
+   "id": "ACQ-1954",
+   "task": "BUILD, AS A DRAFT PULL REQUEST ON TOP OF #580: one total of the clicks from the Evanston list and the record pages to a community's own site. One beacon file for all of them ('community-click'), sent once per visit by the links marked for it, without the community's name, the page's name or any identifier of the visitor; one plain sentence in the counting paragraph of the privacy notice that says so; the checks that hold both. It goes live only together with #580 and is kept out of every package until then.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "community-click-total-20261228",
+   "priority": 2,
+   "evidence": "The list sends a family to a community's own contact page, and today nothing counts that step: nav.js, the only script on those pages, sends no beacon. The present beacons are static files under /t/ counted from the host's totals.",
+   "expected_tour_acquisition_value": "The only measure of whether families that reach the list take the next step; without it the list's effect cannot be read.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a draft pull request on #580's branch counts the click as one total, the privacy notice says it in one sentence, and all suites pass.",
+   "status": "ready",
+   "found_utc": "2026-12-28T06:24Z"
+  },
+  {
+   "id": "ACQ-1955",
+   "task": "READ THE STATE'S LONG TERM CARE RECORD OF EACH NURSING HOME IN THE SERVICE AREA (those on Medicare's list in the private table of communities; Evanston's eight are done): beds licensed as skilled nursing, intermediate care and sheltered care; whether the record lists an Alzheimer's Special Care Program; license dates; facility status. Same lookup, facility type Long Term Care Facility; choose the name from the list that opens while typing. No person's name is copied. Result as a row of the private table titled 'LONG TERM CARE RECORDS: 28 Dec', one line per home; the audit session copies it into the table of communities.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "ltc-state-records-20261228",
+   "priority": 2,
+   "evidence": "Read 28 Dec for Evanston: two of eight homes hold sheltered care beds (a State license for personal care that the assisted living record does not show), and one lists an Alzheimer's program that is not on its assisted living record. So a family that looks only at the assisted living record misses part of what a campus offers.",
+   "expected_tour_acquisition_value": "Every answer to a family and every list page rests on which license covers which rooms; today that is known for Evanston only.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each nursing home of the service area has its State beds by kind, the program field and the license dates in the result row, with the day read.",
+   "status": "ready",
+   "found_utc": "2026-12-28T06:24Z"
+  },
+  {
+   "id": "ACQ-1956",
+   "task": "A GUIDE: WHAT 'SHELTERED CARE' IS IN ILLINOIS, AND HOW IT DIFFERS FROM ASSISTED LIVING AND A NURSING HOME. For a family that is shown an apartment described as assisted living and finds no assisted living license for it. From the law and the rules, opened that day: the Nursing Home Care Act's definition (210 ILCS 45/1-124: maintenance and personal care), 77 Ill. Adm. Code 330, the Assisted Living and Shared Housing Act and 77 Ill. Adm. Code 295; where each license shows in the State's lookup; who inspects and how often; who can pay; what to ask on a visit ('which license covers this apartment?'). No community is named. First look for people's own words for it on a results page; if nobody asks it in any form, fold the answer into the guide on the levels of care and say so.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "sheltered-care-guide-20261228",
+   "priority": 2,
+   "evidence": "No live guide contains the words 'sheltered care' (searched 28 Dec in build-guides.py). Two of Evanston's eight long term care records list such beds, 39 and 51.",
+   "expected_tour_acquisition_value": "A question that comes up exactly while a family compares places, which the referral sites' pages seen so far do not explain (unverified: check on a results page).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a checked draft in a publish batch, or a short addition to the levels-of-care guide with the reason a page of its own was not warranted.",
+   "status": "ready",
+   "found_utc": "2026-12-28T06:24Z"
   }
  ],
  "completed": [
@@ -62615,7 +62660,8 @@
     438,
     439,
     546,
-    577
+    577,
+    580
    ],
    "superseded": [
     90,
