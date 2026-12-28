@@ -188,6 +188,82 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    # A nursing home as Social Security payee (ESCG worker ACQ-1869, row 27, 27 Dec 2026).
+    "ssa_poms_gn_00502_001": ('SSA POMS GN 00502.001 \u2014 Capability determination and representative payee payment overview',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502001'),
+    "ssa_poms_gn_00502_105": ('SSA POMS GN 00502.105 \u2014 Preferred representative payee order of selection charts',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502105'),
+    "ssa_poms_gn_00502_135": ('SSA POMS GN 00502.135 \u2014 Representative payee applicant is a creditor',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502135'),
+    "ssa_poms_gn_00502_130": ('SSA POMS GN 00502.130 \u2014 Factors to consider in evaluating payee applicants',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502130'),
+    "ssa_poms_gn_00502_114": ('SSA POMS GN 00502.114 \u2014 Representative payee responsibilities and duties',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502114'),
+    "ssa_poms_gn_00502_113": ('SSA POMS GN 00502.113 \u2014 Interviewing the payee applicant',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0200502113'),
+    # Social Security payment after a parent died (ESCG worker ACQ-1869, row 36, 27 Dec 2026).
+    "ssa_poms_gn_02408_650": ('SSA POMS GN 02408.650 \u2014 Title II beneficiary receiving EFT payments dies after the end of the month but before the payment date',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0202408650'),
+    "ssa_poms_nl_00711_115": ('SSA POMS NL 00711.115 \u2014 Underpayment paragraphs (no payment due for month of death)',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0900711115'),
+    "ssa_poms_gn_02408_615": ('SSA POMS GN 02408.615 \u2014 Automated EFT reclamation requests and exclusions',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0202408615'),
+    "ssa_poms_gn_02408_005": ('SSA POMS GN 02408.005 \u2014 Check stop-payments in non-entitlement due to death situations',
+                              'https://secure.ssa.gov/poms.nsf/lnx/0202408005'),
+    # Cook County senior exemption after a parent dies (ESCG worker ACQ-1869, 27 Dec 2026).
+    "ccao_senior_exemption": ("Cook County Assessor\u2019s Office \u2014 Senior Exemption",
+                              "https://www.cookcountyassessoril.gov/senior-citizen-exemption"),
+    "ccao_senior_freeze": ("Cook County Assessor\u2019s Office \u2014 Senior Freeze Exemption",
+                           "https://www.cookcountyassessoril.gov/senior-freeze-exemption"),
+    # A deceased parent's medical records (ESCG worker ACQ-1869, 27 Dec 2026).
+    "ilcs_735_5_8_2001_5": ('735 ILCS 5/8-2001.5 \u2014 Authorization for release of a deceased patient\u2019s records',
+                            'https://ftp.ilga.gov/ILCS/Ch%200735/Act%200005/073500050K8-2001.5.html'),
+    "ilcs_735_5_8_2001": ('735 ILCS 5/8-2001 \u2014 Examination of health care records',
+                          'https://ftp.ilga.gov/ILCS/Ch%200735/Act%200005/073500050K8-2001.html'),
+    # Who decides burial or cremation (ESCG worker ACQ-1869, 27 Dec 2026).
+    "ilcs_755_65_5": ('755 ILCS 65/5 \u2014 Disposition of Remains Act: right to control disposition; priority',
+                      'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K5.html'),
+    "ilcs_755_65_20": ('755 ILCS 65/20 \u2014 Disposition of Remains Act: duties of authorized agent',
+                       'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K20.html'),
+    "ilcs_755_65_40": ('755 ILCS 65/40 \u2014 Disposition of Remains Act: directions by decedent',
+                       'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K40.html'),
+    "ilcs_755_65_50": ('755 ILCS 65/50 \u2014 Disposition of Remains Act: disputes',
+                       'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K50.html'),
+    "ilcs_755_65_30": ('755 ILCS 65/30 \u2014 Disposition of Remains Act: prohibition of cremation; written instructions',
+                       'https://ftp.ilga.gov/ILCS/Ch%200755/Act%200065/075500650K30.html'),
+    # Ported from drafts with illinois-senior-property-tax-deferral-moving (ESCG worker ACQ-1890, 27 Dec 2026).
+    "idor_pio64": ('Illinois Department of Revenue \u2014 Senior Citizens Real Estate Tax Deferral Program FAQs (PIO-64, November 2025)',
+                   'https://tax.illinois.gov/research/publications/pio-64.html'),
+    "idor_sctd_info": ('Illinois Department of Revenue \u2014 Senior Citizens Real Estate Tax Deferral Program Information (forms)',
+                       'https://tax.illinois.gov/localgovernments/localtaxallocation/sctd-info.html'),
+    # Nursing home staffing hours and nurses at night (ESCG worker ACQ-1869, 27 Dec 2026).
+    "il_77iac_300_1230": ('77 Ill. Adm. Code 300.1230 \u2014 Direct Care Staffing (IDPH rule for skilled nursing and intermediate care facilities)',
+                          'https://ftp.ilga.gov/JCAR/AdminCode/077/077003000F12300R.html'),
+    # Spouse at home asking for more (ESCG worker ACQ-1869, 27 Dec 2026).
+    "il_89iac_120_379": ('89 Ill. Adm. Code 120.379 \u2014 Provisions for the Prevention of Spousal Impoverishment (HFS rule)',
+                         'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03790R.html'),
+    # Ported from drafts with medicare-hospice-stop-switch-discharge (ESCG worker ACQ-1890, 27 Dec 2026).
+    "m_hospice_booklet": ('Medicare.gov \u2014 Medicare Hospice Benefits (CMS Product No. 02154, March 2026)',
+                          'https://www.medicare.gov/publications/02154-medicare-hospice-benefits.pdf'),
+    # Ported from drafts with illinois-veterans-home-cost-eligibility (ESCG worker ACQ-1890, 27 Dec 2026).
+    "idva_homes_main": ('Illinois Department of Veterans Affairs \u2014 Veterans\u2019 Homes (eligibility and cost of care)',
+                        'https://veterans.illinois.gov/services-benefits/homes.html'),
+    "idva_homes_application": ('Illinois Department of Veterans Affairs \u2014 Application for Admission to an Illinois Veterans\u2019 Home (form 26-1803, 06/26)',
+                               'https://veterans.illinois.gov/content/dam/soi/en/web/veterans/documents/2026Admission%20Application.pdf'),
+    # Ported from drafts with polst-nursing-home-illinois-honored (ESCG worker ACQ-1890, 27 Dec 2026).
+    "idph_polst_individuals": ('Illinois Department of Public Health \u2014 POLST Guidance for Individuals',
+                               'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives/polst-guidance-individuals.html'),
+    # Ported from drafts with long-term-care-hospital-ltch-medicare (ESCG worker ACQ-1885, 27 Dec 2026).
+    "m_ltch": ('Medicare.gov \u2014 Long-term care hospital services',
+               'https://www.medicare.gov/coverage/long-term-care-hospitals'),
+    # Ported from drafts with nursing-home-snf-abn-medicare-notice (ESCG worker ACQ-1885, 27 Dec 2026).
+    "cms_snf_abn": ('CMS \u2014 FFS SNF ABN (Skilled Nursing Facility Advance Beneficiary Notice of Non-coverage)',
+                    'https://www.cms.gov/medicare/forms-notices/beneficiary-notices-initiative/ffs-snf-abn'),
+    "cms_snf_abn_form": ('CMS \u2014 Form CMS-10055 (2024), Skilled Nursing Facility Advance Beneficiary Notice of Non-coverage (fillable PDF)',
+                         'https://www.cms.gov/files/document/snf-abn-cms-10055-fillable-pdf.pdf'),
+    # Ported from drafts with hospital-observation-status-medicare-nursing-home (ESCG worker ACQ-1885, 27 Dec 2026).
+    "m_hosp_status": ('Medicare.gov \u2014 Inpatient or outpatient hospital status affects your costs',
+                      'https://www.medicare.gov/what-medicare-covers/what-part-a-covers/inpatient-or-outpatient-hospital-status'),
     # senior-parent-snap-illinois (26 Dec 2026, ESCG worker ACQ-1834): IDHS's own SNAP pages, read 26 Dec 2026.
     "idhs_snap": ('Illinois DHS \u2014 Supplemental Nutrition Assistance Program (SNAP)',
                   'https://www.dhs.state.il.us/page.aspx?item=30357'),
@@ -35190,6 +35266,2326 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "hospital-observation-status-medicare-nursing-home",
+        "reviewed": "2026-12-27",
+        "title": "Parent 'Under Observation' in the Hospital? Medicare's 3-Day SNF Rule",
+        "h1": "My parent is in the hospital 'under observation'. Will Medicare pay for a nursing home afterwards?",
+        "desc": ("Observation nights are outpatient care and do not count toward the 3 inpatient days Original Medicare needs to cover a skilled nursing facility. What to ask."),
+        "intent": "observation status medicare three day rule 3 day inpatient stay skilled nursing facility nursing home rehab not covered moon notice outpatient hospital parent",
+        "bridge": ("Counting hospital days settles who pays for rehab; it does not settle whether a "
+                   "nursing home, rehab at home or another setting is the right next place for your parent."),
+        "answer": ("<strong>Only days as an admitted inpatient count.</strong> Original Medicare covers "
+                   "skilled nursing facility care only after a &ldquo;qualifying inpatient hospital "
+                   "stay&rdquo;, which Medicare.gov defines as at least 3 days in a row as an inpatient, "
+                   "counted from the day of admission and not including the day of discharge, unless your "
+                   "parent&rsquo;s doctor participates in an Accountable Care Organization (ACO) approved for a "
+                   "3-day rule waiver. It says: "
+                   "&ldquo;Time you spend at the hospital under observation or in the emergency room "
+                   "before you're admitted doesn't count toward the 3-day qualifying inpatient hospital "
+                   "stay, even if you're there overnight.&rdquo; So ask each day whether your parent is "
+                   "an inpatient or an outpatient. A Medicare Advantage plan may waive the 3 days; ask "
+                   "the plan."),
+        "sources": srcs("m_hosp_status", "msnf", "mappeal_status_change", "mappeal_status_past"),
+        "body": [
+            ("Inpatient or observation: the doctor's order decides", [
+                "<p>Medicare.gov puts it plainly: &ldquo;You're an inpatient starting when you're "
+                "formally admitted to the hospital with a doctor's order. The day before you're "
+                "discharged is your last inpatient day.&rdquo; Without that order your parent is an "
+                "outpatient, and Medicare.gov says that holds for emergency department care and "
+                "observation services, &ldquo;even if you spend the night in the hospital.&rdquo;</p>",
+                "<p>It describes observation as hospital outpatient services your parent gets while "
+                "the doctor decides whether to admit them as an inpatient or send them home, in the "
+                "emergency department or another part of the hospital. A regular hospital bed does "
+                "not settle it: &ldquo;Remember, even if you stay overnight in a regular hospital "
+                "bed, you might be an outpatient.&rdquo;</p>",
+            ]),
+            ("How the 3 days are counted", [
+                "<p>Medicare.gov says Medicare covers care in a skilled nursing facility (SNF) only "
+                "after a medically necessary inpatient hospital stay &ldquo;of at least 3 days in a "
+                "row (starting the day you were admitted as an inpatient, but not including the day "
+                "you leave the hospital).&rdquo; Nights in observation or in the emergency room "
+                "before the admission do not count, even overnight.</p>",
+                "<p>So the count starts on the day of the admission order, not the day your parent "
+                "arrived at the hospital. The other conditions Medicare.gov lists still apply as well: Part A with days left "
+                "in the benefit period, entering the SNF within a short time (generally 30 days) of "
+                "leaving the hospital, a doctor&rsquo;s decision that daily skilled care is needed, "
+                "a Medicare-certified SNF, a need for skilled care for a condition that was also "
+                "treated during the qualifying hospital stay, or a new condition that started while "
+                "getting SNF care for it, and a need for skilled nursing care or therapy to improve or "
+                "maintain the current condition, or to prevent or delay it from getting worse. "
+                "Medicare.gov adds: &ldquo;Always ask your doctor or "
+                "hospital staff if Medicare will cover your SNF stay.&rdquo;</p>",
+            ]),
+            ("Ask every day, and read the MOON", [
+                "<p>Medicare.gov&rsquo;s advice for each day of the stay: &ldquo;Each day you have to "
+                "stay, you or your caregiver should ask the hospital and/or your doctor, a hospital "
+                "social worker, or a patient advocate if you're an inpatient or outpatient.&rdquo; "
+                "Write down the answer and the date, and ask on which day the admission order was "
+                "written.</p>",
+                "<p>The written notice is the Medicare Outpatient Observation Notice (MOON). "
+                "Medicare.gov says: &ldquo;The hospital must give you this notice if you're getting "
+                "outpatient observation services for more than 24 hours.&rdquo; It explains why your "
+                "parent is an outpatient getting observation services and how that may affect what "
+                "they pay in the hospital and for care after they leave.</p>",
+            ]),
+            ("If the hospital changes inpatient to observation", [
+                "<p>That is a different situation from never being admitted. On its page for appeals "
+                "in Original Medicare, Medicare.gov says that if your parent has Original Medicare, "
+                "was hospitalized on or after February 14, 2025, was admitted as an "
+                "inpatient, and the status was changed to &ldquo;outpatient getting observation "
+                "services&rdquo; during the stay, they have the right to ask for a fast appeal, and "
+                "should get a &ldquo;Medicare Change of Status Notice (CMS-10868)&rdquo; before "
+                "leaving: &ldquo;If you don't get this notice, ask for it.&rdquo; The appeal goes to "
+                "the Beneficiary and Family Centered Care Quality Improvement Organization "
+                "(BFCC-QIO) named on the notice, which Medicare.gov says decides about 2 days after "
+                "the appeal is filed. It says it is best to appeal while still in the hospital, and "
+                "that appeal rights remain after leaving. Medicare.gov does not say this appeal applies "
+                "to a Medicare Advantage or other Medicare health plan; if your parent is in one, ask "
+                "the plan how to appeal the change. The steps are in "
+                "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the Medicare "
+                "fast appeal guide</a>.</p>",
+                "<p>For older stays in Original Medicare, where your parent was admitted as an inpatient "
+                "between January 1, 2009 and February 13, 2025, the status was changed to outpatient, "
+                "and the other conditions Medicare.gov lists are met, Medicare.gov says the 365-day period for filing new "
+                "retrospective appeals ended on January 2, 2026, and that later requests are denied "
+                "unless good cause for filing late is shown.</p>",
+            ]),
+            ("When the 3 days may not be needed", [
+                "<p>Medicare.gov names two cases. Your parent &ldquo;may not need a 3-day minimum "
+                "inpatient hospital stay&rdquo; if their doctor participates in an Accountable Care "
+                "Organization (ACO) approved for a &ldquo;Skilled Nursing Facility 3-Day Rule "
+                "Waiver.&rdquo; And &ldquo;Medicare Advantage Plans may also waive the 3-day minimum "
+                "inpatient hospital stay&rdquo;: if your parent has one, call the plan. Medicare.gov "
+                "also says that with a Medicare Advantage plan, hospital costs and coverage may be "
+                "different from the rules above.</p>",
+            ]),
+            ("If there is no qualifying stay", [
+                "<p>Medicare.gov&rsquo;s suggestion is to ask whether care can be given in another "
+                "setting, such as home health care, or whether another program, such as Medicaid or "
+                "veterans&rsquo; benefits, can cover the SNF care. On this site: "
+                "<a href=\"/guides/medicare-home-health-care/\">Medicare home health care</a>, "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois Medicaid for "
+                "long-term care</a> and "
+                "<a href=\"/guides/va-nursing-home-and-respite-care/\">VA nursing home and respite "
+                "care</a>. If the discharge plan itself looks unsafe, see "
+                "<a href=\"/guides/hospital-discharge-not-safe-to-go-home/\">when the hospital says "
+                "a parent can go home and you disagree</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-snf-abn-medicare-notice",
+        "reviewed": "2026-12-27",
+        "title": "The Nursing Home Gave Us an 'SNF ABN': What It Means, the 3 Options",
+        "h1": "The nursing home wants us to sign a 'Skilled Nursing Facility Advance Beneficiary Notice'. What is it, and do we have to pay?",
+        "desc": ("The SNF ABN (CMS-10055) says Original Medicare may not pay for care the nursing home plans to keep giving. Its 3 options and how to keep the right to appeal."),
+        "intent": "snf abn skilled nursing facility advance beneficiary notice cms-10055 medicare may not pay nursing home rehab ending sign option 1 option 2 option 3 appeal custodial care",
+        "bridge": ("Choosing an option on the notice settles who pays for now; it does not settle what "
+                   "kind of care your parent needs next."),
+        "answer": ("<strong>It is the nursing home&rsquo;s opinion, not Medicare&rsquo;s decision.</strong> "
+                   "CMS says skilled nursing facilities must give people with Original Medicare a notice "
+                   "&ldquo;in order to transfer potential financial liability&rdquo; before they provide "
+                   "care Medicare may not pay for because it is not medically reasonable and necessary, "
+                   "or custodial care; for Part A care that notice is the SNF ABN, and for Part B care "
+                   "it is a different form, the ABN (CMS-R-131). The form itself says: &ldquo;This notice gives our "
+                   "opinion, not an official Medicare decision.&rdquo; Signing means your parent received "
+                   "it, and one of three options must be checked. Only Option 1 has Medicare billed for an "
+                   "official decision that can be appealed."),
+        "sources": srcs("cms_snf_abn", "cms_snf_abn_form"),
+        "body": [
+            ("What the notice is, and who gets it", [
+                "<p>CMS&rsquo;s page on the notice says: &ldquo;Skilled Nursing Facilities (SNFs) must "
+                "issue a notice to Original Medicare (fee for service - FFS) beneficiaries in order to "
+                "transfer potential financial liability before the SNF provides&rdquo; either an item "
+                "or service that Medicare usually pays for but may not pay for this time because it is "
+                "not medically reasonable and necessary, or custodial care. &ldquo;For Part A items and "
+                "services: SNFs use the SNF ABN as the liability notice.&rdquo; The form&rsquo;s number "
+                "is CMS-10055.</p>",
+                "<p>The CMS page describes it for Original Medicare. If your parent is in a Medicare "
+                "Advantage or other Medicare health plan, the page does not say this notice applies; "
+                "ask the plan how it decides and how to appeal.</p>",
+            ]),
+            ("What the form tells you", [
+                "<p>The form names the care, such as physical or occupational therapy or daily skilled "
+                "nursing care, and says the facility or its Utilization Review Committee believes it "
+                "&ldquo;does not meet Medicare coverage requirements.&rdquo; It gives the date from "
+                "which your parent may have to pay out of pocket if they do not have other insurance "
+                "that may cover these costs, the reason, and the facility&rsquo;s estimate of the "
+                "cost per day, item or service. It asks you to read it, ask questions, and choose an "
+                "option, and it says: &ldquo;Check only one box. We cannot choose a box for "
+                "you.&rdquo;</p>",
+            ]),
+            ("The three options", [
+                "<p><strong>Option 1.</strong> Your parent keeps the care and wants &ldquo;Medicare to "
+                "be billed for an official decision on payment&rdquo;, which comes on a Medicare Summary "
+                "Notice (MSN). The form says that if Medicare does not pay, your parent is responsible "
+                "for paying, &ldquo;but I can appeal to Medicare by following the directions on the "
+                "MSN.&rdquo;</p>",
+                "<p><strong>Option 2.</strong> Your parent keeps the care but asks the facility not to "
+                "bill Medicare. The form says your parent may be billed now, and: &ldquo;I cannot appeal "
+                "because Medicare will not be billed.&rdquo;</p>",
+                "<p><strong>Option 3.</strong> Your parent does not want the care. The form says your "
+                "parent is then not responsible for paying for it and cannot appeal to see whether "
+                "Medicare would pay, and that Medicare Part B may cover some care, but not room and "
+                "board, which your parent would pay for.</p>",
+                "<p>Of the three, only Option 1 leads to a Medicare decision that can be appealed. The "
+                "form also says that if you ask the facility to bill Medicare and have no decision on "
+                "the claim in 90 days, or have other questions, call 1-800-MEDICARE (1-800-633-4227; "
+                "TTY 1-877-486-2048).</p>",
+            ]),
+            ("Signing for a parent", [
+                "<p>The form says: &ldquo;Signing below means that you have received and understand this "
+                "notice.&rdquo; The signature line is for the patient or an authorized representative; "
+                "it asks the representative to write "
+                "&ldquo;(rep)&rdquo; or &ldquo;(representative)&rdquo; next to the signature, and to "
+                "print their name if the signature is not clearly legible. You get a copy for your "
+                "records.</p>",
+            ]),
+            ("This notice and the end of Medicare coverage", [
+                "<p>The SNF ABN is about who pays for care the facility plans to go on giving. When a "
+                "skilled nursing facility says your parent&rsquo;s Medicare-covered care is ending, "
+                "there is a separate notice and a fast appeal: see "
+                "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the Medicare fast "
+                "appeal guide</a>. For free help with a Medicare bill or denial in Illinois, see "
+                "<a href=\"/guides/parent-medical-bill-or-insurance-denial-free-help-illinois/\">who "
+                "helps for free when a bill or denial looks wrong</a>. If the stay will go on and "
+                "Medicare will not pay, "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois Medicaid for "
+                "long-term care</a> explains how a long stay can be paid.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "long-term-care-hospital-ltch-medicare",
+        "reviewed": "2026-12-27",
+        "title": "Long-Term Care Hospital, Not a Nursing Home: What Medicare Pays",
+        "h1": "The hospital says my parent should go to a 'long-term care hospital', not a nursing home. What is that, and what does Medicare pay?",
+        "desc": ("A hospital that typically treats more than one serious condition. What Original Medicare Part A covers, the 2026 and 2027 costs, and what usually comes after."),
+        "intent": "long-term care hospital ltch long-term acute care hospital ltach medicare part a cost deductible days 61 90 lifetime reserve after icu ventilator weaning nursing home difference parent",
+        "bridge": ("Knowing what a long-term care hospital costs is a different question from knowing "
+                   "where your parent can live and get care once the hospital stay is over."),
+        "answer": ("<strong>It is a hospital, not a nursing home, and Medicare Part A covers "
+                   "it.</strong> Medicare.gov says long-term care hospitals &ldquo;typically provide "
+                   "care to patients with more than one serious medical condition&rdquo;, and that "
+                   "Part A covers care in one. In Original Medicare, in 2026, it costs $0 a day for days 1 to 60 after the $1,736 deductible, then $434 a "
+                   "day for days 61 to 90. No second deductible is due if your parent was already "
+                   "charged one for a hospital stay in the same benefit period, for example on a "
+                   "transfer straight from the acute hospital."),
+        "sources": srcs("m_ltch", "m_hosp_status", "msnf"),
+        "body": [
+            ("What a long-term care hospital is", [
+                "<p>Medicare.gov says: &ldquo;Long-term care hospitals typically provide care to "
+                "patients with more than one serious medical condition. The patients may improve with "
+                "time and care, and eventually return home.&rdquo; It names respiratory therapy, head "
+                "trauma treatment and pain management among the services they may offer. It is a "
+                "different setting from rehab in a skilled nursing facility or an inpatient "
+                "rehabilitation hospital, which are compared in "
+                "<a href=\"/guides/rehab-hospital-or-nursing-home-rehab-medicare/\">rehab hospital or "
+                "nursing home rehab</a>.</p>",
+            ]),
+            ("What Original Medicare pays, 2026 and 2027", [
+                "<p>Medicare.gov says Medicare Part A (Hospital Insurance) covers care in a long-term "
+                "care hospital, and gives what your parent pays in each benefit period:</p>",
+                "<ul>"
+                "<li>Days 1 to 60: $0 a day after the $1,736 deductible in 2026 ($1,776 in 2027).</li>"
+                "<li>Days 61 to 90: $434 a day in 2026 ($444 in 2027).</li>"
+                "<li>Days 91 to 150: $868 a day in 2026 ($888 in 2027) while using lifetime reserve "
+                "days. Medicare.gov says: &ldquo;You have a total of 60 reserve days that can be used "
+                "once during your lifetime.&rdquo;</li>"
+                "<li>After day 150: your parent pays all costs.</li>"
+                "</ul>",
+                "<p>These are Original Medicare amounts. Medicare.gov says of hospital care that with "
+                "a Medicare Advantage plan, &ldquo;your costs and coverage may be different. Check "
+                "with your plan.&rdquo;</p>",
+            ]),
+            ("When no second deductible is due", [
+                "<p>Medicare.gov says your parent does not pay the Part A deductible again for the "
+                "long-term care hospital if one was already charged for an earlier hospital stay in "
+                "the same benefit period, because the benefit period starts on the first day of that "
+                "earlier stay. Its examples: &ldquo;You&rsquo;re transferred to a long-term hospital "
+                "directly from an acute care hospital.&rdquo; and &ldquo;You&rsquo;re admitted to a "
+                "long-term care hospital within 60 days of being discharged from a hospital.&rdquo;</p>",
+            ]),
+            ("What usually comes after", [
+                "<p>Medicare.gov says that after being discharged from a long-term care hospital, "
+                "many people get care in a skilled nursing facility or custodial care in a long-term "
+                "care facility. Medicare.gov says Medicare pays for a skilled nursing facility only "
+                "after a &ldquo;qualifying inpatient hospital stay&rdquo; of at least 3 days in a row, "
+                "among other conditions; it adds that &ldquo;Medicare Advantage Plans may also waive the "
+                "3-day minimum inpatient hospital stay. Contact your plan for more information.&rdquo; "
+                "Before the transfer, ask the hospital (or, for a parent in a Medicare Advantage plan, "
+                "the plan) whether Medicare will cover the skilled nursing facility stay. If the "
+                "discharge plan looks unsafe, see "
+                "<a href=\"/guides/hospital-discharge-not-safe-to-go-home/\">when the hospital says a "
+                "parent can go home and you disagree</a>, and for a discharge that comes too soon, "
+                "<a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">the Medicare fast "
+                "appeal guide</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-medicaid-what-they-can-charge-illinois",
+        "reviewed": "2026-12-27",
+        "title": "Parent on Medicaid in an Illinois Nursing Home: What Can They Charge?",
+        "h1": "My parent is on Medicaid in an Illinois nursing home. What can the home still charge for?",
+        "desc": ("What a nursing home must not charge in a covered Medicaid or Medicare stay, what it may charge only on request, and Illinois's personal needs allowance."),
+        "intent": "nursing home medicaid what can they charge personal needs allowance 60 a month illinois toiletries incontinence supplies laundry over the counter drugs extra charges bill resident funds",
+        "bridge": ("Checking a nursing home bill is a different question from knowing whether a "
+                   "nursing home is still the right level of care for your parent."),
+        "answer": ("<strong>During a covered Medicaid or Medicare stay, a long list is already paid "
+                   "for.</strong> The federal rule for nursing homes that take Medicare or Medicaid says "
+                   "the facility &ldquo;must not impose a charge against the personal funds of a "
+                   "resident for any item or service for which payment is made under Medicaid or "
+                   "Medicare (except for applicable deductible and coinsurance amounts).&rdquo; That "
+                   "covers nursing care, meals, activities, room upkeep and routine hygiene items, among "
+                   "them incontinence care and supplies, over-the-counter drugs, bathing assistance and "
+                   "basic personal laundry. Extras such as a private phone or a TV may be charged only if "
+                   "your parent asks for them and is told the price first. In Illinois, a Medicaid "
+                   "resident of a licensed nursing facility keeps a personal needs allowance, raised to "
+                   "$60 a month from 1 January 2024."),
+        "sources": srcs("cms_appendix_pp_232", "hfs_pna2024"),
+        "body": [
+            ("Whose rule this is, and when it applies", [
+                "<p>The list below comes from the federal requirements for long-term care facilities, "
+                "42 CFR 483.10(f)(11), as CMS prints them in its guidance to state surveyors (State "
+                "Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025). It is the rule a "
+                "nursing home that takes Medicare or Medicaid is inspected against. The list applies "
+                "&ldquo;During the course of a covered Medicare or Medicaid stay&rdquo;. It does not "
+                "set prices for a parent who pays privately, and it is not the rule for assisted "
+                "living.</p>",
+            ]),
+            ("What the home must not charge during a covered stay", [
+                "<p>The rule says that during a covered Medicare or Medicaid stay, &ldquo;facilities "
+                "must not charge a resident for the following categories of items and "
+                "services&rdquo;:</p>",
+                "<ul>"
+                "<li>nursing services;</li>"
+                "<li>food and nutrition services;</li>"
+                "<li>an activities program;</li>"
+                "<li>room and bed maintenance services;</li>"
+                "<li>routine personal hygiene items and services as required to meet the needs of "
+                "residents. The rule&rsquo;s own examples include hair hygiene supplies, comb, brush, "
+                "bath soap, razor, shaving cream, toothbrush, toothpaste, denture adhesive and cleaner, "
+                "dental floss, moisturizing lotion, tissues, deodorant, &ldquo;incontinence care and "
+                "supplies&rdquo;, towels, washcloths, hospital gowns, &ldquo;over the counter "
+                "drugs&rdquo;, hair and nail hygiene services, &ldquo;bathing assistance, and basic "
+                "personal laundry.&rdquo;;</li>"
+                "<li>medically-related social services;</li>"
+                "<li>hospice services that your parent elected and that are paid for under the "
+                "Medicare hospice benefit or by Medicaid.</li>"
+                "</ul>",
+                "<p>CMS&rsquo;s guidance adds: &ldquo;Residents must not be charged for universal items "
+                "such as computers, telephones, television services or other electronic devices, books, "
+                "magazines or newspaper subscriptions intended for use by all residents.&rdquo; A "
+                "special diet or supplement ordered by your parent&rsquo;s doctor, physician assistant, "
+                "nurse practitioner or clinical nurse specialist is not charged either, the rule says, "
+                "because it is part of the food the home must provide.</p>",
+            ]),
+            ("What the home may charge, and only if your parent asks", [
+                "<p>The rule lists general categories the home may charge to a resident&rsquo;s funds "
+                "if your parent requests the item, it is not needed for the goals in the care plan, the "
+                "home says there will be a charge, and Medicare or Medicaid does not pay for it. Its "
+                "examples include a telephone, including a cellular phone; a television, radio, "
+                "computer or other device for personal use; personal comfort items; cosmetic and "
+                "grooming items beyond those Medicaid or Medicare pays for; personal clothing; personal "
+                "reading matter; gifts bought for your parent; flowers and plants; social events and "
+                "outings outside the activities program; privately hired nurses or aides; a private room "
+                "unless it is needed for treatment, such as isolation for infection control; and food "
+                "requested instead of the meals the home prepares.</p>",
+                "<p>Three conditions protect your parent. The home &ldquo;can only charge a resident for "
+                "any non-covered item or service if such item or service is specifically requested by "
+                "the resident.&rdquo; It &ldquo;must not require a resident to request any item or "
+                "service as a condition of admission or continued stay.&rdquo; And it must tell the "
+                "resident who asks, &ldquo;orally and in writing&rdquo;, that there will be a charge "
+                "and what it will be.</p>",
+            ]),
+            ("The personal needs allowance in Illinois", [
+                "<p>An Illinois HFS provider notice of 25 January 2024 says that from 1 January 2024 the "
+                "Personal Needs Allowance increased &ldquo;from $30 per month to $60 per month for "
+                "nursing home residents who reside in a nursing facility licensed under the Nursing Home "
+                "Care Act and who are determined to be eligible for Medical Assistance.&rdquo; It is "
+                "the part of your parent&rsquo;s own income kept for personal spending; the rest of "
+                "the income generally goes toward the cost of care, as "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">the Illinois Medicaid long-term "
+                "care guide</a> explains. The notice also says the change was not updated automatically "
+                "and that DHS caseworkers update the allowance at redetermination or a case change. Ask "
+                "the business office or the DHS caseworker whether a later change applies before relying "
+                "on the figure.</p>",
+                "<p>The allowance is what pays for the extras above. Items on the list of what the home "
+                "must not charge should not come out of it during a covered stay.</p>",
+            ]),
+            ("If a bill or a statement looks wrong", [
+                "<p>Ask the business office, in writing, what each charge is for and whether your parent "
+                "asked for it. CMS tells surveyors to look at residents&rsquo; billing statements for "
+                "covered items or services charged to them, so a concern can be raised with the "
+                "state&rsquo;s inspectors: see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>, which also names the Long-Term Care Ombudsman "
+                "Program. For the other "
+                "rights a nursing home resident has, see "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">Illinois nursing home "
+                "resident rights</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-resident-trust-account-rules",
+        "reviewed": "2026-12-27",
+        "title": "Is Your Parent's Money Safe in the Nursing Home's Resident Account?",
+        "h1": "Is my parent's money safe in the nursing home's resident account?",
+        "desc": ("In a home taking Medicare or Medicaid, no resident must deposit money. If one does: a separate account, statements, a bond; on Medicaid, an SSI-limit warning."),
+        "intent": "nursing home resident trust account personal funds quarterly statement interest petty cash access medicaid ssi limit warning surety bond death 30 days refund parent illinois",
+        "bridge": ("Knowing the account rules protects your parent's money; it does not answer how the "
+                   "rest of their care will be paid for over time."),
+        "answer": ("<strong>A resident never has to hand money to the home, and if they do, the home "
+                   "acts as a fiduciary.</strong> The federal rule for nursing homes that take Medicare or "
+                   "Medicaid says the facility &ldquo;must not require residents to deposit their personal "
+                   "funds with the facility.&rdquo; If your parent authorizes it in writing, the home must "
+                   "keep the money apart from its own, give quarterly statements, hand over cash on request "
+                   "(CMS&rsquo;s guidance: the same day for small amounts, within three banking days for "
+                   "larger ones), warn a Medicaid resident when the balance comes within $200 of the "
+                   "federal SSI resource limit for one person (a federal figure, not Illinois "
+                   "Medicaid&rsquo;s own limit), and "
+                   "hold a surety bond or another assurance approved by the federal government."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rules, and which homes they cover", [
+                "<p>These are 42 CFR 483.10(f)(10), as CMS prints them in its guidance to state surveyors "
+                "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tags surveyors "
+                "cite are F567 to F570). They apply to nursing homes that take Medicare or Medicaid. They "
+                "are not the rules for assisted living or for a nursing home that takes neither program, "
+                "and this page does not set out the rules for those. IDPH says: &ldquo;The "
+                "Department&rsquo;s Bureau of Long-term Care is responsible for making sure nursing homes "
+                "comply with the provisions of the state Nursing Home Care Act.&rdquo; This page does not "
+                "cover that Act.</p>",
+            ]),
+            ("Depositing is your parent's choice", [
+                "<p>The rule says the resident has the right to manage their own financial affairs, "
+                "&ldquo;This includes the right to know, in advance, what charges a facility may impose "
+                "against a resident&rsquo;s personal funds.&rdquo; If a resident chooses to deposit funds, "
+                "on their written authorization the facility must &ldquo;hold, safeguard, manage, and "
+                "account for&rdquo; them as a fiduciary. CMS adds that if the resident or the resident "
+                "representative chooses to have the facility manage the funds, &ldquo;facility staff may "
+                "not refuse to handle these funds.&rdquo; Facilities may not charge residents for managing "
+                "their funds, CMS says, although a bank may charge its own fee and pass it on.</p>",
+            ]),
+            ("Where the money must be kept", [
+                "<ul>"
+                "<li>For a resident whose care is funded by Medicaid, personal funds over $50 must be in an "
+                "interest-bearing account separate from the facility&rsquo;s operating accounts, with all "
+                "interest credited to that account; for other residents the threshold is $100.</li>"
+                "<li>The accounting must be full, complete and separate for each resident, and the system "
+                "must preclude any commingling of resident funds with facility funds or with the funds of "
+                "anyone other than another resident.</li>"
+                "<li>The individual record must be available through quarterly statements and on request. "
+                "CMS&rsquo;s guidance: &ldquo;Quarterly statements must be provided in writing to the "
+                "resident or the resident&rsquo;s representative within 30 days after the end of the "
+                "quarter, and upon request.&rdquo; Each transaction should come with a receipt.</li>"
+                "</ul>",
+            ]),
+            ("Getting cash out", [
+                "<p>CMS&rsquo;s guidance says requests should be honored as soon as possible but no later "
+                "than the same day for amounts under $100 ($50 for Medicaid residents), and three banking "
+                "days for that amount or more.</p>",
+            ]),
+            ("The warning near the SSI limit", [
+                "<p>For a resident who receives Medicaid, the facility must give notice when the account "
+                "reaches $200 less than the SSI resource limit for one person, and that if the account, "
+                "together with the resident&rsquo;s other nonexempt resources, reaches that limit, the "
+                "resident &ldquo;may lose eligibility for Medicaid or SSI.&rdquo; That threshold is the "
+                "federal SSI limit, and the federal rule does not give Illinois Medicaid&rsquo;s own "
+                "asset limit. So the notice is a "
+                "warning about the SSI limit and does not by itself mark the Illinois Medicaid limit. For "
+                "how Illinois Medicaid counts resources, see "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois Medicaid for long-term "
+                "care</a>.</p>",
+            ]),
+            ("After a discharge or a death, and the bond", [
+                "<p>On the discharge, eviction or death of a resident with funds on deposit, the facility "
+                "must convey the funds and a final accounting within 30 days, to the resident or, after a "
+                "death, to the individual or probate jurisdiction administering the estate, in accordance "
+                "with State law. The facility must also buy a surety bond, or otherwise provide assurance "
+                "satisfactory to the federal Secretary of Health and Human Services, to assure the "
+                "security of all residents&rsquo; funds on deposit.</p>",
+                "<p>If a statement is missing or does not add up, ask the business office in writing for the "
+                "individual record. A concern can go to the state&rsquo;s inspectors: see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a care "
+                "facility in Illinois</a>; for suspected financial exploitation, see "
+                "<a href=\"/guides/illinois-elder-abuse-reporting/\">reporting elder abuse in "
+                "Illinois</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-fall-notify-family-rule",
+        "reviewed": "2026-12-27",
+        "title": "Parent Fell in the Nursing Home: Did They Have to Tell You?",
+        "h1": "My parent fell in the nursing home. Did they have to call us?",
+        "desc": ("Nursing homes taking Medicare or Medicaid: whom they must tell after an injury that may need a doctor or a significant change, and what to do if no one called."),
+        "intent": "nursing home fall did not notify family must call family change in condition injury notification rule resident representative power of attorney f580 illinois parent",
+        "bridge": ("Knowing who must be told after a fall is a different question from knowing whether "
+                   "your parent now needs a different level of care."),
+        "answer": ("<strong>After a fall with an injury that may need a doctor, a nursing home that "
+                   "takes Medicare or Medicaid must tell your parent, consult their doctor and notify "
+                   "their representative at once.</strong> The federal rule for nursing homes "
+                   "that take Medicare or Medicaid says the facility &ldquo;must immediately inform the "
+                   "resident; consult with the resident&rsquo;s physician; and notify, consistent with "
+                   "his or her authority, the resident representative(s)&rdquo; when there is an accident "
+                   "that results in injury and has the potential for requiring physician intervention, a "
+                   "significant change in condition, a need to alter treatment significantly, or a "
+                   "decision to transfer or discharge. Whether you are the person to be called depends "
+                   "on whether you are your parent&rsquo;s resident representative."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and where it comes from", [
+                "<p>This is 42 CFR 483.10(g)(14), &ldquo;Notification of Changes&rdquo;, as CMS prints it "
+                "in its guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, "
+                "issued 23 July 2025; the tag surveyors cite is F580). It applies to nursing homes that "
+                "take Medicare or Medicaid, which is what Appendix PP covers. It is not the rule for "
+                "assisted living, and it does not cover an Illinois nursing home that takes neither "
+                "Medicare nor Medicaid. The sources on this page do not say what those homes must do "
+                "after a fall. IDPH says: &ldquo;The Department&rsquo;s Bureau of Long-term Care is "
+                "responsible for making sure nursing homes comply with the provisions of the state "
+                "Nursing Home Care Act.&rdquo; This page does not cover that Act.</p>",
+                "<p>The facility must immediately inform the resident, consult the resident&rsquo;s "
+                "physician and notify the resident representative when there is:</p>",
+                "<ul>"
+                "<li>&ldquo;An accident involving the resident which results in injury and has the "
+                "potential for requiring physician intervention&rdquo;;</li>"
+                "<li>a significant change in the resident&rsquo;s physical, mental, or psychosocial "
+                "status, which the rule describes as a deterioration in either life-threatening "
+                "conditions or clinical complications;</li>"
+                "<li>a need to alter treatment significantly, which means stopping a treatment because "
+                "of adverse consequences or starting a new one;</li>"
+                "<li>a decision to transfer or discharge the resident from the facility.</li>"
+                "</ul>",
+                "<p>The rule also says the facility must &ldquo;promptly notify&rdquo; the resident and "
+                "the representative of a change in room or roommate, and must record and periodically "
+                "update the representative&rsquo;s mailing and email address and phone number.</p>",
+            ]),
+            ("Are you the person who must be called?", [
+                "<p>The rule names the &ldquo;resident representative(s)&rdquo;, &ldquo;consistent with "
+                "his or her authority&rdquo;. The federal definition includes a person your parent chose "
+                "to act for them or to receive notifications; a person authorized by law, &ldquo;including "
+                "but not limited to agents under power of attorney, representative payees, and other "
+                "fiduciaries&rdquo;; and a court-appointed guardian or conservator. It adds that nothing in "
+                "it expands a representative&rsquo;s authority beyond what your parent, the law or a "
+                "court gave.</p>",
+                "<p>CMS&rsquo;s guidance goes further than the bare rule: &ldquo;Even when a resident is "
+                "mentally competent, his or her designated resident representative or family, as "
+                "appropriate, should be notified of significant changes in the resident&rsquo;s health "
+                "status because the resident may not be able to notify them personally, especially in the "
+                "case of sudden illness or accident.&rdquo; So ask the nursing home, in writing, whom it "
+                "has on file as your parent&rsquo;s representative and which phone number and email it "
+                "will use. If your parent can still choose, they can name you; for a power of attorney for "
+                "health care in Illinois, see "
+                "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">the Illinois advance "
+                "directive and power of attorney guide</a>.</p>",
+            ]),
+            ("If a fall happened and no one called", [
+                "<p>Ask the nursing home what happened, when it was found, whether the doctor was "
+                "consulted and when the representative was told, and write down the answers. If the "
+                "answer does not satisfy you, a complaint can go to the state&rsquo;s inspectors. The "
+                "Illinois Department of Public Health says its &ldquo;24-hour a day Nursing Home "
+                "Hotline (800-252-4343)&rdquo; takes calls, and that its surveyors carry out complaint "
+                "investigations. See also "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>. For your parent&rsquo;s other rights in the home, see "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">Illinois nursing home "
+                "resident rights</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-records-copy-family-illinois",
+        "reviewed": "2026-12-27",
+        "title": "Copy of Your Parent's Nursing Home Chart: The Federal Records Rule",
+        "h1": "Can I get a copy of my parent's nursing home chart?",
+        "desc": ("A nursing home that takes Medicare or Medicaid must let the resident see records within 24 hours (excluding weekends and holidays). Copies, who may ask, fees."),
+        "intent": "nursing home medical records copy chart family power of attorney 24 hours 2 working days fee resident representative illinois parent clinical record access",
+        "bridge": ("Reading the chart tells you what happened; it does not by itself tell you whether "
+                   "your parent is in the right place for the care they now need."),
+        "answer": ("<strong>Your parent has the right, and so does a representative acting within their "
+                   "authority.</strong> The federal rule for nursing homes that take Medicare or "
+                   "Medicaid says the facility must give the resident access to their personal and "
+                   "medical records &ldquo;upon an oral or written request&rdquo;, &ldquo;within 24 "
+                   "hours (excluding weekends and holidays)&rdquo;, and copies on request &ldquo;and 2 "
+                   "working days advance notice to the facility.&rdquo; The fee may cover only labor, "
+                   "supplies and postage. A son or daughter uses this right as the resident "
+                   "representative, to the extent your parent, the law or a court delegated it."),
+        "sources": srcs("cms_appendix_pp_232", "medicare_your_rights"),
+        "body": [
+            ("The rule, and where it comes from", [
+                "<p>This is 42 CFR 483.10(g)(2), as CMS prints it in its guidance to state surveyors "
+                "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tag surveyors "
+                "cite is F573). It applies to nursing homes that take Medicare or Medicaid. It is not the "
+                "rule for assisted living or for a nursing home that takes neither program, and this "
+                "page does not set out the rules for those.</p>",
+                "<ul>"
+                "<li><strong>To see the records:</strong> on an oral or written request, in the form "
+                "and format asked for if it is readily producible (including electronically), otherwise "
+                "in a readable hard copy or another agreed format, &ldquo;within 24 hours (excluding "
+                "weekends and holidays)&rdquo;.</li>"
+                "<li><strong>To get copies:</strong> of the records or any part of them, including in "
+                "electronic form where they are kept electronically, on request and with 2 working "
+                "days&rsquo; advance notice.</li>"
+                "<li><strong>The fee:</strong> the facility &ldquo;may impose a reasonable, cost-based "
+                "fee&rdquo;, covering only labor for copying, supplies for a paper copy or portable "
+                "media, and postage if the copy is mailed. CMS&rsquo;s guidance adds: "
+                "&ldquo;Additional fees for locating the records or typing forms/envelopes may not be "
+                "assessed.&rdquo;</li>"
+                "</ul>",
+                "<p>&ldquo;Records&rdquo; is wider than the medical chart. The rule&rsquo;s definition "
+                "includes all records pertaining to the resident, &ldquo;such as trust fund ledgers "
+                "pertinent to the resident and contracts between the resident and the facility.&rdquo; "
+                "CMS&rsquo;s guidance says: &ldquo;An oral request is sufficient to produce the "
+                "resident&rsquo;s personal and medical record for review.&rdquo;</p>",
+            ]),
+            ("Asking as a son or daughter", [
+                "<p>The right belongs to your parent. Under the same federal rules, a resident who has "
+                "not been found incompetent by a court may designate a representative in accordance "
+                "with state law (here, Illinois law), and &ldquo;The "
+                "resident representative has the right to exercise the resident&rsquo;s rights to the "
+                "extent those rights are delegated to the representative.&rdquo; For a resident a court "
+                "has found incompetent, the rights are exercised by the representative appointed under "
+                "state law, to the extent the court judged necessary. The facility may not extend a "
+                "representative&rsquo;s authority beyond what your parent or the court gave.</p>",
+                "<p>So the practical step is the same in each case: ask in writing (an oral request is "
+                "enough to see the records, but writing gives you a date), say whether you are asking "
+                "for review or for copies, and show what authorizes you, such as a power of attorney "
+                "for health care: see "
+                "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">the Illinois advance "
+                "directive and power of attorney guide</a>. If your parent can still decide, they can "
+                "ask for the records themselves, with you beside them.</p>",
+            ]),
+            ("The general rule for other providers", [
+                "<p>Outside the nursing home rule, Medicare.gov describes, for a person who has Medicare, "
+                "the right to health information from health care providers who treat them and bill "
+                "Medicare for their care, and from health plans that pay for it, including Medicare: "
+                "&ldquo;By law, you or your legal representative generally have the right to view and/or "
+                "get copies of your personal health information&rdquo;, and &ldquo;it may take up to 30 "
+                "days to get a response.&rdquo; It says that if your parent has Medicare and the "
+                "information is electronic, they can have it sent to a third party they choose, such as "
+                "a family member. That page does not say what applies to someone without Medicare. For a "
+                "resident of a nursing home that takes Medicare or Medicaid, the nursing home rule above "
+                "sets shorter times.</p>",
+            ]),
+            ("If the home will not give access", [
+                "<p>Ask for the refusal in writing, with the reason. A concern can go to the "
+                "state&rsquo;s inspectors: see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>, and for your parent&rsquo;s other rights, "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">Illinois nursing home "
+                "resident rights</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-care-plan-meeting-family",
+        "reviewed": "2026-12-27",
+        "title": "The Nursing Home Care Plan Meeting: Can the Family Be There?",
+        "h1": "Can we be at our parent's care plan meeting at the nursing home and ask for changes?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, the resident may take part in the care plan, say who should be included, and ask for meetings and revisions."),
+        "intent": "nursing home care plan meeting family attend request changes care conference resident representative interdisciplinary team 7 days 21 days quarterly review illinois parent",
+        "bridge": ("A better care plan improves the care where your parent lives now; it does not "
+                   "answer whether a different setting would suit them better."),
+        "answer": ("<strong>Yes, if your parent wants you there or you act as their "
+                   "representative.</strong> The federal rule for nursing homes that take Medicare or "
+                   "Medicaid gives the resident the right to participate in the planning process, "
+                   "&ldquo;including the right to identify individuals or roles to be included in the "
+                   "planning process, the right to request meetings and the right to request revisions "
+                   "to the person-centered plan of care.&rdquo; The plan must be developed within 7 days "
+                   "after the comprehensive assessment and, for a new resident, no more than 21 days "
+                   "after admission, and reviewed after each later assessment."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>These are 42 CFR 483.10(c)(2) and (3) and 483.21(b)(2), as CMS prints them in its "
+                "guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, issued "
+                "23 July 2025; the tags surveyors cite are F553 and F657). They apply to nursing homes "
+                "that take Medicare or Medicaid. They are not the rules for assisted living, and they "
+                "do not cover an Illinois nursing home that takes neither Medicare nor Medicaid; the "
+                "sources on this page do not say what those homes must do. IDPH says: &ldquo;The "
+                "Department&rsquo;s Bureau of Long-term Care is responsible for making sure nursing homes "
+                "comply with the provisions of the state Nursing Home Care Act.&rdquo; This page does not "
+                "cover that Act.</p>",
+            ]),
+            ("What the resident has the right to", [
+                "<p>The rule lists the right to participate in the development and implementation of the "
+                "person-centered plan of care, including:</p>",
+                "<ul>"
+                "<li>to take part in the planning process, to name the people or roles to be included, "
+                "to ask for meetings and to ask for revisions;</li>"
+                "<li>to take part in setting the goals and the type, amount, frequency and duration of "
+                "care;</li>"
+                "<li>&ldquo;The right to be informed, in advance, of changes to the plan of "
+                "care.&rdquo;;</li>"
+                "<li>to receive the services and items in the plan;</li>"
+                "<li>&ldquo;The right to see the care plan, including the right to sign after "
+                "significant changes to the plan of care.&rdquo;</li>"
+                "</ul>",
+                "<p>The facility must tell the resident of the right to participate and support it, and "
+                "the planning process must &ldquo;Facilitate the inclusion of the resident and/or "
+                "resident representative.&rdquo;</p>",
+            ]),
+            ("When the plan is made, and who makes it", [
+                "<p>The comprehensive care plan must be developed within 7 days after the comprehensive "
+                "assessment is completed; CMS&rsquo;s guidance adds that for a newly admitted resident it "
+                "must be completed &ldquo;no more than 21 days after admission.&rdquo; It is prepared by "
+                "an interdisciplinary team that includes the attending physician, a registered nurse and "
+                "a nurse aide responsible for the resident, a member of the food and nutrition staff, "
+                "and, to the extent practicable, the resident and the resident representative. If their "
+                "participation is found not practicable, an explanation must be put in the medical "
+                "record. The team reviews and revises the plan after each assessment, including the "
+                "quarterly reviews.</p>",
+            ]),
+            ("What the home should do to include you", [
+                "<p>CMS tells surveyors that staff must support and encourage participation, and that this "
+                "may include &ldquo;providing sufficient notice in advance of the meeting&rdquo;, holding "
+                "meetings when the resident is functioning best, and scheduling them to accommodate a "
+                "representative, &ldquo;such as conducting the meeting in-person, via a conference call, "
+                "or video conferencing&rdquo;. It also says the rules do not require the facility to "
+                "provide a treatment the resident or family asks for that the resident&rsquo;s physician "
+                "deems inappropriate for the resident&rsquo;s medical condition.</p>",
+                "<p>Whether you take part for your parent depends on what they want or on the authority "
+                "you hold: a resident who has not been found incompetent by a court can name a "
+                "representative, and the representative exercises the rights delegated to them. For a "
+                "power of attorney for health care, see "
+                "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">the Illinois advance "
+                "directive and power of attorney guide</a>. If the home does not include you or answer "
+                "your requests, see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a> and "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">Illinois nursing home "
+                "resident rights</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-grievance-written-decision",
+        "reviewed": "2026-12-27",
+        "title": "Complained to the Nursing Home, Nothing Happened? The Grievance Rule",
+        "h1": "We complained to the nursing home and nothing happened. Must they answer in writing?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, the resident may file a grievance, orally or in writing, and obtain a written decision. Where else to go."),
+        "intent": "nursing home complaint grievance written decision grievance official no response family complaint ignored retaliation illinois parent ombudsman idph hotline",
+        "bridge": ("A grievance can fix a problem where your parent lives; it does not tell you whether "
+                   "your parent would be better cared for somewhere else."),
+        "answer": ("<strong>The resident has the right to obtain a written decision.</strong> The federal "
+                   "rule for nursing homes that take Medicare or Medicaid requires a grievance policy that "
+                   "tells residents of &ldquo;the right to obtain a written decision regarding his or her "
+                   "grievance&rdquo;, names a Grievance Official, and gives &ldquo;a reasonable expected "
+                   "time frame for completing the review of the grievance&rdquo;. A grievance may be "
+                   "filed orally or in writing, or anonymously, and the resident has the right to voice it "
+                   "&ldquo;without discrimination or reprisal&rdquo;. Outside the home, the Illinois "
+                   "Department of Public Health&rsquo;s 24-hour Nursing Home Hotline, for nursing homes "
+                   "in Illinois, is 800-252-4343."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>This is 42 CFR 483.10(j), &ldquo;Grievances&rdquo;, as CMS prints it in its guidance to "
+                "state surveyors (State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the "
+                "tag surveyors cite is F585). It applies to nursing homes that take Medicare or Medicaid. "
+                "It is not the rule for assisted living or for a nursing home that takes neither program, "
+                "and this page does not set out the rules for those. IDPH says: &ldquo;The "
+                "Department&rsquo;s Bureau of Long-term Care is responsible for making sure nursing homes "
+                "comply with the provisions of the state Nursing Home Care Act.&rdquo; This page does not "
+                "cover that Act.</p>",
+            ]),
+            ("What the resident can complain about, and how", [
+                "<p>The rule says grievances include those &ldquo;with respect to care and treatment which "
+                "has been furnished as well as that which has not been furnished, the behavior of staff "
+                "and of other residents, and other concerns regarding their LTC facility stay.&rdquo; The "
+                "facility must make prompt efforts to resolve them, which CMS defines as including the "
+                "facility&rsquo;s acknowledgment of the grievance and actively working toward its "
+                "resolution. On request, the facility must give the resident a copy of its grievance "
+                "policy.</p>",
+            ]),
+            ("What the grievance policy must include", [
+                "<p>The policy must tell residents, individually or through prominent postings, of the "
+                "right to file grievances orally or in writing and anonymously; the name, business mailing "
+                "and email address and phone number of the grievance official; a reasonable expected time "
+                "frame for completing the review; the right to obtain a written decision; and the contact "
+                "information of independent bodies a grievance can go to, including the State Survey "
+                "Agency and the State Long-Term Care Ombudsman program.</p>",
+                "<p>A written decision must include the date the grievance was received, a summary of it, "
+                "the steps taken to investigate, a summary of the findings, &ldquo;a statement as to "
+                "whether the grievance was confirmed or not confirmed&rdquo;, any corrective action taken "
+                "or to be taken, and the date the decision was issued. The facility must keep evidence of "
+                "the result of every grievance for at least 3 years from the decision. Where an "
+                "allegation involves neglect, abuse, injuries of unknown source or misappropriation of "
+                "resident property, the policy requires it to be reported immediately to the "
+                "administrator, and as State law requires.</p>",
+            ]),
+            ("Filing for your parent", [
+                "<p>The right is your parent&rsquo;s. Under the same federal rules, a resident who has not "
+                "been found incompetent by a court may designate a representative in accordance with state "
+                "law, and the representative exercises the rights delegated to them; for a power of "
+                "attorney for health care, see "
+                "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">the Illinois advance "
+                "directive and power of attorney guide</a>. Put the grievance in writing, keep a copy, ask "
+                "for the grievance official by name and for the time frame, and ask for the written "
+                "decision.</p>",
+            ]),
+            ("If nothing happens", [
+                "<p>The grievance policy itself must list independent bodies. IDPH says its &ldquo;24-hour a "
+                "day Nursing Home Hotline (800-252-4343)&rdquo; takes calls and that its surveyors carry out "
+                "complaint investigations. See "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a care "
+                "facility in Illinois</a>, and for an emergency or suspected abuse, "
+                "<a href=\"/guides/illinois-elder-abuse-reporting/\">reporting elder abuse in "
+                "Illinois</a>. For your parent&rsquo;s other rights, see "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">Illinois nursing home resident "
+                "rights</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-arbitration-agreement-admission",
+        "reviewed": "2026-12-27",
+        "title": "Nursing Home Arbitration Agreement: Do You Have to Sign It?",
+        "h1": "The nursing home's admission papers include an arbitration agreement. Do we have to sign it?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, no. The federal rule: it cannot be a "
+                 "condition of admission or care, and you may rescind it within 30 days."),
+        "intent": "nursing home arbitration agreement admission sign required condition of admission rescind 30 days binding arbitration clause refuse parent illinois medicare medicaid",
+        "bridge": ("Knowing which papers are optional settles the paperwork; it does not settle whether "
+                   "a nursing home is the right level of care for your parent."),
+        "answer": ("<strong>No. In a nursing home that takes Medicare or Medicaid, signing is "
+                   "optional.</strong> The federal rule says the facility &ldquo;must not require any "
+                   "resident or his or her representative to sign an agreement for binding arbitration as "
+                   "a condition of admission to, or as a requirement to continue to receive care at, the "
+                   "facility&rdquo;. CMS&rsquo;s guidance to state surveyors adds: &ldquo;Facilities cannot "
+                   "refuse to admit any resident who has, or whose representative has, declined to enter "
+                   "into an arbitration agreement.&rdquo; If your parent or you as their representative do "
+                   "sign, the agreement itself must give &ldquo;the right to rescind the agreement within "
+                   "30 calendar days of signing it&rdquo;. This page sets out the federal rule only; it "
+                   "does not cover Illinois law or assisted living."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes", "idoa_ombudsman"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>The rule is the binding arbitration paragraph of 42 CFR 483.70, as CMS prints it in its guidance to state surveyors "
+                "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tags surveyors "
+                "cite are F847 and F848). CMS describes these terms as ones that must be stated in any "
+                "arbitration agreement between a resident or their representative and a Medicare and/or "
+                "Medicaid certified facility. It says the requirements &ldquo;went into effect on "
+                "September 16, 2019&rdquo;, and its guidance is for agreements entered into on or after "
+                "that date. The rule does not cover assisted living or a nursing home that takes "
+                "neither program, and this page does not set out what applies there.</p>",
+                "<p>What arbitration means, in CMS&rsquo;s words: a binding arbitration agreement is an "
+                "agreement to submit disputes to arbitration, and &ldquo;The decision is final, can be "
+                "enforced by a court, and can only be appealed on very narrow grounds.&rdquo; An "
+                "agreement signed at admission is a pre-dispute agreement: it decides in advance where a "
+                "future dispute that it covers would be settled, and CMS says such disputes can be as "
+                "serious as abuse, neglect or the wrongful injury or death of a resident.</p>",
+            ]),
+            ("Saying no", [
+                "<p>The agreement must explicitly tell the resident or representative of the right not "
+                "to sign it as a condition of admission or of continued care, and must explicitly state "
+                "that neither of them is required to sign it. CMS&rsquo;s guidance adds that "
+                "&ldquo;facilities must not discharge any resident for failure to use arbitration to "
+                "settle a dispute.&rdquo; CMS also says a home may offer an arbitration agreement "
+                "&ldquo;at any time during a resident&rsquo;s stay&rdquo;, including after a dispute "
+                "has arisen, but must not require it as a condition of receiving continued care.</p>",
+                "<p>The clause may sit inside the admission agreement rather than on its own page. CMS "
+                "says all the requirements still apply then, and that &ldquo;residents must be allowed "
+                "to sign an admissions agreement without consenting to the facility&rsquo;s arbitration "
+                "agreement&rdquo;. Ask the admissions office which pages are the arbitration agreement "
+                "and how to decline it, and keep a copy of what you sign.</p>",
+            ]),
+            ("If it is signed: what the agreement must say", [
+                "<ul>"
+                "<li>It must be explained in a form, manner and language the resident and representative "
+                "understand. CMS: &ldquo;This should include an explanation that the resident may be "
+                "giving up his or her right to have a dispute decided in a court proceeding.&rdquo;</li>"
+                "<li>It must give the right to rescind within 30 calendar days of signing. CMS says the "
+                "facility should have a process for passing a wish to withdraw to the right staff in "
+                "time; put a withdrawal in writing, dated, and keep a copy. CMS says the 30 days also "
+                "allow &ldquo;time for them to seek legal advice, if he or she chooses to do so.&rdquo;</li>"
+                "<li>It must provide for &ldquo;the selection of a neutral arbitrator agreed upon by "
+                "both parties&rdquo; and for &ldquo;the selection of a venue that is convenient to both "
+                "parties&rdquo;.</li>"
+                "<li>It may not contain language that prohibits or discourages anyone from "
+                "communicating with federal, state or local officials, including surveyors and the "
+                "Long-Term Care Ombudsman.</li>"
+                "</ul>",
+                "<p>When a family member signs as the representative, CMS tells surveyors to look for "
+                "evidence that the representative has the legal authority to sign the binding "
+                "arbitration agreement. Whether your power of attorney or other authority covers it is "
+                "a question for a lawyer, not for this page.</p>",
+            ]),
+            ("What this page does not cover, and whom to call", [
+                "<p>CMS notes that these federal provisions are not meant to override state laws, "
+                "including state contract and consumer protection laws, except where such a law "
+                "actually conflicts with the regulation. This page does not set out Illinois law on "
+                "arbitration or on waivers of a resident&rsquo;s rights; for whether an agreement "
+                "already signed can be enforced, ask a lawyer.</p>",
+                "<p>If a home says your parent cannot be admitted, or must leave, without signing, that "
+                "is a concern for the state&rsquo;s inspectors. IDPH says: &ldquo;The Department&rsquo;s "
+                "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
+                "a result, staff respond to more than 5,000 complaints.&rdquo; See also "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>. The Long-Term Care Ombudsman can help too: the "
+                "Department on Aging says &ldquo;Ombudsmen work to resolve problems of individual "
+                "residents&rdquo;, and its Senior HelpLine is 1-800-252-8966 (711 TRS). For the rest of "
+                "the admission papers, see "
+                "<a href=\"/guides/illinois-nursing-home-responsible-party/\">what signing as the "
+                "responsible party means</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-charges-notice-refund-after-death",
+        "reviewed": "2026-12-27",
+        "title": "Nursing Home Charges: Notice Before a Change, Refund After a Death",
+        "h1": "The nursing home is raising its charges, or our parent died after we paid the month. What does the rule say?",
+        "desc": ("Nursing homes taking Medicare or Medicaid: 60 days' written notice before extra charges change; a refund less the daily rate for days lived there or held."),
+        "intent": "nursing home price increase notice extra charges beauty shop 60 days refund after death prepaid month deposit 30 days estate discharge parent illinois",
+        "bridge": ("Knowing what a nursing home must refund settles a bill; it does not settle what "
+                   "kind of care a parent who is still living needs next."),
+        "answer": ("<strong>Written notice 60 days ahead for extras, and a refund of what was paid, "
+                   "less the daily rate for the days your parent lived there or the bed was held.</strong> The federal rule for nursing homes that take Medicare "
+                   "or Medicaid says that where changes are made to charges for other items and "
+                   "services the facility offers, &ldquo;the facility must inform the resident in "
+                   "writing at least 60 days prior to implementation of the change.&rdquo; If a resident "
+                   "dies, or is hospitalized or transferred and does not return, the facility must "
+                   "refund any deposit or charges already paid, less its per diem rate for the days the "
+                   "resident actually resided or reserved or retained a bed, &ldquo;regardless of any "
+                   "minimum stay or discharge notice requirements.&rdquo; Refunds are due within 30 "
+                   "days of discharge. This page sets out the federal rule; it does not cover Illinois "
+                   "law, assisted living or the daily rate a private-pay resident is charged."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>This is 42 CFR 483.10(g)(17) and (18), as CMS prints it in its guidance to state "
+                "surveyors (State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the "
+                "tag surveyors cite is F582). It applies to nursing homes that take Medicare or "
+                "Medicaid. It is not the rule for assisted living, and this page does not set out "
+                "what applies there.</p>",
+            ]),
+            ("What the home must tell you about charges", [
+                "<p>The facility must inform each resident, before or at admission and periodically "
+                "during the stay, of the services available and the charges for them, including any "
+                "charges for services not covered under Medicare or Medicaid or by the facility&rsquo;s "
+                "per diem rate. CMS defines &ldquo;Periodically&rdquo; as &ldquo;whenever changes are "
+                "being introduced that will affect the resident&rsquo;s liability and whenever there "
+                "are changes in services.&rdquo; Its guidance: &ldquo;Residents must be told in advance "
+                "when changes will occur in their bills.&rdquo;</p>",
+                "<ul>"
+                "<li><strong>Charges for other items and services the home offers</strong>: written "
+                "notice at least 60 days before the change. CMS gives as examples of items a resident "
+                "may be charged for, if not required by the care plan, hair salon services beyond "
+                "basic services and incontinence briefs a resident requests by personal preference "
+                "instead of those the facility provides.</li>"
+                "<li><strong>Changes in what Medicare or the Medicaid State plan covers</strong>: "
+                "notice &ldquo;as soon as is reasonably possible.&rdquo;</li>"
+                "<li><strong>A resident on Medicaid</strong>: at admission and when the resident "
+                "becomes eligible for Medicaid, the home must say in writing which items and services "
+                "Medicaid includes and may not be charged for, and which other items it offers and "
+                "may charge for, with the amounts; and it must tell the resident when those change. "
+                "See <a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home "
+                "resident rights in Illinois</a>.</li>"
+                "</ul>",
+                "<p>The 60-day rule is about charges for other items and services. This page does not "
+                "say what notice applies to a change in the daily rate a private-pay resident "
+                "pays.</p>",
+            ]),
+            ("After a death, or a move that does not come back", [
+                "<p>The rule: if a resident dies or is hospitalized or is transferred and does not "
+                "return to the facility, the facility must refund to the resident, resident "
+                "representative or estate, as applicable, any deposit or charges already paid, less "
+                "the facility&rsquo;s per diem rate for the days the resident actually resided or "
+                "reserved or retained a bed, regardless of any minimum stay or discharge notice "
+                "requirements. It must refund &ldquo;any and all refunds due the resident within 30 "
+                "days from the resident&rsquo;s date of discharge from the facility.&rdquo; CMS says "
+                "this applies to all residents, and names one exception it can consider: a resident "
+                "of a continuing care retirement community who moves from its nursing home back to "
+                "the same community&rsquo;s independent or assisted living, with deposits and "
+                "charges related to the community kept separate.</p>",
+                "<p>The deduction covers days the resident reserved or retained a bed as well as days "
+                "they lived there. For how a bed is held during a hospital stay, see "
+                "<a href=\"/guides/illinois-nursing-home-bed-hold-hospitalization/\">holding a "
+                "nursing home bed during a hospital stay</a>. The admission contract cannot override "
+                "this: &ldquo;The terms of an admission contract by or on behalf of an individual "
+                "seeking admission to the facility must not conflict with the requirements of these "
+                "regulations.&rdquo;</p>",
+            ]),
+            ("What to do", [
+                "<p>Ask the business office in writing for an itemized final statement showing what "
+                "was paid, the days charged and the refund, and note the date of death or discharge. "
+                "Money in a resident trust account follows its own rule: the home must convey the funds "
+                "and a final accounting within 30 days, after a death to the individual or probate "
+                "jurisdiction administering the estate, in accordance with State law. If the refund "
+                "does not "
+                "come, IDPH says: &ldquo;The Department&rsquo;s 24-hour a day Nursing Home Hotline "
+                "(800-252-4343) receives nearly 19,000 calls and, as a result, staff respond to more "
+                "than 5,000 complaints.&rdquo; The same page also offers a complaint form to download. "
+                "See also "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-doctor-visits-how-often",
+        "reviewed": "2026-12-27",
+        "title": "How Often Must a Doctor See Your Parent in a Nursing Home?",
+        "h1": "How often does a doctor actually have to see my parent in a nursing home?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid: every 30 days for the first 90 days, "
+                 "then every 60 days, face to face. Who may stand in, and what to ask."),
+        "intent": "how often doctor see nursing home resident physician visit every 30 days 60 days nurse practitioner choose own doctor parent illinois medicare medicaid",
+        "bridge": ("How often a doctor visits tells you about medical oversight; it does not tell you "
+                   "whether a nursing home is the level of care your parent needs."),
+        "answer": ("<strong>At least once every 30 days for the first 90 days, then at least once "
+                   "every 60 days.</strong> The federal rule for nursing homes that take Medicare or "
+                   "Medicaid says: &ldquo;The resident must be seen by a physician at least once every "
+                   "30 days for the first 90 days after admission, and at least once every 60 days "
+                   "thereafter.&rdquo; A visit counts as on time if it happens no later than 10 days "
+                   "after it was due. CMS&rsquo;s guidance to state surveyors says the visit means "
+                   "face-to-face contact, not telehealth. Who else may make the required visits depends on "
+                   "State law and on how your parent&rsquo;s stay is paid: in a Medicare Part A (skilled "
+                   "nursing facility) stay, after the physician&rsquo;s own first visit a nurse "
+                   "practitioner, clinical nurse specialist or physician assistant may make every other "
+                   "required visit; in a Medicaid (nursing facility) stay, such a practitioner who is not "
+                   "employed by the home and works in collaboration with a physician may make the "
+                   "required visits, the first one included. This page sets out the federal rule; it "
+                   "does not cover assisted living or what Illinois law allows those practitioners to "
+                   "do."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>The rule is 42 CFR 483.30(c), as CMS prints it in its guidance to state surveyors "
+                "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tag surveyors "
+                "cite is F712). It applies to nursing homes that take Medicare (a skilled nursing "
+                "facility, SNF) or Medicaid (a nursing facility, NF). It is not the rule for assisted "
+                "living, and this page does not set out what applies there.</p>",
+                "<p>CMS says &ldquo;The timing of physician visits is based on the admission date of "
+                "the resident.&rdquo; It adds that there is no requirement for this kind of contact at "
+                "the time of admission, because the decision to admit generally involves physician "
+                "contact in the period just before. The 10 days&rsquo; leeway on one visit does not "
+                "move the next due date. And CMS says: &ldquo;There is no provision for physicians to "
+                "use discretion in visiting at intervals longer than those specified&rdquo; in the "
+                "rule.</p>",
+            ]),
+            ("What counts as a visit", [
+                "<p>CMS defines &ldquo;must be seen&rdquo;: the physician or the other practitioner "
+                "&ldquo;must make actual face-to-face contact with the resident, and at the same "
+                "physical location, not via a telehealth arrangement.&rdquo; At each required visit "
+                "the physician must review the resident&rsquo;s total program of care, including "
+                "medications and treatments, and write, sign and date progress notes.</p>",
+            ]),
+            ("Who may make the visits", [
+                "<p>The rule says required visits are made by the physician personally, with two "
+                "exceptions that depend on State law and, in a home whose beds are certified for both "
+                "Medicare and Medicaid, on how your parent&rsquo;s particular stay is paid, as CMS "
+                "describes them:</p>",
+                "<ul>"
+                "<li><strong>In a SNF, or a Medicare Part A stay:</strong> the physician may not delegate the initial "
+                "visit. After it, where States allow their use, a nurse practitioner, clinical nurse "
+                "specialist or physician assistant &ldquo;may make every other required visit.&rdquo;</li>"
+                "<li><strong>In a NF, or a Medicaid stay:</strong> the visit requirement may be met, in "
+                "accordance with State law, by such a practitioner who is not an employee of the "
+                "facility, works in collaboration with a physician and is licensed by the State. "
+                "Visits by practitioners the facility employs do not take the place of the required "
+                "physician visits.</li>"
+                "</ul>",
+                "<p>CMS&rsquo;s guidance does not say which of these applies to a stay paid privately or "
+                "by a Medicare Advantage plan; ask the home which rules it follows for your parent. CMS "
+                "adds that none of this relieves the physician of the obligation to visit "
+                "personally when the resident&rsquo;s medical condition makes that visit necessary, and "
+                "that &ldquo;It is expected that visits will occur at the facility rather than the "
+                "doctor&rsquo;s office unless office equipment is needed or a resident specifically "
+                "requests an office visit.&rdquo; "
+                "This page does not set out what Illinois law allows these practitioners to do.</p>",
+            ]),
+            ("Your parent's own doctor, and emergencies", [
+                "<p>The rule says: &ldquo;The resident has the right to choose his or her attending "
+                "physician.&rdquo; The physician must be licensed, and the facility must keep the "
+                "resident informed of the name, specialty and way of contacting the physician and other "
+                "primary care professionals responsible for their care. If the chosen physician is "
+                "unable or unwilling to meet the requirements, the facility must tell the resident, "
+                "discuss the alternative and honor the resident&rsquo;s preferences, if any, among the "
+                "options. If a resident has no physician, or theirs becomes unable or unwilling to "
+                "continue, CMS says facility staff must assist the resident or the resident&rsquo;s "
+                "representative in finding a replacement; and if the resident later selects another "
+                "attending physician who meets the requirements, the facility must honor that choice. "
+                "For emergencies, &ldquo;The facility must provide or arrange for the "
+                "provision of physician services 24 hours a day, in case of emergency.&rdquo;</p>",
+            ]),
+            ("What to ask, and whom to call", [
+                "<p>On a visit or at admission, ask who your parent&rsquo;s attending physician is, how "
+                "to reach them, when the last required visit was and when the next one is due, and "
+                "whether any visits are made by a nurse practitioner or physician assistant. If visits "
+                "are not happening, raise it with the director of nursing and, if that does not settle "
+                "it, with the state&rsquo;s inspectors. IDPH says: &ldquo;The Department&rsquo;s "
+                "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
+                "a result, staff respond to more than 5,000 complaints.&rdquo; The same page also offers "
+                "a complaint form online and one to download. See "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a> and "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
+                "rights in Illinois</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-visiting-hours-family-rights",
+        "reviewed": "2026-12-27",
+        "title": "Can the Nursing Home Limit When You Visit Your Parent?",
+        "h1": "Can the nursing home tell us when we may visit our parent?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, family is not held to visiting hours, apart from clinical and safety limits. Your parent decides."),
+        "intent": "nursing home visiting hours family visit anytime 24 hours restrict visitors refuse visit immediate access parent illinois medicare medicaid",
+        "bridge": ("Knowing when you may visit keeps you close; it does not tell you whether this home "
+                   "is still the right place for your parent's care."),
+        "answer": ("<strong>In a nursing home that takes Medicare or Medicaid, generally no for "
+                   "family, but your parent decides.</strong> The federal rule says the facility &ldquo;must "
+                   "provide immediate access to a resident by immediate family and other relatives of "
+                   "the resident, subject to the resident&rsquo;s right to deny or withdraw consent at "
+                   "any time&rdquo;. CMS&rsquo;s guidance to state surveyors adds that family members "
+                   "&ldquo;are not subject to visiting hour limitations or other restrictions not "
+                   "imposed by the resident&rdquo;, except reasonable clinical and safety restrictions "
+                   "based on recommendations of CMS, CDC or the local health department, and that with "
+                   "the resident&rsquo;s consent facilities must provide 24-hour access to other "
+                   "visitors, subject to those restrictions. This page sets out the federal rule; it "
+                   "does not cover Illinois rules or assisted living."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>This is 42 CFR 483.10(f)(4), as CMS prints it in its guidance to state surveyors "
+                "(State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the tags "
+                "surveyors cite are F563 and F564). It applies to nursing homes that take Medicare or "
+                "Medicaid. The rule says: &ldquo;The resident has a right to receive visitors of his or "
+                "her choosing at the time of his or her choosing, subject to the resident&rsquo;s right "
+                "to deny visitation when applicable, and in a manner that does not impose on the rights "
+                "of another resident.&rdquo; It is not the rule for assisted living, and this page does "
+                "not set out Illinois&rsquo;s own visiting rules.</p>",
+            ]),
+            ("Who counts as family", [
+                "<p>CMS says immediate family is not restricted to people related by blood, adoption "
+                "or marriage: &ldquo;Residents have the right to define their family.&rdquo; Staff "
+                "should discuss this with the resident at admission, and with the resident&rsquo;s "
+                "representative if the resident cannot say. The home must also tell each resident of "
+                "the right to receive the visitors they designate, including a spouse, a domestic "
+                "partner, another family member or a friend.</p>",
+            ]),
+            ("What the home may restrict", [
+                "<p>CMS lists examples of reasonable clinical and safety restrictions, including:</p>",
+                "<ul>"
+                "<li>restrictions to prevent the spread of infection or communicable disease; a "
+                "visitor with signs of a transmissible infection should defer the visit;</li>"
+                "<li>keeping the building locked or secured at night, with a system for letting in "
+                "visitors the resident approves;</li>"
+                "<li>denying or supervising access for someone suspected of abusing, exploiting or "
+                "coercing a resident until an investigation is completed, or found to be doing so;</li>"
+                "<li>denying access to people who are inebriated or disruptive, or found to have "
+                "committed criminal acts such as theft.</li>"
+                "</ul>",
+                "<p>The home must have written visitation policies that set out any such restriction "
+                "and the reasons, and must tell each resident, or the representative where "
+                "appropriate, of their visitation rights and those policies. If a late visit would "
+                "disturb a roommate, CMS says staff must find a place other than the room for the "
+                "visit. CMS&rsquo;s examples of noncompliance include: &ldquo;Facility staff restrict "
+                "visitors according to the facility&rsquo;s convenience.&rdquo; They also include "
+                "staff restricting visitors at the wishes of a health care power of attorney who does "
+                "not have the authority to restrict visitation, and posted or handbook visiting hours "
+                "that do not comply with the rule. If limitations are placed on visits, CMS says the "
+                "clinical or safety reasons and the specific individuals the restriction applies to "
+                "must be communicated to the resident or resident representative in a manner they "
+                "understand.</p>",
+            ]),
+            ("If you are kept out", [
+                "<p>Ask to see the home&rsquo;s written visitation policy and the reason for the "
+                "restriction in writing. If that does not settle it, IDPH says: &ldquo;The "
+                "Department&rsquo;s 24-hour a day Nursing Home Hotline (800-252-4343) receives nearly "
+                "19,000 calls and, as a result, staff respond to more than 5,000 complaints.&rdquo; The "
+                "same page also offers a complaint form online and one to download. See "
+                "also <a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint "
+                "about a care facility in Illinois</a> and "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
+                "rights in Illinois</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-room-change-roommate-rights",
+        "reviewed": "2026-12-27",
+        "title": "Can the Nursing Home Move Your Parent to Another Room?",
+        "h1": "The nursing home wants to move my parent to another room or floor. Can they say no, and can Mom and Dad share a room?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid: written notice and a reason "
+                 "before a room change, when a move can be refused, and sharing with a spouse."),
+        "intent": "nursing home move resident another room floor refuse transfer medicaid medicare distinct part roommate change notice spouse share room parent illinois",
+        "bridge": ("Knowing the room rules settles where your parent sleeps; it does not settle "
+                   "whether this level of care still fits them."),
+        "answer": ("<strong>Often they can say no.</strong> The federal rule for nursing homes that "
+                   "take Medicare or Medicaid gives a resident &ldquo;The right to receive written "
+                   "notice, including the reason for the change, before the resident&rsquo;s room or "
+                   "roommate in the facility is changed.&rdquo; It also gives the right to refuse a move "
+                   "to another room when the purpose is to move them from the part of the building "
+                   "certified as a skilled nursing facility (SNF, Medicare) to a part that is not a SNF, "
+                   "or from the nursing facility part (NF, Medicaid) to the SNF part, or when the move is "
+                   "&ldquo;solely for the convenience of staff.&rdquo; Refusing &ldquo;does not affect "
+                   "the resident&rsquo;s eligibility or entitlement to Medicare or Medicaid "
+                   "benefits.&rdquo; A move for any other reason is not covered by that right; this "
+                   "page does not cover Illinois law or assisted living."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rule, and which homes it covers", [
+                "<p>These are 42 CFR 483.10(e)(4) to (8), as CMS prints them in its guidance to state "
+                "surveyors (State Operations Manual, Appendix PP, Rev. 232, issued 23 July 2025; the "
+                "tags surveyors cite are F559 and F560). They apply to nursing homes that take "
+                "Medicare or Medicaid. They are not the rules for assisted living, and this page does "
+                "not set out what applies there.</p>",
+            ]),
+            ("Before any room or roommate change", [
+                "<p>The resident has the right to written notice, with the reason, before the room or "
+                "roommate is changed. CMS&rsquo;s guidance adds that when a resident is being moved at "
+                "the request of facility staff, &ldquo;the resident, family, and/or resident "
+                "representative must receive an explanation in writing of why the move is "
+                "required.&rdquo; It says the resident should be given the opportunity to see the new "
+                "location, meet the new roommate and ask questions, and that a resident&rsquo;s "
+                "preferences should be taken into account. &ldquo;A resident receiving a new roommate "
+                "should be given as much advance notice as possible.&rdquo;</p>",
+            ]),
+            ("When your parent can refuse the move", [
+                "<ul>"
+                "<li><strong>Between certified parts of the building.</strong> A home may have "
+                "parts certified differently: CMS calls these distinct parts, and says a "
+                "distinct part may be one or more buildings or parts of buildings, such as wings, "
+                "wards or floors. The resident may refuse a move from the skilled nursing (SNF) part "
+                "to a part that is not a SNF, or from the nursing facility (NF) part to the SNF part. "
+                "CMS&rsquo;s guidance also says a resident can decline relocation from a room in one "
+                "institution&rsquo;s distinct part SNF or NF to a room in another institution&rsquo;s "
+                "distinct part SNF or NF for purposes of "
+                "obtaining Medicare or Medicaid eligibility. And a resident in a bed in a distinct part "
+                "NF certified for Medicaid only, and not Medicare, may not be moved involuntarily from "
+                "it to another part of the larger institution solely to assure eligibility for "
+                "Medicare payments; CMS says such moves are appropriate only at the resident&rsquo;s "
+                "request.</li>"
+                "<li><strong>For staff convenience.</strong> CMS gives the example of a resident "
+                "whose condition changes and whom staff wish to move to a room with residents who "
+                "need similar care: &ldquo;The resident would have the right to stay in his or her "
+                "room and refuse this transfer.&rdquo;</li>"
+                "</ul>",
+                "<p>Refusing does not by itself cost your parent Medicare or Medicaid. But when the move "
+                "is between certified parts for Medicare or Medicaid eligibility, CMS also says the "
+                "facility must tell the resident or resident representative about changes in "
+                "eligibility for Medicare or Medicaid covered services and what the resident&rsquo;s "
+                "financial responsibility may be, and that if the resident is unable to pay for those "
+                "services, the resident may be transferred or discharged after a discharge notice under "
+                "the separate discharge rules. So before refusing that kind of move, ask in writing "
+                "what the home says your parent would owe in the current room, and what the appeal "
+                "rights are. The rule does not give a right to refuse a move for "
+                "other reasons, and this page does not set them out.</p>",
+            ]),
+            ("Sharing a room with a spouse or someone else", [
+                "<p>The rule gives &ldquo;The right to share a room with his or her spouse when "
+                "married residents live in the same facility and both spouses consent to the "
+                "arrangement&rdquo;, and the right to share with a roommate of choice when "
+                "practicable and both consent. CMS says &ldquo;These arrangements could include "
+                "opposite-sex and same-sex married couples or domestic partners, siblings, or "
+                "friends.&rdquo; It lists limits: residents &ldquo;do not have the right "
+                "to demand that a current roommate is displaced&rdquo; to make room for a couple, and "
+                "they cannot share a room if one of them has a different payment source for which "
+                "that part of the facility is not certified (unless one of them elects to pay "
+                "privately), or if one of them is not eligible to reside in a nursing home.</p>",
+            ]),
+            ("If the home will not listen", [
+                "<p>Ask for the notice and the reason in writing, and ask which part of the building "
+                "each room is in. If that does not settle it, IDPH says: &ldquo;The Department&rsquo;s "
+                "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
+                "a result, staff respond to more than 5,000 complaints.&rdquo; The same page also offers "
+                "a complaint form online and one to download. See also "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a> and "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
+                "rights in Illinois</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "polst-nursing-home-illinois-honored",
+        "reviewed": "2026-12-27",
+        "title": "Your Parent's POLST and the Nursing Home: Must They Follow It?",
+        "h1": "My parent signed a POLST. Will the nursing home follow it, and can they make it a condition of admission?",
+        "desc": ("IDPH: licensed nursing homes in Illinois must honor a POLST, a copy is generally "
+                 "followed, it never expires, and it cannot be required for admission."),
+        "intent": "polst nursing home illinois honor follow dnr copy photocopy required admission witness expire revoke transfer hospital parent",
+        "bridge": ("A POLST settles what happens in an emergency; it does not settle what everyday "
+                   "care and setting suit your parent now."),
+        "answer": ("<strong>Yes, and no.</strong> The Illinois Department of Public Health says: "
+                   "&ldquo;Illinois licensed hospitals, certain Illinois licensed long-term care "
+                   "facilities such as nursing homes, and Illinois licensed emergency medical services "
+                   "personnel are required by law to honor an IDPH Uniform POLST form.&rdquo; And it "
+                   "says: &ldquo;A POLST form cannot be required as a condition of a person&rsquo;s "
+                   "treatment, care, or admission to any health care facility.&rdquo; IDPH adds that "
+                   "photocopies of a valid form are generally followed and that the form has no "
+                   "expiration date. This page sets out what IDPH says; its page names nursing homes, "
+                   "hospitals and ambulance crews, and it does not say how the rule applies in "
+                   "assisted living."),
+        "sources": srcs("idph_polst_individuals", "idph_adv_directives"),
+        "body": [
+            ("What a POLST is, briefly", [
+                "<p>IDPH calls it &ldquo;a medical order that communicates a patient&rsquo;s advance "
+                "decisions about CPR and life-sustaining treatment.&rdquo; It is completed voluntarily "
+                "by the patient, or their legal representative when applicable, with their health "
+                "care practitioner. For how it fits beside a power of attorney and a living will, "
+                "see <a href=\"/guides/illinois-advance-directive-power-of-attorney/\">advance "
+                "directives and power of attorney in Illinois</a>.</p>",
+            ]),
+            ("At admission", [
+                "<p>IDPH says patients may receive a form when being admitted to a skilled nursing or "
+                "long-term care facility, and that &ldquo;The POLST form is voluntary and cannot be "
+                "required for admission to a facility or to receive care.&rdquo; If your parent "
+                "already has one, bring it, or a copy, to the admission and ask that it be placed in "
+                "the medical record. IDPH says a POLST should be reviewed occasionally, for example "
+                "when the person &ldquo;moves to a nursing home.&rdquo; Its advance directives page "
+                "adds that federal law requires that you be told of your right to make an advance "
+                "directive when you are admitted to a health care facility, and that IDPH makes the "
+                "standard forms, the POLST among them, available to download.</p>",
+            ]),
+            ("Which forms are followed", [
+                "<ul>"
+                "<li><strong>Copies.</strong> &ldquo;Generally, photocopies of a valid IDPH Uniform "
+                "POLST Form are followed.&rdquo;</li>"
+                "<li><strong>Older Illinois forms.</strong> &ldquo;Older versions of the POLST form "
+                "such as the IDPH Uniform DNR or the DNR/POLST Advance Directive will still be "
+                "followed.&rdquo;</li>"
+                "<li><strong>Forms from other states.</strong> IDPH says health care professionals "
+                "should honor the National POLST form and out-of-state forms formally authorized by "
+                "a state or territory, such as a MOLST, MOST or POST.</li>"
+                "<li><strong>No witness needed.</strong> &ldquo;The Signature of a Witness to Consent "
+                "is no longer required by Illinois law and it has been removed from the POLST "
+                "form.&rdquo;</li>"
+                "<li><strong>No expiry.</strong> &ldquo;POLST forms do not have an expiration "
+                "date.&rdquo;</li>"
+                "</ul>",
+            ]),
+            ("When your parent can still speak, and changing it", [
+                "<p>IDPH says the form guides care in an emergency when the patient cannot speak for "
+                "themselves; if the patient can speak at that moment, they are asked what care they "
+                "want and may ask for or decline care that differs from the form. If a legal "
+                "representative wants choices that differ from the form, IDPH says those decisions "
+                "should reflect what the patient would want according to their values and goals.</p>",
+                "<p>The patient, or their legal representative when appropriate, can change or revoke "
+                "it: IDPH gives as examples writing &ldquo;VOID&rdquo; in large letters across the first "
+                "page with the date and a new signature, or destroying the form and all copies, and "
+                "then telling their health care professionals and having the medical record "
+                "updated.</p>",
+            ]),
+            ("A move to the hospital and back", [
+                "<p>IDPH: &ldquo;The POLST form, or a copy of it, should go with the person to the "
+                "next setting, whether it is a hospital, rehabilitation facility, nursing home or "
+                "their own home.&rdquo; At each move, ask the sending staff whether the form went "
+                "with your parent, and keep a copy yourself. IDPH also says that without a POLST, "
+                "CPR should be attempted if a person has no pulse, and all life-sustaining "
+                "treatments will generally be attempted.</p>",
+                "<p>If a home will not follow a valid POLST or insists on one as a condition of "
+                "admission, raise it with the administrator and, if that does not settle it, see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-veterans-home-cost-eligibility",
+        "reviewed": "2026-12-27",
+        "title": "Illinois Veterans' Home: What It Costs and Who Can Get In",
+        "h1": "What does an Illinois Veterans' Home cost, and who can get in?",
+        "desc": ("Admission is not based on ability to pay. The State's two pages give $1,659 and $1,720 a month; a 70% to 100% VA rating means no maintenance charge."),
+        "intent": "illinois veterans home cost per month monthly contribution eligibility admission spouse aid and attendance charge 70 percent service connected apply dd214 parent",
+        "bridge": ("Knowing what a Veterans' Home charges is one question; knowing whether skilled "
+                   "nursing is the care your parent needs is another."),
+        "answer": ("<strong>The State says admission does not depend on what the veteran can "
+                   "pay.</strong> The Illinois Department of Veterans Affairs&rsquo; FAQ says "
+                   "&ldquo;admission to a veterans home is not based on ability to pay&rdquo; and that "
+                   "&ldquo;the maximum monthly contribution is $1,659&rdquo;, worked out from the "
+                   "veteran&rsquo;s and spouse&rsquo;s monthly income, not counting other assets. "
+                   "&ldquo;Veterans who have received a 70%-100% service-connected disability rating "
+                   "from the U.S. Department of Veterans Affairs do not pay a monthly maintenance "
+                   "charge.&rdquo; But the Department&rsquo;s Veterans&rsquo; Homes page gives a different, "
+                   "dated figure: &ldquo;The monthly cost of care is $1720 (as of June 2025)&rdquo;, and "
+                   "says &ldquo;The maximum amount is subject to change on an annual basis, depending on "
+                   "Social Security cost of living adjustments.&rdquo; The FAQ does not say for which "
+                   "year its $1,659 applies. For the current figure, that page says to contact the "
+                   "Adjutant&rsquo;s office at any of the homes. A resident who gets VA Aid and "
+                   "Attendance pays a separate charge equal to that allowance."),
+        "sources": srcs("idva_homes_main", "idva_homes_faq", "idva_homes_application"),
+        "body": [
+            ("Who can be admitted", [
+                "<p>Both of the Department&rsquo;s pages say eligibility is set by State statute "
+                "(20 ILCS 2805/2.01), but they summarize it differently. The FAQ&rsquo;s summary: a "
+                "veteran qualifies if honorably discharged, in need of skilled "
+                "nursing care, with at least one day of active duty in the U.S. Armed Forces (active "
+                "duty for training does not count), and with service credited to Illinois or at "
+                "least one year&rsquo;s residence in Illinois before applying. Priority goes to "
+                "veterans who served during a time of conflict.</p>",
+                "<p>The Veterans&rsquo; Homes page&rsquo;s summary is longer and narrower. It says an "
+                "honorably discharged veteran is entitled to admission who, among other routes, served "
+                "at least one day during a period the U.S. Department of Veterans Affairs recognizes as "
+                "a war period (or in a hostile fire environment, with a campaign or expeditionary "
+                "medal), or was retired for a service-connected disability, or served 24 months of "
+                "continuous active duty having enlisted after September 7, 1980; who entered the service "
+                "as an Illinois resident or lived in Illinois for one year immediately before applying; "
+                "and who &ldquo;Is disabled by disease, wounds, or otherwise, and because of disability is "
+                "incapable of earning a living.&rdquo; It adds that peacetime veterans with one year of "
+                "honorable military service may also be eligible, and that admission also depends on the "
+                "home being able to provide the care the person needs and on an available bed. Because "
+                "the two summaries differ, ask the home which conditions it applies to your parent.</p>",
+                "<p>A widow, widower or spouse of an honorably discharged veteran who lived in "
+                "Illinois for a continuous year immediately before applying, has no adequate means "
+                "of support and is unable to earn a living is, the FAQ says, entitled to admission to "
+                "two of the five homes, which it names, based on availability. A Gold Star family member deemed eligible "
+                "by the U.S. Department of Veterans Affairs, with the same year of residence, is "
+                "entitled to admission to any of the homes. Both pages say eligible veterans come first. "
+                "On the order of the waiting list they differ: the FAQ gives priority to veterans who "
+                "served during a time of conflict, while the Veterans&rsquo; Homes page says accepted "
+                "applicants who cannot be admitted at once are prioritized on a &ldquo;first "
+                "come-first served&rdquo; basis.</p>",
+                "<p>The FAQ also says: &ldquo;The homes are not equipped to care for veterans "
+                "requiring psychiatric or substance abuse care, or ventilation.&rdquo; Care is "
+                "primarily skilled nursing and memory care; the FAQ says two of the homes also offer "
+                "limited domiciliary accommodations (independent living). The five homes and where they are: see "
+                "<a href=\"/guides/va-nursing-home-and-respite-care/\">VA nursing home and respite "
+                "care</a>.</p>",
+            ]),
+            ("What the monthly charge covers, and what it does not", [
+                "<p>The FAQ says the monthly maintenance fee includes a furnished private or "
+                "semi-private room and bathroom (depending on the home), nursing and doctor care, "
+                "medical treatments and medications, transport to and from authorized medical "
+                "appointments, therapies on site, three meals a day and snacks, and laundry. It lists "
+                "what the fee does not include: clothing, toiletries, eyeglasses, hearing aids, "
+                "dentures, wheelchairs, Geri-chairs and walkers, prostheses and braces, landline "
+                "phone service (to be discussed with each home), cell phone service and dental "
+                "care.</p>",
+                "<p>&ldquo;Residents are required to carry Medicare Insurance if they are "
+                "eligible.&rdquo; None of the Department&rsquo;s pages cited here says whether a Medicare "
+                "Advantage plan meets this; ask the "
+                "home. The FAQ says the home will work with the resident on other state "
+                "and federal benefits that may factor into the monthly income consideration, and "
+                "that each person&rsquo;s circumstances are assessed. None of the Department&rsquo;s pages "
+                "cited here says how much of the income is left for a spouse who lives at home; ask the "
+                "home before you apply. On time away, the FAQ says skilled care residents may request a "
+                "daily or overnight leave pass with a physician&rsquo;s order, and: &ldquo;Monthly fees "
+                "will apply regardless of length of absence.&rdquo;</p>",
+            ]),
+            ("Aid and Attendance and the pension", [
+                "<p>The FAQ says residents whose income and assets are within the U.S. Department "
+                "of Veterans Affairs&rsquo; guidelines may qualify for its non-service-connected "
+                "pension, and that those who qualify for the Aid and Attendance allowance pay a "
+                "separate Aid and Attendance charge on top of the monthly maintenance charge: "
+                "&ldquo;The Aid &amp; Attendance charge is equal to the amount of the allowance "
+                "provided by the USDVA.&rdquo; How the allowance itself works is in "
+                "<a href=\"/guides/va-aid-and-attendance-benefit/\">VA Aid and Attendance</a>.</p>",
+            ]),
+            ("How to apply", [
+                "<p>The application form (26-1803, dated 06/26) lists each home&rsquo;s address and "
+                "phone number and says help completing it may be obtained from any of those offices. "
+                "It must be fully completed and sent with a copy of the applicant&rsquo;s discharge "
+                "certificate or DD 214 and the Department&rsquo;s health questionnaire. The "
+                "questionnaire says the application will not be reviewed unless it is completed and "
+                "comes with the most recent history and physical or discharge summary from a "
+                "licensed provider; it also asks for the most recent 90 days of nursing progress "
+                "notes, and does not say what applies to someone living at home who has none. If "
+                "someone other than the applicant signs, a copy of their legal authority must be "
+                "attached. The signed application also says that any additional income must be "
+                "reported to the home, and that failure to do so shall be cause for discharge.</p>",
+                "<p>The form also asks whether the applicant is on a waiting list at any of the "
+                "homes. Ask the home you apply to how long its wait is and how the monthly "
+                "contribution would be worked out for your parent&rsquo;s income.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-resident-refuses-shower-bath",
+        "reviewed": "2026-12-27",
+        "title": "Parent Refuses Showers in the Nursing Home: Can They Make Them?",
+        "h1": "My parent refuses showers in the nursing home. Can staff make them, and what should happen next?",
+        "desc": ("In a nursing home that takes Medicare or Medicaid, a resident may refuse care and "
+                 "choose bathing times in line with their care plan. What the home must do."),
+        "intent": "nursing home resident refuses shower bath refuse care force bathing schedule preference right to refuse treatment care plan parent dementia illinois",
+        "bridge": ("Sorting out bathing is a daily-care question; whether the setting still fits your "
+                   "parent's needs is a bigger one."),
+        "answer": ("<strong>Staff may not simply override a refusal, but the home is not off the "
+                   "hook.</strong> The federal rule for nursing homes that take Medicare or Medicaid "
+                   "gives residents &ldquo;The right to request, refuse, and/or discontinue "
+                   "treatment&rdquo;, and CMS&rsquo;s guidance to state surveyors says residents have "
+                   "the right to choose their schedules, including bathing, consistent with their "
+                   "interests, assessments, and care plans, and that if a resident "
+                   "refuses a bath because they prefer a shower or another method, a different time or "
+                   "day, feel unwell, are uneasy about the aide or are worried about falling, "
+                   "&ldquo;the resident&rsquo;s preferences must be accommodated.&rdquo; CMS also says "
+                   "staff should try to find the reason for a refusal and address it, and that refused "
+                   "services must be described in the care plan. This page sets out the federal rule; "
+                   "it does not cover assisted living or Illinois law."),
+        "sources": srcs("cms_appendix_pp_232", "idph_nursing_homes"),
+        "body": [
+            ("The rules, and which homes they cover", [
+                "<p>These are 42 CFR 483.10(c)(6) and 483.10(f)(1) to (3), as CMS prints them in its "
+                "guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, issued 23 "
+                "July 2025). They apply to nursing homes that take Medicare or Medicaid. They are not "
+                "the rules for assisted living, and this page does not set out what applies "
+                "there.</p>",
+            ]),
+            ("Choice about when and how", [
+                "<p>CMS: &ldquo;Residents have the right to choose their schedules, consistent with "
+                "their interests, assessments, and care plans.&rdquo; It names bathing among those "
+                "schedules and says: &ldquo;Facilities must not develop a schedule for care, such as "
+                "waking or bathing schedules, for staff convenience and without the input of the "
+                "residents.&rdquo; Among its examples of noncompliance: &ldquo;Facility staff have a "
+                "practice of showering all residents when a bath is available and preferred by a "
+                "resident.&rdquo;</p>",
+            ]),
+            ("Refusing, and what the home must still do", [
+                "<p>CMS says that while the resident has the right to refuse any treatment or "
+                "services, the refusal does not absolve staff from providing other care that allows "
+                "the resident to attain or maintain their highest practicable well-being. It says "
+                "staff should attempt to determine the reason for a refusal, including whether a "
+                "resident who cannot put their needs into words is refusing for another reason, such "
+                "as pain or fear of a staff member, and address the concern if possible. &ldquo;Any "
+                "services that would otherwise be required, but are refused, must be described in "
+                "the comprehensive care plan.&rdquo;</p>",
+                "<p>If a resident cannot make a health care decision, CMS says a decision by the "
+                "resident&rsquo;s legal representative to forgo treatment may, subject to State "
+                "requirements, be equally binding on the facility. It adds that a resident may not be "
+                "transferred or discharged for refusing treatment unless the criteria for transfer or "
+                "discharge are otherwise met.</p>",
+            ]),
+            ("What to ask", [
+                "<p>Ask the nurse or social worker what your parent says when they refuse, and whether "
+                "a different time, a bath instead of a shower, in-bed bathing or a different aide has "
+                "been offered. If your parent cannot express their preferences, CMS expects staff to "
+                "seek them from the family or representative and to reflect them in the care plan. "
+                "Ask for your parent&rsquo;s bathing preferences and the refusals to be "
+                "written into the care plan. Whether and when the home must tell you about refusals "
+                "is a separate question this page does not cover; ask to be told. If the home will not "
+                "accommodate your parent&rsquo;s preferences, IDPH says: &ldquo;The Department&rsquo;s "
+                "24-hour a day Nursing Home Hotline (800-252-4343) receives nearly 19,000 calls and, as "
+                "a result, staff respond to more than 5,000 complaints.&rdquo; The same page also offers "
+                "a complaint form online and one to download. See also "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">nursing home resident "
+                "rights in Illinois</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "medicare-hospice-stop-switch-discharge",
+        "reviewed": "2026-12-27",
+        "title": "Stopping, Switching or Being Discharged From Hospice: Medicare",
+        "h1": "My parent wants to stop or switch hospice, or the hospice says they no longer qualify. What happens with Medicare?",
+        "desc": ("Medicare's booklet: your parent can stop hospice at any time, change provider once each benefit period, and ask for a review if told they no longer qualify."),
+        "intent": "stop hospice revoke switch change hospice provider discharged from hospice no longer eligible improved fast review bfcc qio medicare parent go back to hospice",
+        "bridge": ("Knowing the hospice rules settles the paperwork; it does not settle what care and "
+                   "setting your parent needs once hospice ends."),
+        "answer": ("<strong>Your parent can stop at any time, switch once each benefit period, and "
+                   "ask for a fast review if the hospice says they no longer qualify because their "
+                   "condition has improved.</strong> Medicare&rsquo;s hospice booklet (March 2026) says: "
+                   "&ldquo;You always have the right to stop hospice care at any time.&rdquo; and "
+                   "&ldquo;You have the right to change your hospice provider once during each benefit "
+                   "period.&rdquo; If the hospice provider or doctor believes your parent is no longer "
+                   "eligible because their condition has improved and you don&rsquo;t agree, the "
+                   "booklet says you have the right to ask for a review, and the provider should give a "
+                   "notice explaining the right to an expedited (fast) review by a BFCC-QIO. After "
+                   "stopping, a parent in Original Medicare continues in Original Medicare and, if "
+                   "eligible, can go back to hospice care at any time."),
+        "sources": srcs("m_hospice_booklet", "mhospice"),
+        "body": [
+            ("Benefit periods, briefly", [
+                "<p>The booklet says hospice care is given in benefit periods: &ldquo;You can get "
+                "hospice care for two 90-day benefit periods followed by an unlimited number of 60-day "
+                "benefit periods.&rdquo; At the start of each period after the first, the hospice "
+                "medical director or another hospice doctor must recertify that the patient is "
+                "terminally ill. For what the benefit covers, see "
+                "<a href=\"/guides/medicare-hospice-benefit-explained/\">the Medicare hospice "
+                "benefit explained</a>.</p>",
+            ]),
+            ("Stopping hospice", [
+                "<p>The booklet says that if your parent chooses to stop, the hospice provider will "
+                "ask them to sign a form that includes the date care will end, and: &ldquo;No one "
+                "should ask you to sign any forms about stopping your hospice care if you didn&rsquo;t "
+                "ask for them.&rdquo; It says stopping is a choice only the patient can make, and that "
+                "they should not sign or date any forms until the actual date they want hospice care "
+                "to stop.</p>",
+                "<ul>"
+                "<li><strong>In Original Medicare:</strong> your parent can continue in Original "
+                "Medicare and, if eligible, go back to hospice care at any time.</li>"
+                "<li><strong>In a Medicare Advantage Plan:</strong> the booklet says a person who was "
+                "in a plan when hospice started can stay in it while getting hospice care as long as "
+                "they keep paying its premiums, and can continue to get Medicare coverage from the "
+                "plan after stopping hospice care. Medicare.gov adds: &ldquo;If you decide to leave "
+                "hospice care, your plan will start again the first day of the following "
+                "month.&rdquo;</li>"
+                "</ul>",
+            ]),
+            ("Switching to another hospice", [
+                "<p>The right is to change the hospice provider once during each benefit period. "
+                "Medicare only covers hospice care if the provider is Medicare approved, so check that "
+                "the new provider is before you switch.</p>",
+            ]),
+            ("When the hospice says your parent no longer qualifies", [
+                "<p>The booklet lists among your Medicare rights: &ldquo;The right to ask for a review "
+                "of your case.&rdquo; If you disagree that your parent&rsquo;s condition has improved "
+                "enough to end eligibility, ask the hospice for the notice that explains the right to "
+                "an expedited review by a BFCC-QIO; the booklet says that if you don&rsquo;t get this "
+                "notice, ask for it, and that it lists the BFCC-QIO&rsquo;s contact information. "
+                "Medicare.gov&rsquo;s hospice page also says: &ldquo;If your doctor determines your life "
+                "expectancy is no longer 6 months or less, the hospice may discharge you until your "
+                "doctor certifies again that you&rsquo;re terminally ill (with a life expectancy of 6 "
+                "months or less).&rdquo; The "
+                "booklet says the BFCC-QIO is administered for Medicare by Livanta or Acentra "
+                "depending on the state, so check the notice for the right one. You can also call "
+                "1-800-MEDICARE (1-800-633-4227); TTY users can call 1-877-486-2048.</p>",
+                "<p>If hospice does end and your parent still needs a lot of help, the next question "
+                "is where they will get care; see "
+                "<a href=\"/guides/levels-of-senior-care-explained/\">the levels of senior care "
+                "explained</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-medicaid-spouse-at-home-ask-for-more",
+        "reviewed": "2026-12-27",
+        "title": "Spouse at Home on Too Little? Asking Illinois Medicaid for More",
+        "h1": "Dad is going into a nursing home on Medicaid. If Mom can't live on what she's allowed, can she ask for more?",
+        "desc": ("Under Illinois's Medicaid rule, either spouse may ask for a hearing to raise the "
+                 "income or resources left to the spouse at home. The grounds, and the order."),
+        "intent": "illinois medicaid community spouse income allowance increase hearing exceptional circumstances financial duress resource allowance csra mmmna spouse at home nursing home",
+        "bridge": ("Settling what the spouse at home keeps is one decision; where and how your parent "
+                   "is cared for is another."),
+        "answer": ("<strong>Yes, by asking for a fair hearing.</strong> The Illinois rule, 89 Ill. Adm. "
+                   "Code 120.379, says: &ldquo;Either the institutionalized spouse or the community "
+                   "spouse may request a hearing&rdquo;. Among the grounds, either spouse may ask for an "
+                   "increase in the minimum monthly maintenance needs allowance: &ldquo;If either spouse "
+                   "establishes that, due to exceptional circumstances resulting in significant "
+                   "financial duress, the community spouse needs income above the level provided by the "
+                   "MMMNA, an amount adequate to provide that additional income shall be "
+                   "substituted.&rdquo; Either spouse may also ask for a higher resource allowance when the "
+                   "standard one does not produce enough income. This page sets out the rule; it is not "
+                   "legal advice, and HFS decides each case."),
+        "sources": srcs("il_89iac_120_379", "hfs_spousal2027"),
+        "body": [
+            ("Who this rule is for", [
+                "<p>The rule says the provisions &ldquo;apply only to an institutionalized person (as "
+                "defined in Section 120.388(c)) whose spouse resides in the community.&rdquo; It calls "
+                "them the institutionalized spouse and the community spouse. HFS publishes the yearly "
+                "standards: its notice of 7 December 2026 says that from 1 January 2027 &ldquo;The "
+                "CSRA standard will change from $143,172.00 to $152,016.00&rdquo;, and that the income "
+                "standard (CSMNA) changes from $4,066.50 to $4,218.00, which it calls the maximum amount "
+                "of monthly income a resident may give to a community spouse; the actual amount is "
+                "worked out by deducting any gross income of the community spouse from that standard. "
+                "It adds a reminder: &ldquo;The CSRA determination only occurs once.&rdquo; If the CSRA "
+                "was already determined at application or at the long term care determination, the "
+                "earlier amount is not updated. For the standards and "
+                "how the amounts are worked out, see "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois Medicaid for long-term "
+                "care</a>.</p>",
+            ]),
+            ("What a hearing can be asked for", [
+                "<p>The rule also lets the institutionalized spouse, the community spouse or a "
+                "representative of either ask, at the beginning of a continuous period of "
+                "institutionalization, for an assessment of the couple&rsquo;s resources; the person "
+                "asking provides the documentation. And it says resources not transferred to the "
+                "community spouse by the first scheduled redetermination, with no petition for a "
+                "support order pending, are considered available to the institutionalized "
+                "spouse.</p>",
+                "<p>Under subsection (f), either spouse may request a hearing if either is dissatisfied "
+                "with a determination of:</p>",
+                "<ul>"
+                "<li>the community spouse income allowance;</li>"
+                "<li>the amount of monthly income treated as otherwise available to the community "
+                "spouse;</li>"
+                "<li>the attribution of resources; or</li>"
+                "<li>the community spouse resource allowance (CSRA).</li>"
+                "</ul>",
+            ]),
+            ("More income: what counts as financial duress", [
+                "<p>The rule says significant financial distress means expenses the community spouse "
+                "incurs in excess of the income standard, including:</p>",
+                "<ul>"
+                "<li>recurring or extraordinary medical expenses of the community spouse that are not "
+                "covered by any third party resource, including insurance or the Medical Assistance "
+                "Program;</li>"
+                "<li>amounts necessary to preserve, maintain or make major repairs to homestead "
+                "property;</li>"
+                "<li>amounts necessary to preserve an income-producing resource, within the rule&rsquo;s "
+                "limits and as long as the expense is reasonable in relation to the income it "
+                "produces.</li>"
+                "</ul>",
+            ]),
+            ("More resources: income first", [
+                "<p>Either spouse may ask that an alternative CSRA be substituted if the standard one, "
+                "in relation to the income it generates, is inadequate to raise the community "
+                "spouse&rsquo;s income to the MMMNA. But the rule sets an order: income of the "
+                "institutionalized spouse that may be transferred to the community spouse is "
+                "considered first, and a substitute CSRA may be allowed only if that is not enough. "
+                "HFS compares the cost of an actuarially sound single premium life annuity, and the "
+                "rule says: &ldquo;It is the requesting person&rsquo;s responsibility to provide the "
+                "Department with an estimate from a reputable company of the cost to purchase the "
+                "annuity&rdquo;. It adds that the Department will not require the actual purchase of an "
+                "annuity.</p>",
+                "<p>An amount set at a fair hearing, or by a court order for support of the community "
+                "spouse, is also one of the amounts the rule counts. To appeal, follow the instructions "
+                "on the decision notice; for the deadline and the ways to ask for a hearing when the "
+                "decision was made by the Illinois Department of Human Services, see "
+                "<a href=\"/guides/illinois-medicaid-denied-appeal/\">appealing an Illinois Medicaid "
+                "decision</a>. Because the hearing turns on documents and "
+                "figures, legal aid or an elder law attorney can help.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-nursing-home-staffing-hours-night-nurse",
+        "reviewed": "2026-12-27",
+        "title": "Illinois Nursing Home Staffing: Hours Per Resident and Nurses at Night",
+        "h1": "How many staff hours does an Illinois nursing home need per resident, and must a nurse be there at night?",
+        "desc": ("Illinois's minimum: 3.8 hours of care a day for skilled care and 2.5 for intermediate. "
+                 "The federal nurse rules, and the staffing a home must post daily."),
+        "intent": "illinois nursing home staffing requirements hours per resident day 3.8 2.5 registered nurse night 24 hours posted staffing ratio cna parent",
+        "bridge": ("Knowing the staffing minimums helps you judge a home; it does not tell you whether "
+                   "a nursing home is the level of care your parent needs."),
+        "answer": ("<strong>Illinois sets a daily minimum per resident, and federal rules require "
+                   "licensed nurses around the clock in homes that take Medicare or Medicaid.</strong> "
+                   "The Illinois rule for licensed skilled nursing and intermediate care facilities says: &ldquo;The minimum staffing ratios "
+                   "shall be 3.8 hours of nursing and personal care each day for a resident needing "
+                   "skilled care and 2.5 hours of nursing and personal care each day for a resident "
+                   "needing intermediate care&rdquo;. At least 25% of that time must be provided by "
+                   "licensed nurses and at least 10% by registered nurses. For homes that take Medicare "
+                   "or Medicaid, the federal rule requires licensed nurses and other nursing personnel "
+                   "&ldquo;on a 24-hour basis&rdquo;, and a registered nurse &ldquo;for at least 8 "
+                   "consecutive hours a day, 7 days a week&rdquo;, except when waived. These two rules "
+                   "do not say that the registered nurse must be on duty at night; ask the home who the "
+                   "nurse in charge is on the night shift."),
+        "sources": srcs("il_77iac_300_1230", "cms_appendix_pp_232"),
+        "body": [
+            ("The Illinois minimum, and how it is counted", [
+                "<p>77 Ill. Adm. Code 300.1230, the Illinois Department of Public Health&rsquo;s rule "
+                "for skilled nursing and intermediate care facilities, classifies every resident as "
+                "needing either skilled care or intermediate care. It counts direct care: nursing or "
+                "personal care, therapies and care by the staff the rule lists, and not staff whose "
+                "primary duty is maintaining the building, such as housekeeping. The home multiplies "
+                "the number of residents needing each level by 3.8 or 2.5 hours and adds them to get "
+                "the total direct care hours it must provide each day; 25% of that total is the "
+                "minimum of licensed nurse hours and 10% the minimum of registered nurse hours in a "
+                "24-hour period. Only staff actually on duty on site count, and meal and break times "
+                "and scheduled training are not included.</p>",
+            ]),
+            ("The federal nurse rules", [
+                "<p>For homes that take Medicare or Medicaid, the federal requirements CMS prints in its "
+                "guidance to state surveyors (State Operations Manual, Appendix PP, Rev. 232, issued "
+                "23 July 2025; tags F725 and F727) require sufficient licensed nurses and other "
+                "nursing personnel on a 24-hour basis to provide nursing care to all residents in "
+                "accordance with their care plans, a licensed nurse designated as charge nurse on "
+                "each tour of duty, a registered nurse for at least 8 consecutive hours a day, 7 days "
+                "a week, and a registered nurse as full-time director of nursing, each except when "
+                "waived. The director of nursing may serve as a charge nurse only when the facility "
+                "has an average daily occupancy of 60 or fewer residents.</p>",
+            ]),
+            ("The staffing a home must post", [
+                "<p>For homes that take Medicare or Medicaid, the federal requirement CMS prints under "
+                "tag F732 says the facility must post, daily at the beginning of each shift, its name, "
+                "the current date, the total number and the actual hours worked by registered nurses, "
+                "licensed practical nurses and certified nurse aides directly responsible for resident "
+                "care per shift, and the resident census, in a prominent place readily accessible to "
+                "residents and visitors. On oral or written request it must make this data available "
+                "to the public, at a cost not to exceed the community standard, and it must keep the "
+                "posted data for a minimum of 18 months, or longer if State law requires, so you can "
+                "ask to see past night-shift postings. On a visit, read the posting for each shift, including the night "
+                "shift.</p>",
+                "<p>If you believe a home is short-staffed, see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to file a complaint about a "
+                "care facility in Illinois</a>. For assisted living, which follows different rules, "
+                "see <a href=\"/guides/assisted-living-staffing-night-illinois/\">assisted living "
+                "staffing at night</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-senior-property-tax-deferral-moving",
+        "reviewed": "2026-12-27",
+        "title": "Illinois Senior Property Tax Deferral: Putting Off Taxes Until a Sale",
+        "h1": "Could our parent put off their Illinois property taxes until the house is sold, even after a move?",
+        "desc": ("Illinois's tax deferral for owners 65 and older: a loan at 3% against the home, "
+                 "repaid on sale, and what a stay in a nursing home does to it."),
+        "intent": "illinois senior citizens real estate tax deferral program parent property tax defer until sold nursing home moved lien 3 percent income limit 2026 il-1017 county collector",
+        "bridge": ("Deferring a tax bill can free money for care; it does not tell you which kind of "
+                   "care your parent needs."),
+        "answer": ("<strong>Possibly, if your parent qualifies each year, and it is a loan, not a "
+                   "discount.</strong> The Illinois Department of Revenue says the program lets "
+                   "qualified seniors &ldquo;defer all or part of their property tax and special "
+                   "assessment payments on their principal residences.&rdquo; It is &ldquo;similar to a "
+                   "loan against the property&rsquo;s market value&rdquo;: the State pays the bill, "
+                   "charges 3% simple interest (for the 2023 tax year and after) and files a lien. "
+                   "Deferred amounts must be repaid immediately on sale or transfer, or within one year "
+                   "of the taxpayer&rsquo;s death. On a move, the Department says: &ldquo;Deferrals may "
+                   "continue even if the property is unoccupied because the taxpayer is temporarily "
+                   "residing, for not more than one year, in a nursing or sheltered care home.&rdquo; The "
+                   "Department&rsquo;s FAQ does not say the same for assisted living, for a stay longer "
+                   "than one year, or for a move anywhere else, such as to a relative&rsquo;s home; it "
+                   "says only that if the property ceases to qualify, the deferred amount must be repaid "
+                   "within 90 days, so ask the county collector before the move."),
+        "sources": srcs("idor_pio64", "idor_sctd_info"),
+        "body": [
+            ("Who qualifies, each year", [
+                "<p>The Department&rsquo;s FAQ (PIO-64, November 2025) lists qualifications that must "
+                "all be met each year, including:</p>",
+                "<ul>"
+                "<li>age 65 by June 1 of the year the application is filed;</li>"
+                "<li>total annual household income of no more than $75,000 in the 2025 tax year, "
+                "$77,000 in the 2026 tax year and $79,000 in the 2027 tax year and after;</li>"
+                "<li>owned and occupied the property as a residence for at least the last three years, "
+                "except for periods temporarily spent in a licensed facility as defined in the Nursing "
+                "Home Care Act (including a sheltered care home);</li>"
+                "<li>no delinquent property taxes or special assessments, and adequate insurance "
+                "against fire or casualty loss.</li>"
+                "</ul>",
+                "<p>The property must not be income-producing, so check with the county collector "
+                "before renting out a house your parent has left. If the home is held in a trust, the "
+                "FAQ says it must be an Illinois land trust with the deferral applicants as its sole "
+                "beneficiaries.</p>",
+            ]),
+            ("How much, and the cost", [
+                "<p>&ldquo;The maximum deferral each year is limited to $7,500.00.&rdquo; The maximum "
+                "that can be deferred in total, including interest and lien fees, is 80 percent of the "
+                "taxpayer&rsquo;s equity interest in the property. The Department&rsquo;s example: a "
+                "$2,000 tax amount deferred for one year would carry $60 of interest, $120 at the end "
+                "of the second year, and so on. For tax years 2022 and prior, interest continues at six "
+                "percent.</p>",
+            ]),
+            ("When it must be repaid", [
+                "<ul>"
+                "<li>immediately on the sale or transfer of the property;</li>"
+                "<li>within one year of the taxpayer&rsquo;s death;</li>"
+                "<li>within 90 days if the property ceases to qualify.</li>"
+                "</ul>",
+                "<p>The Department adds that a surviving spouse who is at least 55 may continue the "
+                "deferral within six months of the taxpayer&rsquo;s death, and: &ldquo;No sale or "
+                "transfer of property may be legally closed and recorded until all deferred amounts "
+                "have been paid.&rdquo; Any portion can be paid at any time, including by qualifying "
+                "relatives or heirs if the taxpayer does not object. For the payoff amount, the "
+                "Department&rsquo;s program information page links Form PTAX-1306, the payoff request, "
+                "and Form PTAX-1305 for a payment and lien release; the FAQ says to contact the county "
+                "collector for the exact settlement amount, and payments go to the collector&rsquo;s "
+                "office.</p>",
+            ]),
+            ("Applying", [
+                "<p>Applications go to the county collector, on Form IL-1017 and the agreement Form IL-1018. &ldquo;The annual filing period for "
+                "this program is January 1 through March 1.&rdquo; A taxpayer may apply each year for "
+                "that year&rsquo;s bill. The county collector approves or "
+                "denies applications. The exemptions on the same house are separate: see "
+                "<a href=\"/guides/independent-living-evanston/\">independent living in "
+                "Evanston</a>, which covers the senior exemptions when a parent moves.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-who-decides-burial-cremation-family",
+        "reviewed": "2026-12-27",
+        "title": "Family Disagrees on Burial or Cremation: Who Decides in Illinois?",
+        "h1": "Our parent left no instructions and the family disagrees about burial or cremation. Who decides in Illinois, and who pays?",
+        "desc": ("Illinois's Disposition of Remains Act sets who decides, in order, when a parent left no written directions, and makes them liable for the reasonable costs."),
+        "intent": "who decides funeral burial cremation illinois family disagrees siblings disposition of remains act priority adult children majority who pays parent died",
+        "bridge": ("These are decisions after a death; if your other parent now lives alone, the next "
+                   "question is what help they need."),
+        "answer": ("<strong>The Act sets an order. With no valid written directions, no designated "
+                   "person or executor acting on the will&rsquo;s written instructions, and no spouse, "
+                   "the sole surviving competent adult child decides, or the majority of the surviving "
+                   "competent adult children.</strong> 755 ILCS 65/5 says that, unless the person left "
+                   "written directions or designated an agent in one of the forms the Act recognizes, the "
+                   "persons it lists, &ldquo;in the priority listed, have the right to control the disposition, "
+                   "including cremation, of the decedent&rsquo;s remains and are liable for the "
+                   "reasonable costs of the disposition&rdquo;. After a person named in a valid written "
+                   "instrument and an executor acting on written instructions in the will, the order "
+                   "runs: the spouse at the time of death; then the sole surviving competent adult child, "
+                   "or the majority of the surviving competent adult children; then the surviving "
+                   "competent parents; then the next degrees of kindred. This page sets out the statute; "
+                   "it is not legal advice, and a dispute that the family cannot settle is a matter for "
+                   "a lawyer."),
+        "sources": srcs("ilcs_755_65_5", "ilcs_755_65_20", "ilcs_755_65_30", "ilcs_755_65_40", "ilcs_755_65_50"),
+        "body": [
+            ("The order, in full", [
+                "<p>Section 5 lists, in priority:</p>",
+                "<ul>"
+                "<li>the person designated in a written instrument that meets the Act&rsquo;s "
+                "requirements;</li>"
+                "<li>an executor or legal representative of the estate acting according to the written "
+                "instructions in the will;</li>"
+                "<li>the spouse at the time of death;</li>"
+                "<li>the sole surviving competent adult child, or the majority of the surviving "
+                "competent adult children;</li>"
+                "<li>the surviving competent parents;</li>"
+                "<li>the surviving competent adults in the next degrees of kindred, by majority;</li>"
+                "<li>then, in turn, any recognized religious, civic, community or fraternal organization "
+                "willing to assume legal and financial responsibility, a public official for those whose disposition falls to the "
+                "State, an institution in the cases the section names, and any other person or "
+                "organization willing to assume legal and financial responsibility.</li>"
+                "</ul>",
+                "<p>Section 20 says a person listed has the right, duty and liability &ldquo;only if "
+                "there is no person in a priority listed before the person.&rdquo;</p>",
+            ]),
+            ("When the children disagree", [
+                "<p>The section gives the right to the majority of the surviving competent adult "
+                "children. It adds that fewer than half of them may act if they have used reasonable "
+                "efforts to notify all the other surviving competent adult children of their "
+                "instructions and are not aware of opposition from more than half of them. Keep a "
+                "record of how each brother or sister was told.</p>",
+            ]),
+            ("Written wishes come first", [
+                "<p>Section 40 says a person may give written directions, or designate an agent, in a "
+                "will, a prepaid funeral or burial contract, a health care power of attorney that "
+                "contains a power to direct the disposition of remains, a cremation authorization form "
+                "that complies with the Crematory Regulation Act, or a written instrument that meets "
+                "the Act&rsquo;s requirements and is signed and notarized. The person otherwise "
+                "entitled to control the disposition &ldquo;shall faithfully carry out the directions of "
+                "the decedent to the extent that the decedent&rsquo;s estate or the person controlling "
+                "the disposition are financially able to do so.&rdquo; Directions in a will are carried "
+                "out immediately, without waiting for probate. And Section 30 says: &ldquo;No "
+                "person shall be allowed to authorize cremation when a decedent has left written "
+                "instructions that he or she does not wish to be cremated.&rdquo; Look for each of those "
+                "documents before deciding; for how a "
+                "prepaid funeral works with Medicaid, see "
+                "<a href=\"/guides/illinois-medicaid-prepaid-funeral/\">prepaying a funeral on "
+                "Illinois Medicaid</a>.</p>",
+            ]),
+            ("If the family still cannot agree", [
+                "<p>Section 50 says a dispute among the persons listed in Section 5 over the right to "
+                "control the disposition &ldquo;shall be resolved by a court of competent jurisdiction "
+                "within 30 days of the dispute being filed with the court.&rdquo; It adds that a "
+                "cemetery organization or funeral establishment is not liable for refusing to proceed "
+                "until it receives a court order or other suitable confirmation that the dispute has "
+                "been resolved or settled. A lawyer can advise on filing.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-deceased-parent-medical-records",
+        "reviewed": "2026-12-27",
+        "title": "Getting a Deceased Parent's Medical Records in Illinois",
+        "h1": "My parent died in the hospital or nursing home. Can I, as their son or daughter, get the medical records?",
+        "desc": ("Illinois law on who may get a deceased parent's records: the executor or health care agent first, then the spouse, then an adult child, with a certification."),
+        "intent": "deceased parent medical records illinois son daughter get records after death hospital nursing home authorized relative certification executor spouse",
+        "bridge": ("Records explain what happened; if your other parent now needs more help, that is a "
+                   "separate decision."),
+        "answer": ("<strong>Often yes, if no one ranks ahead of you.</strong> 735 ILCS 5/8-2001.5 says "
+                   "a deceased person&rsquo;s health care records &ldquo;must be released upon written "
+                   "request of the executor or administrator of the deceased person&rsquo;s estate or to "
+                   "an agent appointed by the deceased under a power of attorney for health care.&rdquo; "
+                   "When none of them exists and the person did not specifically object to disclosure in "
+                   "writing, the records must be released on the written request of the surviving spouse, "
+                   "or, if there is no surviving spouse, of any one or more of an adult son or daughter, a "
+                   "parent, or an adult brother or sister. You sign an &ldquo;Authorized Relative "
+                   "Certification&rdquo; and attach a certified copy of the death certificate. This page "
+                   "sets out the Illinois statute; it is not legal advice."),
+        "sources": srcs("ilcs_735_5_8_2001_5", "ilcs_735_5_8_2001"),
+        "body": [
+            ("Who may ask, in order", [
+                "<ul>"
+                "<li>the executor or administrator of the estate, or the agent under your parent&rsquo;s "
+                "power of attorney for health care;</li>"
+                "<li>if none of them exists, and your parent did not object in writing: the surviving "
+                "spouse;</li>"
+                "<li>if there is no surviving spouse: any one or more of an adult son or daughter, a "
+                "parent, or an adult brother or sister.</li>"
+                "</ul>",
+                "<p>The section treats the relative as a personal representative of the patient for "
+                "the purpose of releasing the records.</p>",
+            ]),
+            ("What to send", [
+                "<p>The section says that on a request the authorized relative provides the facility or "
+                "practitioner with a certified copy of the death certificate and a certification in "
+                "substantially the form the statute prints. In it you certify that, to the best of your "
+                "knowledge, no executor or administrator has been appointed, no agent was authorized "
+                "under a power of attorney for health care, and your parent did not object in writing, "
+                "and you state your relationship. The statute says the certification is made under "
+                "penalty of perjury. Facilities and practitioners may provide a copy on payment of the "
+                "statutory fee and the signed certification.</p>",
+            ]),
+            ("Cost and timing", [
+                "<p>Section 8-2001, which covers health care facilities including hospitals and "
+                "nursing homes, sets the copying charges. It also says: &ldquo;The handling fee shall "
+                "not be collected from the patient or the patient&rsquo;s personal representative who "
+                "obtains copies of records under Section 8-2001.5.&rdquo; Its 30-day deadline is for "
+                "written requests by a patient or by his or her legally authorized representative, "
+                "health care practitioner, authorized attorney, or a person presenting a valid "
+                "authorization signed by the patient or the patient&rsquo;s legally authorized "
+                "representative; that list does not name a relative asking under Section 8-2001.5, so "
+                "the section does not say plainly whether the deadline covers your request. Where it "
+                "applies, a facility that needs more time must, within those 30 days, tell the requester "
+                "in writing why and by what date, and must provide the records no later than 60 days "
+                "after receiving the request. This page does not set out the per-page charges; the "
+                "section lists them and says &ldquo;These rates shall be automatically adjusted as set "
+                "forth in Section 8-2006,&rdquo; so the amount charged can differ from the figures "
+                "printed in it. If you are the executor or the health care agent, the certification is "
+                "not your route, and the section does not say what proof you present; ask the "
+                "facility.</p>",
+                "<p>While your parent is alive, a different rule applies; for a nursing home resident, "
+                "see <a href=\"/guides/nursing-home-records-copy-family-illinois/\">getting a copy of "
+                "your parent&rsquo;s nursing home chart</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "cook-county-senior-exemption-parent-died",
+        "reviewed": "2026-12-27",
+        "title": "Parent Died This Year: The Cook County Senior Exemption on Their Home",
+        "h1": "Mom died this year. Does her house still get the senior exemption, and how do we file for her?",
+        "desc": ("The Cook County Assessor on the Senior Exemption and Senior Freeze after a parent dies: "
+                 "the January 1 test, how a child signs and what to attach."),
+        "intent": "parent died senior exemption cook county still eligible deceased parent property tax senior freeze how to file son daughter sign deceased death certificate january 1 evanston",
+        "bridge": ("If the parent who died was caring for the other, the next question is often where that "
+                   "parent will live."),
+        "answer": ("<strong>If your parent died in 2025, yes, as long as they were alive and living in the home as "
+                   "their principal residence on January 1, 2025; the Assessor&rsquo;s pages do not yet say how this "
+                   "reads for a parent who died in 2026.</strong> "
+                   "The Cook County Assessor&rsquo;s Office answers the question &ldquo;My parent passed away in 2025, "
+                   "is the property still eligible for the Senior Exemption?&rdquo; with: &ldquo;Yes, as long as your "
+                   "parent was alive and resided in the home on January 1, 2025, and used the home as their principal "
+                   "place of residence, the property would be eligible.&rdquo; You sign your parent&rsquo;s name with "
+                   "&ldquo;deceased&rdquo; beside it, add your own name, and attach a copy of the death certificate. "
+                   "This page covers homes in Cook County, including Evanston, as the Assessor&rsquo;s pages read on "
+                   "27 December 2026, when they described tax year 2025. It is not tax or legal advice."),
+        "sources": srcs("ccao_senior_exemption", "ccao_senior_freeze"),
+        "body": [
+            ("What the Assessor says counts", [
+                "<p>On its Senior Exemption page the Assessor lists who qualifies: born in 1960 or earlier, owning "
+                "the property or holding a lease or contract that makes them responsible for the real estate taxes, "
+                "and living there as their principal place of residence in 2025. For a parent who died during the "
+                "year, the Assessor&rsquo;s answer turns on January 1: the parent was alive, lived in the home on "
+                "January 1, 2025, and used it as their principal place of residence.</p>",
+                "<p>The Senior Freeze Exemption page gives the same rule for a deceased homeowner: &ldquo;If a "
+                "homeowner passes away, a spouse or child of the deceased may be eligible to receive the "
+                "exemption.&rdquo; The Senior Freeze has its own limits as well, including total household income "
+                "of no more than $65,000 for 2024, and it must be applied for every year.</p>",
+                "<p>The Assessor&rsquo;s pages answer this for 2025. They do not say on this page how the rule reads "
+                "for a later year; ask the Assessor&rsquo;s Office for the year you are filing.</p>",
+            ]),
+            ("How a son or daughter files", [
+                "<p>The Assessor&rsquo;s instructions for the Senior Exemption:</p>"
+                "<ul>"
+                "<li>sign your parent&rsquo;s name on the application, write &ldquo;deceased&rdquo; in parentheses, "
+                "and underneath write your own name with &ldquo;son/daughter&rdquo; in parentheses;</li>"
+                "<li>provide a copy of the death certificate;</li>"
+                "<li>submit a copy of your parent&rsquo;s driver&rsquo;s license or state ID and a copy of your "
+                "own;</li>"
+                "<li>provide letters of office, successor trustee paperwork, or power of attorney paperwork, if "
+                "applicable.</li>"
+                "</ul>",
+                "<p>For the Senior Freeze the Assessor adds one form: an &ldquo;Affidavit of Person Claiming Senior "
+                "Citizens Freeze Exemption Due to a Deceased Taxpayer&rdquo;.</p>",
+                "<p>When the pages were read, the normal filing period for tax year 2025 had ended and applications "
+                "for 2025 were being processed as Certificates of Error; the Senior Freeze is filed every year during "
+                "the normal filing period in spring. If your parent&rsquo;s home was eligible in an earlier year, "
+                "including 2024, 2023 or 2022, and the exemption was not on the bill, the Assessor says it can help "
+                "obtain a refund through a Certificate of Error. A complete application needs the home&rsquo;s "
+                "PIN.</p>",
+                "<p>Paper forms can be mailed to the Assessor&rsquo;s Office at 118 North Clark St., Room 320, "
+                "Chicago, IL 60602. Its phone number is (312) 443-7550.</p>",
+            ]),
+            ("When the home is in the name of the parent who died", [
+                "<p>The Assessor also answers the case where the home is in the name of a spouse who died. If the "
+                "surviving spouse is 65 or over, they qualify for the Senior Exemption in their own name and can "
+                "apply online. Otherwise the property receives the exemption for the remainder of the year of the "
+                "spouse&rsquo;s death, and the surviving spouse applies when they turn 65.</p>",
+                "<p>For tax year 2025 the Assessor&rsquo;s Senior Exemption page says a homeowner who has moved or "
+                "plans to move may be entitled to a prorated Senior Exemption based on the time of occupancy, and asks "
+                "for the application form, the closing or settlement statement and proof of age and residency. It "
+                "does not say how this applies to a parent who moved into a care home without selling, or who has "
+                "since died, so ask the Assessor&rsquo;s Office at (312) 443-7550.</p>",
+                "<p>The Senior Exemption renews by itself: &ldquo;Once this exemption is applied, the "
+                "Assessor&rsquo;s Office automatically renews it for you each year.&rdquo; For a homeowner who is "
+                "no longer eligible, the Assessor points to its Exemption Removal Waiver. The page does not say who "
+                "signs that waiver for an owner who has died; ask the Assessor&rsquo;s Office.</p>",
+            ]),
+            ("What the exemption is worth", [
+                "<p>The Assessor says the Senior Exemption reduces the equalized assessed value of a property by "
+                "$8,000, and that &ldquo;the exemption amount is not the dollar amount by which a tax bill is "
+                "lowered.&rdquo; The saving is that amount multiplied by the local tax rate, which the Cook County "
+                "Clerk sets each year and which appears on the second-installment tax bill. Exemptions appear on the "
+                "second installment bill.</p>",
+                "<p>If your parent had put off their taxes under the state&rsquo;s deferral program, that is a "
+                "separate rule with its own deadline after a death; see "
+                "<a href=\"/guides/illinois-senior-property-tax-deferral-moving/\">the senior property tax "
+                "deferral</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "social-security-payment-after-parent-died",
+        "reviewed": "2026-12-27",
+        "title": "Parent Died: Must the Family Return the Next Social Security Payment?",
+        "h1": "Mom died on the 20th. Do we have to give back the Social Security that came the next month?",
+        "desc": ("Social Security's manual on the payment after a parent dies: why the one that arrives next month goes back, when it was due, and what the bank does."),
+        "intent": "social security payment after death return month of death parent died give back social security next month direct deposit bank returned underpayment",
+        "bridge": ("Settling a parent's last payments is a different question from what help the parent "
+                   "who is still living may now need."),
+        "answer": ("<strong>Usually yes.</strong> Social Security is paid for the month before: in the "
+                   "examples of Social Security&rsquo;s own manual, a payment of 3 March is the payment "
+                   "for February. The manual&rsquo;s rule is: &ldquo;A beneficiary must be alive the entire "
+                   "month to be eligible for a benefit for that month.&rdquo; So if your mother died on 20 "
+                   "June, the payment that arrives in July pays for June, the month she died, and it was "
+                   "not due: it goes back. The payment that arrived in June paid for May, a month she lived "
+                   "through, and it was due. This page covers Social Security retirement, survivor and "
+                   "disability benefits (Title II) as the Social Security Administration&rsquo;s Program "
+                   "Operations Manual System reads on 27 December 2026. It does not cover SSI; ask Social "
+                   "Security about an SSI payment."),
+        "sources": srcs("ssa_poms_nl_00711_115", "ssa_poms_gn_02408_650", "ssa_poms_gn_02408_615",
+                        "ssa_poms_gn_02408_005"),
+        "body": [
+            ("Which payment was due and which was not", [
+                "<p>Section GN 02408.650 of the manual lists when a payment after death is not due. One "
+                "case is when &ldquo;The beneficiary died before the end of the month for which the payment "
+                "was made&rdquo;. Its examples show both sides: a beneficiary who died on 29 February was not "
+                "due the payment of 3 March for February; a beneficiary who died on 1 June was due the "
+                "payment of 25 June for May.</p>",
+                "<p>There is one exception the manual names, for payments normally made on the 3rd. When "
+                "the third, second and first of the next month all fall on a Saturday, Sunday or federal "
+                "holiday, the payment is made early, in the month it pays for. If your parent died on or "
+                "after that early payment date and was otherwise entitled, the payment was due.</p>",
+            ]),
+            ("What the bank does with a direct deposit", [
+                "<p>The manual says the Treasury rules for banks state that the bank "
+                "&ldquo;must return all direct deposit payments that arrive after the FI learns of the death "
+                "of a beneficiary&rdquo; (FI means the financial institution). The bank does this even when the "
+                "payment was in fact due, because the agency, not the bank, decides whether it was. From the "
+                "time the bank learns of the death, it may not allow further withdrawals of payments that "
+                "came after the death.</p>",
+                "<p>If a payment that arrived after the death was due and the bank sent it back, the manual "
+                "treats it as an underpayment: money Social Security still owes. A payment deposited before "
+                "the death that the bank sent back after the death is different: in the manual&rsquo;s words "
+                "it is &ldquo;an asset to the estate and not underpayments&rdquo;, handled under the "
+                "state&rsquo;s small-estate rules. Social Security may also stop a final payment on its way "
+                "to the bank, even if it was due; if that payment was due, the manual says an underpayment "
+                "is due.</p>",
+                "<p>An underpayment can be paid to survivors in an order set by law: first a surviving spouse "
+                "who lived with your parent or was entitled to benefits on the same record; then children, "
+                "then parents, entitled on that record; then a person Social Security has determined to be the "
+                "surviving spouse; then any child of your parent, in equal parts; then your parent&rsquo;s "
+                "parents; and last the legal representative of the estate. The form is the SSA-1724, Claim for "
+                "Amounts Due in the Case of a Deceased Beneficiary. The manual tells its staff to ask for proof "
+                "of death (if it is not already on the record), proof of relationship to your parent, and proof "
+                "of appointment as the legal representative of the estate, if that applies.</p>",
+            ]),
+            ("If a surviving parent shares the account", [
+                "<p>If your other parent was paid on the same Social Security record and had direct deposit "
+                "to the same account, Section GN 02408.615 says Social Security does not send the Treasury its "
+                "automated request to reclaim the payment, and when a spouse shares the account it does not "
+                "send the bank its notice of the death either. Instead, when that parent holds the account "
+                "jointly and was entitled on the same record for the month before the month of death, it sends "
+                "them an overpayment notice, with due process, for the payments that were not due, and &ldquo;If the spouse or parent does "
+                "not return the funds, the PC takes the money out of benefit payments to the spouse or "
+                "parent.&rdquo; (PC is the Social Security processing center.)</p>",
+            ]),
+            ("If the payment came by check, or to a payee", [
+                "<p>For a check issued after the death that your parent was not entitled to (under Title II, "
+                "a payment for the month of death or later), the manual says Social Security&rsquo;s system "
+                "stops it once the date of death is posted, and the Treasury reclaims it if it was cashed. A "
+                "check for a month your parent lived through was due, even if it was issued after the death. The "
+                "manual adds that the Treasury can reclaim check payments going back 12 months from the date "
+                "Social Security learns of the death.</p>",
+                "<p>If someone was your parent&rsquo;s representative payee (a person or an organization "
+                "that received the benefit on your parent&rsquo;s behalf), the rule is different: &ldquo;A payment sent to a "
+                "representative payee after the Title II beneficiary or Title XVI recipient&rsquo;s death is a "
+                "legally defined overpayment.&rdquo; Social Security collects it from the payee as an "
+                "overpayment, with the due process that an overpayment requires.</p>",
+                "<p>Social Security answers questions about a particular payment. For what a nursing home "
+                "must refund after a resident dies, see <a href=\"/guides/nursing-home-charges-notice-refund-after-death/\">"
+                "nursing home charges and the refund after a death</a>.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "nursing-home-social-security-payee-family",
+        "reviewed": "2026-12-27",
+        "title": "Nursing Home as Social Security Payee, or a Family Member?",
+        "h1": "The nursing home says it can be Mom's Social Security payee. Should we let it, or can one of us?",
+        "desc": ("Social Security's rules on who becomes a parent's payee: a relative comes first, a private nursing home fourth, and the agency, not the home, decides."),
+        "intent": "nursing home social security representative payee family member become payee for parent instead of nursing home creditor payee order of selection",
+        "bridge": ("Who manages your parent's benefit is a separate question from whether the care "
+                   "setting is the right one."),
+        "answer": ("<strong>Often one of you can, and Social Security, not the nursing home, decides.</strong> "
+                   "Social Security names a payee when it finds that your parent cannot manage the "
+                   "benefit, or without such a finding if a court has judged your parent legally incompetent; "
+                   "its manual tells staff: &ldquo;Presume that a legally competent adult beneficiary "
+                   "is capable of managing, or directing someone else to manage, the benefits to which they are "
+                   "entitled, unless there are indicators or evidence to the contrary.&rdquo; When a payee is "
+                   "needed for an adult without a substance abuse condition, the manual&rsquo;s preferred order puts first a &ldquo;Spouse or other "
+                   "relative (e.g. parent, adult child) who has custody of the beneficiary or demonstrates strong "
+                   "concern for the beneficiary&rsquo;s well-being.&rdquo; A nonprofit agency that has custody "
+                   "of your parent comes third, and a private nursing home operated for profit and licensed under "
+                   "State law, which has custody of your parent, comes fourth. For an adult with a substance abuse "
+                   "condition the manual uses a different order, with family fifth. This page covers Social Security&rsquo;s rules as its Program "
+                   "Operations Manual System reads on 27 December 2026; Illinois law adds its own rules for "
+                   "nursing homes, which this page does not set out."),
+        "sources": srcs("ssa_poms_gn_00502_001", "ssa_poms_gn_00502_105", "ssa_poms_gn_00502_135",
+                        "ssa_poms_gn_00502_130", "ssa_poms_gn_00502_114", "ssa_poms_gn_00502_113"),
+        "body": [
+            ("The order Social Security prefers for an adult", [
+                "<p>Section GN 00502.105 sets out the order for an adult without a substance abuse "
+                "condition:</p>"
+                "<ul>"
+                "<li>first, a spouse or other relative, or a legal guardian or conservator, who has custody "
+                "of your parent or shows strong concern for their well-being;</li>"
+                "<li>second, a friend who has custody or shows strong concern;</li>"
+                "<li>third, a public institution or a nonprofit agency that has custody;</li>"
+                "<li>fourth, a private facility operated for profit and licensed under State law that has "
+                "custody (the manual&rsquo;s examples are private nursing homes and private assisted living "
+                "facilities);</li>"
+                "<li>then others who show strong concern, and last an organization that charges a fee for "
+                "payee services.</li>"
+                "</ul>",
+                "<p>The order is a preference, not an automatic result: staff must evaluate each application "
+                "to find the most suitable payee and must document why they chose an applicant lower on the "
+                "list. Before choosing, staff who learn of someone equal to or higher on the list than the "
+                "applicant must contact that person to see whether they want to apply. So a relative who wants "
+                "to be payee should tell Social Security, even if a nursing home has already applied.</p>",
+                "<p>The manual also tells staff, where possible, to give your parent an early chance to take "
+                "part in choosing the payee, and notes that the law allows a beneficiary to designate a payee "
+                "in advance.</p>",
+            ]),
+            ("A nursing home is a creditor payee", [
+                "<p>Section GN 00502.135 lists nursing homes and assisted living facilities among its examples "
+                "of a creditor: an organization that provides the beneficiary with goods or services for "
+                "money. Staff are told not to select a creditor applicant unless it is the most suitable and "
+                "falls into one of the groups the section lists, which include a facility licensed or certified "
+                "as a care facility under state law. When staff select a creditor, they must record why, and why "
+                "it is the most suitable. Among the factors Section GN 00502.130 lists for every applicant is "
+                "whether there is a creditor relationship with the beneficiary, and Section GN 00502.113 tells "
+                "staff to pay close attention to that relationship during the interview.</p>",
+            ]),
+            ("What a payee must do", [
+                "<p>Whoever becomes payee takes on duties that Section GN 00502.114 lists, among them: meet "
+                "with your parent regularly to learn their current and foreseeable needs, use the funds in your parent&rsquo;s best interest, save what is not needed for current needs, keep "
+                "detailed records, complete the yearly accounting form, report events such as a move or a death, "
+                "and return any benefits your parent was not entitled to. Section GN 00502.113 says Social "
+                "Security interviews each applicant and explains that serving as payee is voluntary and that a "
+                "payee may not charge a fee for the service except as its rules provide, and that the payee is "
+                "liable for an overpayment for which the payee may be at fault.</p>",
+                "<p>To offer yourself as payee, contact Social Security. For your parent&rsquo;s rights as a "
+                "nursing home resident under Illinois rules, see <a href=\"/guides/illinois-nursing-home-resident-rights/\">"
+                "Illinois nursing home resident rights</a>; for help with bills from a volunteer, see "
+                "<a href=\"/guides/illinois-money-management-program/\">the Illinois Money Management "
+                "Program</a>.</p>",
+            ]),
+        ],
+    },
+    # assisted-living-arbitration-agreement-illinois (28 Dec 2026, ESCG worker ACQ-1926, build order 4):
+    # 210 ILCS 9/90 and 9/95 and 77 Ill. Adm. Code 295.2030 read on ftp.ilga.gov with ops/tools/ilga.sh;
+    # every section file of the Act (58) and of Part 295 searched for "arbitrat" the same day: no match.
+    # CMS QSO-25-14-NH (F847, 42 CFR 483.70(m)) and Medicare publication 12217 read the same day.
+    {
+        "slug": "assisted-living-arbitration-agreement-illinois",
+        "reviewed": "2026-12-28",
+        "title": "Assisted Living Arbitration Agreement in Illinois: Must Mom Sign?",
+        "h1": "The assisted living contract comes with an arbitration agreement. Does my parent have to sign it?",
+        "desc": ("What Illinois assisted living law and the federal nursing home rule say about "
+                 "binding arbitration agreements, and what to ask before your parent signs."),
+        "intent": "assisted living arbitration agreement illinois must sign binding arbitration clause contract admission parent nursing home",
+        "bridge": ("Whether to sign one clause of a contract is a different question from whether "
+                   "this kind of place is the right level of care for your parent."),
+        "answer": ("<strong>Illinois assisted living law does not answer the question directly.</strong> "
+                   "The federal rule that stops a nursing home from making a binding arbitration "
+                   "agreement a condition of admission is written for nursing homes. The Illinois "
+                   "law that lists what an assisted living contract must contain (210 ILCS 9/90) "
+                   "and the Department of Public Health&rsquo;s contract rule (77 Ill. Adm. Code "
+                   "295.2030) do not mention arbitration, and this guide found no other Illinois "
+                   "assisted living rule that does. What Illinois law does say is that by signing "
+                   "the contract your parent does not give up the rights listed in Section 95 of "
+                   "the Act. Before signing, ask the community in writing whether the arbitration "
+                   "agreement is required to move in, and have a lawyer read it."),
+        "sources": srcs("ilcs_al_90_current", "iac_295_2030", "ilcs_al_95_cur",
+                        "cms_qso2514_nh", "medicare_nh_guide", "idoa_ombudsman", "ilcs_aoa_404"),
+        "body": [
+            ("What an arbitration agreement is", [
+                "<p>CMS&rsquo;s surveyor guidance for nursing homes defines arbitration as "
+                "&ldquo;a private process where disputing parties agree that one or several "
+                "other individuals can make a decision about the dispute after receiving "
+                "evidence and hearing arguments.&rdquo; Medicare&rsquo;s guide for nursing home "
+                "residents describes it as an agreement &ldquo;to resolve issues outside of "
+                "state or federal courts&rdquo;. In a care contract, it usually means that a "
+                "later dispute with the community would go to an arbitrator instead of a "
+                "court. It may be a clause inside the contract or a separate paper handed over "
+                "with it.</p>",
+            ]),
+            ("The federal rule is written for nursing homes", [
+                "<p>For nursing homes, the rule is in the federal requirements every facility "
+                "taking part in Medicare and Medicaid must meet. CMS&rsquo;s guidance "
+                "(QSO-25-14-NH, tag F847) quotes the regulation, 42 CFR 483.70(m): &ldquo;The "
+                "facility must not require any resident or his or her representative to sign an "
+                "agreement for binding arbitration as a condition of admission to, or as a "
+                "requirement to continue to receive care at, the facility&rdquo;. The same "
+                "section says the agreement must give the resident or representative &ldquo;the "
+                "right to rescind the agreement within 30 calendar days of signing it&rdquo;, "
+                "must be explained in a language they understand, and may not stop anyone from "
+                "talking to inspectors or the Long-Term Care Ombudsman.</p>",
+                "<p>Medicare&rsquo;s own guide puts it in plain words: a nursing home "
+                "isn&rsquo;t allowed to &ldquo;Require you to sign an agreement to resolve "
+                "issues outside of state or federal courts&rdquo; to be admitted or get "
+                "care.</p>",
+                "<p>Both texts are about nursing homes. An assisted living establishment is "
+                "licensed under a different Illinois law, so do not assume these protections "
+                "come with an assisted living contract.</p>",
+            ]),
+            ("What Illinois assisted living law says, and does not say", [
+                "<p>Section 90 of the Assisted Living and Shared Housing Act lists the 20 things "
+                "an assisted living contract must contain, from the base rate and the fees for "
+                "extra services to the community fee and whether it is refundable. The "
+                "Department of Public Health&rsquo;s rule, Section 295.2030, has its own list, "
+                "close to the Act&rsquo;s but not the same (it has no item on the community fee, "
+                "for example), and adds more items in subsection (b). Neither mentions arbitration. A search of every section of the "
+                "Act and of Part 295, as they read on the State&rsquo;s file repository on 28 "
+                "December 2026, found no use of the word.</p>",
+                "<p>Two items on that list matter here. The contract must include &ldquo;A "
+                "description of the establishment&rsquo;s complaint resolution process available "
+                "to residents and notice of the availability of the Department on Aging&rsquo;s "
+                "Senior Helpline and the Long-Term Care Ombudsman Program for assistance with "
+                "complaint resolution&rdquo; (295.2030(a)(11)). And it must include a written "
+                "explanation, prepared by the Office of State Long Term Care Ombudsman, of the "
+                "rights in Sections 80 and 95, &ldquo;including an acknowledgment by the "
+                "establishment that, by contracting with the assisted living or shared housing "
+                "establishment, the resident does not forfeit those rights&rdquo; "
+                "(210 ILCS 9/90(18)).</p>",
+                "<p>Section 95 opens by saying that no resident may be deprived of rights, "
+                "benefits or privileges secured by law or by the Illinois and United States "
+                "Constitutions solely because he or she lives in an establishment. Its list of "
+                "rights a resident shall not forfeit includes "
+                "&ldquo;the right to uncensored access to the State Ombudsman or his or her "
+                "designee&rdquo; and &ldquo;the right to be free of retaliation for criticizing "
+                "the establishment or making complaints to appropriate agencies&rdquo;. Whether, "
+                "and how far, a particular arbitration agreement can be enforced is a legal "
+                "question this guide does not answer.</p>",
+            ]),
+            ("What to ask before your parent signs", [
+                "<ul>"
+                "<li>Is the arbitration agreement required to move in, or to stay? Ask for the "
+                "answer in writing.</li>"
+                "<li>Is it a clause in the contract or a separate document? Can it be left "
+                "unsigned while the rest of the contract is signed?</li>"
+                "<li>Can it be cancelled after signing, and by when?</li>"
+                "<li>Who chooses the arbitrator, where would it take place, and who pays its "
+                "costs?</li>"
+                "<li>Does it limit what can be claimed, or say that the result must be kept "
+                "confidential?</li>"
+                "<li>If you sign for your parent, in what capacity are you signing: as their "
+                "agent under a power of attorney, or in your own name?</li>"
+                "</ul>",
+                "<p>A lawyer can tell you what the clause would mean for your parent before you "
+                "sign. The <a href=\"/guides/free-legal-help-older-parent-cook-county/\">guide to "
+                "free and low-cost legal help for an older parent in Cook County</a> lists where "
+                "to start.</p>",
+            ]),
+            ("If a dispute comes later", [
+                "<p>The contract itself must say how the establishment resolves complaints and "
+                "must give notice of the Senior Helpline and the Long-Term Care Ombudsman "
+                "Program. The Illinois Act on Aging says the program&rsquo;s rules include its "
+                "responsibility &ldquo;to investigate and resolve complaints made by or on behalf "
+                "of residents of long term care facilities, supportive living facilities, and "
+                "assisted living and shared housing establishments&rdquo; (20 ILCS 105/4.04(c)). "
+                "The Illinois Department on Aging says the ombudsman program&rsquo;s "
+                "services are free of charge, and lists the Senior HelpLine as 1-800-252-8966 "
+                "(711 TRS). The <a href=\"/guides/illinois-long-term-care-ombudsman/\">ombudsman "
+                "guide</a> explains what an ombudsman does. For the other terms to check before "
+                "signing, see the <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "assisted living quote checklist</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -35534,6 +37930,141 @@ def local_mc_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # assisted-living-arbitration-agreement-illinois (28 Dec 2026, ESCG worker ACQ-1926).
+    "assisted-living-arbitration-agreement-illinois": [
+        "assisted-living-quote-checklist-illinois",
+        "illinois-long-term-care-ombudsman",
+        "free-legal-help-older-parent-cook-county"],
+    # nursing-home-social-security-payee-family (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "nursing-home-social-security-payee-family": [
+        "illinois-nursing-home-resident-rights",
+        "illinois-money-management-program",
+        "nursing-home-resident-trust-account-rules"],
+    # social-security-payment-after-parent-died (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "social-security-payment-after-parent-died": [
+        "nursing-home-charges-notice-refund-after-death",
+        "nursing-home-social-security-payee-family",
+        "illinois-who-decides-burial-cremation-family"],
+    # cook-county-senior-exemption-parent-died (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "cook-county-senior-exemption-parent-died": [
+        "illinois-senior-property-tax-deferral-moving",
+        "illinois-deceased-parent-medical-records",
+        "social-security-payment-after-parent-died"],
+    # illinois-deceased-parent-medical-records (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "illinois-deceased-parent-medical-records": [
+        "nursing-home-records-copy-family-illinois",
+        "illinois-who-decides-burial-cremation-family",
+        "cook-county-senior-exemption-parent-died"],
+    # illinois-who-decides-burial-cremation-family (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "illinois-who-decides-burial-cremation-family": [
+        "social-security-payment-after-parent-died",
+        "illinois-deceased-parent-medical-records",
+        "cook-county-senior-exemption-parent-died"],
+    # illinois-senior-property-tax-deferral-moving (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "illinois-senior-property-tax-deferral-moving": [
+        "independent-living-evanston",
+        "selling-parents-house-illinois-medicaid",
+        "illinois-veterans-home-cost-eligibility"],
+    # illinois-nursing-home-staffing-hours-night-nurse (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "illinois-nursing-home-staffing-hours-night-nurse": [
+        "assisted-living-staffing-night-illinois",
+        "nursing-home-doctor-visits-how-often",
+        "illinois-care-facility-complaint"],
+    # illinois-medicaid-spouse-at-home-ask-for-more (built on the batch branch 27 Dec 2026, ESCG worker ACQ-1869).
+    "illinois-medicaid-spouse-at-home-ask-for-more": [
+        "illinois-medicaid-long-term-care",
+        "illinois-medicaid-denied-appeal",
+        "illinois-senior-property-tax-deferral-moving"],
+    # medicare-hospice-stop-switch-discharge (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "medicare-hospice-stop-switch-discharge": [
+        "medicare-hospice-benefit-explained",
+        "polst-nursing-home-illinois-honored",
+        "illinois-who-decides-burial-cremation-family"],
+    # nursing-home-resident-refuses-shower-bath (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-resident-refuses-shower-bath": [
+        "nursing-home-care-plan-meeting-family",
+        "nursing-home-doctor-visits-how-often",
+        "illinois-nursing-home-staffing-hours-night-nurse"],
+    # illinois-veterans-home-cost-eligibility (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "illinois-veterans-home-cost-eligibility": [
+        "va-nursing-home-and-respite-care",
+        "illinois-senior-property-tax-deferral-moving",
+        "nursing-home-charges-notice-refund-after-death"],
+    # polst-nursing-home-illinois-honored (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "polst-nursing-home-illinois-honored": [
+        "illinois-advance-directive-power-of-attorney",
+        "medicare-hospice-stop-switch-discharge",
+        "illinois-who-decides-burial-cremation-family"],
+    # nursing-home-room-change-roommate-rights (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-room-change-roommate-rights": [
+        "nursing-home-visiting-hours-family-rights",
+        "nursing-home-doctor-visits-how-often",
+        "nursing-home-resident-refuses-shower-bath"],
+    # nursing-home-visiting-hours-family-rights (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-visiting-hours-family-rights": [
+        "nursing-home-room-change-roommate-rights",
+        "nursing-home-doctor-visits-how-often",
+        "nursing-home-resident-refuses-shower-bath"],
+    # nursing-home-doctor-visits-how-often (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-doctor-visits-how-often": [
+        "polst-nursing-home-illinois-honored",
+        "nursing-home-visiting-hours-family-rights",
+        "nursing-home-room-change-roommate-rights"],
+    # nursing-home-charges-notice-refund-after-death (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-charges-notice-refund-after-death": [
+        "nursing-home-medicaid-what-they-can-charge-illinois",
+        "nursing-home-arbitration-agreement-admission",
+        "nursing-home-resident-trust-account-rules"],
+    # nursing-home-arbitration-agreement-admission (ported 27 Dec 2026, ESCG worker ACQ-1890).
+    "nursing-home-arbitration-agreement-admission": [
+        "illinois-nursing-home-responsible-party",
+        "nursing-home-medicaid-what-they-can-charge-illinois",
+        "nursing-home-charges-notice-refund-after-death"],
+    # nursing-home-grievance-written-decision (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "nursing-home-grievance-written-decision": [
+        "nursing-home-care-plan-meeting-family",
+        "nursing-home-arbitration-agreement-admission",
+        "nursing-home-records-copy-family-illinois"],
+    # nursing-home-care-plan-meeting-family (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "nursing-home-care-plan-meeting-family": [
+        "nursing-home-fall-notify-family-rule",
+        "nursing-home-grievance-written-decision",
+        "polst-nursing-home-illinois-honored"],
+    # nursing-home-records-copy-family-illinois (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "nursing-home-records-copy-family-illinois": [
+        "nursing-home-fall-notify-family-rule",
+        "nursing-home-care-plan-meeting-family",
+        "illinois-deceased-parent-medical-records"],
+    # nursing-home-fall-notify-family-rule (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "nursing-home-fall-notify-family-rule": [
+        "nursing-home-records-copy-family-illinois",
+        "nursing-home-care-plan-meeting-family",
+        "illinois-nursing-home-staffing-hours-night-nurse"],
+    # nursing-home-resident-trust-account-rules (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "nursing-home-resident-trust-account-rules": [
+        "nursing-home-social-security-payee-family",
+        "nursing-home-grievance-written-decision",
+        "illinois-medicaid-spouse-at-home-ask-for-more"],
+    # nursing-home-medicaid-what-they-can-charge-illinois (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "nursing-home-medicaid-what-they-can-charge-illinois": [
+        "nursing-home-resident-trust-account-rules",
+        "illinois-medicaid-spouse-at-home-ask-for-more",
+        "illinois-veterans-home-cost-eligibility"],
+    # long-term-care-hospital-ltch-medicare (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "long-term-care-hospital-ltch-medicare": [
+        "hospital-observation-status-medicare-nursing-home",
+        "nursing-home-snf-abn-medicare-notice",
+        "medicare-hospice-stop-switch-discharge"],
+    # nursing-home-snf-abn-medicare-notice (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "nursing-home-snf-abn-medicare-notice": [
+        "hospital-observation-status-medicare-nursing-home",
+        "medicare-fast-appeal-hospital-rehab-discharge",
+        "long-term-care-hospital-ltch-medicare"],
+    # hospital-observation-status-medicare-nursing-home (ported 27 Dec 2026, ESCG worker ACQ-1885).
+    "hospital-observation-status-medicare-nursing-home": [
+        "nursing-home-snf-abn-medicare-notice",
+        "long-term-care-hospital-ltch-medicare",
+        "does-medicare-pay-for-nursing-home-care"],
     # senior-parent-snap-illinois (26 Dec 2026, ESCG worker ACQ-1834).
     "senior-parent-snap-illinois": [
         "illinois-medicare-savings-program",
@@ -36202,7 +38733,8 @@ RELATED = {
     # here (it keeps five other inbound links).
     "couple-different-care-needs-assisted-living-illinois": [
         "assisted-living-medication-help-illinois",
-        "illinois-assisted-living-involuntary-move-out",
+        # 28 Dec 2026 (ESCG worker ACQ-1926): the arbitration guide replaces illinois-assisted-living-involuntary-move-out here.
+        "assisted-living-arbitration-agreement-illinois",
         "assisted-living-quote-checklist-illinois"],
     # 2026-12-03 (ESCG worker, ACQ-469): parent's driving guide; named from
     # the guardianship guide (replacing the advance directive guide, which
@@ -36270,7 +38802,8 @@ RELATED = {
     "parent-lease-moving-into-care-evanston": [
         "how-long-to-move-into-assisted-living-illinois",
         "parent-belongings-moving-assisted-living-evanston",
-        "evanston-who-to-call"],
+        # 28 Dec 2026 (ESCG worker ACQ-1926): the arbitration guide replaces evanston-who-to-call here.
+        "assisted-living-arbitration-agreement-illinois"],
     # 4 Dec 2026 (ESCG worker ACQ-601): the lonely-parent guide, named from
     # the home-delivered meals guide (replacing the caregiver support
     # program guide, which keeps 3 inbound) and the adult day guide
@@ -37223,6 +39756,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "assisted-living-arbitration-agreement-illinois": (
+        "Checking a community",
+        "An arbitration agreement in the contract?",
+        "What Illinois assisted living law and the federal nursing home rule say about binding "
+        "arbitration, and what to ask before your parent signs."),
     "senior-parent-snap-illinois": (
         "Costs",
         "Can your parent get SNAP food help?",
@@ -38080,6 +40618,136 @@ CARDS = {
         "A bill or denial looks wrong?",
         "Free help from SHIP for Medicare, Medicare's appeal deadlines, and the "
         "Department of Insurance for private health plans."),
+    "hospital-observation-status-medicare-nursing-home": (
+        "Medicare",
+        "In the hospital 'under observation'?",
+        "Why observation nights do not count toward Medicare's 3 inpatient days "
+        "for a nursing home, what to ask each day, and the appeal."),
+    "nursing-home-snf-abn-medicare-notice": (
+        "Medicare",
+        "Asked to sign an 'SNF ABN'?",
+        "What the nursing home's Medicare notice CMS-10055 means, its three options, "
+        "and which one keeps the right to appeal."),
+    "long-term-care-hospital-ltch-medicare": (
+        "Medicare",
+        "Told 'long-term care hospital'?",
+        "What a long-term care hospital is, what Original Medicare Part A pays in 2026 "
+        "and 2027, and when no second deductible is due."),
+    "nursing-home-medicaid-what-they-can-charge-illinois": (
+        "Paying with Medicaid",
+        "On Medicaid in a nursing home: what can they charge?",
+        "What a nursing home must not charge during a covered Medicaid or Medicare stay, "
+        "what it may charge on request, and the personal needs allowance."),
+    "nursing-home-resident-trust-account-rules": (
+        "Checking a community",
+        "Your parent's money in the resident account",
+        "In a nursing home that takes Medicare or Medicaid: deposits are optional, statements, "
+        "cash on request, the Medicaid warning, and the bond."),
+    "nursing-home-fall-notify-family-rule": (
+        "Checking a community",
+        "A fall in the nursing home: did they have to call?",
+        "Whom a nursing home that takes Medicare or Medicaid must tell after an injury or a "
+        "significant change, and who counts as your parent's representative."),
+    "nursing-home-records-copy-family-illinois": (
+        "Checking a community",
+        "A copy of your parent's nursing home chart?",
+        "How fast a nursing home must let the resident see and copy records, what it may "
+        "charge, and asking as a representative."),
+    "nursing-home-care-plan-meeting-family": (
+        "Checking a community",
+        "The care plan meeting: can the family be there?",
+        "In a nursing home that takes Medicare or Medicaid: the right to take part, ask for "
+        "meetings and revisions, and when the plan is made."),
+    "nursing-home-grievance-written-decision": (
+        "Checking a community",
+        "Complained and nothing happened?",
+        "In a nursing home that takes Medicare or Medicaid: the grievance policy, the "
+        "written decision, and where else to go."),
+    "nursing-home-arbitration-agreement-admission": (
+        "Checking a community",
+        "An arbitration agreement in the admission papers?",
+        "In a nursing home that takes Medicare or Medicaid it is optional: no condition of "
+        "admission or care, and 30 days to rescind."),
+    "nursing-home-charges-notice-refund-after-death": (
+        "Costs",
+        "Charges rising, or a refund after a death?",
+        "In a nursing home that takes Medicare or Medicaid: 60 days' written notice for extras, "
+        "and a refund after a death or discharge."),
+    "nursing-home-doctor-visits-how-often": (
+        "Checking a community",
+        "How often must a doctor see your parent?",
+        "In a nursing home that takes Medicare or Medicaid: every 30 days, then every 60, in "
+        "person; who may stand in; your own doctor."),
+    "nursing-home-visiting-hours-family-rights": (
+        "Checking a community",
+        "Can the home limit when you visit?",
+        "In a nursing home that takes Medicare or Medicaid: family has immediate access, your "
+        "parent decides, and what the home may restrict."),
+    "nursing-home-room-change-roommate-rights": (
+        "Checking a community",
+        "Moving your parent to another room?",
+        "In a nursing home that takes Medicare or Medicaid: written notice, when a move can be "
+        "refused, and sharing with a spouse."),
+    "polst-nursing-home-illinois-honored": (
+        "Legal and planning",
+        "Will the nursing home follow your parent's POLST?",
+        "Who must honor it, copies and older forms, no witness, no expiry, and why it can never "
+        "be a condition of admission."),
+    "illinois-veterans-home-cost-eligibility": (
+        "Veterans' benefits",
+        "What an Illinois Veterans' Home costs",
+        "Not based on ability to pay: the monthly maximum, the 70% rating exemption, the Aid and "
+        "Attendance charge, spouses, and applying."),
+    "nursing-home-resident-refuses-shower-bath": (
+        "Checking a community",
+        "Parent refusing showers in the nursing home?",
+        "In a nursing home that takes Medicare or Medicaid: the right to refuse, choice of time "
+        "and method, and what the home must still do."),
+    "medicare-hospice-stop-switch-discharge": (
+        "Medicare",
+        "Stopping, switching or leaving hospice",
+        "Stop at any time, change provider once each benefit period, and ask for a fast review "
+        "if the hospice says your parent no longer qualifies."),
+    "illinois-medicaid-spouse-at-home-ask-for-more": (
+        "Paying with Medicaid",
+        "Spouse at home left with too little?",
+        "Illinois's hearing to raise the income or resources left to the spouse at home: the "
+        "grounds, financial duress, and the order."),
+    "illinois-nursing-home-staffing-hours-night-nurse": (
+        "Checking a community",
+        "Nursing home staffing hours and nurses at night",
+        "Illinois's 3.8 and 2.5 hours a day, the federal nurse rules, and the staffing a home "
+        "must post each shift."),
+    "illinois-senior-property-tax-deferral-moving": (
+        "Costs",
+        "Put off property taxes until the house sells?",
+        "Illinois's deferral for owners 65 and older: the income limits, 3% interest, repayment "
+        "on sale, and a nursing home stay."),
+    "illinois-who-decides-burial-cremation-family": (
+        "Legal and planning",
+        "Family disagrees on burial or cremation?",
+        "Who decides under Illinois's Disposition of Remains Act, in order, how a majority of "
+        "the children decides, and who pays."),
+    "illinois-deceased-parent-medical-records": (
+        "Legal and planning",
+        "A deceased parent's medical records",
+        "Who may get them in Illinois, in order, the Authorized Relative Certification, and the "
+        "handling fee."),
+    "cook-county-senior-exemption-parent-died": (
+        "Costs",
+        "Senior exemption after a parent dies",
+        "What the Cook County Assessor says about the year of death, how a son or daughter signs, "
+        "and what to attach."),
+    "social-security-payment-after-parent-died": (
+        "Legal and planning",
+        "The Social Security payment after a death",
+        "Why the payment that arrives the month after a parent dies goes back, when it was due, "
+        "and what the bank and a payee do."),
+    "nursing-home-social-security-payee-family": (
+        "Legal and planning",
+        "Nursing home or family as Social Security payee",
+        "Social Security's preferred order of payees, why a nursing home is a creditor payee, "
+        "and what a payee must do."),
 }
 
 
@@ -38298,7 +40966,7 @@ SOURCING_BODY = [
         "the Northbrook Public Library, the Niles-Maine District Library and the Housing Authority of Cook County, the City of Chicago for "
         "its own senior services, North Shore Senior Center for its own "
         "programs and contacts, the Village of Winnetka for its own "
-        "services, the Village of Northfield for its own services, the Illinois Attorney General for its own senior helpline, the Winnetka-Northfield Public Library District for its own "
+        "services, the Village of Northfield for its own services, the Illinois Attorney General for its own senior helpline, the Cook County Assessor for its own property tax exemptions, the Social Security Administration for its own payment rules, the Winnetka-Northfield Public Library District for its own "
         "home delivery, the U.S. Office of Personnel Management for its own "
         "federal pay tables, the "
         "HHS Office of Inspector General for its own advisory opinions, Pace Suburban Bus for its own ADA paratransit booking lines and rules, plus the CareScout Cost of Care Survey for "

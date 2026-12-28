@@ -85,6 +85,16 @@ const PRIMARY_HOSTS = [
   // Chicago's SHIP page, cited in the fast-appeal guide for what its own
   // counselors do. ESCG worker ACQ-1212.
   "chicago.gov",        // City of Chicago programs (its own services only)
+  // cookcountyassessoril.gov added 2026-12-27 under the owner's source rule of
+  // 15 Dec 2026 (an official agency site may be cited for its OWN programs):
+  // the Cook County Assessor's own Senior Exemption and Senior Freeze pages,
+  // cited for how those exemptions apply after a parent dies. ESCG worker ACQ-1869.
+  "cookcountyassessoril.gov", // Cook County Assessor (its own exemptions only)
+  // ssa.gov added 2026-12-27 under the owner's source rule of 15 Dec 2026 (an
+  // official agency site may be cited for its OWN programs): the Social Security
+  // Administration's own Program Operations Manual System, cited for how its own
+  // payments are treated after a beneficiary dies. ESCG worker ACQ-1869.
+  "ssa.gov",            // Social Security Administration (its own payment rules only)
   // irs.gov added 2026-11-29 on the owner's yes of 2026-11-28 to the question
   // "May guides cite irs.gov?" (ACQ-212), for federal tax rules only: whether
   // assisted living and memory care costs count as medical expenses is
@@ -2994,6 +3004,10 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "northfieldil.org": "Village of Northfield",
     // 25 Dec 2026 (ESCG worker ACQ-1776): illinoisattorneygeneral.gov joined PRIMARY_HOSTS.
     "illinoisattorneygeneral.gov": "Illinois Attorney General",
+    // 27 Dec 2026 (ESCG worker ACQ-1869): cookcountyassessoril.gov joined PRIMARY_HOSTS.
+    "cookcountyassessoril.gov": "Cook County Assessor",
+    // 27 Dec 2026 (ESCG worker ACQ-1869): ssa.gov joined PRIMARY_HOSTS.
+    "ssa.gov": "Social Security Administration",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
