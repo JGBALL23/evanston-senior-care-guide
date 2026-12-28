@@ -764,6 +764,61 @@ def public_guard_module():
         return None
 
 
+def weekly_targets_module():
+    try:
+        tools_ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools")
+        if tools_ not in sys.path:
+            sys.path.insert(0, tools_)
+        import weekly_targets
+        return weekly_targets
+    except Exception:
+        return None
+
+
+def weekly_targets_read(loop_path, cloud_path):
+    """(module, targets, daily rows), or None when the levels file or the module is not there."""
+    wt_ = weekly_targets_module()
+    tp_ = os.path.join(os.path.dirname(os.path.abspath(loop_path)) or ".", "operator", "targets.json")
+    if wt_ is None or not os.path.exists(tp_) or not cloud_path:
+        return None
+    with open(tp_, encoding="utf-8") as fh:
+        targets_ = json.load(fh)
+    with open(cloud_path, encoding="utf-8") as fh:
+        daily_ = (json.load(fh).get("scoreboard") or {}).get("daily") or []
+    return wt_, targets_, daily_
+
+
+def weekly_targets_line(loop_path, cloud_path, now):
+    """One line: last week's and this week's counts against their levels. None when it cannot be read."""
+    try:
+        r_ = weekly_targets_read(loop_path, cloud_path)
+        return r_[0].line(r_[1], r_[2], r_[0].chicago_today(now)) if r_ else None
+    except Exception:
+        return None
+
+
+def weekly_targets_open(d, now, loop_path, cloud_path):
+    """28 Dec 2026 (private table, row recXxQMpOxxrjavnN). A finished week that missed one of its levels, or whose
+    count went unread on four days, opens its own task: once (the key names the week and the count), when the next
+    session takes the lock, ready at once and first in the order. Nothing is opened for a count that was read and
+    met. A failure here never keeps a session from starting. UNDO: remove the call in `lock`."""
+    try:
+        r_ = weekly_targets_read(loop_path, cloud_path)
+        if not r_:
+            return []
+        opened_ = []
+        for t_ in r_[0].due_tasks(r_[1], r_[2], r_[0].chicago_today(now), d):
+            row_ = {"id": next_id(d)}
+            row_.update(t_)
+            row_.setdefault("status", READY)
+            row_.setdefault("found_utc", fmt(now))
+            d.setdefault("queue", []).append(row_)
+            opened_.append(row_["id"])
+        return opened_
+    except Exception:
+        return []
+
+
 def public_strings(text):
     """The texts inside a JSON value, one per line; any other text as it is."""
     try:
@@ -1896,8 +1951,10 @@ def constraint_view(d, now, cloud_path, run=None, mode="status"):
     mine = worker_plays(led)
     iv = investigation_view(d, run)
     streak = no_work_streak(d)
+    weekly_ = weekly_targets_line(PATHS.get("loop") or "ops/esc-tour-loop.json", cloud_path, now) if cloud_path else None
     if mode == "brief":
         return {"statement": short(cn.get("statement"), 260), "kind": cn.get("kind"), "numbers_28_days": nums,
+                "weekly_targets": weekly_,
                 "held_by_owner": len([h_ for h_ in held if h_.get("holder") == "owner"]),
                 "worker_can_execute_now": [{"id": r["id"], "next_step": r["next_step"]} for r in mine],
                 "investigation_open": [o_["id"] for o_ in iv["open"]],
@@ -1913,7 +1970,8 @@ def constraint_view(d, now, cloud_path, run=None, mode="status"):
             "owner holds is his). When the numbers move the constraint: constraint-set --from FILE.")
     if mode == "detail":
         return {"owner": owner_, "statement": cn.get("statement"), "kind": cn.get("kind"),
-                "evidence": cn.get("evidence") or [], "numbers_28_days": nums, "before_volume": cn.get("before_volume"),
+                "evidence": cn.get("evidence") or [], "numbers_28_days": nums, "weekly_targets": weekly_,
+                "before_volume": cn.get("before_volume"),
                 "held": held, "what_is_his": cn.get("what_is_his"), "plays": plays, "plays_without_volume": without,
                 "worker_can_execute_now": [{"id": r["id"], "next_step": r["next_step"]} for r in mine],
                 "measure": cn.get("measure"), "scale_when": cn.get("scale_when"), "invalidated_if": cn.get("invalidated_if"),
@@ -1923,6 +1981,7 @@ def constraint_view(d, now, cloud_path, run=None, mode="status"):
         "owner": owner_, "statement": cn.get("statement"), "kind": cn.get("kind"),
         "evidence": [short(x, 190) for x in (cn.get("evidence") or [])][:8],
         "numbers_28_days": nums,
+        "weekly_targets": weekly_,
         "before_volume": [short(x, 150) for x in (cn.get("before_volume") or [])],
         "held": ["%s days, %s: %s%s" % (h_["days"], h_["holder"], short(h_["what"], 105),
                                         (" [unlocks " + ", ".join(h_["unlocks"]) + "]") if h_["unlocks"] else "") for h_ in held],
@@ -2963,6 +3022,7 @@ def main():
     target = a.file or a.loop
     d = load(target)
     PATHS["growth"] = a.growth or os.path.join(os.path.dirname(a.loop) or ".", "growth.json")
+    PATHS["loop"] = target
     try:
         with open(a.cloud, encoding="utf-8") as fh:
             rows_ = ((json.load(fh).get("scoreboard") or {}).get("search_console") or [])
@@ -3415,6 +3475,7 @@ def main():
             out({"locked": False, "holder": "", "closed": True,
                  "note": "this run already closed; the lock stays free"})
         took_over = None
+        opened_ = []
         if st["holder"] and st["holder"] != run:
             took_over = st["holder"]
             c["sessions"].insert(0, {"run": st["holder"], "start_utc": prev.get("since_utc") or st["utc"], "end_utc": None,
@@ -3427,8 +3488,12 @@ def main():
         else:
             c["lock"] = {"holder": run, "utc": fmt(now), "since_utc": fmt(now),
                          "stock_ready_start": stock_view(d, now)["ready"]}
+            opened_ = weekly_targets_open(d, now, target, a.cloud)
         save(target, d)
-        out({"locked": False, "holder": run, "took_over": took_over, "push_check": install_push_check(a)})
+        out({"locked": False, "holder": run, "took_over": took_over, "push_check": install_push_check(a),
+             **({"weekly_targets_opened": opened_,
+                 "note": "a finished week missed a level or went unread: these tasks are ready now and come first"}
+                if opened_ else {})})
 
     if cmd in ("add", "update", "finish"):
         if not a.src:

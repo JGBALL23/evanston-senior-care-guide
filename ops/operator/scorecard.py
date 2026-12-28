@@ -62,6 +62,20 @@ def help_line(w):
         w["days"], "; ".join(part(k) for k in HELP_STEPS), "; ".join(part(k) for k in HELP_HANDLED)))
 
 
+def weekly_line(daily):
+    """The week's results against their levels (ops/operator/targets.json), one line. Activity is not on it. A count
+    that was not read prints as not read. An empty string when the levels file or its tool is missing."""
+    try:
+        import importlib.util
+        path = os.path.join(os.path.dirname(HERE), "tools", "weekly_targets.py")
+        spec = importlib.util.spec_from_file_location("weekly_targets", path); wt = importlib.util.module_from_spec(spec); spec.loader.exec_module(wt)
+        with open(os.path.join(HERE, "targets.json"), encoding="utf-8") as fh:
+            targets = json.load(fh)
+        return "B3. " + wt.line(targets, daily, wt.chicago_today())
+    except Exception:
+        return ""
+
+
 def window(daily, days, end=None):
     """Sums over the `days` Chicago dates ending on `end` (default: today's Chicago date); a None is an unread day for
     that count. 26 Dec 2026 (ACQ-1837): one window for every report, the helper's (ops/loopctl.py outcomes_view),
@@ -244,6 +258,7 @@ def main():
      "B. Are those families exploring and taking a next step? Loads of /senior-living-evanston/: %s; assessment starts %s, completions %s; tour-form views %s; clicks on to a community's own site: %s; inquiries %s. Handed on by others, week by week: %s.%s" % (
          page_loads, rd("assessment_starts"), "%s (read on %s of %s days)" % (rd("assessment_completions"), w["assessment_completions_days_read"], w["days"]), rd("tour_form_views"), site_clicks, inquiries_total, handed_on, steps_tied(sb)),
      help_line(w),
+     weekly_line(daily),
      "C. Can that demand become sustainable revenue? " + money + ".",
      "Reading (an aid, not a verdict): " + reading,
      milestones,
@@ -254,6 +269,8 @@ def main():
                        "local_decision": local, "medicare_and_assisted_living": med, "pages_in_first_ten": first_ten, "pages_with_a_click": with_click,
                        "journey": j, "inquiries_total": inquiries_total, "path_month": key, "path_A": A, "path_B": B, "actual": actual},
            "note": "A number that was not read is said to be unread, never counted as zero. The path is an estimate for reading results, not a quota."}
+    three = [x for n, x in enumerate(three) if x or n == len(three) - 1]   # line B3 is empty where the levels file is not in the clone
+    out["three_questions"] = three[:-1]
     if "--json" in sys.argv: print(json.dumps(out, ensure_ascii=False, indent=1))
     else: print("\n".join(three + lines))
 

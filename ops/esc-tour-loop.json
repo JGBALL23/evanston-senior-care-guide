@@ -488,8 +488,10 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-25T23:27Z",
-   "not_before_utc": "2027-01-01T15:00Z",
-   "note": "26 Dec 00:2xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov is readable through ops/tools/ilga.sh (ftp.ilga.gov). 755 ILCS 5/25-1, the small estate affidavit this page rests on, is amended by P.A. 104-624 effective 1 Jan 2027 (the compiled text carries both versions); build on the amended text from 1 Jan, as a review pull request against main (ilga.gov is not allowed on drafts)."
+   "not_before_utc": "2027-01-26T16:00Z",
+   "note": "26 Dec 00:2xZ (cse_014eaiSeCos6dvEsELUES7K3): ilga.gov is readable through ops/tools/ilga.sh (ftp.ilga.gov). 755 ILCS 5/25-1, the small estate affidavit this page rests on, is amended by P.A. 104-624 effective 1 Jan 2027 (the compiled text carries both versions); build on the amended text from 1 Jan, as a review pull request against main (ilga.gov is not allowed on drafts).",
+   "waiting_for": "the read of the task with key part-p5-read-20270126 (26 Jan 2027). Why, and what comes before it: private table, row recczAAau8nywkepd, part P5.",
+   "parked_note": "28 Dec 2026, audit session: not dropped; its place in the order is in that row."
   },
   {
    "id": "ACQ-1809",
@@ -656,8 +658,9 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-27T18:03Z",
    "note": "27 Dec 21:2xZ, cse_014eaiScboASAMpJ8PTKB1Qe: STEP 2 continued. Built and passed through independent readers: rows 6, 8, 9, 10, 16, 17+24, 18+34, 23, 25 and 32+33 on drafts, and rows 7, 11 and 37 on the publish batch branch by the main-branch route. Dropped as near-duplicates of live pages: rows 4 and 26. Row 14 waits for an official text. Row 15 is mostly covered by independent-living-evanston, and www.ilga.gov refuses this environment. Still open: ILGA-only rows 27 (SSA host), 29-31 (surrogate act, partly covered live), 36 (SSA), 38, 39 (records after death: no allowed source opened) and 40, each to be checked for coverage first. All pages wait in the batch (ACQ-1890). | 27 Dec 21:5xZ, cse_014eaiSdzYvW9x7Knqvx7joa: the remaining rows (27, 29-31, 36, 38, 39, 40) checked for their official sources from this environment: www.ilga.gov and ftp.ilga.gov give no connection, www.ssa.gov and www.cookcountyassessoril.gov (row 38's only source) answer 403. No page can be built without its official text opened the same day, so nothing was built; per the procedure the refusal is recorded, not routed around. The rows stay open for a session that can open these hosts. | 27 Dec 22:2xZ, cse_014eaiSbZ8Q3oTBooDGhNwdH: www.cookcountyassessoril.gov now answers 200 (browser user agent) and its Senior Freeze FAQ states row 38's rule. The drafts gate admits neither it nor ilga.gov; main's gate admits ilga.gov, and under the owner's source rule of 15 Dec 2026 an agency's own site may be added for its own programme (as medicaid.gov, ACQ-1151, and chicago.gov, ACQ-1212). So row 38 is buildable by the main-branch route with the Assessor host added for its own exemptions; the ILGA rows still need a session that can open ilga.gov; row 36 needs ssa.gov. A search of illinois.gov found no page stating row 38's or 39's rule. Built row 38 as cook-county-senior-exemption-parent-died on claude/publish-batch-20261227-1, commit f86db07 (cookcountyassessoril.gov added to PRIMARY_HOSTS, NAMED and the sourcing page; listed under 'Tests changed' in the commit body); test.js 853/853, check-guides 14631/0, simple_first 383/383, quotecheck 5/5; reader task ACQ-1919. The batch now holds 24 pages. | 27 Dec 23:2xZ, cse_014eaiSbCEZCXtdGonSz9XaM: secure.ssa.gov (SSA's POMS) answers 200 here, though www.ssa.gov answers 403. Under the owner's source rule of 15 Dec 2026 (an agency's own site for its own programmes) ssa.gov was added to PRIMARY_HOSTS and NAMED on the batch branch, listed under 'Tests changed'. Built by the main-branch route on claude/publish-batch-20261227-1: row 36 as social-security-payment-after-parent-died (fb8a61f; corrected f42a89b and 905c406; review and two checks by reader agents, verified) and row 27 as nursing-home-social-security-payee-family (ea9f103; corrected 088955b; reviewed and verified), from POMS only; row 27's Illinois statute (ftp.ilga.gov) still cannot be opened, and the page says it does not set out Illinois rules. Still open: ILGA-only rows 29-31, 39 (checked earlier) and 40. The batch now holds 26 pages. | 28 Dec 02:3xZ, cse_014eaiSdsewXVs4UMHsqvLfa: row 29 (who decides at the hospital without a power of attorney) read against 755 ILCS 40/25 via ops/tools/ilga.sh: answered live by illinois-advance-directive-power-of-attorney (surrogate order and limits): dropped as covered. Open: rows 30, 31, 40 (ILGA texts now readable via ilga.sh). | 28 Dec 03:0xZ, cse_014eaiSb2CoSaJJrDiku8V3m: CORRECTION of the previous note's row numbers: rows 30, 31 and 40 of the 24 Dec order (waiver, flu shots, record retention) are all live on main (licensed-assisted-living-evanston-idph-list, assisted-living-medication-help-illinois, assisted-living-come-and-go-illinois). Order 3's own open row, per the ledger ILLINOIS-RULE-QUESTIONS (01:39Z), is row 31: psychiatric admission of a parent with dementia (405 ILCS 5/1-129, 3-401, 3-600) as an addition to dementia-behavior-assisted-living-illinois on #579. | 28 Dec 03:2xZ, cse_014eaiSb2CoSaJJrDiku8V3m: order 3 row 31 built as three paragraphs on dementia-behavior-assisted-living-illinois on #579 (6d2d585, 405 ILCS 5/1-129, 1-119, 3-400, 3-401, 3-601 read with ops/tools/ilga.sh); reader ACQ-1942 found 1 scope defect, corrected in f9d35f8e, verified (ACQ-1943); addition 45376004 (ACQ-1946). Readers' open additions on #579 applied and verified: 8369afc6 (ACQ-1944), a603b62d (ACQ-1945). Order 3 has no open row: new rows need a new source (choosing results pages, or the Search Console read on or after 23 Jan, step 3).",
-   "not_before_utc": "2027-01-23T12:00Z",
-   "waiting_for": "a Search Console read dated on or after 23 Jan 2027 (step 3), or new rows from another source"
+   "not_before_utc": "2027-01-26T16:00Z",
+   "waiting_for": "a Search Console read dated on or after 23 Jan 2027 (step 3) AND the read of the task with key part-p5-read-20270126 (26 Jan 2027). Why: private table, row recczAAau8nywkepd, part P5. Build order 4 (task ACQ-1926) is not affected and comes first.",
+   "parked_note": "28 Dec 2026, audit session: the order of the two build orders, not a stop."
   },
   {
    "id": "ACQ-1926",
@@ -765,6 +768,83 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-28T18:12Z",
    "waiting_for": "Pull request #588 merged to main (the card and its link are in #588; this change is cut from main after it, none stacked)."
+  },
+  {
+   "id": "ACQ-1981",
+   "task": "PART P1 of the private table's row recczAAau8nywkepd (read it first). Record pages for the licensed places outside Evanston that the request for help lists, and one page for each of their towns, built and read twice like Evanston's four: a DRAFT pull request on controller/package/excluded with a reader-check task of its own. The printed starting price with its date on every record page: a second, small pull request for the four live pages, with its reader check. Nothing writes to any community. When the draft is published is not decided here.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": 1,
+   "key": "place-pages-other-towns-prepared-20261228",
+   "evidence": "Private table, row recczAAau8nywkepd, part P1. Counts: 4 record pages live since 28 Dec 2026 (package #584); 23 places in 10 towns read twice for pull request #581 (release check PASS at 8803717).",
+   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P1.",
+   "executor": "worker (research and preparation only); a second reader for every value",
+   "done_when": "the draft pull request exists with its checks green and its reader-check task queued, the small pull request for the four live pages exists, and the result names any place left out and why.",
+   "status": "ready",
+   "found_utc": "2026-12-28T20:01Z"
+  },
+  {
+   "id": "ACQ-1982",
+   "task": "PART P2 of the private table's row recczAAau8nywkepd (read it first). One site pull request on top of the branch of #586, with tests and a reader-check task: /llms.txt built by a script from the data the pages use; JSON-LD on the price page and on each record page that states only what the visible page shows (a test compares every value with the page's text); the sitemap. Then the read the row describes, counts only, and the listing stock it names for the supervising session. New URLs are named in the result.",
+   "workstream": "acquisition",
+   "lane": "search",
+   "source": "audit",
+   "priority": 1,
+   "key": "answer-engines-readable-20261228",
+   "evidence": "Private table, row recczAAau8nywkepd, part P2. Counts: curl 28 Dec 2026 19:30Z, /llms.txt answers 404 and the sitemap lists 198 URLs; ledger ANSWER-ENGINES, named in 0 of 5 answers on 11 Dec.",
+   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P2.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the pull request exists with green checks and a reader-check task; the read is made on at least one engine with its counts; the listing stock is prepared or the result says why none could be.",
+   "status": "ready",
+   "found_utc": "2026-12-28T20:01Z"
+  },
+  {
+   "id": "ACQ-1983",
+   "task": "PART P3 of the private table's row recczAAau8nywkepd (read it first). One printable page built like the other printables from data/printed-prices.json: the starting prices places print, each with its date and source, the places that print none, the sentence that a starting price is not the total cost, the default disclosure line and a Good through date; a pull request with its reader check. And the one sentence the row describes, for answers that are already planned: no new recipient, no second message. Held kinds stay held. Every text passes ops/operator/disclosure_check.py and ops/tools/stock_check.py.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "audit",
+   "priority": 1,
+   "key": "dated-price-sheet-20261228",
+   "evidence": "Private table, row recczAAau8nywkepd, part P3. Counts: the price page of pull request #581 reads 26 places in 10 towns with dates; scorecard 28 Dec 2026, 2 pages list the guide.",
+   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P3.",
+   "executor": "worker (research and preparation only); the supervising session sends",
+   "done_when": "the printable is a pull request with its reader check queued, the sentence is in the stock for the planned answers, and the result gives the count of answers it was added to.",
+   "status": "ready",
+   "found_utc": "2026-12-28T20:01Z"
+  },
+  {
+   "id": "ACQ-1984",
+   "task": "PART P4 of the private table's row recczAAau8nywkepd (read it first). Prepare the item it describes as a new row of the private table. Nothing is opened, bought, submitted or sent by a session. The result here gives the new row's id and counts only.",
+   "workstream": "acquisition",
+   "lane": "search",
+   "source": "audit",
+   "priority": 2,
+   "key": "part-p4-prepared-20261228",
+   "evidence": "Private table, row recczAAau8nywkepd, part P4.",
+   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P4.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the new private row holds the five parts the work order names and the result here gives its id.",
+   "status": "ready",
+   "found_utc": "2026-12-28T20:01Z"
+  },
+  {
+   "id": "ACQ-1985",
+   "task": "PART P5 of the private table's row recczAAau8nywkepd (read it first). On or after 26 Jan 2027: the read it describes, from the totals only, by the note in the link; nothing new is collected. The result gives the counts for each arrival group and, where the row's rule applies, the id of the card written in the private table.",
+   "workstream": "acquisition",
+   "lane": "measurement",
+   "source": "audit",
+   "priority": 2,
+   "key": "part-p5-read-20270126",
+   "status": "waiting_on_data",
+   "not_before_utc": "2027-01-26T15:00Z",
+   "waiting_for": "four weeks of the six step totals with their arrival notes (task ACQ-1958 writes them from go-live)",
+   "evidence": "Private table, row recczAAau8nywkepd, part P5. Counts: Search Console 25 Nov to 22 Dec 2026, 39 clicks, 33 of them on statewide pages.",
+   "expected_tour_acquisition_value": "Private table, row recczAAau8nywkepd, part P5.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the counts are given for each arrival group and the row's rule is applied in the result.",
+   "found_utc": "2026-12-28T20:01Z"
   }
  ],
  "completed": [
@@ -91009,6 +91089,16 @@
     "worker": "2026-12-28T14:5xZ, cse_014eaiSdviUe66R3SS4pTtK5: row read. (2) cc-1228r already dropped in growth.json and NEXT.md; cc-1228m and cc-1228t remain on hold. (3) Release check ACQ-1957 stands ready; it waits for the PUBLICATION GATE (check-guides.js on head faf8b6e: 3 of 23 entries with one reader), and #581 stays in controller/package/excluded. Nothing posted or sent.",
     "supervising session": "2026-12-28T17:07Z: the row and its next step were read at the backup check of 28 Dec (12:16Z) and again before the day block. For this session: site pull request #581 stays out of every merge until its release check ends with a pass for the head that is merged; the service's switch is the audit session's, and this session sets it through the hosting connector only in the one case the row names; the one marked test request is the audit session's, and this session sends only its copy with a first line that says it is a test; posts and mails about the service wait for the row's 'TEST PASSED'; the message cc-1228r is never sent. Nothing held was released."
    }
+  },
+  {
+   "utc": "2026-12-28T19:24Z",
+   "source": "the audit chat (Mon 28 Dec 2026, 13:24 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', rows recXxQMpOxxrjavnN, recxb0BJvVoGohsCK, recczAAau8nywkepd and rec5KC6mX3WhHXY6i. Recorded here 2026-12-28T20:01Z.",
+   "words": "In the private table, row recXxQMpOxxrjavnN. Not here.",
+   "means": "THREE THINGS. (1) Read the four rows before planning any work; where they differ from an earlier row they apply, and they release no hold. (2) What work is ranked by, the weekly levels with their Monday check and each session's part are in those rows, not here. (3) A new task that names a part of row recczAAau8nywkepd is started only after that part is read. Act on the rows, not on this line.",
+   "applied": {}
   }
  ],
  "strategy": {
@@ -92574,35 +92664,30 @@
     "I want you to be relentless about achieving business outcomes, disciplined about evidence, resourceful when facing obstacles, and honest when a strategy is failing."
    ],
    "owner_words_note": "Said by Joseph on Mon 21 Dec 2026, 15:11 Chicago (21:11Z), to the audit's conversation. His financial objective (the amounts and the date) was stated in the same message; the figures are in the private table, row 'THE CONSTRAINT AND THE MONEY PATH', and are not repeated in this public file.",
-   "statement": "Too few families who are choosing care near Evanston reach the guide, and none has asked yet. About 100 qualified visitors came in four weeks, most of them neighbours from town Facebook groups and readers of statewide guides, not families at a decision. The plays that reach a family at the moment of choosing (local record and comparison pages, a listing that a referral organisation asked for, local press, a neighbourhood network, a smaller ask beside the tour, paid local search) each wait for a decision only the owner can make, and no way of earning is switched on. So the order is: his decisions and the way of earning first, then volume on the plays that can end in a family's inquiry. More pages, emails or sessions that cannot end there add potential, not progress.",
+   "statement": "Set anew on 28 Dec 2026. The statement of 21 Dec no longer describes the site: the Evanston directory and four record pages are live since 28 Dec, and the request for help with the price page goes live on 29 Dec. The statement that applies now, what work is ranked by and what waits are in the private table: row recXxQMpOxxrjavnN with rows recxb0BJvVoGohsCK and recczAAau8nywkepd. Read them before ranking any work.",
    "kind": "demand",
    "evidence": [
-    "FACT, 28 days to 21 Dec 2026 (ops/cloud.json through `loopctl outcomes`): 101 qualified visitors (Facebook 27, search 13, other sites 11, not attributed 50), 6 tour-form views, 5 assessment starts, 2 checklist opens, 0 inquiries.",
-    "FACT, Search Console read of 19 Dec (20 Nov to 17 Dec): 30 clicks, 5,720 impressions, average position 32.5. The local decision searches (a care type or a community with Evanston) sit at positions 55 to 90 with 0 clicks.",
-    "FACT, ops/state.json to 21 Dec: 472 emails sent in all. The 262 to referral sources in the 28-day count brought 47 organisation replies and 2 live placements; first emails bring about one visit per 50 to 100 sent.",
-    "FACT: town Facebook posts brought the most visitors per attempt (34 of the 57 qualified visits in the first 26 days) and none is recorded at the tour form. The channel of a tour-form view is not recorded until owner line C is answered.",
-    "FACT, controller/sessions: from 19 to 21 Dec, 70 of 80 worker sessions closed for lack of worthwhile work; most lasted six minutes or less and gave the same reasons each half hour.",
-    "FACT: nothing can be earned from an inquiry today (ledger MODEL, needs-owner).",
-    "UNKNOWN: whether the ask converts a family that is choosing. 101 visitors, most of them not choosing, are too few to tell: at one or two requests per 100 visitors, none in 101 happens by chance about one time in three to one in eight. The owner's rule of 16 Dec stands: reviews at 25, 50 and 100 genuine tour-form views.",
-    "HYPOTHESIS, untested: local record and comparison pages can enter the first results page for community-name and care-type searches within about 8 weeks of going live. The domain is new and national directories hold those results today.",
-    "FACT, Search Console read of 24 Dec (ops/research/gsc-2026-12-24-chrome.md): in the week to 22 Dec, 16 clicks (9 the week before); 14 of them came from about forty pages that answer an Illinois family's question from the rule and stand at places 5 to 10. ESTIMATE in that note: one to two clicks a month for a page of that kind once it stands in the first ten. It is the one source of visitors that grows by the worker's own pages.",
-    "FACT, controller/sessions and the helper's metrics, 27 Dec: in the last 80 worker sessions 404 tasks were finished and 35 pull requests opened, and 59 sessions closed for lack of worthwhile work; over the same days the scoreboard shows 52 qualified visitors a week, as the week before, and no inquiry. Preparation is not what is scarce.",
-    "CHANGE, 27 Dec (site pull request #576, not live yet): every guide gets a line that invites an emailed question, and the tour-form views carry their arrival channel. A reader from search can then become an inquiry without wanting a tour. Plays QUESTION-LINE and ILLINOIS-RULE-QUESTIONS in the ledger.",
-    "DIRECTION, 27 Dec 2026 (private table, row recXIWLKtey4K8gyt): what work is ranked by is restated there; read it with this brief. From 27 Dec the question record counts a message that asks for help with choosing a community under its own heading (answering procedure, point 15), and build order 4 (key build-order-4-choosing-families-20261227) follows the family that is choosing and paying privately."
+    "FACT, scoreboard, 28 days to 28 Dec 2026: 150 qualified visits (search 22, Facebook 18, other sites 11, not attributed 99; counted three ways in this window, so a floor), 5 tour-form views, 4 assessment starts, 0 inquiries.",
+    "FACT, Search Console, 25 Nov to 22 Dec 2026: 39 clicks, 5,970 showings, average place 30.6; 33 of the 39 clicks landed on statewide pages. Searches of a family choosing a place near Evanston: 375 showings, 0 clicks, place 75.",
+    "FACT, ops/state.json and the funnel report, to 28 Dec 2026: 592 emails sent in all, 54 offices answered, 11 visits from other sites in 28 days, 2 pages list the guide.",
+    "FACT, 28 Dec 2026: the Evanston directory and four record pages are live (package #584, read on the live site at 17:10Z). The request for help and the price page passed their release check at 8803717 and go live with the cut of 29 Dec.",
+    "FACT, 28 Dec 2026 19:30Z (curl): /llms.txt answers 404; the sitemap lists 198 URLs; ledger ANSWER-ENGINES: named in 0 of 5 answers on 11 Dec."
    ],
    "before_volume": [
-    "THE WAY OF EARNING (ledger MODEL): none is switched on, so volume alone cannot reach the owner's financial objective. Which ways are open depends on his employer's rules, which only he can read. Recommendation and figures: the private table."
+    "THE WAY OF EARNING (ledger MODEL): private table, row recxb0BJvVoGohsCK."
    ],
    "held": [
     {
-     "what": "Line D: the community pages #432 to #438, #418, #384, the hub #439 and ACQ-1435 wait for his yes by name. Approving the template once would let the same pages follow for other communities without a new review each time (a proposal, his to decide).",
+     "what": "Line D: the community pages #432 to #438, #418, #384, the hub #439 and ACQ-1435.",
      "holder": "owner",
      "since": "2026-12-19",
      "unlocks": [
       "COMMUNITY-NAME",
       "LOCAL-INTENT",
       "LIFE-PLAN-AUDIENCE"
-     ]
+     ],
+     "answered_utc": "2026-12-28T16:32Z",
+     "answer": "Private table, row recSNqshsxI8U5qo6. The directory and the four Evanston record pages are live since 28 Dec 2026 (package #584). Pages for places in other towns: the last line here."
     },
     {
      "what": "Line E: a not-for-profit referral organisation asked to be listed (#428) and wrote again on 21 Dec. One word.",
@@ -92613,7 +92698,7 @@
       "DIRECTORIES"
      ],
      "answered_utc": "2026-12-22T14:58Z",
-     "answer": "Released by his standing authorization of 22 Dec 2026 (a legitimate resource-sharing opportunity; his rule of 15 Dec lets the guide cite a nonprofit's own page for its own service). The supervising session publishes #428 and tells the organisation. It asked to be listed only while the guide takes no referral fees."
+     "answer": "Released by his standing authorization of 22 Dec 2026 (a legitimate resource-sharing opportunity; his rule of 15 Dec lets the guide cite a nonprofit's own page for its own service). The supervising session publishes #428 and tells the organisation. The condition it set for the listing is in the private table, row recxb0BJvVoGohsCK."
     },
     {
      "what": "Line F: a smaller ask beside the tour request (a question a family can send and have answered by email).",
@@ -92660,7 +92745,7 @@
      ]
     },
     {
-     "what": "His employer's rules on outside work, and whether a referred move-in brings an employee anything: about 30 minutes, only he can do it. It decides which ways of earning are open.",
+     "what": "A reading only he can make, about 30 minutes: private table, row recxb0BJvVoGohsCK.",
      "holder": "owner",
      "since": "2026-12-19",
      "unlocks": [
@@ -92694,7 +92779,7 @@
      "answer": "yes ('Yes, send the Illinois Department of Insurance the requested PDF with the reviewed note, ensuring the attachment date and disclosures are accurate.'); sent 17:45Z"
     },
     {
-     "what": "An hourly check of both mailboxes (6 AM to 10 PM Chicago), so that a person's message is answered and a decision reaches him within the hour: built, and it starts on his approval, which the app asks for before a task may recur. One word.",
+     "what": "An hourly check of both mailboxes (6 AM to 10 PM Chicago), so that a person's message is answered within the hour: built. The app starts a recurring task only from his side. One word.",
      "holder": "owner",
      "since": "2026-12-22",
      "unlocks": []
@@ -92739,13 +92824,15 @@
      "answer": "\"Allow one relevant follow-up to organizations that haven’t answered. Respect declines and opt-outs permanently.\" Done: ops/operator/send-pass.txt, ONE RELEVANT FOLLOW-UP."
     },
     {
-     "what": "Check emails to the other senior living communities a live page names: prepared by the worker, each with his employment sentence, never to Westminster Place. Whether they go is his (his employer; his reserved decisions of 22 Dec).",
+     "what": "Check emails to the other senior living communities a live page names: prepared by the worker.",
      "holder": "owner",
      "since": "2026-12-24",
      "unlocks": [
       "EMAIL-VERIFY-LINE",
       "COMMUNITY-NAME"
-     ]
+     ],
+     "answered_utc": "2026-12-28T10:09Z",
+     "answer": "Private table, rows recPtNEVHQBZsCpJb and recTL1fhIuC3X7SoK."
     },
     {
      "what": "The sentence on every guide that invites to the six questions: a wording that says what the questions return. His because it is the assessment's own invitation and the reason is how few start (his word of 16 Dec).",
@@ -92753,7 +92840,9 @@
      "since": "2026-12-24",
      "unlocks": [
       "TOUR-ASK"
-     ]
+     ],
+     "answered_utc": "2026-12-28T10:09Z",
+     "answer": "Superseded: every guide now leads to the request for help (site pull request #581; private table, row recTL1fhIuC3X7SoK)."
     },
     {
      "what": "The guide's own Facebook group: his to create, and it needs about 20 minutes of his own time a day; the name, description, rules and first posts are in ops/research/audience-and-channels-2026-12-24.md.",
@@ -92772,18 +92861,38 @@
      ]
     },
     {
-     "what": "One prepared proposal in the private table (rows of 25 Dec): his yes, and before it his reading of his employer's rules. Nothing in it is offered or sent to anyone until then.",
+     "what": "One prepared proposal in the private table (rows of 25 Dec). Nothing in it is offered or sent to anyone before its row says so.",
      "holder": "owner",
      "since": "2026-12-25",
      "unlocks": []
+    },
+    {
+     "what": "Pages for the places in the other towns (task ACQ-1981 prepares them as a draft): private table, row recczAAau8nywkepd, part P1. One word.",
+     "holder": "owner",
+     "since": "2026-12-28",
+     "unlocks": [
+      "COMMUNITY-NAME",
+      "LOCAL-INTENT"
+     ]
     }
    ],
-   "measure": "THE NUMBER: genuine family inquiries (first milestone, his words of 19 Dec: one). LEADING NUMBERS, read at each weekly Search Console read and each `outcomes` read: visits from local decision searches and from pages where choosing families look, tour-form views, assessment starts, placements on pages deciding families read. INPUTS (pages, emails, posts, sessions, research) are counted only to work out what one attempt brings.",
-   "scale_when": "A play has brought a family to the tour form or the assessment, or a placement on a page that deciding families read. Then: how many more attempts of the same kind exist, what holds that number, and who holds it. Take it to its ceiling; a ceiling the owner holds goes to him with the yield and a recommendation.",
-   "invalidated_if": "Visits from local decision searches reach about 300 in four weeks and still no family asks (then the constraint is the ask or the offer: kind conversion). Or inquiries arrive and nothing can be earned from them (kind model). Or the owner changes the objective. Or the first ten record pages show no impressions for community-name searches eight weeks after going live (then search is not the way in and the plays are reordered).",
-   "set_utc": "2026-12-21T21:59Z",
-   "set_by": "the owner's audit session, 21 Dec 2026",
-   "what_is_his": "Owner, 22 Dec 2026: \"You have standing authorization to independently handle routine correspondence, legitimate resource-sharing opportunities, factual corrections, research, and ordinary business execution within previously approved boundaries.\" \"Reserve my approval for financial commitments, legal or regulatory matters, sensitive information, employer conflicts, material business changes, and actions outside existing authorization.\" A thing is held for him, marked needs-owner, or lettered in owner_review_needed ONLY when it is on that reserved list or needs his own hands (his account, password, tap, signature, money): say which. Everything else is ordinary work, prepared for the operator. Nonurgent decisions reach him once a day."
+   "measure": "The counts on the scorecard: lines A, B and B2, and line B3 where the levels file is in the clone. What they are read against: private table, row rec5KC6mX3WhHXY6i.",
+   "scale_when": "In the private table, row recxb0BJvVoGohsCK; each play's own scale rule stands in the ledger.",
+   "invalidated_if": "In the private table, row recxb0BJvVoGohsCK. A session that sees the counts contradict the statement says so in its result and in the daily update.",
+   "set_utc": "2026-12-28T20:02Z",
+   "set_by": "the audit session, 28 Dec 2026",
+   "what_is_his": "Owner, 22 Dec 2026: \"You have standing authorization to independently handle routine correspondence, legitimate resource-sharing opportunities, factual corrections, research, and ordinary business execution within previously approved boundaries.\" \"Reserve my approval for financial commitments, legal or regulatory matters, sensitive information, employer conflicts, material business changes, and actions outside existing authorization.\" A thing is held for him, marked needs-owner, or lettered in owner_review_needed ONLY when it is on that reserved list or needs his own hands (his account, password, tap, signature, money): say which. Everything else is ordinary work, prepared for the operator. Nonurgent decisions reach him once a day.",
+   "why_changed": "28 Dec 2026. Since the statement of 21 Dec the question line went live (27 Dec, #576), the Evanston directory and four record pages went live (28 Dec, package #584) and the request for help with the price page passed its release check (8803717, live 29 Dec). The 28 days to 28 Dec show 150 qualified visits, 39 search clicks of which 33 on statewide pages, 375 showings at place 75 for choosing searches, and no request. The statement that follows from these counts is kept in the private table.",
+   "history": [
+    {
+     "until_utc": "2026-12-28T20:02Z",
+     "statement": "Too few families who are choosing care near Evanston reach the guide, and none has asked yet. About 100 qualified visitors came in four weeks, most of them neighbours from town Facebook groups and readers of statewide guides, not families at a decision. The plays that reach a family at the moment of choosing (local record and comparison pages, a listing that a referral organisation asked for, local press, a neighbourhood network, a smaller ask beside the tour, paid local search) each wait for a decision only the owner can make, and no way of earning is switched on. So the order is: his decisions and the way of earning first, then volume on the plays that can end in a family's inquiry. More pages, emails or sessions that cannot end there add potential, not progress.",
+     "kind": "demand",
+     "set_utc": "2026-12-21T21:59Z",
+     "set_by": "the owner's audit session, 21 Dec 2026",
+     "why_changed": "28 Dec 2026. Since the statement of 21 Dec the question line went live (27 Dec, #576), the Evanston directory and four record pages went live (28 Dec, package #584) and the request for help with the price page passed its release check (8803717, live 29 Dec). The 28 days to 28 Dec show 150 qualified visits, 39 search clicks of which 33 on statewide pages, 375 showings at place 75 for choosing searches, and no request. The statement that follows from these counts is kept in the private table."
+    }
+   ]
   },
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
