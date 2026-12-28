@@ -9,7 +9,7 @@
 // on the page the sheet links. It ranks and recommends nothing. Only the places that print an assisted living or a
 // memory care price are named: the places that print none are counted, so the sheet names no place that is the
 // author's workplace or has its operator, and carries the default disclosure line alone
-// (ops/operator/disclosure-policy.md, section 1, on the loop branch). The generator refuses to write a sheet that names
+// (ops/operator/disclosure-policy.md, section 0, points 1, 4 and 6, on the loop branch). The generator refuses to write a sheet that names
 // one of those places.
 //
 // Dates: "Checked on" is the day the prices were read; "Good through" is one month later (work order P3), so a desk
@@ -112,7 +112,7 @@ ul { margin: 0; padding-left: 12pt; } li { margin: 0 0 1pt; }
 <table>
 ${rows}
 </table>
-<p class="lead" style="margin-top:4pt">${SILENT} other licensed places in these towns print no assisted living or memory care price. They are named, with the page each was looked for on, at evanstonseniorcareguide.com/senior-living-prices.</p>
+<p class="lead" style="margin-top:4pt">The other ${SILENT} licensed places in the 17 towns this guide covers print no price for assisted living or memory care, and none without naming the kind. They are named, with the page each was looked for on, at evanstonseniorcareguide.com/senior-living-prices.</p>
 <h2>FROM A STARTING PRICE TO THE TOTAL COST</h2>
 <ul>${ASK.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
 <p>${esc(TOTAL_LINE)}</p>
