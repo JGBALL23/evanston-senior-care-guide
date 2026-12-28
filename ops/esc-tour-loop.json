@@ -690,21 +690,6 @@
    "not_before_utc": "2026-12-28T23:30Z",
    "note": "27 Dec 23:1xZ, cse_014eaiSbCEZCXtdGonSz9XaM: row recXIWLKtey4K8gyt read first. First pass of the order is in the private table, row recf3RYxLGrB3tuNa (the push check refused it as a file under ops/research/). 5 rows so far; 9 of the task's 12 examples are answered by live pages. Rows whose rule is 210 ILCS 9, Part 295 or 210 ILCS 40 wait for their text: no ilga.gov host (www, ftp, lrb, my, witnessslips) opens from this environment (no connection or TLS failure through the proxy; not routed around). No page built. Step 3 done in the same row (order 3's open rows re-sorted; all need ilga.gov). Resume: a session that can open ilga.gov, or more choosing results pages read to grow the order. | 28 Dec 00:5xZ, cse_014eaiSdDn7vSUmWHKuPBXpv: the resume condition holds. ftp.ilga.gov opens from this environment through the repository's own route (bash ops/tools/ilga.sh ilcs 210 9 75 returned the section text; it adds the Sectigo intermediate under ops/certs, which plain curl lacks). Rows 1 and 2 of the first pass (what the contract must say; whether the community fee is refundable) are answered live by assisted-living-quote-checklist-illinois, section 'What the state says the contract must show' (quotes 210 ILCS 9/90 and 77 IAC 295.2030 on fees, refunds and the community fee): drop both as covered. Open: row 3 (trial stay), row 4 (independent to assisted in one community), row 5 (likely covered), and more choosing results pages to reach 30 rows. Row 4 (independent to assisted in one community): answered live by independent-living-evanston (the floating-license section, 210 ILCS 9/32, build order row 23 of 25 Dec): drop as covered. Row 3 (trial stay): Part 295 read today with ops/tools/ilga.sh for 'respite', 'trial stay', 'short-term stay', 'temporary stay': no match in any of its 57 section files, so no State rule to build it from (an official source would have to be another one).",
    "waiting_for": ""
-  },
-  {
-   "id": "ACQ-1937",
-   "task": "THE STATE'S CURRENT RECORD FOR EACH ASSISTED LIVING PLACE OF THE WORKING LIST. ACQ-1928 used the State's open-data file of 2017 to 2019 because the current lookup did not load. It is readable from a worker session: ops/research/idph-evanston-al-2026-12.md, sections 'Re-read 17 Dec 2026' and 'Towns around Evanston' (headless Chromium; the name and address search return nothing when filled by script, so page the whole list for the facility type 'Assisted Living/Shared Housing Establishment' and open each record by position; on 28 Dec 01:26Z the audit session saw the page load in a browser and list 54 such records for Lake County). For every place of row recI8zWu4ML4S4Mxh of the private table 'Strategy (private)' whose kinds include AL, for the places ACQ-1928 found besides, and for every record of the list whose address is in a place that row names: read Facility Information and License Information: the name on the record, licensee, licence status, licence start and expiry, units and Alzheimer's units, whether an Alzheimer's Special Care Program is approved; and the date of the most recent annual licensure survey where the Surveys tab tells it reliably, else 'not told'. Where one address stands under two names, the record with the latest licence start is the current one: say which. NEVER copy an administrator's name. A second reader opens five of the records again. Public records only; nobody is contacted; nothing is published. Results as rows of the private table the way row recI8zWu4ML4S4Mxh says, titled 'STATE RECORD RESULT: <place>'; here the result is counts only.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "key": "state-current-records-20261228",
-   "priority": 1,
-   "evidence": "ACQ-1928's result and lesson of 28 Dec (the open-data file stops in 2019). ops/research/idph-evanston-al-2026-12.md (the same lookup read from a worker session on 17 Dec). The private table, row recI8zWu4ML4S4Mxh.",
-   "expected_tour_acquisition_value": "Whether a place is licensed today, by whom and until when is the first fact of every record a family is given; the register has it for four places only.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the current record of every place named above stands in result rows of the private table, five of them read again by a second reader, each place the lookup does not show is named as not found, and this task's result gives the counts.",
-   "status": "ready",
-   "found_utc": "2026-12-28T01:34Z"
   }
  ],
  "completed": [
@@ -50112,6 +50097,29 @@
    "done_utc": "2026-12-28T01:39Z",
    "minutes": 2,
    "note": "Renumbered from ACQ-1937 at 28 Dec 01:4xZ: the audit session queued another ACQ-1937 at the same time."
+  },
+  {
+   "id": "ACQ-1937",
+   "task": "THE STATE'S CURRENT RECORD FOR EACH ASSISTED LIVING PLACE OF THE WORKING LIST. ACQ-1928 used the State's open-data file of 2017 to 2019 because the current lookup did not load. It is readable from a worker session: ops/research/idph-evanston-al-2026-12.md, sections 'Re-read 17 Dec 2026' and 'Towns around Evanston' (headless Chromium; the name and address search return nothing when filled by script, so page the whole list for the facility type 'Assisted Living/Shared Housing Establishment' and open each record by position; on 28 Dec 01:26Z the audit session saw the page load in a browser and list 54 such records for Lake County). For every place of row recI8zWu4ML4S4Mxh of the private table 'Strategy (private)' whose kinds include AL, for the places ACQ-1928 found besides, and for every record of the list whose address is in a place that row names: read Facility Information and License Information: the name on the record, licensee, licence status, licence start and expiry, units and Alzheimer's units, whether an Alzheimer's Special Care Program is approved; and the date of the most recent annual licensure survey where the Surveys tab tells it reliably, else 'not told'. Where one address stands under two names, the record with the latest licence start is the current one: say which. NEVER copy an administrator's name. A second reader opens five of the records again. Public records only; nobody is contacted; nothing is published. Results as rows of the private table the way row recI8zWu4ML4S4Mxh says, titled 'STATE RECORD RESULT: <place>'; here the result is counts only.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "key": "state-current-records-20261228",
+   "priority": 1,
+   "evidence": "ACQ-1928's result and lesson of 28 Dec (the open-data file stops in 2019). ops/research/idph-evanston-al-2026-12.md (the same lookup read from a worker session on 17 Dec). The private table, row recI8zWu4ML4S4Mxh.",
+   "expected_tour_acquisition_value": "Whether a place is licensed today, by whom and until when is the first fact of every record a family is given; the register has it for four places only.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the current record of every place named above stands in result rows of the private table, five of them read again by a second reader, each place the lookup does not show is named as not found, and this task's result gives the counts.",
+   "status": "done",
+   "found_utc": "2026-12-28T01:34Z",
+   "result": "The State's current licence lookup read with headless Chromium (Cook 111 and Lake 54 assisted living records, cross-checked against the statewide list): 30 records at 28 addresses in the service area, 22 establishments (one closed), every licensee an organisation, no person's name copied. 5 records reopened by this session as second reader: all fields the same. 3 targets not found on the lookup. Results in one row of the private table (recOZXdAWe8YJWHkZ); here counts only.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "private table row recOZXdAWe8YJWHkZ"
+   },
+   "lesson": "The current State lookup is readable from a worker session by county filter and position; two licences in the area expire on 29 Dec 2026, so any use of the record is dated.",
+   "done_utc": "2026-12-28T02:00Z",
+   "minutes": 20
   }
  ],
  "blocked": [],
@@ -50122,7 +50130,7 @@
   "picked": "ACQ-1869 ready (rows 36, 27 built); ACQ-1921 done; ACQ-1922 done; ACQ-1923 done (reopened, fixed); ACQ-1924 done; ACQ-1925 done; ACQ-1926 waiting_on_data; ACQ-1927 done; ACQ-1928 blocked; ACQ-1929 blocked; ACQ-1930 done; ACQ-1931 done (reopened, fixed); ACQ-1932 done",
   "why": "Worked: 2 SSA rule pages built and reader-verified on the publish batch (26 pages), build order 4 first pass, outreach sort with 3 verification requests, brief C read; stopped: no-worthwhile-work; resume: Search Console read, ilga.gov, Airtable scope"
  },
- "last_verified_action": "ACQ-1937 done 2026-12-28T01:39Z: Reader agent with a fresh context checked every sentence of 167dab71 against 755 ILCS 5/11a-4 (read via ilga.sh) and the cited pages: 29/29 quotations found, s…",
+ "last_verified_action": "ACQ-1937 done 2026-12-28T02:00Z: The State's current licence lookup read with headless Chromium (Cook 111 and Lake 54 assisted living records, cross-checked against the statewide list): 30 rec…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51227,7 +51235,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDn7vSUmWHKuPBXpv",
-   "utc": "2026-12-28T01:40Z",
+   "utc": "2026-12-28T02:00Z",
    "since_utc": "2026-12-28T00:27Z",
    "stock_ready_start": 68,
    "deliverables": [
@@ -51237,15 +51245,16 @@
     "map_item:ops/growth.json orgs (5 entries, 28 Dec 2026)",
     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md; PR #579",
     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md; PR #579 (2b94890a)",
-    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md; PR #579 (167dab71)"
+    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md; PR #579 (167dab71)",
+    "research_report:private table row recOZXdAWe8YJWHkZ"
    ],
    "time_s": {
-    "tasks": 4249,
+    "tasks": 5506,
     "planning": 57,
     "lab: nothing found": 44
    },
-   "mark_utc": "2026-12-28T01:39:30Z",
-   "productive_min": 16
+   "mark_utc": "2026-12-28T02:00:27Z",
+   "productive_min": 36
   },
   "monitor": {
    "last_utc": "2026-12-27T21:37Z"
