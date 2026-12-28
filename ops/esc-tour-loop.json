@@ -802,6 +802,24 @@
    "not_before_utc": "2026-12-29T14:00Z",
    "waiting_for": "#593 merged and the PDF live (GET answers 200)",
    "found_utc": "2026-12-28T20:50Z"
+  },
+  {
+   "id": "ACQ-1999",
+   "task": "Apply the recommended additions of ops/reviews/town-record-pages-591.md to draft #591 (branch claude/town-record-pages-20261228) in one commit under ANNEX build, then one verify task: (1) the second probationary license (77 Ill. Adm. Code 295.800) on the probationary pages; (2) the earlier-holder sentence for Modena Green Oaks, Inspirations of Northbrook, Emerald Place and North Shore Place, by the same rule as Evanston's probationary note (the field decides, not the page); (3) Montclair: 'no yearly inspection on the record' when the record lists none at all; (4) Lincolnwood Place: its long term care license includes 26 sheltered care beds (data/help-places.json); (5) Vi at The Glen: what its own page says entrance-fee contracts include, only if read on its page today. Each with its source read today; no finding, ranking or person's name.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": 2,
+   "key": "improve:town-record-pages-591:additions",
+   "evidence": "ops/reviews/town-record-pages-591.md (reader checks of 28 Dec 2026), recommended additions",
+   "expected_tour_acquisition_value": "Private table row recczAAau8nywkepd, part P1: the record pages a family about to visit a place finds, complete before publication.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on #591 with the additions and the suites green, and its verify task queued",
+   "status": "ready",
+   "found_utc": "2026-12-28T21:59Z"
   }
  ],
  "completed": [
@@ -51512,10 +51530,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-28T19:54Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload of 23 Dec read)",
-  "picked": "ACQ-1979 done; ACQ-1980 done",
-  "why": "Worked: Skokie SHIP number confirmed by the Village, review PR #589 reader-verified; lab seekers empty; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec, #581 merge or a reply"
+  "utc": "2026-12-28T21:59Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload with Search Console read of 23 Dec)",
+  "picked": "ACQ-1981 done, ACQ-1982 done, ACQ-1983 done, ACQ-1984 done, ACQ-1986 done, ACQ-1987 done, ACQ-1988 done, ACQ-1989 done, ACQ-1991 done, ACQ-1992 done, ACQ-1993 done, ACQ-1994 done, ACQ-1995 done, ACQ-1996 done, ACQ-1997 done, ACQ-1998 done, ACQ-1990 waiting_on_data (added), ACQ-1999 ready (added)",
+  "why": "Worked: P1-P4 done: draft #591 (16 record + 8 town pages, held), #590 Evanston prices, #592 llms.txt and JSON-LD, #593 price sheet, ad test in private row; all reader-checked; stopped: context-full; resume: ACQ-1999 ready"
  },
  "last_verified_action": "ACQ-1997 done 2026-12-28T21:58Z: A reader agent checked 5dda3db. The Evanston list's abuse icon sentence matches Medicare.gov's Preventing abuse page and CMS memo QSO-20-01-NH in scope; both s…",
  "last_stop": {
@@ -52621,39 +52639,140 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T21:58Z",
-   "since_utc": "2026-12-28T20:12Z",
-   "stock_ready_start": 33,
-   "deliverables": [
-    "publish_pr:#591, #590",
-    "pr:#592; ops/research/answer-sources-2026-12-28.md",
-    "review_packet:ops/reviews/record-prices-590.md",
-    "verification:ops/reviews/record-prices-590.md",
-    "pr:#593",
-    "verification:ops/reviews/record-prices-590.md",
-    "data:private table row recCjyzHmoYmdSYqa",
-    "review_packet:ops/reviews/town-record-pages-591.md",
-    "verification:ops/reviews/town-record-pages-591.md",
-    "verification:ops/reviews/family-help-notes-586.md",
-    "review_packet:ops/reviews/price-sheet-593.md",
-    "verification:ops/reviews/price-sheet-593.md",
-    "verification:ops/reviews/town-record-pages-591.md",
-    "review_packet:ops/reviews/answer-engines-592.md",
-    "verification:ops/reviews/answer-engines-592.md",
-    "verification:ops/reviews/town-record-pages-591.md"
-   ],
-   "time_s": {
-    "tasks": 6293,
-    "planning": 108
-   },
-   "mark_utc": "2026-12-28T21:58:41Z",
-   "productive_min": 45
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbXJGWfE9fgJPgjFk3",
+    "start_utc": "2026-12-28T20:12Z",
+    "end_utc": "2026-12-28T21:59Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (payload with Search Console read of 23 Dec)",
+    "time_by_kind": {
+     "tasks": 105,
+     "planning": 2,
+     "close": 1
+    },
+    "helper": {
+     "calls": 133,
+     "chars": 165912,
+     "status_calls": 3,
+     "status_chars": 70301,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 7
+    },
+    "refused_by": {
+     "finish: This repository can be read by anyone": 2,
+     "ledger-set: This repository can be read by anyone": 4,
+     "ledger-set: True": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: P1-P4 done: draft #591 (16 record + 8 town pages, held), #590 Evanston prices, #592 llms.txt and JSON-LD, #593 price sheet, ad test in private row; all reader-checked; stopped: context-full; resume: ACQ-1999 ready",
+    "done": 16,
+    "changed": 8,
+    "tasks": "ACQ-1981 done, ACQ-1982 done, ACQ-1983 done, ACQ-1984 done, ACQ-1986 done, ACQ-1987 done, ACQ-1988 done, ACQ-1989 done, ACQ-1991 done, ACQ-1992 done, ACQ-1993 done, ACQ-1994 done, ACQ-1995 done, ACQ-1996 done, ACQ-1997 done, ACQ-1998 done, ACQ-1990 waiting_on_data (added), ACQ-1999 ready (added)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-29T04:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 7.2,
+    "budget_used_hours_7d": 33.3,
+    "productive_min": 45,
+    "deliverables": [
+     "publish_pr:#591, #590",
+     "pr:#592; ops/research/answer-sources-2026-12-28.md",
+     "review_packet:ops/reviews/record-prices-590.md",
+     "verification:ops/reviews/record-prices-590.md",
+     "pr:#593",
+     "verification:ops/reviews/record-prices-590.md",
+     "data:private table row recCjyzHmoYmdSYqa",
+     "review_packet:ops/reviews/town-record-pages-591.md",
+     "verification:ops/reviews/town-record-pages-591.md",
+     "verification:ops/reviews/family-help-notes-586.md",
+     "review_packet:ops/reviews/price-sheet-593.md",
+     "verification:ops/reviews/price-sheet-593.md",
+     "verification:ops/reviews/town-record-pages-591.md",
+     "review_packet:ops/reviews/answer-engines-592.md",
+     "verification:ops/reviews/answer-engines-592.md",
+     "verification:ops/reviews/town-record-pages-591.md"
+    ],
+    "stop_reason": "context-full",
+    "class": "continuing",
+    "stop": null,
+    "considered": "Ready tasks ACQ-1981 to 1984 (work orders P1 to P4, private row recczAAau8nywkepd): all done. Reader checks of #590, #591, #592 and #593, and the audit session's ACQ-1992 on #586: all verified after corrections; 586, 592 and 593 are off controller/package/excluded, and 591 stays there (a held draft). Plays LOCAL-INTENT, COMMUNITY-NAME and ANSWER-ENGINES were given new next steps. Plan: search +0 (the Medicare cluster has had 40-plus tasks; the cost and town searches wait on #581 and #591), distribution +0 (its texts wait on /help/ go-live, ACQ-1959, and on #593, ACQ-1990). Other lanes were planned at 18:15Z today and were not planned again. Monitor not due (night watch 04:00Z). Control row …",
+    "resume_when": "Now: ACQ-1999 (the #591 recommended additions) is ready for a fresh session; then the 29 Dec 14:00Z package cut, which can take #590, #592 and #593 after #581.",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "partners"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 33,
+     "ready_end": 33,
+     "target": 384,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 2,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: ANSWER-ENGINES, next step: Worker: once #592 (after #581 and #586) is live and indexed, the same ten questions, counting whether the guide's pages appear. The merge is the supervising session's.",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: new rows need a new source: choosing results pages, or the Search Console read on or after 23 Jan 2027 (the read that judges the rows of 24 to 26 Dec). Done befo…",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "ready tasks: ACQ-1999",
+     "operator stock: short by 356 (first day to fill: 2026-12-29)",
+     "project discovery: lens partners",
+     "planning: build, publish, demand, technical",
+     "backlog discovery",
+     "monitoring pass"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSamfgpevNy1Pqqxhyq",
     "start_utc": "2026-12-28T19:42Z",
@@ -63750,104 +63869,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdz6tNFSetkb14G2CF",
-    "start_utc": "2026-12-25T07:57Z",
-    "end_utc": "2026-12-25T08:00Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 3,
-     "close": 0
-    },
-    "helper": {
-     "calls": 9,
-     "chars": 53788,
-     "status_calls": 1,
-     "status_chars": 43268,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "add: True": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "monitor"
-     ],
-     "annex_chars": 9811
-    },
-    "outcome": "Night watch: monitoring only; package #495 found merged and live, after-merge:495 queued; stopped: no-worthwhile-work (window closed); resume: operating window 12:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-1711 ready (added)",
-    "next": "no",
-    "wake_minutes": 240,
-    "next_due_utc": "2026-12-25T12:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 10.8,
-    "budget_used_hours_7d": 21.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "monitor-only",
-    "stop": null,
-    "considered": "night window closed (only the monitoring pass is eligible until 12:00Z): monitor done; ACQ-1711, sweeps page-ladder/seasonal/demand-questions and the 14:00Z package cut wait for the window; Control row field reports the procedure length 37034 vs verified core 36807, for the supervising session",
-    "resume_when": "operating window opens 2026-12-25T12:00Z; next night watch per helper",
-    "sweep_due_left": [],
-    "sessions_24h": 22,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 41,
-     "ready_end": 41,
-     "target": 207,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 1,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-28T19:54Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-28T21:59Z",
+   "eligible_now": 5,
    "next_due": [
-    {
-     "utc": "2026-12-28T20:43Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-29T04:00Z",
      "what": "night watch: monitoring pass"
@@ -63867,6 +63894,10 @@
     {
      "utc": "2026-12-29T06:12Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-29T12:00Z",
+     "what": "operating window opens"
     }
    ]
   },
@@ -63984,7 +64015,7 @@
    "supervisor_note": "2026-12-28T15:29Z merged by the supervising session at the cut's own head 41bdfd42 (main 9bf983b4; merge commit 34c66344; tree 5cfebb41 = the tree its suites, browser gate, quotation, number and source checks ran on); live since 16:32Z. It carried #585, #579, #573, #578, #580 (at the head its release check passed), #582 and #583. After the deploy #546 and #307 were closed without merging. Out of every cut until released by name: #577, #432 to #439, #418, #384, #428. CORRECTED 17:14Z: this note said #581 waits for its release check; that check had ended with a pass at 16:34Z (ops/reviews/family-help-581.md, head 88037173; 581 is out of the excluded list), so the next cut (29 Dec, 14:00Z) carries #581.",
    "merged_utc": "2026-12-28T15:29Z"
   },
-  "next_discovery": "Next: the sweeps due 29 Dec from 04:35Z and the 14:00Z package cut with #581 and #586 to #588; plays wait for a Search Console read whose period ends after 27 Dec. Waiting on Joseph: line D pages and the way of earning (private table; one attorney question narrowed 28 Dec).",
+  "next_discovery": "Next: ACQ-1999 (the #591 recommended additions) is ready now; the 29 Dec 14:00Z cut can take #590, #592 and #593 after #581, and #586 after #590. Held: #591's publication and the search-ad test (private rows recczAAau8nywkepd, recCjyzHmoYmdSYqa), and two llms.txt disclosure points (rec98rVz6W9bX5E5c).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
