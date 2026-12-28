@@ -2395,6 +2395,7 @@ if (fs.existsSync(ROUTINE)) {
       (t.indexOf("lists no Alzheimer's Special Care Program here") !== -1) === (p.program !== "Yes" &&
         (!!c.own_site_memory_care || !!(p.nursing_home && p.nursing_home.state.program === "Yes"))) &&
       (t.indexOf("Sheltered care is another kind of State license") !== -1) === !!(p.nursing_home && p.nursing_home.state.sheltered) &&
+      (t.indexOf("means the record shows no document for that visit") !== -1) === p.visits.some((v) => !v.posted.length) &&
       (t.indexOf("shows no yearly inspection after") !== -1) ===
         ((Date.parse(RECORDS.read.idph) - Date.parse(p.visits.find((v) => v.why.indexOf("annual") !== -1).ended)) / 864e5 > 366));
     check("record page " + p.slug + ": no finding, ranking word, person or tour link",

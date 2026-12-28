@@ -177,9 +177,14 @@ def build_one(p, c, d, others, nav):
         "title": title, "desc": desc, "site": hub.SITE, "slug": slug, "hub": hub.SLUG, "nav": nav,
         "jsonld": json.dumps(ld, indent=2, ensure_ascii=False), "name": name, "read": read["idph"],
         "disclosure": disclosure(own), "glance": glance, "notes": notes, "from": d["visits_from"],
-        "visits": "\n".join(visit_row(v) for v in p["visits"]), "lookup": LOOKUP, "type_in": p["type_in"], "twin": twin,
+        "visits": "\n".join(visit_row(v) for v in p["visits"]),
+        "unposted": UNPOSTED if any(not v["posted"] for v in p["visits"]) else "", "lookup": LOOKUP, "type_in": p["type_in"], "twin": twin,
         "nursing": nursing, "contact": contact, "others": others, "src": src}
 
+
+# Printed where the table has such a row, for every place alike.
+UNPOSTED = ("\n    <p class=\"kind__note\">&ldquo;Nothing posted&rdquo; means the record shows no document for that visit. "
+            "It does not say what was found.</p>")
 
 PAGE = """<!DOCTYPE html>
 <html lang="en">
@@ -238,8 +243,7 @@ PAGE = """<!DOCTYPE html>
       <tbody>
 %(visits)s
       </tbody>
-    </table>
-    <p class="kind__note">&ldquo;Nothing posted&rdquo; means the record shows no document for that visit. It does not say what was found.</p>
+    </table>%(unposted)s
   </section>
 
   <section class="kind" id="open-a-report" aria-labelledby="open-h">
