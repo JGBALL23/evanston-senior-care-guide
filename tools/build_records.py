@@ -28,7 +28,9 @@ DATA = os.path.join("data", "evanston-records.json")
 PLACES = os.path.join("data", "evanston-communities.json")
 LOOKUP = "https://llcs.dph.illinois.gov/s/facility-lookup"
 WHY = {"annual": "yearly licensing inspection", "complaint": "complaint investigation",
-       "incident": "incident the place reported"}
+       "incident": "incident the place reported",
+       # 28 Dec 2026: two more survey types the lookup lists outside Evanston, in its own words.
+       "special": "licensure special survey", "desk": "licensure desk audit"}
 HELP = os.path.join("data", "help-places.json")
 PRINTED = os.path.join("data", "printed-prices.json")
 # 28 Dec 2026 (work order P1, part 2): the starting price each place prints, in the words of /senior-living-prices/
@@ -65,11 +67,11 @@ def units(u):
 
 
 def last_annual(p):
-    return next(v["ended"] for v in p["visits"] if "annual" in v["why"])
+    return next((v["ended"] for v in p["visits"] if "annual" in v["why"]), None)
 
 
 def visit_row(v):
-    why = cap("; ".join(WHY[k] for k in v["why"]))
+    why = cap("; ".join(WHY[k] for k in v["why"])) if v["why"] else "The record gives no survey type"
     posted = cap(" and ".join(POSTED[k] for k in v["posted"])) if v["posted"] else "Nothing posted"
     return ('        <tr><th scope="row">%s</th><td>%s</td><td>%s</td></tr>' % (v["ended"], why, posted))
 
@@ -182,7 +184,7 @@ def build_one(p, c, d, others, nav, price=""):
             ("Address on the record", "%s, Evanston" % p["address"]),
             ("Units on the record", units(p["units"])),
             ("Alzheimer&rsquo;s Special Care Program", p["program"]),
-            ("Last yearly inspection on the record", last)]
+            ("Last yearly inspection on the record", last or "None since %s" % d["visits_from"])]
     glance = "\n".join("      <div><dt>%s</dt><dd>%s</dd></div>" % r for r in rows)
 
     notes = []
@@ -204,7 +206,10 @@ def build_one(p, c, d, others, nav, price=""):
         notes.append("<strong>Memory care.</strong> The community&rsquo;s own site also describes memory care (read %s). The "
                      "State&rsquo;s assisted living record lists no Alzheimer&rsquo;s Special Care Program here, so ask which "
                      "license its memory care is under." % read["own_sites"])
-    if (date(read["idph"]) - date(last)).days > 366:
+    if not last:
+        notes.append("<strong>Yearly inspection.</strong> Illinois calls for a visit to every assisted living place each "
+                     "year. The record lists no yearly inspection since %s, so ask when the last one was." % d["visits_from"])
+    elif (date(read["idph"]) - date(last)).days > 366:
         notes.append("<strong>Yearly inspection.</strong> Illinois calls for a visit to every assisted living place each "
                      "year. The record shows no yearly inspection after %s, so ask whether there has been a later one."
                      % last)
@@ -217,15 +222,23 @@ def build_one(p, c, d, others, nav, price=""):
 
     nursing = ""
     n = p.get("nursing_home")
-    if n:
+    if n and not n.get("ccn"):
         nursing = """
 
   <section class="kind" id="nursing-home" aria-labelledby="nh-h">
     <h2 class="kind__h" id="nh-h">The nursing home at the same community</h2>
-    <p class="kind__intro">It has a separate State license, for %s beds, and its own entry in the State&rsquo;s lookup.%s</p>
+    <p class="kind__intro">It has a separate State license and its own entry in the State&rsquo;s lookup. Medicare&rsquo;s nursing home data of %s has no entry at this address.</p>
+  </section>""" % read["cms_data"]
+        n = None
+    elif n:
+        nursing = """
+
+  <section class="kind" id="nursing-home" aria-labelledby="nh-h">
+    <h2 class="kind__h" id="nh-h">The nursing home at the same community</h2>
+    <p class="kind__intro">It has a separate State license%s and its own entry in the State&rsquo;s lookup.%s</p>
     <p class="kind__intro">Medicare&rsquo;s overall rating: %d of 5. %d certified beds%s. Last standard health inspection: %s. <a href="https://www.medicare.gov/care-compare/details/nursing-home/%s" target="_blank" rel="noopener">Open its record on Medicare Care Compare <span aria-hidden="true">&#8599;</span></a></p>
     <p class="kind__intro">Care Compare puts a red icon with a white hand beside a nursing home cited for abuse. Look for it on every nursing home&rsquo;s record.</p>
-  </section>""" % (join(hub.beds(n["state"]).split(", ")),
+  </section>""" % ((", for %s beds," % join(hub.beds(n["state"]).split(", "))) if n["state"].get("skilled") is not None else "",
                     (" Sheltered care is another kind of State license: the law defines it as maintenance and personal care. "
                      "Ask which license covers the apartment you are shown.") if n["state"]["sheltered"] else "",
                     n["rating"], n["beds"], ", Medicare only" if n["medicare_only"] else "", n["last_inspection"], n["ccn"])
