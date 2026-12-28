@@ -52174,7 +52174,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZRjshyKXdEvaoXAg",
-   "utc": "2026-12-28T18:17Z",
+   "utc": "2026-12-28T18:18Z",
    "since_utc": "2026-12-28T17:27Z",
    "stock_ready_start": 42,
    "deliverables": [
@@ -52190,14 +52190,11 @@
    "time_s": {
     "tasks": 2676,
     "planning": 277,
-    "lab: nothing found": 71
+    "lab: nothing found": 71,
+    "stock: nothing found": 44
    },
-   "mark_utc": "2026-12-28T18:17:24Z",
-   "productive_min": 22,
-   "current": {
-    "what": "stock:verify-our-line",
-    "since_utc": "2026-12-28T18:17Z"
-   }
+   "mark_utc": "2026-12-28T18:18:08Z",
+   "productive_min": 22
   },
   "monitor": {
    "last_utc": "2026-12-28T08:43Z"
@@ -86184,15 +86181,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-13T04:41Z",
-     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
-     "class": "hospital auxiliary and senior centre",
-     "added": 0,
-     "empty": true,
-     "ready": 246,
-     "note": "13 Dec: a research agent read hospital volunteer offices and auxiliaries (Ascension Saint Joseph, Endeavor/NorthShore, Advocate Lutheran General), City of Chicago DFSS regional and satellite senior centres, Catholic Charities North Center, and North Side aging-in-place villages: the one role addres…"
-    },
-    {
      "utc": "2026-12-13T04:46Z",
      "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
      "class": "newsletter (PTA)",
@@ -86866,6 +86854,15 @@
      "empty": true,
      "ready": 76,
      "note": "Read for the two property-tax pages live since 28 Dec (#585: senior exemption after a parent died; tax deferral on a move): the assessors of Niles, New Trier, Northfield and Maine townships are on township domains already written to (Niles on record; New Trier em-1217t01 with fu-1228t01 ready; Nort…"
+    },
+    {
+     "utc": "2026-12-28T18:18Z",
+     "run": "cse_014eaiSaZRjshyKXdEvaoXAg",
+     "class": "verify-our-line",
+     "added": 0,
+     "empty": true,
+     "ready": 33,
+     "note": "28 Dec 18:2xZ: screened the 27 guides live since 28 Dec 15:30Z (#585) for outside organisations not yet written to: every non-government host they link is already in state.json or growth.json by domain hash (the only new host is a font server); the government and statute hosts were written to befor…"
     }
    ],
    "rest_max_hours": 3,
@@ -88685,15 +88682,9 @@
     },
     "verify-our-line": {
      "class": "verify-our-line",
-     "used_up_utc": "2026-12-27T02:32Z",
-     "tries": 8,
-     "note": "Rescreened for a new reason: eight guides went live on 26 Dec (main 3be5d41) and only one had a verify-our-line item (em-1228ic01). Read the outbound links and printed numbers of the other seven: they cite only statute pages and state agen…",
-     "choosing_fit": {
-      "tier": "a frame, not a class",
-      "order": 2,
-      "utc": "2026-12-27T23:2xZ",
-      "by": "cse_014eaiSbCEZCXtdGonSz9XaM (ACQ-1927 step 1)"
-     }
+     "used_up_utc": "2026-12-28T18:18Z",
+     "tries": 9,
+     "note": "28 Dec 18:2xZ: screened the 27 guides live since 28 Dec 15:30Z (#585) for outside organisations not yet written to: every non-government host they link is already in state.json or growth.json by domain hash (the only new host is a font ser…"
     },
     "north-side-older-adult-programme": {
      "class": "north-side older-adult programme",
