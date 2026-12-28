@@ -251,7 +251,8 @@ export const PLACES = [
    "a nursing home with its own license"
   ],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ],
   "ltc_by": [
    "first reader"
@@ -928,11 +929,10 @@ export const PLACES = [
    "read": "2026-12-28",
    "url": "https://www.belmontvillage.com/locations/glenview-illinois/"
   },
-  "campus": [
-   "independent living"
-  ],
+  "campus": [],
   "own_site_by": [
-   "first reader"
+   "first reader",
+   "second reader"
   ]
  },
  {
