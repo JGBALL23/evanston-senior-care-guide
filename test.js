@@ -1511,8 +1511,15 @@ check("the notice says the email also carries the interest",
    by the notice's own promise the date moved: this check replaces "the notice
    carries the 16 December 2026 review date". Nothing collected, counted or stored
    changed. The second check pins the new address to the removal section. */
-check("the notice carries the 20 December 2026 review date",
-  priv.indexOf("Last updated: 20 December 2026") !== -1);
+/* 2026-12-27: two additions to the notice, so by its own promise the date moved and
+   this check replaces "the notice carries the 20 December 2026 review date".
+   (1) A section on what happens to an emailed question, for the line every guide
+   now carries above its sources (ask_line in build-guides.py). The site itself
+   sends, stores and counts nothing for it; the checks further down pin each claim
+   of the section to the code or to the built pages. (2) The arrival note is also
+   attached when the tour-inquiry form is opened; the list of steps below follows. */
+check("the notice carries the 27 December 2026 review date",
+  priv.indexOf("Last updated: 27 December 2026") !== -1);
 check("the removal section names the guide's own public address",
   /Asking to be removed[\s\S]{0,400}hello@evanstonseniorcareguide\.com/.test(priv));
 {
@@ -1578,10 +1585,29 @@ check("the removal section names the guide's own public address",
     .map((m) => m.match(/FUNNEL\.(\w+)/)[1])
     .filter((v, i, a) => a.indexOf(v) === i).sort();
   check("the steps that carry the arrival note are the ones the notice names",
-    noted.join(",") === "checklist,completed,landed,planSaved,planSubmit,started,tourQuestions,wpSite",
+    noted.join(",") === "checklist,completed,directFormView,landed,planSaved,planSubmit,planView,started,tourQuestions,wpSite",
     noted.join(","));
   check("the notice's sentence on those steps names the saved record",
-    flatT.indexOf("submit the form, when its record is saved, or click through to Westminster Place") !== -1);
+    flatT.indexOf("submit the form, when its record is saved, start or finish the payment navigator, or click through to Westminster Place") !== -1);
+  /* 27 Dec 2026: opening the tour-inquiry form carries the note too (planView, and
+     directFormView for an arrival by a tour link). The sentence names the step, in
+     the order a visitor meets it. The confirmed-lead mark stays without a note. */
+  check("the notice's sentence on those steps names opening the tour-inquiry form",
+    flatT.indexOf("finish the questions, open the tour-inquiry form, submit the form, when its record is saved") !== -1);
+  /* 27 Dec 2026: the payment navigator's two marks carry the note too. They are
+     sent by paying-nav.js, not app.js, so they are pinned here apart from the
+     list above: one place builds the address, and it always adds the note. */
+  {
+    const payT = fsT.readFileSync("paying-nav.js", "utf8");
+    check("the payment navigator's start and finish marks carry the arrival note, as the notice says",
+      payT.indexOf('return base ? base + "?s=" + channel(w) : null;') !== -1 &&
+      payT.indexOf("const path = beaconUrl(name, root);") !== -1 &&
+      (payT.match(/\bfetch\(/g) || []).length === 1 &&
+      flatT.indexOf("start or finish the payment navigator, or click through to Westminster Place") !== -1);
+  }
+  check("the confirmed-lead mark still carries no note",
+    appT.indexOf("beacon(FUNNEL.inquirySubmitted)") !== -1 &&
+    appT.indexOf('beacon(FUNNEL.inquirySubmitted + "?s="') === -1);
   /* The two click handlers are the only places the note is put into a link:
      the home page's own /? links (app.js) and, on guides and the search landing
      page, links to the home page or to a guide (nav.js). The notice names both. */
@@ -1600,6 +1626,65 @@ check("the removal section names the guide's own public address",
     flatT.indexOf("They are used as totals, with no IP address in them and without following any one visit from page to page") !== -1);
   check("the notice says what the counts are used for, tags included",
     flatT.indexOf("to see how often each step is used and which links bring readers here, and for nothing else") !== -1);
+}
+/* ---- THE NOTICE DESCRIBES THE QUESTION LINE, 2026-12-27 ----
+   Every guide carries one line above its sources that invites an emailed
+   question (ask_line in build-guides.py). The notice says what the site does
+   for it (nothing: a plain mail link, no tag, no count) and what happens to a
+   message afterwards. Each claim is pinned to the code it describes, so the
+   line cannot start to carry a tag, a field or a count without failing here. */
+{
+  const fsQ = require("fs");
+  const flatQ = priv.replace(/<!--[\s\S]*?-->/g, " ").replace(/\s+/g, " ");
+  const buildQ = fsQ.readFileSync("build-guides.py", "utf8");
+  const askFn = (buildQ.match(/def ask_line\(g\):[\s\S]*?\n\n\n/) || [""])[0];
+  check("the notice has a section on emailed questions, and the line links it",
+    priv.indexOf('<h3 class="h3" id="questions">If you email a question</h3>') !== -1 &&
+    askFn.indexOf('href="/privacy.html#questions"') !== -1);
+  check("the notice says, word for word, what an emailed question is used for",
+    flatQ.indexOf("If you email a question, your address and your words are read only to answer you, " +
+      "are not shared or used for marketing, and are deleted if you ask.") !== -1);
+  check("the notice names the mailbox provider and the assistant that reads the mail",
+    flatQ.indexOf("mailbox, which Google provides") !== -1 &&
+    flatQ.indexOf("by the AI assistant (Claude, made by Anthropic)") !== -1 &&
+    flatQ.indexOf("He can read every question and every answer") !== -1);
+  check("the notice states the limit of deletion and whose terms apply",
+    flatQ.indexOf("&ldquo;Not shared&rdquo; means the guide passes your message to no one else.") !== -1 &&
+    flatQ.indexOf("the message sits in the trash for up to 30 days, Google can restore it for the mailbox&rsquo;s owner for up to 25 days more, and after that it is gone for good") !== -1 &&
+    flatQ.indexOf("Deleting does not reach the assistant&rsquo;s working record of having read your message, which Anthropic holds.") !== -1 &&
+    flatQ.indexOf("for good, its trash included") === -1 &&
+    flatQ.indexOf("process the message under their own terms, which this guide does not control") !== -1);
+  check("the notice says the address goes on no list and what is kept outside the mailbox",
+    flatQ.indexOf("it is added to no list, and after the answer nothing more is sent unless you write again") !== -1 &&
+    flatQ.indexOf("The guide keeps your message in two places only: the mailbox, and the assistant&rsquo;s working record of having read it.") !== -1 &&
+    flatQ.indexOf("Everything else it writes down is numbers: for each day, how many questions arrived and on which topic (for example &ldquo;Medicaid: 1&rdquo;), how many were answered, how many of those within a working day, how many were passed to him and how many were deleted on request.") !== -1 &&
+    flatQ.indexOf("Nothing in those numbers identifies you.") !== -1 &&
+    flatQ.indexOf("the only thing written down") === -1);
+  check("the notice says nothing personal is asked for, and the line says it too",
+    flatQ.indexOf("No name, medical details or account numbers are needed, and none are asked for.") !== -1 &&
+    askFn.indexOf("No name, medical details or account numbers") !== -1);
+  check("the removal section names the assistant as a reader of the address",
+    /Asking to be removed[\s\S]{0,900}That address is read by the person who operates this guide and by\s+the AI assistant described under &ldquo;If you email a\s+question&rdquo;/.test(priv));
+  /* "this site sends nothing, stores nothing and does not count the click,
+     and the link carries no tag": the line is a mail link with a subject and
+     nothing else, and no script of the site acts on a mail link (nav.js reads
+     the address of a clicked link and returns at once unless it starts with
+     "/"; no script names mail links at all). */
+  check("the question line is a plain mail link: a subject, no tag, no field, no script hook",
+    askFn.indexOf("'<a href=\"mailto:%s?subject=%s\">Email it to %s</a>") !== -1 &&
+    !/[?&]ref=|utm_|[?&]body=|onclick|data-|<form|<input|\/t\//.test(askFn));
+  check("the subject is the guide's own title, as the notice says",
+    askFn.indexOf('quote("Question about: " + unescape(strip_tags(g["h1"])), safe="")') !== -1 &&
+    flatQ.indexOf("The subject line is filled in with the name of the guide you were reading; you can change it.") !== -1);
+  check("no script of the site acts on a mail link, so nothing is sent or counted for the line",
+    ["app.js", "nav.js", "paying-nav.js", "pay-plan.js", "guides.js", "assessment.js", "calc.js"]
+      .every((f) => fsQ.readFileSync(f, "utf8").indexOf("mailto") === -1) &&
+    fsQ.readFileSync("nav.js", "utf8").indexOf('if (href.charAt(0) !== "/" || href.charAt(1) === "/") { return; }') !== -1);
+  check("the notice says the click is not counted and how other mail to the address is read",
+    flatQ.indexOf("this site sends nothing, stores nothing and does not count the click, and the link carries no tag") !== -1 &&
+    flatQ.indexOf("Any other message you send to that address, such as a correction or a request to be removed, arrives in the same mailbox and is read the same way, by the assistant and by him.") !== -1 &&
+    flatQ.indexOf("A correction is acted on: what it says about a page may be noted in the guide&rsquo;s working files, never with your name or address.") !== -1 &&
+    flatQ.indexOf("is handled the same way") === -1);
 }
 check("the published notice is byte-identical to the staged copy",
   require("fs").readFileSync("_dist/privacy.html", "utf8") === priv);
@@ -2898,10 +2983,16 @@ check("the two notification tails are mutually exclusive",
   /* D. COUNTED WHEN SEEN. */
   const count = (needle) => src.split(needle).length - 1;
   const formSeen = (src.match(/const formSeen = \(\) => \{[\s\S]*?\n  \};/) || [""])[0];
+  /* 27 Dec 2026: both marks carry the arrival note, like the marks before and after
+     them (started, completed, planSubmit, planSaved), so form views can be read by
+     the link or site that brought the visitor. Still one place, still once per
+     page load: beacon() keeps one mark per address. */
   check("the form-view mark is made in one place only, the seen-callback",
-    count("beacon(FUNNEL.planView)") === 1 && formSeen.indexOf("beacon(FUNNEL.planView)") !== -1);
+    count("beacon(FUNNEL.planView") === 1 &&
+    formSeen.indexOf('beacon(FUNNEL.planView + "?s=" + SOURCE)') !== -1);
   check("the direct-inquiry mark is made there too, never at render",
-    count("beacon(FUNNEL.directFormView)") === 1 && formSeen.indexOf("beacon(FUNNEL.directFormView)") !== -1 &&
+    count("beacon(FUNNEL.directFormView") === 1 &&
+    formSeen.indexOf('beacon(FUNNEL.directFormView + "?s=" + SOURCE)') !== -1 &&
     !/function renderDirectInquiry\(\) \{[\s\S]*?beacon\(FUNNEL\.directFormView\)[\s\S]*?\n\}/.test(
       src.slice(src.indexOf("function renderDirectInquiry()"), src.indexOf("function renderQuestion()"))));
   check("the form counts as seen when its first field is on screen",

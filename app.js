@@ -39,7 +39,7 @@ const FUNNEL = {
   guideAssessment: "/t/guide-choice-assessment.txt",
   guideTour:       "/t/guide-choice-tour.txt",
   directFormView:  "/t/direct-inquiry-form-view.txt",
-  /* The third pathway from a guide (Workflow #5): the payment navigator.
+  /* The third pathway from a guide: the payment navigator.
      Counted apart from the two above so a reader who came to compare
      funding routes is never mistaken for one who chose the assessment. */
   guidePay:        "/t/guide-choice-pay.txt",
@@ -181,7 +181,7 @@ function qHelp(q) {
 function them() { return audience === "self" ? "you" : "your parent or loved one"; }
 function they() { return audience === "self" ? "you" : "they"; }
 
-/* Sibling share line on the result (ESCG worker ACQ-1044, 15 Dec 2026).
+/* Sibling share line on the result.
    Families decide with brothers and sisters, some out of state. The button
    opens the device's own share sheet (navigator.share) or, where there is
    none, copies the message to the clipboard. The message holds only the
@@ -370,8 +370,7 @@ const WP_LINES = {
 const WP_GENERAL = { label: "General Inquiries",
                      tel: "8475703422", display: "(847) 570-3422" };
 
-/* The section of /senior-living-evanston/ for each care level (front-door
-   proposal of 25 Dec 2026). */
+/* The section of /senior-living-evanston/ for each care level. */
 const HUB_ANCHOR = {
   independent: "independent-living",
   assisted: "assisted-living",
@@ -385,8 +384,8 @@ function westminsterLine(levelId) {
 }
 
 /* ---------- COLLECTION SWITCH ------------------------------
-   Collection is ON as of 2026-10-17, on the owner's authorisation,
-   after its three preconditions were met: the privacy notice is
+   Collection is ON as of 2026-10-17, after its three preconditions
+   were met: the privacy notice is
    published with a real deletion address, the deletion route is
    proven, and the 180-day purge runs on submission and daily with
    an auditable receipt.
@@ -520,8 +519,8 @@ const PLAIN_LEVEL = {
 
 /* The interest list mirrors the levels this site already explains, plus an
    honest "not sure". It is NOT a routing instruction: every inquiry reaches
-   the same inbox and the owner handles all of them himself. It exists so he
-   knows what the person actually wants before he replies. */
+   the same inbox and is read there. It exists so that the reply can start
+   from what the person actually wants. */
 /* The one careLevel value that means "no assessment happened". The endpoint
    names it once for the same reason (NO_ASSESSMENT in plan-visit.mjs): the
    copy, the payload and the notification must not be able to disagree about
@@ -774,7 +773,7 @@ function costBlock(cost) {
     </div>`;
 }
 
-/* ---------- ENTRY TO THE PAYMENT NAVIGATOR (WORKFLOW #5) ----------
+/* ---------- ENTRY TO THE PAYMENT NAVIGATOR ----------
    The one hand-off between the two tools. The derived level rides on the
    link as a data attribute and nothing else does: no answers, no name,
    no storage. "no_need" is not a care level, so it hands over nothing and
@@ -896,7 +895,7 @@ function renderResult() {
   const level = result.level;
   resultLevelId = level.id;
   const line = westminsterLine(level.id);
-  /* The by-choice path gets its own beacon so the owner can separate
+  /* The by-choice path gets its own beacon so the counts separate
      "independent living because something is slipping" from "independent
      living because I want less house". Same page, different intent, and
      the two are worth counting apart. */
@@ -1149,8 +1148,8 @@ function wirePlanForm() {
      at the same moment and for the same reason. */
   const direct = resultLevelId === NO_ASSESSMENT_LEVEL;
   const formSeen = () => {
-    if (direct) beacon(FUNNEL.directFormView);
-    beacon(FUNNEL.planView);
+    if (direct) beacon(FUNNEL.directFormView + "?s=" + SOURCE);
+    beacon(FUNNEL.planView + "?s=" + SOURCE);
   };
   whenSeen(form.elements.firstName || form, formSeen);
   form.addEventListener("focusin", formSeen);
@@ -1386,7 +1385,7 @@ let assessBaseHref = "";
    move instead of leaving up to seven entries where Back changes nothing. */
 let assessIndex = 0;
 let assessRewinding = false;
-/* 10 Dec 2026 (pull request 256, review): the tour form sits inside the
+/* 10 Dec 2026: the tour form sits inside the
    result, so drawing the result again empties it. What a visitor has
    typed into its text boxes and its one list is kept HERE, in this page's
    memory only, while Back or Forward shows another step, and put back
@@ -1523,7 +1522,7 @@ if (TOUR_PARAM) {
    links: they reload the page into the form with no assessment. That is
    right for someone who has not answered the six questions. For someone
    who has just finished them it silently discarded the result, and the
-   inquiry then reached the owner marked "assessment not taken" -- from a
+   inquiry then arrived marked "assessment not taken" -- from a
    person who had taken it (found 2026-12-09).
 
    When a result with its form is on this page, the link opens the row

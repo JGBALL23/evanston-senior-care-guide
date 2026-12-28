@@ -38991,6 +38991,36 @@ def related(g):
             '<ul class="res__list related__list">%s</ul>\n%s%s</section>%s' % (items, local_al_line(g), pay_nav_line(g), local_mc_line(g)))
 
 
+# QUESTION LINE (27 Dec 2026). One invitation on every guide, above its
+# sources: a plain email link that opens the reader's own mail app. The site
+# sends, stores and counts nothing: no form, no field, no beacon, no script,
+# and no tag on the link. The subject names the guide, so an answer can point
+# back to the page. The line asks for nothing personal and says what an answer
+# is not. How answers are prepared is stated where the site states how AI
+# tools are used, on the methodology page, and in the privacy notice; the line
+# itself carries no word about tools. What happens to a message is stated in
+# the privacy notice
+# (staged/privacy.html, id "questions"); test.js holds the two in agreement,
+# and check-guides.js holds the line on every built guide.
+ASK_ADDRESS = "hello@evanstonseniorcareguide.com"
+
+
+def ask_line(g):
+    subj = quote("Question about: " + unescape(strip_tags(g["h1"])), safe="")
+    return ('<aside class="bridge bridge--ask">\n'
+            '<p class="bridge__go">Have a question this page did not answer? '
+            '<a href="mailto:%s?subject=%s">Email it to %s</a>. You get a '
+            'free answer by email that points you to the page of this guide '
+            'or the public office that answers it.</p>\n'
+            '<p class="bridge__go">No name, medical details or account numbers '
+            'are needed. An answer is not a decision on eligibility, coverage '
+            'or savings, and not a diagnosis. The aim is to reply within one '
+            'working day, so this is not for emergencies. '
+            '<a href="/privacy.html#questions">How an emailed question is '
+            'handled</a>.</p>\n'
+            '</aside>' % (ASK_ADDRESS, subj, ASK_ADDRESS))
+
+
 def sources_block(g):
     items = "".join(
         '<li><a href="%s" rel="noopener" target="_blank">%s</a></li>' % (url, name)
@@ -39413,6 +39443,7 @@ def build_guide(g):
         # never a second button.
         if i == 0:
             parts.append(bridge_block(g) + "\n")
+    parts.append(ask_line(g) + "\n")
     parts.append(sources_block(g) + "\n")
     parts.append(related(g) + "\n")
     # Optional (24 Dec 2026, ESCG worker ACQ-1631): a closing step that fits
@@ -40683,6 +40714,14 @@ SOURCING_BODY = [
         "<p>Some of the organizations described in the guides are also asked "
         "by email to confirm what a guide says about their own service. When "
         "one replies with a correction, the guide is corrected.</p>",
+        # 27 Dec 2026: the question line on every guide (ask_line). How an
+        # answer is made is stated here, the one page that says how AI tools
+        # are used; check-guides.js keeps such words off every other page.
+        "<p>Questions that readers email to the guide are answered with AI "
+        "tools as well. An answer is prepared from the guides&rsquo; "
+        "sourced pages and the public office&rsquo;s own page, and it names "
+        "the office to confirm with. A question the tools should not answer "
+        "goes to the author.</p>",
     ]),
     ("Where the facts come from", [
         "<p>Every figure, deadline and eligibility rule in a guide comes from a "

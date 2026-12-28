@@ -81,6 +81,32 @@
   the earlier Gmail address in 'Asking to be removed'. Nothing new is
   collected, counted or stored, and the notification is unchanged.
 
+  UPDATED 2026-12-27. Two additions. The site itself collects nothing
+  new.
+  (1) A section, 'If you email a question', says what happens to a
+  message sent to the guide's address from the line every guide now
+  carries above its sources (ask_line in build-guides.py). The link
+  opens the reader's own mail app and carries no tag; the site sends
+  and stores nothing and does not count the click. The section names
+  the mailbox provider and
+  the AI assistant that reads the mail and prepares the answer, the two
+  places that hold a message (the mailbox and the assistant's working
+  record), the numbers that are written down elsewhere (per day:
+  arrived, by topic, answered, answered within a working day, passed
+  on, deleted on request), what
+  'not shared' means and the limit of deletion (the mailbox's trash: up
+  to 30 days, then up to 25 days in which Google can restore it for the
+  mailbox's owner); other mail to the address arrives in the same
+  mailbox and is read the same way, and a correction is acted on.
+  'Asking to be removed' now names the same assistant as a reader of
+  that address.
+  (2) The one-word arrival note is now also attached when the
+  tour-inquiry form is opened (planView and directFormView in app.js)
+  and when the payment navigator is started or finished (beaconUrl in
+  paying-nav.js, which reads the note the way channel() in app.js
+  does). The sentence that lists the steps carrying the note names
+  both. The confirmed-lead mark stays without a note.
+
   If the notification ever changes again, THIS FILE CHANGES IN THE
   SAME COMMIT. test.js asserts the notice and the code agree.
 -->
@@ -303,9 +329,10 @@
         <p>
           The same one-word note of how you arrived is also attached when you
           start the questions, open the tour questions, click the tour
-          checklist link, finish the questions, submit the form, when its
-          record is saved, or click through to Westminster Place. That is the
-          whole list. The counts are used to see how often each step is used
+          checklist link, finish the questions, open the tour-inquiry form,
+          submit the form, when its record is saved, start or finish the
+          payment navigator, or click through to Westminster Place. That is
+          the whole list. The counts are used to see how often each step is used
           and which links bring readers here, and for nothing else.
         </p>
       </div>
@@ -387,11 +414,67 @@
       within 30 days, and usually much sooner.
     </p>
     <p>
-      That address is read by the person who operates this guide. If your
+      That address is read by the person who operates this guide and by
+      the AI assistant described under &ldquo;If you email a
+      question&rdquo;. If your
       details have already been passed to Westminster Place, deleting the
       record here stops anything further from this site, but it
       cannot withdraw what they already hold &mdash; ask Westminster Place
       directly for that.
+    </p>
+
+    <h3 class="h3" id="questions">If you email a question</h3>
+    <p>
+      Each guide carries an invitation to email a question to
+      hello@evanstonseniorcareguide.com. The link opens your own email
+      app: this site sends nothing, stores nothing and does not count the
+      click, and the link carries no tag. The subject line is
+      filled in with the name of the guide you were reading; you can
+      change it.
+      <strong>If you email a question, your address and your words are
+      read only to answer you, are not shared or used for marketing, and
+      are deleted if you ask.</strong>
+    </p>
+    <p>
+      Exactly what happens. Your message arrives in the guide&rsquo;s
+      mailbox, which Google provides. It is read, and the answer is
+      prepared, by the AI assistant (Claude, made by Anthropic) that the
+      person who runs this guide uses to handle its mail. He can read
+      every question and every answer, and a question the assistant
+      should not answer goes to him. Your address is used to answer you
+      and for nothing else: it is added to no list, and after the answer
+      nothing more is sent unless you write again. The guide keeps your
+      message in two places only: the mailbox, and the assistant&rsquo;s
+      working record of having read it. Everything else it writes down is
+      numbers: for each day, how many questions arrived and on which topic
+      (for example &ldquo;Medicaid: 1&rdquo;), how many were answered, how
+      many of those within a working day, how many were passed to him and
+      how many were deleted on request. Nothing in those numbers
+      identifies you.
+    </p>
+    <p>
+      <strong>One honest limit.</strong> &ldquo;Not shared&rdquo; means
+      the guide passes your message to no one else. The two companies
+      whose services it uses for its mail, Google for the mailbox and
+      Anthropic for the assistant, process the message under their own
+      terms, which this guide does not control. The message stays in the
+      mailbox until you ask for it to be deleted. It is then deleted
+      there, which works the way Google&rsquo;s mailboxes work: the
+      message sits in the trash for up to 30 days, Google can restore it
+      for the mailbox&rsquo;s owner for up to 25 days more, and after that
+      it is gone for good. Deleting does not reach the assistant&rsquo;s working
+      record of having read your message, which Anthropic holds.
+    </p>
+    <p>
+      Please ask in general terms. No name, medical details or account
+      numbers are needed, and none are asked for.
+    </p>
+    <p>
+      Any other message you send to that address, such as a correction or
+      a request to be removed, arrives in the same mailbox and is read the
+      same way, by the assistant and by him. A correction is acted on:
+      what it says about a page may be noted in the guide&rsquo;s working
+      files, never with your name or address.
     </p>
 
     <h3 class="h3">Children</h3>
@@ -401,7 +484,7 @@
     </p>
 
     <p class="fine">
-      Last updated: 20 December 2026. If this notice changes, the date changes
+      Last updated: 27 December 2026. If this notice changes, the date changes
       with it.
     </p>
 
