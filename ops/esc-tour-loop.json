@@ -692,19 +692,19 @@
    "waiting_for": ""
   },
   {
-   "id": "ACQ-1939",
-   "task": "Review assisted-living-arbitration-agreement-illinois under the review rules",
+   "id": "ACQ-1940",
+   "task": "Verify the corrections to assisted-living-arbitration-agreement-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:assisted-living-arbitration-agreement-illinois",
+   "key": "verify:assisted-living-arbitration-agreement-illinois:0ef4b93",
    "priority": 1,
-   "evidence": "build commit on branch claude/arbitration-al-20261228 (ACQ-1926, build order 4 row 6)",
+   "evidence": "correction commit 0ef4b93 on claude/arbitration-al-20261228 per ops/reviews/assisted-living-arbitration-agreement-illinois.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker",
-   "done_when": "packet at ops/reviews/assisted-living-arbitration-agreement-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-28T02:11Z"
+   "found_utc": "2026-12-28T02:17Z"
   }
  ],
  "completed": [
@@ -50135,6 +50135,28 @@
    "lesson": "The current State lookup is readable from a worker session by county filter and position; two licences in the area expire on 29 Dec 2026, so any use of the record is dated.",
    "done_utc": "2026-12-28T02:00Z",
    "minutes": 20
+  },
+  {
+   "id": "ACQ-1939",
+   "task": "Review assisted-living-arbitration-agreement-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:assisted-living-arbitration-agreement-illinois",
+   "priority": 1,
+   "evidence": "build commit on branch claude/arbitration-al-20261228 (ACQ-1926, build order 4 row 6)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker",
+   "done_when": "packet at ops/reviews/assisted-living-arbitration-agreement-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-28T02:11Z",
+   "result": "Independent reader agent reviewed assisted-living-arbitration-agreement-illinois at 7bebd6f: 9 quotations found, 25 claims scope-checked, 0 scope defects, 1 correction required (295.2030's list is not identical to 9/90's), 1 recommended addition (ombudsman serves families considering placement). Verdict: publish-ready after corrections. Both applied in 0ef4b93; quotecheck 10/10; verification task added.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/assisted-living-arbitration-agreement-illinois.md"
+   },
+   "done_utc": "2026-12-28T02:17Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -50145,7 +50167,7 @@
   "picked": "ACQ-1928 done; ACQ-1929 done; ACQ-1933 done; ACQ-1934 done; ACQ-1935 done; ACQ-1936 done; ACQ-1938 done (renumbered from ACQ-1937); ACQ-1937 done (current State records); ACQ-1926 ready; ACQ-1869 ready",
   "why": "Worked: briefs A, B, D and current State records (private table), map widened, two live guides corrected/extended on PR #579 (reader-verified); stopped: context-full; resume: next session continues row 31"
  },
- "last_verified_action": "ACQ-1937 done 2026-12-28T02:00Z: The State's current licence lookup read with headless Chromium (Cook 111 and Lake 54 assisted living records, cross-checked against the statewide list): 30 rec…",
+ "last_verified_action": "ACQ-1939 done 2026-12-28T02:17Z: Independent reader agent reviewed assisted-living-arbitration-agreement-illinois at 7bebd6f: 9 quotations found, 25 claims scope-checked, 0 scope defects, 1 co…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -51250,12 +51272,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaw5yg8H9kmLBedtgd",
-   "utc": "2026-12-28T02:14Z",
+   "utc": "2026-12-28T02:17Z",
    "since_utc": "2026-12-28T02:02Z",
    "stock_ready_start": 68,
+   "productive_min": 5,
+   "deliverables": [
+    "review_packet:ops/reviews/assisted-living-arbitration-agreement-illinois.md"
+   ],
+   "time_s": {
+    "tasks": 918
+   },
+   "mark_utc": "2026-12-28T02:17:18Z",
    "current": {
-    "what": "ACQ-1939",
-    "since_utc": "2026-12-28T02:12Z"
+    "what": "ACQ-1940",
+    "since_utc": "2026-12-28T02:17Z"
    }
   },
   "monitor": {
