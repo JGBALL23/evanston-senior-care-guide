@@ -52444,7 +52444,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXJGWfE9fgJPgjFk3",
-   "utc": "2026-12-28T20:53Z",
+   "utc": "2026-12-28T20:54Z",
    "since_utc": "2026-12-28T20:12Z",
    "stock_ready_start": 33,
    "deliverables": [
@@ -52457,9 +52457,10 @@
     "data:private table row recCjyzHmoYmdSYqa"
    ],
    "time_s": {
-    "tasks": 2432
+    "tasks": 2432,
+    "planning": 108
    },
-   "mark_utc": "2026-12-28T20:52:32Z",
+   "mark_utc": "2026-12-28T20:54:20Z",
    "productive_min": 7
   },
   "monitor": {
@@ -64071,9 +64072,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T18:11Z",
-    "last_plan_result": "Looked at the routine-fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; the store already holds a newer read of 24 Dec) and the lane's done tasks: the pages with most impressions and no clicks (Medicare senior care, VA caregiver, Evanston assisted living, FIDE-SNP) had title/descripti…",
-    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
+    "last_planned_utc": "2026-12-28T20:54Z",
+    "last_plan_result": "Looked at the Search Console cluster of the 28 Dec payload. The largest choosing searches either already have a task or will be served by pages waiting to go live. The does-medicare-pay-for-assisted-living group (about 600 impressions, 0 clicks) lands on does-medicare-pay-for-senior-care, which has…",
+    "last_plan_run": "cse_014eaiSbXJGWfE9fgJPgjFk3"
    },
    {
     "id": "technical",
@@ -64126,9 +64127,9 @@
     ],
     "owner_open": 25,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T18:11Z",
-    "last_plan_result": "No facebook_post pending within 48 h in state.json; post_text items for 3 and 9 Jan already ready; ledger FB-LINK-POSTS exhausted-market (reopens with a new town landing or a hook read at +48 h: neither arrived); the 28 Dec round's unsent items were routed this session (ACQ-1972). Operator stock is…",
-    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
+    "last_planned_utc": "2026-12-28T20:54Z",
+    "last_plan_result": "Looked at stock (short_by 356) and its used-up classes (19, each recorded empty). The prepared texts that carry /help/ wait on its go-live (ACQ-1959). The price-sheet sentence for planned answers waits on #593 (ACQ-1990). The answer-source read (private row recv6OKFlyDDgda3r) found no listing route…",
+    "last_plan_run": "cse_014eaiSbXJGWfE9fgJPgjFk3"
    },
    {
     "id": "partnerships",
@@ -64605,6 +64606,8 @@
    }
   ],
   "log": [
+   "2026-12-28T20:54Z distribution +0: Looked at stock (short_by 356) and its used-up classes (19, each recorded empty). The prepared texts that carry /help/ wait on its go-live (ACQ-1959). The pric…",
+   "2026-12-28T20:54Z search +0: Looked at the Search Console cluster of the 28 Dec payload. The largest choosing searches either already have a task or will be served by pages waiting to go l…",
    "2026-12-28T18:16Z conversion +0: 5 tour-form views and 4 assessment starts in 28 days (constraint numbers); the owner's reviews come at 25, 50 and 100 genuine tour-form views and no defect was…",
    "2026-12-28T18:16Z demand +0: DEMAND.md Open holds 2 worker topics, both already answered on main (asset-gaps sweep this session). The payload's queries with impressions (advance directive …",
    "2026-12-28T18:16Z technical +0: Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, exc…",
@@ -64642,9 +64645,7 @@
    "2026-12-27T12:26Z search +0: Read the Search Console rows of the payload (period 23 Nov-20 Dec, read 23 Dec): the local decision queries (memory care/dementia/assisted living cost + Evanst…",
    "2026-12-27T02:58Z conversion +0: 27 Dec 02:5xZ: 28-day outcomes: 130 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; 2 genuine views on the owner's 25/50/100 review ru…",
    "2026-12-27T02:58Z publish +0: 27 Dec 02:5xZ: compared every ops/reviews packet with verdict publish-ready against main's and drafts' sitemaps. 22 are not on main; 21 of them are not drafts …",
-   "2026-12-27T02:38Z partnerships +0: Read the lane's ACT map items: four, all from 3-4 Dec (CAI chapter, estate-sale firm, Medicare home health list, Stephen Ministry), each already worked in its …",
-   "2026-12-27T02:38Z build +1: Second pass. Candidate from ACQ-1853 and the reader's check of #569: a desk card for the tour checklist, left out on 26 Dec only because the sheet needed the e…",
-   "2026-12-27T02:28Z distribution +0: Read the lane's live tasks (ACQ-1073, 1811, 1819, 1827, 1841), the operator stock (65 ready, short 146; 25 classes used up) and growth.json ready items against…"
+   "2026-12-27T02:38Z partnerships +0: Read the lane's ACT map items: four, all from 3-4 Dec (CAI chapter, estate-sale firm, Medicare home health list, Stephen Ministry), each already worked in its …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
