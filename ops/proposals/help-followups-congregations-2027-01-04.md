@@ -338,3 +338,116 @@ Evanston Senior Care Guide
 P.S. If you would rather I not write again, reply no.
 ```
 
+
+# Added later the same session: five more congregations
+
+Same frame, checks and send day as above. These five were first left out for fit and are added on a second reading: each one's first email named members or families at the point of a move (a seniors' group, a meal group, a counseling committee, home deliveries, a care and support team).
+
+## em-help-010416: Saint Augustine's Episcopal Church, Wilmette (thread of em-1217c02)
+
+- Send to: reply in the thread of em-1217c02 (first email shipped 2026-12-23T16:11Z; no answer recorded)
+- Subject: Re: What your older parishioners' families ask
+
+```
+Hello,
+
+A short follow-up to my note of 23 December about older parishioners who begin to think about leaving home for assisted living. For them and their children the guide now has a free page: they choose Wilmette and any nearby towns, assisted living or memory care, and a monthly range, and see every State-licensed place that fits, with the State's record and the starting price each one prints, read on a stated date. Only an email address is asked; no community is given the request.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010416
+
+The Care and Support volunteers are welcome to mention it.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010417: First Presbyterian Church of Wilmette, Senior Meal Group (church office) (thread of em-1217h05)
+
+- Send to: reply in the thread of em-1217h05 (first email shipped 2026-12-23T16:14Z; no answer recorded)
+- Subject: Re: A question about your Senior Meal Group
+
+```
+Hello,
+
+Following up on my question of 23 December for the Senior Meal Group. When the talk at the table turns to leaving the house, a member or a friend's family can now look at the choices without calling anyone: a free page on the guide lists every State-licensed assisted living or memory care place in the towns and monthly range they pick, with what the State's record shows and each place's printed starting price, dated. It asks only for an email address and passes nothing to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010417
+
+Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010418: Saints Faith, Hope & Charity Catholic Parish, Wit and Wisdom Senior Group (Winnetka) (thread of em-1215g05)
+
+- Send to: reply in the thread of em-1215g05 (first email shipped 2026-12-23T16:07Z; no answer recorded)
+- Subject: Re: Wit and Wisdom, and what families ask
+
+```
+Hello,
+
+One follow-up to my note of 23 December about Wit and Wisdom's members and their adult children. For a Winnetka family weighing a move for a parent, the guide has added a free page that gives the full list at once: towns from Evanston to Lake Bluff, the kind of care and a monthly range in, and every State-licensed place that fits out, alphabetically, with its State record and the starting price it publishes, dated. An email address is all it needs, and no community sees the request.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010418
+
+Please share it only where it is welcome.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010419: Muslim Community Center (MCC), Counseling Committee (Chicago, Skokie and Morton Grove campuses) (thread of em-1216g07)
+
+- Send to: reply in the thread of em-1216g07 (first email shipped 2026-12-23T16:08Z; no answer recorded)
+- Subject: Re: Families at MCC and an aging parent
+
+```
+Hello,
+
+A follow-up to my question of 23 December, which asked what MCC families want to know first: care at home, faith and food, or cost. On cost, the guide can now help families in Skokie and Morton Grove. Its new free page takes a family's towns, the kind of care and a budget, and names each State-licensed assisted living or memory care place that fits with the starting price that place advertises and the date it was read. Faith and food are questions each place must answer itself; the list shows whom to ask. Only an email address is needed, and no community hears of the request.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010419
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010420: Morton Grove Community Church (Presbyterian), Grocery Delivery for Seniors (thread of em-1218c03)
+
+- Send to: reply in the thread of em-1218c03 (first email shipped 2026-12-23T16:04Z; no answer recorded)
+- Subject: Re: A question about the seniors on your delivery route
+
+```
+Hello,
+
+A follow-up to my note of 23 December about the Grocery Delivery for Seniors. When a relative who registered a Morton Grove senior asks what comes next, a new free page on the guide can be a first step: pick the towns, the kind of care and a monthly range, and it lists every State-licensed assisted living or memory care place that fits, with its State record and printed starting price, each dated. Only an email address is asked, and nothing goes to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010420
+
+Thank you for the deliveries.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
