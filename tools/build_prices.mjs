@@ -34,7 +34,7 @@ const all = PLACES.map((p) => {
   if (has.memory) lines.push(["Memory care", pr.memory ? starting(pr.memory) : "no price printed"]);
   const ind = IND.independent[p.name], offers = (p.campus || []).some((c) => c.includes("independent"));
   if (ind) lines.push(["Independent living", independent(ind)]); else if (offers) lines.push(["Independent living", "no price printed"]);
-  if (pr.fee) lines.push(["One-time fee", `${usd(pr.fee)} for assisted living and memory care`]);
+  if (pr.fee) lines.push(["Community service fee", `${usd(pr.fee)} for assisted living and memory care`]);
   if (pr.other) lines.push(["Without naming the kind", `rates starting at ${usd(pr.other)}`]);
   if (!p.price) lines.push(["Its own site", "none found"]);
   const pages = [...new Set([pr.url, ind && ind.url].filter(Boolean))];
@@ -53,12 +53,19 @@ const rents = all.filter((p) => p.ind && p.ind.from).map((p) => p.ind.from), fee
 const shared = ["No", "One", "Two", "Three", "Four", "Five", "Six"][PLACES.filter((p) => p.price && p.price.memory && /^shared/.test(p.price.memory[1])).length];
 const silent = all.filter((p) => !p.lines.some(([, v]) => /\$/.test(v))).length;
 
+/* 28 Dec 2026, reader check of #590 (ops/reviews/record-prices-590.md): a link label says the page holds a price only
+   where it prints one, by the same rule as the record pages (tools/build_records.py). */
+const carePrice = (p) => p.lines.some(([k, v]) => k !== "Independent living" && /\$/.test(v));
+const indPrice = (p) => !!(p.ind && (p.ind.fee || p.ind.from));
+const label = (p, i) => p.pages.length === 1 ? (carePrice(p) || indPrice(p) ? "The page it was read on" : "Its own site")
+  : i ? (indPrice(p) ? "The page with its independent living price" : "The page on its independent living")
+  : (carePrice(p) ? "The page with its care prices" : "Its own site");
 const card = (p) => `      <li class="place" id="${slug(p.name)}">
         <h3 class="place__name">${esc(p.name)}</h3>
         <p class="place__addr">${esc(p.address)}, ${p.town}</p>
         <p class="place__fact">${p.lines.map(([k, v]) => `${k}: ${esc(v)}`).join("<br />\n          ")}</p>
         <p class="place__src">${p.pages.length ? `Starting prices as its own site prints them, read ${words(p.read)}.` : `Looked for on ${words(p.read)}.`}${p.month ? " Its page does not say &ldquo;a month&rdquo;." : ""}${p.license === "sheltered care" ? " Its State license is for sheltered care." : ""}</p>
-        <p class="place__acts">${p.pages.map((u, i) => `<a class="place__go" href="${u}" target="_blank" rel="noopener" data-own-site>${p.pages.length > 1 ? (i ? "The page with its independent living price" : "The page with its care prices") : "The page it was read on"} <span aria-hidden="true">&#8599;</span></a>`).join("\n          ") || "No site of its own was found. Its phone number is on the State&rsquo;s record."}</p>
+        <p class="place__acts">${p.pages.map((u, i) => `<a class="place__go" href="${u}" target="_blank" rel="noopener" data-own-site>${label(p, i)} <span aria-hidden="true">&#8599;</span></a>`).join("\n          ") || "No site of its own was found. Its phone number is on the State&rsquo;s record."}</p>
       </li>`;
 const towns = TOWNS.filter((t) => all.some((p) => p.town === t)), without = TOWNS.filter((t) => !towns.includes(t));
 

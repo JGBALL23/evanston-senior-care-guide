@@ -107,7 +107,8 @@ export function priceWords(p) {
     return `${CARE[k]} from ${usd(n)}${period === "" ? "" : " a month"}${note ? ` (${note})` : ""}`;
   });
   if (x.other) bits.push(`from ${usd(x.other)}, without saying for which kind of care`);
-  if (x.fee) bits.push(`a one-time fee of ${usd(x.fee)}`);
+  /* 28 Dec 2026 (reader check of #591): named as the place's page names it; the page does not say "one-time". */
+  if (x.fee) bits.push(`a community service fee of ${usd(x.fee)}`);
   /* A price whose page prints no period is not turned into one "a month": the answer says that it is taken so. */
   const open = ["assisted", "memory"].some((k) => x[k] && x[k][2] === "") || x.other;
   return bits.length ? bits.join("; ") + (open ? '. Its page does not say "a month"' : "") : "none";

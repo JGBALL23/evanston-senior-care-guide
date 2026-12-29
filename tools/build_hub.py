@@ -212,8 +212,9 @@ INTRO_CARDS = {
     "assisted": "",
     "memory": "",
     "independent": " Each line below is what the community says about itself.",
-    "nursing": (" Care Compare also puts a red icon with a white hand beside a nursing home cited for abuse: look for it on "
-                "every record."),
+    "nursing": (" Care Compare also puts an abuse icon beside a nursing home recently cited for abuse or neglect that harmed "
+                "a resident or could have harmed residents; CMS&rsquo;s memo QSO-20-01-NH sets which citations count. "
+                "Look for it on every record."),
     "affordable": ("Apartments with federal rent assistance for older people; one of the four also houses people with "
                    "disabilities. Ask each one whether it is taking applications and how its waiting list works."),
 }
@@ -324,7 +325,7 @@ def build():
                        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c["name"].replace("&rsquo;", "'")}
                                            for i, c in enumerate(comms)]},
     }
-    held_sources = ("idph", "cms", "care_compare", "hfs", "idph_life_care")
+    held_sources = ("idph", "cms", "care_compare", "medicare_abuse", "cms_abuse_icon", "hfs", "idph_life_care")
     src_items = "\n".join(
         '        <li>%s</li>' % (('<a href="%s" target="_blank" rel="noopener">%s</a>' % (s["url"], s["label"])) if s.get("url") else s["label"])
         for key, s in d["sources"].items() if not held or key in held_sources)
