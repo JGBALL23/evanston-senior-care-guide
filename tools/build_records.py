@@ -443,13 +443,21 @@ def build():
         out = os.path.join(hub.SLUG, p["slug"], "index.html")
         os.makedirs(os.path.dirname(out), exist_ok=True)
         name = comms[p["slug"]]["name"]
+        c = dict(comms[p["slug"]])
+        # 29 Dec 2026, reader check of #599: the record page's button is the place's own information request. The Evanston
+        # list may cite another page of the place's site for its own line (data/evanston-communities.json, 6fd4fb3); where
+        # that cited page is the bare home page and the request for help holds a contact page, the record page keeps that one.
+        hc = next((x.get("contact") for x in help_places if x["name"] == name), None)
+        own = (c.get("contact") or {}).get("url") or ""
+        if hc and hc != own and re.sub(r"^https?://[^/]+", "", own) in ("", "/"):
+            c["contact"] = {"url": hc, "label": "Its own information request page"}
         extra = {}
         # Westminster Place's page keeps its title and description: how it is presented is not changed here.
         if name != "Westminster Place":
             priced = prints_care_price(name, help_places)
             extra = {"title": record_title(name, priced),
                      "desc_more": ", and the starting price its own site prints" if priced else ""}
-        io.open(out, "w", encoding="utf-8", newline="\n").write(build_one(p, comms[p["slug"]], d, others, nav,
+        io.open(out, "w", encoding="utf-8", newline="\n").write(build_one(p, c, d, others, nav,
                                                                             price_section(name, help_places, printed),
                                                                             **extra))
         print("wrote", out)
