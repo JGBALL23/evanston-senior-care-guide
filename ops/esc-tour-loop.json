@@ -52792,6 +52792,16 @@
      "guide_appears_for": 0,
      "owners": "directories (A Place for Mom, seniorliving.org, Caring, Seniorly, Care.com, seniorhousingnet, Assisted Living Magazine, an eldercareatlas copy on pages.dev); epl.org community directory",
      "note": "unchanged from 20 Dec: the domain query still returns no page of the site in this index (ACQ-1013 tracks it for the supervising session). Google positions come from Search Console; next read with a period past 27 Dec."
+    },
+    "web_2026_12_29": {
+     "source": "research web-search index, read 29 Dec 2026 (not Google)",
+     "checked": [
+      "assisted living evanston il licensed list prices",
+      "evanstonseniorcareguide.com senior living evanston"
+     ],
+     "guide_appears_for": 0,
+     "owners": "directories (caring.com, seniorliving.org, seniorly.com, aplaceformom.com, care.com, seniorsite.org, miradorliving.com, agingcare.com); epl.org housing directory",
+     "note": "No result gives a list of State-licensed places with dated printed prices; the fitting pages (/senior-living-evanston/ live 28 Dec, /senior-living-prices/ and /help/ with #581) are too new for this index. Next look after #581 and #592 are live and indexed (ANSWER-ENGINES)."
     }
    },
    "log": [
@@ -52896,17 +52906,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwvtF5tCw3g8QYkmq",
-   "utc": "2026-12-29T13:28Z",
+   "utc": "2026-12-29T13:29Z",
    "since_utc": "2026-12-29T13:27Z",
    "stock_ready_start": 36,
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-29T13:28Z"
-   },
    "time_s": {
-    "planning": 93
+    "planning": 168
    },
-   "mark_utc": "2026-12-29T13:28:33Z"
+   "mark_utc": "2026-12-29T13:29:48Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -65051,9 +65058,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-28T18:12Z",
-    "next_check_utc": "2026-12-29T06:12Z",
-    "last_result": "Checked DEMAND.md Open on drafts (2 worker topics, both open over 30 h, so buildable under Build (1)) against main: (1) the assisted living contract and responsible-party topic is answered on main by assisted-living-quote-checklist-illinois ('What the state says the contract must show', 'Who signs,…",
+    "last_checked_utc": "2026-12-29T13:29Z",
+    "next_check_utc": "2026-12-30T01:29Z",
+    "last_result": "29 Dec, from the Search Console rows in this session's launch data (23 Nov-20 Dec, read 23 Dec): the local choosing clusters are memory/dementia/Alzheimer's care Evanston (about 135 showings, place 68-91), nursing homes Evanston (31, 80-85), assisted living cost Evanston (47, 73), CCRC/life care Ev…",
     "last_added": 0
    },
    {
@@ -65157,9 +65164,9 @@
     "evidence": "Live web search results for each tracked search, recorded with the date.",
     "output": "Updated search_presence; for a search where a fitting page exists but does not appear, one concrete on-page or internal-link task; for a search with no fitting page, a demand topic.",
     "why": "Search is how families at the decision stage find local help.",
-    "last_checked_utc": "2026-12-26T13:14Z",
-    "next_check_utc": "2026-12-29T13:14Z",
-    "last_result": "26 Dec 13:2xZ: research index re-read for one choosing-stage search and the domain: 0 of 2, directories own the results, the domain still absent (ACQ-1013 holds it). Fitting pages for the local choosing searches are the held line-D PRs #432-#438 and the Evanston page of #554 (in today's package): n…",
+    "last_checked_utc": "2026-12-29T13:29Z",
+    "next_check_utc": "2027-01-01T13:29Z",
+    "last_result": "29 Dec: 2 searches in the research index (a choosing search for Evanston assisted living with licensed list and prices; the domain with Evanston senior living): 0 of 2; directories own both. The Evanston directory (live 28 Dec) is not yet in this index; the price page and /help/ are not live (#581 …",
     "last_added": 0
    },
    {
@@ -65202,9 +65209,9 @@
     "evidence": "A crawl of the live sitemap; check-guides.js, test.js and the checklist PDF test on a clone of main.",
     "output": "A review PR for a real defect on a page visitors reach, or a clean verdict.",
     "why": "Broken pages lose visitors and rankings.",
-    "last_checked_utc": "2026-12-26T13:14Z",
-    "next_check_utc": "2026-12-29T13:14Z",
-    "last_result": "26 Dec 13:2xZ: live sitemap 157 URLs (145 on 23 Dec; the 25 Dec merges #541-#545 added pages) all 200 with title and canonical; 170 internal link targets all resolve; main a06c535: test.js 840/840, check-guides.js 12130/0, check-mobile-nav.py clean. No defect on a page visitors reach: clean verdict.",
+    "last_checked_utc": "2026-12-29T13:29Z",
+    "next_check_utc": "2027-01-01T13:29Z",
+    "last_result": "29 Dec: live sitemap 198 URLs all 200 with one h1, title and self canonical (privacy.html has no meta description: a site-wide file, no visitor effect); 219 internal link targets all resolve; main 79b28e8: test.js 862/862, check-guides.js 14720/0, check-mobile-nav.py clean. /help/ and /senior-livin…",
     "last_added": 0
    },
    {
@@ -65255,6 +65262,9 @@
    }
   ],
   "sweep_log": [
+   "2026-12-29T13:29Z asset-gaps +0: 29 Dec, from the Search Console rows in this session's launch data (23 Nov-20 Dec, read 23 Dec): the local choosing clusters are memory/dementia/Alzheimer's ca…",
+   "2026-12-29T13:29Z search-presence +0: 29 Dec: 2 searches in the research index (a choosing search for Evanston assisted living with licensed list and prices; the domain with Evanston senior living)…",
+   "2026-12-29T13:29Z site-health +0: 29 Dec: live sitemap 198 URLs all 200 with one h1, title and self canonical (privacy.html has no meta description: a site-wide file, no visitor effect); 219 in…",
    "2026-12-29T12:53Z live-accuracy +1: 29 Dec: quotecheck --all on main 79b28e8 (moved from 34c6634 by #589 only). First pass flagged 24 guides; re-run of those: 2 clean on retry, the rest NOT FOUND…",
    "2026-12-29T12:13Z publish-ready +0: 29 Dec 12:2xZ: drafts head 522b3ef unchanged; open PR list read via API (no new publish batch candidate; #384 stays under owner line D). Nothing new qualifies.",
    "2026-12-29T12:13Z draft-review +0: 29 Dec 12:2xZ: drafts head still 522b3ef (git ls-remote), unchanged since the 27 Dec sweep; every draft not on main has a packet. Nothing to review.",
@@ -65311,10 +65321,7 @@
    "2026-12-24T12:16Z operator-next +0: Re-read growth.json, state.json and NEXT.md since the 23 Dec pass. The 24 Dec block is written: 3 emails in order, with em-1224w07's condition confirmed (Winne…",
    "2026-12-24T02:42Z publish-ready +0: Only qualifying drafts page (idph-list) is in open batch #384, held for owner line D (excluded); drafts text unchanged since last check (drafts HEAD 476bda8 to…",
    "2026-12-24T02:42Z draft-review +0: drafts vs main slug diff today: 1 page not on main (licensed-assisted-living-near-evanston-idph-list), packet exists with counts, verdict and Corrections verif…",
-   "2026-12-24T01:17Z asset-gaps +0: 24 Dec 01:2xZ: new evidence is the 23 Dec read compared with 16 Dec (SC3 ACQ-1587): 35 new decision-stage guides at positions 3.5-11.5 within days, so decision…",
-   "2026-12-23T22:43Z channel-yield +0: 23 Dec 22:5xZ: outcomes 17-23 Dec: 20 qualified visitors where separated (fb 0, referral 1, search 1), 0 tour-form views, 0 inquiries; 5 of 7 days not separate…",
-   "2026-12-23T17:57Z search-console +0: Checked the fire payload's Search Console block: read=2026-12-16T19:11Z, period 16 Nov to 13 Dec, older than the newest read on file (2026-12-19T15:31Z, 20 Nov…",
-   "2026-12-23T14:58Z publish-ready +0: Only qualifying drafts page, licensed-assisted-living-near-evanston-idph-list, is in open batch #384 (head 5d5bfdb, held for owner line D, conflicts with main)…"
+   "2026-12-24T01:17Z asset-gaps +0: 24 Dec 01:2xZ: new evidence is the 23 Dec read compared with 16 Dec (SC3 ACQ-1587): 35 new decision-stage guides at positions 3.5-11.5 within days, so decision…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
