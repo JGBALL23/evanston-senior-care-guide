@@ -53363,7 +53363,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbiH5PkCNfMbSyatCh",
-   "utc": "2026-12-29T22:52Z",
+   "utc": "2026-12-29T22:53Z",
    "since_utc": "2026-12-29T22:41Z",
    "stock_ready_start": 68,
    "productive_min": 8,
@@ -53374,9 +53374,10 @@
     "research_report:private table row recyq7ygECAKeB2yU"
    ],
    "time_s": {
-    "tasks": 679
+    "tasks": 679,
+    "planning": 61
    },
-   "mark_utc": "2026-12-29T22:52:19Z"
+   "mark_utc": "2026-12-29T22:53:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -65206,10 +65207,10 @@
     ],
     "owner_open": 14,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T16:45Z",
-    "last_plan_result": "Ranked against the 28 Dec rule (brings a choosing family to /help/ this month or raises the chance they send it): a new statewide guide does neither this month (reassessment item 8; P5 holds statewide build orders 3 until 26 Jan); the place and town pages beyond Evanston are DRAFT #591 awaiting the…",
+    "last_planned_utc": "2026-12-29T22:53Z",
+    "last_plan_result": "29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 28 Dec and no Search Console period ending after 27 Dec exists yet; unshipped #518, #560, #598 already have tasks. Any further page now would…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSehmPyp151gGtzgLoK"
+    "last_plan_run": "cse_014eaiSbiH5PkCNfMbSyatCh"
    },
    {
     "id": "publish",
@@ -65243,9 +65244,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T16:16Z",
-    "last_plan_result": "29 Dec: the choosing searches in the Search Console payload (23 Nov-20 Dec: assisted living cost, memory care, nursing homes, CCRC/life care in Evanston; memory care that accepts Medicaid in Illinois) all have a live page (/senior-living-prices/, /senior-living-evanston/, /guides/memory-care-evanst…",
-    "last_plan_run": "cse_014eaiSbu8vaMxhJVjGDp2hE"
+    "last_planned_utc": "2026-12-29T22:53Z",
+    "last_plan_result": "29 Dec 22:5xZ: Search Console payload (period 23 Nov to 20 Dec, read 23 Dec) holds no query newer than the read on file; its uncovered statewide queries (benefit access renewal, FIDE-SNP, Medicare and assisted living variants) are covered by live guides, and by the owner's ranking of 28 Dec new sta…",
+    "last_plan_run": "cse_014eaiSbiH5PkCNfMbSyatCh"
    },
    {
     "id": "search",
@@ -65799,6 +65800,8 @@
    }
   ],
   "log": [
+   "2026-12-29T22:53Z build +0: 29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 2…",
+   "2026-12-29T22:53Z demand +0: 29 Dec 22:5xZ: Search Console payload (period 23 Nov to 20 Dec, read 23 Dec) holds no query newer than the read on file; its uncovered statewide queries (benef…",
    "2026-12-29T21:30Z distribution +0: 29 Dec 21:3xZ: new since 18:16Z only the 20:59Z monitor (1 org reply, answered by nfa-0102 draft) and #596 live; P3 sentence and em-help follow-ups already sto…",
    "2026-12-29T21:30Z search +1: 29 Dec 21:3xZ: payload Search Console read is the 23 Dec one (period to 20 Dec), older than on file; local pages (memory-care-evanston, nursing-homes-evanston)…",
    "2026-12-29T18:46Z publish +0: Every ops/reviews packet with a publish-ready verdict checked against the live site: those not under /guides/ are packets of site pull requests already in the …",
@@ -65836,9 +65839,7 @@
    "2026-12-28T18:16Z technical +0: Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, exc…",
    "2026-12-28T18:16Z publish +0: Drafts pages not on main: 1 (licensed-assisted-living-near-evanston-idph-list, publish-ready, corrections verified); it is in batch #384, which stands in contr…",
    "2026-12-28T18:15Z build +0: Build evidence this session: the asset-gaps sweep (both DEMAND.md Open worker topics already answered on main), the Search Console read already used, and the c…",
-   "2026-12-28T18:15Z partnerships +0: opportunity_map has no open item with verdict ACT (status open_items 0); the referral-class emails run through the operator stock and the ledger plays (EMAIL-V…",
-   "2026-12-28T18:11Z distribution +0: No facebook_post pending within 48 h in state.json; post_text items for 3 and 9 Jan already ready; ledger FB-LINK-POSTS exhausted-market (reopens with a new to…",
-   "2026-12-28T18:11Z search +0: Looked at the routine-fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; the store already holds a newer read of 24 Dec) and the lane's done tasks…"
+   "2026-12-28T18:15Z partnerships +0: opportunity_map has no open item with verdict ACT (status open_items 0); the referral-class emails run through the operator stock and the ledger plays (EMAIL-V…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -65929,9 +65930,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-12-27T23:05Z",
-    "next_check_utc": "2026-12-29T23:05Z",
-    "last_result": "27 Dec 23:1xZ: outcomes 21-27 Dec: 64 qualified visitors (search 11, facebook 6, referral 0, other 47), 0 tour-form views, 0 assessment starts, 0 inquiries; 3 days unreadable. No channel produced a tour-form view or inquiry. Search is the one channel with yield; its next authorized step is already …",
+    "last_checked_utc": "2026-12-29T22:53Z",
+    "next_check_utc": "2026-12-31T22:53Z",
+    "last_result": "Read cloud.json scoreboard daily rows 22 to 29 Dec (29 Dec 22:5xZ): 6 days read, 126 qualified visitors; facebook 12 (6 on 26 Dec with tag hol-fm-1226 landing 3, 6 on 29 Dec), search 28, referral 0, other 86; tour-form views 0; help requests 0 on 29 Dec (the first day read). Tags with landings: hol…",
     "last_added": 0
    },
    {
@@ -66057,6 +66058,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-29T22:53Z channel-yield +0: Read cloud.json scoreboard daily rows 22 to 29 Dec (29 Dec 22:5xZ): 6 days read, 126 qualified visitors; facebook 12 (6 on 26 Dec with tag hol-fm-1226 landing …",
    "2026-12-29T18:44Z demand-questions +0: Eight family searches read today (cost, memory care, rate letters, discharge, caregiver groups) plus the payload query list: every decision-stage question foun…",
    "2026-12-29T18:13Z search-console +0: 29 Dec 18:1xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is the 24 Dec read (period to 22 D…",
    "2026-12-29T14:28Z operator-next +0: Read state.json post statuses (27 Dec checks) and NEXT.md 29-30 Dec plan: today's post P-MC-EV-LAUNCH has no group open with nothing pending under its own rule…",
@@ -66115,8 +66117,7 @@
    "2026-12-24T14:28Z draft-review +0: drafts vs main _dist/guides slug diff on 24 Dec: 2 pages not on main (licensed-assisted-living-near-evanston-idph-list, parent-on-dialysis-assisted-living-or-n…",
    "2026-12-24T14:02Z demand-questions +0: 24 Dec 14:0xZ: two public-question searches in family wording. (1) A parent's Social Security check and spend-down in Illinois assisted living: results were be…",
    "2026-12-24T13:17Z asset-gaps +0: 24 Dec 13:1xZ: no evidence newer than the 01:2xZ pass. The fire payload carries the same Search Console read (23 Dec 18:56Z, period 23 Nov to 20 Dec). Rechecke…",
-   "2026-12-24T12:43Z live-accuracy +0: 24 Dec 12:4xZ: quotecheck on main 9a1335e (#473 merged 23 Dec) for the 10 guides #473 changed. The 4 whose sources all load (caregiver-support-groups-evanston,…",
-   "2026-12-24T12:16Z operator-next +0: Re-read growth.json, state.json and NEXT.md since the 23 Dec pass. The 24 Dec block is written: 3 emails in order, with em-1224w07's condition confirmed (Winne…"
+   "2026-12-24T12:43Z live-accuracy +0: 24 Dec 12:4xZ: quotecheck on main 9a1335e (#473 merged 23 Dec) for the 10 guides #473 changed. The 4 whose sources all load (caregiver-support-groups-evanston,…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -91328,35 +91329,35 @@
    ]
   },
   "evidence": {
-   "fp": "9046b8104092",
+   "fp": "e665c50403ce",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
     "GROWTH-LOOP.md": "35bf02ecbe9c",
-    "cloud.json": "9e723fd4df17",
+    "cloud.json": "de262221f7ae",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
-    "growth.json": "cc4ca5b791a6",
+    "growth.json": "664ce17a176c",
     "live.json": "1ad1f2810e26",
-    "loopctl.py": "17f211397dd8",
+    "loopctl.py": "1eab02898785",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "65200e9ab77c",
+    "state.json": "d9c649a3b9d5",
     "tag_ledger.json": "436305b209f9",
     "certs": "945a536720c1",
     "improve": "e0f77e75be27",
-    "operator": "0cd47e93ac5d",
+    "operator": "ae31cc146316",
     "procedure": "1e3d363561f4",
-    "proposals": "def2be10eddd",
+    "proposals": "2aaa116c4010",
     "research": "41ed74983fe1",
     "reviews": "0bb72c4ffd22",
-    "strategy": "ace9ca93fd06",
+    "strategy": "f743259d369d",
     "tools": "2eb3c90a883f",
     "loop:activation": "a8cea986c3b2",
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "71567242c266",
+    "loop:completed": "f0c2c2d6fed4",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/migrated_from": "a8c11ef3116b",
     "loop:controller/package": "c50126e731dd",
@@ -91366,11 +91367,11 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "835de5380314",
+    "loop:last_verified_action": "5e16c762f2cf",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "603ef725f905",
-    "loop:owner_decisions": "ede1125e24e1",
+    "loop:owner_decisions": "1c3343e298d0",
     "loop:owner_review_needed": "27c8e6b4d721",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
@@ -91419,49 +91420,25 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-29T21:40Z",
+   "since_utc": "2026-12-29T22:53Z",
    "moved": [
+    "cloud.json",
+    "growth.json",
     "loop:completed",
     "loop:last_verified_action",
-    "loop:planner/lanes",
-    "loop:queue",
-    "reviews",
+    "loop:owner_decisions",
+    "loopctl.py",
+    "operator",
+    "proposals",
+    "state.json",
     "strategy"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSeBykdN59KstADzh39",
-    "utc": "2026-12-29T21:40Z",
-    "day": "2026-12-29",
-    "open": {
-     "play": {
-      "basis": "needs-evidence",
-      "why": "TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE and PAYER-PAGES each need a Search Console read whose period ends after 27 Dec or 4 Jan; the payload carries the 23 Dec read (period to 20 Dec). ANSWER-ENGINES reads o…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "The classes not used up are follow-ups already stocked to 4 Jan (68 ready). The 28 Dec reassessment found more first emails of the kinds sent cost without raising the odds (592 emails for 11 visits), and the new P3 sent…"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "The competitors lens was read this session (place-name searches) and its finding was built as #599 and 2f21a94; another lens today would repeat the 26 to 29 Dec looks on the same records."
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "build, publish, demand, technical, conversion and partnerships were each planned today between 16:16Z and 18:46Z with +0, and no record they name has moved since, apart from #599 (this session)."
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "The backlog avenues were all read on 26 to 29 Dec on these same records. A new Search Console read, the first /help/ openings or a reply is the new evidence that would give them something to find."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times today's reach means about 600 to 1,500 openings of /help/ a month: place and town pages on the first results page (#591 is held, private row recczAAau8nywkepd P1), bought searches (held, private row recCjyzHmoYmdSYqa) or desks that send families; each is held or waits on rankings that take weeks.",
-     "next_best": "Measure what the 28 Dec and 29 Dec launches do (the record pages, /help/, the price page, #599 once merged) at the first Search Console read after 4 Jan, and read the first /help/ openings by arrival group.",
-     "worthwhile_when": "A Search Console read with a period ending after 27 Dec, the first genuine request or opening counts on /help/, a recorded decision in private row recxb0BJvVoGohsCK, or a reply from an organisation."
-    }
+   "lanes_empty": {
+    "demand": "2026-12-29T22:53Z",
+    "build": "2026-12-29T22:53Z"
    },
-   "epoch": 4
+   "stop": null,
+   "epoch": 5
   }
  },
  "owner_decisions": [
