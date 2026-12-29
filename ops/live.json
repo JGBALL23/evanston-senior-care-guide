@@ -157,7 +157,140 @@
  "selftest": {
   "requested_utc": "2026-12-29T01:39Z",
   "requested_by": "audit session",
-  "why": "the task's model was changed on 29 Dec 2026 (01:4xZ): prove the check, the Netlify tool and the recording in the task's own session on the new model, without publishing"
+  "why": "the task's model was changed on 29 Dec 2026 (01:4xZ): prove the check, the Netlify tool and the recording in the task's own session on the new model, without publishing",
+  "done_utc": "2026-12-29T02:32Z",
+  "by": "ESCG publish after merge cse_014eaiSbsbekz8PQej7NeWPG",
+  "check_action": "publish",
+  "reason": "1 commit(s) merged by JGBALL23 are not live",
+  "merge_seen": [
+   {
+    "pr": 589,
+    "merged_by": "JGBALL23"
+   }
+  ],
+  "suites": [
+   {
+    "suite": "build-guides.py reproduces the committed _dist",
+    "state": "pass"
+   },
+   {
+    "suite": "node test.js",
+    "state": "pass"
+   },
+   {
+    "suite": "node check-guides.js",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/test_paying_nav.js",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/test_back_keeps_tour_form.mjs",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/test_checklist_click.mjs",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/test_cost_calculator.mjs",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/test_guide_ref_carry.mjs",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/test_inquiry_validation.mjs",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/test_pay_plan_layout.mjs",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/test_start_source.mjs",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/test_tour_reach.mjs",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/test_tour_source.mjs",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_check_a_place_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_checklist_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_desk_cards_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_discharge_questions_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_evanston_where_to_look_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_holiday_visit_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_memory_care_visit_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_move_in_profile_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_move_out_notice_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_planner_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_printables_general.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_publish.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_rate_letter_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_reminder_link.py",
+    "state": "pass"
+   },
+   {
+    "suite": "python3 tools/test_who_to_call_pdf.py",
+    "state": "pass"
+   },
+   {
+    "suite": "node tools/direct_inquiry_consistency.mjs",
+    "state": "pass"
+   }
+  ],
+  "deploy_files": 345,
+  "live_matches_main": true,
+  "pages_compared": 3,
+  "netlify_tool": "command returned for the right site",
+  "deploy_cli": "ran"
  },
  "selftest_previous": {
   "requested_utc": "2026-11-26T14:28Z",
