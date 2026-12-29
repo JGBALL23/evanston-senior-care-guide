@@ -52896,9 +52896,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwvtF5tCw3g8QYkmq",
-   "utc": "2026-12-29T13:27Z",
+   "utc": "2026-12-29T13:28Z",
    "since_utc": "2026-12-29T13:27Z",
-   "stock_ready_start": 36
+   "stock_ready_start": 36,
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-29T13:28Z"
+   },
+   "time_s": {
+    "planning": 93
+   },
+   "mark_utc": "2026-12-29T13:28:33Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -64459,9 +64467,9 @@
     ],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T12:43Z",
-    "last_plan_result": "Read Search Console rows on file (25 Nov-22 Dec; the fire payload's read of 23 Dec is older) and the queue. Candidates: (1) Medicare+assisted-living cluster (~700 impressions, pos 45-75) on does-medicare-pay-for-senior-care: dupe, worked in #452/#474/#522, PAYER-PAGES waits on its 28-day read; (2) …",
-    "last_plan_run": "cse_014eaiSeBUjkHX2A6aCXeMkQ"
+    "last_planned_utc": "2026-12-29T13:28Z",
+    "last_plan_result": "Crawled all 198 sitemap URLs at 13:3xZ: every page 200 with one h1, a title, a description (privacy.html none, site-wide file) and a self canonical; no broken internal link to /help/. /help/ and /senior-living-prices/ still 404 (#581 open). The only search gap tied to the request page (local guides…",
+    "last_plan_run": "cse_014eaiScwvtF5tCw3g8QYkmq"
    },
    {
     "id": "technical",
@@ -64510,9 +64518,9 @@
     "open_prs": [],
     "owner_open": 22,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T02:43Z",
-    "last_plan_result": "Read the ledger (FB-LINK-POSTS exhausted-market, posts stocked to 5 Jan; the seven-town group's admin asked 22 Dec) and the 28 Dec work orders: what brings families to /help/ is queued as ACQ-1959 (launch texts per channel), which waits on #581 merging (still open, /help/ 404 at 02:45Z). A new grou…",
-    "last_plan_run": "cse_014eaiSaojxhpDNxxH1L9C58"
+    "last_planned_utc": "2026-12-29T13:28Z",
+    "last_plan_result": "Lane evidence: the six groups used up (ledger FB-LINK-POSTS), stock stocked to 5 Jan, and every new text for the request page is ACQ-1959 and ACQ-1990, both waiting on #581 and #593 (both open at 13:3xZ, PDF 404). No new channel with evidence passes the gate today without a hold (hospital class, co…",
+    "last_plan_run": "cse_014eaiScwvtF5tCw3g8QYkmq"
    },
    {
     "id": "partnerships",
@@ -64989,6 +64997,8 @@
    }
   ],
   "log": [
+   "2026-12-29T13:28Z distribution +0: Lane evidence: the six groups used up (ledger FB-LINK-POSTS), stock stocked to 5 Jan, and every new text for the request page is ACQ-1959 and ACQ-1990, both wa…",
+   "2026-12-29T13:28Z search +0: Crawled all 198 sitemap URLs at 13:3xZ: every page 200 with one h1, a title, a description (privacy.html none, site-wide file) and a self canonical; no broken …",
    "2026-12-29T12:43Z conversion +0: Read the 28-day counts (5 tour-form views, 4 assessment starts, 0 inquiries) and the queue. /help/ (#581) is not live yet (GET 404 at 12:5xZ); its known defect…",
    "2026-12-29T12:43Z search +0: Read Search Console rows on file (25 Nov-22 Dec; the fire payload's read of 23 Dec is older) and the queue. Candidates: (1) Medicare+assisted-living cluster (~…",
    "2026-12-29T03:12Z search +0: Read the Search Console figures in this session's launch payload (read 23 Dec, period 23 Nov to 20 Dec): older than the read already recorded (24 Dec, to 22 De…",
@@ -65026,9 +65036,7 @@
    "2026-12-28T00:52Z search +0: Looked at: Search Console rows in the fire payload (23 Nov to 20 Dec) and desk reads C and D of this session (counts: town searches 80% referral sites, named-p…",
    "2026-12-27T23:45Z conversion +0: 27 Dec 23:4xZ: outcomes 21-27 Dec: 0 tour-form views, 0 assessment starts, 0 inquiries, so no measured step to repair; the emailed-question line from #576 went…",
    "2026-12-27T23:45Z demand +0: 27 Dec 23:4xZ: DEMAND.md Open holds 2 (assisted living contract and responsible party, 24 Dec; senior exemption when the house is empty, 25 Dec); the choosing …",
-   "2026-12-27T23:12Z build +0: 27 Dec 23:2xZ: candidates from Search Console queries on file and the build order: every query with impressions maps to a live guide or a queued task; build or…",
-   "2026-12-27T23:12Z search +0: 27 Dec 23:2xZ: crawl of the live sitemap (167 URLs, all 200): one h1 each, canonical matches, no noindex, no duplicate titles; only /guides/ (desc 167 chars) a…",
-   "2026-12-27T20:54Z publish +0: Publish lane: the 18 reader-passed pages are on branch claude/publish-batch-20261227-1 (e7755df). ACQ-1890 (waiting until the 28 Dec cut) holds the one decisio…"
+   "2026-12-27T23:12Z build +0: 27 Dec 23:2xZ: candidates from Search Console queries on file and the build order: every query with impressions maps to a live guide or a queued task; build or…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
