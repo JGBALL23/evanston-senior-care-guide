@@ -85,6 +85,16 @@ const PRIMARY_HOSTS = [
   // Chicago's SHIP page, cited in the fast-appeal guide for what its own
   // counselors do. ESCG worker ACQ-1212.
   "chicago.gov",        // City of Chicago programs (its own services only)
+  // cookcountyassessoril.gov added 2026-12-27 under the owner's source rule of
+  // 15 Dec 2026 (an official agency site may be cited for its OWN programs):
+  // the Cook County Assessor's own Senior Exemption and Senior Freeze pages,
+  // cited for how those exemptions apply after a parent dies. ESCG worker ACQ-1869.
+  "cookcountyassessoril.gov", // Cook County Assessor (its own exemptions only)
+  // ssa.gov added 2026-12-27 under the owner's source rule of 15 Dec 2026 (an
+  // official agency site may be cited for its OWN programs): the Social Security
+  // Administration's own Program Operations Manual System, cited for how its own
+  // payments are treated after a beneficiary dies. ESCG worker ACQ-1869.
+  "ssa.gov",            // Social Security Administration (its own payment rules only)
   // irs.gov added 2026-11-29 on the owner's yes of 2026-11-28 to the question
   // "May guides cite irs.gov?" (ACQ-212), for federal tax rules only: whether
   // assisted living and memory care costs count as medical expenses is
@@ -3008,6 +3018,10 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "northfieldil.org": "Village of Northfield",
     // 25 Dec 2026 (ESCG worker ACQ-1776): illinoisattorneygeneral.gov joined PRIMARY_HOSTS.
     "illinoisattorneygeneral.gov": "Illinois Attorney General",
+    // 27 Dec 2026 (ESCG worker ACQ-1869): cookcountyassessoril.gov joined PRIMARY_HOSTS.
+    "cookcountyassessoril.gov": "Cook County Assessor",
+    // 27 Dec 2026 (ESCG worker ACQ-1869): ssa.gov joined PRIMARY_HOSTS.
+    "ssa.gov": "Social Security Administration",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
@@ -3188,5 +3202,49 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     SLUGS.every((s) => /<aside class="strap"[^>]*><a href="\/help\/">/.test(read(path.join(DIST, "guides", s, "index.html")))));
 })();
 
+/* 28 Dec 2026 (ESCG worker ACQ-1982, work order P2): the structured data of the page of printed prices and of the
+   record pages holds only what the page shows. Every name, street address and town of a Place is in the page's
+   visible text, every url of a Place is a link on the page, and the read date is the one the page prints. No price,
+   offer, rating or review. */
+(function structuredDataIsVisible() {
+  const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const said = (iso) => { const [y, m, d] = iso.split("-").map(Number); return [d + " " + months[m - 1] + " " + y, months[m - 1] + " " + d + ", " + y]; };
+  const decode = (t) => t.replace(/&rsquo;/g, "'").replace(/&amp;/g, "&").replace(/&ldquo;|&rdquo;/g, '"').replace(/&nbsp;/g, " ");
+  const files = ["senior-living-prices/index.html"].concat(RECORD_PAGES);
+  files.forEach((f) => {
+    const p = path.join(DIST, f);
+    if (!fs.existsSync(p)) return;
+    const h = read(p);
+    const blocks = (h.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g) || [])
+      .map((b) => JSON.parse(b.replace(/^<script[^>]*>/, "").replace(/<\/script>$/, "")));
+    const main = h.slice(h.indexOf("<main"), h.indexOf("</main>"));
+    const text = decode(main.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
+    const places = [];
+    const walk = (o) => { if (o && typeof o === "object") { if (o["@type"] === "Place") places.push(o); Object.values(o).forEach(walk); } };
+    blocks.forEach(walk);
+    const bad = [];
+    places.forEach((pl) => {
+      [pl.name, pl.address && pl.address.streetAddress, pl.address && pl.address.addressLocality].filter(Boolean)
+        .forEach((v) => { if (text.indexOf(v) === -1) bad.push(v); });
+      if (pl.url && main.indexOf('href="' + pl.url + '"') === -1) bad.push(pl.url);
+    });
+    const dates = blocks.map((b) => b.dateModified).filter(Boolean);
+    dates.forEach((d) => { if (!said(d).some((w) => text.indexOf(w) !== -1)) bad.push(d); });
+    const forbidden = JSON.stringify(blocks).match(/"(?:price|priceRange|offers|aggregateRating|review|ratingValue)"/g);
+    check("structured data of " + f + ": every value of a place is on the page, no price, offer or rating",
+      places.length > 0 && !bad.length && !forbidden, bad.concat(forbidden || []).join(" | ").slice(0, 200));
+  });
+  /* /llms.txt: written by tools/build_llms.py from the built pages; the published copy is the built one, it carries
+     the default line word for word, and every link in it is a page of the site that exists. */
+  const llmsRoot = path.join(__dirname, "llms.txt"), llmsDist = path.join(DIST, "llms.txt");
+  const llms = fs.existsSync(llmsDist) ? read(llmsDist) : "";
+  const links = (llms.match(/\]\(https:\/\/evanstonseniorcareguide\.com\/([^)]*)\)/g) || []).map((l) => l.replace(/^.*\.com\//, "").replace(/\)$/, ""));
+  check("llms.txt: built, published, with the default line and only pages that exist",
+    llms.length > 0 && fs.existsSync(llmsRoot) && read(llmsRoot) === llms &&
+    llms.indexOf("Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.") !== -1 &&
+    links.length > 3 && links.every((l) => fs.existsSync(path.join(DIST, l, "index.html"))), links.join(" "));
+})();
+
 console.log("\n  " + pass + " passed, " + fail + " failed   (" + (pass + fail) + " checks)");
 process.exit(fail === 0 ? 0 : 1);
+

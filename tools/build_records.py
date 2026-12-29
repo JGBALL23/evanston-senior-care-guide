@@ -310,7 +310,11 @@ def build_one(p, c, d, others, nav, price=""):
               {"@type": "ListItem", "position": 3, "name": plain(name), "item": url}]},
           "author": {"@type": "Person", "name": "Joseph Gonzales",
                      "description": "Creator of Evanston Senior Care Guide, an independent educational resource for families near Evanston, Illinois."},
-          "publishingPrinciples": hub.SITE + "/sourcing/"}
+          "publishingPrinciples": hub.SITE + "/sourcing/",
+          # 28 Dec 2026 (work order P2): the place as the page shows it, nothing more (check-guides.js compares each value).
+          "about": {"@type": "Place", "name": plain(name),
+                    "address": {"@type": "PostalAddress", "streetAddress": p["address"], "addressLocality": "Evanston"},
+                    "url": c["contact"]["url"]}}
 
     return PAGE % {
         "title": title, "desc": desc, "site": hub.SITE, "slug": slug, "hub": hub.SLUG, "nav": nav,

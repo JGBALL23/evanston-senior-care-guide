@@ -152,16 +152,26 @@ Verified live on 2026-10-08 against the production URL:
 ## Tests
 
 ```
-node test.js                                              # 203 checks
-node --experimental-websocket browser-test.mjs <url> 375   # 90 checks
-node --experimental-websocket browser-test.mjs <url> 390   # 90 checks
-node --experimental-websocket browser-test.mjs <url> 430   # 90 checks
+node test.js                              # source and build checks
+node check-guides.js                      # every built page
+node tools/simple_first_check.mjs         # real-browser gate over the built pages; submits nothing
+node tools/test_tour_reach.mjs            # the result, the row "Ask about a tour", the form and its marks
+node tools/test_back_keeps_tour_form.mjs  # Back and Forward keep a half-filled form
+node tools/test_inquiry_validation.mjs    # what "Request a tour" does on an incomplete form
+node tools/test_tour_source.mjs           # the tour-questions mark carries the channel
+node tools/test_start_source.mjs          # the assessment-start mark carries the channel
 ```
 
-The browser suite drives real headless Edge: it types into the form, presses
-the button, and reads the live endpoint's answer off the wire. Each run
-creates one real record named "Browser Harness <width>". Delete those with
-the DELETE call above once the export token is set.
+Each script prints its own total. The browser checks serve the built files
+from `_dist` on 127.0.0.1; the one POST the form can make is answered inside
+the test. None of them sends anything to the live endpoint or creates a
+record.
+
+The earlier Edge harness (`browser-test.mjs`) typed into the form on a
+deployed site and created one real record per run. It was removed on
+27 Dec 2026; the scripts above cover the same path from the built files.
+`shoot-plan.mjs`, which also presses the form's button to photograph the
+confirmation, now runs only against a local address.
 
 ## Deploying
 

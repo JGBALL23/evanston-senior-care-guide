@@ -49,7 +49,7 @@ export const SHELTERED = "Sheltered care is the State's other license for person
 export const NOT_TOTAL = "A starting price is not the total cost. It is the lowest price a place prints, usually for its smallest apartment and often before care.";
 export const LIMITS = [
   "It cannot tell you whether a place has an apartment free, what the total monthly cost will be, how good the care is, or whether a place suits the person. A visit, the place's own assessment and its written quote answer those.",
-  "It shows the license in force and the prices printed on the day they were read. Earlier licenses, every State visit and what inspectors found are on the State's lookup.",
+  "It shows the license in force and the prices printed on the day they were read. Address and phone are those of the State's license record, and a place's own site may print another number or its campus address. Earlier licenses, every State visit and what inspectors found are on the State's lookup.",
   "Nothing here is a recommendation, and no place pays to be listed."
 ];
 export const NOT_PASSED = "Your request was passed to no community. That would take your own separate permission, naming the community, and this guide does not ask for it.";

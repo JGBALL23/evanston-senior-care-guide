@@ -1785,12 +1785,13 @@ check("the one live consent is required on the server",
    0x08 backspace byte. The regex then still parses and still
    runs — it just never matches, so a gate reports PASS while
    protecting nothing. This happened on 2026-10-08 inside
-   browser-test.mjs and was only caught by probing the live DOM.
+   browser-test.mjs (a harness removed on 27 Dec 2026) and was only
+   caught by probing the live DOM.
 
    Every source file is scanned, harnesses included. A test file
    left out of this list is a test file that can rot unnoticed. */
 ["app.js", "assessment.js", "test.js", "index.html", "styles.css",
- "browser-test.mjs", "shots.mjs", "netlify/functions/plan-visit.mjs",
+ "shots.mjs", "netlify/functions/plan-visit.mjs",
  "netlify/functions/plan-visit-export.mjs",
  "netlify/functions/retention.mjs", "netlify/functions/retention-daily.mjs",
  "staged/privacy.html"].forEach((file) => {
@@ -3072,10 +3073,11 @@ check("the two notification tails are mutually exclusive",
   ".gitattributes", ".gitignore", ".inqtest.py", ".prodtrace.py", "ACQUISITION-EXECUTION.md", "ACQUISITION-PLAN.md",
   "ENV-SETUP.md", "INQUIRY-E2E-TEST-PLAN.md", "LAUNCH-CHECKLIST.md", "PLAN-VISIT-READINESS.md", "ROUTINE.md", "SIMPLE-FIRST.md",
   "TOP-PRIORITIES.md", "VISIT-ATTRIBUTION.md", "WHAT-I-CAN-PROVE.md", "_dist", "_headers", "app.js",
-  "assessment.js", "assisted-living-evanston", "browser-test.mjs", "build-guides.py", "build-visual-proposal.py", "calc.js",
+  "assessment.js", "assisted-living-evanston", "build-guides.py", "build-visual-proposal.py", "calc.js",
   "certs", "check-citations.sh", "check-guides.js", "check-mobile-nav.py", "claim-audit.mjs", "data",
   "diagrams.py", "favicon-180.png", "favicon-32.png", "favicon-512.png", "favicon.ico", "fixtures",
-  "guides.js", "help", "help.js", "index.html", "nav.js", "netlify.toml", "netlify", "og-card.png",
+  /* 28 Dec 2026 (ESCG worker ACQ-1982, #592): + llms.txt, written by tools/build_llms.py. */
+  "guides.js", "help", "help.js", "index.html", "llms.txt", "nav.js", "netlify.toml", "netlify", "og-card.png",
   "outputs-five-guides.md", "pay-plan-data.js", "pay-plan-figures.js", "pay-plan.js", "paying-nav.js", "probe-costs.mjs",
   /* 28 Dec 2026 (ESCG worker ACQ-1981, draft #591): + the town folders of tools/build_towns.py. */
   "probe-routing.mjs", "research", "robots.txt", "senior-living-deerfield", "senior-living-evanston", "senior-living-glenview", "senior-living-highland-park", "senior-living-lake-bluff", "senior-living-lincolnwood", "senior-living-morton-grove", "senior-living-northbrook", "senior-living-prices", "senior-living-wilmette", "share-cards", "shoot-plan.mjs", "shot-desktop.png",

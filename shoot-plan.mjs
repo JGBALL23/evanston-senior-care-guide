@@ -2,8 +2,21 @@
    Clips to the element's own box so the shot is the component, not
    wherever the page happened to be scrolled.
 
-   node --experimental-websocket shoot-plan.mjs [url] */
-const URL_UNDER_TEST = process.argv[2] || "https://evanston-senior-care-guide.netlify.app/";
+   node --experimental-websocket shoot-plan.mjs <local url>
+
+   This script ticks the consent box and presses the form's button, so a
+   run against a deployed site would store a real record. It therefore
+   needs an address on this machine (serve _dist first, for example
+   `python3 -m http.server 8080 --directory _dist --bind 127.0.0.1`). */
+const URL_UNDER_TEST = process.argv[2] || "";
+{
+  let host = "";
+  try { host = new URL(URL_UNDER_TEST).hostname; } catch { /* no address given */ }
+  if (host !== "127.0.0.1" && host !== "localhost" && host !== "[::1]") {
+    console.error("shoot-plan.mjs submits the tour form: give it a local address (http://127.0.0.1:<port>/). Nothing was opened.");
+    process.exit(2);
+  }
+}
 const PORT = 9361;
 const EDGE = "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
 

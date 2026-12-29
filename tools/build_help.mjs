@@ -159,7 +159,7 @@ ${q("pay", "How will it be paid?", "Choose all that apply.",
 
     <section class="kind" aria-labelledby="who-h">
       <h2 class="kind__h" id="who-h">Where the facts come from</h2>
-      <p class="kind__intro">License, apartments and inspection dates come from the State&rsquo;s facility lookup. Starting prices come from each place&rsquo;s own site, and each one is shown with the page and the day it was read. Every fact is read twice before it is used. The answer is put together automatically from those records. <a href="/sourcing/">How these guides are researched, written and checked</a></p>
+      <p class="kind__intro">Address, phone, license, apartments and inspection dates come from the State&rsquo;s facility lookup. Starting prices come from each place&rsquo;s own site, and each one is shown with the page and the day it was read. Every fact is read twice before it is used. The answer is put together automatically from those records. <a href="/sourcing/">How these guides are researched, written and checked</a></p>
       <p class="kind__intro">No public record shows who has an opening. Each place&rsquo;s own office says that and arranges visits: this guide books nothing.</p>
       <p class="kind__intro">Looking for independent living or a nursing home? <a href="/senior-living-evanston/#independent-living">Independent living in Evanston</a> and <a href="/senior-living-evanston/#nursing-homes">nursing homes in Evanston</a> are listed already. In an emergency, call 911.</p>
     </section>

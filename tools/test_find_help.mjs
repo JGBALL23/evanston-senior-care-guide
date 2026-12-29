@@ -91,6 +91,7 @@ const an = (over = {}, places = two, today = day) => A.answer(places, { ...base,
   const blocks = a.text.split("\n\n").filter((b) => /\nAddress: /.test(b));
   check("every starting price is dated and sourced: the day it was read and the page it stands on", blocks.length === a.count && blocks.every((b) =>
     /\nStarting price it prints: /.test(b) && (/\nPrice read: on its own page https:\/\/\S+, [A-Z][a-z]+ \d+, \d{4}\n/.test(b) || /\nPrice read: no site of its own was found \(looked [A-Z][a-z]+ \d+, \d{4}\)\n/.test(b))));
+  check("the answer says whose address and phone it prints", /Address and phone are those of the State's license record, and a place's own site may print another number or its campus address\./.test(a.text));
   check("a starting price is called one and set apart from the total", a.text.includes(A.NOT_TOTAL) && !/\bPrice it publishes\b|\bwhat they charge\b/i.test(a.text) && /Question 2 below asks for the total/.test(a.text));
   const lim = a.secs.find((s) => s.h === "What this list cannot tell you").lines;
   check("the answer says what it cannot tell, which places are on it, and that nothing was passed on", A.LIMITS.every((l) => lim.includes(l)) && lim.includes(A.RULE.replace("these towns", "the towns you chose")) && lim.includes(A.NOT_PASSED)
@@ -173,6 +174,19 @@ process.env.FIND_HELP_ENABLED = "true";
   check("the mailbox is told: whom to answer, by when, the choices and the text to send", mails.length === 1 && mails[0].reply_to === "family@example.org" && mails[0].to[0] === "box@example.org"
     && /COPY DUE BY/.test(mails[0].text) && /ONE LATER MESSAGE: yes/.test(mails[0].text) && (live ? mails[0].text.includes(A.SAID) : /THE PAGE SHOWED NO ANSWER/.test(mails[0].text)));
   check("the mail's subject carries no choice and no address", !/assisted|memory|Evanston|family@|\$/.test(mails[0].subject), mails[0].subject);
+}
+{
+  /* Records read more than 31 days ago: the request is saved, the page shows no answer, and the mailbox is told the one reason. */
+  const OLDCOPY = mkdtempSync(join(tmpdir(), "find-help-old-")); cpSync(join(ROOT, "netlify/functions"), OLDCOPY, { recursive: true });
+  const longAgo = new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10);
+  writeFileSync(join(OLDCOPY, "help-places.mjs"), "export const PLACES = " + JSON.stringify(PLACES.map((p) => ({ ...p, read: longAgo, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] }))) + ";");
+  const OLD = await import(join(OLDCOPY, "find-help.mjs"));
+  reset();
+  const r = await OLD.default(new Request("https://x.test/api/find-help", { method: "POST", body: JSON.stringify(good) })), j = await r.json();
+  check("old records: the request is saved, no answer is shown, and the mailbox gets the one reason there is", r.status === 200 && j.ok && j.answer === null
+    && [...blobs.keys()].filter((k) => k.includes("/visits/")).length === 1 && mails.length === 1
+    && /THE PAGE SHOWED NO ANSWER: a record it would use was read more than 31 days ago\./.test(mails[0].text) && !/license has ended/.test(mails[0].text), mails[0] && mails[0].text.slice(0, 400));
+  rmSync(OLDCOPY, { recursive: true, force: true });
 }
 const refused = async (body, status) => { reset(); const r = await post(body); return r.status === status && blobs.size === 0 && mails.length === 0; };
 for (const k of ["name", "phone", "diagnosis", "notes", "dob", "extra"]) check(`a field it does not take is refused: ${k}`, await refused({ ...good, [k]: "x" }, 422));
