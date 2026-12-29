@@ -52152,10 +52152,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-29T21:40Z",
-  "event": "Make controller: Make API start: timer start (recovery, waiting work, wake time or pickup), with the Search Console read of 23 Dec (period 23 Nov-20 Dec)",
-  "picked": "ACQ-2018 done, ACQ-2019 done, ACQ-2020 done, ACQ-2021 done, ACQ-2022 done",
-  "why": "Worked: PR #599 (Evanston record titles name the town and assisted living; reader check, 1 correction, verified) and #591 title fix verified; stopped: no-worthwhile-work; resume: a Search Console read with a period ending after 27 Dec"
+  "utc": "2026-12-29T22:14Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload of 23 Dec, already recorded)",
+  "picked": "none",
+  "why": "Worked: lab look on the largest local query (assisted living cost Evanston) found the gap already closed by open PR #597; stopped: no-worthwhile-work; resume: #597 cut or next Search Console read"
  },
  "last_verified_action": "ACQ-2022 done 2026-12-29T21:40Z: A second independent agent checked 5cd8d8a on PR #599. The Mather's record button again points to /contact-us/ (HTTP 200, with the information request form). T…",
  "last_stop": {
@@ -53271,15 +53271,170 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe1zF8FkTPMVhV7aS1",
-   "utc": "2026-12-29T22:12Z",
-   "since_utc": "2026-12-29T22:12Z",
-   "stock_ready_start": 68
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe1zF8FkTPMVhV7aS1",
+    "start_utc": "2026-12-29T22:12Z",
+    "end_utc": "2026-12-29T22:14Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload of 23 Dec, already recorded)",
+    "time_by_kind": {
+     "lab: nothing found": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 16,
+     "chars": 105328,
+     "status_calls": 1,
+     "status_chars": 51210,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "project-discover: True": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [],
+     "annex_chars": 0
+    },
+    "outcome": "Worked: lab look on the largest local query (assisted living cost Evanston) found the gap already closed by open PR #597; stopped: no-worthwhile-work; resume: #597 cut or next Search Console read",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-29T23:05Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.9,
+    "budget_used_hours_7d": 25.7,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "by_reference": "cse_014eaiSeBykdN59KstADzh39",
+     "of_utc": "2026-12-29T21:40Z",
+     "records_unchanged_since": "2026-12-29T21:40Z",
+     "reconsidered": "No record has moved since the statement of cse_014eaiSeBykdN59KstADzh39 (2026-12-29T21:40Z); it stands. This session: Payload GSC read (period to 20 Dec) already recorded 23 Dec, so TOWN-PAGES/EASIER-LOCAL-SEARCHES reads stay unmet (need a period ending after 27 Dec). Lab lens objectives: results page for 'assisted living cost evanston il' is four disagreeing aggregator averages; our dated price page is live but unlinked from live pages, which open PR #597 fixes; nothing new built. Stock, planning and backlog discovery: covered by the 21:40Z statement.",
+     "open": {
+      "play": {
+       "basis": "needs-evidence",
+       "why": "TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE and PAYER-PAGES each need a Search Console read whose period ends after 27 Dec or 4 Jan; the payload carries the 23 Dec read (period to 20 Dec). ANSWER-ENGINES reads o…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "The classes not used up are follow-ups already stocked to 4 Jan (68 ready). The 28 Dec reassessment found more first emails of the kinds sent cost without raising the odds (592 emails for 11 visits), and the new P3 sent…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "The competitors lens was read this session (place-name searches) and its finding was built as #599 and 2f21a94; another lens today would repeat the 26 to 29 Dec looks on the same records."
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "build, publish, demand, technical, conversion and partnerships were each planned today between 16:16Z and 18:46Z with +0, and no record they name has moved since, apart from #599 (this session)."
+      },
+      "backlog discovery": {
+       "basis": "needs-evidence",
+       "why": "The backlog avenues were all read on 26 to 29 Dec on these same records. A new Search Console read, the first /help/ openings or a reply is the new evidence that would give them something to find."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times today's reach means about 600 to 1,500 openings of /help/ a month: place and town pages on the first results page (#591 is held, private row recczAAau8nywkepd P1), bought searches (held, private row recCjyzHmoYmdSYqa) or desks that send families; each is held or waits on rankings that take weeks.",
+      "next_best": "Measure what the 28 Dec and 29 Dec launches do (the record pages, /help/, the price page, #599 once merged) at the first Search Console read after 4 Jan, and read the first /help/ openings by arrival group.",
+      "worthwhile_when": "A Search Console read with a period ending after 27 Dec, the first genuine request or opening counts on /help/, a recorded decision in private row recxb0BJvVoGohsCK, or a reply from an organisation."
+     }
+    },
+    "lean": {
+     "first_status": true,
+     "first_status_chars": 51210,
+     "parts": [
+      "constraint",
+      "fallback",
+      "lab",
+      "lessons",
+      "methods",
+      "rules",
+      "strategy"
+     ],
+     "records_moved": [],
+     "stop_by_reference": true
+    },
+    "considered": "Payload GSC read (period to 20 Dec) already recorded 23 Dec, so TOWN-PAGES/EASIER-LOCAL-SEARCHES reads stay unmet (need a period ending after 27 Dec). Lab lens objectives: results page for 'assisted living cost evanston il' is four disagreeing aggregator averages; our dated price page is live but unlinked from live pages, which open PR #597 fixes; nothing new built. Stock, planning and backlog discovery: covered by the 21:40Z statement.",
+    "resume_when": "the 29/30 Dec package cut ships #597, or a Search Console read whose period ends after 27 Dec arrives, or the next sweep angle channel-yield at 23:05Z",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-29T22:14Z",
+      "run": "cse_014eaiSe1zF8FkTPMVhV7aS1",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "objectives",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "markets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 68,
+     "ready_end": 68,
+     "target": 384,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: ANSWER-ENGINES, next step: Worker: #592 is live (/llms.txt answered 200 on 29 Dec 2026 20:2xZ, curl). On or after 12 Jan 2027, when crawlers have had two weeks with it, ask the same ten questions …",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: new rows need a new source: choosing results pages, or the Search Console read on or after 23 Jan 2027 (the read that judges the rows of 24 to 26 Dec). Done befo…",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "operator stock: short by 319 (first day to fill: 2026-12-30)",
+     "project discovery: lens markets",
+     "planning: build, publish, demand, search",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeBykdN59KstADzh39",
     "start_utc": "2026-12-29T21:27Z",
@@ -64589,118 +64744,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScHteNNaCw6nFC8pZ9",
-    "start_utc": "2026-12-26T16:21Z",
-    "end_utc": "2026-12-26T16:31Z",
-    "launch": "completion of cse_014eaiSeWiPJDaPxLMirbF6P",
-    "time_by_kind": {
-     "tasks": 8,
-     "planning": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 50,
-     "chars": 158035,
-     "status_calls": 3,
-     "status_chars": 67994,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "ledger-set: True": 1,
-     "close: CONTEXT FULL AFTER 10 MINUTES Say in": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 22273
-    },
-    "outcome": "Worked: Evanston page gets its check-a-place link (PR #562), 2 post texts and 1 referrer email for it, 6 legal-help checks cleared live; stopped: context-full; resume: now, a fresh session continues with stock and planning",
-    "done": 2,
-    "changed": 6,
-    "tasks": "ACQ-1824 done (PR #562); ACQ-1814 done (P-HUB-EVSK, P-HUB-RP); ACQ-1811 progressed (22 referrers dispositioned, em-1228nem01), waiting_on_data to 11 Jan",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-26T17:29Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 27.6,
-    "productive_min": 4,
-    "deliverables": [
-     "pr:#562",
-     "post_text:ops/growth.json P-HUB-EVSK, P-HUB-RP"
-    ],
-    "stop_reason": "context-full",
-    "class": "continuing",
-    "stop": null,
-    "considered": "filled by: the procedure (37,000 characters) and the first status printed whole (59 KB), annexes keep, build (12,700) and outreach, the owner_decisions list with four entries in full, the disclosure policy read to section 9, two live pages read as text, many growth.json and state.json scans (posts, venues, 22 organisations' send records) and the suites' output. Work: event waits: #554/#556/#547 merged 15:17Z, so ACQ-1824 and ACQ-1814 made ready and worked, ACQ-1811's referrer half worked; ACQ-1808/1820 need scoreboard rows (Make), left; plan: partnerships ranked first and planned (+0, its open work was ACQ-1811); play EMAIL-VERIFY-LINE: live check of em-1228lh01..06 done, next step operator…",
-    "resume_when": "now: a fresh session continues with operator stock for 28 Dec and the second planning lane",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "assumptions"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 62,
-     "ready_end": 63,
-     "target": 207,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 11,
-     "empty_minutes": 2,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
-     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
-     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "play: ILLINOIS-RULE-QUESTIONS, next step: Row 2 (small estate affidavit) on the amended text from 1 Jan 2027 (ACQ-1787); rows 11 and 12 when IDHS and ilsos.gov answer; otherwise the first Search Console read 28 …",
-     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
-     "operator stock: short by 148 (first day to fill: 2026-12-28)",
-     "project discovery: lens assumptions",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-29T21:40Z",
+   "written_utc": "2026-12-29T22:14Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -86549,10 +86596,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-29T01:44Z",
-     "run": "cse_014eaiSeWg9frxemNriVapxK",
+     "last_utc": "2026-12-29T22:14Z",
+     "run": "cse_014eaiSe1zF8FkTPMVhV7aS1",
      "project": null,
-     "result": "Lens objectives: Q1-3 page ladder moved from 3 (25 Nov) to 25 pages at page level (proxy), 688 impressions, 12 clicks; the unmoved number is clicks and the step after them, already tested by P5 (ACQ-1985, 26 Jan) once the cut links every guide to /help/. No new project; packet ops/research/lab-objectives-2026-12-29.md.",
+     "result": "Lab look, 29 Dec 2026 (cse_014eaiSe1zF8FkTPMVhV7aS1), lens objectives, narrowed to the largest local query in the newest Search Console read ('assisted living cost evanston il', 47 showings, place 72.9, 0 clicks; period 23 Nov to 20 Dec, read 23 Dec, already recorded). LOOKED today: web results page for that query (FACT: page one is seniorliving.org, caring.com, seniorly.com, aplaceformom.com, one small pages.dev directory; their Evanston averages disagree, about 3,930 to 5,917 dollars a month, one says it used Chicago data; none dates a price per place). Live site by curl: /senior-living-pri…",
      "marker": null
     },
     "intermediaries": {
@@ -86697,6 +86744,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T22:14Z",
+     "run": "cse_014eaiSe1zF8FkTPMVhV7aS1",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "quick": true,
+     "result": "Lab look, 29 Dec 2026 (cse_014eaiSe1zF8FkTPMVhV7aS1), lens objectives, narrowed to the largest local query in the newest Search Console read ('assisted living cost evanston il', 47 showings, place 72.9, 0 clicks; period 23 Nov to 20 Dec, read 23 Dec, already recorded). LOOKED today: web results page for that query (FACT: page one is seniorliving.org, caring.com, seniorly.com, aplaceformom.com, one small pages.dev directory; their Evanston averages disagree, about 3,930 to 5,917 dollars a month, one says it used Chicago data; none dates a price per place). Live site by curl: /senior-living-prices/ answers 200, own canonical, no noindex, in the sitemap (200 URLs); FACT: no link to it from /, /assisted-living-evanston/, /guides/assisted-living-cost-illinois/ or /senior-living-evanston/. Open PR #597 (ACQ-1959) already adds it to /assisted-living-evanston/ and the Costs guides; it waits for the next cut. Candidates: (1) the same links: already #597, not new. (2) title of the price page in the query's words: HYPOTHESIS, not built: the page is one day live and unread by Search Console; a change before its first read would leave nothing to measure. (3) a page on why the averages disagree: already rejected earlier, the price page answers it. Verdict: empty sprint; nothing built, nothing passed the gate. Reopens: the first Search Console read whose period ends after #597 is live, showing the price page's place for the cost searches."
+    },
     {
      "utc": "2026-12-29T21:39Z",
      "run": "cse_014eaiSeBykdN59KstADzh39",
@@ -87428,18 +87487,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lens partners, 26 Dec 2026. Question: which page or place that families already use for an Evanston memory care decision does not carry the guide, and what does its keeper need? Read today: the City of Evanston's Dementia-Friendly Evanston Initiative page (200). FACT: it says DFEI's Programs and Education committee helps \"maintain the Dementia Resource Center at the Evanston Public Library\", a physical shelf families at a dementia decision use; no file in this repository named it before today. FACT: the office's address already carries an accuracy note for 28 Dec (an-1228cev), so a first email is not possible; a follow-up in the same thread is. BUILT: the thing that keeper needs, the one-page memory care visit printable (PR #565, two independent readers), and one follow-up offering it for the Resource Center (an-0104dfei, not before 4 Jan, only after #565 is merged and an-1228cev has gone; ops/proposals/dfei-resource-center-printable.md). Also found: of 12 dementia-family organisations near Evanston read today, 10 were already written to (stock batch). HYPOTHESIS: a printable on a shelf a dementia programme keeps reaches families at the decision more than an email link does. MEASURE: a reply, tagged PDF loads (an-0104dfei), and the office saying it is on the shelf (placement). UNKNOWN: whether EPL's Resource Center takes outside printables."
-    },
-    {
-     "utc": "2026-12-26T18:22Z",
-     "run": "cse_014eaiSbyCzXE34jK31bofhk",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens seekers, 26 Dec 2026, read today: web results for 'memory care Evanston IL', 'Evanston senior news December 2026 assisted living' and 'Evanston senior services January 2027 caregiver workshop'. FACT: the first results for the choosing searches are directories (A Place for Mom, Caring.com, Seniorly, seniorliving.org) and one agency page; no local news item this week names a decision moment (no closure, opening or rate notice found; the affordable senior building's groundbreaking is an older item). FACT: the dated events within reach are the CJE Care Collective at the Evanston Public Library on 26 Jan 2027 and the library's monthly dementia care workshop; both are already in the live caregiver-support-groups-evanston guide (PR #475) and in the operator's files, so no move is new. Seasonal triggers (January rate letters, holiday visits, falls on ice, discharge) each already have a live page (illinois-assisted-living-rate-increase, tour-assisted-living-holiday-week-evanston, parent-keeps-falling-at-home-illinois, hospital-discharge-not-safe-to-go-home). Verdict: no project. The way to the choosing family on these results pages is the directories' first page, which the guide can reach only through PR #564 and the local pages ranking (ACQ-1840) or through a listing, which waits for the owner (ledger COMMUNITY-NAME, PAID-LOCAL-SEARCH). Reopens when: a Search Console read after #564 merges, a local news item about a closure or opening, or the owner's decision on the named-communities page."
     }
    ],
    "lenses": [
@@ -87590,9 +87637,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-29T21:39Z",
+    "empty_streak": 1,
+    "empty_minutes": 2,
+    "last_utc": "2026-12-29T22:14Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
