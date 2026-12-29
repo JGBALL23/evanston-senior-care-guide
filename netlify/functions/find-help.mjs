@@ -126,7 +126,7 @@ export function notification(row, made) {
     "ONE LATER MESSAGE: " + (r.followUp ? "yes, on or after " + words(row.followUpFrom) : "no, not asked for"),
     "",
     made ? "The page showed the answer below at once. Send the same text by email from the guide's own address."
-      : "THE PAGE SHOWED NO ANSWER: a record is too old or a license has ended. Read it again, make the answer and send it by the day above.",
+      : "THE PAGE SHOWED NO ANSWER: a record it would use was read more than 31 days ago. Read the records again, make the answer and send it by the day above.",
     "",
     "Nothing in this message is copied into a file, a table, a task or a report. The site deletes its own copy of the request",
     "after " + KEEP_DAYS + " days; this message is deleted when the family asks, and at the latest 180 days after the last message.",
