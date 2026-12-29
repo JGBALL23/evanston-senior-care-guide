@@ -15,6 +15,10 @@ Read commands
   plan                              planner view: pipeline, lanes (owner WIP, cooldown), whether planning is due
   outcomes [--days N] [--record]    qualified visitors, inquiries, referrals and tours from cloud.json's
                                     scoreboard, by week; --record stores the newest full week in planner/outcomes
+  part NAME                         (v5.3) one standing text when its step is reached: lab, stock, strategy, constraint,
+                                    methods, lessons, fallback, rules
+  stop-template                     (v5.3) the shape of the stop file and the kinds of open work it answers for; says
+                                    whether a statement made today on the same records can be referred to instead
 
 Write commands (edit the working copy only; committing and pushing is the caller's job)
   lock RUN                          take the session lock (exit 3 if a live session holds it);
@@ -210,7 +214,34 @@ IDLE_WAKE_FLOOR = 120
 #   - an experiment also names its evidence and its scale_rule.
 # UNDO: remove strategy/constraint and planner/investigation from the loop file (the helper then behaves as 5.1), or
 # git revert of the commit that carries this text.
-HELPER_VERSION = "5.2 (21 Dec 2026)"
+# v5.3 (29 Dec 2026): THE LEAN START. Why, and on whose word: private table row reciQvNiM3SbE1Wdr. Measured on 29 Dec: the first
+# status of a session printed about 60,000 characters, 51,000 of them six standing texts that had not changed since the
+# session before; five sessions in a row (16:42Z to 18:47Z) recorded no task and 725,711 characters of helper output,
+# and nothing but their own bookkeeping had changed between them. WHAT CHANGED HERE (only while controller/lean/enabled
+# is true; without it this helper prints, offers and refuses exactly as 5.2):
+#   - status: a session's FIRST status leaves out two standing texts until their step is reached, and names the
+#     command that prints each: `part stock` (before a stock batch; stock-batch asks for it) and, when tasks are
+#     ready or the package is due, `part lab` (before a sprint; project-discover asks for it). Nothing else is
+#     shortened: tasks, dues, the constraint with its plays and every held line, the plan in short, the standing
+#     rules and the methods are printed as before. `part NAME` prints any one standing text again (instead of
+#     `status --full`). The first status also says which records moved since the last session wrote, or that none
+#     did and what the stop statement of the day concluded.
+#   - planner/evidence: one code for everything on record apart from a session's own bookkeeping (every file beside
+#     the loop file by content; the loop file without lock, session records, wake notes and the times and results of
+#     a session's own looks). While the code stands, a planning lane that was planned the same Chicago day with
+#     nothing added is not offered again; it is offered again the moment any record moves, and on the next day. No
+#     timer is involved and nothing is closed: `start plan:LANE` works as before for a session that sees a reason.
+#   - close: the first close for lack of work on a set of records carries the full stop statement as before. A later
+#     one on the same records and the same Chicago day may refer to it (no --stop-file; --considered says what this
+#     session looked at). Every other gate of the close stands: the session's own lab look, the list of 21 Dec, the
+#     frontier, the package.
+#   - stop-template: prints the shape of the stop file and the kinds it answers for, so that no refused close is
+#     needed to learn it. A refused close no longer repeats a standing text; it names the part that prints it.
+#   - session record: lean = {first_status, first_status_chars, parts, records_moved, stop_by_reference}.
+# NOT CHANGED: what is eligible apart from the planning lanes named above, when a session starts, wake times, the lab
+# (always open), sweeps, the monitoring pass, the package, the public-repository screen, annexes.
+# UNDO: set controller/lean/enabled to false (one value), or git revert of the commit that carries this text.
+HELPER_VERSION = "5.3 (29 Dec 2026)"
 # v4.12.4: STATUS CHARACTERS ARE COUNTED WHERE THEY ARE READ (worker's proposal of 16 Dec 2026, lens operations). The digest
 # script (ops/tools/status_digest.py) runs status with ESCG_STATUS_TO_FILE=1, keeps the full JSON in a file and prints about
 # 1,200 characters. Such a call now adds STATUS_DIGEST_CHARS to status_chars and to chars, and its full length to
@@ -703,6 +734,252 @@ def economy(st):
     side_put()
 
 
+LEAN_LANE_VOLATILE = ("last_planned_utc", "last_plan_result", "last_plan_run", "cooldown_until_utc")
+LEAN_ANGLE_VOLATILE = ("last_checked_utc", "last_result", "next_check_utc", "last_added")
+LEAN_PART_NAMES = ("lab", "stock", "strategy", "constraint", "methods", "lessons", "fallback", "rules")
+LEAN_PART_GATE = {"project-discover": "lab", "stock-batch": "stock"}
+
+
+def lean_on(d):
+    c = d.get("controller") if isinstance(d, dict) and isinstance(d.get("controller"), dict) else {}
+    ln = c.get("lean") if isinstance(c.get("lean"), dict) else {}
+    return bool(ln.get("enabled")) and os.environ.get("ESCG_LEAN") != "0"
+
+
+def lean_stable(d):
+    """The loop file without what a session writes about itself: its lock, its record, the wake notes, and the
+    times and results of its own looks (planning passes, sweep angles, lab sprints, empty explorations)."""
+    x = {k: v for k, v in d.items() if k not in ("last_run", "next_discovery", "controller", "planner")}
+    c = d.get("controller") if isinstance(d.get("controller"), dict) else {}
+    x["controller"] = {k: v for k, v in c.items() if k not in ("lock", "next", "next_discovery", "sessions", "monitor", "lean")}
+    pl = d.get("planner") if isinstance(d.get("planner"), dict) else {}
+    p2 = {k: v for k, v in pl.items()
+          if k not in ("log", "sweep_log", "evidence", "lanes", "angles", "project_discovery", "fallback", "stock",
+                       "next_discovery")}
+    p2["lanes"] = [({k: v for k, v in ln.items() if k not in LEAN_LANE_VOLATILE} if isinstance(ln, dict) else ln)
+                   for ln in (pl.get("lanes") or [])]
+    p2["angles"] = [({k: v for k, v in an.items() if k not in LEAN_ANGLE_VOLATILE} if isinstance(an, dict) else an)
+                    for an in (pl.get("angles") or [])]
+    pdc = pl.get("project_discovery") if isinstance(pl.get("project_discovery"), dict) else {}
+    p2["project_discovery"] = {k: v for k, v in pdc.items() if k not in ("lab", "log", "state")}
+    fb = pl.get("fallback") if isinstance(pl.get("fallback"), dict) else {}
+    p2["fallback"] = {k: v for k, v in fb.items() if k not in ("log", "empty_streak", "last_conclusion", "exhausted_until_utc")}
+    sk = pl.get("stock") if isinstance(pl.get("stock"), dict) else {}
+    p2["stock"] = {k: v for k, v in sk.items() if k != "log"}
+    x["planner"] = p2
+    return x
+
+
+def evidence_fp(d):
+    """One code for everything on record apart from a session's own bookkeeping, and its parts by name (so that a
+    change can be named): every file beside the loop file by content, and the loop file's stable part."""
+    target = os.path.abspath(CTX.get("loop") or "ops/esc-tour-loop.json")
+    root = os.path.dirname(target)
+    acc, parts = {}, {}
+    for dp, dns, fns in os.walk(root):
+        dns[:] = sorted(n for n in dns if n != "__pycache__" and not n.startswith(".git"))
+        for fn in sorted(fns):
+            p_ = os.path.join(dp, fn)
+            if fn.endswith(".pyc") or os.path.abspath(p_) == target:
+                continue
+            rel = os.path.relpath(p_, root).replace(os.sep, "/")
+            try:
+                with open(p_, "rb") as fh:
+                    dg = hashlib.sha1(fh.read()).hexdigest()
+            except OSError:
+                dg = "unreadable"
+            acc.setdefault(rel.split("/")[0], hashlib.sha1()).update((rel + "\0" + dg + "\n").encode("utf-8"))
+    for k, h in acc.items():
+        parts[k] = h.hexdigest()[:12]
+    st_ = lean_stable(d)
+    for k in sorted(st_):
+        if k in ("controller", "planner") and isinstance(st_[k], dict):
+            for k2 in sorted(st_[k]):
+                parts["loop:%s/%s" % (k, k2)] = digest(st_[k][k2])
+        else:
+            parts["loop:" + k] = digest(st_[k])
+    return digest(parts), parts
+
+
+def ev_view(d, now):
+    """The evidence record as it holds for the records on file now: (record, what moved). The stored record stands
+    only while its code is the code of today's records; otherwise a fresh one starts and names what moved.
+    Read only; once per call of the helper."""
+    if CTX.get("ev") is not None:
+        return CTX["ev"]
+    fp, parts = evidence_fp(d)
+    pl = d.get("planner") if isinstance(d.get("planner"), dict) else {}
+    old = pl.get("evidence") if isinstance(pl.get("evidence"), dict) else {}
+    if old.get("fp") == fp:
+        e, moved = old, []
+    else:
+        op = old.get("parts") if isinstance(old.get("parts"), dict) else None
+        moved = (sorted(k for k in set(parts) | set(op) if op.get(k) != parts.get(k)) if op else ["(no earlier record)"])
+        e = {"fp": fp, "parts": parts, "since_utc": fmt(now), "moved": moved[:24], "lanes_empty": {}, "stop": None,
+             "epoch": int(old.get("epoch") or 0) + 1}
+    CTX["ev"] = (e, moved)
+    return CTX["ev"]
+
+
+def ev_store(d, now):
+    """For a command that writes: put the record that holds now into the loop file and return it."""
+    e, _ = ev_view(d, now)
+    d.setdefault("planner", {})["evidence"] = e
+    return e
+
+
+def lean_lanes_covered(d):
+    """Lanes planned today (Chicago) with nothing added, on exactly the records now on file: {lane: utc}.
+    Empty without the switch."""
+    if not lean_on(d) or CTX.get("now") is None:
+        return {}
+    try:
+        got = ev_view(d, CTX["now"])[0].get("lanes_empty")
+        day = str(chicago_date(CTX["now"]))
+        return {k: v for k, v in (got or {}).items()
+                if parse_ts(v) is not None and str(chicago_date(parse_ts(v))) == day} if isinstance(got, dict) else {}
+    except Exception:
+        return {}
+
+
+def lean_stop_today(d, now):
+    """A full stop statement made today (Chicago) on exactly the records now on file, or None."""
+    if not lean_on(d):
+        return None
+    try:
+        e, _ = ev_view(d, now)
+        s_ = e.get("stop") if isinstance(e.get("stop"), dict) else None
+        if not s_ or s_.get("day") != str(chicago_date(now)) or not isinstance(s_.get("open"), dict):
+            return None
+        return {"run": s_.get("run"), "utc": s_.get("utc"), "open": s_["open"], "constraint": s_.get("constraint"),
+                "since_utc": e.get("since_utc")}
+    except Exception:
+        return None
+
+
+def lean_stop_ref(d, now, kinds, need_constraint=False):
+    """That statement, when it answers for every kind of work open now (and carries the constraint part if needed)."""
+    s_ = lean_stop_today(d, now)
+    if not s_ or any(k_ not in s_["open"] for k_ in kinds):
+        return None
+    if need_constraint and not isinstance(s_.get("constraint"), dict):
+        return None
+    return s_
+
+
+def lean_part(name, st, d, now):
+    pl = d.get("planner") if isinstance(d.get("planner"), dict) else {}
+    if name == "lab":
+        pdv = st.get("project_discovery") if isinstance(st.get("project_discovery"), dict) else {}
+        pdc = pl.get("project_discovery") if isinstance(pl.get("project_discovery"), dict) else {}
+        first = next((l for l in pd_lenses(pdc) if l.get("id") == ((pdv.get("lenses_due") or [None])[0])), None)
+        return {"how": pdv.get("how") or (pdc.get("how") if isinstance(pdc.get("how"), str) and pdc.get("how").strip() else PD_HOW),
+                "lens": pdv.get("lens") or ({"id": first["id"], "name": first.get("name"), "evidence": first.get("evidence"),
+                                             "question": first.get("question")} if first else None),
+                "lenses_due": pdv.get("lenses_due"), "beyond_cadence": pdv.get("beyond_cadence"), "lab": pdv.get("lab"),
+                "recent": pdv.get("recent")}
+    if name == "stock":
+        return {"stock": st.get("stock")}
+    if name == "strategy":
+        return {"brief": strategy_brief(d, now), "review_due": (st.get("strategy") or {}).get("review_due")}
+    if name == "methods":
+        im_ = pl.get("improve") if isinstance(pl.get("improve"), dict) else {}
+        return {"methods": [str(m_.get("text")) for m_ in (im_.get("methods") or [])
+                            if isinstance(m_, dict) and m_.get("text")][-METHODS_MAX:]}
+    if name == "lessons":
+        return {"lessons": lessons_brief()}
+    if name == "fallback":
+        return {"fallback": st.get("fallback")}
+    if name == "rules":
+        return {"rules": st.get("addenda")}
+    return None
+
+
+def lean_first_status(st, d, now, path, kinds):
+    """v5.3: what a session's first status prints while controller/lean/enabled is true: the whole status, with the
+    standing texts of steps this session may not reach replaced by the command that prints them.
+    Returns (status, what moved, parts printed here)."""
+    size = lambda v: len(json.dumps(v, ensure_ascii=False))
+    e, moved = ev_view(d, now)
+    stood = lean_stop_today(d, now)
+    missing = [k_ for k_ in kinds if not stood or k_ not in stood["open"]]
+    stands = stood
+    if [k_ for k_ in missing if k_ != "sweep angles"]:
+        stood = None        # work is open that the statement does not answer for: printed as for moved records
+    ready = [t for t in (st.get("ready") or []) if isinstance(t, dict)]
+    pdv = st.get("project_discovery") if isinstance(st.get("project_discovery"), dict) else {}
+    sprint = bool(pdv.get("due")) and not ready and not bool((st.get("package") or {}).get("due"))
+    shown = ["rules", "methods", "lessons", "fallback", "constraint", "strategy"]
+    o = {"lean": "This first status leaves out two standing texts until their step is reached: the stock's rules "
+                 "(`part stock`, before a stock batch) and, when tasks are ready or the package is due, the lab's text "
+                 "(`part lab`, before a sprint); each is python3 ops/loopctl.py part NAME --run <RUN>. Nothing else is "
+                 "shortened. The whole status is in %s (read a field with python3 -c); for one standing text again use "
+                 "`part NAME` (lab, stock, strategy, constraint, methods, lessons, fallback, rules), not `status --full`."
+                 % (path or "no file (it could not be written): use `status --full`"),
+         "records": ({"unchanged_since": e.get("since_utc"),
+                      "note": "nothing on record has moved since then apart from sessions' own bookkeeping"}
+                     if not moved else
+                     {"moved_since_the_last_session_wrote": moved[:16],
+                      "note": "a name is a file or folder of ops/, or a part of the loop file (loop:...); read what moved first"})}
+    if stood:
+        o["unchanged_records"] = {
+            "statement_of": stood["run"], "made_utc": stood["utc"], "records_unchanged_since": stood["since_utc"],
+            "it_concluded": stood["open"],
+            "worthwhile_when": (stood.get("constraint") or {}).get("worthwhile_when") if isinstance(stood.get("constraint"), dict) else None,
+            "read": "A full stop statement was made today on exactly the records now on file, and no work is open that it "
+                    "does not answer for%s. it_concluded is that session's judgment, not a rule: you need not derive it "
+                    "again, and you are free to judge otherwise. Take the timed looks that are due and your own look (the "
+                    "lab's lens, or a better question of your own); work you judge worthwhile is done as always. If "
+                    "nothing is, close by reference (closing_without_work)."
+                    % (" except a sweep angle that is due" if missing else "")}
+    for k, v in st.items():
+        if k == "stock" and isinstance(v, dict):
+            v = {**{kk: vv for kk, vv in v.items() if kk not in ("how", "used_up")},
+                 "how": "`part stock` prints the stock's rules and the classes used up (%d characters): print it before a "
+                        "stock batch (stock-batch asks for it)" % (size(v.get("how")) + size(v.get("used_up")))}
+        elif k == "project_discovery" and isinstance(v, dict):
+            if sprint and v.get("how"):
+                shown.append("lab")
+            else:
+                ln_ = v.get("lens") if isinstance(v.get("lens"), dict) else {}
+                v = {**v, "how": "`part lab` prints the lab's text, the lens and the last results: print it before a sprint "
+                                 "(project-discover asks for it)",
+                     "lens": ({"id": ln_.get("id"), "name": ln_.get("name")} if ln_ else v.get("lens")),
+                     "recent": [{"utc": r_.get("utc"), "lens": r_.get("lens"), "project": r_.get("project"),
+                                 "result": short(r_.get("result") or "", 140)}
+                                for r_ in (v.get("recent") or []) if isinstance(r_, dict)]}
+        elif k == "public_repository" and isinstance(v, dict):
+            v = {**v, "refused_most_often": "a sentence that says who decided, approved, asked for or has not answered something, "
+                                            "and words about earning. Name the row instead ('waits for a decision, row rec...'); "
+                                            "'held for the owner' and 'needs owner approval' pass."}
+        o[k] = v
+    if stood and not missing:
+        how = {"by_reference": "The statement of %s (%s) answers for every kind of work open now. After your own look, close "
+                               "with --stop-reason no-worthwhile-work, --considered '<what THIS session looked at and what it "
+                               "showed, at least %d characters>' and --resume-when, WITHOUT --stop-file: the statement is kept "
+                               "by reference. Do not print the constraint again for it." % (stood["run"], stood["utc"], STOP_WHY_MIN)}
+    elif stood:
+        how = {"by_reference_after_the_sweep": "The statement of %s (%s) stands on these records; a sweep angle is due that it "
+                                               "does not answer for. Do the sweep; then, if nothing is worth doing, close with "
+                                               "--stop-reason no-worthwhile-work, --considered '<what THIS session looked at "
+                                               "and what it showed, at least %d characters>' and --resume-when, WITHOUT "
+                                               "--stop-file: the close refers to the statement by itself and says so if it cannot."
+                                               % (stood["run"], stood["utc"], STOP_WHY_MIN)}
+    elif stands:
+        how = {"work_first": "A stop statement of today (%s) stands on these records, but work is open that it does not "
+                             "answer for: %s. That work comes first. A later close for lack of work without --stop-file "
+                             "refers to the statement if nothing else is open, and says so if it cannot."
+                             % (stands["utc"], ", ".join(k_ for k_ in missing if k_ != "sweep angles"))}
+    else:
+        how = {"full_statement": "The first close for lack of work today on these records carries the stop statement. "
+                                 "`python3 ops/loopctl.py stop-template --run <RUN>` prints its exact shape and the kinds it "
+                                 "answers for: write the file once and pass --stop-file at the first close."}
+    o["closing_without_work"] = {"open_work_a_statement_answers_for": kinds, **how,
+                                 "every_other_gate_stands": "the session's own lab look, the package, the frontier and the "
+                                                            "list of 21 Dec are asked for as before"}
+    return o, moved, shown
+
+
 def save(path, data):
     try:
         account(data)
@@ -1042,6 +1319,7 @@ def plan_view(d, now, pipeline):
     merged_in_ = (ints_(pk20_.get("contains")) | ints_([pk20_.get("pr"), pk20_.get("batch"), pk20_.get("accuracy")])) if (m20_ and c20_ and m20_ >= c20_) else set()
     superseded_, held_ = ints_(pk20_.get("superseded")), ints_(pk20_.get("excluded"))
     lanes = []
+    lean_cov_ = lean_lanes_covered(d)        # v5.3: {lane: utc}; empty without the switch
     for ln in sorted(pl.get("lanes") or [], key=lambda x: (x.get("order", 99), str(x.get("id")))):
         lid = ln.get("id")
         waiting = sum(1 for t in queue if t.get("status") == WAIT_OWNER and lane_of(t) == lid)
@@ -1062,6 +1340,7 @@ def plan_view(d, now, pipeline):
         limit = int(ln.get("owner_wip_limit", 3))
         cool, cooling = None, False        # v5.0: no planning cooldown (owner, 17 Dec 2026)
         mine_ = bool(holder_) and ln.get("last_plan_run") == holder_
+        cov_ = lean_cov_.get(lid)        # v5.3
         live = sum(1 for t in queue if t.get("status") in (READY, WAIT_DATA) and lane_of(t) == lid)
         # v5.1 (owner, 18 Dec 2026: no eligibility barrier he did not authorize): the limit of items waiting on a merge
         # was the supervising session's (27 Nov) and stood in no list of 17 Dec. It closes nothing any more:
@@ -1071,7 +1350,8 @@ def plan_view(d, now, pipeline):
                       "saturated": False, "unshipped": wip_shown, "cooling_until": fmt(cool) if cooling else None,
                       **({"unshipped_prs": waits_} if waits_ else {}), **({"held_for_owner_prs": held_here_} if held_here_ else {}),
                       "live_tasks": live, "last_planned_utc": ln.get("last_planned_utc") or None,
-                      "plannable": bool(ln.get("enabled", True)) and not mine_,
+                      "plannable": bool(ln.get("enabled", True)) and not mine_ and not cov_,
+                      **({"planned_with_nothing_added_on_these_records": cov_} if cov_ else {}),
                       "planned_this_session": mine_,
                       "_cool": cool if cooling else None})
     plannable = [x["id"] for x in lanes if x["plannable"]]
@@ -3125,6 +3405,58 @@ def main():
         sys.stdout.write(page_)
         sys.exit(0)
 
+    if cmd == "part":
+        namep_ = (args[0] if args else "").strip().lower()
+        if namep_ not in LEAN_PART_NAMES:
+            out({"parts": list(LEAN_PART_NAMES), "how": "python3 ops/loopctl.py part NAME --run <RUN> prints one; "
+                                                        "`constraint` prints every text of the constraint, `status --full` "
+                                                        "the whole status"}, 0 if not namep_ else 2)
+        runp_ = a.run or holder_ or None
+        stp_ = compute(d, now, a.monitor_hours, runp_)
+        objp_ = ({"constraint": constraint_view(d, now, a.cloud, runp_)} if namep_ == "constraint"
+                 else lean_part(namep_, stp_, d, now))
+        sdp_ = side_get()
+        if not isinstance(sdp_.get("parts"), dict):
+            sdp_["parts"] = {}
+        sdp_["parts"][namep_] = fmt(now)
+        side_put()
+        out({"part": namep_, **(objp_ or {})})
+    if cmd == "stop-template":
+        runt_ = a.run or holder_ or None
+        stt_ = compute(d, now, a.monitor_hours, runt_)
+        kindst_ = open_kinds(stt_)
+        needt_ = bool(constraint_view(d, now, "", runt_, mode="brief"))
+        stoodt_ = lean_stop_today(d, now)
+        reft_ = lean_stop_ref(d, now, kindst_, needt_)
+        out({"open_work": eligible_work(stt_), "kinds_the_statement_answers_for": kindst_,
+             "by_reference": ({"possible": True, "statement_of": reft_["run"], "made_utc": reft_["utc"],
+                               "how": "close with --stop-reason no-worthwhile-work and --considered '<what this session "
+                                      "looked at and what it showed, at least %d characters>', without --stop-file" % STOP_WHY_MIN}
+                              if reft_ else
+                              {"possible": False,
+                               "why": ("the statement of %s stands on these records but does not answer for: %s"
+                                       % (stoodt_["utc"], ", ".join(k_ for k_ in kindst_ if k_ not in stoodt_["open"]) or "the constraint part")
+                                       if stoodt_ else "no full statement was made today on exactly the records now on file")}),
+             "stop_file_shape": {"reconsidered": "<what holds the business back today by the numbers, and which other approaches "
+                                                 "you weighed; at least %d characters>" % STOP_RECONSIDERED_MIN,
+                                 "open": {k_: {"basis": " | ".join(STOP_BASES), "why": "<at least %d characters>" % STOP_WHY_MIN}
+                                          for k_ in kindst_},
+                                 **({"constraint": {k_: "<at least %d characters>" % m_ for k_, m_ in STOP_CONSTRAINT_MIN}}
+                                    if needt_ else {})},
+             "the_five_reasons": STOP_BASES_MEAN,
+             "note": "a statement of judgment: no count, no minutes; a short true one is better than a padded one. "
+                     "Nothing of a private kind goes into it: name a private row by its id. The constraint, its plays and "
+                     "the numbers are in your first status (`part constraint` prints them again); `constraint` prints every "
+                     "text, about 27,000 characters: only where you need a play's full evidence."})
+    if cmd in LEAN_PART_GATE and lean_on(d) and CTX.get("sid"):
+        sdg_ = side_get()
+        needp_ = LEAN_PART_GATE[cmd]
+        if sdg_.get("lean_first") and needp_ not in (sdg_.get("parts") if isinstance(sdg_.get("parts"), dict) else {}):
+            out({"refused": True, "wrote": "nothing",
+                 "reason": "PRINT THE PART FIRST: this session's first status left out the text for this step. Print it "
+                           "with python3 ops/loopctl.py part %s --run <RUN>, check what you have done or are about to do "
+                           "against it, then repeat this command." % needp_,
+                 "parts": [needp_]}, 7)
     if cmd in ANNEX_GATED and session_core() >= 5:
         miss_ = [n_ for n_ in annex_needed(cmd, args, d, a.built) if n_ not in annexes_read()]
         if miss_:
@@ -3194,6 +3526,27 @@ def main():
         if public_is_open():
             st["public_repository"] = PUBLIC_NOTE
         economy(st)
+        sdl_ = side_get()
+        if (lean_on(d) and CTX.get("sid") and not CTX.get("full") and os.environ.get("ESCG_STATUS_TO_FILE") != "1"
+                and int(sdl_.get("status_calls") or 0) == 0):
+            # v5.3: the first status of a session, lean. The whole status goes to the status file.
+            pathl_ = os.environ.get("ESCG_STATUS_FILE") or "/tmp/status.json"
+            try:
+                with open(pathl_, "w", encoding="utf-8") as fh_:
+                    json.dump(st, fh_, ensure_ascii=False, indent=1)
+            except OSError:
+                pathl_ = None
+            lv_, movedl_, shownl_ = lean_first_status(st, d, now, pathl_,
+                                                      open_kinds(compute(d, now, a.monitor_hours, a.run or None)))
+            sdl_["lean_first"] = True
+            sdl_["lean_first_chars"] = len(json.dumps(lv_, indent=1, ensure_ascii=False))
+            sdl_["lean_moved"] = movedl_[:12]
+            if not isinstance(sdl_.get("parts"), dict):
+                sdl_["parts"] = {}
+            for p_ in shownl_:
+                sdl_["parts"].setdefault(p_, fmt(now))
+            side_put()
+            out(lv_)
         sd2_ = side_get()
         if (CTX.get("sid") and not CTX.get("full") and int(sd2_.get("status_calls") or 0) >= 1
                 and os.environ.get("ESCG_STATUS_TO_FILE") != "1"):
@@ -3208,6 +3561,9 @@ def main():
                 cb_ = constraint_view(d, now, a.cloud, a.run or holder_ or None, mode="brief")
                 if cb_:
                     dg_ = dict([("constraint", cb_)] + list(dg_.items()))
+                if lean_on(d):
+                    dg_["one_text"] = ("python3 ops/loopctl.py part NAME prints one standing text (lab, stock, strategy, "
+                                       "constraint, methods, lessons, fallback, rules): use it instead of status --full")
                 if public_is_open():
                     dg_["public_repository"] = ("readable by anyone: nothing of a private kind is written here (the "
                                                 "first status of the session has the list); before every push: "
@@ -3336,8 +3692,15 @@ def main():
         log = pl.setdefault("log", [])
         log.insert(0, "%s %s +%d: %s" % (fmt(now), args[0], max(0, a.added), short(a.result or "", 160)))
         del log[40:]
+        lean_rec_ = False
+        if lean_on(d):
+            ev3_ = ev_store(d, now)        # v5.3: the record that holds for the records now on file
+            if max(0, a.added) == 0:
+                ev3_.setdefault("lanes_empty", {})[args[0]] = fmt(now)
+                lean_rec_ = True
         save(target, d)
-        out({"lane": args[0], "added": a.added, "cooldown_until_utc": ln["cooldown_until_utc"] or None})
+        out({"lane": args[0], "added": a.added, "cooldown_until_utc": ln["cooldown_until_utc"] or None,
+             **({"not_offered_again_today_until_a_record_moves": True} if lean_rec_ else {})})
 
     if cmd == "show":
         want = args[0]
@@ -4489,6 +4852,9 @@ def main():
         pre_stop_ok_ = False
         if a.stop_reason in NO_WORK_REASONS and a.stop_file:
             pre_stop_ok_ = not stop_statement(a.stop_file, open_kinds(st))[1]
+        elif (a.stop_reason in NO_WORK_REASONS and len((a.considered or "").strip()) >= STOP_WHY_MIN
+              and lean_stop_ref(d, now, open_kinds(st))):
+            pre_stop_ok_ = True        # v5.3: the statement made today on these records answers for the stock as well
         tried_ = sum(1 for e_ in ((pl.get("stock") or {}).get("log") or [])
                      if isinstance(e_, dict) and e_.get("run") == run and e_.get("empty"))
         stock0_ = c["lock"].get("stock_ready_start") if c["lock"].get("holder") == run else None
@@ -4512,7 +4878,8 @@ def main():
                            "Never pad the stock." % (st["stock"]["short_by"], st["stock"].get("per_weekday") or 50,
                                                     json.dumps(st["stock"].get("by_day")), st["stock"].get("fill_first"),
                                                     a.stop_reason, tried_),
-                 "stock": {k: st["stock"][k] for k in ("ready", "target", "short_by", "by_day", "fill_first", "by_class", "how")}}, 6)
+                 "stock": {k: (st["stock"][k] if not (k == "how" and lean_on(d)) else "`python3 ops/loopctl.py part stock` prints it")
+                           for k in ("ready", "target", "short_by", "by_day", "fill_first", "by_class", "how")}}, 6)
         # SIX OPEN (supervising session, 3 Dec 2026, on Joseph's standing yes of 2 Dec): sessions kept closing with
         # no-worthwhile-work and no open frontier question, so Make backed off for up to 4.4 hours while the usage
         # reserve had room (rolling 24 h 8.6 of 20 h on 3 Dec). ADD7 and LEARN.md ask for six open questions before
@@ -4600,7 +4967,9 @@ def main():
                            "is true (time, context-full, usage-limit, store-error, permission-refused)."
                            % (st["budget"].get("used_hours_24h"), st["budget"].get("limit_hours_per_day")),
                  "lens": st["project_discovery"]["lens"],
-                 "how": "project_discovery.how was printed at this session's first status (`status --full` prints it again)",
+                 "how": ("project_discovery.how was printed at this session's first status (`status --full` prints it again)"
+                         if not lean_on(d) else "the lab's text: `python3 ops/loopctl.py part lab` (it was printed with the first "
+                                                "status when a sprint was the likely work)"),
                  "lab": st["project_discovery"].get("lab")}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and not looked_ and not a.fallback_skipped.strip():
             out({"refused": True, "wrote": "nothing",
@@ -4611,8 +4980,9 @@ def main():
                            "says and record it with project-discover. If time, a usage limit, a store error or a "
                            "refused permission prevents it, repeat close with --fallback-skipped \"<the reason>\"; "
                            "if the session is out of time, close with --stop-reason time instead." % a.stop_reason,
-                 "lens": st["project_discovery"]["lens"], "how": st["project_discovery"]["how"],
-                 "recent": st["project_discovery"]["recent"]}, 6)
+                 "lens": st["project_discovery"]["lens"],
+                 "how": (st["project_discovery"]["how"] if not lean_on(d) else "`python3 ops/loopctl.py part lab` prints it"),
+                 "recent": (st["project_discovery"]["recent"] if not lean_on(d) else None)}, 6)
         # THE STOP STANDARD (v5.1; owner, 18 Dec 2026). While work is open, a close for lack of work says what was
         # reconsidered and, for each kind of open work, which of his five reasons holds today. It asks for a judgment in
         # writing, never for a further sprint, a count or minutes; the record keeps it, and `report` shows afterwards how
@@ -4623,6 +4993,29 @@ def main():
         if a.stop_reason in NO_WORK_REASONS and kinds_open:
             need_cn_ = bool(constraint_view(d, now, "", run, mode="brief"))
             stop_rec, problems_ = stop_statement(a.stop_file, kinds_open, need_cn_)
+            ref7_ = lean_stop_ref(d, now, kinds_open, need_cn_) if (problems_ and not a.stop_file) else None
+            st7_ = lean_stop_today(d, now) if (problems_ and not a.stop_file) else None
+            if ref7_ and len((a.considered or "").strip()) >= STOP_WHY_MIN:
+                # v5.3: no record has moved since a full statement of today; it stands, and this session adds its own look
+                stop_rec = {"by_reference": ref7_["run"], "of_utc": ref7_["utc"], "records_unchanged_since": ref7_["since_utc"],
+                            "reconsidered": short("No record has moved since the statement of %s (%s); it stands. This session: %s"
+                                                  % (ref7_["run"], ref7_["utc"], (a.considered or "").strip()), 700),
+                            "open": {k_: ref7_["open"][k_] for k_ in kinds_open},
+                            **({"constraint": ref7_["constraint"]} if need_cn_ else {})}
+                problems_ = []
+            if problems_ and lean_on(d) and not a.stop_file:
+                out({"refused": True, "wrote": "nothing",
+                     "reason": "THE STOP STANDARD: a close for lack of work, while work is open, carries a stop statement, "
+                               "and none made today on exactly the records now on file answers for every kind of work "
+                               "open now. `python3 ops/loopctl.py stop-template --run <RUN>` prints its shape and the kinds; "
+                               "write the file and repeat the close with --stop-file FILE. (If a statement of today stands "
+                               "and this close only lacked --considered, give it: what this session looked at and what it "
+                               "showed, at least %d characters.) If you see open work with real expected value while "
+                               "writing it, do that instead of closing." % STOP_WHY_MIN,
+                     "open_work": eligible_work(st), "problems": problems_,
+                     "statement_of_today": ({"made_utc": st7_["utc"],
+                                             "does_not_answer_for": [k_ for k_ in kinds_open if k_ not in st7_["open"]]}
+                                            if st7_ else None)}, 6)
             if problems_:
                 out({"refused": True, "wrote": "nothing",
                      "reason": "THE STOP STANDARD (owner, 18 Dec 2026): 'An empty queue, completed assignment, unsuccessful "
@@ -4866,6 +5259,12 @@ def main():
                                                         (c["lock"].get("deliverables") or []) if c["lock"].get("holder") == run else [],
                                                         a.done, a.changed),
                                  "stop": stop_rec,
+                                 **({"lean": {"first_status": bool(sd_.get("lean_first")),
+                                              "first_status_chars": int(sd_.get("lean_first_chars") or 0),
+                                              "parts": sorted(sd_.get("parts").keys()) if isinstance(sd_.get("parts"), dict) else [],
+                                              "records_moved": list(sd_.get("lean_moved") or [])[:12],
+                                              "stop_by_reference": bool(isinstance(stop_rec, dict) and stop_rec.get("by_reference"))}}
+                                    if lean_on(d) else {}),
                                  "considered": short(a.considered, 700), "resume_when": short(a.resume_when, 240),
                                  "sweep_due_left": [x["id"] for x in st["sweep"]["due"]],
                                  "sessions_24h": sessions_24h,
@@ -4895,6 +5294,12 @@ def main():
                                  "next_work": next_work,
                                  "discovery_room": bool(st["fallback"]["room"])})
         del c["sessions"][80:]
+        if lean_on(d):
+            ev12_ = ev_store(d, now)        # v5.3: the record that holds for the records now on file
+            if (a.stop_reason in NO_WORK_REASONS and isinstance(stop_rec, dict) and not stop_rec.get("by_reference")
+                    and isinstance(stop_rec.get("open"), dict)):
+                ev12_["stop"] = {"run": run, "utc": fmt(now), "day": str(chicago_date(now)), "open": stop_rec["open"],
+                                 "constraint": stop_rec.get("constraint")}
         if c["lock"].get("holder") in ("", run):
             c["lock"] = {"holder": "", "utc": ""}
         c["next"] = {"written_utc": fmt(now), "eligible_now": st["eligible"], "next_due": st["next_due"]}
