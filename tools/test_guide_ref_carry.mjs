@@ -121,10 +121,27 @@ const TOUR = 'a[href^="/?tour=independent"]';
   const v = await open(MEDICARE + "?ref=em-niles-1120");
   const g = await follow(v, 'main a[href="/guides/assisted-living-cost-illinois/"]');
   check("guide-to-guide link keeps ref", g.searchParams.get("ref") === "em-niles-1120", g.pathname + g.search);
-  const t = await v.page.$(TOUR) ? await follow(v, TOUR) : await follow(v, 'a[href^="/#assessment"]');
+  /* 28 Dec 2026: the navigation's button leads to the request for help, so the fallback is the guide's own button to the questions. */
+  const t = await v.page.$(TOUR) ? await follow(v, TOUR) : await follow(v, 'main a.btn--primary[href^="/#assessment"]');
   check("second guide's homepage link keeps ref", t.searchParams.get("ref") === "em-niles-1120", t.search + t.hash);
   check("homepage landing counted as em-niles-1120", v.landed[0] === "em-niles-1120", JSON.stringify(v.landed));
   await v.ctx.close();
+}
+
+/* 5b. 28 Dec 2026: the navigation's button and the strap lead to the request for help, and keep the tag. */
+{
+  const v = await open(MEDICARE + "?ref=em-niles-1120");
+  const n = await follow(v, ".nav__cta");
+  check("the navigation's button leads to the request for help and keeps ref", n.pathname === "/help/" && n.searchParams.get("ref") === "em-niles-1120", n.pathname + n.search);
+  await v.ctx.close();
+  const w = await open(MEDICARE + "?ref=em-niles-1120");
+  const st = await follow(w, ".strap a");
+  check("the strap leads to the request for help and keeps ref", st.pathname === "/help/" && st.searchParams.get("ref") === "em-niles-1120", st.pathname + st.search);
+  await w.ctx.close();
+  const d = await open(MEDICARE);
+  const dn = await follow(d, ".strap a");
+  check("a direct guide visit adds no ref to the request for help", dn.pathname === "/help/" && !dn.searchParams.has("ref"), dn.pathname + dn.search);
+  await d.ctx.close();
 }
 
 /* 6. A link that already carries a tag is not overwritten; the PDF and

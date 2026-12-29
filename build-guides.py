@@ -37664,13 +37664,14 @@ HEAD = """<!DOCTYPE html>
         <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
         Menu
       </button>
-      <a class="nav__cta" href="/#assessment"><span class="nav__cta-long">Which care fits?</span><span class="nav__cta-short">6 questions</span></a>
+      <a class="nav__cta" href="/help/"><span class="nav__cta-long">Help me find a place</span><span class="nav__cta-short">Find a place</span></a>
     </div>
   </div>
   <div class="nav__menu" id="navMenu" hidden>
     <div class="wrap">
       <a href="/">Home</a>
       <a href="/senior-living-evanston/">Senior living in Evanston</a>
+      <a href="/help/">Help finding a community</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav">Paying for care</a>
       <a href="/#tour">Tour questions</a>
@@ -39341,10 +39342,14 @@ FIND_DEFAULT = ("Looking for a place in Evanston?",
 
 
 MAIN_OPEN = '<main class="band" id="main">'
+# 28 Dec 2026: the strap leads to the request for help (/help/), where a
+# reader says what is needed and sees every licensed place that fits. The
+# next step under the short answer still leads to the Evanston list.
+HELP_HREF = "/help/"
 STRAP = ('<aside class="strap" aria-label="What this site is for">'
-         '<a href="%s"><strong>Find senior living in Evanston.</strong> '
-         'Start with the kind of care '
-         '<span aria-hidden="true">&rarr;</span></a></aside>\n' % HUB_HREF)
+         '<a href="%s"><strong>Looking for senior living near Evanston?</strong> '
+         'See every licensed place that fits your needs '
+         '<span aria-hidden="true">&rarr;</span></a></aside>\n' % HELP_HREF)
 
 
 def find_line(g):
@@ -39355,12 +39360,15 @@ def find_line(g):
 
 def closing_find_block(g):
     return ('<section class="res__block">\n'
-            '<h2 class="res__h">Looking at senior living in Evanston?</h2>\n'
-            '<p>One page sorts senior living in Evanston by kind of care: where '
-            'the public list is for each, this guide&rsquo;s own page on it, '
-            'and what to check before a visit. No sign-up.</p>\n'
-            '<p><a href="%s">Senior living in Evanston, by kind of care</a></p>\n'
-            '</section>\n' % HUB_HREF)
+            '<h2 class="res__h">Looking at senior living near Evanston?</h2>\n'
+            '<p>Say which towns, what kind of care and what monthly range. You '
+            'see every licensed place that fits, with what the State&rsquo;s '
+            'record shows and the starting price each one prints. Free, no '
+            'name, no calls.</p>\n'
+            '<p><a href="%s">See the places that fit</a></p>\n'
+            '<p>Or look at <a href="%s">senior living in Evanston, by kind of '
+            'care</a>.</p>\n'
+            '</section>\n' % (HELP_HREF, HUB_HREF))
 
 
 # Guides that get a named next step under the short answer, with the ref
@@ -40956,6 +40964,11 @@ SOURCING_BODY = [
         "sourced pages and the public office&rsquo;s own page, and it names "
         "the office to confirm with. A question the tools should not answer "
         "goes to the author.</p>",
+        '<p>The answer to a <a href="/help/">request for help finding a '
+        "community</a> is put together automatically from records that AI tools "
+        "read beforehand, each fact twice: the State&rsquo;s record and each "
+        "place&rsquo;s own site. It lists every licensed place that fits and "
+        "ranks none.</p>",
     ]),
     ("Where the facts come from", [
         "<p>Every figure, deadline and eligibility rule in a guide comes from a "
@@ -41036,7 +41049,7 @@ FULL_DISCLOSURE = (
     '<section class="res__block" id="disclosure">\n<h2 class="res__h">Disclosure</h2>\n'
     '<p>Joseph Gonzales, the author of this guide, works at Westminster Place, a '
     'senior living community in Evanston. The organization that runs it also runs '
-    'Ten Twenty Grove in Evanston.</p>\n'
+    'Ten Twenty Grove in Evanston and Lake Forest Place in Lake Forest.</p>\n'
     '<ul class="res__list">\n'
     '<li>Every community of a kind is listed by the same rules: in alphabetical order, with '
     'the same facts from the same sources, without a ranking or a recommendation. '
@@ -41431,6 +41444,10 @@ def build_sitemap():
     # 25 Dec 2026, front-door proposal: the page of every Evanston community.
     # Its date is the day its records were last read (data/evanston-communities.json).
     urls.append((SITE + "/senior-living-evanston/", "0.9", "monthly", "2026-12-28"))
+    if os.path.isfile("help/index.html"):
+        urls.append((SITE + "/help/", "0.9", "monthly", "2026-12-28"))
+    if os.path.isfile("senior-living-prices/index.html"):
+        urls.append((SITE + "/senior-living-prices/", "0.8", "monthly", "2026-12-28"))
     # The record pages of the licensed assisted living places; the date is the
     # day the State's record was read (data/evanston-records.json).
     urls += [(SITE + "/" + p[:-len("index.html")], "0.6", "monthly", "2026-12-28") for p in RECORD_PAGES]
@@ -41492,7 +41509,11 @@ SHARED_ASSETS = ["styles.css", "app.js", "assessment.js", "nav.js",
                  "assisted-living-evanston/index.html",
                  # 25 Dec 2026, front-door proposal (owner's review): the page
                  # of every Evanston community, written by tools/build_hub.py.
-                 "senior-living-evanston/index.html"]
+                 "senior-living-evanston/index.html",
+                 # the request for help and its script (tools/build_help.mjs)
+                 "help/index.html", "help.js",
+                 # what each place prints about its price (tools/build_prices.mjs)
+                 "senior-living-prices/index.html"]
 # 28 Dec 2026: one page per licensed assisted living place in Evanston,
 # written by tools/build_records.py from data/evanston-records.json.
 RECORD_PAGES = (["senior-living-evanston/%s/index.html" % p["slug"] for p in
@@ -41544,7 +41565,8 @@ def write_beacons():
     and nobody has to remember."""
     src = (io.open("app.js", encoding="utf-8").read() + "\n" +
            io.open("paying-nav.js", encoding="utf-8").read() + "\n" +
-           io.open("nav.js", encoding="utf-8").read())
+           io.open("nav.js", encoding="utf-8").read() + "\n" +
+           (io.open("help.js", encoding="utf-8").read() if os.path.isfile("help.js") else ""))
     names = set(re.findall(r'"/t/([a-z0-9-]+)\.txt"', src))
     for lvl in BEACON_LEVELS:
         names.add("result-" + lvl)

@@ -34,6 +34,7 @@
    ============================================================ */
 
 import { purgeExpired, quarantineReport, DAYS } from "./retention.mjs";
+import { STORE as HELP_STORE, KEEP_DAYS as HELP_DAYS } from "./find-help.mjs";
 
 const STORE = "visit-attribution";
 
@@ -58,6 +59,9 @@ export default async () => {
 
   const removed = await purgeExpired(ctx, STORE);
   const flagged = await quarantineReport(ctx, STORE);
+  /* The requests for help (/help/) have a store and a period of their own. */
+  const removedHelp = await purgeExpired(ctx, HELP_STORE, Date.now(), HELP_DAYS);
+  console.log("retention-daily: requests for help " + HELP_DAYS + "d, removed " + removedHelp.length);
 
   console.log("retention-daily: policy " + DAYS + "d, removed " +
     removed.length + ", flagged " + flagged.length);
@@ -76,6 +80,7 @@ export default async () => {
     ok: true,
     policyDays: DAYS,
     removed: removed.length,
+    removedHelpRequests: removedHelp.length,
     flaggedForReview: flagged.length
   }), { headers: { "content-type": "application/json" } });
 };

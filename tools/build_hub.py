@@ -82,13 +82,14 @@ NAV = """<nav class="nav" aria-label="Primary">
         <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
         Menu
       </button>
-      <a class="nav__cta" href="/#assessment"><span class="nav__cta-long">Which care fits?</span><span class="nav__cta-short">6 questions</span></a>
+      <a class="nav__cta" href="/help/"><span class="nav__cta-long">Help me find a place</span><span class="nav__cta-short">Find a place</span></a>
     </div>
   </div>
   <div class="nav__menu" id="navMenu" hidden>
     <div class="wrap">
       <a href="/">Home</a>
       <a href="/senior-living-evanston/">Senior living in Evanston</a>
+      <a href="/help/">Help finding a community</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav">Paying for care</a>
       <a href="/#tour">Tour questions</a>
@@ -372,6 +373,7 @@ def build():
 %(chips)s
     </nav>
     <p class="hub__key">Not sure which kind of care fits? <a href="/#assessment">Six questions, about two minutes</a>. No name, no email and no phone number.</p>
+    <p class="hub__key">Looking beyond Evanston too? <a href="/help/">See every licensed place that fits, in 17 towns</a>, with the prices they publish.</p>
     <p class="hub__key">* %(said)s Ten Twenty Grove has the same operator. %(full)s</p>
 
 %(sections)s

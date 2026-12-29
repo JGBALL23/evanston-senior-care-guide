@@ -1553,7 +1553,7 @@ check("the removal section names the guide's own public address",
     flatT.indexOf("A tag names the link, not you") !== -1 &&
     flatT.indexOf("tells us that someone followed the link in that particular email, which we know we sent to a particular recipient, but not who followed it") !== -1);
   check("the notice says the note travels in the links, sits in the host's log, and nothing is stored in the browser",
-    flatT.indexOf("When you go from a guide, or from the Evanston list and its record pages, to the home page or to another of these pages, or follow the home page&rsquo;s own links to its steps") !== -1 &&
+    flatT.indexOf("When you go from a guide, from the Evanston list and its record pages, from the page of printed prices or from the request for help, to the home page or to another of these pages, or follow the home page&rsquo;s own links to its steps or to the request for help") !== -1 &&
     flatT.indexOf("a tag, or the name of the site that sent you") !== -1 &&
     flatT.indexOf("is carried in the address of that link") !== -1 &&
     flatT.indexOf("One kind of link is different: a guide&rsquo;s link to the questions already carries a tag naming that guide.") !== -1 &&
@@ -1586,7 +1586,7 @@ check("the removal section names the guide's own public address",
     ownTagged.length >= 52 &&
     ownTagged.every((h) => /^href="\/\?ref=g-[a-z0-9-]+#assessment"$/.test(h)));
   check("no script of the site uses browser storage, as the notice says",
-    ["app.js", "nav.js", "paying-nav.js", "pay-plan.js", "guides.js", "assessment.js", "calc.js"]
+    ["app.js", "nav.js", "paying-nav.js", "pay-plan.js", "guides.js", "assessment.js", "calc.js", "help.js"]
       .every((f) => !/localStorage|sessionStorage|document\.cookie|indexedDB/.test(fsT.readFileSync(f, "utf8"))));
   /* Every beacon built with "?s=" + SOURCE carries the note. The notice's
      sentence must name each of those steps, so a step that starts carrying
@@ -1598,7 +1598,7 @@ check("the removal section names the guide's own public address",
     noted.join(",") === "checklist,completed,directFormView,landed,planSaved,planSubmit,planView,started,tourQuestions,wpSite",
     noted.join(","));
   check("the notice's sentence on those steps names the saved record",
-    flatT.indexOf("submit the form, when its record is saved, start or finish the payment navigator, click through to Westminster Place, or follow a link to a community&rsquo;s own site. That is the whole list.") !== -1);
+    flatT.indexOf("submit the form, when its record is saved, start or finish the payment navigator, click through to Westminster Place, follow a link to a community&rsquo;s own site, or take one of the six steps on the request for help. That is the whole list.") !== -1);
   /* 27 Dec 2026: opening the tour-inquiry form carries the note too (planView, and
      directFormView for an arrival by a tour link). The sentence names the step, in
      the order a visitor meets it. The confirmed-lead mark stays without a note. */
@@ -1622,8 +1622,8 @@ check("the removal section names the guide's own public address",
      the home page's own /? links (app.js) and, on guides and the search landing
      page, links to the home page or to a guide (nav.js). The notice names both. */
   check("the note is carried only where the notice says: the home page's /? links and guide-to-home or guide links",
-    appT.indexOf('closest(\'a[href^="/?"]\')') !== -1 &&
-    navT.indexOf('var LANDINGS = ["/guides/", "/assisted-living-evanston/", "/senior-living-evanston/"];') !== -1 &&
+    appT.indexOf('closest(\'a[href^="/?"], a[href^="/help/"]\')') !== -1 &&
+    navT.indexOf('var LANDINGS = ["/guides/", "/assisted-living-evanston/", "/senior-living-evanston/", "/senior-living-prices/", "/help/"];') !== -1 &&
     navT.indexOf('if (url.pathname !== "/" && !isLanding(url.pathname)) { return; }') !== -1);
   check("the notice says what the requests add to the host's log",
     flatT.indexOf("adds nothing to that log beyond the requests themselves, whose addresses name the step and can carry the one-word note of how you arrived") !== -1);
@@ -2467,8 +2467,10 @@ check("the form states what it needs in exchange",
   /needs your name, one way to reach you, and your tick on the box/
     .test(appSrcRaw));
 const homeRaw = fsW.readFileSync("index.html", "utf8");
-check("the homepage names the one place that asks for contact details",
-  /only part of this site that asks for contact details/.test(homeRaw) &&
+/* 28 Dec 2026: two places ask how to reach a visitor since the request for help
+   (/help/) exists. The home page names both, and which of them takes no name. */
+check("the homepage names the two places that ask how to reach a visitor",
+  /Two optional parts of this site ask how to reach you\. The\s+<a href="\/help\/">request for help finding a community<\/a> takes an email\s+address and no name\./.test(homeRaw) &&
   /nothing\s+is sent unless you tick its consent box/.test(homeRaw));
 /* 28 Dec 2026: the fork's second route leads to the list of places instead of
    the tour form, so neither route asks for anything. */
@@ -2580,7 +2582,7 @@ check("the two notification tails are mutually exclusive",
      or one of the names the build derives (result-<level>, the by-choice
      variant, the two audience choices). Anything else is a retired stage
      that still answers 200 to whoever enumerates the folder. */
-  const scripts = ["app.js", "paying-nav.js", "guides.js", "nav.js"]
+  const scripts = ["app.js", "paying-nav.js", "guides.js", "nav.js", "help.js"]
     .filter((f) => fs.existsSync(f)).map((f) => fs.readFileSync(f, "utf8")).join("\n");
   const callers = new Set((scripts.match(/["']\/t\/([a-z0-9_-]+)\.txt["']/g) || [])
     .map((m) => m.replace(/["']\/t\//, "").replace(/\.txt["']$/, "")));
@@ -2660,7 +2662,7 @@ check("the two notification tails are mutually exclusive",
   /* 4. Every sentence this pass rewrote names the organisation, as the
         consent has since 2026-10-26, not one of its departments. */
   const methodology = (home.match(
-    /there is exactly one place that asks you for anything[\s\S]*?<\/li>/) || [""])[0];
+    /two optional places ask you for something[\s\S]*?<\/li>/) || [""])[0];
   const cardWhat = (app.match(
     /<summary>what happens to an inquiry[\s\S]*?class="wp__why"/) || [""])[0];
   [["methodology item", methodology], ["result card", cardWhat],
@@ -3074,9 +3076,9 @@ check("the two notification tails are mutually exclusive",
   "assessment.js", "assisted-living-evanston", "build-guides.py", "build-visual-proposal.py", "calc.js",
   "certs", "check-citations.sh", "check-guides.js", "check-mobile-nav.py", "claim-audit.mjs", "data",
   "diagrams.py", "favicon-180.png", "favicon-32.png", "favicon-512.png", "favicon.ico", "fixtures",
-  "guides.js", "index.html", "nav.js", "netlify.toml", "netlify", "og-card.png",
+  "guides.js", "help", "help.js", "index.html", "nav.js", "netlify.toml", "netlify", "og-card.png",
   "outputs-five-guides.md", "pay-plan-data.js", "pay-plan-figures.js", "pay-plan.js", "paying-nav.js", "probe-costs.mjs",
-  "probe-routing.mjs", "research", "robots.txt", "senior-living-evanston", "share-cards", "shoot-plan.mjs", "shot-desktop.png",
+  "probe-routing.mjs", "research", "robots.txt", "senior-living-evanston", "senior-living-prices", "share-cards", "shoot-plan.mjs", "shot-desktop.png",
   "shot-mobile-375.png", "shot-mobile-390.png", "shot-mobile-430.png", "shot-mobile.png", "shots.mjs", "sitemap.xml",
   "staged", "styles.css", "t", "test.js", "tools", "v-cost-desktop.png",
   "v-cost-mobile.png", "v-hero-desktop.png", "v-hero-mobile.png", "v-levels-desktop.png", "v-plan-desktop.png", "v-plan-mobile.png",
