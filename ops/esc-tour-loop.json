@@ -53146,9 +53146,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSehmPyp151gGtzgLoK",
-   "utc": "2026-12-29T16:42Z",
+   "utc": "2026-12-29T16:45Z",
    "since_utc": "2026-12-29T16:42Z",
-   "stock_ready_start": 31
+   "stock_ready_start": 31,
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-29T16:45Z"
+   },
+   "time_s": {
+    "planning": 181
+   },
+   "mark_utc": "2026-12-29T16:45:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -64716,10 +64724,10 @@
     ],
     "owner_open": 19,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T23:14Z",
-    "last_plan_result": "Ranked by private row recXxQMpOxxrjavnN. Candidates from the 23 Dec Search Console payload: the statewide topics with impressions (advance directive, power of attorney, ombudsman, Medicaid penalty period, CMS-10106, FIDE-SNP) already have pages; new statewide pages wait by that row. A /help/ link o…",
+    "last_planned_utc": "2026-12-29T16:45Z",
+    "last_plan_result": "Ranked against the 28 Dec rule (brings a choosing family to /help/ this month or raises the chance they send it): a new statewide guide does neither this month (reassessment item 8; P5 holds statewide build orders 3 until 26 Jan); the place and town pages beyond Evanston are DRAFT #591 awaiting the…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiScNwkmasXdsLXkZTLw"
+    "last_plan_run": "cse_014eaiSehmPyp151gGtzgLoK"
    },
    {
     "id": "publish",
@@ -64799,9 +64807,9 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T01:15Z",
-    "last_plan_result": "Trial merge of the six PRs of the 29 Dec cut onto main with all suites: clean merge, 2 gate failures until build-guides.py is rerun (27 pages of #585), all pass after; ACQ-2003 done, packet ops/reviews/cut-trial-20261229.md.",
-    "last_plan_run": "cse_014eaiSdXbBvX2h5rX1MKo81"
+    "last_planned_utc": "2026-12-29T16:45Z",
+    "last_plan_result": "29 Dec 16:5xZ crawl of the live site: 200 sitemap URLs all 200, 232 internal link targets all 200, no redirects; robots.txt and /llms.txt 200; Playwright at 390 and 1280 px on /, /help/, /senior-living-prices/, /senior-living-evanston/: no page error, console error or failed request, no sideways sc…",
+    "last_plan_run": "cse_014eaiSehmPyp151gGtzgLoK"
    },
    {
     "id": "conversion",
@@ -65313,6 +65321,8 @@
    }
   ],
   "log": [
+   "2026-12-29T16:45Z build +0: Ranked against the 28 Dec rule (brings a choosing family to /help/ this month or raises the chance they send it): a new statewide guide does neither this month…",
+   "2026-12-29T16:45Z technical +0: 29 Dec 16:5xZ crawl of the live site: 200 sitemap URLs all 200, 232 internal link targets all 200, no redirects; robots.txt and /llms.txt 200; Playwright at 39…",
    "2026-12-29T16:16Z demand +0: 29 Dec: the choosing searches in the Search Console payload (23 Nov-20 Dec: assisted living cost, memory care, nursing homes, CCRC/life care in Evanston; memor…",
    "2026-12-29T16:16Z publish +0: 29 Dec: 21 review packets marked publish-ready whose slug is not in main's build-guides.py: all are pages that name communities (held for owner line D, ACQ-143…",
    "2026-12-29T15:41Z conversion +0: Looked at the lane's evidence on 29 Dec 15:4xZ: scoreboard 28 days to 29 Dec (5 tour-form views, 4 assessment starts, 0 inquiries) and the first read of the re…",
@@ -65350,9 +65360,7 @@
    "2026-12-28T03:22Z search +0: Largest impression cluster in the 23 Dec read: Medicare and assisted living (medicare assisted living 100 impressions pos 54.7; does medicare cover assisted li…",
    "2026-12-28T03:22Z build +0: Checked the Search Console query list carried by this session's launch (read 23 Dec, period 23 Nov-20 Dec, older than the 24 Dec read already planned from) aga…",
    "2026-12-28T02:33Z distribution +0: Looked at: distribution map items (D1 active, D13 ready for operator with holiday posts from 28 Dec, W1 and L1 act awaiting the owner or operator) and ledger F…",
-   "2026-12-28T02:33Z build +0: Looked at: build order 4 candidates on three choosing results pages plus the death-and-lease question (77 IAC 295.2010 via ilga.sh) and order 3 row 29 (755 ILC…",
-   "2026-12-28T00:52Z build +0: Looked at: build order 4 rows (private row recf3RYxLGrB3tuNa) with ilga.gov now readable via ops/tools/ilga.sh, and order 3's open rows. Rows 1, 2 and 4 are an…",
-   "2026-12-28T00:52Z search +0: Looked at: Search Console rows in the fire payload (23 Nov to 20 Dec) and desk reads C and D of this session (counts: town searches 80% referral sites, named-p…"
+   "2026-12-28T02:33Z build +0: Looked at: build order 4 candidates on three choosing results pages plus the death-and-lease question (77 IAC 295.2010 via ilga.sh) and order 3 row 29 (755 ILC…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
