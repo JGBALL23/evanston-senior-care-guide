@@ -792,21 +792,6 @@
    "found_utc": "2026-12-29T01:52Z"
   },
   {
-   "id": "ACQ-2024",
-   "task": "EVERY ORGANISATION THAT ANSWERED: ONE SHORT NEXT STEP THAT PUTS THE REQUEST PAGE OR THE DATED PRICE SHEET IN FRONT OF FAMILIES (work order T2; private row rec0M3I2WRXOEcWVl). FACT, verify_funnel.py on 29 Dec 2026: 65 answers from people in 632 emails, among them 'will share or keep' 4 and 'invited or listed us' 1; one item of class 'answerer next step' is ready. The request page and the one-page sheet of dated starting prices are live since 29 Dec. DO: list every organisation with an answer from a person that has not said no, opted out or been closed and has no open next step (verify_funnel.py --by-organisation and the actions in ops/state.json). For each, ONE reply in its own thread, at most 60 words before the required lines, fitted to what it wrote: one sentence that takes up its answer, then ONE easy ask that can be answered with yes or no (for example: may the one-page sheet be sent for its resource table; would one sentence about the free request page fit its resource list, with the sentence given). Its own tag on the link. Nothing that implies a relationship or an endorsement. A thread that is sensitive correspondence under ops/operator/disclosure-policy.md is not written to here: it stays with the supervising session. No item for a senior living community, a hospital, a rehabilitation provider or a placement adviser. Send days from 30 Dec; \"variant\": \"short-question\", so that the count of T1 includes them.",
-   "workstream": "acquisition",
-   "lane": "demand",
-   "source": "audit",
-   "priority": "1",
-   "key": "answerers-next-step-2026-12",
-   "evidence": "Audit session, 29 Dec 2026: verify_funnel.py, 65 answers from people; growth.json: classes 'answerer to listing' 10 shipped and 'answerer next step' 1 ready.",
-   "expected_tour_acquisition_value": "an organisation that has already answered is the most likely to pass something on: this turns answers into places where a family that is choosing can meet the request page",
-   "executor": "worker (preparation in growth.json); the operator sends",
-   "done_when": "the items are ready with their checks; the result says how many organisations answered, how many got an item, and for the others why not",
-   "status": "ready",
-   "found_utc": "2026-12-29T22:19Z"
-  },
-  {
    "id": "ACQ-2025",
    "task": "TWO CHANNELS THE LEDGER DOES NOT HAVE, EACH TO ITS FIRST REAL TEST THIS WEEK (work order T3; private row rec0M3I2WRXOEcWVl). The plays on record keep going back to the same organisations by email. Look first, against the ledger (python3 ops/loopctl.py research WORD, then ledger), at: (a) free resource directories in which families and the people who help them search for services near Evanston and the North Shore, where a free service can be listed through a form (for each: who may be listed, what the form asks, and whether an account, a telephone number or terms are required: those are skipped); (b) the directory listings prepared on 11 Dec (PJ23, ops/operator/NEXT.md section 4) and never submitted: are they still right now that the request page exists, and what holds them. Take the two with the most openings of the request page to expect and bring each into the operator's hands: the exact text for every field, the tagged link, the page it must not contradict. An idea of your own may take the place of either. Nothing paid; no account is created; no hold is touched.",
    "workstream": "acquisition",
@@ -52215,6 +52200,29 @@
    "lesson": "The form, not the count, decides answers: the test compares forms sent on the same day.",
    "done_utc": "2026-12-29T22:44Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2024",
+   "task": "EVERY ORGANISATION THAT ANSWERED: ONE SHORT NEXT STEP THAT PUTS THE REQUEST PAGE OR THE DATED PRICE SHEET IN FRONT OF FAMILIES (work order T2; private row rec0M3I2WRXOEcWVl). FACT, verify_funnel.py on 29 Dec 2026: 65 answers from people in 632 emails, among them 'will share or keep' 4 and 'invited or listed us' 1; one item of class 'answerer next step' is ready. The request page and the one-page sheet of dated starting prices are live since 29 Dec. DO: list every organisation with an answer from a person that has not said no, opted out or been closed and has no open next step (verify_funnel.py --by-organisation and the actions in ops/state.json). For each, ONE reply in its own thread, at most 60 words before the required lines, fitted to what it wrote: one sentence that takes up its answer, then ONE easy ask that can be answered with yes or no (for example: may the one-page sheet be sent for its resource table; would one sentence about the free request page fit its resource list, with the sentence given). Its own tag on the link. Nothing that implies a relationship or an endorsement. A thread that is sensitive correspondence under ops/operator/disclosure-policy.md is not written to here: it stays with the supervising session. No item for a senior living community, a hospital, a rehabilitation provider or a placement adviser. Send days from 30 Dec; \"variant\": \"short-question\", so that the count of T1 includes them.",
+   "workstream": "acquisition",
+   "lane": "demand",
+   "source": "audit",
+   "priority": "1",
+   "key": "answerers-next-step-2026-12",
+   "evidence": "Audit session, 29 Dec 2026: verify_funnel.py, 65 answers from people; growth.json: classes 'answerer to listing' 10 shipped and 'answerer next step' 1 ready.",
+   "expected_tour_acquisition_value": "an organisation that has already answered is the most likely to pass something on: this turns answers into places where a family that is choosing can meet the request page",
+   "executor": "worker (preparation in growth.json); the operator sends",
+   "done_when": "the items are ready with their checks; the result says how many organisations answered, how many got an item, and for the others why not",
+   "status": "done",
+   "found_utc": "2026-12-29T22:19Z",
+   "result": "40 organisations answered and are not closed (verify_funnel --by-organisation, 29 Dec). 0 new items: 17 got a note in their thread on 28 or 29 Dec (most carrying the request page or the Evanston directory); 9 already have a ready next step; 1 (a residents association) said it takes our question up later in January; 2 have our last two messages unanswered; 4 declined or closed; 7 answered only a verification and do not meet families choosing senior living (waste agencies, Pace, HFS, insurance regulator, probate court, a funeral home) or are outside the area; 1 is a directory listing without a thread (2-1-1: taken up in ACQ-2025); 1 thread closed by thanks and the work is in a rehabilitation centre (held class). Table: ops/proposals/answerers-next-step-2026-12-29.md. A third message would test the lowest-yield form on record (1.3 answers per 100).",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ops/proposals/answerers-next-step-2026-12-29.md"
+   },
+   "lesson": "The answerer pool was already worked on 28-29 Dec; its next yield comes from their answers, not from more notes.",
+   "done_utc": "2026-12-29T22:46Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -52225,7 +52233,7 @@
   "picked": "none",
   "why": "Worked: lab look on the largest local query (assisted living cost Evanston) found the gap already closed by open PR #597; stopped: no-worthwhile-work; resume: #597 cut or next Search Console read"
  },
- "last_verified_action": "ACQ-2023 done 2026-12-29T22:44Z: 37 em-help follow-ups now carry a variant. In each batch every second item by tag order (even tags) was rewritten in the short-question form: 8 of the 30 Dec b…",
+ "last_verified_action": "ACQ-2024 done 2026-12-29T22:46Z: 40 organisations answered and are not closed (verify_funnel --by-organisation, 29 Dec). 0 new items: 17 got a note in their thread on 28 or 29 Dec (most carryi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53340,17 +53348,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbiH5PkCNfMbSyatCh",
-   "utc": "2026-12-29T22:44Z",
+   "utc": "2026-12-29T22:46Z",
    "since_utc": "2026-12-29T22:41Z",
    "stock_ready_start": 68,
-   "productive_min": 2,
+   "productive_min": 4,
    "deliverables": [
-    "email_draft:ops/proposals/help-followups-*-2026-12-30.md, help-followups-congregations-2027-01-04.md; ops/growth.json v…"
+    "email_draft:ops/proposals/help-followups-*-2026-12-30.md, help-followups-congregations-2027-01-04.md; ops/growth.json v…",
+    "verdict:ops/proposals/answerers-next-step-2026-12-29.md"
    ],
    "time_s": {
-    "tasks": 207
+    "tasks": 325
    },
-   "mark_utc": "2026-12-29T22:44:27Z"
+   "mark_utc": "2026-12-29T22:46:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
