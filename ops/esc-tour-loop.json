@@ -52731,9 +52731,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSchicxU1cSAShK86MK",
-   "utc": "2026-12-29T00:12Z",
+   "utc": "2026-12-29T00:14Z",
    "since_utc": "2026-12-29T00:12Z",
-   "stock_ready_start": 36
+   "stock_ready_start": 36,
+   "productive_min": 1,
+   "time_s": {
+    "lab: nothing found": 114
+   },
+   "mark_utc": "2026-12-29T00:13:54Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T22:03Z"
@@ -85887,10 +85892,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-27T16:29Z",
-     "run": "cse_014eaiSdh8vX49TxBA7LicLc",
+     "last_utc": "2026-12-29T00:13Z",
+     "run": "cse_014eaiSchicxU1cSAShK86MK",
      "project": null,
-     "result": "LENS experiments, 27 Dec 2026 (cse_014eaiSdh8vX49TxBA7LicLc). Read every row of ops/experiments.md for a read date that has come. X02: per round, covered by X10/X16. X03: reads 31 Dec. X04: next read is the first Make read whose window starts on or after 28 Nov (about 30 Dec); the fire payload of this launch is the 23 Dec read (period to 20 Dec) already worked, so nothing new. X05: next read 14 days after #378 is live. X06: 4 Jan. X07: decision by 28 Feb. X11: weekly, last read 25 Dec, next 1 Jan. X13: 28 days after live. X14: +48 h per ship; state.json posts and cloud.json per_tag (29 tags) …",
+     "result": "Experiments lens, 29 Dec 2026: read every row of ops/experiments.md whose read date has come. X08 (kill clock 28 Dec) read today: Gmail thread holds only the sent message, nothing from the domain; evchicago.org/housing 200 with no link to the site; per_tag em-1129a 1 genuine visitor, 0 tour-path steps. Verdict STOP, written into the row with its lesson. X11 next read 1 Jan, X12 5 Jan / 9 Jan, X16 25 Jan, X17 15 Jan: not due. No row points to a next version that brings a choosing family to /help/ this month; nothing built.",
      "marker": null
     },
     "local-seo": {
@@ -85944,6 +85949,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T00:13Z",
+     "run": "cse_014eaiSchicxU1cSAShK86MK",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Experiments lens, 29 Dec 2026: read every row of ops/experiments.md whose read date has come. X08 (kill clock 28 Dec) read today: Gmail thread holds only the sent message, nothing from the domain; evchicago.org/housing 200 with no link to the site; per_tag em-1129a 1 genuine visitor, 0 tour-path steps. Verdict STOP, written into the row with its lesson. X11 next read 1 Jan, X12 5 Jan / 9 Jan, X16 25 Jan, X17 15 Jan: not due. No row points to a next version that brings a choosing family to /help/ this month; nothing built."
+    },
     {
      "utc": "2026-12-28T23:44Z",
      "run": "cse_014eaiSaniwccx5Qzgid5vzp",
@@ -86674,20 +86691,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens assumptions, 25 Dec 2026 (cse_014eaiScJD1AbEZ1dhTrvEPS). Taken: assumption 5, \"more guides bring more tours\", because today's whole build order (40 Illinois rule questions, about 30 answers in review or live) rests on it. Would show it false: guide readers who never reach a tour-path step. Looked at ops/cloud.json scoreboard.daily notes 16-24 Dec. FACT: about 20-25 browser home-page loads carried a guide's g-* tag from 18 to 24 Dec (page loads, not visitors). FACT: on the readable days after 16 Dec (17, 18, 24 Dec) there were 0 assessment starts and 0 genuine tour-form views; 19-23 Dec are unreadable. Decision: CHANGE in part. Guides do pass readers to the home page; the loss happens after it. HYPOTHESIS: for a reader who comes from a guide, the home page asks for too much (the assessment or a tour). That is the owner's held line F (a smaller ask) and line C (arrival channel on the form view). The form and the assessment are not redesigned (owner, 16 Dec). Nothing was built: the evidence goes to his held lines, and GROWTH-LOOP.md assumption 5 now carries this reading. Re-read at the next readable week."
-    },
-    {
-     "utc": "2026-12-25T17:37Z",
-     "run": "cse_014eaiSbVxuAqdTD22pRU6k5",
-     "lens": "operations",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/tools/post_gap_check.py"
-     ],
-     "beyond_cadence": false,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lens operations, 25 Dec 2026 (cse_014eaiSbVxuAqdTD22pRU6k5). Yesterday's change: no worker change under test in planner/improve/log since 22 Dec, so there is nothing to keep, correct or undo. The cost found today: the operator's post table and growth.json had 8 ready posts dated minutes inside the rule 'each group at least 7 days apart' (state.json posting_cap). That was rework waiting to happen: a post refused by the rule, or a rule broken in the owner's name. Nothing checked it, because each pass re-dated rows by hand. Built: ops/tools/post_gap_check.py (read only; exit 1 when a post is early). On the state before today's fixes it flags all 8 (P-EDG-1205-B, fb-lf-1227, fb-wil-1228, hol-rp-1230, hol-lf-0103, hol-wil-0104, P-LF-0110-PAY, rate-wil-0111); on the corrected state, 0 of 18. Number it should move: early post rows at each operator-next pass (8 today, target 0). Method line added. Undo: delete the script and the method line."
     }
    ],
    "lenses": [
@@ -86838,9 +86841,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-28T23:44Z",
+    "last_utc": "2026-12-29T00:13Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
