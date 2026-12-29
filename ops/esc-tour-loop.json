@@ -843,6 +843,21 @@
    "done_when": "verify_funnel.py prints the five counts by variant and by class with unread said as unread; the ledger's two read lines say what decides; metrics_check.py prints no new error",
    "status": "ready",
    "found_utc": "2026-12-29T23:12Z"
+  },
+  {
+   "id": "ACQ-2030",
+   "task": "GENUINELY NEW WAYS TO REACH FAMILIES WHO ARE CHOOSING, THREE OF THEM, EACH TO A FIRST REAL TEST (work order N1; private row recSiGxeorqQbxKLp). The update of an existing listing and two applications prepared earlier are worth doing and are not what this asks for. NEW means a way that the ledger's entries do not hold in any form: not an email to an organisation already written to, not a listing, not a town group. Leads, none of them binding: (a) where the ADULT CHILDREN are, not where the organisations for older people are: school parents' newsletters and groups in the 17 towns, neighbourhood and condominium associations, alumni and professional circles; (b) public question threads that families find by search and that answer engines quote (caregiver forums, local forums): their rules are read first; (c) offices of elected officials for the 17 towns: the one page of another organisation that carries the guide's sheet came from such an office; who else publishes resources for older constituents, and would a town sheet with dated prices serve them; (d) video search for questions about cost in named towns; (e) searches by a need that the place and town pages do not answer (a short stay, a couple, a pet, a move from another state), answered from the verified records. Check the ledger first (python3 ops/loopctl.py research WORD, then ledger). For each of three: who is reached and about how many; the steps from there to the request page; the first test and who ships it; the number it moves; the read date; the stop rule. What needs an account, the owner's name or voice, or a human check is not dropped: it becomes a recommendation for him with the smallest first step (ledger status needs-owner), and the next lead is taken. Judged by tagged visits, openings of the request page, requests and shown distribution; an answer alone is not a result. Nothing paid; no hold is touched.",
+   "workstream": "acquisition",
+   "lane": "demand",
+   "source": "audit",
+   "priority": "1",
+   "key": "genuinely-new-channels-2027-01",
+   "evidence": "Audit session, 29 Dec 2026: task ACQ-2025 brought the update of an existing listing and the two applications of 11 Dec; ops/strategy/LEDGER.json has 39 entries and the 37 items stocked on 29 Dec all go to organisations already written to.",
+   "expected_tour_acquisition_value": "the month is judged by requests from families; the ways on record have brought visits by organisations and few by families, so a way that reaches families directly is worth more than one more message on an old way",
+   "executor": "worker (research and preparation only); the operator ships what is to be shipped",
+   "done_when": "three ledger entries, each with a first test in the operator's hands, a page pull request, or a needs-owner recommendation with its smallest first step; the result says which is which",
+   "status": "ready",
+   "found_utc": "2026-12-29T23:23Z"
   }
  ],
  "completed": [
@@ -92818,6 +92833,18 @@
    "means": "Read the row whole, with its Next step. PULL REQUEST #591 (16 record pages of licensed places in 8 other towns, and one page per town) HAS THE YES BY NAME, for publication once every independent check has passed: release check ACQ-2027, verdict file ops/reviews/town-record-pages-591-release.md; on a PASS it leaves controller/package/excluded and rides the next cut, merged by the merge rule. Lake Forest's town page and one more record page follow by the same rule with equal verification and their own release check (ACQ-2028), held until that passes. No other held pull request is released. Outreach is judged by visits of families, requests and shown distribution; an organisation's answer alone is not a result (ACQ-2029). Every hold stands; nothing is paid.",
    "applied": {
     "audit session": "2026-12-29T23:14Z: the row written; tasks ACQ-2027, ACQ-2028 and ACQ-2029 queued; ops/operator/NEXT.md point 3f"
+   }
+  },
+  {
+   "utc": "2026-12-29T23:16Z",
+   "source": "the audit chat (Tue 29 Dec 2026, 17:16 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recSiGxeorqQbxKLp. Recorded here 2026-12-29T23:24Z.",
+   "words": "In the private table, row recSiGxeorqQbxKLp. Not here.",
+   "means": "Read the row. A prepared email is one text wherever it stands: 18 items of 29 Dec held an older text in ops/growth.json than in their proposal files; both are the same now, each of the 37 em-help items carries body_sha256_16 and chars, and ops/operator/metrics_check.py gives an error when the two differ (code two-texts-differ). Before a round: python3 -I -B ops/tools/outgoing_check.py --prefix em-help- --day <day>. For the worker: task ACQ-2030 (new ways of reaching families, beside the listing work); when a text is rewritten, the item's text and the file's block are changed together.",
+   "applied": {
+    "audit session": "2026-12-29T23:24Z: 18 texts made the same as their files, two older items likewise; every final text checked as it will go out (30 Dec: 17 of 17; 4 Jan: 20 of 20); ops/tools/outgoing_check.py added; task ACQ-2030 queued; NEXT.md point 3g"
    }
   }
  ],

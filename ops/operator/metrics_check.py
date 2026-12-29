@@ -368,6 +368,32 @@ def selftest():
     print("selftest ok: %d kinds of fault found in the made-up records" % (len(want) + 5))
 
 
+def two_texts(growth):
+    """29 Dec 2026: a prepared email stands twice, as `text` in its item and as the block under its tag in the file
+    the item names. Eighteen rewritten follow-ups kept the older text in their items. The two must be one text."""
+    import re as _re
+    F, root, cache = [], os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), {}
+    diff = []
+    for it in (growth or {}).get("ready") or [] if isinstance(growth, dict) else []:
+        if not isinstance(it, dict) or it.get("status") != "ready" or not it.get("tag") or not it.get("file") or not isinstance(it.get("text"), str):
+            continue
+        f = str(it["file"])
+        if f not in cache:
+            try:
+                with open(os.path.join(root, f), encoding="utf-8") as fh: cache[f] = fh.read()
+            except OSError:
+                cache[f] = None
+        if cache[f] is None: continue
+        mm = _re.search(r"^#{1,4} [^\n]*" + _re.escape(str(it["tag"])) + r"\b[^\n]*\n(?:(?!^#{1,4} ).)*?^```[^\n]*\n(.*?)\n```", cache[f], _re.S | _re.M)
+        if mm and mm.group(1).strip() != it["text"].strip():
+            diff.append(str(it["tag"]))
+    if diff:
+        F.append({"level": "ERROR", "code": "two-texts-differ",
+                  "text": "%d ready item(s) hold one text in ops/growth.json and another in the file they name (%s). Decide which is meant, make both the same, "
+                          "then: python3 -I -B ops/tools/outgoing_check.py --prefix <tag prefix> --stamp" % (len(diff), ", ".join(diff[:8]))})
+    return F
+
+
 def closing_totals(loop):
     """29 Dec 2026: a session's closing line gives a total that the session's own stock records contradict
     (42 said, 15 + 10 + 7 + 5 = 37 stocked). A number that is repeated in reports has to be the number on file."""
@@ -397,6 +423,7 @@ def main():
     F = check(C, journey, by_org, state if isinstance(state, dict) else {"actions": []}, growth, ledger, payload_chars=last_payload_chars())
     if growth is None: F.append({"level": "ERROR", "code": "growth-unread", "text": "ops/growth.json could not be read: which tags were given out is unread."})
     F += closing_totals(tagrecord.load("esc-tour-loop.json", None))
+    F += two_texts(growth)
     kinds = three_kinds(C, by_org, state, growth, ledger)
     figs = figures(C, funnel, kinds); doc = tagrecord.load("decisions_evidence.json", None)
     if "--reread" in sys.argv:
