@@ -792,23 +792,19 @@
    "found_utc": "2026-12-29T01:52Z"
   },
   {
-   "id": "ACQ-2018",
-   "task": "SITE FIX, review PR against main: the titles and descriptions of three live Evanston record pages (The Mather, Three Crowns Park, Trulee Evanston) carry neither the town nor the words a family types. Today: '<Name>: State License and Inspection Record', and a description that does not mention the starting price the page prints since #590. Give them the pattern the held town pages of #591 already use ('<Name>, Evanston: Assisted Living License, Inspections and Starting Price') and add the printed starting price to the description. Westminster Place's page is left exactly as it is (ROLE AND LIMITS: how Westminster Place is presented is not changed). Change made in the Evanston write loop of tools/build_records.py, not in build_one, so that #591's tools/build_towns.py, which matches the old title string from build_one, keeps working. Tests run; independent reader before the PR enters a cut.",
+   "id": "ACQ-2019",
+   "task": "Reader check of PR #599 (Evanston record page titles; head 14d22962d6f6) under the review rules, by a reader that did not write it: each changed title and description against the page's own price section and the State's record it shows; Westminster Place's page unchanged; The Mather's own-site link line against data commit 6fd4fb3 and the place's site.",
    "workstream": "search",
    "lane": "search",
-   "source": "plan",
-   "key": "search:evanston-record-page-titles",
-   "evidence": "curl of the live pages 29 Dec 2026 (titles and descriptions above); main tools/build_records.py line 184; #591 branch tools/build_towns.py line 52 (pattern for the other towns, work order P1 part 4 in private row recczAAau8nywkepd); routine-fire payload Search Console read of 23 Dec (period 23 Nov-20 Dec): choosing searches near Evanston at about place 75 with no click, a search naming one place ('mather in evanston', 4 impressions, place 71.3) is the search of a family about to visit.",
-   "expected_tour_acquisition_value": "a search that names an Evanston place together with assisted living, price or cost matches the page's title, so the record page (which links to /help/ and the price page) can be shown and chosen in place of an aggregator; moves openings of /help/ from choosing families.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
+   "source": "followup",
+   "key": "review:evanston-record-titles-599",
+   "priority": 1,
+   "evidence": "PR #599, commit 14d22962d6f6",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open from claude/<name>, build and test suites pass, titles and descriptions of the three pages changed and Westminster Place's page byte-identical, #591's build_towns replacement still matches; reader-check task queued or done",
-   "score": 9.0,
+   "done_when": "packet at ops/reviews/evanston-record-titles-599.md with its counts and verdict",
    "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-29T21:30Z"
+   "found_utc": "2026-12-29T21:32Z"
   }
  ],
  "completed": [
@@ -52040,6 +52036,37 @@
    },
    "done_utc": "2026-12-29T16:15Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-2018",
+   "task": "SITE FIX, review PR against main: the titles and descriptions of three live Evanston record pages (The Mather, Three Crowns Park, Trulee Evanston) carry neither the town nor the words a family types. Today: '<Name>: State License and Inspection Record', and a description that does not mention the starting price the page prints since #590. Give them the pattern the held town pages of #591 already use ('<Name>, Evanston: Assisted Living License, Inspections and Starting Price') and add the printed starting price to the description. Westminster Place's page is left exactly as it is (ROLE AND LIMITS: how Westminster Place is presented is not changed). Change made in the Evanston write loop of tools/build_records.py, not in build_one, so that #591's tools/build_towns.py, which matches the old title string from build_one, keeps working. Tests run; independent reader before the PR enters a cut.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:evanston-record-page-titles",
+   "evidence": "curl of the live pages 29 Dec 2026 (titles and descriptions above); main tools/build_records.py line 184; #591 branch tools/build_towns.py line 52 (pattern for the other towns, work order P1 part 4 in private row recczAAau8nywkepd); routine-fire payload Search Console read of 23 Dec (period 23 Nov-20 Dec): choosing searches near Evanston at about place 75 with no click, a search naming one place ('mather in evanston', 4 impressions, place 71.3) is the search of a family about to visit.",
+   "expected_tour_acquisition_value": "a search that names an Evanston place together with assisted living, price or cost matches the page's title, so the record page (which links to /help/ and the price page) can be shown and chosen in place of an aggregator; moves openings of /help/ from choosing families.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open from claude/<name>, build and test suites pass, titles and descriptions of the three pages changed and Westminster Place's page byte-identical, #591's build_towns replacement still matches; reader-check task queued or done",
+   "score": 9.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-29T21:30Z",
+   "result": "Review PR #599 (branch claude/evanston-record-titles-20261229, head 14d2296) against main. The titles of The Mather and Three Crowns Park now read '<Name>, Evanston: Assisted Living License and Inspections'. Trulee Evanston's reads 'Trulee Evanston: Assisted Living License, Inspections and Starting Price', and its description adds the printed starting price. 'Starting Price' appears only where the page prints a care price. Westminster Place's page is byte-identical. The default in build_one is unchanged, so #591's build_towns still matches (trial merge clean, town titles kept). The rebuild also brings The Mather's own-site link into line with reviewed data commit 6fd4fb3. Suites: test.js 862/862, check-guides.js 14740/0, mobile nav pass. Reader check: ACQ-2019.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "599"
+   },
+   "sources": [
+    "live record pages, curl 29 Dec 2026",
+    "main tools/build_records.py",
+    "#591 tools/build_towns.py"
+   ],
+   "lesson": "The held town pages use 'Starting Price' in every record title, even for places that print no care price (#591's reader may want to check that against each card).",
+   "done_utc": "2026-12-29T21:32Z"
   }
  ],
  "blocked": [],
@@ -52050,7 +52077,7 @@
   "picked": "none",
   "why": "Worked: monitor (0 tour requests, first yes to the adviser-note offer) and a reply draft for the operator; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec or a new reply"
  },
- "last_verified_action": "ACQ-2017 done 2026-12-29T16:15Z: Route read 29 Dec on the City's own pages: aging@ (Senior Services division) is printed under Contact Us on the Dementia Friendly Evanston Resources page and t…",
+ "last_verified_action": "ACQ-2018 done 2026-12-29T21:32Z: Review PR #599 (branch claude/evanston-record-titles-20261229, head 14d2296) against main. The titles of The Mather and Three Crowns Park now read '<Name>, Eva…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53165,13 +53192,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeBykdN59KstADzh39",
-   "utc": "2026-12-29T21:27Z",
+   "utc": "2026-12-29T21:30Z",
    "since_utc": "2026-12-29T21:27Z",
    "stock_ready_start": 68,
    "time_s": {
-    "planning": 213
+    "planning": 213,
+    "tasks": 128
    },
-   "mark_utc": "2026-12-29T21:30:33Z"
+   "mark_utc": "2026-12-29T21:32:41Z",
+   "deliverables": [
+    "pr:599"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -64940,9 +64971,10 @@
      435,
      436,
      437,
-     438
+     438,
+     599
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-29T21:30Z",
     "last_plan_result": "29 Dec 21:3xZ: payload Search Console read is the 23 Dec one (period to 20 Dec), older than on file; local pages (memory-care-evanston, nursing-homes-evanston) exist and link /help/; #597 adds /help/ and price-page links to cost pages. Live check of the four Evanston record pages: titles lack town,…",
