@@ -53271,20 +53271,18 @@
    "stock_ready_start": 68,
    "time_s": {
     "planning": 213,
-    "tasks": 520
+    "tasks": 520,
+    "lab": 7
    },
-   "mark_utc": "2026-12-29T21:39:13Z",
+   "mark_utc": "2026-12-29T21:39:20Z",
    "deliverables": [
     "pr:599",
     "correction:2f21a94",
     "review_packet:ops/reviews/evanston-record-titles-599.md",
-    "verification:ops/reviews/town-record-pages-591.md"
+    "verification:ops/reviews/town-record-pages-591.md",
+    "lab:competitors built pr:599, task:ACQ-2020"
    ],
-   "productive_min": 1,
-   "current": {
-    "what": "ACQ-2022",
-    "since_utc": "2026-12-29T21:38Z"
-   }
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -86571,10 +86569,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-29T00:44Z",
-     "run": "cse_014eaiSeJi4frveFktTL33As",
+     "last_utc": "2026-12-29T21:39Z",
+     "run": "cse_014eaiSeBykdN59KstADzh39",
      "project": null,
-     "result": "Lens competitors, read 29 Dec 2026 as a family would: one web search \"memory care Evanston IL cost tour\". What ranks: seniorly.com, aplaceformom.com, caring.com, alzheimers.net, seniorliving.org, an ElderLife page and a copied directory on a pages.dev host. The practice that brings them families at the point of choosing is a page for each named place that shows a price and a call to get pricing or a tour. Fact from the same search: the aggregators print figures that do not agree for the same Evanston memory care place (one shows a starting price near 4,300 dollars a month, another 9,100, a th…",
+     "result": "Lens competitors, 29 Dec 2026 (cse_014eaiSeBykdN59KstADzh39). New question: the record pages for each Evanston place have been live since 28 Dec. What does a family see when it searches one place by name with a price or cost word, and do the guide's record pages answer that search? READ TODAY. Two web searches, 'Trulee Evanston assisted living price' and 'Three Crowns Park Evanston assisted living cost'. Both are held by caring.com, seniorly.com (several copies under wrong towns), elderlifefinancial.com, seniors.fyi, seniorhousingnet, carelistings and copies of aplaceformom.com. Also read: th…",
      "marker": null
     },
     "markets": {
@@ -86642,6 +86640,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T21:39Z",
+     "run": "cse_014eaiSeBykdN59KstADzh39",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:599",
+      "task:ACQ-2020"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens competitors, 29 Dec 2026 (cse_014eaiSeBykdN59KstADzh39). New question: the record pages for each Evanston place have been live since 28 Dec. What does a family see when it searches one place by name with a price or cost word, and do the guide's record pages answer that search? READ TODAY. Two web searches, 'Trulee Evanston assisted living price' and 'Three Crowns Park Evanston assisted living cost'. Both are held by caring.com, seniorly.com (several copies under wrong towns), elderlifefinancial.com, seniors.fyi, seniorhousingnet, carelistings and copies of aplaceformom.com. Also read: the live titles of the four record pages, by curl. FACTS. The directories put the place's name with price or cost words in their titles. Their figures disagree: Trulee assisted living 'from $4,295' on two directories, while the place's own floor-plans page prints from $7,575. For Three Crowns Park the directories give ranges from $1,101 to $9,020, a city average, or 'call for rates', with no source and no date. The guide's record pages were titled '<Name>: State License and Inspection Record', with no town, no 'assisted living' and no price. The held town pages of #591 promised 'Starting Price' on five pages that print none. BUILT. PR #599: titles name the town and 'assisted living', with 'Starting Price' only where a care price is printed; Westminster Place unchanged. The reader check found 1 correction, applied in 5cd8d8a, and a verify is running. Commit 2f21a94 on #591: the five titles keep only what each page shows; a verify is running. HYPOTHESIS, not yet measured. A dated price taken from the place's own page, in a title that matches the search, is the honest form of the directories' practice. It is also an advantage, because their figures for the same place are undated and contradict each other. READ WHEN. At the first Search Console read whose period ends 14 or more days after #599 is live: impressions and position for searches that name an Evanston place, and openings of /help/ from the record pages. STOP RULE: no impressions for place-name searches on the record pages at that read; then the titles are not the limit, and nothing more is changed on them."
+    },
     {
      "utc": "2026-12-29T21:02Z",
      "run": "cse_014eaiSbdnCyBME6XP92ESJ6",
@@ -87370,20 +87383,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens seekers, 26 Dec 2026, read today: web results for 'memory care Evanston IL', 'Evanston senior news December 2026 assisted living' and 'Evanston senior services January 2027 caregiver workshop'. FACT: the first results for the choosing searches are directories (A Place for Mom, Caring.com, Seniorly, seniorliving.org) and one agency page; no local news item this week names a decision moment (no closure, opening or rate notice found; the affordable senior building's groundbreaking is an older item). FACT: the dated events within reach are the CJE Care Collective at the Evanston Public Library on 26 Jan 2027 and the library's monthly dementia care workshop; both are already in the live caregiver-support-groups-evanston guide (PR #475) and in the operator's files, so no move is new. Seasonal triggers (January rate letters, holiday visits, falls on ice, discharge) each already have a live page (illinois-assisted-living-rate-increase, tour-assisted-living-holiday-week-evanston, parent-keeps-falling-at-home-illinois, hospital-discharge-not-safe-to-go-home). Verdict: no project. The way to the choosing family on these results pages is the directories' first page, which the guide can reach only through PR #564 and the local pages ranking (ACQ-1840) or through a listing, which waits for the owner (ledger COMMUNITY-NAME, PAID-LOCAL-SEARCH). Reopens when: a Search Console read after #564 merges, a local news item about a closure or opening, or the owner's decision on the named-communities page."
-    },
-    {
-     "utc": "2026-12-26T17:49Z",
-     "run": "cse_014eaiSbyAGH61nqh5ySWa3T",
-     "lens": "operations",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/improve/proposals/2026-12-26-fb-tags-and-one-window.md"
-     ],
-     "beyond_cadence": false,
-     "minutes": 1,
-     "quick": false,
-     "result": "Lab look, lens operations, 26 Dec 2026 17:5x-18:1xZ, cse_014eaiSbyAGH61nqh5ySWa3T. Yesterday's change judged: none in planner/improve/log under test since 23 Dec. Costliest habit of the last day found in this session's own work: four reports gave '28 days' three meanings (helper and verify_funnel 108, metrics_check and scorecard 109), so every number in a report had to be reconciled by hand before use (ACQ-1837 itself spent a third of its time on it). Fixed: verify_funnel, metrics_check and scorecard now use the helper's window (28 Chicago days ending today, a date without a row counted unread); all say 108 on 26 Dec and the 'two-reports' warning is gone. Second finding, proposed not built: the checks' tag pattern lacks fb-, so Facebook post landings are invisible to them, and adding it naively counts two zero-visit rows as landings (ops/improve/proposals/2026-12-26-fb-tags-and-one-window.md). Efficiency read: 25 sessions in 24 h, 16 of them closed no-worthwhile-work, status 32.6K characters per call."
     }
    ],
    "lenses": [
@@ -87534,9 +87533,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 15,
-    "empty_minutes": 3,
-    "last_utc": "2026-12-29T21:02Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-29T21:39Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
