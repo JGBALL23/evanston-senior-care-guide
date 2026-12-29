@@ -48,8 +48,13 @@ def record_page(p, d, others, nav, price, help_places):
     h = h.replace('<a href="/%s/">Every kind of senior living in Evanston</a>' % hub.SLUG,
                   '<a href="/%s/">Every licensed place in %s</a>' % (ts, town))
     # Titles carry the place's and the town's name and the words a family types (work order P1, part 4).
+    # 29 Dec 2026: "Starting Price" only where the price section prints one (a care price, or rates without the kind);
+    # a title promises only what the page shows.
+    pr = next(x for x in help_places if x["name"] == p["name"]).get("price") or {}
+    priced = any(pr.get(k) for k in ("assisted", "memory", "other"))
     h = h.replace("%s: State License and Inspection Record" % p["name"],
-                  "%s, %s: Assisted Living License, Inspections and Starting Price" % (p["name"], town))
+                  ("%s, %s: Assisted Living License, Inspections and Starting Price" if priced else
+                   "%s, %s: Assisted Living License and Inspections") % (p["name"], town))
     # The disclosure policy: the one-sentence disclosure stands on the pages that list Westminster Place; these do not.
     h = h.replace('\n    <p class="hub__key">%s</p>' % br.disclosure(), "")
     if not others:
