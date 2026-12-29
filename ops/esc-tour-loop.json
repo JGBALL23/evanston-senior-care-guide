@@ -882,6 +882,24 @@
    "score": 8.0,
    "found_utc": "2026-12-29T02:15Z",
    "supervisor_note": "29 Dec 2026 (supervising session): read first netlify/functions/help-answer.mjs at #581's head, the function that writes the answer's paragraph on paying. When the choice includes Medicaid it already says that Medicaid does not pay in a licensed assisted living place, names the Supportive Living Program and links /guides/does-medicaid-pay-for-assisted-living-illinois/, and for a Medicaid-only choice that paragraph comes second in the answer. So the verdict branch of done_when may apply; what could still be added is the State's own locator for those buildings, if the guide's page does not carry it."
+  },
+  {
+   "id": "ACQ-2011",
+   "task": "Independent reader check of commit 65e4443 on claude/prices-no-wp-figure-20261229 (PR #595): the changed sentences of /senior-living-prices/.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify:senior-living-prices:65e4443",
+   "priority": 1,
+   "evidence": "PR #595",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "impact": 4,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet ops/reviews/prices-no-wp-figure-595.md ends 'Corrections verified' or 'Reopened'",
+   "status": "ready",
+   "found_utc": "2026-12-29T13:42Z"
   }
  ],
  "completed": [
@@ -51781,6 +51799,31 @@
    },
    "lesson": "A source page can change its deadline between two sweeps (37/37 on 24 Dec, 35/37 on 29 Dec): a NOT FOUND on a page that reads normally is worth a direct fetch before calling it a fetch failure.",
    "done_utc": "2026-12-29T13:01Z"
+  },
+  {
+   "id": "ACQ-2010",
+   "task": "SITE FIX on the 29 Dec cut: /senior-living-prices/ (#581) printed Westminster Place's independent living entrance fee and counted it in the summary range, against ops/operator/disclosure-policy.md section 3 ('Never: Westminster Place's prices') and the record pages' rule (tools/build_records.py). Review PR on top of #593: the line in the record page's words, the range and count leave it out, saying so.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix:prices-no-wp-figure-20261229",
+   "priority": 1,
+   "evidence": "senior-living-prices/index.html at #593 head f86501f5 read 29 Dec 2026 13:4xZ in the package trial: 'Independent living: entrance fee from $126,200 (one bedroom)' on the Westminster Place card and 'from $126,200 to $734,900' in the summary; disclosure-policy.md section 3.",
+   "expected_tour_acquisition_value": "lets the request page and price page ship today without a figure the guide's policy forbids",
+   "impact": 4,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR against main with the fix, suites passing, an independent reader's check",
+   "status": "done",
+   "found_utc": "2026-12-29T13:42Z",
+   "result": "Review PR #595 (claude/prices-no-wp-figure-20261229, commit 65e4443, on top of #593's head f86501f5): on /senior-living-prices/ Westminster Place's independent living line now uses the record page's words ('this page shows no figure for it (see the disclosure above). Its own site is the place to read its prices'), its card keeps its own-site links, the entrance-fee row counts the 3 other places that print one ($245,900 to $734,900) and the sentence under the summary says Westminster Place is left out and why. Found in today's package trial; the policy is ops/operator/disclosure-policy.md section 3. /llms.txt, the structured data, the price sheet PDF and the request answers print no Westminster Place figure (checked). Suites at 65e4443: check-guides 12709/0, test.js 863/863, test_find_help 89/0, test_price_sheet_pdf 0 failures; no test changed. Reader check: ACQ-2011.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#595"
+   },
+   "lesson": "A release check that reads every value against its source can still pass a value the site's own policy forbids: the package trial reads each new page once against the disclosure policy's Never list (Westminster Place's prices) before the cut.",
+   "done_utc": "2026-12-29T13:44Z"
   }
  ],
  "blocked": [],
@@ -51791,7 +51834,7 @@
   "picked": "ACQ-2008 done, ACQ-2009 done",
   "why": "Worked: live-accuracy sweep found a stale IDHS deadline; PR #594 corrected and verified; stopped: no-worthwhile-work; resume: 14:00Z cut"
  },
- "last_verified_action": "ACQ-2008 done 2026-12-29T13:01Z: Review PR #594 against main (claude/accuracy-20261229, commit 9622757): on illinois-medicaid-prepaid-funeral the IDHS PM 22-06-01 quotations now read 'All Kids…",
+ "last_verified_action": "ACQ-2010 done 2026-12-29T13:44Z: Review PR #595 (claude/prices-no-wp-figure-20261229, commit 65e4443, on top of #593's head f86501f5): on /senior-living-prices/ Westminster Place's independent…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52906,14 +52949,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwvtF5tCw3g8QYkmq",
-   "utc": "2026-12-29T13:29Z",
+   "utc": "2026-12-29T13:44Z",
    "since_utc": "2026-12-29T13:27Z",
    "stock_ready_start": 36,
    "time_s": {
-    "planning": 168
+    "planning": 168,
+    "lab: nothing found": 46,
+    "tasks": 854
    },
-   "mark_utc": "2026-12-29T13:29:48Z",
-   "productive_min": 2
+   "mark_utc": "2026-12-29T13:44:48Z",
+   "productive_min": 3,
+   "current": {
+    "what": "ACQ-2011",
+    "since_utc": "2026-12-29T13:42Z"
+   },
+   "deliverables": [
+    "pr:#595"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -64488,9 +64540,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     594
+     594,
+     595
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-29T01:15Z",
     "last_plan_result": "Trial merge of the six PRs of the 29 Dec cut onto main with all suites: clean merge, 2 gate failures until build-guides.py is rerun (27 pages of #585), all pass after; ACQ-2003 done, packet ops/reviews/cut-trial-20261229.md.",
@@ -86029,10 +86082,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-28T15:45Z",
-     "run": "cse_014eaiSdviUe66R3SS4pTtK5",
-     "project": "PJ34",
-     "result": "Lens open-field, 28 Dec 2026. Read today: Vision Monday's report of a U.S. News & World Report survey (published 6 Nov 2026): 70% of respondents used generative AI tools in their senior living search; 51% of those who could judge met incorrect AI data, outdated pricing in 35% of cases and misstated care levels in 60%; 52% call clear pricing and fees essential on a website. Retirement Living's coverage of a national survey: 71% of older adults open to senior living want costs and pricing first. Zion & Zion (1,021 seniors 75+ and adult children): cost first; showing 'starting at' prices recomme…",
+     "last_utc": "2026-12-29T13:30Z",
+     "run": "cse_014eaiScwvtF5tCw3g8QYkmq",
+     "project": null,
+     "result": "Lab look, 29 Dec 2026, lens open-field. Read: the ledger (39 plays), the constraint brief and the three private rows it names, and today's research-index results for an Evanston choosing search and for the domain. Looked for an idea in no file: searched the repository's research and work files for twenty transfers (map and business listings, local news sites, estate agents, estate sales, move managers, pharmacies, hearing and foot care, dialysis, geriatric practices, home health, classifieds, event listings, meetups, obituaries, sports leagues for older adults); each already has a file or a l…",
      "marker": null
     },
     "assumptions": {
@@ -86058,6 +86111,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T13:30Z",
+     "run": "cse_014eaiScwvtF5tCw3g8QYkmq",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, 29 Dec 2026, lens open-field. Read: the ledger (39 plays), the constraint brief and the three private rows it names, and today's research-index results for an Evanston choosing search and for the domain. Looked for an idea in no file: searched the repository's research and work files for twenty transfers (map and business listings, local news sites, estate agents, estate sales, move managers, pharmacies, hearing and foot care, dialysis, geriatric practices, home health, classifieds, event listings, meetups, obituaries, sports leagues for older adults); each already has a file or a ledger play, and those that reach a choosing family this month are held (hospital class, communities, advisers) or need the owner's account (listings, neighbourhood network). Today's search shows the gap the guide fills (no result lists State-licensed places with dated printed prices), and that gap ships with #581 (request for help, price page) and #592 (answer engines). FACT: no new transfer found that brings a choosing family to /help/ this month without a hold or the owner's hands. HYPOTHESIS: the next measurable step is the launch itself; its counts (ACQ-1958) and texts (ACQ-1959, ACQ-1990, ACQ-2007) are queued and dated. Reopens: #581 live, a new Search Console read with a period after 27 Dec, or an owner answer on MODEL or P4. Nothing built."
+    },
     {
      "utc": "2026-12-29T12:14Z",
      "run": "cse_014eaiSdxRRu7ixqPxrC8z65",
@@ -86790,18 +86855,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens assets, 25 Dec 2026 (cse_014eaiSeCos6dvEsELUES7K3). Read ops/research/gsc-2026-12-24-chrome.md (Search Console, 16-22 Dec, by page). Question 2 (pages in the first ten without a click): 18 pages stood at places 4.0 to 9.8 with no click; the largest has 33 impressions in the week (assisted-living-come-and-go-illinois, 7.6), then 32, 32, 22 and below. FACT: at those counts no click is what chance gives (at roughly 2 to 3 clicks per 100 impressions at places 5 to 10, 33 impressions give 0 or 1 click); there is no evidence that a title or description is the cause, and a rewrite now would change an element of a page with too few impressions to read its effect (the rule of measuring the first change). HYPOTHESIS for later: a page that keeps 100 or more impressions a week at place 10 or better with no click has a snippet problem. Question 1 (a new format for an existing asset): the free-help pages (SHIP, Medicare appeals, the bill-or-denial page built this session on drafts 807b4df) could form a one-page sheet an intermediary hands out; that is the WHO-TO-CALL printable pattern already in the repository, held for its own measure (one printable opened in 28 days: checklist_opens 1). Result: no project; reopen when a page shows 100+ weekly impressions at place 10 or better with no click (next Search Console read after 27 Dec), or when a printable records more than 3 opens in 28 days."
-    },
-    {
-     "utc": "2026-12-25T21:58Z",
-     "run": "cse_014eaiSeddMLgA5Dz6sWrdx2",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LENS experiments, 25 Dec 2026 (cse_014eaiSeddMLgA5Dz6sWrdx2). Read every row of ops/experiments.md for a read date that has come: X02 (per round, last read 13 Dec; next with the question-frame sends, covered by X10/X16), X10 and X12 read 22-24 Dec, X15 read 21 Dec, X14 (+48 h per ship; no new winter ship recorded since the last read), X11 weekly from 18 Dec had no read since: READ now. FACT: cloud.json per_tag ls-1205a unchanged since 11 Dec (1 genuine visitor, 1 tour-questions view, 0 tour-form views); ls-1211a/b not listed (CAPTCHA, owner PLATFORM line). FACT: 2-1-1's public API answered HTTP 521 today (host down), so the record was not re-read; the partners lens placement_watch at 19:46Z today still saw the listing. Verdict KEEP (rule: never dropped on tracked visits alone); next weekly read 1 Jan 2027. No new project: every other test reads 31 Dec or later (X03 31 Dec, X06 4 Jan, X17/X18 15 Jan, X16 25 Jan), and the Search Console read in this launch's payload (23 Dec, to 20 Dec) is the one already worked three times today."
     }
    ],
    "lenses": [
@@ -86952,9 +87005,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
+    "empty_streak": 4,
     "empty_minutes": 2,
-    "last_utc": "2026-12-29T12:14Z",
+    "last_utc": "2026-12-29T13:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
