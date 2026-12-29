@@ -53146,9 +53146,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtg9Pg7XhcsaVedKa",
-   "utc": "2026-12-29T18:12Z",
+   "utc": "2026-12-29T18:16Z",
    "since_utc": "2026-12-29T18:12Z",
-   "stock_ready_start": 31
+   "stock_ready_start": 31,
+   "time_s": {
+    "planning": 72,
+    "lab: nothing found": 187
+   },
+   "mark_utc": "2026-12-29T18:16:19Z",
+   "productive_min": 1,
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-29T18:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -64783,9 +64793,9 @@
     ],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T17:13Z",
-    "last_plan_result": "29 Dec 17:2xZ, ranked by the 28 Dec rule. Evidence: the fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; same read earlier sessions used) and live curls of 11 pages. /help/ is linked 2-5 times from every cost, Medicare and Evanston page checked; /senior-living-prices/ only from /help…",
-    "last_plan_run": "cse_014eaiSeUcNeQjWjf5LkjAif"
+    "last_planned_utc": "2026-12-29T18:16Z",
+    "last_plan_result": "29 Dec 18:2xZ: the evidence is the same as the 17:13Z pass (the payload's Search Console read of 23 Dec, period to 20 Dec; newest on file 24 Dec). Strongest unmatched demand (Medicare and assisted living variants, positions 45-75) is statewide and would not reach /help/ this month by the 28 Dec ran…",
+    "last_plan_run": "cse_014eaiSbtg9Pg7XhcsaVedKa"
    },
    {
     "id": "technical",
@@ -64837,9 +64847,9 @@
     ],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T13:28Z",
-    "last_plan_result": "Lane evidence: the six groups used up (ledger FB-LINK-POSTS), stock stocked to 5 Jan, and every new text for the request page is ACQ-1959 and ACQ-1990, both waiting on #581 and #593 (both open at 13:3xZ, PDF 404). No new channel with evidence passes the gate today without a hold (hospital class, co…",
-    "last_plan_run": "cse_014eaiScwvtF5tCw3g8QYkmq"
+    "last_planned_utc": "2026-12-29T18:16Z",
+    "last_plan_result": "29 Dec 18:2xZ: new since 13:28Z: #581 and #593 merged, /help/ and the price PDF answer 200, ACQ-1959 and ACQ-1990 done (texts for the request page prepared). Their release waits on the marked test recorded in private row recTL1fhIuC3X7SoK (supervising session's). Stock for 30 Dec holds 24 ready ite…",
+    "last_plan_run": "cse_014eaiSbtg9Pg7XhcsaVedKa"
    },
    {
     "id": "partnerships",
@@ -65316,6 +65326,8 @@
    }
   ],
   "log": [
+   "2026-12-29T18:16Z distribution +0: 29 Dec 18:2xZ: new since 13:28Z: #581 and #593 merged, /help/ and the price PDF answer 200, ACQ-1959 and ACQ-1990 done (texts for the request page prepared). T…",
+   "2026-12-29T18:16Z search +0: 29 Dec 18:2xZ: the evidence is the same as the 17:13Z pass (the payload's Search Console read of 23 Dec, period to 20 Dec; newest on file 24 Dec). Strongest un…",
    "2026-12-29T17:14Z partnerships +0: 29 Dec 17:2xZ: what this lane could take on is held (communities, placement advisers, hospital and rehab desks: row recXxQMpOxxrjavnN). DIRECTORIES reads on 5 …",
    "2026-12-29T17:13Z search +0: 29 Dec 17:2xZ, ranked by the 28 Dec rule. Evidence: the fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; same read earlier sessions used) and li…",
    "2026-12-29T16:45Z build +0: Ranked against the 28 Dec rule (brings a choosing family to /help/ this month or raises the chance they send it): a new statewide guide does neither this month…",
@@ -65353,9 +65365,7 @@
    "2026-12-28T16:59Z partnerships +0: Looked at: the 4 partnerships ACT items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry; all worked, read-replies only) and a new pool…",
    "2026-12-28T16:35Z distribution +0: Evidence: operator stock 66 ready (by_day 29 Dec 62), the launch texts for /help/ already prepared and held for TEST PASSED (ACQ-1959), FB-LINK-POSTS exhausted…",
    "2026-12-28T16:35Z search +0: Evidence: the Search Console data in this run's payload (period 23 Nov-20 Dec, read 23 Dec) is older than the read on file (24 Dec, period to 22 Dec); its larg…",
-   "2026-12-28T15:18Z build +1: Read #581's publication gate on head faf8b6e: 3 entries with one reader; one task (ACQ-1968) for their second reading by fresh readers on a new branch. Other b…",
-   "2026-12-28T03:22Z search +0: Largest impression cluster in the 23 Dec read: Medicare and assisted living (medicare assisted living 100 impressions pos 54.7; does medicare cover assisted li…",
-   "2026-12-28T03:22Z build +0: Checked the Search Console query list carried by this session's launch (read 23 Dec, period 23 Nov-20 Dec, older than the 24 Dec read already planned from) aga…"
+   "2026-12-28T15:18Z build +1: Read #581's publication gate on head faf8b6e: 3 entries with one reader; one task (ACQ-1968) for their second reading by fresh readers on a new branch. Other b…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -65461,9 +65471,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-28T18:13Z",
-    "next_check_utc": "2026-12-29T18:13Z",
-    "last_result": "28 Dec 18:1xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is the 24 Dec read. No newer read: nothing new to map.",
+    "last_checked_utc": "2026-12-29T18:13Z",
+    "next_check_utc": "2026-12-30T18:13Z",
+    "last_result": "29 Dec 18:1xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is the 24 Dec read (period to 22 Dec). No newer read: nothing new to map. The 30 Dec timer read is ACQ-2006's.",
     "last_added": 0
    },
    {
@@ -65574,6 +65584,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-29T18:13Z search-console +0: 29 Dec 18:1xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is the 24 Dec read (period to 22 D…",
    "2026-12-29T14:28Z operator-next +0: Read state.json post statuses (27 Dec checks) and NEXT.md 29-30 Dec plan: today's post P-MC-EV-LAUNCH has no group open with nothing pending under its own rule…",
    "2026-12-29T13:29Z asset-gaps +0: 29 Dec, from the Search Console rows in this session's launch data (23 Nov-20 Dec, read 23 Dec): the local choosing clusters are memory/dementia/Alzheimer's ca…",
    "2026-12-29T13:29Z search-presence +0: 29 Dec: 2 searches in the research index (a choosing search for Evanston assisted living with licensed list and prices; the domain with Evanston senior living)…",
@@ -65632,8 +65643,7 @@
    "2026-12-24T13:17Z asset-gaps +0: 24 Dec 13:1xZ: no evidence newer than the 01:2xZ pass. The fire payload carries the same Search Console read (23 Dec 18:56Z, period 23 Nov to 20 Dec). Rechecke…",
    "2026-12-24T12:43Z live-accuracy +0: 24 Dec 12:4xZ: quotecheck on main 9a1335e (#473 merged 23 Dec) for the 10 guides #473 changed. The 4 whose sources all load (caregiver-support-groups-evanston,…",
    "2026-12-24T12:16Z operator-next +0: Re-read growth.json, state.json and NEXT.md since the 23 Dec pass. The 24 Dec block is written: 3 emails in order, with em-1224w07's condition confirmed (Winne…",
-   "2026-12-24T02:42Z publish-ready +0: Only qualifying drafts page (idph-list) is in open batch #384, held for owner line D (excluded); drafts text unchanged since last check (drafts HEAD 476bda8 to…",
-   "2026-12-24T02:42Z draft-review +0: drafts vs main slug diff today: 1 page not on main (licensed-assisted-living-near-evanston-idph-list), packet exists with counts, verdict and Corrections verif…"
+   "2026-12-24T02:42Z publish-ready +0: Only qualifying drafts page (idph-list) is in open batch #384, held for owner line D (excluded); drafts text unchanged since last check (drafts HEAD 476bda8 to…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -86362,14 +86372,26 @@
      "marker": null
     },
     "model": {
-     "last_utc": "2026-12-28T19:15Z",
-     "run": "cse_014eaiSeGYb7ATAjJmxRmFK2",
+     "last_utc": "2026-12-29T18:16Z",
+     "run": "cse_014eaiSbtg9Pg7XhcsaVedKa",
      "project": null,
-     "result": "Lens model, 28 Dec 2026. A compliance gap the private table marked unread: one real-estate rule on referral fees (68 Ill. Adm. Code 1450.780) read on a secondary host (Cornell LII, read 28 Dec 2026; ilga.gov answers 403 to this session), and searches of 210 ILCS 9 and 77 Ill. Adm. Code 295 for a referral-fee clause (none found, not conclusive). Result written in the private table, row recOCpWepyJ0DyJRG (Evidence and Next step): one question for the attorney narrowed and one variant ruled out on the rule's own words. Nothing built in the repository; no site change; every decision stays with th…",
+     "result": "LENS model, 29 Dec 2026 18:2xZ (cse_014eaiSbtg9Pg7XhcsaVedKa). One source read today at an official host; the look and its result are in the private table, row recpPRbKhxLhRvp05. Nothing built on the site and no task queued (ledger MODEL, needs-owner). Reopens on the first genuine /help/ request or a later row of the private table.",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T18:16Z",
+     "run": "cse_014eaiSbtg9Pg7XhcsaVedKa",
+     "lens": "model",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "LENS model, 29 Dec 2026 18:2xZ (cse_014eaiSbtg9Pg7XhcsaVedKa). One source read today at an official host; the look and its result are in the private table, row recpPRbKhxLhRvp05. Nothing built on the site and no task queued (ledger MODEL, needs-owner). Reopens on the first genuine /help/ request or a later row of the private table."
+    },
     {
      "utc": "2026-12-29T17:43Z",
      "run": "cse_014eaiSaUWZfa8NizwfvwaBE",
@@ -87102,18 +87124,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens retrospective, 26 Dec 2026, read in this session: ops/state.json actions (sends per day 7 to 24 Dec; every reply of the 25 keepers), ops/operator/answerers_keeps.json, ops/growth.json ready items, the ledger (37 entries, DIRECTORIES and ANSWER-TO-PLACEMENT in full). WHAT WORKED SHARES ONE SHAPE: both live placements (2-1-1 Metro Chicago; a State representative's resource page) and the inbound listing request (a placement nonprofit) came when the keeper got something its own process already takes in: a directory's application form, statewide lines for a page it keeps, a listing in our words checked against its site. Answers without such an object (question emails, thank-yous) brought replies but no placement: 61 answers from 52 organisations, 2 placements. This session's 15 notes follow that shape (one object per keeper, matched to what it keeps); the read of 15 and 31 Jan tests it. WHAT FAILED SHARES ONE SHAPE: offers with nothing the keeper's process takes in (EMAIL-OFFER failed-hypothesis), employer pages (failed-hypothesis), statewide explainers for search (failed-hypothesis). FOUND TODAY: the keeper count by mail domain mixes offices (the Northwestern domain's 'confirmed' came from the dementia institute, not the HR page counted; the State's domain holds eight offices): a keeper must be read by thread before it is written to (lesson recorded with ACQ-1652). The 28 Dec round holds 49 items, inside the operator's observed busy days (49 to 68 emails on 9, 17, 18, 22, 23 Dec): no scheduling problem. NO NEW PROJECT: every approach that would move the constraint now either runs with a dated read (ANSWER-TO-PLACEMENT 15/31 Jan; DIRECTORIES 28 Dec read; TOWN-PAGES and EASIER-LOCAL-SEARCHES at a Search Console period ending after 27 Dec) or waits for the owner (MODEL, COMMUNITY-NAME, LOCAL-PRESS, NEXTDOOR, PAID-LOCAL-SEARCH, OTHER-LANGUAGES, AFFORDABLE-SENIOR-HOUSING, line C). What would reopen it: the 28 Dec directory read, the first answers to the ans- notes, #554 live."
-    },
-    {
-     "utc": "2026-12-26T03:14Z",
-     "run": "cse_014eaiSaoSbLXrxrEaHxGmeK",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "Lens local-seo, 26 Dec. Query taken: 'assisted living cost evanston il' (payload read of 23 Dec: 47 impressions, position 72.9; /assisted-living-evanston/ 313 impressions at 72.7, title already leads with costs). Today's first results page, read by web search: seniorliving.org (city page and its pages 2-5), caring.com (three city pages and a community page), seniorly.com, aplaceformom.com (two city pages) and a copied directory. Every result is a national directory with community-by-community prices; no local or editorial page, no weak entry. Our page cannot outrank them on cost without naming community prices, which the rules forbid for Westminster Place and which the directories hold from paid listings. The pages that could compete on the other local decision queries (memory care, dementia care, community names with Evanston, positions 70-90) are the community pages #432-#438, #418 and the hub, held for the owner's line D. Verdict: empty sprint, nothing built; reopens when line D is answered or a Search Console read after 27 Dec shows a local query entering the top 30."
     }
    ],
    "lenses": [
@@ -87264,9 +87274,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 9,
-    "empty_minutes": 2,
-    "last_utc": "2026-12-29T17:43Z",
+    "empty_streak": 10,
+    "empty_minutes": 3,
+    "last_utc": "2026-12-29T18:16Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
