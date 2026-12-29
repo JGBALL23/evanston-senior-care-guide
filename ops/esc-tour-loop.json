@@ -750,7 +750,7 @@
    "executor": "worker (review pull requests; the guide checks)",
    "done_when": "the card carries what the Authority's page prints with its read date, in a review pull request that passes the suites, read by an independent reader",
    "not_before_utc": "2026-12-29T16:00Z",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-28T18:12Z",
    "waiting_for": "Pull request #588 merged to main (the card and its link are in #588; this change is cut from main after it, none stacked)."
   },
@@ -846,6 +846,24 @@
    "effort": 1,
    "status": "ready",
    "found_utc": "2026-12-29T15:35Z"
+  },
+  {
+   "id": "ACQ-2016",
+   "task": "Verify the sentences commit f4a185a (PR #598, branch claude/esr-card-hacc-20261229) changed: the Evanston Senior Redevelopment card and its source line on /senior-living-evanston/",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:esr-card:f4a185a",
+   "priority": 1,
+   "evidence": "PR #597, PR #598, commit f4a185a (ACQ-1978)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-29T15:39Z"
   }
  ],
  "completed": [
@@ -53070,20 +53088,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCG8E1RHNZucTyWCH",
-   "utc": "2026-12-29T15:37Z",
+   "utc": "2026-12-29T15:40Z",
    "since_utc": "2026-12-29T14:57Z",
    "stock_ready_start": 36,
    "time_s": {
-    "tasks": 2439
+    "tasks": 2463
    },
-   "mark_utc": "2026-12-29T15:37:39Z",
+   "mark_utc": "2026-12-29T15:38:03Z",
    "productive_min": 6,
    "deliverables": [
     "email_draft:ops/proposals/note-for-advisers-offer-2026-12-21.md, ops/proposals/answerers-to-listings-2026-12-28.md, ops…",
     "verification:ops/reviews/help-links-597.md",
     "data:ops/cloud.json scoreboard.daily 2026-12-29, scoreboard.note",
     "verdict:main baabf6b netlify/functions/help-answer.mjs:241-243"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1978",
+    "since_utc": "2026-12-29T15:38Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -64618,7 +64640,8 @@
      590,
      591,
      592,
-     593
+     593,
+     598
     ],
     "owner_open": 19,
     "cooldown_until_utc": "",
