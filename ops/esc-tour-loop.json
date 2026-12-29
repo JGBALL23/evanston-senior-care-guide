@@ -708,10 +708,11 @@
    "expected_tour_acquisition_value": "A family reaches the request only through a channel; with the texts ready, the first days after the launch are not lost.",
    "executor": "worker (research and preparation only)",
    "done_when": "the five kinds of text are prepared, each passes both checks, and the operator's note lists them with their slots, all marked to wait for the launch line in the private row.",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-28T11:15Z",
    "waiting_for": "Pull request #581 merged to main (parts 3 to 5 link /help/ from the site and are cut from main after it, none stacked).",
-   "note": "28 Dec 15:5xZ, cse_014eaiSdviUe66R3SS4pTtK5: parts (1) and (2) prepared in ops/proposals/help-launch-texts-2026-12-28.md and growth.json (P-HELP-NSW, P-HELP-ESN, P-HELP-EE, P-HELP-PROFILE post_text; em-help-tmpl), all status hold until the launch line in private row recTL1fhIuC3X7SoK; disclosure_check PASS on each (fb / email), stock_check 0 problems. Facts read on #581 head faf8b6e. Not prepared, with reasons in the file: the Wilmette/Winnetka/Lake Forest network (offers of services only from licensed businesses), Rogers Park and Edgewater (outside the 17 towns). Remaining: (3) the /for-organizations/ and who-helps-choose sentence PR, (4) the desk card, (5) guide links to /help/ or /senior-living-prices/, all after #581 merges. | 28 Dec 23:5xZ, cse_014eaiSaniwccx5Qzgid5vzp (lab, lens conversion): part (5) ALSO COVERS /assisted-living-evanston/. On #581's head (_dist served locally, iPhone 13 viewport) that page, the most-shown local search landing (313 Search Console showings 23 Nov to 20 Dec, place 72.7; 'assisted living cost evanston il' 47 showings), carries /help/ only in the nav button and the menu: no banner (the statewide guides get the 'Looking for senior living near Evanston?' banner at y=61 and 'See the places that fit' near the end) and no body link; its body asks point to /#assessment and /#tour. The national sites at the same step repeat the ask on every listing card (A Place for Mom Evanston assisted living page: 'Get pricing' 22 times; Seniorly: 34 times; read 28 Dec). In the same pull request as part (5), after #581 merges: one sentence and link to /help/ where that page's compare section and its end send the reader on, words as the price page and the request use them, nothing ranked."
+   "note": "29 Dec 15:3xZ, cse_014eaiSeCG8E1RHNZucTyWCH: #581 merged 15:18Z (package #596). Parts (3) and (5) in review PR #597 (branch claude/help-links-20261229, de7ece1, cut from main baabf6b): Costs-category next step to /senior-living-prices/; /assisted-living-evanston/ cost line to /senior-living-prices/ and compare line to /help/; /for-organizations/ copy line with the /help/ address; adviser guide paragraph on the request for help. Suites 862/862 and 14740/14740. Reader check: task ACQ-2014. Remaining: part (4), the desk card for /help/ (tools/desk_cards.mjs builds cards for /guides/ pages only; a card for /help/ needs cardUrl to take a page path and its own test lines). Earlier notes: parts (1) and (2) in ops/proposals/help-launch-texts-2026-12-28.md and growth.json, status hold until the launch line in private row recTL1fhIuC3X7SoK.",
+   "note_add": "29 Dec 15:19Z: #581 merged to main via package #596 (merge baabf6b1)."
   },
   {
    "id": "ACQ-1960",
@@ -883,6 +884,24 @@
    "score": 8.0,
    "found_utc": "2026-12-29T02:15Z",
    "supervisor_note": "29 Dec 2026 (supervising session): read first netlify/functions/help-answer.mjs at #581's head, the function that writes the answer's paragraph on paying. When the choice includes Medicaid it already says that Medicaid does not pay in a licensed assisted living place, names the Supportive Living Program and links /guides/does-medicaid-pay-for-assisted-living-illinois/, and for a Medicaid-only choice that paragraph comes second in the answer. So the verdict branch of done_when may apply; what could still be added is the State's own locator for those buildings, if the guide's page does not carry it."
+  },
+  {
+   "id": "ACQ-2014",
+   "task": "Verify the sentences commit de7ece1 (PR #597, branch claude/help-links-20261229) changed: the Costs next step, /assisted-living-evanston/ cost and compare lines, /for-organizations/ copy line, the adviser guide's request-for-help paragraph",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:help-links:de7ece1",
+   "priority": 1,
+   "evidence": "PR #597, commit de7ece1 (ACQ-1959 parts 3 and 5)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-29T15:28Z"
   }
  ],
  "completed": [
@@ -53005,13 +53024,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCG8E1RHNZucTyWCH",
-   "utc": "2026-12-29T15:08Z",
+   "utc": "2026-12-29T15:31Z",
    "since_utc": "2026-12-29T14:57Z",
    "stock_ready_start": 36,
    "time_s": {
-    "tasks": 62
+    "tasks": 2065
    },
-   "mark_utc": "2026-12-29T14:58:02Z"
+   "mark_utc": "2026-12-29T15:31:25Z",
+   "current": {
+    "what": "ACQ-2014",
+    "since_utc": "2026-12-29T15:28Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -64663,8 +64686,10 @@
     "outcome": "genuine visitors by ref tag",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 22,
+    "open_prs": [
+     597
+    ],
+    "owner_open": 23,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-29T13:28Z",
     "last_plan_result": "Lane evidence: the six groups used up (ledger FB-LINK-POSTS), stock stocked to 5 Jan, and every new text for the request page is ACQ-1959 and ACQ-1990, both waiting on #581 and #593 (both open at 13:3xZ, PDF 404). No new channel with evidence passes the gate today without a hold (hospital class, co…",
