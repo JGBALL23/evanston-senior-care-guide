@@ -735,26 +735,6 @@
    "found_utc": "2026-12-28T16:34Z"
   },
   {
-   "id": "ACQ-1978",
-   "task": "RECOMMENDED ADDITION FROM THE READER OF #588 (ops/reviews/wording-after-584.md, second reader check, 28 Dec 2026). On /senior-living-evanston/, the Evanston Senior Redevelopment card says 'ask the building' and now links the Housing Authority of Cook County's page for it, which (read 28 Dec) prints its income limits ('subject to change per HUD Guidelines'), a phone for more information and 'No Available Units'. Read the Authority's page again; if it still prints them, say on the card, as the Ann Rainey card does, what the page shows and whom to call, with the read date; add the page to the page's Sources list beside the Ann Rainey one. One review pull request cut from current main (after #588 merges), through the suites; one independent reader for the changed lines.",
-   "workstream": "site",
-   "lane": "build",
-   "source": "followup",
-   "key": "evanston-senior-redevelopment-hacc-details-20261228",
-   "priority": 3,
-   "evidence": "ops/reviews/wording-after-584.md, Reader check of 6fd4fb34a913, recommended addition",
-   "expected_tour_acquisition_value": "A family looking at affordable senior housing in Evanston gets the income limit and the number to call instead of 'ask the building'.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (review pull requests; the guide checks)",
-   "done_when": "the card carries what the Authority's page prints with its read date, in a review pull request that passes the suites, read by an independent reader",
-   "not_before_utc": "2026-12-29T16:00Z",
-   "status": "ready",
-   "found_utc": "2026-12-28T18:12Z",
-   "waiting_for": "Pull request #588 merged to main (the card and its link are in #588; this change is cut from main after it, none stacked)."
-  },
-  {
    "id": "ACQ-1985",
    "task": "PART P5 of the private table's row recczAAau8nywkepd (read it first). On or after 26 Jan 2027: the read it describes, from the totals only, by the note in the link; nothing new is collected. The result gives the counts for each arrival group and, where the row's rule applies, the id of the card written in the private table.",
    "workstream": "acquisition",
@@ -846,24 +826,6 @@
    "effort": 1,
    "status": "ready",
    "found_utc": "2026-12-29T15:35Z"
-  },
-  {
-   "id": "ACQ-2016",
-   "task": "Verify the sentences commit f4a185a (PR #598, branch claude/esr-card-hacc-20261229) changed: the Evanston Senior Redevelopment card and its source line on /senior-living-evanston/",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify-live:esr-card:f4a185a",
-   "priority": 1,
-   "evidence": "PR #597, PR #598, commit f4a185a (ACQ-1978)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-29T15:39Z"
   }
  ],
  "completed": [
@@ -51962,6 +51924,56 @@
    },
    "done_utc": "2026-12-29T15:37Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2016",
+   "task": "Verify the sentences commit f4a185a (PR #598, branch claude/esr-card-hacc-20261229) changed: the Evanston Senior Redevelopment card and its source line on /senior-living-evanston/",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify-live:esr-card:f4a185a",
+   "priority": 1,
+   "evidence": "PR #597, PR #598, commit f4a185a (ACQ-1978)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-29T15:39Z",
+   "result": "Independent reader (agent in this session) reviewed f4a185a on PR #598: the card's income limits, the 'income limits are subject to change per HUD Guidelines' quotation, 'No Available Units', the phone, the source line and the new Sources link all match the Housing Authority's page read 29 Dec and HUD's dataset (Partially elderly handicapped, Elderly, 199 of 201). quotecheck.py looks only under _dist/guides/, so the reader ran it on a copy: 3 quotations FOUND. Scope defects 0. Verdict: publish-ready. Recommended, not applied: the 30% rent line (the page limits it to Public Housing and PBRA residents and does not say this building's units are all of those) and the building's waitlist email.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/esr-card-598.md"
+   },
+   "done_utc": "2026-12-29T15:43Z"
+  },
+  {
+   "id": "ACQ-1978",
+   "task": "RECOMMENDED ADDITION FROM THE READER OF #588 (ops/reviews/wording-after-584.md, second reader check, 28 Dec 2026). On /senior-living-evanston/, the Evanston Senior Redevelopment card says 'ask the building' and now links the Housing Authority of Cook County's page for it, which (read 28 Dec) prints its income limits ('subject to change per HUD Guidelines'), a phone for more information and 'No Available Units'. Read the Authority's page again; if it still prints them, say on the card, as the Ann Rainey card does, what the page shows and whom to call, with the read date; add the page to the page's Sources list beside the Ann Rainey one. One review pull request cut from current main (after #588 merges), through the suites; one independent reader for the changed lines.",
+   "workstream": "site",
+   "lane": "build",
+   "source": "followup",
+   "key": "evanston-senior-redevelopment-hacc-details-20261228",
+   "priority": 3,
+   "evidence": "ops/reviews/wording-after-584.md, Reader check of 6fd4fb34a913, recommended addition",
+   "expected_tour_acquisition_value": "A family looking at affordable senior housing in Evanston gets the income limit and the number to call instead of 'ask the building'.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (review pull requests; the guide checks)",
+   "done_when": "the card carries what the Authority's page prints with its read date, in a review pull request that passes the suites, read by an independent reader",
+   "not_before_utc": "2026-12-29T16:00Z",
+   "status": "done",
+   "found_utc": "2026-12-28T18:12Z",
+   "waiting_for": "Pull request #588 merged to main (the card and its link are in #588; this change is cut from main after it, none stacked).",
+   "result": "The Housing Authority of Cook County's page for Evanston Senior Redevelopment (Jane R. Perlman Apartments), read 29 Dec 2026, still prints its income limits ($43,800 one person, $50,040 two, 'subject to change per HUD Guidelines'), 'No Available Units' and 312-542-4786. The card on /senior-living-evanston/ now says so with the read date and whom to call, the source line names both sources with their dates, and the page is in the Sources list. Review PR #598 (claude/esr-card-hacc-20261229, f4a185a, cut from main baabf6b after #588 merged): suites 862/862, 14740/14740; independent reader: publish-ready (ACQ-2016).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #598"
+   },
+   "done_utc": "2026-12-29T15:43Z"
   }
  ],
  "blocked": [],
@@ -51972,7 +51984,7 @@
   "picked": "ACQ-1990 waiting_on_data",
   "why": "Worked: operator-next sweep (29 Dec post has no open group, Rogers Park swap recommended), ACQ-1990 made an event wait; stopped: no-worthwhile-work; resume: #581/#593 merge after the 14:00Z cut"
  },
- "last_verified_action": "ACQ-2007 done 2026-12-29T15:37Z: VERDICT: #581 as merged already gives a Medicaid family a next step; no pull request. Read on main baabf6b, 29 Dec 2026: netlify/functions/help-answer.mjs sect…",
+ "last_verified_action": "ACQ-1978 done 2026-12-29T15:43Z: The Housing Authority of Cook County's page for Evanston Senior Redevelopment (Jane R. Perlman Apartments), read 29 Dec 2026, still prints its income limits ($…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53088,20 +53100,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCG8E1RHNZucTyWCH",
-   "utc": "2026-12-29T15:41Z",
+   "utc": "2026-12-29T15:43Z",
    "since_utc": "2026-12-29T14:57Z",
    "stock_ready_start": 36,
    "time_s": {
-    "tasks": 2635,
+    "tasks": 2762,
     "planning": 21
    },
-   "mark_utc": "2026-12-29T15:41:16Z",
+   "mark_utc": "2026-12-29T15:43:23Z",
    "productive_min": 6,
    "deliverables": [
     "email_draft:ops/proposals/note-for-advisers-offer-2026-12-21.md, ops/proposals/answerers-to-listings-2026-12-28.md, ops…",
     "verification:ops/reviews/help-links-597.md",
     "data:ops/cloud.json scoreboard.daily 2026-12-29, scoreboard.note",
-    "verdict:main baabf6b netlify/functions/help-answer.mjs:241-243"
+    "verdict:main baabf6b netlify/functions/help-answer.mjs:241-243",
+    "verification:ops/reviews/esr-card-598.md",
+    "pr:PR #598"
    ],
    "current": {
     "what": "plan:conversion",
