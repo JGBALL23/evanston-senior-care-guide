@@ -52848,9 +52848,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeBUjkHX2A6aCXeMkQ",
-   "utc": "2026-12-29T12:42Z",
+   "utc": "2026-12-29T12:43Z",
    "since_utc": "2026-12-29T12:42Z",
-   "stock_ready_start": 36
+   "stock_ready_start": 36,
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-29T12:43Z"
+   },
+   "time_s": {
+    "planning": 90
+   },
+   "mark_utc": "2026-12-29T12:43:30Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -64405,9 +64413,9 @@
     ],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T03:12Z",
-    "last_plan_result": "Read the Search Console figures in this session's launch payload (read 23 Dec, period 23 Nov to 20 Dec): older than the read already recorded (24 Dec, to 22 Dec), so no new evidence. Its largest cluster, Medicare and assisted living (does-medicare-pay-for-senior-care: 969 showings, 0 clicks, place …",
-    "last_plan_run": "cse_014eaiSbzcL9XZDnomMbmt9D"
+    "last_planned_utc": "2026-12-29T12:43Z",
+    "last_plan_result": "Read Search Console rows on file (25 Nov-22 Dec; the fire payload's read of 23 Dec is older) and the queue. Candidates: (1) Medicare+assisted-living cluster (~700 impressions, pos 45-75) on does-medicare-pay-for-senior-care: dupe, worked in #452/#474/#522, PAYER-PAGES waits on its 28-day read; (2) …",
+    "last_plan_run": "cse_014eaiSeBUjkHX2A6aCXeMkQ"
    },
    {
     "id": "technical",
@@ -64437,9 +64445,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T02:13Z",
-    "last_plan_result": "The request page /help/ answers 404 at 02:20Z and #581 is open (not merged); its scoreboard and texts wait on it (ACQ-1958, ACQ-1959); the tour form stays unchanged until the owner's reviews at 25 genuine views (5 so far). No step to measure or repair yet.",
-    "last_plan_run": "cse_014eaiSbdijanSxZWE1ncNtw",
+    "last_planned_utc": "2026-12-29T12:43Z",
+    "last_plan_result": "Read the 28-day counts (5 tour-form views, 4 assessment starts, 0 inquiries) and the queue. /help/ (#581) is not live yet (GET 404 at 12:5xZ); its known defect for Medicaid-only families is queued (ACQ-2007, 16:00Z) and the scoreboard counting is ACQ-1958. The tour form and assessment stay as the o…",
+    "last_plan_run": "cse_014eaiSeBUjkHX2A6aCXeMkQ",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -64933,6 +64941,8 @@
    }
   ],
   "log": [
+   "2026-12-29T12:43Z conversion +0: Read the 28-day counts (5 tour-form views, 4 assessment starts, 0 inquiries) and the queue. /help/ (#581) is not live yet (GET 404 at 12:5xZ); its known defect…",
+   "2026-12-29T12:43Z search +0: Read Search Console rows on file (25 Nov-22 Dec; the fire payload's read of 23 Dec is older) and the queue. Candidates: (1) Medicare+assisted-living cluster (~…",
    "2026-12-29T03:12Z search +0: Read the Search Console figures in this session's launch payload (read 23 Dec, period 23 Nov to 20 Dec): older than the read already recorded (24 Dec, to 22 De…",
    "2026-12-29T02:43Z partnerships +0: Read ANSWER-TO-PLACEMENT and EMAIL-VERIFY-LINE (operator sends ans-0101..0115 and em-1228lh from 28 Dec; reads pending), P3 of the 28 Dec orders (the price-she…",
    "2026-12-29T02:43Z distribution +0: Read the ledger (FB-LINK-POSTS exhausted-market, posts stocked to 5 Jan; the seven-town group's admin asked 22 Dec) and the 28 Dec work orders: what brings fam…",
@@ -64970,9 +64980,7 @@
    "2026-12-27T23:45Z demand +0: 27 Dec 23:4xZ: DEMAND.md Open holds 2 (assisted living contract and responsible party, 24 Dec; senior exemption when the house is empty, 25 Dec); the choosing …",
    "2026-12-27T23:12Z build +0: 27 Dec 23:2xZ: candidates from Search Console queries on file and the build order: every query with impressions maps to a live guide or a queued task; build or…",
    "2026-12-27T23:12Z search +0: 27 Dec 23:2xZ: crawl of the live sitemap (167 URLs, all 200): one h1 each, canonical matches, no noindex, no duplicate titles; only /guides/ (desc 167 chars) a…",
-   "2026-12-27T20:54Z publish +0: Publish lane: the 18 reader-passed pages are on branch claude/publish-batch-20261227-1 (e7755df). ACQ-1890 (waiting until the 28 Dec cut) holds the one decisio…",
-   "2026-12-27T20:54Z build +0: Looked at the build lane against the open play ILLINOIS-RULE-QUESTIONS. Its remaining work is the unbuilt rows of research/rule-question-build-order-3.md, whic…",
-   "2026-12-27T17:37Z build +0: 27 Dec 17:4xZ: this session built two review PRs (#574 served script comments, #575 served stylesheet comments, both reader-verified). No new demand evidence s…"
+   "2026-12-27T20:54Z publish +0: Publish lane: the 18 reader-passed pages are on branch claude/publish-batch-20261227-1 (e7755df). ACQ-1890 (waiting until the 28 Dec cut) holds the one decisio…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
