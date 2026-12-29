@@ -24505,6 +24505,33 @@
    "shipped_utc": "2026-12-29T22:07Z",
    "shipped_by": "supervising session",
    "shipped_note": "29 Dec: sent as a reply in the program's thread from the Gmail address, shortened: thanks, the yes noted, and 'I'd like to hear about it' in place of the sentence that offered to add a page on request (nothing is promised in an answer); the action A-nfa-0102 in ops/state.json has the checks."
+  },
+  {
+   "type": "reply_draft",
+   "for": "operator",
+   "status": "ready",
+   "route": "email",
+   "in_thread": true,
+   "follow_up": true,
+   "weekend_ok": false,
+   "org": "2-1-1 Metro Chicago, Resource Listing (database coordinator)",
+   "class": "directory listing update",
+   "tag": "ls-1229h",
+   "follow_up_to": "ls-1205a",
+   "domain_sha256": "f5906f0114f9ac31",
+   "file": "ops/proposals/listing-211-help-page-2026-12-29.md",
+   "send_to": "reply in the 2-1-1 ticket thread of ls-1205a",
+   "subject": "Re: (the ticket thread's own subject)",
+   "not_before_utc": "2026-12-30T14:30Z",
+   "not_after_utc": "2027-01-15T23:00Z",
+   "requires_live": "https://evanstonseniorcareguide.com/help/",
+   "condition": "/help/ 200 and /api/find-help open; skip if the directory has written since; one message, once.",
+   "credibility": false,
+   "chars": 754,
+   "variant": "short-question",
+   "source": "ACQ-2025 (work order T3), cse_014eaiSbiH5PkCNfMbSyatCh",
+   "created_utc": "2026-12-29",
+   "note": "Record categories as on record 11 Dec; disclosure_check --kind reply PASS 29 Dec; /help/ and /api/find-help read 29 Dec."
   }
  ]
 }

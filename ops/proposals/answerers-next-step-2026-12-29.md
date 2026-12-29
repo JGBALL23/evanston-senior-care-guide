@@ -1,6 +1,6 @@
 # Every organisation that answered: one short next step? (ACQ-2024, work order T2), 29 Dec 2026
 
-Worker session cse_014eaiSbiH5PkCNfMbSyatCh. Source: `python3 -I ops/operator/verify_funnel.py --by-organisation` (40 organisations that answered and are not closed), the actions in ops/state.json and the ready items in ops/growth.json, read 29 Dec 2026 22:45Z to 22:55Z. Organisations only; no person is named.
+Worker session cse_014eaiSbiH5PkCNfMbSyatCh. Source: `python3 -I ops/operator/verify_funnel.py --by-organisation` (40 organisations that answered and are not closed), the actions in ops/state.json and the ready items in ops/growth.json, read 29 Dec 2026 from 22:44Z. Organisations only; no person is named.
 
 RESULT: 0 new items. Every one of the 40 falls under one of the reasons below. A new note to any of them now would be a second message before its answer, or a third unanswered message in a thread; the funnel's own numbers put a follow-up that offers at 1.3 answers per 100.
 
