@@ -681,22 +681,6 @@
    "waiting_for": "The next Search Console read (scoreboard.search_console in ops/cloud.json dated after 2026-12-23T18:56Z), whose queries with impressions on the choosing pages are the source of new rows (the resume condition the session of 28 Dec 02:3xZ recorded)."
   },
   {
-   "id": "ACQ-1958",
-   "task": "THE REQUEST FOR HELP ON THE SCOREBOARD, from the first monitoring pass after pull request #581 is live (GET /help/ answers 200). Each pass adds to the day's row six step totals for its window, each the browser-class count of one file from the Netlify totals (URL filter, one call per file), as the daily row's method does for the other steps: help_views (/t/help-view.txt), help_starts (/t/help-started.txt), help_email (/t/help-email.txt), help_tried (/t/help-tried.txt), help_saved (/t/help-saved.txt), help_out (/t/help-out.txt); where the totals show the arrival note (?s=), the note's share goes into the row's note. A step that was not read is left out of the row, never written as 0. A count is a step, never a person; a pass's own checks and the one marked test of the audit session are not counted (own_checks). ops/operator/scorecard.py already prints these keys as line B2 with the days each was read on. Write the method into scoreboard.note in one sentence. Nothing new is collected: these six files and their sentence stand in the privacy notice.",
-   "workstream": "acquisition",
-   "lane": "technical",
-   "source": "audit",
-   "key": "help-request-on-scoreboard-20261228",
-   "priority": 2,
-   "evidence": "Pull request #581 adds six totals-only marks to /help/ (page opened, first choice, email field reached, button pressed, request saved, a link or number in the answer followed), each once a page with the arrival note only. Netlify keeps 24 hours on this plan, so a day not read is lost. scorecard.py prints 'not read' for a key no row carries.",
-   "expected_tour_acquisition_value": "Shows at which step families leave the request, by channel, so the page and the channels are changed on evidence.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a daily row carries the six keys read from the totals and the scorecard's line B2 prints numbers for them; scoreboard.note names the method.",
-   "status": "ready",
-   "found_utc": "2026-12-28T11:15Z",
-   "waiting_for": "#581 merged and deployed: GET https://evanstonseniorcareguide.com/help/ answers 200 (404 at 28 Dec 16:36Z; #581 passed its release check ACQ-1957 at 8803717 and waits for the supervising session merge)"
-  },
-  {
    "id": "ACQ-1959",
    "task": "TEXTS THAT BRING FAMILIES TO THE REQUEST FOR HELP, PREPARED FOR AFTER THE LAUNCH (nothing is sent, posted or changed on a live page before private row recTL1fhIuC3X7SoK says the test went through). What may go out and through which channels: that row and private row recKMrfyL5xzIGhrr; read both first. The link is https://evanstonseniorcareguide.com/help/ with a tag of the usual kind; a link to /senior-living-prices/ is a general link too (ops/operator/disclosure-policy.md, point 4). PREPARE, each as a stock item or a file under ops/proposals: (1) one post for each town group the guide may post in, under that group's rules and the post record, in the next free slot: what a family gets (every licensed place that fits its towns, kind of care and range, with what the State's record shows and the starting price each place prints; free, no name, no calls), nothing about any one community; (2) one short email for organisations already in touch that serve families choosing a place (answerers, libraries, congregations, senior services), within the classes that are open: one sentence on what the page gives a family, the link, the default line; (3) one sentence and link for /for-organizations/ and for the page on who helps choose a place, as a small site pull request; (4) a card for a desk or a notice board (quarter page, the address and one sentence), built like the other printables; (5) for the guides that families choosing a place land on from search (the cost, licensed-list, inspection-record and memory care guides): where a link to /help/ or /senior-living-prices/ answers the reader's next question better than the link that stands there, as one site pull request. Every text passes ops/operator/disclosure_check.py and ops/tools/stock_check.py. Nothing promises an opening, a price, a visit or a placement; nothing ranks or recommends; no hospital or rehabilitation contact (ACQ-1073 stays held); no message to a senior living community.",
    "workstream": "acquisition",
@@ -51930,6 +51914,29 @@
     "ref": "ops/reviews/help-links-597.md"
    },
    "done_utc": "2026-12-29T15:34Z"
+  },
+  {
+   "id": "ACQ-1958",
+   "task": "THE REQUEST FOR HELP ON THE SCOREBOARD, from the first monitoring pass after pull request #581 is live (GET /help/ answers 200). Each pass adds to the day's row six step totals for its window, each the browser-class count of one file from the Netlify totals (URL filter, one call per file), as the daily row's method does for the other steps: help_views (/t/help-view.txt), help_starts (/t/help-started.txt), help_email (/t/help-email.txt), help_tried (/t/help-tried.txt), help_saved (/t/help-saved.txt), help_out (/t/help-out.txt); where the totals show the arrival note (?s=), the note's share goes into the row's note. A step that was not read is left out of the row, never written as 0. A count is a step, never a person; a pass's own checks and the one marked test of the audit session are not counted (own_checks). ops/operator/scorecard.py already prints these keys as line B2 with the days each was read on. Write the method into scoreboard.note in one sentence. Nothing new is collected: these six files and their sentence stand in the privacy notice.",
+   "workstream": "acquisition",
+   "lane": "technical",
+   "source": "audit",
+   "key": "help-request-on-scoreboard-20261228",
+   "priority": 2,
+   "evidence": "Pull request #581 adds six totals-only marks to /help/ (page opened, first choice, email field reached, button pressed, request saved, a link or number in the answer followed), each once a page with the arrival note only. Netlify keeps 24 hours on this plan, so a day not read is lost. scorecard.py prints 'not read' for a key no row carries.",
+   "expected_tour_acquisition_value": "Shows at which step families leave the request, by channel, so the page and the channels are changed on evidence.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a daily row carries the six keys read from the totals and the scorecard's line B2 prints numbers for them; scoreboard.note names the method.",
+   "status": "done",
+   "found_utc": "2026-12-28T11:15Z",
+   "waiting_for": "#581 merged and deployed: GET https://evanstonseniorcareguide.com/help/ answers 200 (404 at 28 Dec 16:36Z; #581 passed its release check ACQ-1957 at 8803717 and waits for the supervising session merge)",
+   "result": "/help/ answers 200 since 15:32Z (package #596). First read 15:41Z of the six step files from the Netlify totals (browser class, URL filter, urls_with_query so ?s= shows), window 06:00Z-15:41Z: every hit carried ?s=owner-test (view, started, email, tried, saved 1 each; out 0), the audit session's one marked test, so the row carries help_views, help_starts, help_email, help_tried, help_saved, help_out = 0 each, read. FACT: the marked test reached 'request saved'. scorecard.py line B2 now prints numbers (read on 1 of 28 days). The method stands in one sentence in scoreboard.note. Each later monitoring pass adds its own window by that sentence; a window not read stays off the row.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/cloud.json scoreboard.daily 2026-12-29, scoreboard.note"
+   },
+   "done_utc": "2026-12-29T15:36Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -51940,7 +51947,7 @@
   "picked": "ACQ-1990 waiting_on_data",
   "why": "Worked: operator-next sweep (29 Dec post has no open group, Rogers Park swap recommended), ACQ-1990 made an event wait; stopped: no-worthwhile-work; resume: #581/#593 merge after the 14:00Z cut"
  },
- "last_verified_action": "ACQ-2014 done 2026-12-29T15:34Z: Independent reader (agent in this session) checked every sentence de7ece1 changed: 16 quotations (none in a changed sentence), 25 claims scope-checked, 3 scope…",
+ "last_verified_action": "ACQ-1958 done 2026-12-29T15:36Z: /help/ answers 200 since 15:32Z (package #596). First read 15:41Z of the six step files from the Netlify totals (browser class, URL filter, urls_with_query so …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53056,22 +53063,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCG8E1RHNZucTyWCH",
-   "utc": "2026-12-29T15:35Z",
+   "utc": "2026-12-29T15:36Z",
    "since_utc": "2026-12-29T14:57Z",
    "stock_ready_start": 36,
    "time_s": {
-    "tasks": 2272
+    "tasks": 2371
    },
-   "mark_utc": "2026-12-29T15:34:52Z",
-   "productive_min": 2,
+   "mark_utc": "2026-12-29T15:36:31Z",
+   "productive_min": 4,
    "deliverables": [
     "email_draft:ops/proposals/note-for-advisers-offer-2026-12-21.md, ops/proposals/answerers-to-listings-2026-12-28.md, ops…",
-    "verification:ops/reviews/help-links-597.md"
-   ],
-   "current": {
-    "what": "ACQ-2015",
-    "since_utc": "2026-12-29T15:35Z"
-   }
+    "verification:ops/reviews/help-links-597.md",
+    "data:ops/cloud.json scoreboard.daily 2026-12-29, scoreboard.note"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
