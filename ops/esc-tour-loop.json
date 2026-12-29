@@ -845,21 +845,6 @@
    "found_utc": "2026-12-29T01:52Z"
   },
   {
-   "id": "ACQ-2005",
-   "task": "A WORKER SESSION'S OWN USAGE, READ ONCE WITH WORK AND ONCE WITHOUT (work order W2; private row recoEmfnutS9yBxCZ). At the end of this session, before the close: if a skill named explain-usage is listed, invoke it once. Copy only its totals: requests; tokens input, cache write, cache read, output. Write them as a new row of the private table titled 'Usage of a worker session, <date and run>' with one more line: whether this session had ready work, how many minutes it ran, and the model it runs on. No chart, no explanation, nothing in this repository but the row's id in this task's result. The task is done when two such rows exist: one from a session that had ready work and one from a session that closed for lack of work (the second is added by the first later session that fits; until then the task stays open with the first row's id in its note). If the skill is not listed, or gives no numbers in a session started by Make, say so in the result and finish the task: that is a result too.",
-   "workstream": "operations",
-   "lane": "measurement",
-   "source": "audit",
-   "priority": "2",
-   "key": "usage-of-a-worker-session-2026-12",
-   "evidence": "Audit session, 29 Dec 2026: the session log records minutes and helper characters (median 120,040 characters in sessions without a task or deliverable, 197,912 in sessions with work) and no tokens; without a reading no change to the worker can be measured before and after.",
-   "expected_tour_acquisition_value": "none directly; it is the measure that says what a session costs, so that work can be placed where it costs least",
-   "executor": "worker",
-   "done_when": "two row ids in the result (a session with ready work, a session without), or the sentence that the skill gives no numbers there",
-   "status": "ready",
-   "found_utc": "2026-12-29T01:52Z"
-  },
-  {
    "id": "ACQ-2006",
    "task": "THE SEARCH CONSOLE READ OF 30 DEC, CHECKED (work order W3; it takes the place of a check-in of the audit session). The first weekly read since module 22 of Make scenario 7147062 was raised from 500 to 5,000 rows (26 Dec 18:36Z) is due at the timer run of 30 Dec 18:41Z. In the first session after it: (1) ops/research/gsc-2026-12-30-make.md exists and has its 'Payload:' line; (2) its searches run past the letter p; (3) python3 -I -B ops/operator/metrics_check.py prints 0 errors; (4) no start was refused since the read (the session log and the text that started this session). If the read failed, or a start was refused because of the payload's size: put one line for the supervising session at the very top of ops/operator/NEXT.md that says so and names the recorded undo (module 22's limit back to 500), and name it in OUTCOME. Change nothing in Make.",
    "workstream": "operations",
@@ -51703,6 +51688,29 @@
    },
    "done_utc": "2026-12-29T01:15Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-2005",
+   "task": "A WORKER SESSION'S OWN USAGE, READ ONCE WITH WORK AND ONCE WITHOUT (work order W2; private row recoEmfnutS9yBxCZ). At the end of this session, before the close: if a skill named explain-usage is listed, invoke it once. Copy only its totals: requests; tokens input, cache write, cache read, output. Write them as a new row of the private table titled 'Usage of a worker session, <date and run>' with one more line: whether this session had ready work, how many minutes it ran, and the model it runs on. No chart, no explanation, nothing in this repository but the row's id in this task's result. The task is done when two such rows exist: one from a session that had ready work and one from a session that closed for lack of work (the second is added by the first later session that fits; until then the task stays open with the first row's id in its note). If the skill is not listed, or gives no numbers in a session started by Make, say so in the result and finish the task: that is a result too.",
+   "workstream": "operations",
+   "lane": "measurement",
+   "source": "audit",
+   "priority": "2",
+   "key": "usage-of-a-worker-session-2026-12",
+   "evidence": "Audit session, 29 Dec 2026: the session log records minutes and helper characters (median 120,040 characters in sessions without a task or deliverable, 197,912 in sessions with work) and no tokens; without a reading no change to the worker can be measured before and after.",
+   "expected_tour_acquisition_value": "none directly; it is the measure that says what a session costs, so that work can be placed where it costs least",
+   "executor": "worker",
+   "done_when": "two row ids in the result (a session with ready work, a session without), or the sentence that the skill gives no numbers there",
+   "status": "done",
+   "found_utc": "2026-12-29T01:52Z",
+   "result": "No skill named explain-usage is listed in this session (started by Make via the API trigger; skills listed: session-start-hook, prompt-architect, dataviz, update-config, keybindings-help, code-review, simplify, fewer-permission-prompts, loop, claude-api, workflow-authoring, run, plugin-authoring, init, security-review and the anthropic-skills set). So it gives no numbers here, and no row was written to the private table. Per done_when, this sentence is the result.",
+   "deliverable": {
+    "type": "data",
+    "ref": "none"
+   },
+   "lesson": "A Make-started worker session lists no explain-usage skill; token usage cannot be read from inside it this way.",
+   "done_utc": "2026-12-29T02:12Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -51713,7 +51721,7 @@
   "picked": "none",
   "why": "Worked: event waits checked, directory coverage of local gaps confirmed, objectives lab sprint (page ladder moved); stopped: no-worthwhile-work; resume: 14:00Z cut live or newer Search Console read"
  },
- "last_verified_action": "ACQ-2003 done 2026-12-29T01:15Z: Trial merge of #581, #586, #588, #590, #592, #593 in cut order onto main 79b28e8a: no conflict. Before a rebuild check-guides fails 2 checks (nav button and st…",
+ "last_verified_action": "ACQ-2005 done 2026-12-29T02:12Z: No skill named explain-usage is listed in this session (started by Make via the API trigger; skills listed: session-start-hook, prompt-architect, dataviz, upda…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52820,7 +52828,15 @@
    "holder": "cse_014eaiSbdijanSxZWE1ncNtw",
    "utc": "2026-12-29T02:12Z",
    "since_utc": "2026-12-29T02:12Z",
-   "stock_ready_start": 36
+   "stock_ready_start": 36,
+   "productive_min": 0,
+   "deliverables": [
+    "data:none"
+   ],
+   "time_s": {
+    "tasks": 13
+   },
+   "mark_utc": "2026-12-29T02:12:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T22:03Z"
