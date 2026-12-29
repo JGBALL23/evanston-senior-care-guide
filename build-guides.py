@@ -21569,7 +21569,7 @@ GUIDES = [
         "bridge": ("Settling the funeral money is one part of a Medicaid "
                    "application; the larger question is what kind of care your "
                    "parent needs now and where it is best given."),
-        "reviewed": "2026-12-23",
+        "reviewed": "2026-12-29",
         "listed": "2026-12-12",
         "title": "Prepaying a Parent's Funeral Before Illinois Medicaid",
         "h1": "Can we prepay a parent&rsquo;s funeral before Illinois Medicaid pays for long-term care?",
@@ -21757,10 +21757,11 @@ GUIDES = [
                 "and burial expenses.&rdquo; The page does not say who counts as a "
                 "legally responsible relative.</p>",
                 "<p>If your parent died without ever applying, the manual also covers "
-                "&ldquo;A deceased person who would have qualified for Assist, Moms "
-                "and Babies, or AABD Medical when they were alive if they had "
-                "applied.&rdquo; and says: &ldquo;Application has to be made within 3 "
-                "months after the calendar month of death.&rdquo; IDHS checks that an initial "
+                "&ldquo;A deceased person who would have qualified for All Kids "
+                "Assist, FamilyCare Assist, Moms and Babies, Family Assist or AABD "
+                "Medical when they were alive if they had applied.&rdquo; and says: "
+                "&ldquo;Application has to be made within 2 months after the calendar "
+                "month of death.&rdquo; IDHS checks that an initial "
                 "claim came within 30 calendar days after the death; one sent after 30 "
                 "but up to 180 days &ldquo;should include a written statement by the "
                 "claimant explaining the cause for the delay&rdquo;, except when the "
