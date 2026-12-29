@@ -177,7 +177,12 @@ def main():
         if e['id'] in answered_email: r['answered'] += 1
     for r in VR.values(): r['per_100'] = round(100.0 * r['answered'] / r['delivered'], 1) if r['delivered'] else None
     prepared_by_variant = dict(collections.Counter(var.values()))
-    if a.json: print(json.dumps(dict(emails=len(E), replies_from_people=len(P), automatic=len(AUTO), replies_not_matched=unmatched, by_approach=out, by_variant=dict(VR), prepared_by_variant=prepared_by_variant, journey=J), indent=1, ensure_ascii=False)); return
+    G_var = collections.defaultdict(list); G_cls = collections.defaultdict(list)
+    for e in E:
+        if var.get(e.get('tag')): G_var[var[e['tag']]].append(e)
+        G_cls[str(e.get('_cls') or '(class not on file)')].append(e)
+    FR_var = family_reach(G_var, E, P, answered_email, cloud, tag_days); FR_cls = family_reach(G_cls, E, P, answered_email, cloud, tag_days)
+    if a.json: print(json.dumps(dict(emails=len(E), replies_from_people=len(P), automatic=len(AUTO), replies_not_matched=unmatched, by_approach=out, by_variant=dict(VR), prepared_by_variant=prepared_by_variant, reach_by_variant=FR_var, reach_by_class=FR_cls, journey=J), indent=1, ensure_ascii=False)); return
     print('emails', len(E), '| replies from people', len(P), '| automatic', len(AUTO), '| replies not matched to an email', unmatched)
     print('%-34s %5s %5s %4s %7s %6s  %s' % ('approach', 'sent', 'deliv', 'ans', 'per100', 'med h', 'outcomes of the answers'))
     for k, r in sorted(out.items(), key=lambda z: -z[1]['sent']):
@@ -186,6 +191,22 @@ def main():
     print('BY VARIANT (prepared items naming a form; sent = completed email actions on those tags): prepared %s' % (prepared_by_variant or 'none'))
     for k, r in sorted(VR.items()): print('  %-16s sent %d, delivered %d, answered %d, per 100 %s' % (k, r['sent'], r['delivered'], r['answered'], r['per_100']))
     if not VR: print('  none sent yet')
+    def show(title, FR):
+        print(title)
+        print('  %-30s %5s %5s %8s %9s %8s %6s' % ('', 'sends', 'ans', 'landdays', 'reqpage', 'requests', 'shown'))
+        for k, r in sorted(FR.items(), key=lambda z: -z[1]['sends']):
+            u = lambda v: 'unread' if v is None else v
+            print('  %-30s %5d %5d %8s %9s %8s %6s' % (k[:30], r['sends'], r['answered'], r['tagged_landing_days'], u(r['request_page_openings']), u(r['requests_for_help']), u(r['organisations_shown_distribution'])))
+        if not FR: print('  none sent yet')
+    unsent = sorted(set(prepared_by_variant) - set(FR_var))
+    print()
+    print('WHAT REACHED FAMILIES (ACQ-2029): landdays = days with a landing on the tags (any page; the page is not recorded per tag);')
+    print('  reqpage = openings of /help/ on those tags; requests = requests for help (0 only when every day since the first send was read as 0);')
+    print('  shown = organisations that SHOWED distribution (their page carries the link, read by us, or their own words that it was handed out or posted).')
+    print('  The better form has more reqpage and more shown per 100 sent; answers (ans) are an early sign only; answers with no opening do not make a form better.')
+    show('BY VARIANT', FR_var)
+    if unsent: print('  prepared, none sent yet: %s (every count unread until a send)' % ', '.join(unsent))
+    show('BY CLASS', FR_cls)
     print()
     print('THE JOURNEY: %(emails)d emails -> %(answers_from_people)d answers from people (%(organisations_that_answered)d organisations) -> %(check_answers_that_improved_a_page)d of %(check_answers)d check answers improved a page -> %(public_pages_that_list_us)s public pages list us' % J)
     U = {k: ('unread' if v is None else v) for k, v in J.items()}
@@ -195,6 +216,54 @@ def main():
     print('COUNTS, each a different thing: %(emails)d emails = %(first_contacts)d first contacts (one per organisation written to) + %(follow_ups)d follow-ups; our %(our_answers_to_people)d answers to people are not in that number' % J)
     print('             answers from people: %(answers_from_people)d messages from %(organisations_that_answered)d organisations (%(mail_domains_that_answered)d mail domains: one domain can hold several offices); %(automatic_replies)d automatic replies; %(delivery_failures)d delivery failures' % J)
     print('             a placement is a public page read that day; a visit is a page load in the totals; a conversion is a tour request received')
+# 29 Dec 2026 (ACQ-2029, work order of the audit session): a form and an outreach class are judged by what reaches
+# families, not by answers. Five counts per group: sends; tagged landings (days with a landing on the group's tags; the
+# page a tag landed on is not recorded per tag, so this is a landing on any page of the site); openings of the request
+# page (/help/) on those tags (help_views_by_arrival of the daily rows); requests for help; and organisations that have
+# SHOWN distribution, which is one of two things only: a page of theirs that carries the link, read by us
+# (ops/research/placement_watch.json, known_placement), or their own words that it was handed out or posted (the
+# answer's record says so). An answer that shows neither is an answer and nothing more. A count that cannot be read is
+# None (printed 'unread'), never 0.
+SHOWN_WORDS = re.compile(r"handed (it |them )?out|hands? (it |them )?out|(has|have|had|will have) posted|posted (it|the|our|a link)|put (it|the \w+|our \w+) (on|in) (their|its|the) (website|page|newsletter|board|bulletin)|included (it|the \w+|our \w+) in (their|its|the) (newsletter|bulletin|page)|printed (it|copies)|distributed|shared it with (families|clients|patients|members|residents)|now (on|in) (their|its) (website|page|newsletter|bulletin)", re.I)
+HELP_LIVE = '2026-12-29'
+
+def family_reach(groups, E, P, answered_email, cloud, tag_days):
+    sb = cloud.get('scoreboard') or {}
+    daily = sb.get('daily') if isinstance(sb.get('daily'), list) else []
+    help_rows = [r for r in daily if isinstance(r, dict) and (r.get('date_chicago') or '') >= HELP_LIVE]
+    try: watch = json.load(open('ops/research/placement_watch.json', encoding='utf-8')).get('pages', [])
+    except Exception: watch = None
+    placed_dom = None if watch is None else {_dh(x.get('url')) for x in watch if x.get('known_placement') and x.get('url')}
+    placed_tag = set() if watch is None else {x.get('tag') for x in watch if x.get('known_placement') and x.get('tag')}
+    said = collections.defaultdict(set)
+    for p in P:
+        if SHOWN_WORDS.search(p.get('kind') or ''): said[p.get('domain_sha256')].add(p.get('id'))
+    out = {}
+    for name, es in groups.items():
+        tags = {e.get('tag') for e in es} - {None}; doms = {e.get('domain_sha256') for e in es} - {None}
+        first = min((e['utc'][:10] for e in es if e.get('utc')), default=None)
+        landing_days = sum(len(tag_days.get(tg) or ()) for tg in tags)
+        # request page: only days since it went live; a day after the first send with no by-arrival record is unread
+        rows = [r for r in help_rows if first and r['date_chicago'] >= max(first, HELP_LIVE)]
+        if not rows: views = requests = None
+        else:
+            views = 0
+            for r in rows:
+                ba = r.get('help_views_by_arrival')
+                if not isinstance(ba, dict): views = None; break
+                views += sum(int(ba.get(tg) or 0) for tg in tags)
+            # requests are not recorded per tag: 0 only when every day since the first send was read and its total is 0
+            requests = 0 if all(isinstance(r.get('help_requests'), int) and r['help_requests'] == 0 for r in rows) else None
+        if placed_dom is None: shown = None
+        else:
+            shown_d = {d for d in doms if d in placed_dom or d in said} | {e.get('domain_sha256') for e in es if e.get('tag') in placed_tag}
+            shown = len(shown_d - {None})
+        answered = sum(1 for e in es if e['id'] in answered_email)
+        out[name] = dict(sends=len(es), organisations=len(doms), answered=answered, tagged_landing_days=landing_days,
+                         request_page_openings=views, requests_for_help=requests, organisations_shown_distribution=shown,
+                         first_send=first)
+    return out
+
 def _dh(url):
     import hashlib, urllib.parse
     if not url: return None

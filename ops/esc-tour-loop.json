@@ -830,21 +830,6 @@
    "found_utc": "2026-12-29T23:12Z"
   },
   {
-   "id": "ACQ-2029",
-   "task": "THE FORM TEST AND EVERY OUTREACH READ ARE JUDGED BY WHAT REACHES FAMILIES, NOT BY ANSWERS (private row named in owner_decisions, 29 Dec 2026 23:10Z). ops/operator/verify_funnel.py now counts answers by variant. Add to that table, for each variant and for each class: sends; tagged landings on a guide page; openings of the request page on those tags; requests for help; and organisations that have SHOWN distribution, which is one of two things only: a page of theirs that carries the link, read by us, or their own words that it was handed out or posted. An answer that shows neither is counted as an answer and nothing more. Change the read lines of 6 Jan and 11 Jan 2027 in the ledger entry REQUEST-FOR-HELP accordingly: the better form is the one with more openings of the request page and more shown distribution per 100 sent; answers per 100 are given beside it as an early sign; a form with answers and no opening is not the better form. A count that cannot be read is said to be unread, never 0.",
-   "workstream": "operations",
-   "lane": "measurement",
-   "source": "audit",
-   "priority": "1",
-   "key": "form-test-judged-by-reach",
-   "evidence": "Audit session, 29 Dec 2026: task ACQ-2023 set answers from a person as the measure of the two forms; 632 emails have brought 65 answers and the tags show which of them brought a visit.",
-   "expected_tour_acquisition_value": "it keeps the test pointed at visits by families and at requests, which is what the month is judged by",
-   "executor": "worker",
-   "done_when": "verify_funnel.py prints the five counts by variant and by class with unread said as unread; the ledger's two read lines say what decides; metrics_check.py prints no new error",
-   "status": "ready",
-   "found_utc": "2026-12-29T23:12Z"
-  },
-  {
    "id": "ACQ-2030",
    "task": "GENUINELY NEW WAYS TO REACH FAMILIES WHO ARE CHOOSING, THREE OF THEM, EACH TO A FIRST REAL TEST (work order N1; private row recSiGxeorqQbxKLp). The update of an existing listing and two applications prepared earlier are worth doing and are not what this asks for. NEW means a way that the ledger's entries do not hold in any form: not an email to an organisation already written to, not a listing, not a town group. Leads, none of them binding: (a) where the ADULT CHILDREN are, not where the organisations for older people are: school parents' newsletters and groups in the 17 towns, neighbourhood and condominium associations, alumni and professional circles; (b) public question threads that families find by search and that answer engines quote (caregiver forums, local forums): their rules are read first; (c) offices of elected officials for the 17 towns: the one page of another organisation that carries the guide's sheet came from such an office; who else publishes resources for older constituents, and would a town sheet with dated prices serve them; (d) video search for questions about cost in named towns; (e) searches by a need that the place and town pages do not answer (a short stay, a couple, a pet, a move from another state), answered from the verified records. Check the ledger first (python3 ops/loopctl.py research WORD, then ledger). For each of three: who is reached and about how many; the steps from there to the request page; the first test and who ships it; the number it moves; the read date; the stop rule. What needs an account, the owner's name or voice, or a human check is not dropped: it becomes a recommendation for him with the smallest first step (ledger status needs-owner), and the next lead is taken. Judged by tagged visits, openings of the request page, requests and shown distribution; an answer alone is not a result. Nothing paid; no hold is touched.",
    "workstream": "acquisition",
@@ -52306,6 +52291,29 @@
     "ref": "private table row recyq7ygECAKeB2yU"
    },
    "done_utc": "2026-12-29T22:52Z"
+  },
+  {
+   "id": "ACQ-2029",
+   "task": "THE FORM TEST AND EVERY OUTREACH READ ARE JUDGED BY WHAT REACHES FAMILIES, NOT BY ANSWERS (private row named in owner_decisions, 29 Dec 2026 23:10Z). ops/operator/verify_funnel.py now counts answers by variant. Add to that table, for each variant and for each class: sends; tagged landings on a guide page; openings of the request page on those tags; requests for help; and organisations that have SHOWN distribution, which is one of two things only: a page of theirs that carries the link, read by us, or their own words that it was handed out or posted. An answer that shows neither is counted as an answer and nothing more. Change the read lines of 6 Jan and 11 Jan 2027 in the ledger entry REQUEST-FOR-HELP accordingly: the better form is the one with more openings of the request page and more shown distribution per 100 sent; answers per 100 are given beside it as an early sign; a form with answers and no opening is not the better form. A count that cannot be read is said to be unread, never 0.",
+   "workstream": "operations",
+   "lane": "measurement",
+   "source": "audit",
+   "priority": "1",
+   "key": "form-test-judged-by-reach",
+   "evidence": "Audit session, 29 Dec 2026: task ACQ-2023 set answers from a person as the measure of the two forms; 632 emails have brought 65 answers and the tags show which of them brought a visit.",
+   "expected_tour_acquisition_value": "it keeps the test pointed at visits by families and at requests, which is what the month is judged by",
+   "executor": "worker",
+   "done_when": "verify_funnel.py prints the five counts by variant and by class with unread said as unread; the ledger's two read lines say what decides; metrics_check.py prints no new error",
+   "status": "done",
+   "found_utc": "2026-12-29T23:12Z",
+   "result": "ops/operator/verify_funnel.py now prints WHAT REACHED FAMILIES, by variant and by class (also in --json as reach_by_variant and reach_by_class): sends, answers, days with a landing on the group's tags (any page: the page a tag landed on is not recorded per tag, said in the header), openings of /help/ on those tags (help_views_by_arrival of the daily rows since 29 Dec), requests for help (not recorded per tag: 0 only when every day since the first send was read as 0, else unread), and organisations that SHOWED distribution (a known placement page on their domain or tag in ops/research/placement_watch.json, or an answer whose record says it was handed out or posted). Unread prints 'unread', never 0; prepared variants with no send are named as unread. First read: variants A-D and verify 0 request-page openings and 0 shown; 3 organisations shown across all classes (consistent with 2 live placements). Ledger REQUEST-FOR-HELP next_step: the reads of 6 and 11 Jan now decide by request-page openings and shown distribution per 100 sent, answers only as an early sign. metrics_check.py: no error lines, NOTEs only.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/operator/verify_funnel.py"
+   },
+   "lesson": "Per-tag request counts do not exist; only a zero day total lets a per-tag zero be stated.",
+   "done_utc": "2026-12-29T23:44Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -52316,7 +52324,7 @@
   "picked": "none",
   "why": "Worked: lab look local-seo (empty); stopped: no-worthwhile-work; resume: Search Console read ending after 27 Dec. Control row flag: procedure length 37034 vs verified core 36807 - tell supervising session"
  },
- "last_verified_action": "ACQ-2026 done 2026-12-29T22:52Z: Private table row recyq7ygECAKeB2yU written (the three most suitable free routes with the exact first step for each, read on the programs' own pages 29 Dec 202…",
+ "last_verified_action": "ACQ-2029 done 2026-12-29T23:44Z: ops/operator/verify_funnel.py now prints WHAT REACHED FAMILIES, by variant and by class (also in --json as reach_by_variant and reach_by_class): sends, answers…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53431,9 +53439,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc5HN43CHvbjz2NHj6",
-   "utc": "2026-12-29T23:42Z",
+   "utc": "2026-12-29T23:44Z",
    "since_utc": "2026-12-29T23:42Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "productive_min": 2,
+   "deliverables": [
+    "data:ops/operator/verify_funnel.py"
+   ],
+   "time_s": {
+    "tasks": 141
+   },
+   "mark_utc": "2026-12-29T23:44:21Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
