@@ -228,7 +228,7 @@ async function main() {
       await fresh();
       const menu = await ev(`Array.from(document.querySelectorAll('#navMenu a')).map(a=>a.textContent.trim())`);
       check("home page menu offers 'Paying for care' before 'Start assessment'", menu.indexOf("Paying for care") > 0 && menu.indexOf("Paying for care") < menu.indexOf("Start assessment"), menu.join(" | "));
-      check("the nav's one call-to-action is still the assessment", await ev(`document.querySelector('.nav__cta').getAttribute('href')`) === "#assessment");
+      check("the nav's one call-to-action is the request for help", await ev(`document.querySelector('.nav__cta').getAttribute('href')`) === "/help/");
       await send("Page.navigate", { url: base + "/guides/illinois-medicaid-long-term-care/" }); await sleep(1200);
       const gmenu = await ev(`Array.from(document.querySelectorAll('#navMenu a')).map(a=>a.textContent.trim())`);
       check("a guide's menu offers 'Paying for care'", gmenu.includes("Paying for care"), gmenu.join(" | "));

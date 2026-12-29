@@ -82,13 +82,14 @@ NAV = """<nav class="nav" aria-label="Primary">
         <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
         Menu
       </button>
-      <a class="nav__cta" href="/#assessment"><span class="nav__cta-long">Which care fits?</span><span class="nav__cta-short">6 questions</span></a>
+      <a class="nav__cta" href="/help/"><span class="nav__cta-long">Help me find a place</span><span class="nav__cta-short">Find a place</span></a>
     </div>
   </div>
   <div class="nav__menu" id="navMenu" hidden>
     <div class="wrap">
       <a href="/">Home</a>
       <a href="/senior-living-evanston/">Senior living in Evanston</a>
+      <a href="/help/">Help finding a community</a>
       <a href="/#cost">Costs</a>
       <a href="/#paying-nav">Paying for care</a>
       <a href="/#tour">Tour questions</a>
@@ -211,8 +212,9 @@ INTRO_CARDS = {
     "assisted": "",
     "memory": "",
     "independent": " Each line below is what the community says about itself.",
-    "nursing": (" Care Compare also puts a red icon with a white hand beside a nursing home cited for abuse: look for it on "
-                "every record."),
+    "nursing": (" Care Compare also puts an abuse icon beside a nursing home recently cited for abuse or neglect that harmed "
+                "a resident or could have harmed residents; CMS&rsquo;s memo QSO-20-01-NH sets which citations count. "
+                "Look for it on every record."),
     "affordable": ("Apartments with federal rent assistance for older people; one of the four also houses people with "
                    "disabilities. Ask each one whether it is taking applications and how its waiting list works."),
 }
@@ -323,7 +325,7 @@ def build():
                        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c["name"].replace("&rsquo;", "'")}
                                            for i, c in enumerate(comms)]},
     }
-    held_sources = ("idph", "cms", "care_compare", "hfs", "idph_life_care")
+    held_sources = ("idph", "cms", "care_compare", "medicare_abuse", "cms_abuse_icon", "hfs", "idph_life_care")
     src_items = "\n".join(
         '        <li>%s</li>' % (('<a href="%s" target="_blank" rel="noopener">%s</a>' % (s["url"], s["label"])) if s.get("url") else s["label"])
         for key, s in d["sources"].items() if not held or key in held_sources)
@@ -372,6 +374,7 @@ def build():
 %(chips)s
     </nav>
     <p class="hub__key">Not sure which kind of care fits? <a href="/#assessment">Six questions, about two minutes</a>. No name, no email and no phone number.</p>
+    <p class="hub__key">Looking beyond Evanston too? <a href="/help/">See every licensed place that fits, in 17 towns</a>, with the prices they publish.</p>
     <p class="hub__key">* %(said)s Ten Twenty Grove has the same operator. %(full)s</p>
 
 %(sections)s

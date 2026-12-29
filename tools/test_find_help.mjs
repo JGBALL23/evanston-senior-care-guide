@@ -1,0 +1,302 @@
+/* Offline test of the request for help: the answer (help-answer.mjs), the
+   function (find-help.mjs) with a stand-in for the store and the mail
+   service, and the page /help/ in a phone-sized browser against both.
+
+   Run:  node tools/test_find_help.mjs      (after node tools/build_help.mjs and python3 build-guides.py)
+
+   Touches no live site and sends nothing: every request ends in this process.
+   It proves what the code does with the entries of data/help-places.json. It
+   does not prove that an entry is right, that a mail arrives, or that a
+   family finds the answer useful. */
+import { createServer } from "node:http";
+import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, extname, resolve, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { createRequire } from "node:module";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const A = await import(join(ROOT, "netlify/functions/help-answer.mjs"));
+const REAL = await import(join(ROOT, "netlify/functions/find-help.mjs"));
+const { PLACES } = await import(join(ROOT, "netlify/functions/help-places.mjs"));
+/* The function under test is a copy whose entries are all marked as read twice: whether the real ones are is checked on its own. */
+const COPY = mkdtempSync(join(tmpdir(), "find-help-"));
+cpSync(join(ROOT, "netlify/functions"), COPY, { recursive: true });
+writeFileSync(join(COPY, "help-places.mjs"), "export const PLACES = " + JSON.stringify(PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] }))) + ";");
+const F = await import(join(COPY, "find-help.mjs"));
+let pass = 0, fail = 0;
+function check(name, ok, detail = "") {
+  ok ? pass++ : fail++;
+  console.log(`${ok ? "PASS" : "FAIL"}  ${name.padEnd(74)} ${ok ? "" : detail}`);
+}
+const stops = (f) => { try { f(); return ""; } catch (e) { return e instanceof A.Stop ? e.message || "stop" : "threw " + e; } };
+
+/* ---- 1. THE ENTRIES ---- */
+const data = JSON.parse(readFileSync(join(ROOT, "data/help-places.json"), "utf8"));
+check("the function's places are the data file's", JSON.stringify(PLACES) === JSON.stringify(data));
+check("every entry has the fields an answer prints", PLACES.length >= 20 && PLACES.every((p) => p.name && A.TOWNS.includes(p.town) && p.address
+  && /^\(\d{3}\) \d{3}-\d{4}$/.test(p.phone) && /^(Active|Probationary|Unrestricted)$/.test(p.license.status) && p.license.from < p.license.to
+  && (A.isSheltered(p) ? (Number.isInteger(p.beds) && p.beds > 0 && p.license.status === "Unrestricted") : p.license.status !== "Unrestricted") && ["Yes", "No"].includes(p.program)
+  && /^\d{4}-\d\d-\d\d$/.test(p.read) && (p.page || p.type_in) && (p.contact === null || /^https:\/\//.test(p.contact))));
+check("a price names the page it was read on, and is a number a month", PLACES.every((p) => !p.price || (/^https:\/\//.test(p.price.url) && p.price.read
+  && ["assisted", "memory"].every((k) => !p.price[k] || (Number.isInteger(p.price[k][0]) && p.price[k][0] > 1000 && p.price[k][0] < 40000)))));
+check("no entry holds a person's name or a mail address", !/administrator|@|\bMr\b|\bMrs\b|\bDr\./i.test(JSON.stringify(PLACES)));
+
+/* ---- 2. THE ANSWER ---- */
+const day = PLACES[0].read;
+const two = PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] }));
+const base = { care: "assisted", towns: ["Evanston", "Glenview", "Wilmette"], when: "soon", budget: "5to7", pay: ["own"] };
+const an = (over = {}, places = two, today = day) => A.answer(places, { ...base, ...over }, today);
+{
+  let missing = [], order = [], uneven = [], n = 0;
+  for (const care of ["assisted", "memory", "unsure"]) for (const towns of [...A.TOWNS.map((t) => [t]), A.TOWNS, base.towns]) {
+    const a = an({ care, towns }); n++;
+    const here = two.filter((p) => towns.includes(p.town));
+    here.forEach((p) => { if (!a.text.includes(p.name)) missing.push(care + " " + p.name); });
+    a.secs.filter((s) => s.places).forEach((s) => {
+      const names = s.places.map((p) => A.sortKey(p.name));
+      if (JSON.stringify(names) !== JSON.stringify([...names].sort())) order.push(s.h);
+      s.places.forEach((p) => { const kinds = p.lines.map((l) => l.k).filter((k) => !k.startsWith("Also "));
+        if (kinds.join("|") !== "Address|Phone|Starting price it prints|Price read|Licensed for|License|Last yearly State inspection|Inspection reports|Its own site") uneven.push(p.name + ": " + kinds.join("|")); });
+    });
+    const t = a.secs.filter((s) => s.places).map((s) => s.h);
+    if (JSON.stringify(t) !== JSON.stringify([...t].sort())) order.push("towns");
+  }
+  check(`every licensed place in the towns named is in the answer (${n} answers)`, missing.length === 0, missing.slice(0, 3).join("; "));
+  check("towns and places stand in alphabetical order", order.length === 0, order.slice(0, 3).join("; "));
+  check("every place has the same lines in the same order", uneven.length === 0, uneven.slice(0, 2).join("; "));
+}
+{
+  const a = an();
+  const range = a.secs.find((s) => /^Starting prices/.test(s.h || "")).lines.join(" ");
+  const has = two.filter((p) => base.towns.includes(p.town) && p.price && p.price.assisted);
+  check("every published price stands against the range as a number, by name", has.length > 0 && has.every((p) => {
+    const n = p.price.assisted[0], word = n < 5000 ? "below" : n > 7500 ? "above" : "inside";
+    return new RegExp(`starts ${word} your range: [^.]*${p.name.replace(/[()]/g, "\\$&")} \\(from \\$${n.toLocaleString("en-US")}\\)`).test(range);
+  }), range);
+  check("a place that publishes no price is said to publish none", two.filter((p) => a.text.includes(p.name + "\n") && !(p.price && p.price.assisted)).every((p) => range.includes(p.name)));
+  {
+    const wide = an({ towns: A.TOWNS }), r = wide.secs.find((s) => /^Starting prices/.test(s.h || "")).lines.join(" ");
+    const loose = two.filter((p) => wide.text.includes(p.name + "\n") && p.price && p.price.other && !p.price.assisted);
+    check("a price printed without its kind of care is shown as that, not as no price", loose.length > 0 && loose.every((p) =>
+      new RegExp(`printed without saying for which kind of care: [^.]*${p.name.replace(/[()]/g, "\\$&")} \\(from \\$${p.price.other.toLocaleString("en-US")}\\)`).test(r)
+      && !new RegExp(`No price printed for assisted living: [^.]*${p.name.replace(/[()]/g, "\\$&")}`).test(r)), r);
+  }
+  /* A place's own address can hold such a word; the guide's own words are what is tested. */
+  check("no ranking or recommending word", !/\b(best|top|leading|great|excellent|ideal|perfect|we recommend|our pick)\b/i.test(a.text.replace(/https:\/\/\S+/g, "")));
+  check("no promise of an opening, a visit or a saving", !/\b(guarantee|available now|has an opening|we will arrange|we can arrange|save you)\b/i.test(a.text.replace("No public record shows who has an opening today.", "")));
+  check("the email carries the disclosure once, the default line once and how it was made", a.text.split(A.SAID).length === 2 && a.text.split(A.DEFAULT_LINE).length === 2 && /Every fact about a place was read twice/.test(a.text));
+  const page = A.toHtml(A.onPage(a.secs), false, true);
+  check("the page's version leaves those to the page, and marks the links to a place's own site", !page.includes("works at Westminster") && (page.match(/data-own-site/g) || []).length === two.filter((p) => a.text.includes(p.name + "\n") && p.contact).length + two.filter((p) => a.text.includes(p.name + "\n") && p.price).length);
+  const blocks = a.text.split("\n\n").filter((b) => /\nAddress: /.test(b));
+  check("every starting price is dated and sourced: the day it was read and the page it stands on", blocks.length === a.count && blocks.every((b) =>
+    /\nStarting price it prints: /.test(b) && (/\nPrice read: on its own page https:\/\/\S+, [A-Z][a-z]+ \d+, \d{4}\n/.test(b) || /\nPrice read: no site of its own was found \(looked [A-Z][a-z]+ \d+, \d{4}\)\n/.test(b))));
+  check("the answer says whose address and phone it prints", /Address and phone are those of the State's license record, and a place's own site may print another number or its campus address\./.test(a.text));
+  check("a starting price is called one and set apart from the total", a.text.includes(A.NOT_TOTAL) && !/\bPrice it publishes\b|\bwhat they charge\b/i.test(a.text) && /Question 2 below asks for the total/.test(a.text));
+  const lim = a.secs.find((s) => s.h === "What this list cannot tell you").lines;
+  check("the answer says what it cannot tell, which places are on it, and that nothing was passed on", A.LIMITS.every((l) => lim.includes(l)) && lim.includes(A.RULE.replace("these towns", "the towns you chose")) && lim.includes(A.NOT_PASSED)
+    && /passed to no community/.test(A.toHtml(A.onPage(a.secs), false, true)));
+  check("a number to call is a link that calls it", (page.match(/href="tel:\+1\d{10}"/g) || []).length === two.filter((p) => a.text.includes(p.name + "\n")).length);
+  check("the answer says when its facts were read", /The facts were read on [A-Z][a-z]+ \d+, \d{4}\./.test(a.text));
+  check("the HTML loads nothing and runs nothing", !/<(img|script|iframe|link|style)|src=|on\w+=/i.test(a.html));
+  const late = two.filter((p) => p.last_annual && (Date.parse(p.read) - Date.parse(p.last_annual)) / 864e5 > 366);
+  const all = an({ care: "unsure", towns: A.TOWNS }).text;
+  check("a yearly inspection more than a year old is said to be, for every place alike", late.length > 0 && (all.match(/ask whether there has been a later one/gi) || []).length === late.length
+    && (all.match(/later one\. The State's lookup also lists visits made for other reasons/g) || []).length === late.length, String(late.length));
+}
+{
+  const m = an({ pay: ["medicaid"] }), i = m.secs.findIndex((s) => s.h === "Paying"), j = m.secs.findIndex((s) => s.places);
+  check("Medicaid alone: what it does not pay for comes before the list", i > 0 && i < j && /does not pay in a licensed assisted living place/.test(m.text));
+  check("one more message is announced only when asked for", /one more message comes in about two weeks/.test(an({ followUp: true }).text) && !/two weeks/.test(an().text));
+  const none = an({ care: "memory", towns: ["Glencoe", "Kenilworth"] });
+  check("towns without a licensed place: the answer says so", none.count === 0 && /shows no licensed place with a memory care program there/.test(none.text));
+}
+check("one reading only, of the record, of a place's own site or of its campus record: no answer", ["read_by", "own_site_by", "ltc_by"].every((k) => /one reading/.test(stops(() => an({ towns: A.TOWNS }, two.map((p) => ({ ...p, [k]: ["a"] })))))));
+{
+  /* THE RULE. A sheltered care license (long term care, sheltered care only) puts a place on the list like an assisted living license does. */
+  const sh = two.filter(A.isSheltered), g = an({ towns: ["Glenview"] }), nA = an({ towns: ["Northbrook"] }), nM = an({ care: "memory", towns: ["Northbrook"] });
+  check("the data holds places of both license kinds, and each says which", sh.length >= 2 && sh.every((p) => p.beds > 0) && two.some((p) => !A.isSheltered(p)));
+  const open = sh.find((p) => !p.memory_only && p.town === "Glenview"), mem = sh.find((p) => p.memory_only && p.town === "Northbrook");
+  check("a sheltered care place is listed with its license kind and its beds", !!open && g.text.includes(open.name + "\n") && new RegExp(`Licensed for: ${open.beds} sheltered care beds`).test(g.text) && /\nLicense: sheltered care, unrestricted, /.test(g.text)
+    && /places licensed for assisted living or sheltered care there/.test(g.text) && g.text.includes(A.SHELTERED));
+  check("an answer without one says nothing about sheltered care licenses", !an({ towns: ["Evanston"] }).text.includes(A.SHELTERED) && /\nLicense: assisted living, (active|probationary), /.test(an({ towns: ["Evanston"] }).text));
+  check("a place that is for memory care only is left out of assisted living, with the reason, and listed for memory care", !!mem && !nA.text.includes(mem.name + "\n") && new RegExp("Left out, because they are for memory care only: [^.]*" + mem.name).test(nA.text) && nM.text.includes(mem.name + "\n"));
+  const withNext = two.find((p) => p.license_next), later = new Date(Date.parse(withNext.license.to) + 3 * 864e5).toISOString().slice(0, 10);
+  const fresh = two.map((p) => ({ ...p, read: withNext.license.to }));
+  check("where the record already shows the next license, that one is printed once the first has ended", new RegExp(`${withNext.name}\n[^]*?License: [a-z ]+, [a-z]+, ${A.words(withNext.license_next.from)} to ${A.words(withNext.license_next.to)}\n`).test(A.answer(fresh, { ...base, towns: [withNext.town] }, later).text));
+}
+check("a record older than 31 days: no answer", /was read/.test(stops(() => an({}, two, new Date(Date.parse(day) + 32 * 864e5).toISOString().slice(0, 10)))));
+{
+  const gone = an({}, two.map((p) => (p.town === "Glenview" ? { ...p, license: { ...p.license, to: new Date(Date.parse(day) + 864e5).toISOString().slice(0, 10) } } : p)), new Date(Date.parse(day) + 5 * 864e5).toISOString().slice(0, 10));
+  check("a license whose last day has passed is shown as the record of its day", (gone.text.match(/That is the record as read on [A-Z][a-z]+ \d+, \d{4}: ask for the license that applies now/g) || []).length === two.filter((p) => p.town === "Glenview" && !p.license_next && gone.text.includes(p.name + "\n")).length && !/That is the record as read/.test(an().text));
+  const line = "Lake Forest Place and Westminster Place have the same operator.";
+  check("an answer with the operator's other place says so, on the page too", !an().text.includes(line) && ((x) => x.text.split(line).length === 2 && A.toHtml(A.onPage(x.secs), false, true).includes(line))(an({ care: "unsure", towns: ["Lake Forest"] })));
+}
+check("a town that is not on the form: no answer", stops(() => an({ towns: ["Chicago"] })) !== "");
+
+/* ---- 3. THE FUNCTION, with a store and a mail service of our own ---- */
+const realFetch = globalThis.fetch;
+let blobs, mails, storeOk, mailOk;
+const reset = () => { blobs = new Map(); mails = []; storeOk = true; mailOk = true; };
+globalThis.fetch = async (url, o = {}) => {
+  const u = String(url), method = o.method || "GET";
+  if (u.startsWith("https://edge.test/")) {
+    if (!storeOk) return new Response("no", { status: 500 });
+    if (method === "PUT") { blobs.set(u, o.body); return new Response("", { status: 200 }); }
+    if (method === "DELETE") { blobs.delete(u); return new Response("", { status: 200 }); }
+    if (u.includes("?prefix=")) return Response.json({ blobs: [...blobs.keys()].filter((k) => k.includes("/visits/")).map((k) => ({ key: k.slice(k.indexOf("visits/")) })) });
+    return blobs.has(u) ? new Response(blobs.get(u), { status: 200 }) : new Response("", { status: 404 });
+  }
+  if (u === "https://api.resend.com/emails") { mails.push(JSON.parse(o.body)); return new Response("{}", { status: mailOk ? 200 : 500 }); }
+  return realFetch(url, o);
+};
+process.env.NETLIFY_BLOBS_CONTEXT = Buffer.from(JSON.stringify({ edgeURL: "https://edge.test", siteID: "s", token: "t" })).toString("base64");
+process.env.RESEND_API_KEY = "test"; process.env.PLAN_VISIT_NOTIFY_TO = "box@example.org"; process.env.PLAN_VISIT_NOTIFY_FROM = "from@example.org";
+const good = { ...base, email: "family@example.org", followUp: true, consent: true, website: "" };
+const post = (body) => F.default(new Request("https://x.test/api/find-help", { method: "POST", body: typeof body === "string" ? body : JSON.stringify(body) }));
+const log = console.error; console.error = () => {};
+reset();
+delete process.env.FIND_HELP_ENABLED;
+check("closed unless switched on: it says so and stores nothing", (await (await F.default(new Request("https://x.test/api/find-help"))).json()).open === false
+  && (await post(good)).status === 503 && blobs.size === 0 && mails.length === 0);
+process.env.FIND_HELP_ENABLED = "true";
+{
+  const twice = PLACES.every(A.readTwice), g = (await (await REAL.default(new Request("https://x.test/api/find-help"))).json()).open;
+  check(twice ? "every entry was read twice, so the switch opens it" : "switched on, it stays closed while an entry was read once", g === twice);
+}
+{
+  const r = await post(good), j = await r.json();
+  const stored = [...blobs.entries()].filter(([k]) => k.includes("/visits/")).map(([, v]) => JSON.parse(v));
+  const live = stops(() => A.answer(two, base, F.chicagoDay(Date.now()))) === "";
+  check("a good request is stored, read back and answered or dated", r.status === 200 && j.ok && stored.length === 1 && /^[0-9A-F]{6}$/.test(j.reference) && (live ? j.answer.count > 0 : j.answer === null) && /\d{4}$/.test(j.dueBy));
+  check("the record holds the choices, the consent word for word and its version", JSON.stringify(Object.keys(stored[0].request).sort()) === JSON.stringify(["budget", "care", "email", "followUp", "pay", "towns", "when"])
+    && stored[0].consentStatement === F.CONSENT_STATEMENT && stored[0].consentVersion === F.CONSENT_VERSION);
+  check("the mailbox is told: whom to answer, by when, the choices and the text to send", mails.length === 1 && mails[0].reply_to === "family@example.org" && mails[0].to[0] === "box@example.org"
+    && /COPY DUE BY/.test(mails[0].text) && /ONE LATER MESSAGE: yes/.test(mails[0].text) && (live ? mails[0].text.includes(A.SAID) : /THE PAGE SHOWED NO ANSWER/.test(mails[0].text)));
+  check("the mail's subject carries no choice and no address", !/assisted|memory|Evanston|family@|\$/.test(mails[0].subject), mails[0].subject);
+}
+{
+  /* Records read more than 31 days ago: the request is saved, the page shows no answer, and the mailbox is told the one reason. */
+  const OLDCOPY = mkdtempSync(join(tmpdir(), "find-help-old-")); cpSync(join(ROOT, "netlify/functions"), OLDCOPY, { recursive: true });
+  const longAgo = new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10);
+  writeFileSync(join(OLDCOPY, "help-places.mjs"), "export const PLACES = " + JSON.stringify(PLACES.map((p) => ({ ...p, read: longAgo, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] }))) + ";");
+  const OLD = await import(join(OLDCOPY, "find-help.mjs"));
+  reset();
+  const r = await OLD.default(new Request("https://x.test/api/find-help", { method: "POST", body: JSON.stringify(good) })), j = await r.json();
+  check("old records: the request is saved, no answer is shown, and the mailbox gets the one reason there is", r.status === 200 && j.ok && j.answer === null
+    && [...blobs.keys()].filter((k) => k.includes("/visits/")).length === 1 && mails.length === 1
+    && /THE PAGE SHOWED NO ANSWER: a record it would use was read more than 31 days ago\./.test(mails[0].text) && !/license has ended/.test(mails[0].text), mails[0] && mails[0].text.slice(0, 400));
+  rmSync(OLDCOPY, { recursive: true, force: true });
+}
+const refused = async (body, status) => { reset(); const r = await post(body); return r.status === status && blobs.size === 0 && mails.length === 0; };
+for (const k of ["name", "phone", "diagnosis", "notes", "dob", "extra"]) check(`a field it does not take is refused: ${k}`, await refused({ ...good, [k]: "x" }, 422));
+check("the field no person sees, filled in: refused", await refused({ ...good, website: "http://spam.example" }, 422));
+for (const [k, v] of [["care", "best"], ["care", "constructor"], ["towns", []], ["towns", ["Chicago"]], ["towns", "Evanston"], ["when", ""], ["budget", "1"], ["pay", []], ["pay", ["cash"]], ["email", "family@"], ["email", "a@b.co, c@d.co"], ["consent", "yes"], ["consent", false]])
+  check(`a wrong ${k} is refused: ${JSON.stringify(v)}`, await refused({ ...good, [k]: v }, 400));
+check("not JSON: refused", await refused("hello", 400));
+{
+  reset(); storeOk = false; const r = await post(good), j = await r.json();
+  check("the store fails: it says nothing was stored, and tells nobody", r.status === 503 && /Nothing was stored/.test(j.error) && mails.length === 0);
+  reset(); mailOk = false; const s = await (await post(good)).json();
+  check("the mail fails: the request is kept, and the page is told the mailbox was not", s.ok && s.told === false && [...blobs.keys()].some((k) => k.includes("/visits/")));
+}
+check("due by the end of the next working day, weekends and holidays skipped", F.dueDay(Date.parse("2026-12-28T15:00:00Z")) === "2026-12-29" && F.dueDay(Date.parse("2026-12-31T15:00:00Z")) === "2027-01-04"
+  && F.dueDay(Date.parse("2027-01-09T15:00:00Z")) === "2027-01-11" && F.dueDay(Date.parse("2027-01-15T23:00:00Z")) === "2027-01-19" && F.dueDay(Date.parse("2027-01-12T03:00:00Z")) === "2027-01-12");
+{
+  reset(); const old = "https://edge.test/s/site:" + F.STORE + "/visits/2026-01-02T03-04-05-678Z__aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa.json"; blobs.set(old, "{}");
+  await post(good); await new Promise((ok) => setTimeout(ok, 50));
+  check("a request older than 30 days is deleted when the next one comes", !blobs.has(old) && F.KEEP_DAYS === 30);
+  const D = await import(join(ROOT, "netlify/functions/retention-daily.mjs")); blobs.set(old, "{}"); const l = console.log; console.log = () => {}; await D.default(); console.log = l;
+  check("and by the daily run", !blobs.has(old));
+}
+
+/* ---- 4. THE PAGE ---- */
+const html = readFileSync(join(ROOT, "_dist/help/index.html"), "utf8"), flat = html.replace(/\s+/g, " ");
+check("the page and the build are the same file", html === readFileSync(join(ROOT, "help/index.html"), "utf8"));
+check("the box shows the consent the function stores", flat.includes("<span>" + F.CONSENT_STATEMENT.replace(/'/g, "&rsquo;") + "</span>"));
+check("no field for a name, a phone number or free words", !/<textarea|type="tel"|name="(?:first|last|phone|name|message)/i.test(html) && (html.match(/type="email"/g) || []).length === 1);
+check("both ticks start empty", !/id="help-(?:later|consent)"[^>]*checked/.test(html));
+check("the page says which places are on the list, what the list cannot tell, and that nothing is passed on", flat.includes(A.RULE.replace(/'/g, "&rsquo;")) && A.LIMITS.every((l) => flat.includes(l.replace(/'/g, "&rsquo;")))
+  && flat.includes(A.NOT_TOTAL) && /Your request is passed to no community\./.test(flat) && /It is passed to no community\./.test(flat));
+const notice = readFileSync(join(ROOT, "_dist/privacy.html"), "utf8").replace(/\s+/g, " ");
+check("the privacy notice names the six counts, says nothing is passed to a community, and gives the 30 days", /six steps: the page being opened, the first choice, the email field being reached, the button being pressed, the request being saved, and a link or phone number in the answer being followed/.test(notice)
+  && /Passing anything to a community would take your own separate permission, naming that community\. This guide does not ask for it, and the form has no box for it\./.test(notice) && notice.includes(`deletes it there automatically after ${F.KEEP_DAYS} days`));
+{
+  const js = readFileSync(join(ROOT, "help.js"), "utf8"), sent = [...js.matchAll(/mark\("\/t\/(help-[a-z]+)\.txt"\)/g)].map((m) => m[1]);
+  check("the script sends those six counts and no other", JSON.stringify([...new Set(sent)].sort()) === JSON.stringify(["help-email", "help-out", "help-saved", "help-started", "help-tried", "help-view"]) && !/localStorage|sessionStorage|document\.cookie|indexedDB/.test(js));
+}
+
+const { chromium } = createRequire(import.meta.url)("playwright");
+const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".txt": "text/plain", ".png": "image/png", ".ico": "image/x-icon" };
+const dist = join(ROOT, "_dist"), marks = [];
+let posted = [];
+const server = createServer(async (req, res) => {
+  const u = new URL(req.url, "http://x");
+  if (u.pathname === "/api/find-help") {
+    let body = ""; for await (const c of req) body += c;
+    if (req.method === "POST") posted.push(JSON.parse(body));
+    const r = await F.default(new Request("http://x" + req.url, { method: req.method, ...(req.method === "POST" ? { body } : {}) }));
+    res.writeHead(r.status, { "Content-Type": "application/json" }); return res.end(await r.text());
+  }
+  if (u.pathname.startsWith("/t/")) marks.push(u.pathname.slice(3) + u.search);
+  let f = join(dist, decodeURIComponent(u.pathname)); if (u.pathname.endsWith("/")) f = join(f, "index.html");
+  if (!f.startsWith(dist) || !existsSync(f) || statSync(f).isDirectory()) { res.writeHead(404); return res.end(); }
+  res.writeHead(200, { "Content-Type": TYPES[extname(f)] || "application/octet-stream" }); res.end(readFileSync(f));
+});
+await new Promise((ok) => server.listen(0, "127.0.0.1", ok));
+const BASE = `http://127.0.0.1:${server.address().port}`;
+const browser = await chromium.launch();
+async function open(path) {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  await ctx.route((u) => !u.href.startsWith(BASE), (r) => r.abort());
+  const page = await ctx.newPage(), errors = []; page.on("pageerror", (e) => errors.push(String(e)));
+  await page.goto(BASE + path, { waitUntil: "load" }); await page.waitForTimeout(250);
+  return { ctx, page, errors };
+}
+reset();
+{
+  const { ctx, page, errors } = await open("/help/?care=memory&ref=harness-tag");
+  check("a link can bring the kind of care", await page.isChecked('input[name="care"][value="memory"]'));
+  check("no sideways scroll on a phone", await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  const small = await page.$$eval(".help__opt span, .help__all, #help-send, #help-email", (e) => e.map((x) => x.getBoundingClientRect().height).filter((h) => h < 48).length);
+  check("every choice, the field and the button are at least 48px high", small === 0, String(small));
+  await page.click("#help-send"); await page.waitForTimeout(200);
+  const bad = await page.$$eval(".help__err:not([hidden])", (e) => e.map((x) => x.id.slice(4)));
+  check("an incomplete form names each missing answer beside its question", JSON.stringify(bad) === JSON.stringify(["towns", "when", "budget", "pay", "email", "consent"]), bad.join());
+  check("and sends nothing", posted.length === 0);
+  check("the first missing answer has the focus and is on screen", await page.evaluate(() => { const a = document.activeElement, r = document.querySelector("#q-towns").getBoundingClientRect(); return a.name === "towns" && r.top >= 0 && r.top < innerHeight; }));
+  for (const t of ["Glenview", "Northbrook"]) await page.click(`.help__opt:has(input[value="${t}"])`);
+  for (const s of ['input[name="when"][value="now"]', 'input[name="budget"][value="7to10"]', 'input[name="pay"][value="own"]']) await page.click(`.help__opt:has(${s})`);
+  await page.fill("#help-email", "family@example.org"); await page.click("#help-consent");
+  check("a filled answer clears its message", (await page.$$(".help__err:not([hidden])")).length <= 1);
+  await page.click("#help-send"); await page.waitForSelector("#help-answer:not([hidden])");
+  check("the request sent is the choices, the address and the two ticks, nothing else", posted.length === 1 && JSON.stringify(Object.keys(posted[0]).sort()) === JSON.stringify(["budget", "care", "consent", "email", "followUp", "pay", "towns", "website", "when"]) && posted[0].website === "" && posted[0].followUp === false);
+  const live = stops(() => A.answer(two, base, F.chicagoDay(Date.now()))) === "";
+  const seen = await page.evaluate(() => ({ h: document.querySelector("#answer-h").textContent, when: document.querySelector("#answer-when").textContent, body: document.querySelector("#answer-body").innerText, foot: document.querySelector("#answer-foot").textContent, form: document.querySelector("#help-form").checkVisibility(), top: document.querySelector("#help-answer").getBoundingClientRect().top }));
+  check("the answer, or the day it comes, shows in place of the form", !seen.form && seen.top >= 0 && seen.top < 300 && (live ? seen.h === "The places that fit" && /Emerald Place/.test(seen.body) : /Your request is in/.test(seen.h)), JSON.stringify([seen.h, seen.top]));
+  check("it says where the copy goes, by when, and gives the reference", /family@example\.org by the end of \w+ \d+, \d{4}/.test(seen.when) && /Your reference is [0-9A-F]{6}/.test(seen.foot), seen.when);
+  check("the page shows the author's work once", (await page.evaluate(() => (document.body.innerText.match(/works at Westminster Place/g) || []).length)) === 1);
+  await page.evaluate(() => { const a = document.querySelector("#answer-body a"); a.addEventListener("click", (e) => e.preventDefault()); a.click(); a.click(); });
+  await page.waitForTimeout(150);
+  const steps = marks.filter((m) => m.startsWith("help-")).sort();
+  check("six counts, each once, with the arrival note and no answer in them", JSON.stringify(steps) === JSON.stringify(["email", "out", "saved", "started", "tried", "view"].map((n) => `help-${n}.txt?s=harness-tag`)), steps.join(" "));
+  check("nothing but the note travels with a count", marks.every((m) => /^[a-z0-9-]+\.txt\?s=[a-z0-9-]+$/.test(m)), marks.join(" "));
+  check("no page error", errors.length === 0, errors.join(" | "));
+  await ctx.close();
+}
+{
+  const { ctx, page } = await open("/help/");
+  await page.click("#all-towns");
+  check("one button chooses all the towns, and again none", (await page.$$('input[name="towns"]:checked')).length === A.TOWNS.length && await page.click("#all-towns").then(async () => (await page.$$('input[name="towns"]:checked')).length === 0));
+  await ctx.close();
+}
+{
+  process.env.FIND_HELP_ENABLED = "false";
+  const { ctx, page } = await open("/help/");
+  await page.waitForTimeout(200);
+  check("switched off: the page says so and shows no form", await page.evaluate(() => document.querySelector("#help-closed").checkVisibility() && !document.querySelector("#help-form").checkVisibility()));
+  await ctx.close();
+}
+await browser.close(); server.close(); console.error = log; rmSync(COPY, { recursive: true, force: true });
+console.log(`\n${pass} passed, ${fail} failed`);
+process.exit(fail ? 1 : 0);

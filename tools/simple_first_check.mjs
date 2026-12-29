@@ -298,11 +298,17 @@ async function main() {
          senior living to become the primary purpose of the business"; "Proceed
          with the homepage"). The h1 now says what the site is for, and the
          first choice is four kinds of care with the six questions as the
-         fifth. The word budgets are unchanged and the new screen fits them. */
+         fifth. The word budgets are unchanged and the new screen fits them.
+         28 Dec 2026: the request for help (/help/) leads the screen as its one
+         button, above the first choice; the budgets are unchanged again and
+         the screen still fits. */
       check("the h1 says what the site is for", (await ev(`document.querySelector('h1').textContent`)).replace(/\s+/g, " ").includes("Find senior living in Evanston"));
       check("the h1 is inclusive, not parent-only", !/\b(parent|mom|dad|mother|father)\b/i.test(await ev(`document.querySelector('h1').textContent`)));
       check("the h1 is on the first screen", (await ev(IN_VIEW("h1"))) === "in", await ev(IN_VIEW("h1")));
       check("the first choice is on the first screen", (await ev(IN_VIEW(".find"))) === "in", await ev(IN_VIEW(".find")));
+      check("the request for help is the one button of the first screen, above the first choice", (await ev(`document.querySelectorAll('#top .btn--primary').length`)) === 1
+        && (await ev(`(function(){var b=document.querySelector('#top .btn--primary'), f=document.querySelector('.find'); return b.getAttribute('href')==='/help/' && b.getBoundingClientRect().bottom <= f.getBoundingClientRect().top;}())`)));
+      check("the request for help is on the first screen", (await ev(IN_VIEW("#top .btn--primary"))) === "in", await ev(IN_VIEW("#top .btn--primary")));
       check("the first choice has four kinds of care and the six questions", (await ev(`document.querySelectorAll('.find__opt').length`)) === 5);
       check("the way to the six questions says what happens next", (await ev(`document.querySelector('.find__opt--unsure').textContent`)).includes("6 questions"));
       check("every choice is at least 56px tall", (await ev(HEIGHTS(".find__opt"))).every((h) => h >= 56), String(await ev(HEIGHTS(".find__opt"))));
