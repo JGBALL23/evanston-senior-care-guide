@@ -17,6 +17,11 @@ import { TOWNS, sortKey, join, words, fits, isSheltered, RULE, SHELTERED, NOT_TO
 
 const PLACES = JSON.parse(readFileSync("data/help-places.json", "utf8"));
 const IND = JSON.parse(readFileSync("data/printed-prices.json", "utf8"));
+/* 30 Dec 2026 (ESCG worker ACQ-2027, release check of #591, ops/reviews/town-record-pages-591-release.md, fault 3): each
+   town's section links the page of every licensed place in that town where one is built (tools/build_towns.py from
+   data/town-records.json; Evanston's from tools/build_hub.py), so the town pages are reachable from the list of towns. */
+const TOWN_PAGE = new Set(["Evanston", ...JSON.parse(readFileSync("data/town-records.json", "utf8")).places.map((p) => p.town)]);
+const townHref = (t) => "/senior-living-" + t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "/";
 const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;").replace(/'/g, "&rsquo;");
 const usd = (n) => "$" + n.toLocaleString("en-US");
 const slug = (t) => t.toLowerCase().replace(/^the /, "").replace(/\(.*?\)/g, "").trim().replace(/[^a-z0-9]+/g, "-");
@@ -131,7 +136,8 @@ ${towns.map((t) => `  <section class="kind" id="${slug(t)}" aria-labelledby="${s
     <h2 class="kind__h" id="${slug(t)}-h">${t}</h2>
     <ul class="places">
 ${all.filter((p) => p.town === t).map(card).join("\n")}
-    </ul>
+    </ul>${TOWN_PAGE.has(t) ? `
+    <p class="place__acts"><a class="place__go" href="${townHref(t)}">The license and inspections of every licensed place in ${t}</a></p>` : ""}
   </section>`).join("\n\n")}
 
   <section class="kind" id="which" aria-labelledby="which-h">

@@ -38,6 +38,9 @@ def record_page(p, d, others, nav, price, help_places):
     h = h.replace('href="/%s/%s/"' % (hub.SLUG, p["slug"]), 'href="/%s/%s/"' % (ts, p["slug"]))
     h = h.replace("for %s in Evanston:" % p["name"], "for %s in %s:" % (p["name"], town))
     h = h.replace("%s, Evanston</dd>" % p["address"], "%s, %s</dd>" % (p["address"], town))
+    # 30 Dec 2026 (ESCG worker ACQ-2027, release check of #591, fault 2): main's build_records.py (#592) writes the
+    # place's structured-data address with "addressLocality": "Evanston"; here it is the place's own town.
+    h = h.replace('"addressLocality": "Evanston"', '"addressLocality": %s' % json.dumps(town))
     h = h.replace('"name": "Senior living in Evanston", "item": "%s/%s/"' % (hub.SITE, hub.SLUG),
                   '"name": "Senior living in %s", "item": "%s/%s/"' % (town, hub.SITE, ts))
     h = re.sub(r'"name": "Senior living in Evanston",\s*"item": "%s/%s/"' % (re.escape(hub.SITE), hub.SLUG),
