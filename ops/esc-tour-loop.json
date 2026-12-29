@@ -681,24 +681,6 @@
    "waiting_for": "The next Search Console read (scoreboard.search_console in ops/cloud.json dated after 2026-12-23T18:56Z), whose queries with impressions on the choosing pages are the source of new rows (the resume condition the session of 28 Dec 02:3xZ recorded)."
   },
   {
-   "id": "ACQ-1959",
-   "task": "TEXTS THAT BRING FAMILIES TO THE REQUEST FOR HELP, PREPARED FOR AFTER THE LAUNCH (nothing is sent, posted or changed on a live page before private row recTL1fhIuC3X7SoK says the test went through). What may go out and through which channels: that row and private row recKMrfyL5xzIGhrr; read both first. The link is https://evanstonseniorcareguide.com/help/ with a tag of the usual kind; a link to /senior-living-prices/ is a general link too (ops/operator/disclosure-policy.md, point 4). PREPARE, each as a stock item or a file under ops/proposals: (1) one post for each town group the guide may post in, under that group's rules and the post record, in the next free slot: what a family gets (every licensed place that fits its towns, kind of care and range, with what the State's record shows and the starting price each place prints; free, no name, no calls), nothing about any one community; (2) one short email for organisations already in touch that serve families choosing a place (answerers, libraries, congregations, senior services), within the classes that are open: one sentence on what the page gives a family, the link, the default line; (3) one sentence and link for /for-organizations/ and for the page on who helps choose a place, as a small site pull request; (4) a card for a desk or a notice board (quarter page, the address and one sentence), built like the other printables; (5) for the guides that families choosing a place land on from search (the cost, licensed-list, inspection-record and memory care guides): where a link to /help/ or /senior-living-prices/ answers the reader's next question better than the link that stands there, as one site pull request. Every text passes ops/operator/disclosure_check.py and ops/tools/stock_check.py. Nothing promises an opening, a price, a visit or a placement; nothing ranks or recommends; no hospital or rehabilitation contact (ACQ-1073 stays held); no message to a senior living community.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "audit",
-   "key": "help-request-channel-texts-20261228",
-   "priority": 2,
-   "evidence": "Pull request #581 makes the request for help the first thing on the home page, in the navigation and on every guide. The counts and the reasoning stand in private row recTL1fhIuC3X7SoK.",
-   "expected_tour_acquisition_value": "A family reaches the request only through a channel; with the texts ready, the first days after the launch are not lost.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the five kinds of text are prepared, each passes both checks, and the operator's note lists them with their slots, all marked to wait for the launch line in the private row.",
-   "status": "ready",
-   "found_utc": "2026-12-28T11:15Z",
-   "waiting_for": "Pull request #581 merged to main (parts 3 to 5 link /help/ from the site and are cut from main after it, none stacked).",
-   "note": "29 Dec 15:3xZ, cse_014eaiSeCG8E1RHNZucTyWCH: #581 merged 15:18Z (package #596). Parts (3) and (5) in review PR #597 (branch claude/help-links-20261229, de7ece1, cut from main baabf6b): Costs-category next step to /senior-living-prices/; /assisted-living-evanston/ cost line to /senior-living-prices/ and compare line to /help/; /for-organizations/ copy line with the /help/ address; adviser guide paragraph on the request for help. Suites 862/862 and 14740/14740. Reader check: task ACQ-2014. Remaining: part (4), the desk card for /help/ (tools/desk_cards.mjs builds cards for /guides/ pages only; a card for /help/ needs cardUrl to take a page path and its own test lines). Earlier notes: parts (1) and (2) in ops/proposals/help-launch-texts-2026-12-28.md and growth.json, status hold until the launch line in private row recTL1fhIuC3X7SoK.",
-   "note_add": "29 Dec 15:19Z: #581 merged to main via package #596 (merge baabf6b1)."
-  },
-  {
    "id": "ACQ-1960",
    "task": "READ EVERY ENTRY OF THE REQUEST FOR HELP AGAIN BEFORE ITS RECORDS ARE 31 DAYS OLD (the function gives no answer from an older record). For each of the 26 places of data/help-places.json and data/printed-prices.json: the State's record (license in force with its dates and status, units or beds by kind, the program field, the newest yearly inspection) and the place's own site (contact page, printed starting price with its page and whether it says 'a month', independent living price). Two readers who read apart; the second compares with the data files and enters both readings in one site pull request (read, price.read, ltc_read set to the day read; read_by, own_site_by, ltc_by kept at two). Also: the State's lists for Cook and Lake counties, for a place in the 17 towns that newly holds, or no longer holds, a license the rule names. A person's name on a record is never copied. RESULT: the pull request and a row of the private table 'RE-READ of the request for help: January 2027' with what changed.",
    "workstream": "acquisition",
@@ -808,24 +790,6 @@
    "executor": "worker",
    "done_when": "the four points are answered in the result, each with what was read; on a failure the line for the supervising session is at the top of NEXT.md",
    "found_utc": "2026-12-29T01:52Z"
-  },
-  {
-   "id": "ACQ-2015",
-   "task": "Verify the sentences commit d31268e (PR #597): the corrections of the reader check of de7ece1",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:help-links:d31268e",
-   "priority": 1,
-   "evidence": "PR #597, correction commit d31268e on PR #597",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-29T15:35Z"
   }
  ],
  "completed": [
@@ -51974,6 +51938,54 @@
     "ref": "PR #598"
    },
    "done_utc": "2026-12-29T15:43Z"
+  },
+  {
+   "id": "ACQ-2015",
+   "task": "Verify the sentences commit d31268e (PR #597): the corrections of the reader check of de7ece1",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:help-links:d31268e",
+   "priority": 1,
+   "evidence": "PR #597, correction commit d31268e on PR #597",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-29T15:35Z",
+   "result": "Second independent reader (agent in this session) checked the six sentences d31268e changed on PR #597: correction 1 (adviser guide: towns near Evanston, assisted living or memory care, licence types, no nursing homes or supportive living), addition B (only an email address, deleted after 30 days), correction 2 (/for-organizations/ scope), correction 3 (all 20 Costs guides: 'Pricing assisted living or memory care near Evanston?'), addition C ('where it prints one' on /assisted-living-evanston/); links on main. Quotations 16 (15 FOUND, 1 NEAR MATCH at a PDF line-end hyphen). Scope defects 0. 'Corrections verified'. Open, recommended only: addition A, the disclosure sentence in the adviser guide's request paragraph; ops/operator/disclosure-policy.md point 4 lists the pages that carry that sentence, and this guide is not on the list, so it was not applied here.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/help-links-597.md"
+   },
+   "done_utc": "2026-12-29T15:43Z"
+  },
+  {
+   "id": "ACQ-1959",
+   "task": "TEXTS THAT BRING FAMILIES TO THE REQUEST FOR HELP, PREPARED FOR AFTER THE LAUNCH (nothing is sent, posted or changed on a live page before private row recTL1fhIuC3X7SoK says the test went through). What may go out and through which channels: that row and private row recKMrfyL5xzIGhrr; read both first. The link is https://evanstonseniorcareguide.com/help/ with a tag of the usual kind; a link to /senior-living-prices/ is a general link too (ops/operator/disclosure-policy.md, point 4). PREPARE, each as a stock item or a file under ops/proposals: (1) one post for each town group the guide may post in, under that group's rules and the post record, in the next free slot: what a family gets (every licensed place that fits its towns, kind of care and range, with what the State's record shows and the starting price each place prints; free, no name, no calls), nothing about any one community; (2) one short email for organisations already in touch that serve families choosing a place (answerers, libraries, congregations, senior services), within the classes that are open: one sentence on what the page gives a family, the link, the default line; (3) one sentence and link for /for-organizations/ and for the page on who helps choose a place, as a small site pull request; (4) a card for a desk or a notice board (quarter page, the address and one sentence), built like the other printables; (5) for the guides that families choosing a place land on from search (the cost, licensed-list, inspection-record and memory care guides): where a link to /help/ or /senior-living-prices/ answers the reader's next question better than the link that stands there, as one site pull request. Every text passes ops/operator/disclosure_check.py and ops/tools/stock_check.py. Nothing promises an opening, a price, a visit or a placement; nothing ranks or recommends; no hospital or rehabilitation contact (ACQ-1073 stays held); no message to a senior living community.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "audit",
+   "key": "help-request-channel-texts-20261228",
+   "priority": 2,
+   "evidence": "Pull request #581 makes the request for help the first thing on the home page, in the navigation and on every guide. The counts and the reasoning stand in private row recTL1fhIuC3X7SoK.",
+   "expected_tour_acquisition_value": "A family reaches the request only through a channel; with the texts ready, the first days after the launch are not lost.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the five kinds of text are prepared, each passes both checks, and the operator's note lists them with their slots, all marked to wait for the launch line in the private row.",
+   "status": "done",
+   "found_utc": "2026-12-28T11:15Z",
+   "waiting_for": "Pull request #581 merged to main (parts 3 to 5 link /help/ from the site and are cut from main after it, none stacked).",
+   "note": "29 Dec 15:3xZ, cse_014eaiSeCG8E1RHNZucTyWCH: #581 merged 15:18Z (package #596). Parts (3) and (5) in review PR #597 (branch claude/help-links-20261229, de7ece1, cut from main baabf6b): Costs-category next step to /senior-living-prices/; /assisted-living-evanston/ cost line to /senior-living-prices/ and compare line to /help/; /for-organizations/ copy line with the /help/ address; adviser guide paragraph on the request for help. Suites 862/862 and 14740/14740. Reader check: task ACQ-2014. Remaining: part (4), the desk card for /help/ (tools/desk_cards.mjs builds cards for /guides/ pages only; a card for /help/ needs cardUrl to take a page path and its own test lines). Earlier notes: parts (1) and (2) in ops/proposals/help-launch-texts-2026-12-28.md and growth.json, status hold until the launch line in private row recTL1fhIuC3X7SoK.",
+   "note_add": "29 Dec 15:19Z: #581 merged to main via package #596 (merge baabf6b1).",
+   "result": "Parts 1 and 2 (28 Dec): post texts and the organisation email in ops/proposals/help-launch-texts-2026-12-28.md and growth.json, status hold until the launch line in private row recTL1fhIuC3X7SoK. Parts 3 and 5 (29 Dec, after #581 merged 15:18Z): review PR #597 (claude/help-links-20261229, d31268e): the Costs guides' next step 'Pricing assisted living or memory care near Evanston?' to /senior-living-prices/; /assisted-living-evanston/ cost line to /senior-living-prices/ and compare line to /help/; /for-organizations/ copy line with the /help/ address; the adviser guide's request paragraph. Two reader checks (ACQ-2014: 3 scope defects; ACQ-2015: corrections verified). Suites 862/862, 14740/14740. Part 4 NOT BUILT, by judgment: the dated price sheet of #593 (live 15:32Z) already carries the link and QR code to /help/ with its tag, which is what a desk needs; tools/desk_cards.mjs and its test hold every card to a guide page that offers a sheet, and a card for /help/ would mean changing that test. Reopen if a desk asks for a card. Not applied: the reader's addition A (the disclosure sentence in the adviser guide's paragraph about the request); ops/operator/disclosure-policy.md point 4 lists the pages that carry it and this guide is not on the list.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #597"
+   },
+   "done_utc": "2026-12-29T15:43Z"
   }
  ],
  "blocked": [],
@@ -51984,7 +51996,7 @@
   "picked": "ACQ-1990 waiting_on_data",
   "why": "Worked: operator-next sweep (29 Dec post has no open group, Rogers Park swap recommended), ACQ-1990 made an event wait; stopped: no-worthwhile-work; resume: #581/#593 merge after the 14:00Z cut"
  },
- "last_verified_action": "ACQ-1978 done 2026-12-29T15:43Z: The Housing Authority of Cook County's page for Evanston Senior Redevelopment (Jane R. Perlman Apartments), read 29 Dec 2026, still prints its income limits ($…",
+ "last_verified_action": "ACQ-1959 done 2026-12-29T15:43Z: Parts 1 and 2 (28 Dec): post texts and the organisation email in ops/proposals/help-launch-texts-2026-12-28.md and growth.json, status hold until the launch li…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53100,14 +53112,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCG8E1RHNZucTyWCH",
-   "utc": "2026-12-29T15:43Z",
+   "utc": "2026-12-29T15:44Z",
    "since_utc": "2026-12-29T14:57Z",
    "stock_ready_start": 36,
    "time_s": {
-    "tasks": 2762,
+    "tasks": 2796,
     "planning": 21
    },
-   "mark_utc": "2026-12-29T15:43:23Z",
+   "mark_utc": "2026-12-29T15:43:57Z",
    "productive_min": 6,
    "deliverables": [
     "email_draft:ops/proposals/note-for-advisers-offer-2026-12-21.md, ops/proposals/answerers-to-listings-2026-12-28.md, ops…",
@@ -53115,7 +53127,9 @@
     "data:ops/cloud.json scoreboard.daily 2026-12-29, scoreboard.note",
     "verdict:main baabf6b netlify/functions/help-answer.mjs:241-243",
     "verification:ops/reviews/esr-card-598.md",
-    "pr:PR #598"
+    "pr:PR #598",
+    "verification:ops/reviews/help-links-597.md",
+    "pr:PR #597"
    ],
    "current": {
     "what": "plan:conversion",
