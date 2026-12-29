@@ -241,7 +241,15 @@ IDLE_WAKE_FLOOR = 120
 # NOT CHANGED: what is eligible apart from the planning lanes named above, when a session starts, wake times, the lab
 # (always open), sweeps, the monitoring pass, the package, the public-repository screen, annexes.
 # UNDO: set controller/lean/enabled to false (one value), or git revert of the commit that carries this text.
-HELPER_VERSION = "5.3 (29 Dec 2026)"
+# v5.3.1 (29 Dec 2026, same row): ONE REFUSAL, NOT A SERIES. Read in the first two sessions on 5.3: a close for lack
+# of work was still refused three times in a row (the stock twice, then the look) before its statement was accepted;
+# the session had been told it could refer to the day's statement and had then moved a record itself. While the
+# switch is on, such a close is now checked against every condition at once: one refusal lists everything the close
+# still needs (the session's own look, the statement with its shape and why no reference holds, a due project step,
+# an area of the list of 21 Dec, the frontier), each condition exactly as its own gate states it. Those gates stay
+# behind the list, unchanged. stop-template prints the same list before the close. The first status says that the
+# reference to the day's statement ends when the session itself changes a record.
+HELPER_VERSION = "5.3.1 (29 Dec 2026)"
 # v4.12.4: STATUS CHARACTERS ARE COUNTED WHERE THEY ARE READ (worker's proposal of 16 Dec 2026, lens operations). The digest
 # script (ops/tools/status_digest.py) runs status with ESCG_STATUS_TO_FILE=1, keeps the full JSON in a file and prints about
 # 1,200 characters. Such a call now adds STATUS_DIGEST_CHARS to status_chars and to chars, and its full length to
@@ -957,7 +965,10 @@ def lean_first_status(st, d, now, path, kinds):
         how = {"by_reference": "The statement of %s (%s) answers for every kind of work open now. After your own look, close "
                                "with --stop-reason no-worthwhile-work, --considered '<what THIS session looked at and what it "
                                "showed, at least %d characters>' and --resume-when, WITHOUT --stop-file: the statement is kept "
-                               "by reference. Do not print the constraint again for it." % (stood["run"], stood["utc"], STOP_WHY_MIN)}
+                               "by reference. Do not print the constraint again for it. This holds while this session changes no "
+                               "record: a monitoring pass's row, a draft or a task moves the records, and the close then "
+                               "carries a full statement (a refused close, or stop-template, gives its shape)."
+                               % (stood["run"], stood["utc"], STOP_WHY_MIN)}
     elif stood:
         how = {"by_reference_after_the_sweep": "The statement of %s (%s) stands on these records; a sweep angle is due that it "
                                                "does not answer for. Do the sweep; then, if nothing is worth doing, close with "
@@ -976,8 +987,91 @@ def lean_first_status(st, d, now, path, kinds):
                                  "answers for: write the file once and pass --stop-file at the first close."}
     o["closing_without_work"] = {"open_work_a_statement_answers_for": kinds, **how,
                                  "every_other_gate_stands": "the session's own lab look, the package, the frontier and the "
-                                                            "list of 21 Dec are asked for as before"}
+                                                            "list of 21 Dec are asked for as before",
+                                 "before_the_close": "`python3 ops/loopctl.py stop-template --run <RUN>` lists everything a close "
+                                                     "for lack of work needs at that moment; a refused close lists the same, once"}
     return o, moved, shown
+
+
+def lean_close_needs(d, now, st, run, stop_file="", considered="", skipped="", shape=True):
+    """v5.3.1: everything a close for lack of work still needs, each condition as its own gate in close states it
+    (those gates stay behind this list, unchanged). [] = nothing: such a close passes them."""
+    pl = d.get("planner") if isinstance(d.get("planner"), dict) else {}
+    fb = pl.get("fallback") if isinstance(pl.get("fallback"), dict) else {}
+    classes = sorted({str(e.get("avenue")) for e in (fb.get("log") or []) if isinstance(e, dict) and e.get("run") == run})
+    fs = bool((skipped or "").strip())
+    needs = []
+    if st["projects"]["due"] and st["projects"]["starts_sessions"] and not fs:
+        needs.append({"what": "a due project step",
+                      "how": "work it and record it with project-step: %s" % ", ".join(str(x.get("id")) for x in st["projects"]["due"])})
+    fr_round = int(st["frontier"].get("this_session") or 0) >= max(1, LEARN_MIN_OPEN)
+    if st["frontier"].get("refill") and not fr_round:
+        needs.append({"what": "frontier questions",
+                      "how": "fewer than %d are open: open questions with frontier-add and answer them (start "
+                             "explore:frontier:<id>, then explore frontier:<id> --avenue frontier --verdict act|watch|drop "
+                             "--candidates N --added N --result TEXT); %d answered in this session pass"
+                             % (LEARN_MIN_OPEN, max(1, LEARN_MIN_OPEN))})
+    elif st["frontier"]["due"] and not fr_round and (st["frontier"].get("room") or not fs):
+        needs.append({"what": "an open frontier question",
+                      "how": "answer the first one: start explore:frontier:<id>, the research its evidence field names, then "
+                             "explore frontier:<id> --avenue frontier --verdict act|watch|drop --candidates N --added N "
+                             "--result TEXT", "next": st["frontier"].get("next")})
+    iv = investigation_view(d, run)
+    if iv["enabled"] and iv["open"] and not iv["this_session"] and (st.get("window") or {}).get("open") and not fs:
+        needs.append({"what": "one area of the list of 21 Dec",
+                      "how": "take the area that bears most on the constraint, read real sources today, and record it with "
+                             "investigate AREA --from FILE", "open_areas": iv["open"]})
+    pdv = st["project_discovery"]
+    if pdv["due"] and not (pdv["this_session"] > 0 or iv["this_session"] > 0) and not fs:
+        needs.append({"what": "this session's own look",
+                      "how": "one sprint as `part lab` says, on the lens offered (%s) or on a better question of your own, "
+                             "recorded with project-discover LENS --result-file FILE (an empty sprint is said plainly); an "
+                             "investigation counts as well"
+                             % ((pdv.get("lens") or {}).get("id") or ", ".join((pdv.get("lenses_due") or [])[:1]) or "see part lab")})
+    elif (st["fallback"]["due"] and not (pdv["this_session"] > 0) and len(classes) < st["fallback"]["min_avenues"] and not fs):
+        needs.append({"what": "backlog discovery",
+                      "how": "%d of %d avenue classes recorded: start explore:KEY, then explore KEY --avenue ... --added N "
+                             "--result TEXT" % (len(classes), st["fallback"]["min_avenues"])})
+    kinds = open_kinds(st)
+    if kinds:
+        need_cn = bool(constraint_view(d, now, "", run, mode="brief"))
+        cons_ok = len((considered or "").strip()) >= STOP_WHY_MIN
+        ref = lean_stop_ref(d, now, kinds, need_cn) if not stop_file else None
+        frame = ({"stop_file_shape": {"reconsidered": "<what holds the business back today by the numbers, and which other "
+                                                      "approaches you weighed; at least %d characters>" % STOP_RECONSIDERED_MIN,
+                                      "open": {k_: {"basis": " | ".join(STOP_BASES), "why": "<at least %d characters>" % STOP_WHY_MIN}
+                                               for k_ in kinds},
+                                      **({"constraint": {k_: "<at least %d characters>" % m_ for k_, m_ in STOP_CONSTRAINT_MIN}}
+                                         if need_cn else {})},
+                  "the_five_reasons": STOP_BASES_MEAN} if shape else {})
+        if stop_file:
+            problems = stop_statement(stop_file, kinds, need_cn)[1]
+            if problems:
+                needs.append({"what": "a complete stop statement", "problems": problems,
+                              "how": "correct the file and pass it again with --stop-file", **frame})
+        elif ref and not cons_ok:
+            needs.append({"what": "--considered",
+                          "how": "the statement of %s can be referred to: repeat the close without --stop-file and with "
+                                 "--considered '<what this session looked at and what it showed, at least %d characters>'"
+                                 % (ref["utc"], STOP_WHY_MIN)})
+        elif not ref:
+            stood = lean_stop_today(d, now)
+            try:
+                moved = [m_ for m_ in ev_view(d, now)[1] if m_ != "(no earlier record)"]
+            except Exception:
+                moved = []
+            if stood:
+                why = ("the statement of %s stands on these records but does not answer for: %s"
+                       % (stood["utc"], ", ".join(k_ for k_ in kinds if k_ not in stood["open"]) or "the constraint part"))
+            elif moved:
+                why = ("records have moved since the last statement (%s): the first close on them carries the statement"
+                       % ", ".join(moved[:8]))
+            else:
+                why = "no statement was made today on exactly the records now on file"
+            needs.append({"what": "the stop statement", "no_reference_because": why,
+                          "how": "write the file once (shape below; the constraint and its plays are in your first status) "
+                                 "and pass --stop-file FILE", **frame})
+    return needs
 
 
 def save(path, data):
@@ -3444,6 +3538,8 @@ def main():
                                  **({"constraint": {k_: "<at least %d characters>" % m_ for k_, m_ in STOP_CONSTRAINT_MIN}}
                                     if needt_ else {})},
              "the_five_reasons": STOP_BASES_MEAN,
+             "a_close_for_lack_of_work_needs_now": (lean_close_needs(d, now, stt_, runt_, "", "x" * STOP_WHY_MIN, "", shape=False)
+                                                    if lean_on(d) else None),
              "note": "a statement of judgment: no count, no minutes; a short true one is better than a padded one. "
                      "Nothing of a private kind goes into it: name a private row by its id. The constraint, its plays and "
                      "the numbers are in your first status (`part constraint` prints them again); `constraint` prints every "
@@ -4779,6 +4875,18 @@ def main():
                            "usage limit, a store error or a refused permission prevents it, repeat close with "
                            "--package-skipped \"<the reason>\"." % ", ".join(str(x) for x in st["package"]["recut_for"]),
                  "package": st["package"]}, 6)
+        if lean_on(d) and a.stop_reason in NO_WORK_REASONS:
+            needs5_ = lean_close_needs(d, now, st, run, a.stop_file, a.considered, a.fallback_skipped)        # v5.3.1
+            if needs5_:
+                out({"refused": True, "wrote": "nothing",
+                     "reason": "THIS CLOSE STILL NEEDS WHAT IS LISTED UNDER needs: %s. That is everything a close for lack "
+                               "of work needs now: do each, then repeat the close once. If something else ends the "
+                               "session, name the stop reason that is true (time, context-full, usage-limit, store-error, "
+                               "permission-refused). A look that time, a limit, a store error or a refused permission "
+                               "prevents is passed with --fallback-skipped '<the reason>'. If you see open work with real "
+                               "expected value while writing the statement, do that instead of closing."
+                               % "; ".join(str(n_["what"]) for n_ in needs5_),
+                     "needs": needs5_, "open_work": eligible_work(st)}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["projects"]["due"] and st["projects"]["starts_sessions"] and not a.fallback_skipped.strip():
             out({"refused": True, "wrote": "nothing",
                  "reason": "growth projects have a due next step (%s): work it (THE PROJECTS rule in controller/addenda), record it with "
