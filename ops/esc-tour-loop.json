@@ -53363,7 +53363,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbiH5PkCNfMbSyatCh",
-   "utc": "2026-12-29T22:53Z",
+   "utc": "2026-12-29T22:54Z",
    "since_utc": "2026-12-29T22:41Z",
    "stock_ready_start": 68,
    "productive_min": 8,
@@ -53375,9 +53375,10 @@
    ],
    "time_s": {
     "tasks": 679,
-    "planning": 61
+    "planning": 61,
+    "lab: nothing found": 66
    },
-   "mark_utc": "2026-12-29T22:53:20Z"
+   "mark_utc": "2026-12-29T22:54:26Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -86790,10 +86791,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-29T02:15Z",
-     "run": "cse_014eaiSbdijanSxZWE1ncNtw",
+     "last_utc": "2026-12-29T22:54Z",
+     "run": "cse_014eaiSbiH5PkCNfMbSyatCh",
      "project": null,
-     "result": "LENS markets: families nobody near here serves well. QUESTION taken: a family paying with Medicaid that is choosing a place near Evanston: what does the guide put in its hands, and where does it end? SOURCES READ TODAY (29 Dec 2026): hfs.illinois.gov/medicalprograms/slf.html (program home, links to Locate a SLF and the County Table); hfs.illinois.gov/medicalprograms/slf/locate.html and /slf/table.html (the provider list loads by script: county names only in the HTML, no site list readable by curl); evanstonseniorcareguide.com/guides/illinois-supportive-living-program/ (live: says HFS's Cook C…",
+     "result": "Lens markets (families nobody near here serves well), 29 Dec 2026, worker cse_014eaiSbiH5PkCNfMbSyatCh. QUESTION: is there a family that is choosing near Evanston that the national referral sites skip and the request page (/help/) cannot serve, where a small change could bring genuine requests in January? LOOK (read today): live /help/ and help.js; netlify/functions/help-answer.mjs on main (baabf6b); live /guides/illinois-supportive-living-program/ and /guides/does-medicaid-pay-for-assisted-living-illinois/; the routine-fire payload's Search Console queries (23 Nov to 20 Dec). FOUND: (1) MEDI…",
      "marker": null
     },
     "experiments": {
@@ -86854,6 +86855,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T22:54Z",
+     "run": "cse_014eaiSbiH5PkCNfMbSyatCh",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens markets (families nobody near here serves well), 29 Dec 2026, worker cse_014eaiSbiH5PkCNfMbSyatCh. QUESTION: is there a family that is choosing near Evanston that the national referral sites skip and the request page (/help/) cannot serve, where a small change could bring genuine requests in January? LOOK (read today): live /help/ and help.js; netlify/functions/help-answer.mjs on main (baabf6b); live /guides/illinois-supportive-living-program/ and /guides/does-medicaid-pay-for-assisted-living-illinois/; the routine-fire payload's Search Console queries (23 Nov to 20 Dec). FOUND: (1) MEDICAID-ONLY FAMILIES (fact): the request page leaves out supportive living, and a family that ticks Medicaid alone is told first that no place on the list takes it, with the guide's Medicaid page; the supportive living guide states HFS's Cook County list (read 17 Nov) shows no site in Evanston, Skokie, Wilmette, Niles, Morton Grove, Lincolnwood, Glenview or Park Ridge. So the guide already says all it can inside the 17 towns; serving them means listing buildings outside those towns, which widens the area: that waits on the P5 read of 26 Jan (private row recczAAau8nywkepd). Reach (fact): 44 impressions on the supportive living guide and 9 on 'memory care facilities that accept medicaid in illinois' in 28 days: small. National referral sites are paid by communities and do not serve this family (hypothesis, consistent with the reassessment's industry reading). Not built: a test now would widen the area before that read. (2) FAMILIES DECIDING FROM FAR AWAY and (3) VETERANS' FAMILIES: both are running plays (FAMILIES-FAR-AWAY; the VA pages are statewide readers, P5's question). Nothing new found. VERDICT: watch. REOPEN WHEN: the P5 read of 26 Jan 2027 shows openings from statewide guides with first choices that stop, or the towns are widened (private row recczAAau8nywkepd); then a list of the nearest supportive living sites from HFS's own list, read twice, is the first test."
+    },
     {
      "utc": "2026-12-29T22:14Z",
      "run": "cse_014eaiSe1zF8FkTPMVhV7aS1",
@@ -87582,21 +87595,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lens channels, part 1 (pages families near Evanston already read that do not name the guide, and the one thing their keeper needs): 9 keeper pages never audited before were read against primary sources on 26 Dec by two readers (Maine, Moraine, Shields and Niles townships; City of Des Plaines; Park Ridge Library; Park Ridge, Wilmette and Morton Grove park districts). The thing a keeper needs is its own page made right: Maine Township (an office that answered by a person on 16 Dec) gets accuracy note an-1228mtw on its Benefit Access sheet (age rule incomplete against ilaging.illinois.gov; income year 2024 against 'last closed tax year'), stocked for 28 Dec. Shields Township has 4 definite findings (dead Dickinson Hall link; Family Service of Lake County merged into Josselyn in 2023; Faith in Action renamed Partners in Aging) but only a reCAPTCHA form: out for the operator's rule (c), recorded as evidence. 4 of 9 sites refused automated readers (not read around). Part 2 (a way of reaching choosing families not tried in any form): read the ledger's 37 approaches; every channel the worker can execute alone is in it (directories, discharge, printables, people whose work moves, answer engines, newsletters, employer pages, other languages, paid search, press, Nextdoor). The unblocked one was DISCHARGE: PR #490 merged 25 Dec, so its ledger entry was moved from blocked to running (Saint Francis check stocked, Endeavor after 5 Jan). No untried channel with a first test this week that needs neither the owner nor money was found."
-    },
-    {
-     "utc": "2026-12-26T19:27Z",
-     "run": "cse_014eaiSePGANvstXCPGf1V6P",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:565",
-      "packet:ops/proposals/dfei-resource-center-printable.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lens partners, 26 Dec 2026. Question: which page or place that families already use for an Evanston memory care decision does not carry the guide, and what does its keeper need? Read today: the City of Evanston's Dementia-Friendly Evanston Initiative page (200). FACT: it says DFEI's Programs and Education committee helps \"maintain the Dementia Resource Center at the Evanston Public Library\", a physical shelf families at a dementia decision use; no file in this repository named it before today. FACT: the office's address already carries an accuracy note for 28 Dec (an-1228cev), so a first email is not possible; a follow-up in the same thread is. BUILT: the thing that keeper needs, the one-page memory care visit printable (PR #565, two independent readers), and one follow-up offering it for the Resource Center (an-0104dfei, not before 4 Jan, only after #565 is merged and an-1228cev has gone; ops/proposals/dfei-resource-center-printable.md). Also found: of 12 dementia-family organisations near Evanston read today, 10 were already written to (stock batch). HYPOTHESIS: a printable on a shelf a dementia programme keeps reaches families at the decision more than an email link does. MEASURE: a reply, tagged PDF loads (an-0104dfei), and the office saying it is on the shelf (placement). UNKNOWN: whether EPL's Resource Center takes outside printables."
     }
    ],
    "lenses": [
@@ -87747,9 +87745,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
+    "empty_streak": 2,
     "empty_minutes": 2,
-    "last_utc": "2026-12-29T22:14Z",
+    "last_utc": "2026-12-29T22:54Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
