@@ -76,7 +76,15 @@ const head = shell.slice(0, shell.indexOf('<main class="band" id="main">'))
   .replace(/<title>[^<]*<\/title>/, `<title>${TITLE}</title>`).replace(/(<meta name="description" content=")[^"]*/, `$1${esc(DESC)}`)
   .replace(/(<link rel="canonical" href=")[^"]*/, `$1${URL_}`).replace(/(<meta property="og:url" content=")[^"]*/, `$1${URL_}`)
   .replace(/(<meta property="og:title" content=")[^"]*/, `$1${TITLE}`).replace(/(<meta property="og:description" content=")[^"]*/, `$1${esc(DESC)}`)
-  .replace(/ aria-current="page"/g, "");
+  .replace(/ aria-current="page"/g, "")
+  /* 28 Dec 2026 (work order P2): structured data with only what the page shows: each place's name, its address as
+     its entry prints it and the day of the read. No price, rating or offer.
+     check-guides.js compares every value with the page's visible text. */
+  .replace("</head>", `<script type="application/ld+json">\n${JSON.stringify({
+    "@context": "https://schema.org", "@type": "WebPage", name: TITLE, url: URL_, inLanguage: "en-US", dateModified: IND.read,
+    mainEntity: { "@type": "ItemList", itemListOrder: "https://schema.org/ItemListOrderAscending", numberOfItems: all.length,
+      itemListElement: all.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Place", name: p.name,
+        address: { "@type": "PostalAddress", streetAddress: p.address, addressLocality: p.town } } })) } }, null, 2)}\n</script>\n</head>`);
 const foot = shell.slice(shell.indexOf('<footer class="foot">')).replace('<script src="/help.js"></script>\n', "");
 
 const main = `<main class="band" id="main">
