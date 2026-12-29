@@ -790,6 +790,59 @@
    "executor": "worker",
    "done_when": "the four points are answered in the result, each with what was read; on a failure the line for the supervising session is at the top of NEXT.md",
    "found_utc": "2026-12-29T01:52Z"
+  },
+  {
+   "id": "ACQ-2027",
+   "task": "RELEASE CHECK OF PULL REQUEST #591 (16 record pages of licensed places in 8 other towns, and one page per town), released for publication once every independent check has passed (private row named in owner_decisions, 29 Dec 2026 23:10Z). By a session and a reader that built none of it. At the pull request's head at the time of the check (2f21a944b8 on 29 Dec 23:11Z): (1) since the reader packet ops/reviews/town-record-pages-591.md, every changed line against its source (the titles of commit 2f21a94 among them: a price in a title only where the place prints one); (2) the tree merged with the current main: every suite (check-guides.js, test.js, the tools' tests) and the build reproducing the committed pages; (3) the same treatment for every place: the same fields in the same order, the towns and the places in alphabetical order, the same sentence about inspection reports on every record page with no finding from a report, a price only where the place prints one, with its date and its source; (4) ops/operator/disclosure_check.py on the 24 pages: none of them says where the author works, none links the tour request, none claims neutrality or a ranking; (5) every outside link opens; the pages are in the sitemap and reachable from the list of towns; (6) nothing on a page promises an introduction, a placement or an arrangement. Write ops/reviews/town-record-pages-591-release.md; its last line is 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY' with what is open. A fault of the build is corrected on the branch and checked again by the diff. ON A PASS: take 591 off controller/package/excluded, take the pull request out of draft with a title that says what it is, and put one line for the operator at the top of ops/operator/NEXT.md.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": "1",
+   "key": "release:town-record-pages-591",
+   "evidence": "Audit session, 29 Dec 2026 23:11Z: #591 is open, draft, mergeable with main, head 2f21a944b8; reader check ACQ-1987 found it publish-ready after corrections; commit 2f21a94 (ACQ-2020) came after that reading.",
+   "expected_tour_acquisition_value": "searches that name a place or a town are made by families who are choosing; the four Evanston record pages are the only pages of this kind that are live",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "the verdict file's last line names the full head; on a pass 591 is off the excluded list and the pull request is out of draft",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/town-record-pages-591-release.md"
+   },
+   "status": "ready",
+   "found_utc": "2026-12-29T23:12Z"
+  },
+  {
+   "id": "ACQ-2028",
+   "task": "LAKE FOREST: THE TOWN PAGE AND THE RECORD PAGE OF LAKE FOREST PLACE, BY THE SAME RULE AND THE SAME CHECKS AS THE OTHER TOWNS (released on 29 Dec 2026 23:10Z; private row named in owner_decisions). A new pull request on top of #591's branch, built with tools/build_towns.py: the record kept under 'held' in data/town-records.json becomes a published record, and Lake Forest gets its town page with every licensed place the State's lists show there, each under the rule of #591 (a record page where that rule gives one). Verification equal to the others: each value of each State record read by two readers who do not see each other's reading; the same fields, the same sentence about inspection reports, a price only where the place prints one, with date and source. THE DISCLOSURE: the one standard sentence in the wording the price page already carries for this place, on Lake Forest Place's record page and at its entry on the Lake Forest town page, and nowhere else; no other sentence on any page says where the author works; ops/operator/disclosure-policy.md section 0 and disclosure_check.py decide a doubt. The same facts in the same order as for every other place: nothing more is said of this place, and nothing less. Then its own release check by a session that built none of it (ops/reviews/lake-forest-release.md, last line 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY'); the pull request stays on controller/package/excluded until that pass.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": "1",
+   "key": "build:lake-forest-pages",
+   "evidence": "Audit session, 29 Dec 2026: #591 left out Lake Forest Place and Lake Forest's town page only because the disclosure was not settled; it is settled now.",
+   "expected_tour_acquisition_value": "the same as the other towns' pages, for one more town; and the list of towns is then complete by one rule",
+   "executor": "worker (build), then two readers, then an independent release check",
+   "done_when": "the pull request is open with both readings entered; the release check's verdict names the full head; on a pass it is off the excluded list",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/lake-forest-release.md"
+   },
+   "status": "ready",
+   "found_utc": "2026-12-29T23:12Z"
+  },
+  {
+   "id": "ACQ-2029",
+   "task": "THE FORM TEST AND EVERY OUTREACH READ ARE JUDGED BY WHAT REACHES FAMILIES, NOT BY ANSWERS (private row named in owner_decisions, 29 Dec 2026 23:10Z). ops/operator/verify_funnel.py now counts answers by variant. Add to that table, for each variant and for each class: sends; tagged landings on a guide page; openings of the request page on those tags; requests for help; and organisations that have SHOWN distribution, which is one of two things only: a page of theirs that carries the link, read by us, or their own words that it was handed out or posted. An answer that shows neither is counted as an answer and nothing more. Change the read lines of 6 Jan and 11 Jan 2027 in the ledger entry REQUEST-FOR-HELP accordingly: the better form is the one with more openings of the request page and more shown distribution per 100 sent; answers per 100 are given beside it as an early sign; a form with answers and no opening is not the better form. A count that cannot be read is said to be unread, never 0.",
+   "workstream": "operations",
+   "lane": "measurement",
+   "source": "audit",
+   "priority": "1",
+   "key": "form-test-judged-by-reach",
+   "evidence": "Audit session, 29 Dec 2026: task ACQ-2023 set answers from a person as the measure of the two forms; 632 emails have brought 65 answers and the tags show which of them brought a visit.",
+   "expected_tour_acquisition_value": "it keeps the test pointed at visits by families and at requests, which is what the month is judged by",
+   "executor": "worker",
+   "done_when": "verify_funnel.py prints the five counts by variant and by class with unread said as unread; the ledger's two read lines say what decides; metrics_check.py prints no new error",
+   "status": "ready",
+   "found_utc": "2026-12-29T23:12Z"
   }
  ],
  "completed": [
@@ -92753,6 +92806,18 @@
    "means": "Read the row whole, with its Next step, before planning any work; where it differs from an earlier row it applies, and it releases no hold. Every session starts from the one action open to it with the highest expected effect on the month's objective named in the row, and when that is blocked takes the next. For the worker: tasks ACQ-2023, ACQ-2024, ACQ-2025 and ACQ-2026. For the supervising session: the row's four points and ops/operator/NEXT.md point 3e. Reports in five parts: launched; reached; converted; failed; being changed.",
    "applied": {
     "audit session": "2026-12-29T22:19Z: the row written; four tasks queued; the count of 29 Dec corrected (37, not 42) in the session's record and in the ledger; a check added to ops/operator/metrics_check.py; NEXT.md point 3e"
+   }
+  },
+  {
+   "utc": "2026-12-29T23:10Z",
+   "source": "the audit chat (Tue 29 Dec 2026, 17:10 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recDIYXWnI6J6A7ty. Recorded here 2026-12-29T23:14Z.",
+   "words": "In the private table, row recDIYXWnI6J6A7ty. Not here.",
+   "means": "Read the row whole, with its Next step. PULL REQUEST #591 (16 record pages of licensed places in 8 other towns, and one page per town) HAS THE YES BY NAME, for publication once every independent check has passed: release check ACQ-2027, verdict file ops/reviews/town-record-pages-591-release.md; on a PASS it leaves controller/package/excluded and rides the next cut, merged by the merge rule. Lake Forest's town page and one more record page follow by the same rule with equal verification and their own release check (ACQ-2028), held until that passes. No other held pull request is released. Outreach is judged by visits of families, requests and shown distribution; an organisation's answer alone is not a result (ACQ-2029). Every hold stands; nothing is paid.",
+   "applied": {
+    "audit session": "2026-12-29T23:14Z: the row written; tasks ACQ-2027, ACQ-2028 and ACQ-2029 queued; ops/operator/NEXT.md point 3f"
    }
   }
  ],
