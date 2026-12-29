@@ -53146,7 +53146,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbu8vaMxhJVjGDp2hE",
-   "utc": "2026-12-29T16:15Z",
+   "utc": "2026-12-29T16:17Z",
    "since_utc": "2026-12-29T16:12Z",
    "stock_ready_start": 31,
    "productive_min": 3,
@@ -53154,9 +53154,11 @@
     "email_draft:ops/growth.json ready tag an-1228cev"
    ],
    "time_s": {
-    "tasks": 196
+    "tasks": 196,
+    "planning": 98,
+    "lab: nothing found": 28
    },
-   "mark_utc": "2026-12-29T16:15:16Z"
+   "mark_utc": "2026-12-29T16:17:22Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -64755,11 +64757,11 @@
     ],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T18:16Z",
-    "last_plan_result": "Drafts pages not on main: 1 (licensed-assisted-living-near-evanston-idph-list, publish-ready, corrections verified); it is in batch #384, which stands in controller/package/excluded and carries a recorded source conflict with main (ACQ-1488). Nothing else qualifies. 0 added.",
+    "last_planned_utc": "2026-12-29T16:16Z",
+    "last_plan_result": "29 Dec: 21 review packets marked publish-ready whose slug is not in main's build-guides.py: all are pages that name communities (held for owner line D, ACQ-1435), held pull requests (#591, #598) or sheets and PRs that ship through the daily package; no guide packet is waiting for a publish batch.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSaZRjshyKXdEvaoXAg"
+    "last_plan_run": "cse_014eaiSbu8vaMxhJVjGDp2hE"
    },
    {
     "id": "demand",
@@ -64774,9 +64776,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T23:45Z",
-    "last_plan_result": "Read the Search Console rows of 23 Nov to 20 Dec (fire payload) against live slugs. Local choosing searches already have pages (memory care, nursing homes, assisted living Evanston, independent living, licensed list). The one uncovered cluster, CCRC/life care/maintenance-free in Evanston (21 showin…",
-    "last_plan_run": "cse_014eaiSaniwccx5Qzgid5vzp"
+    "last_planned_utc": "2026-12-29T16:16Z",
+    "last_plan_result": "29 Dec: the choosing searches in the Search Console payload (23 Nov-20 Dec: assisted living cost, memory care, nursing homes, CCRC/life care in Evanston; memory care that accepts Medicaid in Illinois) all have a live page (/senior-living-prices/, /senior-living-evanston/, /guides/memory-care-evanst…",
+    "last_plan_run": "cse_014eaiSbu8vaMxhJVjGDp2hE"
    },
    {
     "id": "search",
@@ -65332,6 +65334,8 @@
    }
   ],
   "log": [
+   "2026-12-29T16:16Z demand +0: 29 Dec: the choosing searches in the Search Console payload (23 Nov-20 Dec: assisted living cost, memory care, nursing homes, CCRC/life care in Evanston; memor…",
+   "2026-12-29T16:16Z publish +0: 29 Dec: 21 review packets marked publish-ready whose slug is not in main's build-guides.py: all are pages that name communities (held for owner line D, ACQ-143…",
    "2026-12-29T15:41Z conversion +0: Looked at the lane's evidence on 29 Dec 15:4xZ: scoreboard 28 days to 29 Dec (5 tour-form views, 4 assessment starts, 0 inquiries) and the first read of the re…",
    "2026-12-29T13:28Z distribution +0: Lane evidence: the six groups used up (ledger FB-LINK-POSTS), stock stocked to 5 Jan, and every new text for the request page is ACQ-1959 and ACQ-1990, both wa…",
    "2026-12-29T13:28Z search +0: Crawled all 198 sitemap URLs at 13:3xZ: every page 200 with one h1, a title, a description (privacy.html none, site-wide file) and a self canonical; no broken …",
@@ -65369,9 +65373,7 @@
    "2026-12-28T02:33Z distribution +0: Looked at: distribution map items (D1 active, D13 ready for operator with holiday posts from 28 Dec, W1 and L1 act awaiting the owner or operator) and ledger F…",
    "2026-12-28T02:33Z build +0: Looked at: build order 4 candidates on three choosing results pages plus the death-and-lease question (77 IAC 295.2010 via ilga.sh) and order 3 row 29 (755 ILC…",
    "2026-12-28T00:52Z build +0: Looked at: build order 4 rows (private row recf3RYxLGrB3tuNa) with ilga.gov now readable via ops/tools/ilga.sh, and order 3's open rows. Rows 1, 2 and 4 are an…",
-   "2026-12-28T00:52Z search +0: Looked at: Search Console rows in the fire payload (23 Nov to 20 Dec) and desk reads C and D of this session (counts: town searches 80% referral sites, named-p…",
-   "2026-12-27T23:45Z conversion +0: 27 Dec 23:4xZ: outcomes 21-27 Dec: 0 tour-form views, 0 assessment starts, 0 inquiries, so no measured step to repair; the emailed-question line from #576 went…",
-   "2026-12-27T23:45Z demand +0: 27 Dec 23:4xZ: DEMAND.md Open holds 2 (assisted living contract and responsible party, 24 Dec; senior exemption when the house is empty, 25 Dec); the choosing …"
+   "2026-12-28T00:52Z search +0: Looked at: Search Console rows in the fire payload (23 Nov to 20 Dec) and desk reads C and D of this session (counts: town searches 80% referral sites, named-p…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -86280,10 +86282,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-28T17:06Z",
-     "run": "cse_014eaiSd2f9cCkB6HEdjdSQG",
+     "last_utc": "2026-12-29T16:17Z",
+     "run": "cse_014eaiSbu8vaMxhJVjGDp2hE",
      "project": null,
-     "result": "Lens assets (what is already built), 28 Dec 2026. Question: package #584 put 27 new guides live at 15:30Z today (#585); who that meets families could carry them, and which first-contact or follow-up routes do they open that were not open yesterday? FACT: all 27 answer 200; none was in ops/growth.json. Their outside links name only federal and state agencies (cms.gov on 15 pages, dph.illinois.gov 11, medicare.gov 5, ILGA 5, IDoA 2, SSA 2, HFS 2, IDVA, Cook County Assessor, IDOR): no new keeper. The ombudsman offices that meet nursing-home families are written to, with follow-ups and with nfa-0…",
+     "result": "Lens assets, 29 Dec 2026, from the Search Console payload of this session's firing (period 23 Nov-20 Dec, pages and queries) and live reads of 9 guides. (1) Pages inside the top 10 with no click: 13 statewide guides at average position 4 to 10 with 13 to 50 impressions each (about 330 in all, 0 clicks; e.g. parent-unsafe-driving 50 at 5.9, bed-hold 28 at 6.5, come-and-go 31 at 7.1). FACT: a page's average position mixes many queries, so the counts per page are too small to blame a title; HYPOTHESIS only. The test of titles that carry the query words is already running (play TITLES-QUERY-WORDS…",
      "marker": null
     },
     "benchmarks": {
@@ -86386,6 +86388,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T16:17Z",
+     "run": "cse_014eaiSbu8vaMxhJVjGDp2hE",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens assets, 29 Dec 2026, from the Search Console payload of this session's firing (period 23 Nov-20 Dec, pages and queries) and live reads of 9 guides. (1) Pages inside the top 10 with no click: 13 statewide guides at average position 4 to 10 with 13 to 50 impressions each (about 330 in all, 0 clicks; e.g. parent-unsafe-driving 50 at 5.9, bed-hold 28 at 6.5, come-and-go 31 at 7.1). FACT: a page's average position mixes many queries, so the counts per page are too small to blame a title; HYPOTHESIS only. The test of titles that carry the query words is already running (play TITLES-QUERY-WORDS, blocked on #492/#497 merges); a second round of title changes before its read would be the same attempt again, and these are statewide pages whose readers mostly fall outside the request page's 17 towns (P5 hypothesis, read 26 Jan). (2) Route to the request page: every guide with a search click in the period (closing, preadmission screening, complaint, money runs out, SLP, rate increase, move-in specials, wants to leave, does Medicare pay) links /help/ today; nothing to add. (3) New format for a built asset: the dated price sheet, the memory care visit printable and the desk sheets already exist and go out through stock. RESULT: no project. Reopens: the TITLES-QUERY-WORDS read after its merges; the P5 read of 26 Jan; a Search Console read with a page above 100 impressions in the top 10 and 0 clicks."
+    },
     {
      "utc": "2026-12-29T15:45Z",
      "run": "cse_014eaiSeCG8E1RHNZucTyWCH",
@@ -87118,18 +87132,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, 26 Dec 2026 01:5xZ (cse_014eaiSdVK1oZywYHFjbLVvs), lens objectives. Evidence read: strategy Q1 objectives; ops/cloud.json daily rows 10-25 Dec; the Search Console read of 23 Dec (23 Nov-20 Dec) carried by this launch's payload. Q1-7 (tour requests) and the first-inquiry milestone: no movement (0); their cheapest tests (line F smaller ask, line C channel tag, line D local pages) are the owner's. Q1-3 (page ladder): by page, about 25 guides stand at positions 4-9 with 10+ impressions (e.g. parent-driving 50 at 5.9, bed-hold 28 at 6.5, come-and-go 31 at 7.1, staffing 30 at 7.1, what-must-provide 27 at 7.6, camera 28 at 8.8) and nearly all have 0 clicks; by query no search with 10+ impressions is at 10 or better. FACT: the ranking pages win scattered long-tail searches; HYPOTHESIS: titles that do not carry the searcher's words lose the click. This is the running ledger entry TITLES-QUERY-WORDS (titles pass of 24 Dec, not live yet) and the lesson of 24 Dec: nothing new to start; it is read when that pass is live 28 days. No project started."
-    },
-    {
-     "utc": "2026-12-26T00:57Z",
-     "run": "cse_014eaiSeShXka678teKpyvVw",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens competitors, a question of my own (the audit read the referral sites' Evanston pages and homepages on 25 Dec, so not again): which statewide Illinois family questions do the large referral sites and planning sites answer and rank for that this guide has no page for? Read 26 Dec 01:1xZ by web search: Caring.com and A Place for Mom Illinois pages (assisted living regulations Illinois, Illinois assisted living cost, memory care licensing, SLP), medicaidplanningassistance.org and brevy.com (Illinois personal needs allowance), the state's respite program listings (omb.illinois.gov CSFA, the Respite Program Act), and the shared housing vs assisted living question (210 ILCS 9/10, ILAO). Checked against main's build-guides.py text, not slugs: personal needs allowance has its own section in the Medicaid long-term care guide (HFS notice of 25 Jan 2024, $60); shared housing is named 234 times across guides; emergency and voucher respite are covered in the respite and caregiver guides; regulations, cost, memory care licensing and SLP each have a live page. FACT: no gap found among these. Empty sprint, said plainly. What would reopen it: a Search Console query with impressions for a statewide question with no page, or IDHS/ilsos.gov becoming readable (demand study 2 rows 11 and 12)."
     }
    ],
    "lenses": [
@@ -87280,9 +87282,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 5,
+    "empty_streak": 6,
     "empty_minutes": 2,
-    "last_utc": "2026-12-29T15:45Z",
+    "last_utc": "2026-12-29T16:17Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
