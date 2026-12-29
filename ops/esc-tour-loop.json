@@ -790,6 +790,25 @@
    "executor": "worker",
    "done_when": "the four points are answered in the result, each with what was read; on a failure the line for the supervising session is at the top of NEXT.md",
    "found_utc": "2026-12-29T01:52Z"
+  },
+  {
+   "id": "ACQ-2018",
+   "task": "SITE FIX, review PR against main: the titles and descriptions of three live Evanston record pages (The Mather, Three Crowns Park, Trulee Evanston) carry neither the town nor the words a family types. Today: '<Name>: State License and Inspection Record', and a description that does not mention the starting price the page prints since #590. Give them the pattern the held town pages of #591 already use ('<Name>, Evanston: Assisted Living License, Inspections and Starting Price') and add the printed starting price to the description. Westminster Place's page is left exactly as it is (ROLE AND LIMITS: how Westminster Place is presented is not changed). Change made in the Evanston write loop of tools/build_records.py, not in build_one, so that #591's tools/build_towns.py, which matches the old title string from build_one, keeps working. Tests run; independent reader before the PR enters a cut.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:evanston-record-page-titles",
+   "evidence": "curl of the live pages 29 Dec 2026 (titles and descriptions above); main tools/build_records.py line 184; #591 branch tools/build_towns.py line 52 (pattern for the other towns, work order P1 part 4 in private row recczAAau8nywkepd); routine-fire payload Search Console read of 23 Dec (period 23 Nov-20 Dec): choosing searches near Evanston at about place 75 with no click, a search naming one place ('mather in evanston', 4 impressions, place 71.3) is the search of a family about to visit.",
+   "expected_tour_acquisition_value": "a search that names an Evanston place together with assisted living, price or cost matches the page's title, so the record page (which links to /help/ and the price page) can be shown and chosen in place of an aggregator; moves openings of /help/ from choosing families.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open from claude/<name>, build and test suites pass, titles and descriptions of the three pages changed and Westminster Place's page byte-identical, #591's build_towns replacement still matches; reader-check task queued or done",
+   "score": 9.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-29T21:30Z"
   }
  ],
  "completed": [
@@ -53148,7 +53167,11 @@
    "holder": "cse_014eaiSeBykdN59KstADzh39",
    "utc": "2026-12-29T21:27Z",
    "since_utc": "2026-12-29T21:27Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "time_s": {
+    "planning": 213
+   },
+   "mark_utc": "2026-12-29T21:30:33Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -64921,9 +64944,9 @@
     ],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T18:16Z",
-    "last_plan_result": "29 Dec 18:2xZ: the evidence is the same as the 17:13Z pass (the payload's Search Console read of 23 Dec, period to 20 Dec; newest on file 24 Dec). Strongest unmatched demand (Medicare and assisted living variants, positions 45-75) is statewide and would not reach /help/ this month by the 28 Dec ran…",
-    "last_plan_run": "cse_014eaiSbtg9Pg7XhcsaVedKa"
+    "last_planned_utc": "2026-12-29T21:30Z",
+    "last_plan_result": "29 Dec 21:3xZ: payload Search Console read is the 23 Dec one (period to 20 Dec), older than on file; local pages (memory-care-evanston, nursing-homes-evanston) exist and link /help/; #597 adds /help/ and price-page links to cost pages. Live check of the four Evanston record pages: titles lack town,…",
+    "last_plan_run": "cse_014eaiSeBykdN59KstADzh39"
    },
    {
     "id": "technical",
@@ -64972,9 +64995,9 @@
     ],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T18:16Z",
-    "last_plan_result": "29 Dec 18:2xZ: new since 13:28Z: #581 and #593 merged, /help/ and the price PDF answer 200, ACQ-1959 and ACQ-1990 done (texts for the request page prepared). Their release waits on the marked test recorded in private row recTL1fhIuC3X7SoK (supervising session's). Stock for 30 Dec holds 24 ready ite…",
-    "last_plan_run": "cse_014eaiSbtg9Pg7XhcsaVedKa"
+    "last_planned_utc": "2026-12-29T21:30Z",
+    "last_plan_result": "29 Dec 21:3xZ: new since 18:16Z only the 20:59Z monitor (1 org reply, answered by nfa-0102 draft) and #596 live; P3 sentence and em-help follow-ups already stocked; more first emails of used-up classes are low-value by the 28 Dec reassessment. Nothing passed.",
+    "last_plan_run": "cse_014eaiSeBykdN59KstADzh39"
    },
    {
     "id": "partnerships",
@@ -65451,6 +65474,8 @@
    }
   ],
   "log": [
+   "2026-12-29T21:30Z distribution +0: 29 Dec 21:3xZ: new since 18:16Z only the 20:59Z monitor (1 org reply, answered by nfa-0102 draft) and #596 live; P3 sentence and em-help follow-ups already sto…",
+   "2026-12-29T21:30Z search +1: 29 Dec 21:3xZ: payload Search Console read is the 23 Dec one (period to 20 Dec), older than on file; local pages (memory-care-evanston, nursing-homes-evanston)…",
    "2026-12-29T18:46Z publish +0: Every ops/reviews packet with a publish-ready verdict checked against the live site: those not under /guides/ are packets of site pull requests already in the …",
    "2026-12-29T18:46Z conversion +0: Read the live /help/ page and help.js today: the closed notice is hidden by default and /api/find-help answers open:true; links resolve to the directory, price…",
    "2026-12-29T18:16Z distribution +0: 29 Dec 18:2xZ: new since 13:28Z: #581 and #593 merged, /help/ and the price PDF answer 200, ACQ-1959 and ACQ-1990 done (texts for the request page prepared). T…",
@@ -65488,9 +65513,7 @@
    "2026-12-28T18:15Z build +0: Build evidence this session: the asset-gaps sweep (both DEMAND.md Open worker topics already answered on main), the Search Console read already used, and the c…",
    "2026-12-28T18:15Z partnerships +0: opportunity_map has no open item with verdict ACT (status open_items 0); the referral-class emails run through the operator stock and the ledger plays (EMAIL-V…",
    "2026-12-28T18:11Z distribution +0: No facebook_post pending within 48 h in state.json; post_text items for 3 and 9 Jan already ready; ledger FB-LINK-POSTS exhausted-market (reopens with a new to…",
-   "2026-12-28T18:11Z search +0: Looked at the routine-fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; the store already holds a newer read of 24 Dec) and the lane's done tasks…",
-   "2026-12-28T16:59Z partnerships +0: Looked at: the 4 partnerships ACT items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry; all worked, read-replies only) and a new pool…",
-   "2026-12-28T16:35Z distribution +0: Evidence: operator stock 66 ready (by_day 29 Dec 62), the launch texts for /help/ already prepared and held for TEST PASSED (ACQ-1959), FB-LINK-POSTS exhausted…"
+   "2026-12-28T18:11Z search +0: Looked at the routine-fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; the store already holds a newer read of 24 Dec) and the lane's done tasks…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -90979,7 +91002,7 @@
    ]
   },
   "evidence": {
-   "fp": "d58caff32f1d",
+   "fp": "2ae84f9558c0",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -90989,7 +91012,7 @@
     "experiments.md": "a976b0049615",
     "growth.json": "cc4ca5b791a6",
     "live.json": "1ad1f2810e26",
-    "loopctl.py": "79847fa83743",
+    "loopctl.py": "17f211397dd8",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
     "state.json": "65200e9ab77c",
@@ -91061,7 +91084,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "dec133fe4e40",
+    "loop:queue": "2bb1366023eb",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -91070,48 +91093,16 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-29T21:02Z",
+   "since_utc": "2026-12-29T21:30Z",
    "moved": [
-    "cloud.json",
-    "growth.json",
-    "loop:planner/lanes",
-    "loop:planner/outcomes",
-    "strategy"
+    "loop:queue",
+    "loopctl.py"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSbdnCyBME6XP92ESJ6",
-    "utc": "2026-12-29T21:02Z",
-    "day": "2026-12-29",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE and PAYER-PAGES wait for a Search Console read with a period after 27 Dec (ACQ-2006, 30 Dec 18:41Z); ANSWER-ENGINES waits for crawl time after #592 (12 Jan); HOME-CARE…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "The fitting follow-up pool in the 17 towns is now stocked; what remains in it is home care agencies (answered least, providers of a different care), therapy and physician practices (rehabilitation providers are held, AC…"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "The channels lens was looked at by 13 sessions in a row with nothing found; this session's channel work was the request-page follow-ups themselves. A new look before their tags are read (13 Jan) repeats the question on …"
-     },
-     "planning": {
-      "basis": "low-value",
-      "why": "Every lane was planned today with nothing added; the only records moved since are this session's monitor counts and one reply in an existing experiment, neither of which gives a planning lane a new candidate."
-     },
-     "backlog discovery": {
-      "basis": "external-event",
-      "why": "Backlog items wait on dated reads (Search Console 30 Dec, ACQ-2004 from 30 Dec 12:00Z, ACQ-1969 on 30 Dec) or on owner decisions listed in the constraint's held list."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the openings of /help/ needs ten times the choosing families who see it: an owner-held paid search test (P4, row recCjyzHmoYmdSYqa), the other towns' place pages of #591 (his publishing decision), and answer engines naming the guide (crawl of #592). None of these can be raised by the worker.",
-     "next_best": "Read the em-help tags at the first monitoring pass on or after 13 Jan by class, and keep giving /help/ to organisations that meet choosing families as new first emails age into the follow-up window.",
-     "worthwhile_when": "A Search Console read with a period after 27 Dec arrives, an owner decision on #591 or P4 is recorded, a reply comes in, or new first emails pass five days unanswered."
-    }
+   "lanes_empty": {
+    "distribution": "2026-12-29T21:30Z"
    },
-   "epoch": 2
+   "stop": null,
+   "epoch": 3
   }
  },
  "owner_decisions": [
