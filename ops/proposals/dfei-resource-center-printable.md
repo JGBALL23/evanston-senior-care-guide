@@ -14,6 +14,8 @@ https://evanstonseniorcareguide.com/downloads/memory-care-visit-questions.pdf?re
 
 If it would be useful at the Resource Center, you are welcome to print it. Is there anything about it you would want changed first?
 
+There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.
+
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales

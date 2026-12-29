@@ -46,6 +46,8 @@ https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illino
 
 Would a short note when rules like these change be useful to your staff? Say yes and I will send the next one; otherwise nothing more comes.
 
+There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.
+
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
@@ -153,6 +155,8 @@ To pass on to a client, the same page: https://evanstonseniorcareguide.com/guide
 
 Would your team want a short dated note whenever figures like these change? Say yes and I'll send the next; no reply means none.
 
+There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.
+
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
@@ -173,6 +177,8 @@ Thank you again for offering in December to share the guide with families who co
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0108
 
 Is there anything that would keep you from putting a page like this in a client's folder?
+
+There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -195,6 +201,8 @@ https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illino
 
 Is there anything that would keep you from putting a page like this in a client's folder?
 
+There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.
+
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
@@ -216,6 +224,8 @@ https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illino
 
 Is there anything that would keep you from putting a page like this in a client's folder?
 
+There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.
+
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
@@ -236,6 +246,8 @@ Thank you for the update in December on your Illinois PACE programs. Families we
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0111
 
 Is there anything that would keep you from putting a page like this in a client's folder?
+
+There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -279,6 +291,8 @@ https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illino
 
 Would you like a short dated note like this whenever such figures change? Yes and I'll send the next; otherwise I won't.
 
+There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.
+
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
@@ -299,6 +313,8 @@ Thank you again for offering to share the planner with families. Many of the fam
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0114
 
 Is there anything that would keep you from putting a page like this in a client's folder?
+
+There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -362,6 +378,8 @@ Thank you again for your notes on what families wait too long to do. January bri
 https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/?ref=nfa-0117
 
 Is there anything that would keep you from putting a page like this in a client's folder?
+
+There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

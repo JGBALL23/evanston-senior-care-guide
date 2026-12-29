@@ -692,7 +692,7 @@
    "expected_tour_acquisition_value": "Shows at which step families leave the request, by channel, so the page and the channels are changed on evidence.",
    "executor": "worker (research and preparation only)",
    "done_when": "a daily row carries the six keys read from the totals and the scorecard's line B2 prints numbers for them; scoreboard.note names the method.",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-28T11:15Z",
    "waiting_for": "#581 merged and deployed: GET https://evanstonseniorcareguide.com/help/ answers 200 (404 at 28 Dec 16:36Z; #581 passed its release check ACQ-1957 at 8803717 and waits for the supervising session merge)"
   },
@@ -786,24 +786,6 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the counts are given for each arrival group and the row's rule is applied in the result.",
    "found_utc": "2026-12-28T20:01Z"
-  },
-  {
-   "id": "ACQ-1990",
-   "task": "When #593 is merged and https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf answers 200: add this sentence to each answer already planned (29 Dec to 11 Jan) to an organisation that meets families who are choosing, and to the NOTE-FOR-ADVISERS offers not yet sent. No new recipient, no second message, nobody on a list without a yes. Run every changed text through ops/operator/disclosure_check.py and ops/tools/stock_check.py, and record the number of answers it was added to. SENTENCE: There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "audit",
-   "priority": 1,
-   "key": "price-sheet-sentence-planned-answers-20261228",
-   "evidence": "Work order P3 part 2 (private table row recczAAau8nywkepd); PR #593.",
-   "expected_tour_acquisition_value": "Private table row recczAAau8nywkepd, part P3.",
-   "executor": "worker (preparation in growth.json); the operator sends",
-   "done_when": "the sentence stands in each planned answer that has not gone, every text passes both checks, and the count is recorded",
-   "status": "waiting_on_data",
-   "not_before_utc": null,
-   "waiting_for": "#593 merged and the PDF live (GET answers 200)",
-   "found_utc": "2026-12-28T20:50Z",
-   "note": "29 Dec 14:3xZ recheck: #593 open, PDF answers 404. Now an event wait on the #593 merge (package #596 cut 14:00Z, merge expected about 15:10Z), so the next session after the merge picks it up without a 24-hour postponement."
   },
   {
    "id": "ACQ-2002",
@@ -51898,6 +51880,32 @@
    },
    "done_utc": "2026-12-29T14:01Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1990",
+   "task": "When #593 is merged and https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf answers 200: add this sentence to each answer already planned (29 Dec to 11 Jan) to an organisation that meets families who are choosing, and to the NOTE-FOR-ADVISERS offers not yet sent. No new recipient, no second message, nobody on a list without a yes. Run every changed text through ops/operator/disclosure_check.py and ops/tools/stock_check.py, and record the number of answers it was added to. SENTENCE: There is now a one-page sheet of the starting prices that assisted living and memory care places near Evanston print on their own sites, each with the day it was read: https://evanstonseniorcareguide.com/downloads/senior-living-prices-near-evanston.pdf. Prices change, so the sheet has a Good through date; if a fresh copy each month would help your families, just reply yes.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "audit",
+   "priority": 1,
+   "key": "price-sheet-sentence-planned-answers-20261228",
+   "evidence": "Work order P3 part 2 (private table row recczAAau8nywkepd); PR #593.",
+   "expected_tour_acquisition_value": "Private table row recczAAau8nywkepd, part P3.",
+   "executor": "worker (preparation in growth.json); the operator sends",
+   "done_when": "the sentence stands in each planned answer that has not gone, every text passes both checks, and the count is recorded",
+   "status": "done",
+   "not_before_utc": null,
+   "waiting_for": "#593 merged and the PDF live (GET answers 200)",
+   "found_utc": "2026-12-28T20:50Z",
+   "note": "29 Dec 14:3xZ recheck: #593 open, PDF answers 404. Now an event wait on the #593 merge (package #596 cut 14:00Z, merge expected about 15:10Z), so the next session after the merge picks it up without a 24-hour postponement.",
+   "result": "#593 merged in package #596 (15:18Z) and the PDF answers 200 (15:32Z). The sentence of the task, word for word, now stands before the default line in 15 planned answers not yet sent (none of their tags is in state.json actions): 9 NOTE-FOR-ADVISERS offers (nfa-0102, 0107, 0108, 0109, 0110, 0111, 0113, 0114, 0117), 5 answerer-to-listing replies (ans-0106, 0108, 0109, 0113, 0115) and the DFEI resource-center reply (an-0104dfei). Not added, by judgment: ps-1230s01 and ps-1230L05 already offer the sheet and em-help-1231w07 offers /help/ (one message, never both); the Park Ridge pastoral follow-up (a no-hurry note after the holidays; Park Ridge is not on the sheet); the question-line replies and verify-our-line follow-ups (offices that correct a line, not desks for families choosing); first emails (no new recipient). Checks: disclosure_check.py check --kind reply: 15 PASS (as the files were checked when written); stock_check.py: 0 problems. No new recipient, no second message, nobody on a list.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/note-for-advisers-offer-2026-12-21.md, ops/proposals/answerers-to-listings-2026-12-28.md, ops/proposals/dfei-resource-center-printable.md"
+   },
+   "count_added": 15,
+   "done_utc": "2026-12-29T15:34Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -51908,7 +51916,7 @@
   "picked": "ACQ-1990 waiting_on_data",
   "why": "Worked: operator-next sweep (29 Dec post has no open group, Rogers Park swap recommended), ACQ-1990 made an event wait; stopped: no-worthwhile-work; resume: #581/#593 merge after the 14:00Z cut"
  },
- "last_verified_action": "ACQ-2013 done 2026-12-29T14:01Z: Package #596 (claude/package-20261229, head e7cda43, cut from main 79b28e8a at 14:02Z) holds #594, #581, #586, #587, #588, #590, #592, #593 and #595, each at i…",
+ "last_verified_action": "ACQ-1990 done 2026-12-29T15:34Z: #593 merged in package #596 (15:18Z) and the PDF answers 200 (15:32Z). The sentence of the task, word for word, now stands before the default line in 15 planne…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53024,17 +53032,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCG8E1RHNZucTyWCH",
-   "utc": "2026-12-29T15:31Z",
+   "utc": "2026-12-29T15:34Z",
    "since_utc": "2026-12-29T14:57Z",
    "stock_ready_start": 36,
    "time_s": {
-    "tasks": 2065
+    "tasks": 2241
    },
-   "mark_utc": "2026-12-29T15:31:25Z",
-   "current": {
-    "what": "ACQ-2014",
-    "since_utc": "2026-12-29T15:28Z"
-   }
+   "mark_utc": "2026-12-29T15:34:21Z",
+   "productive_min": 2,
+   "deliverables": [
+    "email_draft:ops/proposals/note-for-advisers-offer-2026-12-21.md, ops/proposals/answerers-to-listings-2026-12-28.md, ops…"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
