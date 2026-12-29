@@ -51616,6 +51616,40 @@
    "lesson": "A next step for an answering desk is held on the live asset it points to; the operator re-reads the asset on the send day.",
    "done_utc": "2026-12-28T22:43Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2003",
+   "task": "PRE-CUT TRIAL MERGE of the 29 Dec cut (#581, #586, #588, #590, #592, #593 onto main 79b28e8a), with every suite run, so that the launch of /help/ at the 14:00Z cut is not stopped by a defect found only then.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "technical:cut-trial-20261229",
+   "evidence": "GitHub API 29 Dec 01:30Z: all six open, mergeable, clean; live /help/, /senior-living-prices/, /llms.txt and the price sheet answer 404 (curl 01:2xZ). Private row recczAAau8nywkepd names this cut.",
+   "expected_tour_acquisition_value": "The request page is the only thing on the site a choosing family can act on; a cut that fails its gate delays it a day.",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the six merged in order on a throwaway clone, every suite run before and after a rebuild, the result written to ops/reviews/cut-trial-20261229.md",
+   "score": 16.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-29T01:15Z",
+   "result": "Trial merge of #581, #586, #588, #590, #592, #593 in cut order onto main 79b28e8a: no conflict. Before a rebuild check-guides fails 2 checks (nav button and strap must lead to /help/): the 27 guides of batch #585, shipped in package #584 after #581 was cut, keep the old nav, strap and closing ask in the committed _dist. After python3 build-guides.py (exactly those 27 files, nav, strap and ask only): check-guides 14740/0, test.js 862/862, test_find_help 91/0, test_price_sheet_pdf 0 failures, check-mobile-nav exit 0, sitemap 200 URLs unchanged. The cut's package branch needs build-guides.py after its last merge, as package #584 did (41bdfd42). Nothing pushed to any pull request branch. Packet: ops/reviews/cut-trial-20261229.md.",
+   "verdicts": [
+    "cut merges clean; rebuild required after the last merge"
+   ],
+   "sources": [
+    "GitHub API pulls 581,586,588,590,592,593 (29 Dec 01:30Z)",
+    "git clone of main 79b28e8a and the six heads"
+   ],
+   "lesson": "A template change cut before a publish batch merges does not re-render the batch's pages in the committed _dist: rebuild after the last merge of any cut that carries a template change.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/cut-trial-20261229.md"
+   },
+   "done_utc": "2026-12-29T01:15Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -51626,7 +51660,7 @@
   "picked": "none",
   "why": "Worked: re-checked live site, private rows, event waits; lab look (competitors) empty, its answer already in #590/#593; stopped: no-worthwhile-work; resume: /help/ live or new Search Console read"
  },
- "last_verified_action": "ACQ-2001 done 2026-12-28T22:43Z: Three stock items in ops/growth.json, one per office, texts in ops/proposals/next-step-three-answerers-2026-12-28.md. Each fitted to a desk that meets families…",
+ "last_verified_action": "ACQ-2003 done 2026-12-29T01:15Z: Trial merge of #581, #586, #588, #590, #592, #593 in cut order onto main 79b28e8a: no conflict. Before a rebuild check-guides fails 2 checks (nav button and st…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52731,9 +52765,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdXbBvX2h5rX1MKo81",
-   "utc": "2026-12-29T01:12Z",
+   "utc": "2026-12-29T01:15Z",
    "since_utc": "2026-12-29T01:12Z",
-   "stock_ready_start": 36
+   "stock_ready_start": 36,
+   "productive_min": 0,
+   "deliverables": [
+    "verification:ops/reviews/cut-trial-20261229.md"
+   ],
+   "time_s": {
+    "tasks": 199
+   },
+   "mark_utc": "2026-12-29T01:15:19Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T22:03Z"
