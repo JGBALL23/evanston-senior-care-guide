@@ -52847,17 +52847,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbzcL9XZDnomMbmt9D",
-   "utc": "2026-12-29T03:12Z",
+   "utc": "2026-12-29T03:14Z",
    "since_utc": "2026-12-29T03:12Z",
    "stock_ready_start": 36,
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-29T03:12Z"
-   },
    "time_s": {
-    "planning": 39
+    "planning": 39,
+    "lab: nothing found": 88
    },
-   "mark_utc": "2026-12-29T03:12:39Z"
+   "mark_utc": "2026-12-29T03:14:07Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-28T22:03Z"
@@ -86020,10 +86018,10 @@
      "marker": "2026-12-24T23:36Z"
     },
     "retrospective": {
-     "last_utc": "2026-12-28T02:34Z",
-     "run": "cse_014eaiSdsewXVs4UMHsqvLfa",
+     "last_utc": "2026-12-29T03:14Z",
+     "run": "cse_014eaiSbzcL9XZDnomMbmt9D",
      "project": null,
-     "result": "Lens retrospective, read 28 Dec 2026 from the record (loopctl outcomes --days 28, ledger, build order 4 rows). FACT: 28 days to 27 Dec: 142 qualified visitors (search 21, facebook 18, referral 11, other 92), 5 tour-form views, 4 assessment starts, 0 inquiries; 592 referral emails, 61 organisation replies, 2 live placements. Search Console 16-22 Dec: 16 clicks at average position 23.0, up from 9 clicks the week before; the clicks come from rule-question pages. SHAPE OF WHAT WORKED: pages that answer one Illinois family's question from the rule (search, rising week on week) and keepers' pages t…",
+     "result": "Lab look, lens retrospective, 29 Dec 2026 (UTC), worker cse_014eaiSbzcL9XZDnomMbmt9D. SOURCES READ THIS SESSION: python3 ops/loopctl.py ledger (39 approaches); python3 ops/loopctl.py constraint (plays, held items, worker_can_execute_now); ops/experiments.md (tail and Waiting ideas); planner projects (34, 19 active); ops/strategy/F380-bing-coverage.md; ops/proposals/indexnow-2026-12-10.md; map items S8, S10; this session's launch payload (Search Console read 23 Dec, period 23 Nov to 20 Dec); outside: html.duckduckgo.com (3 queries: answered 202, a challenge page, no results readable) and bing.…",
      "marker": null
     },
     "seekers": {
@@ -86063,6 +86061,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T03:14Z",
+     "run": "cse_014eaiSbzcL9XZDnomMbmt9D",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lab look, lens retrospective, 29 Dec 2026 (UTC), worker cse_014eaiSbzcL9XZDnomMbmt9D. SOURCES READ THIS SESSION: python3 ops/loopctl.py ledger (39 approaches); python3 ops/loopctl.py constraint (plays, held items, worker_can_execute_now); ops/experiments.md (tail and Waiting ideas); planner projects (34, 19 active); ops/strategy/F380-bing-coverage.md; ops/proposals/indexnow-2026-12-10.md; map items S8, S10; this session's launch payload (Search Console read 23 Dec, period 23 Nov to 20 Dec); outside: html.duckduckgo.com (3 queries: answered 202, a challenge page, no results readable) and bing.com site:evanstonseniorcareguide.com (served unrelated pages to an automated client, as on 3 and 10 Dec). WHAT THE RECORD SAYS (FACT): what worked shares one shape: something for the recipient about its own page or listing (verify-our-line, about 4 in 10 answered; 2 live placements) and posts where families already gather (FB-LINK-POSTS, most visitors per attempt, now market-exhausted). What failed asked for something with nothing for the recipient (EMAIL-OFFER, 1 in 20) or reached readers who cannot tour (SEARCH-STATEWIDE). Every worker play that is running now waits on a dated read: a Search Console read whose period ends after 27 Dec (TOWN-PAGES, EASIER-LOCAL-SEARCHES), #581 live (/help/ 404 at 03:1xZ today, #581 open), 11 Jan email reads, 4 Jan adviser-page read. CANDIDATES WEIGHED: (1) Bing/DuckDuckGo presence, the one waiting idea not yet an experiment: re-checked today, not readable from this environment by either engine, so no new evidence; the step that would move it (Bing Webmaster sign-in, S10) is held for the owner. Not a task. (2) The payload's Search Console figures: older than the read already recorded (24 Dec, to 22 Dec), so no new evidence for any page or play. (3) Parking a project: 19 active, under twenty; none parked. Verdict: empty sprint. Nothing new to build: the next value comes from the 29 Dec package cut that ships #581, the first Search Console read ending after 27 Dec, and the owner's held items (S10 sign-in, MODEL, LOCAL-PRESS, NEXTDOOR)."
+    },
     {
      "utc": "2026-12-29T02:44Z",
      "run": "cse_014eaiSaojxhpDNxxH1L9C58",
@@ -86795,20 +86805,6 @@
      "minutes": 0,
      "quick": true,
      "result": "LENS conversion, 25 Dec 2026 21:3xZ (cse_014eaiSePAhrhqSwj5CEHPvV). New ground: the three earlier walks (23 Dec x2, 24 Dec) covered the search landings, home and the holiday page; this one walked the six town 'who to call' pages that the keeper-accuracy notes and verify-line emails link to (Evanston, Park Ridge, Skokie, Morton Grove, Rogers Park/West Ridge, Illinois), live, Playwright at 390 px and 1280 px. FACT: all 200, no horizontal overflow, no script errors. FACT: the six-question assessment sits in the first 1,200-4,200 px on a phone; 'Ask about a tour here' sits 65-77% down on five pages (Evanston 14,804 of 19,341 px) and is absent from the statewide page. HYPOTHESIS: readers sent by an office's page are at the 'who do I call' stage, so the assessment, not the tour, is the right first ask there; moving the tour ask would be a conversion change argued from 6 views, which the owner ruled out on 16 Dec (review at 25, 50, 100 genuine tour-form views; 2 on record). Nothing clearly at fault, nothing built. Enough to judge the ask: 25 genuine tour-form views."
-    },
-    {
-     "utc": "2026-12-25T20:46Z",
-     "run": "cse_014eaiScHCjKUtkPn6yAgm8E",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/keeper-accuracy-notes-2026-12-25.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "LENS channels, 25 Dec 2026. Q1 (a page families near Evanston already read that does not name the guide, and the one thing its keeper needs): 16 keeper pages in the unanswered one-email pool read against primary sources (followup_pool.py; elected and ward offices, libraries, park districts, nonprofits). FACT: 5 of 8 elected offices keep no seniors page; 6 of 16 keeper sites refused automated readers and were not read. FACT: two readable pages carry a line their own source contradicts: the 50th Ward's garbage-discount rule (City Utility Billing ties it to the sewer exemption, not the Senior Freeze) and Center of Concern's resources page (Alzheimer's Association helpline printed 800-282-3900 for 800.272.3900; an Elk Grove Township number out of date; 5 more). BUILT: two accuracy notes as each office's one follow-up (an-1228c50, an-1228coc, from 28 Dec), checked by disclosure_check and similarity_guard, findings re-read by the worker. KEEPER-ACCURACY-NOTE now has 6 of the 15 notes its test needs. Q2 (an untried way to reach choosing families this week): none found that the ledger does not already hold; HYPOTHESIS: the richer keeper pages (townships, libraries, senior centres) sit behind bot walls, so the next 9 notes need either a human reader or the readable keepers in the answered pool's neighbours."
     }
    ],
    "lenses": [
@@ -86959,9 +86955,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 1,
-    "last_utc": "2026-12-29T02:44Z",
+    "empty_streak": 2,
+    "empty_minutes": 2,
+    "last_utc": "2026-12-29T03:14Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
