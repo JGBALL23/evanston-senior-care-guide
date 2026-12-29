@@ -152,6 +152,7 @@ ${all.filter((p) => p.town === t).map(card).join("\n")}
       <li>Which places are licensed, for what, and at which address: the Illinois Department of Public Health&rsquo;s facility lookup. A place&rsquo;s own site may print its campus address instead. For the three Evanston places with independent living only, which the State does not license, the address is the one on their own site.</li>
       <li>The Illinois median: CareScout Cost of Care Survey, 2025.</li>
     </ul>
+    <p class="visit__fine"><a href="/downloads/senior-living-prices-near-evanston.pdf" download="Senior-Living-Prices-near-Evanston.pdf">The assisted living and memory care prices of this page on one printable sheet (PDF)</a></p>
     <p class="visit__fine"><a href="/sourcing/">How these guides are researched, written and checked</a></p>
   </section>
   </div>
