@@ -792,21 +792,6 @@
    "found_utc": "2026-12-29T01:52Z"
   },
   {
-   "id": "ACQ-2019",
-   "task": "Reader check of PR #599 (Evanston record page titles; head 14d22962d6f6) under the review rules, by a reader that did not write it: each changed title and description against the page's own price section and the State's record it shows; Westminster Place's page unchanged; The Mather's own-site link line against data commit 6fd4fb3 and the place's site.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "review:evanston-record-titles-599",
-   "priority": 1,
-   "evidence": "PR #599, commit 14d22962d6f6",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/evanston-record-titles-599.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-29T21:32Z"
-  },
-  {
    "id": "ACQ-2021",
    "task": "Verify commit 2f21a94 on draft #591 (five record titles without 'Starting Price') under the review rules, by a reader that did not write it: each changed title against its page's price section; the eleven other titles unchanged.",
    "workstream": "build",
@@ -820,6 +805,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-29T21:36Z"
+  },
+  {
+   "id": "ACQ-2022",
+   "task": "Verify commit 5cd8d8a on PR #599 (The Mather's record page keeps its /contact-us/ information request link) under the review rules, by a reader that did not write it.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify:evanston-record-titles-599:5cd8d8a",
+   "priority": 1,
+   "evidence": "commit 5cd8d8a on claude/evanston-record-titles-20261229",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-29T21:38Z"
   }
  ],
  "completed": [
@@ -52111,6 +52111,30 @@
    ],
    "done_utc": "2026-12-29T21:36Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-2019",
+   "task": "Reader check of PR #599 (Evanston record page titles; head 14d22962d6f6) under the review rules, by a reader that did not write it: each changed title and description against the page's own price section and the State's record it shows; Westminster Place's page unchanged; The Mather's own-site link line against data commit 6fd4fb3 and the place's site.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "review:evanston-record-titles-599",
+   "priority": 1,
+   "evidence": "PR #599, commit 14d22962d6f6",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/evanston-record-titles-599.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-29T21:32Z",
+   "result": "Reader check of PR #599 by an independent agent: packet ops/reviews/evanston-record-titles-599.md. Quotations checked 2, claims scope-checked 9, scope defects 0, corrections required 1. Verdict: publish-ready after corrections. The correction: the rebuild had moved The Mather's own-site button from /contact-us/ (the information request form) to the home page, which holds only a brochure form. Applied in 5cd8d8a: the record page keeps /contact-us/, and the diff against main is now titles and descriptions only. Suites pass on 5cd8d8a. Verify task ACQ-2022.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/evanston-record-titles-599.md"
+   },
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "done_utc": "2026-12-29T21:38Z"
   }
  ],
  "blocked": [],
@@ -52121,7 +52145,7 @@
   "picked": "none",
   "why": "Worked: monitor (0 tour requests, first yes to the adviser-note offer) and a reply draft for the operator; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec or a new reply"
  },
- "last_verified_action": "ACQ-2020 done 2026-12-29T21:36Z: Commit 2f21a94 on draft #591 (branch claude/town-record-pages-20261228): tools/build_towns.py now puts 'Starting Price' in a record page's title only where the…",
+ "last_verified_action": "ACQ-2019 done 2026-12-29T21:38Z: Reader check of PR #599 by an independent agent: packet ops/reviews/evanston-record-titles-599.md. Quotations checked 2, claims scope-checked 9, scope defects …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53236,19 +53260,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeBykdN59KstADzh39",
-   "utc": "2026-12-29T21:36Z",
+   "utc": "2026-12-29T21:38Z",
    "since_utc": "2026-12-29T21:27Z",
    "stock_ready_start": 68,
    "time_s": {
     "planning": 213,
-    "tasks": 363
+    "tasks": 458
    },
-   "mark_utc": "2026-12-29T21:36:36Z",
+   "mark_utc": "2026-12-29T21:38:11Z",
    "deliverables": [
     "pr:599",
-    "correction:2f21a94"
+    "correction:2f21a94",
+    "review_packet:ops/reviews/evanston-record-titles-599.md"
    ],
-   "productive_min": 1
+   "productive_min": 1,
+   "current": {
+    "what": "ACQ-2022",
+    "since_utc": "2026-12-29T21:38Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
