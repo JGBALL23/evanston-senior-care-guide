@@ -32155,6 +32155,10 @@ GUIDES = [
     # The Village has no senior services page; New Trier Township's own site
     # refused automated reading that day, so the township is not described.
     # Offices and role numbers only; no person is named.
+    # 28 Dec 2026 (ESCG worker ACQ-1970): one sentence added, the answer the
+    # police department's social services staff gave the guide that day to its
+    # "is our line right?" email: anyone with a concern about a Winnetka
+    # resident, an elderly parent included, can contact the social worker.
     {
         "slug": "winnetka-who-to-call",
         "bridge": ("A list of Winnetka offices can point you to the right desk; "
@@ -32226,7 +32230,12 @@ GUIDES = [
                 "individuals, groups and families, as well as crisis "
                 "intervention, resource and referral information and community "
                 "education to Winnetka residents of all ages.&rdquo; It adds "
-                "&ldquo;Services are provided without charge.&rdquo; Call "
+                "&ldquo;Services are provided without charge.&rdquo; The "
+                "department&rsquo;s social services staff confirmed to this "
+                "guide on 28 December 2026 that anyone with a concern about a "
+                "Winnetka resident can contact the social worker, including a "
+                "son or daughter who lives elsewhere and is worried about a "
+                "parent in Winnetka. Call "
                 '<a href="tel:+18477163440">847-716-3440</a>. The Police '
                 "Department is at 410 Green Bay Road; its non-emergency number "
                 'is <a href="tel:+18475016034">847-501-6034</a>.</p>',
