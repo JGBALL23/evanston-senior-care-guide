@@ -28,6 +28,7 @@ function independent(x) {
   return x.entrance ? "an entrance fee and a monthly fee, no amount printed" : "no price printed";
 }
 
+const NO_FIGURE = "Westminster Place", NO_FIGURE_SAYS = "this page shows no figure for it (see the disclosure above). Its own site is the place to read its prices";
 const all = PLACES.map((p) => {
   const has = { assisted: fits(p, "assisted"), memory: fits(p, "memory") }, pr = p.price || {}, lines = [];
   if (has.assisted) lines.push(["Assisted living", pr.assisted ? starting(pr.assisted) : "no price printed"]);
@@ -37,6 +38,10 @@ const all = PLACES.map((p) => {
   if (pr.fee) lines.push(["Community service fee", `${usd(pr.fee)} for assisted living and memory care`]);
   if (pr.other) lines.push(["Without naming the kind", `rates starting at ${usd(pr.other)}`]);
   if (!p.price) lines.push(["Its own site", "none found"]);
+  /* 29 Dec 2026: the guide shows no Westminster Place price (ops/operator/disclosure-policy.md, section 3, "Never";
+     the record pages' rule in tools/build_records.py). Its independent living line says so in the record page's words
+     and its card links its own pages; the ranges and the count of places that print nothing leave it out. */
+  if (p.name === NO_FIGURE) lines.forEach((l) => { if (l[0] === "Independent living") l[1] = NO_FIGURE_SAYS; });
   const pages = [...new Set([pr.url, ind && ind.url].filter(Boolean))];
   return { name: p.name, town: p.town, address: p.address, lines, pages, read: pr.read || p.read, license: isSheltered(p) ? "sheltered care" : "assisted living",
     month: ["assisted", "memory"].some((k) => pr[k] && pr[k][2] === "") || !!pr.other || !!(ind && ind.from && !ind.period),
@@ -49,9 +54,10 @@ all.sort((a, b) => (a.town + "|" + sortKey(a.name) < b.town + "|" + sortKey(b.na
 const read = words(IND.read), range = (xs) => `from ${usd(Math.min(...xs))} to ${usd(Math.max(...xs))}`;
 const kind = (k) => { const o = all.filter((p) => p[k] !== false), y = o.map((p) => p[k]).filter(Boolean); return { of: o.length, n: y.length, range: range(y) }; };
 const A = kind("assisted"), M = kind("memory");
-const rents = all.filter((p) => p.ind && p.ind.from).map((p) => p.ind.from), fees = all.filter((p) => p.ind && p.ind.fee).map((p) => p.ind.fee);
+const shown = (p) => p.name !== NO_FIGURE;
+const rents = all.filter((p) => shown(p) && p.ind && p.ind.from).map((p) => p.ind.from), fees = all.filter((p) => shown(p) && p.ind && p.ind.fee).map((p) => p.ind.fee);
 const shared = ["No", "One", "Two", "Three", "Four", "Five", "Six"][PLACES.filter((p) => p.price && p.price.memory && /^shared/.test(p.price.memory[1])).length];
-const silent = all.filter((p) => !p.lines.some(([, v]) => /\$/.test(v))).length;
+const silent = all.filter((p) => shown(p) && !p.lines.some(([, v]) => /\$/.test(v))).length;
 
 /* 28 Dec 2026, reader check of #590 (ops/reviews/record-prices-590.md): a link label says the page holds a price only
    where it prints one, by the same rule as the record pages (tools/build_records.py). */
@@ -100,10 +106,10 @@ const main = `<main class="band" id="main">
       <div><dt>Assisted living</dt><dd>${A.n} of ${A.of} places print a starting price, ${A.range} a month</dd></div>
       <div><dt>Memory care</dt><dd>${M.n} of ${M.of} print one, ${M.range} a month. ${shared} of them print the price of a shared room</dd></div>
       <div><dt>Independent living, rent</dt><dd>${rents.length} places print one, ${range(rents)} a month</dd></div>
-      <div><dt>Independent living, entrance fee</dt><dd>${fees.length} places print one, ${range(fees)}, with a monthly fee on top</dd></div>
+      <div><dt>Independent living, entrance fee</dt><dd>${fees.length} places print one besides Westminster Place, ${range(fees)}, with a monthly fee on top</dd></div>
       <div><dt>For comparison</dt><dd>The Illinois median for assisted living is $6,219 a month (CareScout survey, 2025)</dd></div>
     </dl>
-    <p class="kind__intro">${silent} of the ${all.length} places print no amount at all. A price without &ldquo;a month&rdquo; on its own page is taken as monthly in these ranges, and the place&rsquo;s entry says so.</p>
+    <p class="kind__intro">${silent} of the other ${all.length - 1} places print no amount at all. This page shows no figure for Westminster Place (see the disclosure above), and the independent living figures and this count leave it out. A price without &ldquo;a month&rdquo; on its own page is taken as monthly in these ranges, and the place&rsquo;s entry says so.</p>
     <p class="place__acts"><a class="place__go" href="/help/">See the places that fit your towns and price range</a></p>
     <p class="kind__intro">Go to a town: ${towns.map((t) => `<a href="#${slug(t)}">${t}</a>`).join(", ")}</p>
   </section>
