@@ -822,6 +822,59 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the Village's page read on the day named; if its link is right, the review pull request is open with its reader check; if not, the next read is dated in the result",
    "found_utc": "2026-12-28T22:38Z"
+  },
+  {
+   "id": "ACQ-2004",
+   "task": "THE OPERATOR'S NOTES, SORTED INTO WHAT IS OPEN AND AN ARCHIVE (work order W1; private row recoEmfnutS9yBxCZ). ops/operator/NEXT.md is 174,378 characters and is read by section at every block of the supervising session. Move every block whose items are all shipped, closed, answered or superseded (by the statuses in ops/growth.json, the actions in ops/state.json and the dates in the block itself) into ops/operator/NEXT-archive-2026-12.md, word for word, under its original heading, with the day it was moved. Leave one line in its place that names the heading and the archive file. DO NOT move or reword: the first notes (points 1 to 3d and point 4), any hold, any item that is still open, any dated read that has not come, any rule or recipe. Section numbers and headings stay exactly as they are, so that a text which names a section still finds it. Nothing is deleted. Then an independent reader confirms from the diff that every line taken out of NEXT.md stands in the archive and that no hold, open item or dated read was moved. When in doubt about a block, it stays.",
+   "workstream": "operations",
+   "lane": "measurement",
+   "source": "audit",
+   "priority": "2",
+   "key": "notes-sorted-2026-12",
+   "status": "waiting_on_data",
+   "waiting_for": "the day after the launch of the request page, so that no block of 29 Dec reads notes that are being moved",
+   "not_before_utc": "2026-12-30T12:00Z",
+   "evidence": "Audit session, 29 Dec 2026: the file's largest parts are 44,717 (the gates of 20 Dec), 20,294 (section 1), 18,740 (point 9), 10,340 (section 5), 9,936 (holiday follow-ups) and 8,007 characters (stale texts sorted 24 Dec).",
+   "expected_tour_acquisition_value": "none directly; every block of the supervising session reads these notes, and what it does not have to read is left for work that reaches families",
+   "executor": "worker, then an independent reader (a reviewer agent with a fresh context)",
+   "done_when": "the result gives the file's characters before and after; every block left in NEXT.md is open or a rule; the reader's confirmation is in ops/reviews/notes-sorted-2026-12.md; the archive's first line says what it is",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/notes-sorted-2026-12.md"
+   },
+   "found_utc": "2026-12-29T01:52Z"
+  },
+  {
+   "id": "ACQ-2005",
+   "task": "A WORKER SESSION'S OWN USAGE, READ ONCE WITH WORK AND ONCE WITHOUT (work order W2; private row recoEmfnutS9yBxCZ). At the end of this session, before the close: if a skill named explain-usage is listed, invoke it once. Copy only its totals: requests; tokens input, cache write, cache read, output. Write them as a new row of the private table titled 'Usage of a worker session, <date and run>' with one more line: whether this session had ready work, how many minutes it ran, and the model it runs on. No chart, no explanation, nothing in this repository but the row's id in this task's result. The task is done when two such rows exist: one from a session that had ready work and one from a session that closed for lack of work (the second is added by the first later session that fits; until then the task stays open with the first row's id in its note). If the skill is not listed, or gives no numbers in a session started by Make, say so in the result and finish the task: that is a result too.",
+   "workstream": "operations",
+   "lane": "measurement",
+   "source": "audit",
+   "priority": "2",
+   "key": "usage-of-a-worker-session-2026-12",
+   "evidence": "Audit session, 29 Dec 2026: the session log records minutes and helper characters (median 120,040 characters in sessions without a task or deliverable, 197,912 in sessions with work) and no tokens; without a reading no change to the worker can be measured before and after.",
+   "expected_tour_acquisition_value": "none directly; it is the measure that says what a session costs, so that work can be placed where it costs least",
+   "executor": "worker",
+   "done_when": "two row ids in the result (a session with ready work, a session without), or the sentence that the skill gives no numbers there",
+   "status": "ready",
+   "found_utc": "2026-12-29T01:52Z"
+  },
+  {
+   "id": "ACQ-2006",
+   "task": "THE SEARCH CONSOLE READ OF 30 DEC, CHECKED (work order W3; it takes the place of a check-in of the audit session). The first weekly read since module 22 of Make scenario 7147062 was raised from 500 to 5,000 rows (26 Dec 18:36Z) is due at the timer run of 30 Dec 18:41Z. In the first session after it: (1) ops/research/gsc-2026-12-30-make.md exists and has its 'Payload:' line; (2) its searches run past the letter p; (3) python3 -I -B ops/operator/metrics_check.py prints 0 errors; (4) no start was refused since the read (the session log and the text that started this session). If the read failed, or a start was refused because of the payload's size: put one line for the supervising session at the very top of ops/operator/NEXT.md that says so and names the recorded undo (module 22's limit back to 500), and name it in OUTCOME. Change nothing in Make.",
+   "workstream": "operations",
+   "lane": "measurement",
+   "source": "audit",
+   "priority": "1",
+   "key": "gsc-read-2026-12-30-checked",
+   "status": "waiting_on_data",
+   "waiting_for": "the timer run of 30 Dec 18:41Z, which carries the weekly Search Console read",
+   "not_before_utc": "2026-12-30T18:50Z",
+   "evidence": "Audit session, 26 Dec 2026 18:36Z: the row limit of the weekly read was raised; the payload was expected to be about 18,000 characters and a timer start takes 65,536.",
+   "expected_tour_acquisition_value": "the weekly read is what the plays that wait for search evidence are read from; a failed read would hold seven of them",
+   "executor": "worker",
+   "done_when": "the four points are answered in the result, each with what was read; on a failure the line for the supervising session is at the top of NEXT.md",
+   "found_utc": "2026-12-29T01:52Z"
   }
  ],
  "completed": [
@@ -91524,6 +91577,18 @@
    "means": "THREE THINGS. (1) Read the four rows before planning any work; where they differ from an earlier row they apply, and they release no hold. (2) What work is ranked by, the weekly levels with their Monday check and each session's part are in those rows, not here. (3) A new task that names a part of row recczAAau8nywkepd is started only after that part is read. Act on the rows, not on this line.",
    "applied": {
     "supervising session": "2026-12-28T22:38Z: the entry's four rows were read whole at the evening block of 28 Dec, before any work was planned, and row recTL1fhIuC3X7SoK again. For this session: work is ranked as row recXxQMpOxxrjavnN says; from go-live the day's counts for the request page are written as point 3b of ops/operator/NEXT.md says, a count that was not read being left out; the check of row rec5KC6mX3WhHXY6i runs in this session's day block from Mon 4 Jan 2027, with its levels file written into the local clone only; reports give results first and apart from what went out. Done the same evening inside that ranking: site pull request #581 pre-reviewed for the cut of 29 Dec (state.json due.merge_581). Nothing held was released."
+   }
+  },
+  {
+   "utc": "2026-12-29T01:16Z",
+   "source": "the audit chat (Mon 28 Dec 2026, 19:16 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', rows recoEmfnutS9yBxCZ and recwxqL9c7g2vnex4. Recorded here 2026-12-29T01:52Z.",
+   "words": "In the private table, row recoEmfnutS9yBxCZ. Not here.",
+   "means": "Read row recoEmfnutS9yBxCZ whole, with its Next step, before planning any work. It releases no hold and adds no cap, wait, cooldown or quota anywhere; the worker's starts, the helper, the core and the annexes are unchanged. For the supervising session: its points S1 to S6 (S1: the one marked test of the request page is the supervising session's, in the day block after the merge and the publish; never a second test). For the worker: tasks ACQ-2004, ACQ-2005 and ACQ-2006.",
+   "applied": {
+    "audit session": "2026-12-29T01:52Z: the two rows written; three tasks queued; ops/operator/NEXT.md point 3d; three of its five check-ins cancelled, and the check-in for the marked test is cancelled once this entry is pushed"
    }
   }
  ],
