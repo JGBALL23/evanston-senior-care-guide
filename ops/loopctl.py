@@ -249,7 +249,11 @@ IDLE_WAKE_FLOOR = 120
 # an area of the list of 21 Dec, the frontier), each condition exactly as its own gate states it. Those gates stay
 # behind the list, unchanged. stop-template prints the same list before the close. The first status says that the
 # reference to the day's statement ends when the session itself changes a record.
-HELPER_VERSION = "5.3.1 (29 Dec 2026)"
+# v5.3.2 (29 Dec 2026, same row): THE METER BY COMMAND. The first session that closed by reference (22:12Z) still
+# printed 105,328 characters, 54,000 of them after its first status, and the record could not say in which commands.
+# While the switch is on, the session's meter also counts calls and characters per command, and the session record
+# carries the ten largest under lean/by_cmd. Nothing else changes.
+HELPER_VERSION = "5.3.2 (29 Dec 2026)"
 # v4.12.4: STATUS CHARACTERS ARE COUNTED WHERE THEY ARE READ (worker's proposal of 16 Dec 2026, lens operations). The digest
 # script (ops/tools/status_digest.py) runs status with ESCG_STATUS_TO_FILE=1, keeps the full JSON in a file and prints about
 # 1,200 characters. Such a call now adds STATUS_DIGEST_CHARS to status_chars and to chars, and its full length to
@@ -447,6 +451,12 @@ def side_count(text, obj=None):
             return                          # a call that names no session does not count on another session's meter
         s["calls"] = int(s.get("calls") or 0) + 1
         s["chars"] = int(s.get("chars") or 0) + len(text)
+        if CTX.get("lean"):        # v5.3.2
+            bc_ = s.get("by_cmd") if isinstance(s.get("by_cmd"), dict) else {}
+            kc_ = str(CTX.get("cmd") or "?") + ((" " + str(CTX.get("arg0"))) if CTX.get("cmd") in ("annex", "part") and CTX.get("arg0") else "")
+            ec_ = bc_.get(kc_) if isinstance(bc_.get(kc_), list) and len(bc_.get(kc_)) == 2 else [0, 0]
+            bc_[kc_] = [int(ec_[0]) + 1, int(ec_[1]) + len(text)]
+            s["by_cmd"] = bc_
         if CTX.get("cmd") == "status":
             s["status_calls"] = int(s.get("status_calls") or 0) + 1
             if os.environ.get("ESCG_STATUS_TO_FILE") == "1":
@@ -3436,6 +3446,7 @@ def main():
     elif cmd == "project-discover" and not a.built.strip() and not a.src:
         kind_ = "lab" + NOTHING
     CTX.update({"cmd": cmd, "now": now, "kind": kind_, "loop": target, "full": bool(a.full),
+                "lean": lean_on(d), "arg0": (args[0] if args else ""),
                 "loopdir": os.path.dirname(a.loop) or ".",
                 "sid": (args[0] if (cmd in ("lock", "close") and args) else (a.run or holder_)) or ""})
     refused_ = public_screen(cmd, args, a)
@@ -5371,7 +5382,11 @@ def main():
                                               "first_status_chars": int(sd_.get("lean_first_chars") or 0),
                                               "parts": sorted(sd_.get("parts").keys()) if isinstance(sd_.get("parts"), dict) else [],
                                               "records_moved": list(sd_.get("lean_moved") or [])[:12],
-                                              "stop_by_reference": bool(isinstance(stop_rec, dict) and stop_rec.get("by_reference"))}}
+                                              "stop_by_reference": bool(isinstance(stop_rec, dict) and stop_rec.get("by_reference")),
+                                              "by_cmd": dict(sorted(((k_, v_) for k_, v_ in (sd_.get("by_cmd") or {}).items()
+                                                                     if isinstance(v_, list) and len(v_) == 2),
+                                                                    key=lambda kv_: -int(kv_[1][1]))[:10])
+                                              if isinstance(sd_.get("by_cmd"), dict) else {}}}
                                     if lean_on(d) else {}),
                                  "considered": short(a.considered, 700), "resume_when": short(a.resume_when, 240),
                                  "sweep_due_left": [x["id"] for x in st["sweep"]["due"]],
