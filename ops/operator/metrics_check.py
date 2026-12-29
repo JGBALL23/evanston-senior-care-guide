@@ -368,6 +368,24 @@ def selftest():
     print("selftest ok: %d kinds of fault found in the made-up records" % (len(want) + 5))
 
 
+def closing_totals(loop):
+    """29 Dec 2026: a session's closing line gives a total that the session's own stock records contradict
+    (42 said, 15 + 10 + 7 + 5 = 37 stocked). A number that is repeated in reports has to be the number on file."""
+    import re as _re
+    F = []
+    rows = ((loop or {}).get("controller") or {}).get("sessions") or [] if isinstance(loop, dict) else []
+    for s in rows[:80]:
+        if not isinstance(s, dict) or s.get("correction"): continue
+        m = _re.search(r"(\d+)\s[^.;:]{0,80}?\bstocked\b", str(s.get("outcome") or ""))
+        added = [int(x) for d in (s.get("deliverables") or []) for x in _re.findall(r"^stock:.*?\+(\d+)", str(d))[:1]]
+        if m and added and int(m.group(1)) != sum(added):
+            F.append({"level": "WARN", "code": "closing-total-differs",
+                      "text": "Session %s says %s stocked in its closing line; its stock records add up to %d (%s). Count the items on file, "
+                              "correct the line at its source (a 'correction' in the session's record) and whatever repeats it."
+                              % (s.get("run"), m.group(1), sum(added), " + ".join(str(a) for a in added))})
+    return F
+
+
 def main():
     if "--selftest" in sys.argv: return selftest()
     cloud = tagrecord.load("cloud.json", None)
@@ -378,6 +396,7 @@ def main():
     C = cloud if isinstance(cloud, dict) else {}
     F = check(C, journey, by_org, state if isinstance(state, dict) else {"actions": []}, growth, ledger, payload_chars=last_payload_chars())
     if growth is None: F.append({"level": "ERROR", "code": "growth-unread", "text": "ops/growth.json could not be read: which tags were given out is unread."})
+    F += closing_totals(tagrecord.load("esc-tour-loop.json", None))
     kinds = three_kinds(C, by_org, state, growth, ledger)
     figs = figures(C, funnel, kinds); doc = tagrecord.load("decisions_evidence.json", None)
     if "--reread" in sys.argv:

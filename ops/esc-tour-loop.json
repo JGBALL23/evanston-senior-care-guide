@@ -790,6 +790,66 @@
    "executor": "worker",
    "done_when": "the four points are answered in the result, each with what was read; on a failure the line for the supervising session is at the top of NEXT.md",
    "found_utc": "2026-12-29T01:52Z"
+  },
+  {
+   "id": "ACQ-2023",
+   "task": "THE 37 FOLLOW-UPS THAT BRING THE REQUEST PAGE: EVERY SECOND ONE AS A SHORT QUESTION, SO THAT THE TWO FORMS CAN BE COMPARED (work order T1; private row rec0M3I2WRXOEcWVl). FACT, ops/operator/verify_funnel.py on 29 Dec 2026, answers from a person per 100 delivered: a specific question about the organisation's own line 43.9 (18 of 41); a question about its own page 7.3; an open question 6.5; an offer 3.6; a follow-up that offers 1.3 (1 of 76). The 37 items tagged em-help-010401 to 010420 (Mon 4 Jan) and em-help-123001 to 123017 (Wed 30 Dec) are follow-ups that offer, median 802 characters. DO, before their send days: take every second item by tag order in each batch and rewrite its text in the form 'short-question': at most 60 words before the required lines; first ONE real question that this organisation can answer in a line and whose answer the guide will use (say in the item's note what it will be used for; a question asked only to get a reply is not sent); then one sentence that says what is new, with the item's own tagged link to the request page; nothing else. Plain words, first person, no 'just following up', no praise, nothing that implies a relationship or an endorsement. The required lines, the thread, the send day, the send-day conditions and every check stay as they are (disclosure_check, similarity_guard). The other items stay as written. Put \"variant\": \"short-question\" or \"as-written\" into every one of the 37 items, and make verify_funnel.py count answers by variant.",
+   "workstream": "acquisition",
+   "lane": "demand",
+   "source": "audit",
+   "priority": "1",
+   "key": "em-help-short-question-test-2026-12",
+   "evidence": "Audit session, 29 Dec 2026 22:2xZ: verify_funnel.py printed 632 emails, 65 answers from people; by form as quoted in the task. growth.json: 37 items with an em-help tag created 29 Dec, all ready, 761 to 874 characters.",
+   "expected_tour_acquisition_value": "the form decides whether an organisation answers at all: 44 in 100 answered a specific question, 1 in 76 a follow-up that offers; an answer is the step before an organisation passes the request page to a family",
+   "executor": "worker (preparation in growth.json); the operator sends",
+   "done_when": "every one of the 37 items carries its variant; the rewritten ones pass the checks and have at most 60 words before the required lines; verify_funnel.py prints answers by variant; the reads are dated 6 Jan 2027 (the batch of 30 Dec) and 11 Jan 2027 (the batch of 4 Jan) in the ledger entry REQUEST-FOR-HELP",
+   "status": "ready",
+   "found_utc": "2026-12-29T22:19Z"
+  },
+  {
+   "id": "ACQ-2024",
+   "task": "EVERY ORGANISATION THAT ANSWERED: ONE SHORT NEXT STEP THAT PUTS THE REQUEST PAGE OR THE DATED PRICE SHEET IN FRONT OF FAMILIES (work order T2; private row rec0M3I2WRXOEcWVl). FACT, verify_funnel.py on 29 Dec 2026: 65 answers from people in 632 emails, among them 'will share or keep' 4 and 'invited or listed us' 1; one item of class 'answerer next step' is ready. The request page and the one-page sheet of dated starting prices are live since 29 Dec. DO: list every organisation with an answer from a person that has not said no, opted out or been closed and has no open next step (verify_funnel.py --by-organisation and the actions in ops/state.json). For each, ONE reply in its own thread, at most 60 words before the required lines, fitted to what it wrote: one sentence that takes up its answer, then ONE easy ask that can be answered with yes or no (for example: may the one-page sheet be sent for its resource table; would one sentence about the free request page fit its resource list, with the sentence given). Its own tag on the link. Nothing that implies a relationship or an endorsement. A thread that is sensitive correspondence under ops/operator/disclosure-policy.md is not written to here: it stays with the supervising session. No item for a senior living community, a hospital, a rehabilitation provider or a placement adviser. Send days from 30 Dec; \"variant\": \"short-question\", so that the count of T1 includes them.",
+   "workstream": "acquisition",
+   "lane": "demand",
+   "source": "audit",
+   "priority": "1",
+   "key": "answerers-next-step-2026-12",
+   "evidence": "Audit session, 29 Dec 2026: verify_funnel.py, 65 answers from people; growth.json: classes 'answerer to listing' 10 shipped and 'answerer next step' 1 ready.",
+   "expected_tour_acquisition_value": "an organisation that has already answered is the most likely to pass something on: this turns answers into places where a family that is choosing can meet the request page",
+   "executor": "worker (preparation in growth.json); the operator sends",
+   "done_when": "the items are ready with their checks; the result says how many organisations answered, how many got an item, and for the others why not",
+   "status": "ready",
+   "found_utc": "2026-12-29T22:19Z"
+  },
+  {
+   "id": "ACQ-2025",
+   "task": "TWO CHANNELS THE LEDGER DOES NOT HAVE, EACH TO ITS FIRST REAL TEST THIS WEEK (work order T3; private row rec0M3I2WRXOEcWVl). The plays on record keep going back to the same organisations by email. Look first, against the ledger (python3 ops/loopctl.py research WORD, then ledger), at: (a) free resource directories in which families and the people who help them search for services near Evanston and the North Shore, where a free service can be listed through a form (for each: who may be listed, what the form asks, and whether an account, a telephone number or terms are required: those are skipped); (b) the directory listings prepared on 11 Dec (PJ23, ops/operator/NEXT.md section 4) and never submitted: are they still right now that the request page exists, and what holds them. Take the two with the most openings of the request page to expect and bring each into the operator's hands: the exact text for every field, the tagged link, the page it must not contradict. An idea of your own may take the place of either. Nothing paid; no account is created; no hold is touched.",
+   "workstream": "acquisition",
+   "lane": "demand",
+   "source": "audit",
+   "priority": "1",
+   "key": "two-new-channels-2026-12",
+   "evidence": "Audit session, 29 Dec 2026: ops/strategy/LEDGER.json has 39 entries (22 running); the 37 items stocked on 29 Dec all go to organisations already written to between 17 and 22 Dec.",
+   "expected_tour_acquisition_value": "a listing is read by people who are looking for help now; one that is live keeps sending without another message",
+   "executor": "worker (research and preparation only); the operator submits",
+   "done_when": "two packets for the operator in ops/proposals/ with a line each in ops/operator/NEXT.md; or, for a channel that fails at the first look, the sentence why, entered in the ledger",
+   "status": "ready",
+   "found_utc": "2026-12-29T22:19Z"
+  },
+  {
+   "id": "ACQ-2026",
+   "task": "FREE WAYS TO GET THREE PROFESSIONAL QUESTIONS ANSWERED (work order T4; the questions are in private row recHsGFq6apwO2l3b and stay there; who may apply is in private row rec0M3I2WRXOEcWVl). Nothing is to be paid. From their own pages, read today: clinics of law schools in and near Chicago that advise small businesses without a fee, bar association programs, SCORE and the Illinois Small Business Development Centers. For each: who qualifies, what kinds of question it takes, how to apply, how long the wait is, and what it costs if anything. Write the result as a new row of the private table, the three most suitable first with the exact first step for each; only the row's id goes into this task's result.",
+   "workstream": "operations",
+   "lane": "measurement",
+   "source": "audit",
+   "priority": "1",
+   "key": "free-professional-answers-2026-12",
+   "evidence": "Audit session, 29 Dec 2026: the questions were written down on 27 Dec and have waited since; nothing may be paid for them.",
+   "expected_tour_acquisition_value": "none directly; what the business may be paid for waits on these answers",
+   "executor": "worker (research only)",
+   "done_when": "the row's id is in the result",
+   "status": "ready",
+   "found_utc": "2026-12-29T22:19Z"
   }
  ],
  "completed": [
@@ -53801,7 +53861,7 @@
      ],
      "annex_chars": 9540
     },
-    "outcome": "Worked: 42 in-thread follow-ups bringing /help/ stocked for 30 Dec and 4 Jan; stopped: no-worthwhile-work; resume: Search Console read 30 Dec 18:41Z or a reply",
+    "outcome": "Worked: 37 in-thread follow-ups bringing /help/ stocked for 30 Dec and 4 Jan; stopped: no-worthwhile-work; resume: Search Console read 30 Dec 18:41Z or a reply",
     "done": 0,
     "changed": 7,
     "tasks": "none (stock batches: congregation follow-up +20, financial-and-tax follow-up +10, senior-move/elder-law/caregiver-group +7; ledger REQUEST-FOR-HELP, ANSWER-ENGINES; lab look channels, empty)",
@@ -53935,7 +53995,12 @@
      "planning: build, publish, demand, search",
      "backlog discovery"
     ],
-    "discovery_room": true
+    "discovery_room": true,
+    "correction": {
+     "utc": "2026-12-29T22:19Z",
+     "by": "the audit session",
+     "text": "The closing line said 42. The session's stock records add up to 37 (15 + 10 + 7 + 5) and 37 items are on file (em-help-010401 to 010420, em-help-123001 to 123017): the last batch of five was counted twice."
+    }
    },
    {
     "run": "cse_014eaiSahHWh5QKgRJLZBe35",
@@ -92504,6 +92569,18 @@
    "recorded_by": "Claude, the supervising session",
    "note": "Not written in this repository: the private table 'Strategy (private)', row reciQvNiM3SbE1Wdr.",
    "applied": "supervising session, 29 Dec 2026: ops/loopctl.py v5.3 and controller/lean."
+  },
+  {
+   "utc": "2026-12-29T22:10Z",
+   "source": "the audit chat (Tue 29 Dec 2026, 16:10 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row rec0M3I2WRXOEcWVl. Recorded here 2026-12-29T22:19Z.",
+   "words": "In the private table, row rec0M3I2WRXOEcWVl. Not here.",
+   "means": "Read the row whole, with its Next step, before planning any work; where it differs from an earlier row it applies, and it releases no hold. Every session starts from the one action open to it with the highest expected effect on the month's objective named in the row, and when that is blocked takes the next. For the worker: tasks ACQ-2023, ACQ-2024, ACQ-2025 and ACQ-2026. For the supervising session: the row's four points and ops/operator/NEXT.md point 3e. Reports in five parts: launched; reached; converted; failed; being changed.",
+   "applied": {
+    "audit session": "2026-12-29T22:19Z: the row written; four tasks queued; the count of 29 Dec corrected (37, not 42) in the session's record and in the ledger; a check added to ops/operator/metrics_check.py; NEXT.md point 3e"
+   }
   }
  ],
  "strategy": {
