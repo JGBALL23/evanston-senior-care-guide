@@ -52826,7 +52826,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbdijanSxZWE1ncNtw",
-   "utc": "2026-12-29T02:12Z",
+   "utc": "2026-12-29T02:13Z",
    "since_utc": "2026-12-29T02:12Z",
    "stock_ready_start": 36,
    "productive_min": 0,
@@ -52834,9 +52834,14 @@
     "data:none"
    ],
    "time_s": {
-    "tasks": 13
+    "tasks": 13,
+    "planning": 73
    },
-   "mark_utc": "2026-12-29T02:12:13Z"
+   "mark_utc": "2026-12-29T02:13:26Z",
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-29T02:13Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-28T22:03Z"
@@ -64418,9 +64423,9 @@
     ],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T20:54Z",
-    "last_plan_result": "Looked at the Search Console cluster of the 28 Dec payload. The largest choosing searches either already have a task or will be served by pages waiting to go live. The does-medicare-pay-for-assisted-living group (about 600 impressions, 0 clicks) lands on does-medicare-pay-for-senior-care, which has…",
-    "last_plan_run": "cse_014eaiSbXJGWfE9fgJPgjFk3"
+    "last_planned_utc": "2026-12-29T02:13Z",
+    "last_plan_result": "Read the Search Console rows in this session's launch data (23 Nov-20 Dec): no new evidence beyond the 25 Nov-22 Dec read already behind queued ACQ-1840, ACQ-1842 and ACQ-492; Evanston choosing searches (memory care, cost, nursing home, CCRC) map to live pages (memory-care-evanston, senior-living-e…",
+    "last_plan_run": "cse_014eaiSbdijanSxZWE1ncNtw"
    },
    {
     "id": "technical",
@@ -64452,9 +64457,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-28T23:44Z",
-    "last_plan_result": "Walked #581's head on a phone-sized screen from five landings to /help/ (lab, this session). One gap: /assisted-living-evanston/ has no body ask; folded into ACQ-1959 part (5), same PR after #581 merges, so no new task. /help/ itself is not judged on zero openings. 0 added.",
-    "last_plan_run": "cse_014eaiSaniwccx5Qzgid5vzp",
+    "last_planned_utc": "2026-12-29T02:13Z",
+    "last_plan_result": "The request page /help/ answers 404 at 02:20Z and #581 is open (not merged); its scoreboard and texts wait on it (ACQ-1958, ACQ-1959); the tour form stays unchanged until the owner's reviews at 25 genuine views (5 so far). No step to measure or repair yet.",
+    "last_plan_run": "cse_014eaiSbdijanSxZWE1ncNtw",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -64948,6 +64953,8 @@
    }
   ],
   "log": [
+   "2026-12-29T02:13Z conversion +0: The request page /help/ answers 404 at 02:20Z and #581 is open (not merged); its scoreboard and texts wait on it (ACQ-1958, ACQ-1959); the tour form stays unch…",
+   "2026-12-29T02:13Z search +0: Read the Search Console rows in this session's launch data (23 Nov-20 Dec): no new evidence beyond the 25 Nov-22 Dec read already behind queued ACQ-1840, ACQ-1…",
    "2026-12-29T01:15Z technical +1: Trial merge of the six PRs of the 29 Dec cut onto main with all suites: clean merge, 2 gate failures until build-guides.py is rerun (27 pages of #585), all pas…",
    "2026-12-28T23:45Z demand +0: Read the Search Console rows of 23 Nov to 20 Dec (fire payload) against live slugs. Local choosing searches already have pages (memory care, nursing homes, ass…",
    "2026-12-28T23:45Z demand +0: x",
@@ -64985,9 +64992,7 @@
    "2026-12-27T17:37Z build +0: 27 Dec 17:4xZ: this session built two review PRs (#574 served script comments, #575 served stylesheet comments, both reader-verified). No new demand evidence s…",
    "2026-12-27T17:37Z search +0: 27 Dec 17:4xZ: the fire payload's Search Console read (period to 20 Dec) checked again for queries with impressions and no click: the Medicare and assisted liv…",
    "2026-12-27T15:57Z search +0: Looked at the fire payload's Search Console rows (read 23 Dec, period 23 Nov-20 Dec: older than the 24 Dec read on file) against the queue and completed tasks.…",
-   "2026-12-27T15:28Z demand +0: 27 Dec 15:5xZ: DEMAND.md Open holds 2 (room 1). Checked every query of the payload's Search Console read (23 Nov-20 Dec) against live slugs and build-guides.py…",
-   "2026-12-27T15:28Z technical +0: 27 Dec 15:4xZ: crawl of live sitemap (167 URLs) and every internal href on them (20 extra targets): all 200, robots.txt 200; no defect on a page visitors reach…",
-   "2026-12-27T15:00Z search +0: 27 Dec 15:0xZ: second by lane_visitors (17). The payload's Search Console read is the 23 Dec read (23 Nov to 20 Dec), already on file and planned on 25-27 Dec;…"
+   "2026-12-27T15:28Z demand +0: 27 Dec 15:5xZ: DEMAND.md Open holds 2 (room 1). Checked every query of the payload's Search Console read (23 Nov-20 Dec) against live slugs and build-guides.py…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
