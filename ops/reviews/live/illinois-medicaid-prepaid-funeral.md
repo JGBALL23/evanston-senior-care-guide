@@ -155,3 +155,14 @@ Reader: independent reader agent, cse_014eaiScE4hrUeb8wF9prcnf
 Corrections verified
 
 Reader: agent in cse_014eaiScE4hrUeb8wF9prcnf
+
+## Reader check 2026-12-29
+
+Commit 96227573 (branch claude/accuracy-20261229) changes one paragraph under "If there is no prepaid funeral: the state's funeral and burial payment", in build-guides.py and _dist alike. Its other edits only change the review dates (byline, footer, dateModified, sitemap lastmod). quotecheck today: 37 quotations, 37 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 16 cited pages, 0 unreadable. The one short term not found ("spend-down") is link text under "Related guides" and is not a quotation. I fetched IDHS item 18647 again today, and the text matches the checker's. The page's href set is the same as on origin/main. The only other "months" figure on the page is the HFS retroactive-coverage quotation ("Effective January 1, 2027 ... from 3 months to 2 months"), which is a separate rule this commit did not touch.
+
+- "If your parent died without ever applying, the manual also covers "A deceased person who would have qualified for All Kids Assist, FamilyCare Assist, Moms and Babies, Family Assist or AABD Medical when they were alive if they had applied."" Source: IDHS PM 22-06-01, under "PM 22-06-01: Who Qualifies" ("The following persons may qualify for payment of funeral and burial expenses."): "A deceased person who would have qualified for All Kids Assist, FamilyCare Assist, Moms and Babies, Family Assist or AABD Medical when they were alive if they had applied." Same scope: a person who never applied but would have qualified, in Illinois, for the IDHS funeral and burial payment. The quotation is exact, and AABD Medical is the program that fits the guide's aged parent.
+- "... and says: "Application has to be made within 2 months after the calendar month of death."" Source: the same heading, in the sentence right after the deceased-person item: "Application has to be made within 2 months after the calendar month of death." Same scope: it is the deadline for the deceased-person case, which is the case the guide's sentence is about. It is exact as quoted, and the earlier "3 months" was wrong against today's page.
+- The rest of the paragraph has not changed (30 days, 180 days, the written statement, the 90-day resubmission). Source: IDHS PM 22-06-08, under "PM 22-06-08: Time Limits for Submitting Claims". It is FOUND and has the same scope as before.
+
+Corrections verified
+Reader: agent in cse_014eaiSeBUjkHX2A6aCXeMkQ

@@ -882,25 +882,6 @@
    "score": 8.0,
    "found_utc": "2026-12-29T02:15Z",
    "supervisor_note": "29 Dec 2026 (supervising session): read first netlify/functions/help-answer.mjs at #581's head, the function that writes the answer's paragraph on paying. When the choice includes Medicaid it already says that Medicaid does not pay in a licensed assisted living place, names the Supportive Living Program and links /guides/does-medicaid-pay-for-assisted-living-illinois/, and for a Medicaid-only choice that paragraph comes second in the answer. So the verdict branch of done_when may apply; what could still be added is the State's own locator for those buildings, if the guide's page does not carry it."
-  },
-  {
-   "id": "ACQ-2008",
-   "task": "LIVE ACCURACY, one stale deadline: on the live guide illinois-medicaid-prepaid-funeral the IDHS manual quotation (PM 22-06-01, Funerals and Burials: Who Qualifies, dhs.state.il.us item 18647) reads 'Application has to be made within 3 months after the calendar month of death' and lists 'Assist, Moms and Babies, or AABD Medical'; the page read today says 'within 2 months' and 'All Kids Assist, FamilyCare Assist, Moms and Babies, Family Assist or AABD Medical'. Correct both quotations to the source's words in one commit on a review pull request against main (claude/accuracy-20261229), then have an independent reader verify the changed sentences.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "audit-fix:illinois-medicaid-prepaid-funeral:deceased-application-deadline",
-   "priority": 1,
-   "evidence": "python3 ops/quotecheck.py --site <main 79b28e8> --all, 29 Dec 2026: illinois-medicaid-prepaid-funeral 35/37 found, the two NOT FOUND are these quotations (37/37 FOUND on 24 Dec, ACQ-1621); curl of https://www.dhs.state.il.us/page.aspx?item=18647 on 29 Dec 2026 prints 'Application has to be made within 2 months after the calendar month of death.'",
-   "expected_tour_acquisition_value": "a wrong deadline on a live page is a family acting a month late; trust in every page the request for help links from",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with both quotations in the source's words, build and site checks passing, quotecheck 37/37 for the page, and a verify-live task finished by an independent reader",
-   "score": 15.0,
-   "status": "ready",
-   "found_utc": "2026-12-29T12:53Z"
   }
  ],
  "completed": [
@@ -51752,6 +51733,54 @@
    "lesson": "A Make-started worker session lists no explain-usage skill; token usage cannot be read from inside it this way.",
    "done_utc": "2026-12-29T02:12Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-2009",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral at claude/accuracy-20261229 commit 9622757 (PR #594; the sentences that commit changed) under the review rules",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-prepaid-funeral:9622757",
+   "priority": 1,
+   "evidence": "PR #594, commit 9622757 (ACQ-2008)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-29T12:59Z",
+   "result": "Independent reader (agent in this session, fresh context) checked commit 9622757 on claude/accuracy-20261229 (PR #594): both changed quotations match IDHS PM 22-06-01 (item 18647, 'Who Qualifies') read 29 Dec 2026, same scope (a parent who died without applying but would have qualified); quotecheck 37/37 found, 16 cited pages read, none unreadable; links identical to main. Corrections verified. Packet: ops/reviews/live/illinois-medicaid-prepaid-funeral.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
+   },
+   "done_utc": "2026-12-29T13:01Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-2008",
+   "task": "LIVE ACCURACY, one stale deadline: on the live guide illinois-medicaid-prepaid-funeral the IDHS manual quotation (PM 22-06-01, Funerals and Burials: Who Qualifies, dhs.state.il.us item 18647) reads 'Application has to be made within 3 months after the calendar month of death' and lists 'Assist, Moms and Babies, or AABD Medical'; the page read today says 'within 2 months' and 'All Kids Assist, FamilyCare Assist, Moms and Babies, Family Assist or AABD Medical'. Correct both quotations to the source's words in one commit on a review pull request against main (claude/accuracy-20261229), then have an independent reader verify the changed sentences.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit-fix:illinois-medicaid-prepaid-funeral:deceased-application-deadline",
+   "priority": 1,
+   "evidence": "python3 ops/quotecheck.py --site <main 79b28e8> --all, 29 Dec 2026: illinois-medicaid-prepaid-funeral 35/37 found, the two NOT FOUND are these quotations (37/37 FOUND on 24 Dec, ACQ-1621); curl of https://www.dhs.state.il.us/page.aspx?item=18647 on 29 Dec 2026 prints 'Application has to be made within 2 months after the calendar month of death.'",
+   "expected_tour_acquisition_value": "a wrong deadline on a live page is a family acting a month late; trust in every page the request for help links from",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both quotations in the source's words, build and site checks passing, quotecheck 37/37 for the page, and a verify-live task finished by an independent reader",
+   "score": 15.0,
+   "status": "done",
+   "found_utc": "2026-12-29T12:53Z",
+   "result": "Review PR #594 against main (claude/accuracy-20261229, commit 9622757): on illinois-medicaid-prepaid-funeral the IDHS PM 22-06-01 quotations now read 'All Kids Assist, FamilyCare Assist, Moms and Babies, Family Assist or AABD Medical' and 'within 2 months after the calendar month of death' (was 3 months), as the page reads on 29 Dec 2026; reviewed 2026-12-29 (listed kept, so the library footer does not move; sitemap only this lastmod). test.js 862/862, check-guides.js 14720/14720, quotecheck 37/37; check-citations reports 18 dead site-wide on untouched pages (blocked hosts). Verified by an independent reader (ACQ-2009). A wrong deadline goes first among the package's corrections.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #594"
+   },
+   "lesson": "A source page can change its deadline between two sweeps (37/37 on 24 Dec, 35/37 on 29 Dec): a NOT FOUND on a page that reads normally is worth a direct fetch before calling it a fetch failure.",
+   "done_utc": "2026-12-29T13:01Z"
   }
  ],
  "blocked": [],
@@ -51762,7 +51791,7 @@
   "picked": "none",
   "why": "Worked: sweeps draft-review and publish-ready +0, calendar lab look; stopped: no-worthwhile-work; resume: /help/ live after the 14:00Z cut"
  },
- "last_verified_action": "ACQ-2005 done 2026-12-29T02:12Z: No skill named explain-usage is listed in this session (started by Make via the API trigger; skills listed: session-start-hook, prompt-architect, dataviz, upda…",
+ "last_verified_action": "ACQ-2008 done 2026-12-29T13:01Z: Review PR #594 against main (claude/accuracy-20261229, commit 9622757): on illinois-medicaid-prepaid-funeral the IDHS PM 22-06-01 quotations now read 'All Kids…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52867,14 +52896,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeBUjkHX2A6aCXeMkQ",
-   "utc": "2026-12-29T12:53Z",
+   "utc": "2026-12-29T13:01Z",
    "since_utc": "2026-12-29T12:42Z",
    "stock_ready_start": 36,
    "time_s": {
-    "planning": 672
+    "planning": 672,
+    "tasks": 471
    },
-   "mark_utc": "2026-12-29T12:53:12Z",
-   "productive_min": 10
+   "mark_utc": "2026-12-29T13:01:03Z",
+   "productive_min": 12,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
+    "correction:PR #594"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -64442,8 +64476,10 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     594
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-29T01:15Z",
     "last_plan_result": "Trial merge of the six PRs of the 29 Dec cut onto main with all suites: clean merge, 2 gate failures until build-guides.py is rerun (27 pages of #585), all pass after; ACQ-2003 done, packet ops/reviews/cut-trial-20261229.md.",
