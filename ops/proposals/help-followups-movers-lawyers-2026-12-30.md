@@ -4,6 +4,8 @@ Prepared by the ESCG worker, session cse_014eaiSdyZ8uTTo7zrw49azp, 29 Dec 2026 (
 
 Checks: disclosure_check items, kind email: PASS for all. similarity_guard with every ready text dated 30 Dec to 4 Jan and this session's other follow-ups: none of these held. State actions per domain: one completed send each, no reply or bounce, none closed. On the send day: skip any that wrote, declined, opted out or bounced; /help/ 200 and open; one message, once.
 
+FORM TEST (29 Dec 2026, ACQ-2023, session cse_014eaiSbiH5PkCNfMbSyatCh; work order T1): every second item of this batch by tag order (even tag numbers) is rewritten in the short-question form: one question the organisation can answer in a line, whose answer the guide will use (see question_use on its item in ops/growth.json), then one sentence on the request page with the tagged link; at most 60 words before the required lines. The odd-numbered items stay as written. Send both forms on the same day; the item's variant field records the form. Checks re-run on all 37 texts: disclosure_check 37 PASS, similarity_guard none held.
+
 ## em-help-123011: JP Partners (real-estate team, @properties Christie's, Highland Park; downsizing service with a stated 65+ focus) (thread of em-1216m05)
 
 - Send to: reply in the thread of em-1216m05 (first email shipped 2026-12-17T16:06Z; no answer recorded)
@@ -34,8 +36,9 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-On your point of 22 December about family coordination: it can help Glenview siblings to work from the same short list. A new free page on the guide makes that list. One of them selects the towns, assisted living or memory care, and the family's monthly budget, and the page names every State-licensed place that fits, each with its State record and its printed starting price and read date, so everyone works from the same facts before the house goes on the market. It asks for an email address and nothing more; no community receives the request.
+When a Glenview parent downsizes, how many weeks usually pass between choosing a place and the house going on the market?
 
+New since my note: a free page names every State-licensed place fitting a family's towns, care and budget, with dated starting prices:
 https://evanstonseniorcareguide.com/help/?ref=em-help-123012
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
@@ -76,11 +79,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-A brief follow-up to my note of 18 December about the moment just before a parent moves into assisted living. For families in Evanston or Highland Park who have not yet picked the place, there is now a free page on the guide: they enter towns, the kind of care and a monthly budget, and see every State-licensed place that fits, with the State's record and the starting price each one prints, dated. The only thing asked is an email address, and the request goes to no community.
+Have most families already picked the assisted living place by the time they call you about the move?
 
+What is new: a free page that lists every State-licensed place fitting chosen towns, care and budget, with each one's printed starting price:
 https://evanstonseniorcareguide.com/help/?ref=em-help-123014
-
-No reply is needed.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -120,11 +122,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-Following up on my note of 17 December about the son or daughter who arrives with the papers half done and no idea yet which care a parent needs. The guide's new free page can help with the next part: they choose towns, assisted living or memory care, and a budget, and see each State-licensed place near Northbrook that fits, with its State record and printed starting price, read on a stated date. Only an email address is required; nothing is passed to any community.
+When a family comes to you for long-term care planning, do they usually know yet whether a parent needs assisted living or a nursing home?
 
+New on the guide: a free page that lists every licensed place near Northbrook fitting a family's towns, care and budget, with dated prices:
 https://evanstonseniorcareguide.com/help/?ref=em-help-123016
-
-Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

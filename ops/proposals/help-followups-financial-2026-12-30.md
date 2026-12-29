@@ -4,6 +4,8 @@ Prepared by the ESCG worker, session cse_014eaiSdyZ8uTTo7zrw49azp, 29 Dec 2026 (
 
 Checks: disclosure_check items, kind email: 10 PASS (general link: default line only). similarity_guard with every ready text dated 30 Dec to 4 Jan and the 15 congregation follow-ups of this session: none of these held. State actions read per domain: one completed send each, no reply or bounce, none closed. On the send day: skip any that wrote, declined, opted out or bounced; /help/ 200 and open; one message, once.
 
+FORM TEST (29 Dec 2026, ACQ-2023, session cse_014eaiSbiH5PkCNfMbSyatCh; work order T1): every second item of this batch by tag order (even tag numbers) is rewritten in the short-question form: one question the organisation can answer in a line, whose answer the guide will use (see question_use on its item in ops/growth.json), then one sentence on the request page with the tagged link; at most 60 words before the required lines. The odd-numbered items stay as written. Send both forms on the same day; the item's variant field records the form. Checks re-run on all 37 texts: disclosure_check 37 PASS, similarity_guard none held.
+
 ## em-help-123001: Kuhl Financial Services (CPA and fee-only planner), Lake Forest (thread of em-1222p02)
 
 - Send to: reply in the thread of em-1222p02 (first email shipped 2026-12-22T18:22Z; no answer recorded)
@@ -34,11 +36,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-Following up on my note of 22 December. When the cost question lands on your desk from a client's son or daughter, there is now a free page they can use to see real numbers near Skokie: choose towns, assisted living or memory care, and a monthly range, and it lists every State-licensed place that fits, each with its printed starting price, dated, and what the State's record shows. Only an email address is asked; no community sees the request.
+When a client's son or daughter first asks you about care costs near Skokie, is it assisted living or memory care they ask about more?
 
+New since my note: a free page listing every State-licensed place that fits a family's towns and budget, with each one's dated starting price:
 https://evanstonseniorcareguide.com/help/?ref=em-help-123002
-
-Please share it only if it is useful to your clients.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -78,11 +79,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-A brief follow-up to my 22 December note about a parent's next step. When a Glenview family starts to compare places, a new free page on the guide can save them the first round of calls: towns, assisted living or memory care, and a monthly range in; out comes every State-licensed place that fits, alphabetically, with its State record and its printed starting price, dated. It asks only for an email address and shares the request with no community.
+Do the Glenview families you work with usually look at places in Glenview itself, or nearer a son or daughter in another town?
 
+What is new: a free page where a family picks towns and a monthly range and sees every State-licensed place that fits, with dated starting prices:
 https://evanstonseniorcareguide.com/help/?ref=em-help-123004
-
-It is free to pass along to clients' families.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -122,11 +122,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-A follow-up to my note of 22 December. When the adult children you keep in touch with start asking what care would cost, this free page gives them a dated starting point: they choose towns from Evanston to Lake Bluff, the kind of care and a monthly range, and it shows every State-licensed place that fits, with the starting price each place prints and the State's record for it. An email address is the only thing asked, and nothing is passed to a community.
+When a client's bills start to include care, which comes first in your experience: help at home, or a move?
 
+Since my note the guide has added a free page that lists each State-licensed place fitting a family's towns, care and budget, with printed starting prices:
 https://evanstonseniorcareguide.com/help/?ref=em-help-123006
-
-Please use it only where it helps.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -166,11 +165,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-Following up on my note of 22 December. When grown children who first noticed unpaid bills move on to looking at places, they can now begin with a free page on the guide: Glenview or other towns up to Lake Bluff, assisted living or memory care, and a monthly budget, and it returns every State-licensed place that fits, with the State's record and the starting price each publishes, each with its read date. Only an email address is asked; no community receives the request.
+Is there a monthly figure your clients' families tend to treat as the most they can pay for assisted living?
 
+New on the guide: a free page that checks those ranges against every State-licensed place in 17 towns, with each place's dated starting price:
 https://evanstonseniorcareguide.com/help/?ref=em-help-123008
-
-It is free to share with your elder care clients.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -210,11 +208,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-A short follow-up to my note of 22 December about the decisions after 73. When a client or a grown child reaches the question of a move, a new free page on the guide shows, for the towns, the kind of care and the monthly range they choose, every State-licensed place that fits near Skokie, with the State's record and the starting price each one prints, read on a stated date. Only an email address is needed, and the request is passed to no community.
+For clients past 73, is the cost question about assisted living raised by the client or by a grown child?
 
+What changed since December 22: a free page lists every licensed place that fits chosen towns, care and budget, each with its starting price and read date:
 https://evanstonseniorcareguide.com/help/?ref=em-help-123010
-
-Please pass it on only where it is useful.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

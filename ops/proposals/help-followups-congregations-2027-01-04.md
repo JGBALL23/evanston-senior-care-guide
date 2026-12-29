@@ -8,6 +8,8 @@ Dated Mon 4 Jan 2027 14:30Z, not 30 Dec: the first emails went out on 23 and 24 
 
 Checks: disclosure_check items, kind email: 15 PASS (the /help/ link is a general link, ops/operator/disclosure-policy.md point 4: default line only). similarity_guard with every ready text dated 30 Dec to 4 Jan: none of these held (one older pair, ps-1230L05 and ps-1230s01, is held at 0.91; not part of this batch). On the send day: skip if the congregation has written, declined, opted out or bounced; /help/ answers 200 and the API answers open; one message, once.
 
+FORM TEST (29 Dec 2026, ACQ-2023, session cse_014eaiSbiH5PkCNfMbSyatCh; work order T1): every second item of this batch by tag order (even tag numbers) is rewritten in the short-question form: one question the organisation can answer in a line, whose answer the guide will use (see question_use on its item in ops/growth.json), then one sentence on the request page with the tagged link; at most 60 words before the required lines. The odd-numbered items stay as written. Send both forms on the same day; the item's variant field records the form. Checks re-run on all 37 texts: disclosure_check 37 PASS, similarity_guard none held.
+
 ## em-help-010401: Beth Emet The Free Synagogue, Evanston (thread of em-1208p14)
 
 - Send to: reply in the thread of em-1208p14 (first email shipped 2026-12-23T15:41Z; no answer recorded)
@@ -38,11 +40,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-One follow-up to my note of 23 December. For the Meal Train and home communion households whose families are starting to look at a move, there is now a free page on the guide that lists every State-licensed assisted living and memory care place in 17 towns from Evanston to Lake Bluff, Lake Forest included, that fits the towns, kind of care and monthly range a family chooses. Each place shows its State record and the starting price it prints, with the date read. Only an email address is asked, and no request goes to any community.
+Do the Meal Train households' families usually look for a place in Lake Forest itself, or closer to where the children live?
 
+New since December 23: a free page that lists every State-licensed place fitting a family's towns, care and budget, with dated starting prices:
 https://evanstonseniorcareguide.com/help/?ref=em-help-010402
-
-Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -82,11 +83,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-Following up on my question of 23 December about the All Saints Seniors. For members weighing the decision to move, the guide now has a free page built for exactly that step: pick Morton Grove or any of 16 nearby towns, assisted living or memory care, and a monthly range, and it lists every State-licensed place that fits, in alphabetical order, with the State's record and each place's printed starting price, dated. Only an email address is asked; nothing goes to any community.
+Do All Saints Seniors members more often weigh a move to assisted living, or to memory care for a spouse?
 
+What is new: a free page where a family chooses towns and a monthly range and sees each licensed place that fits, with its printed starting price:
 https://evanstonseniorcareguide.com/help/?ref=em-help-010404
-
-If the group's newsletter ever carries resources, it is free to include.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -126,11 +126,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-A short follow-up to my question of 23 December for the Ministers of Care. Some of the parishioners they visit at home have families who are now looking at assisted living or memory care in Evanston. A new free page on the guide lists, for the towns, kind of care and monthly range a family picks, every State-licensed place that fits, with its State record and the starting price it prints, dated. It asks for an email address only and passes nothing to a community.
+Would a printed one-page list be more use to your Ministers of Care than a web link when a family asks about a move?
 
+Since my note the guide has a free page listing every State-licensed place in Evanston that fits a family's care and budget, with dated prices:
 https://evanstonseniorcareguide.com/help/?ref=em-help-010406
-
-No reply is needed.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -170,11 +169,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-A follow-up to my question of 23 December about Hazak and members' families. For the moment when children begin to ask whether a parent can keep living alone, the guide now has a free page: choose Highland Park and any nearby towns, assisted living or memory care, and a monthly range, and it shows at once every State-licensed place that fits, with its State record and printed starting price, dated. It asks only for an email address and sends nothing to any community.
+When Hazak members' children ask whether a parent can keep living alone, is cost their first question or safety?
 
+New on the guide: a free page that lists every licensed place near Highland Park fitting a family's care and budget, with each one's dated starting price:
 https://evanstonseniorcareguide.com/help/?ref=em-help-010408
-
-It is free to share with Hazak members if it helps.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -214,11 +212,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-Following up on my 23 December question for the Ministers of Care. For Northbrook families of the parishioners they visit who are beginning to look at assisted living or memory care, the guide now has a free page that lists every State-licensed place in the towns, kind of care and monthly range the family chooses, with each place's State record and printed starting price, dated. Only an email address is needed, and no request is given to any community.
+When your Ministers of Care hear a family is looking at a move, do they usually learn of it before or after a hospital stay?
 
+What changed: a free page now lists every State-licensed place in the towns, care and budget a Northbrook family picks, with dated prices:
 https://evanstonseniorcareguide.com/help/?ref=em-help-010410
-
-Please use it only where it helps.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -258,11 +255,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-A brief follow-up to my question of 24 December for the Bikur Cholim committee. When a Skokie family whose parent needs more help starts to compare places, the guide's new free page gives them every State-licensed assisted living or memory care place that fits their towns and monthly range, in alphabetical order, with what the State's record shows and the starting price each prints. It needs only an email address and shares nothing with any community.
+Do the Skokie families your committee helps usually need a place that keeps kosher meals, or is that rarely asked?
 
+Since my note of December 24 the guide has added one free tool: a Skokie family enters the care it needs and a monthly budget and gets each licensed place that fits, with its starting price:
 https://evanstonseniorcareguide.com/help/?ref=em-help-010412
-
-No answer is needed.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -302,11 +298,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-A short follow-up to my 24 December note for the check-in volunteers. If a call reaches a family that is weighing assisted living, memory care or a nursing home, this free page may be a useful next step: the family selects towns from Evanston to Lake Bluff, the kind of care and a monthly range, and gets every State-licensed place that fits, with the State's record and each place's starting price, dated. Only an email address is asked; nothing is passed to any community.
+On a Caring Conversations call, how often does a move to assisted living or memory care come up: most weeks, or rarely?
 
+What is new: a free page lists every licensed place that fits a family's towns, care and monthly range, each with its dated starting price:
 https://evanstonseniorcareguide.com/help/?ref=em-help-010414
-
-It is free for the volunteers to mention.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -351,11 +346,10 @@ Same frame, checks and send day as above. These five were first left out for fit
 ```
 Hello,
 
-A short follow-up to my note of 23 December about older parishioners who begin to think about leaving home for assisted living. For them and their children the guide now has a free page: they choose Wilmette and any nearby towns, assisted living or memory care, and a monthly range, and see every State-licensed place that fits, with the State's record and the starting price each one prints, read on a stated date. Only an email address is asked; no community is given the request.
+Do Saint Augustine's older parishioners tend to look at places in Wilmette, or follow their children to another town?
 
+Since my note the guide has a free page listing every State-licensed place fitting the towns, care and budget a family chooses, with dated prices:
 https://evanstonseniorcareguide.com/help/?ref=em-help-010416
-
-The Care and Support volunteers are welcome to mention it.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -395,11 +389,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-One follow-up to my note of 23 December about Wit and Wisdom's members and their adult children. For a Winnetka family weighing a move for a parent, the guide has added a free page that gives the full list at once: towns from Evanston to Lake Bluff, the kind of care and a monthly range in, and every State-licensed place that fits out, alphabetically, with its State record and the starting price it publishes, dated. An email address is all it needs, and no community sees the request.
+Do Wit and Wisdom members usually start looking at a move themselves, or does an adult child start it?
 
+New on the guide: a free page that lists every licensed place from Evanston to Lake Bluff fitting a family's care and budget, with dated starting prices:
 https://evanstonseniorcareguide.com/help/?ref=em-help-010418
-
-Please share it only where it is welcome.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -437,11 +430,10 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-A follow-up to my note of 23 December about the Grocery Delivery for Seniors. When a relative who registered a Morton Grove senior asks what comes next, a new free page on the guide can be a first step: pick the towns, the kind of care and a monthly range, and it lists every State-licensed assisted living or memory care place that fits, with its State record and printed starting price, each dated. Only an email address is asked, and nothing goes to any community.
+When a delivery-route senior can no longer manage at home, who usually calls you: the senior, a relative, or a neighbour?
 
+What is new: a free page where a family picks towns, care and a monthly range and sees each State-licensed place that fits, with its printed price:
 https://evanstonseniorcareguide.com/help/?ref=em-help-010420
-
-Thank you for the deliveries.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

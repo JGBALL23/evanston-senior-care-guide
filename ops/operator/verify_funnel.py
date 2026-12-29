@@ -71,9 +71,13 @@ def main():
     # would have read "no landing" for ever.
     known = tagrecord.registry(g, st, cloud)
     tag_days = {tg: set(d) for tg, d in tagrecord.landings((cloud.get('scoreboard') or {}).get('daily') or [], known, tagrecord.read_ledger()).items()}
-    cls = {}
+    cls = {}; var = {}
     for x in g.get('ready', []):
-        if isinstance(x, dict) and x.get('tag'): cls[x['tag']] = x.get('class')
+        if isinstance(x, dict) and x.get('tag'):
+            cls[x['tag']] = x.get('class')
+            # 29 Dec 2026 (ACQ-2023, work order T1): the form of a prepared text, 'short-question' or 'as-written',
+            # set on the growth item so that answers can be counted by form.
+            if x.get('variant'): var[x['tag']] = x['variant']
     A = st['actions']
     # 26 Dec 2026 (audit, correcting ACQ-1837 of the same day): an email that was sent has a send time. The one
     # 'completed' email action without one (P-G4) says in its own note "no drafts, nothing sent", so it is not a send.
@@ -163,11 +167,25 @@ def main():
             if e['_ap'] == a.list: print(e['id'], e['utc'], e['_cls'], '| answered' if e['id'] in answered_email else '', '|', (e.get('kind') or '')[:110])
         return
     J = journey()
-    if a.json: print(json.dumps(dict(emails=len(E), replies_from_people=len(P), automatic=len(AUTO), replies_not_matched=unmatched, by_approach=out, journey=J), indent=1, ensure_ascii=False)); return
+    # answers by variant (29 Dec 2026, ACQ-2023): only emails whose prepared item names a variant
+    VR = collections.defaultdict(lambda: dict(sent=0, delivered=0, answered=0))
+    for e in E:
+        v = var.get(e.get('tag'))
+        if not v: continue
+        r = VR[v]; r['sent'] += 1
+        if e.get('tag') not in bounced: r['delivered'] += 1
+        if e['id'] in answered_email: r['answered'] += 1
+    for r in VR.values(): r['per_100'] = round(100.0 * r['answered'] / r['delivered'], 1) if r['delivered'] else None
+    prepared_by_variant = dict(collections.Counter(var.values()))
+    if a.json: print(json.dumps(dict(emails=len(E), replies_from_people=len(P), automatic=len(AUTO), replies_not_matched=unmatched, by_approach=out, by_variant=dict(VR), prepared_by_variant=prepared_by_variant, journey=J), indent=1, ensure_ascii=False)); return
     print('emails', len(E), '| replies from people', len(P), '| automatic', len(AUTO), '| replies not matched to an email', unmatched)
     print('%-34s %5s %5s %4s %7s %6s  %s' % ('approach', 'sent', 'deliv', 'ans', 'per100', 'med h', 'outcomes of the answers'))
     for k, r in sorted(out.items(), key=lambda z: -z[1]['sent']):
         print('%-34s %5d %5d %4d %7s %6s  %s | tags with a landing on record %d (%d days)' % (k[:34], r['sent'], r['delivered'], r['answered'], r['per_100'], r['median_hours'], ', '.join('%s %d' % kv for kv in sorted(r['outcomes'].items(), key=lambda z: -z[1])), r['tags_with_a_landing_on_record'], r['landing_days_on_record']))
+    print()
+    print('BY VARIANT (prepared items naming a form; sent = completed email actions on those tags): prepared %s' % (prepared_by_variant or 'none'))
+    for k, r in sorted(VR.items()): print('  %-16s sent %d, delivered %d, answered %d, per 100 %s' % (k, r['sent'], r['delivered'], r['answered'], r['per_100']))
+    if not VR: print('  none sent yet')
     print()
     print('THE JOURNEY: %(emails)d emails -> %(answers_from_people)d answers from people (%(organisations_that_answered)d organisations) -> %(check_answers_that_improved_a_page)d of %(check_answers)d check answers improved a page -> %(public_pages_that_list_us)s public pages list us' % J)
     U = {k: ('unread' if v is None else v) for k, v in J.items()}

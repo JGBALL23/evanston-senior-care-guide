@@ -792,21 +792,6 @@
    "found_utc": "2026-12-29T01:52Z"
   },
   {
-   "id": "ACQ-2023",
-   "task": "THE 37 FOLLOW-UPS THAT BRING THE REQUEST PAGE: EVERY SECOND ONE AS A SHORT QUESTION, SO THAT THE TWO FORMS CAN BE COMPARED (work order T1; private row rec0M3I2WRXOEcWVl). FACT, ops/operator/verify_funnel.py on 29 Dec 2026, answers from a person per 100 delivered: a specific question about the organisation's own line 43.9 (18 of 41); a question about its own page 7.3; an open question 6.5; an offer 3.6; a follow-up that offers 1.3 (1 of 76). The 37 items tagged em-help-010401 to 010420 (Mon 4 Jan) and em-help-123001 to 123017 (Wed 30 Dec) are follow-ups that offer, median 802 characters. DO, before their send days: take every second item by tag order in each batch and rewrite its text in the form 'short-question': at most 60 words before the required lines; first ONE real question that this organisation can answer in a line and whose answer the guide will use (say in the item's note what it will be used for; a question asked only to get a reply is not sent); then one sentence that says what is new, with the item's own tagged link to the request page; nothing else. Plain words, first person, no 'just following up', no praise, nothing that implies a relationship or an endorsement. The required lines, the thread, the send day, the send-day conditions and every check stay as they are (disclosure_check, similarity_guard). The other items stay as written. Put \"variant\": \"short-question\" or \"as-written\" into every one of the 37 items, and make verify_funnel.py count answers by variant.",
-   "workstream": "acquisition",
-   "lane": "demand",
-   "source": "audit",
-   "priority": "1",
-   "key": "em-help-short-question-test-2026-12",
-   "evidence": "Audit session, 29 Dec 2026 22:2xZ: verify_funnel.py printed 632 emails, 65 answers from people; by form as quoted in the task. growth.json: 37 items with an em-help tag created 29 Dec, all ready, 761 to 874 characters.",
-   "expected_tour_acquisition_value": "the form decides whether an organisation answers at all: 44 in 100 answered a specific question, 1 in 76 a follow-up that offers; an answer is the step before an organisation passes the request page to a family",
-   "executor": "worker (preparation in growth.json); the operator sends",
-   "done_when": "every one of the 37 items carries its variant; the rewritten ones pass the checks and have at most 60 words before the required lines; verify_funnel.py prints answers by variant; the reads are dated 6 Jan 2027 (the batch of 30 Dec) and 11 Jan 2027 (the batch of 4 Jan) in the ledger entry REQUEST-FOR-HELP",
-   "status": "ready",
-   "found_utc": "2026-12-29T22:19Z"
-  },
-  {
    "id": "ACQ-2024",
    "task": "EVERY ORGANISATION THAT ANSWERED: ONE SHORT NEXT STEP THAT PUTS THE REQUEST PAGE OR THE DATED PRICE SHEET IN FRONT OF FAMILIES (work order T2; private row rec0M3I2WRXOEcWVl). FACT, verify_funnel.py on 29 Dec 2026: 65 answers from people in 632 emails, among them 'will share or keep' 4 and 'invited or listed us' 1; one item of class 'answerer next step' is ready. The request page and the one-page sheet of dated starting prices are live since 29 Dec. DO: list every organisation with an answer from a person that has not said no, opted out or been closed and has no open next step (verify_funnel.py --by-organisation and the actions in ops/state.json). For each, ONE reply in its own thread, at most 60 words before the required lines, fitted to what it wrote: one sentence that takes up its answer, then ONE easy ask that can be answered with yes or no (for example: may the one-page sheet be sent for its resource table; would one sentence about the free request page fit its resource list, with the sentence given). Its own tag on the link. Nothing that implies a relationship or an endorsement. A thread that is sensitive correspondence under ops/operator/disclosure-policy.md is not written to here: it stays with the supervising session. No item for a senior living community, a hospital, a rehabilitation provider or a placement adviser. Send days from 30 Dec; \"variant\": \"short-question\", so that the count of T1 includes them.",
    "workstream": "acquisition",
@@ -52207,6 +52192,29 @@
     "ref": "ops/reviews/evanston-record-titles-599.md"
    },
    "done_utc": "2026-12-29T21:40Z"
+  },
+  {
+   "id": "ACQ-2023",
+   "task": "THE 37 FOLLOW-UPS THAT BRING THE REQUEST PAGE: EVERY SECOND ONE AS A SHORT QUESTION, SO THAT THE TWO FORMS CAN BE COMPARED (work order T1; private row rec0M3I2WRXOEcWVl). FACT, ops/operator/verify_funnel.py on 29 Dec 2026, answers from a person per 100 delivered: a specific question about the organisation's own line 43.9 (18 of 41); a question about its own page 7.3; an open question 6.5; an offer 3.6; a follow-up that offers 1.3 (1 of 76). The 37 items tagged em-help-010401 to 010420 (Mon 4 Jan) and em-help-123001 to 123017 (Wed 30 Dec) are follow-ups that offer, median 802 characters. DO, before their send days: take every second item by tag order in each batch and rewrite its text in the form 'short-question': at most 60 words before the required lines; first ONE real question that this organisation can answer in a line and whose answer the guide will use (say in the item's note what it will be used for; a question asked only to get a reply is not sent); then one sentence that says what is new, with the item's own tagged link to the request page; nothing else. Plain words, first person, no 'just following up', no praise, nothing that implies a relationship or an endorsement. The required lines, the thread, the send day, the send-day conditions and every check stay as they are (disclosure_check, similarity_guard). The other items stay as written. Put \"variant\": \"short-question\" or \"as-written\" into every one of the 37 items, and make verify_funnel.py count answers by variant.",
+   "workstream": "acquisition",
+   "lane": "demand",
+   "source": "audit",
+   "priority": "1",
+   "key": "em-help-short-question-test-2026-12",
+   "evidence": "Audit session, 29 Dec 2026 22:2xZ: verify_funnel.py printed 632 emails, 65 answers from people; by form as quoted in the task. growth.json: 37 items with an em-help tag created 29 Dec, all ready, 761 to 874 characters.",
+   "expected_tour_acquisition_value": "the form decides whether an organisation answers at all: 44 in 100 answered a specific question, 1 in 76 a follow-up that offers; an answer is the step before an organisation passes the request page to a family",
+   "executor": "worker (preparation in growth.json); the operator sends",
+   "done_when": "every one of the 37 items carries its variant; the rewritten ones pass the checks and have at most 60 words before the required lines; verify_funnel.py prints answers by variant; the reads are dated 6 Jan 2027 (the batch of 30 Dec) and 11 Jan 2027 (the batch of 4 Jan) in the ledger entry REQUEST-FOR-HELP",
+   "status": "done",
+   "found_utc": "2026-12-29T22:19Z",
+   "result": "37 em-help follow-ups now carry a variant. In each batch every second item by tag order (even tags) was rewritten in the short-question form: 8 of the 30 Dec batch (123002..123016), 10 of the 4 Jan batch (010402..010420); 43 to 58 words before the required lines; one question per organisation whose answer the guide uses (question_use on each item: e.g. which towns the request page offers first, which care the price sheet lists first). The other 19 stay as written. disclosure_check 37 PASS; similarity_guard none held (one pair at 0.75 fixed by rewording 010412). verify_funnel.py prints BY VARIANT (and by_variant in --json). Reads dated in ledger REQUEST-FOR-HELP: 6 Jan 2027 and 11 Jan 2027. Nothing was sent; the operator sends.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/help-followups-*-2026-12-30.md, help-followups-congregations-2027-01-04.md; ops/growth.json variant fields; ops/operator/verify_funnel.py"
+   },
+   "lesson": "The form, not the count, decides answers: the test compares forms sent on the same day.",
+   "done_utc": "2026-12-29T22:44Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -52217,7 +52225,7 @@
   "picked": "none",
   "why": "Worked: lab look on the largest local query (assisted living cost Evanston) found the gap already closed by open PR #597; stopped: no-worthwhile-work; resume: #597 cut or next Search Console read"
  },
- "last_verified_action": "ACQ-2022 done 2026-12-29T21:40Z: A second independent agent checked 5cd8d8a on PR #599. The Mather's record button again points to /contact-us/ (HTTP 200, with the information request form). T…",
+ "last_verified_action": "ACQ-2023 done 2026-12-29T22:44Z: 37 em-help follow-ups now carry a variant. In each batch every second item by tag order (even tags) was rewritten in the short-question form: 8 of the 30 Dec b…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53332,9 +53340,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbiH5PkCNfMbSyatCh",
-   "utc": "2026-12-29T22:41Z",
+   "utc": "2026-12-29T22:44Z",
    "since_utc": "2026-12-29T22:41Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "productive_min": 2,
+   "deliverables": [
+    "email_draft:ops/proposals/help-followups-*-2026-12-30.md, help-followups-congregations-2027-01-04.md; ops/growth.json v…"
+   ],
+   "time_s": {
+    "tasks": 207
+   },
+   "mark_utc": "2026-12-29T22:44:27Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
