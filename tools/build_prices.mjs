@@ -98,7 +98,7 @@ const main = `<main class="band" id="main">
       <div><dt>Assisted living</dt><dd>${A.n} of ${A.of} places print a starting price, ${A.range} a month</dd></div>
       <div><dt>Memory care</dt><dd>${M.n} of ${M.of} print one, ${M.range} a month. ${shared} of them print the price of a shared room</dd></div>
       <div><dt>Independent living, rent</dt><dd>${rents.length} places print one, ${range(rents)} a month</dd></div>
-      <div><dt>Independent living, entrance fee</dt><dd>${fees.length} places print one besides Westminster Place, ${range(fees)}, with a monthly fee on top</dd></div>
+      <div><dt>Independent living, entrance fee</dt><dd>${fees.length} places print one besides Westminster Place, ${range(fees)} (The Mather and Vi at The Glen print theirs as 2026 prices), with a monthly fee on top</dd></div>
       <div><dt>For comparison</dt><dd>The Illinois median for assisted living is $6,219 a month (CareScout survey, 2025)</dd></div>
     </dl>
     <p class="kind__intro">${silent} of the other ${all.length - 1} places print no amount at all. This page shows no figure for Westminster Place (see the disclosure above), and the independent living figures and this count leave it out. A price without &ldquo;a month&rdquo; on its own page is taken as monthly in these ranges, and the place&rsquo;s entry says so.</p>
