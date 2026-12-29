@@ -1,0 +1,340 @@
+# One follow-up each to 15 congregations: the request for help (/help/), for Mon 4 Jan 2027
+
+Prepared by the ESCG worker, session cse_014eaiSdyZ8uTTo7zrw49azp, 29 Dec 2026 (stock class congregation follow-up). Frame: the one relevant follow-up of 22 Dec 2026, in the thread of each first email. The first emails (23 and 24 Dec) asked what members' families ask at the step after home and offered no page; this brings the one new thing for that step, the request for help, live since 29 Dec 15:32Z with its marked test passed (private row recTL1fhIuC3X7SoK). Template em-help-tmpl (ops/proposals/help-launch-texts-2026-12-28.md), rewritten for each congregation.
+
+Chosen: the congregations in the 17 towns the page covers whose first email (23 or 24 Dec) has no answer by a person, no decline, no opt-out and no follow-up; ministries that meet members' families (care, visiting, chesed, older-adult groups). Left out: the one congregation closed for good (domain hash on closed_for_good), the three that answered, those outside the 17 towns (Park Ridge, Niles, Des Plaines, Chicago), a bereavement ministry (after the decision), the first emails of 28 Dec (too recent), and Northbrook Community Synagogue (no ministry for older members named in its first email).
+
+Dated Mon 4 Jan 2027 14:30Z, not 30 Dec: the first emails went out on 23 and 24 Dec, one office said its pastoral team reads after the holidays, and the operator's timing note on this class says clergy read little in Christmas week. That is a judgment about when the message is read, not a wait or rule; the operator may send them earlier.
+
+Checks: disclosure_check items, kind email: 15 PASS (the /help/ link is a general link, ops/operator/disclosure-policy.md point 4: default line only). similarity_guard with every ready text dated 30 Dec to 4 Jan: none of these held (one older pair, ps-1230L05 and ps-1230s01, is held at 0.91; not part of this batch). On the send day: skip if the congregation has written, declined, opted out or bounced; /help/ answers 200 and the API answers open; one message, once.
+
+## em-help-010401: Beth Emet The Free Synagogue, Evanston (thread of em-1208p14)
+
+- Send to: reply in the thread of em-1208p14 (first email shipped 2026-12-23T15:41Z; no answer recorded)
+- Subject: Re: After the holiday visits
+
+```
+Hello,
+
+A short follow-up to my note of 23 December about the holiday visits. Since then the guide has added one thing an Evanston family may want after such a visit: a free page where a son or daughter picks the towns, assisted living or memory care, and a monthly range, and sees at once every State-licensed place that fits, with what the State's record shows and the starting price each place prints. It asks for an email address only and passes nothing to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010401
+
+If Beth Emet keeps a list of resources for members' families, the link is free to use there.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010402: First Presbyterian Church of Lake Forest, Care and Support, Lake Forest (thread of em-1208p15)
+
+- Send to: reply in the thread of em-1208p15 (first email shipped 2026-12-23T15:42Z; no answer recorded)
+- Subject: Re: For Meal Train and home communion households
+
+```
+Hello,
+
+One follow-up to my note of 23 December. For the Meal Train and home communion households whose families are starting to look at a move, there is now a free page on the guide that lists every State-licensed assisted living and memory care place in 17 towns from Evanston to Lake Bluff, Lake Forest included, that fits the towns, kind of care and monthly range a family chooses. Each place shows its State record and the starting price it prints, with the date read. Only an email address is asked, and no request goes to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010402
+
+Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010403: Church of St. Mary, Ministers of Care, Lake Forest (thread of em-1208p37)
+
+- Send to: reply in the thread of em-1208p37 (first email shipped 2026-12-23T15:43Z; no answer recorded)
+- Subject: Re: For the homebound parishioners your ministers visit
+
+```
+Hello,
+
+A brief follow-up to my 23 December note for the Ministers of Care. When a homebound parishioner's family begins to ask about assisted living or memory care near Lake Forest, this free page may help them start: they choose towns, the kind of care and a monthly range, and it shows right away each State-licensed place that fits, alphabetically, with its State record and the starting price it prints. It needs only an email address and shares nothing with any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010403
+
+Please pass it on only if it is useful to the families you meet.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010404: All Saints Parish, All Saints Seniors (St. Martha campus), Morton Grove (thread of em-1217h07)
+
+- Send to: reply in the thread of em-1217h07 (first email shipped 2026-12-23T16:05Z; no answer recorded)
+- Subject: Re: One question about the All Saints Seniors
+
+```
+Hello,
+
+Following up on my question of 23 December about the All Saints Seniors. For members weighing the decision to move, the guide now has a free page built for exactly that step: pick Morton Grove or any of 16 nearby towns, assisted living or memory care, and a monthly range, and it lists every State-licensed place that fits, in alphabetical order, with the State's record and each place's printed starting price, dated. Only an email address is asked; nothing goes to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010404
+
+If the group's newsletter ever carries resources, it is free to include.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010405: Church of the Holy Spirit (Episcopal), Lake Forest, pastoral care (thread of em-1216g09)
+
+- Send to: reply in the thread of em-1216g09 (first email shipped 2026-12-23T16:09Z; no answer recorded)
+- Subject: Re: A question about pastoral care and families
+
+```
+Hello,
+
+A follow-up to my 23 December note on pastoral care. For parishioners and their grown children who come to the question of a move, the guide now offers a free list: they select towns between Evanston and Lake Bluff, assisted living or memory care, and a monthly range, and see every State-licensed place that fits with what the State's record shows and the starting price each one prints. An email address is the only thing asked, and no request is passed to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010405
+
+Thank you for the care you give the parish.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010406: St. John XXIII Parish (St. Nicholas and St. Mary churches), Evanston (thread of em-1217c01)
+
+- Send to: reply in the thread of em-1217c01 (first email shipped 2026-12-23T16:11Z; no answer recorded)
+- Subject: Re: A question for your Ministers of Care
+
+```
+Hello,
+
+A short follow-up to my question of 23 December for the Ministers of Care. Some of the parishioners they visit at home have families who are now looking at assisted living or memory care in Evanston. A new free page on the guide lists, for the towns, kind of care and monthly range a family picks, every State-licensed place that fits, with its State record and the starting price it prints, dated. It asks for an email address only and passes nothing to a community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010406
+
+No reply is needed.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010407: Glencoe Union Church, Glencoe (thread of em-1217c03)
+
+- Send to: reply in the thread of em-1217c03 (first email shipped 2026-12-23T16:12Z; no answer recorded)
+- Subject: Re: A question for the Congregational Care team
+
+```
+Hello,
+
+One follow-up to my note of 23 December to the Congregational Care team. When a Glencoe family reaches the point of choosing a place for a parent, the guide's new free page gives them a starting list in a minute: towns from Evanston to Lake Bluff, assisted living or memory care, a monthly range, and then every State-licensed place that fits, each with the State's record and the starting price it prints. Only an email address is asked, and a request is shared with no community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010407
+
+Feel free to keep it with the team's resources.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010408: North Suburban Synagogue Beth El, Hazak Senior Life, Highland Park (thread of em-1217h01)
+
+- Send to: reply in the thread of em-1217h01 (first email shipped 2026-12-23T16:13Z; no answer recorded)
+- Subject: Re: A question for Hazak about members’ families
+
+```
+Hello,
+
+A follow-up to my question of 23 December about Hazak and members' families. For the moment when children begin to ask whether a parent can keep living alone, the guide now has a free page: choose Highland Park and any nearby towns, assisted living or memory care, and a monthly range, and it shows at once every State-licensed place that fits, with its State record and printed starting price, dated. It asks only for an email address and sends nothing to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010408
+
+It is free to share with Hazak members if it helps.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010409: B’nai Jehoshua Beth Elohim (BJBE), Caring Community, Deerfield (thread of em-1217h02)
+
+- Send to: reply in the thread of em-1217h02 (first email shipped 2026-12-23T16:13Z; no answer recorded)
+- Subject: Re: One question about BJBE’s Caring Community
+
+```
+Hello,
+
+A short follow-up to my note of 23 December. The Caring Community's drivers may meet members whose families are weighing a move, and the guide now has a free page for that: a family picks Deerfield and other towns, assisted living or memory care, and a monthly range, and sees every State-licensed place that fits, alphabetically, with the State's record and the starting price each place prints. Only an email address is asked, and nothing is passed to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010409
+
+Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010410: St. Norbert & Our Lady of the Brook, Ministers of Care, Northbrook (thread of em-1217h03)
+
+- Send to: reply in the thread of em-1217h03 (first email shipped 2026-12-23T16:14Z; no answer recorded)
+- Subject: Re: A question for your Ministers of Care
+
+```
+Hello,
+
+Following up on my 23 December question for the Ministers of Care. For Northbrook families of the parishioners they visit who are beginning to look at assisted living or memory care, the guide now has a free page that lists every State-licensed place in the towns, kind of care and monthly range the family chooses, with each place's State record and printed starting price, dated. Only an email address is needed, and no request is given to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010410
+
+Please use it only where it helps.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010411: Congregation Sukkat Shalom, Caring Committee, Wilmette (thread of em-1224cg03)
+
+- Send to: reply in the thread of em-1224cg03 (first email shipped 2026-12-24T15:34Z; no answer recorded)
+- Subject: Re: A question for your Caring Committee
+
+```
+Hello,
+
+A follow-up to my note of 24 December about the moment an adult child sees that a parent can no longer manage alone in Wilmette. For that moment the guide now has a free page: pick the towns, assisted living or memory care, and a monthly range, and it lists right away every State-licensed place that fits, with the State's record and the starting price each place prints, dated. It asks for an email address only, and passes a request to no community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010411
+
+The Caring Committee is welcome to share it.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010412: Skokie Valley Agudath Jacob Synagogue (SVAJ), Bikur Cholim, Skokie (thread of em-1224cg04)
+
+- Send to: reply in the thread of em-1224cg04 (first email shipped 2026-12-24T15:34Z; no answer recorded)
+- Subject: Re: A question for your Bikur Cholim committee
+
+```
+Hello,
+
+A brief follow-up to my question of 24 December for the Bikur Cholim committee. When a Skokie family whose parent needs more help starts to compare places, the guide's new free page gives them every State-licensed assisted living or memory care place that fits their towns and monthly range, in alphabetical order, with what the State's record shows and the starting price each prints. It needs only an email address and shares nothing with any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010412
+
+No answer is needed.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010413: Makom Solel Lakeside, Chesed Circle, Highland Park (thread of em-1224cg05)
+
+- Send to: reply in the thread of em-1224cg05 (first email shipped 2026-12-24T15:34Z; no answer recorded)
+- Subject: Re: A question for the Chesed Circle
+
+```
+Hello,
+
+One follow-up to my note of 24 December about the step after home. For Chesed Circle families who come to it, the guide now has a free page: they pick Highland Park or other towns up to Lake Bluff, assisted living or memory care, and a monthly range, and see every State-licensed place that fits with its State record and its printed starting price, each dated. An email address is all it asks, and no request goes to a community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010413
+
+Thank you for the deliveries your volunteers make.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010414: North Shore Congregation Israel, Caring Conversations volunteers, Glencoe (thread of em-1224cg08)
+
+- Send to: reply in the thread of em-1224cg08 (first email shipped 2026-12-24T15:35Z; no answer recorded)
+- Subject: Re: A question for your check-in volunteers
+
+```
+Hello,
+
+A short follow-up to my 24 December note for the check-in volunteers. If a call reaches a family that is weighing assisted living, memory care or a nursing home, this free page may be a useful next step: the family selects towns from Evanston to Lake Bluff, the kind of care and a monthly range, and gets every State-licensed place that fits, with the State's record and each place's starting price, dated. Only an email address is asked; nothing is passed to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010414
+
+It is free for the volunteers to mention.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010415: Am Shalom, Chesed Committee, Glencoe (thread of em-1224cg09)
+
+- Send to: reply in the thread of em-1224cg09 (first email shipped 2026-12-24T15:35Z; no answer recorded)
+- Subject: Re: A question for your Chesed Committee
+
+```
+Hello,
+
+Following up on my note of 24 December to the Chesed Committee, which offers meals and rides when a member is ill. When a Glencoe family then has to decide whether a parent can stay at home, they can now start with a free page on the guide. Glencoe, Winnetka, Highland Park or other towns, assisted living or memory care, a monthly budget: those three answers bring back the State-licensed places that fit, the record the State keeps on each, and the starting price each place publishes, dated.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010415
+
+Only an email address is asked. No community sees the request.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
