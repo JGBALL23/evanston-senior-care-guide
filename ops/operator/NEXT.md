@@ -134,6 +134,8 @@ WITHDRAWN from the plan (left in growth.json; reason; unchanged from the 01:30Z 
 
 ## 2. EMAIL (Mon 21 Dec, by purpose; cold outreach stops at the second bounce, answers to incoming mail go on; three a day to one large domain)
 
+ADDED FOR WED 30 DEC (worker cse_014eaiSdyZ8uTTo7zrw49azp, 29 Dec): 7 more follow-ups bringing the request for help, each in the thread of an unanswered first email of 17 to 22 Dec: move managers and downsizing agents em-help-123011 to 123014, elder law offices em-help-123015 and 123016, the Deerfield library's memory café em-help-123017. Texts in ops/proposals/help-followups-movers-lawyers-2026-12-30.md. Same send-day checks.
+
 ADDED FOR WED 30 DEC (worker cse_014eaiSdyZ8uTTo7zrw49azp, stock class financial-and-tax follow-up, 29 Dec): 10 accountants and planners in the 17 towns, one follow-up each in the thread of its first email of 22 Dec (none answered), bringing the request for help with its dated starting prices: em-help-123001 to em-help-123010. Texts in ops/proposals/help-followups-financial-2026-12-30.md. On the send day: /help/ 200 and open; skip any that wrote, declined, opted out or bounced.
 
 ADDED FOR MON 4 JAN 2027 (worker cse_014eaiSdyZ8uTTo7zrw49azp, stock class congregation follow-up, 29 Dec): 15 congregations in the 17 towns of /help/, one follow-up each in the thread of its first email of 23 or 24 Dec (none answered), bringing the request for help (em-help-tmpl rewritten per congregation): em-help-010401 to em-help-010415. Texts and the choice in ops/proposals/help-followups-congregations-2027-01-04.md. Dated 4 Jan for the holiday week; may go earlier at the operator's judgment. On the send day: /help/ 200 and open; skip any that wrote, declined, opted out or bounced.
