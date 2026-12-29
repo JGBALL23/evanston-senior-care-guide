@@ -52850,19 +52850,17 @@
    "utc": "2026-12-29T02:15Z",
    "since_utc": "2026-12-29T02:12Z",
    "stock_ready_start": 36,
-   "productive_min": 0,
+   "productive_min": 1,
    "deliverables": [
-    "data:none"
+    "data:none",
+    "lab:markets built task:ACQ-2007"
    ],
    "time_s": {
     "tasks": 13,
-    "planning": 73
+    "planning": 73,
+    "lab": 136
    },
-   "mark_utc": "2026-12-29T02:13:26Z",
-   "current": {
-    "what": "discover:markets",
-    "since_utc": "2026-12-29T02:15Z"
-   }
+   "mark_utc": "2026-12-29T02:15:42Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T22:03Z"
@@ -85964,10 +85962,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-27T23:56Z",
-     "run": "cse_014eaiSbCEZCXtdGonSz9XaM",
+     "last_utc": "2026-12-29T02:15Z",
+     "run": "cse_014eaiSbdijanSxZWE1ncNtw",
      "project": null,
-     "result": "Lens markets, 27 Dec 23:5xZ. Groups the lens names, checked against the 148 live guides on main: far away (senior-living-no-family-nearby-illinois), a couple with different needs (couple-different-care-needs-assisted-living-illinois), a veteran (va-aid-and-attendance-benefit, va-home-based-primary-care-and-aide, parent-losing-sight-medicare-va-illinois), another language (parent-limited-english-interpreter-illinois), a short stay (evanston-respite-care; a trial stay in assisted living has no official source found today, recorded as row 3 of build order 4), younger-onset and LGBTQ parents (pag…",
+     "result": "LENS markets: families nobody near here serves well. QUESTION taken: a family paying with Medicaid that is choosing a place near Evanston: what does the guide put in its hands, and where does it end? SOURCES READ TODAY (29 Dec 2026): hfs.illinois.gov/medicalprograms/slf.html (program home, links to Locate a SLF and the County Table); hfs.illinois.gov/medicalprograms/slf/locate.html and /slf/table.html (the provider list loads by script: county names only in the HTML, no site list readable by curl); evanstonseniorcareguide.com/guides/illinois-supportive-living-program/ (live: says HFS's Cook C…",
      "marker": null
     },
     "experiments": {
@@ -86028,6 +86026,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T02:15Z",
+     "run": "cse_014eaiSbdijanSxZWE1ncNtw",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-2007"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "LENS markets: families nobody near here serves well. QUESTION taken: a family paying with Medicaid that is choosing a place near Evanston: what does the guide put in its hands, and where does it end? SOURCES READ TODAY (29 Dec 2026): hfs.illinois.gov/medicalprograms/slf.html (program home, links to Locate a SLF and the County Table); hfs.illinois.gov/medicalprograms/slf/locate.html and /slf/table.html (the provider list loads by script: county names only in the HTML, no site list readable by curl); evanstonseniorcareguide.com/guides/illinois-supportive-living-program/ (live: says HFS's Cook County list of 17 Nov 2026 shows no SLP site in Evanston, Skokie, Wilmette, Niles, Morton Grove, Lincolnwood, Glenview or Park Ridge; nearest dementia-care site Des Plaines); PR #581 at head 8803717 via api.github.com and raw.githubusercontent.com: help/index.html, help.js, netlify/functions/find-help.mjs. CANDIDATES WEIGHED: (1) a list of SLP sites on Chicago's North Side and in Des Plaines for Evanston families: DROP for now: pages naming places in other towns are held (row recXxQMpOxxrjavnN), and the HFS list was not readable today. (2) A Medicaid answer on the request page: FACT: /help/ asks how care will be paid with Medicaid as a choice, but the answer is the same private-pay licensed list for every payer and says only that supportive living is not on it, with no link. ACT: task ACQ-2007 (one sentence and two links for a Medicaid-only chooser, after #581 merges, cut from main). (3) A new page on Medicaid assisted living near Evanston: DROP: the live SLP guide and does-medicaid-pay-for-assisted-living-illinois already answer it; search demand small (SLP guide 44 showings, 1 click; 'memory care facilities that accept medicaid in illinois' 9 showings, 23 Nov-20 Dec). Verdict: one small conversion fix queued behind #581 (ACQ-2007); size of the group is an estimate (unknown share of requests will choose Medicaid; read it from help_requests once live)."
+    },
     {
      "utc": "2026-12-29T01:44Z",
      "run": "cse_014eaiSeWg9frxemNriVapxK",
@@ -86760,18 +86772,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab lens partners, 25 Dec 2026 (cse_014eaiSe2Xjh7PoEpEZFTgsm). Read today: placement_watch.py over its 19 pages (all HTTP 200): 2 placements seen, the same 2 as before, no new page lists the guide. Inboxes since the 07:59Z monitor: no new organisation reply (the funeral-home thread's 24 Dec message was answered by the operator 24 Dec 21:35Z). Every organisation that answered has its dated next step in lab-partners-2026-12-24.md (library liaison at the PJ31 read on 26 Dec; church pastoral team early January; residents' association January); the congregation batch cg01-cg05 is stocked for 28 Dec and its read is 7 days after sending. Nothing new to build: a further keeper asset now would be made before any keeper asked for it, and the one class that answers (congregations) has its next batch waiting to be sent. Reopens: a reply in either mailbox, the 26 Dec PJ31 read, or a placement_watch change."
-    },
-    {
-     "utc": "2026-12-25T19:14Z",
-     "run": "cse_014eaiSexe6i5K5Woc151GfR",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "quick": true,
-     "result": "LAB LOOK, lens seekers, 25 Dec 2026 (Christmas Day), question of my own: what does a family search right after a holiday visit where they noticed a parent declining, and does a page of ours answer it within seven days at no cost? Read today: two web searches (this week's Evanston senior-care news: national directories only, newest dated item July 2026; 'noticed parent declining during holiday visit what to do next Illinois': TV-station and agency articles of 7-21 Dec 2026, a Patch Wilmette brand post, a Daily Herald item of 2019, no Illinois step-by-step page); the live sitemap (guides/noticed-changes-in-parent-holiday-visit/, tour-assisted-living-holiday-week-evanston/ and new-year-changes-older-parents-illinois/ are live); ops/growth.json (the holiday-visit page is already linked in 117 stocked or shipped items). FACT: the decision moment is real and seasonal; the page that answers it exists and its distribution through the operator's stock exists. HYPOTHESIS: its reach shows only in a Search Console period after 27 Dec. Verdict: an empty sprint, said plainly; nothing new to build. Reopens with the first Search Console read whose period ends after 27 Dec (impressions for holiday-visit and 'signs parent needs help' searches on that page)."
     }
    ],
    "lenses": [
@@ -86924,7 +86924,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-29T01:44Z",
+    "last_utc": "2026-12-29T02:15Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
