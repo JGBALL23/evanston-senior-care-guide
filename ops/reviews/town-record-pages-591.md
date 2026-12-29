@@ -372,3 +372,35 @@ Additions applied: A1-A5 on claude/town-record-pages-20261228 8f03d30 (by field:
 
 Corrections verified
 Reader: agent in cse_014eaiSdPyYy59BHQ7FrFEtR. Corrections verified at 8f03d30 (additions A1-A5). Open only C7 (publish with or after #581).
+
+## Reader check 2026-12-29
+
+Commit 2f21a944 on claude/town-record-pages-20261228. It changes only five titles, each in three places: `<title>`, og:title and the JSON-LD "name". It also changes the rule in tools/build_towns.py, which now keeps "Starting Price" in a title only when the page prints an assisted living, memory care or unnamed-kind price. Read in a fresh clone at /tmp/reader-town-record-pages-591, with no file changed. quotecheck `--slug town-record-pages-591` again prints "no built page at …/_dist/guides/town-record-pages-591/index.html", because these pages are not under /guides/. Run with `--all` on scratch copies of the five built pages, it finds 0 quotations and 0 unreadable cited pages. The only short terms it lists ("Axelson", "No Results!", "View 2567", "View 2567/POC", "Nothing posted") are in body text this commit leaves unchanged, and the earlier packet checked them. Rebuilding with tools/build_towns.py in a scratch copy reproduces the committed files with no diff. Each source page is byte-identical to its _dist copy.
+
+- "Vi at The Glen, Glenview: Assisted Living License and Inspections"
+  - Source: the page's own section "The starting price it prints" shows "Assisted living: no price printed / Memory care: no price printed / Independent living: entrance fee from $459,900".
+  - Same scope. The page prints no assisted living or memory care price, and the new title no longer suggests one. The independent living fee is still on the page, and the title makes no claim about it.
+- "The Wellshire Morton Grove, Morton Grove: Assisted Living License and Inspections"
+  - Source: "The starting price it prints": "Assisted living: no price printed".
+  - Same scope.
+- "Covenant Living of Northbrook (Axelson Assisted Living), Northbrook: Assisted Living License and Inspections"
+  - Source: "The starting price it prints": "Assisted living: no price printed / Independent living: no price printed".
+  - Same scope.
+- "Inspirations of Northbrook, Northbrook: Assisted Living License and Inspections"
+  - Source: "The starting price it prints": "Assisted living: no price printed / Independent living: no price printed".
+  - Same scope.
+- "Northbrook Inn Memory Care, Northbrook: Assisted Living License and Inspections"
+  - Source: "The starting price it prints": "Memory care: no price printed".
+  - Same scope.
+- The rule, checked against the other 11 record pages:
+  - Every page that still says "Starting Price" in its title prints a care price or an unnamed-kind rate. These are Weinberg, the two Arbor Terrace pages, Emerald Place, Sunrise, Modena, Carrington, Lincolnwood Place ("rates starting at $3,800"), Montclair, North Shore Place ("rates starting at $10,104") and Artis.
+  - The five Evanston pages use their own title form, and the commit does not touch them.
+  - Same scope.
+- Stale copies: no file in the branch still pairs any of the five names with "Starting Price". The H1s ("…: State license and inspection record") and the meta descriptions never mentioned a price and are unchanged.
+- Links against main (origin/main baabf6b1): the commit adds and removes no links.
+  - Every internal href on the changed pages resolves on main, except the town and record pages this branch adds.
+  - /help/ and /senior-living-prices/ are now on main, so the earlier open condition C7 (publish with or after #581) is met.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSeBykdN59KstADzh39

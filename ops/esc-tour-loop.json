@@ -792,21 +792,6 @@
    "found_utc": "2026-12-29T01:52Z"
   },
   {
-   "id": "ACQ-2021",
-   "task": "Verify commit 2f21a94 on draft #591 (five record titles without 'Starting Price') under the review rules, by a reader that did not write it: each changed title against its page's price section; the eleven other titles unchanged.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:town-record-pages-591:2f21a94",
-   "priority": 1,
-   "evidence": "commit 2f21a94 on claude/town-record-pages-20261228",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-29T21:36Z"
-  },
-  {
    "id": "ACQ-2022",
    "task": "Verify commit 5cd8d8a on PR #599 (The Mather's record page keeps its /contact-us/ information request link) under the review rules, by a reader that did not write it.",
    "workstream": "search",
@@ -52135,6 +52120,27 @@
     "publish-ready after corrections"
    ],
    "done_utc": "2026-12-29T21:38Z"
+  },
+  {
+   "id": "ACQ-2021",
+   "task": "Verify commit 2f21a94 on draft #591 (five record titles without 'Starting Price') under the review rules, by a reader that did not write it: each changed title against its page's price section; the eleven other titles unchanged.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:town-record-pages-591:2f21a94",
+   "priority": 1,
+   "evidence": "commit 2f21a94 on claude/town-record-pages-20261228",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-29T21:36Z",
+   "result": "Independent agent's check of 2f21a94 on #591: the five titles without 'Starting Price' have the same scope as their price sections (none prints a care or unnamed-kind price). The eleven other titles each print one. The build reproduces the committed files. The commit adds or removes no links. Corrections verified. Packet: ops/reviews/town-record-pages-591.md, 'Reader check 2026-12-29'. #591 stays a held draft.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/town-record-pages-591.md"
+   },
+   "done_utc": "2026-12-29T21:39Z"
   }
  ],
  "blocked": [],
@@ -52145,7 +52151,7 @@
   "picked": "none",
   "why": "Worked: monitor (0 tour requests, first yes to the adviser-note offer) and a reply draft for the operator; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec or a new reply"
  },
- "last_verified_action": "ACQ-2019 done 2026-12-29T21:38Z: Reader check of PR #599 by an independent agent: packet ops/reviews/evanston-record-titles-599.md. Quotations checked 2, claims scope-checked 9, scope defects …",
+ "last_verified_action": "ACQ-2021 done 2026-12-29T21:39Z: Independent agent's check of 2f21a94 on #591: the five titles without 'Starting Price' have the same scope as their price sections (none prints a care or unnam…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53260,18 +53266,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeBykdN59KstADzh39",
-   "utc": "2026-12-29T21:38Z",
+   "utc": "2026-12-29T21:39Z",
    "since_utc": "2026-12-29T21:27Z",
    "stock_ready_start": 68,
    "time_s": {
     "planning": 213,
-    "tasks": 458
+    "tasks": 520
    },
-   "mark_utc": "2026-12-29T21:38:11Z",
+   "mark_utc": "2026-12-29T21:39:13Z",
    "deliverables": [
     "pr:599",
     "correction:2f21a94",
-    "review_packet:ops/reviews/evanston-record-titles-599.md"
+    "review_packet:ops/reviews/evanston-record-titles-599.md",
+    "verification:ops/reviews/town-record-pages-591.md"
    ],
    "productive_min": 1,
    "current": {
