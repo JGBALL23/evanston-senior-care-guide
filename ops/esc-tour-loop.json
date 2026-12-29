@@ -604,8 +604,8 @@
    "done_when": "The printable is in a package, the line is live, January checklist rows exist for the open groups, and the three +48 h reads are on file.",
    "status": "waiting_on_data",
    "found_utc": "2026-12-26T18:37Z",
-   "not_before_utc": "2026-12-29T15:45Z",
-   "progress": "26 Dec 2026 (cse_014eaiSePGANvstXCPGf1V6P): (1) printable built: /downloads/memory-care-visit-questions.pdf, one page, every sentence word for word from /guides/memory-care-evanston/, reviewed and its 2 scope defects corrected and verified by two independent readers (ops/reviews/memory-care-visit-questions.md); linked from the guide, /senior-living-evanston/ (memory care section) and the homepage's tour section; (2) the homepage line to /senior-living-evanston/ in the same PR; both in review PR #565 against main, for the next package. (3) four January checklist post texts (Edgewater 8 Jan, Rogers Park 14 Jan, Wilmette 25 Jan, Winnetka 27 Jan), each opening on a different question, in growth.json (ready) and NEXT.md section 1, inside the cap. Reader finding: the twelve homepage questions are NOT on senior-living-tour-checklist.pdf (16 other rows); posts must not say they are. LEFT: (4) the +48 h reads: hol-lf-1227-chk from 29 Dec 15:40Z, P-MC-EV-LAUNCH from 31 Dec 15:25Z, P-CHECKLIST-RESIDENTS from 4 Jan 15:40Z (python3 -I ops/operator/tagrecord.py TAG; --row), and PR #565 merged (owner)."
+   "not_before_utc": "2026-12-31T15:25Z",
+   "progress": "26 Dec 2026 (cse_014eaiSePGANvstXCPGf1V6P): (1) printable built: /downloads/memory-care-visit-questions.pdf, one page, every sentence word for word from /guides/memory-care-evanston/, reviewed and its 2 scope defects corrected and verified by two independent readers (ops/reviews/memory-care-visit-questions.md); linked from the guide, /senior-living-evanston/ (memory care section) and the homepage's tour section; (2) the homepage line to /senior-living-evanston/ in the same PR; both in review PR #565 against main, for the next package. (3) four January checklist post texts (Edgewater 8 Jan, Rogers Park 14 Jan, Wilmette 25 Jan, Winnetka 27 Jan), each opening on a different question, in growth.json (ready) and NEXT.md section 1, inside the cap. Reader finding: the twelve homepage questions are NOT on senior-living-tour-checklist.pdf (16 other rows); posts must not say they are. LEFT: (4) the +48 h reads: hol-lf-1227-chk from 29 Dec 15:40Z, P-MC-EV-LAUNCH from 31 Dec 15:25Z, P-CHECKLIST-RESIDENTS from 4 Jan 15:40Z (python3 -I ops/operator/tagrecord.py TAG; --row), and PR #565 merged (owner). | 29 Dec 15:4xZ, cse_014eaiSeCG8E1RHNZucTyWCH: READ 1 of 3, hol-lf-1227-chk at +48 h: tagrecord.py 'no landing on record' (the monitoring passes' rows, 27-28 Dec); Netlify totals read here for 28 Dec 15:20Z-29 Dec 15:43Z (browser HTML, urls_with_query, 170 URLs): no URL carries the tag. FACT: 0 landings on record for the Lake Forest checklist post in 48 h (phone apps can drop a tag, so a floor). #565 merged 26 Dec 22:17Z (printable and homepage line live). Next: P-MC-EV-LAUNCH from 31 Dec 15:25Z, P-CHECKLIST-RESIDENTS from 4 Jan 15:40Z."
   },
   {
    "id": "ACQ-1842",
@@ -53088,13 +53088,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCG8E1RHNZucTyWCH",
-   "utc": "2026-12-29T15:40Z",
+   "utc": "2026-12-29T15:41Z",
    "since_utc": "2026-12-29T14:57Z",
    "stock_ready_start": 36,
    "time_s": {
-    "tasks": 2463
+    "tasks": 2635,
+    "planning": 21
    },
-   "mark_utc": "2026-12-29T15:38:03Z",
+   "mark_utc": "2026-12-29T15:41:16Z",
    "productive_min": 6,
    "deliverables": [
     "email_draft:ops/proposals/note-for-advisers-offer-2026-12-21.md, ops/proposals/answerers-to-listings-2026-12-28.md, ops…",
@@ -53103,8 +53104,8 @@
     "verdict:main baabf6b netlify/functions/help-answer.mjs:241-243"
    ],
    "current": {
-    "what": "ACQ-1978",
-    "since_utc": "2026-12-29T15:38Z"
+    "what": "plan:conversion",
+    "since_utc": "2026-12-29T15:41Z"
    }
   },
   "monitor": {
@@ -64744,9 +64745,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T12:43Z",
-    "last_plan_result": "Read the 28-day counts (5 tour-form views, 4 assessment starts, 0 inquiries) and the queue. /help/ (#581) is not live yet (GET 404 at 12:5xZ); its known defect for Medicaid-only families is queued (ACQ-2007, 16:00Z) and the scoreboard counting is ACQ-1958. The tour form and assessment stay as the o…",
-    "last_plan_run": "cse_014eaiSeBUjkHX2A6aCXeMkQ",
+    "last_planned_utc": "2026-12-29T15:41Z",
+    "last_plan_result": "Looked at the lane's evidence on 29 Dec 15:4xZ: scoreboard 28 days to 29 Dec (5 tour-form views, 4 assessment starts, 0 inquiries) and the first read of the request page's six steps (live 15:32Z; only the marked owner test, which reached 'request saved'). No measured step to plan against yet: the r…",
+    "last_plan_run": "cse_014eaiSeCG8E1RHNZucTyWCH",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -65242,6 +65243,7 @@
    }
   ],
   "log": [
+   "2026-12-29T15:41Z conversion +0: Looked at the lane's evidence on 29 Dec 15:4xZ: scoreboard 28 days to 29 Dec (5 tour-form views, 4 assessment starts, 0 inquiries) and the first read of the re…",
    "2026-12-29T13:28Z distribution +0: Lane evidence: the six groups used up (ledger FB-LINK-POSTS), stock stocked to 5 Jan, and every new text for the request page is ACQ-1959 and ACQ-1990, both wa…",
    "2026-12-29T13:28Z search +0: Crawled all 198 sitemap URLs at 13:3xZ: every page 200 with one h1, a title, a description (privacy.html none, site-wide file) and a self canonical; no broken …",
    "2026-12-29T12:43Z conversion +0: Read the 28-day counts (5 tour-form views, 4 assessment starts, 0 inquiries) and the queue. /help/ (#581) is not live yet (GET 404 at 12:5xZ); its known defect…",
@@ -65280,8 +65282,7 @@
    "2026-12-28T00:52Z build +0: Looked at: build order 4 rows (private row recf3RYxLGrB3tuNa) with ilga.gov now readable via ops/tools/ilga.sh, and order 3's open rows. Rows 1, 2 and 4 are an…",
    "2026-12-28T00:52Z search +0: Looked at: Search Console rows in the fire payload (23 Nov to 20 Dec) and desk reads C and D of this session (counts: town searches 80% referral sites, named-p…",
    "2026-12-27T23:45Z conversion +0: 27 Dec 23:4xZ: outcomes 21-27 Dec: 0 tour-form views, 0 assessment starts, 0 inquiries, so no measured step to repair; the emailed-question line from #576 went…",
-   "2026-12-27T23:45Z demand +0: 27 Dec 23:4xZ: DEMAND.md Open holds 2 (assisted living contract and responsible party, 24 Dec; senior exemption when the house is empty, 25 Dec); the choosing …",
-   "2026-12-27T23:12Z build +0: 27 Dec 23:2xZ: candidates from Search Console queries on file and the build order: every query with impressions maps to a live guide or a queued task; build or…"
+   "2026-12-27T23:45Z demand +0: 27 Dec 23:4xZ: DEMAND.md Open holds 2 (assisted living contract and responsible party, 24 Dec; senior exemption when the house is empty, 25 Dec); the choosing …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
