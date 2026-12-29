@@ -868,14 +868,14 @@
    "supervisor_note": "29 Dec 2026 (supervising session): read first netlify/functions/help-answer.mjs at #581's head, the function that writes the answer's paragraph on paying. When the choice includes Medicaid it already says that Medicaid does not pay in a licensed assisted living place, names the Supportive Living Program and links /guides/does-medicaid-pay-for-assisted-living-illinois/, and for a Medicaid-only choice that paragraph comes second in the answer. So the verdict branch of done_when may apply; what could still be added is the State's own locator for those buildings, if the guide's page does not carry it."
   },
   {
-   "id": "ACQ-2014",
-   "task": "Verify the sentences commit de7ece1 (PR #597, branch claude/help-links-20261229) changed: the Costs next step, /assisted-living-evanston/ cost and compare lines, /for-organizations/ copy line, the adviser guide's request-for-help paragraph",
+   "id": "ACQ-2015",
+   "task": "Verify the sentences commit d31268e (PR #597): the corrections of the reader check of de7ece1",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:help-links:de7ece1",
+   "key": "verify-live:help-links:d31268e",
    "priority": 1,
-   "evidence": "PR #597, commit de7ece1 (ACQ-1959 parts 3 and 5)",
+   "evidence": "PR #597, correction commit d31268e on PR #597",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -883,7 +883,7 @@
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-29T15:28Z"
+   "found_utc": "2026-12-29T15:35Z"
   }
  ],
  "completed": [
@@ -51906,6 +51906,30 @@
    "count_added": 15,
    "done_utc": "2026-12-29T15:34Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2014",
+   "task": "Verify the sentences commit de7ece1 (PR #597, branch claude/help-links-20261229) changed: the Costs next step, /assisted-living-evanston/ cost and compare lines, /for-organizations/ copy line, the adviser guide's request-for-help paragraph",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:help-links:de7ece1",
+   "priority": 1,
+   "evidence": "PR #597, commit de7ece1 (ACQ-1959 parts 3 and 5)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-29T15:28Z",
+   "result": "Independent reader (agent in this session) checked every sentence de7ece1 changed: 16 quotations (none in a changed sentence), 25 claims scope-checked, 3 scope defects: the adviser guide's request paragraph and the /for-organizations/ line did not say the request covers only assisted living and memory care in the 17 towns (no nursing homes, no supportive living); the Costs next-step line appears on nursing-home and calculator guides while the price page lists no nursing homes. Recommended additions: the disclosure on the adviser guide paragraph, the email address, 'where it prints one', the form being closable. Verdict: publish-ready after corrections. Packet ops/reviews/help-links-597.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/help-links-597.md"
+   },
+   "done_utc": "2026-12-29T15:34Z"
   }
  ],
  "blocked": [],
@@ -51916,7 +51940,7 @@
   "picked": "ACQ-1990 waiting_on_data",
   "why": "Worked: operator-next sweep (29 Dec post has no open group, Rogers Park swap recommended), ACQ-1990 made an event wait; stopped: no-worthwhile-work; resume: #581/#593 merge after the 14:00Z cut"
  },
- "last_verified_action": "ACQ-1990 done 2026-12-29T15:34Z: #593 merged in package #596 (15:18Z) and the PDF answers 200 (15:32Z). The sentence of the task, word for word, now stands before the default line in 15 planne…",
+ "last_verified_action": "ACQ-2014 done 2026-12-29T15:34Z: Independent reader (agent in this session) checked every sentence de7ece1 changed: 16 quotations (none in a changed sentence), 25 claims scope-checked, 3 scope…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53032,17 +53056,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCG8E1RHNZucTyWCH",
-   "utc": "2026-12-29T15:34Z",
+   "utc": "2026-12-29T15:35Z",
    "since_utc": "2026-12-29T14:57Z",
    "stock_ready_start": 36,
    "time_s": {
-    "tasks": 2241
+    "tasks": 2272
    },
-   "mark_utc": "2026-12-29T15:34:21Z",
+   "mark_utc": "2026-12-29T15:34:52Z",
    "productive_min": 2,
    "deliverables": [
-    "email_draft:ops/proposals/note-for-advisers-offer-2026-12-21.md, ops/proposals/answerers-to-listings-2026-12-28.md, ops…"
-   ]
+    "email_draft:ops/proposals/note-for-advisers-offer-2026-12-21.md, ops/proposals/answerers-to-listings-2026-12-28.md, ops…",
+    "verification:ops/reviews/help-links-597.md"
+   ],
+   "current": {
+    "what": "ACQ-2015",
+    "since_utc": "2026-12-29T15:35Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
