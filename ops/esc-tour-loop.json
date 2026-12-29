@@ -53146,17 +53146,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSehmPyp151gGtzgLoK",
-   "utc": "2026-12-29T16:45Z",
+   "utc": "2026-12-29T16:46Z",
    "since_utc": "2026-12-29T16:42Z",
    "stock_ready_start": 31,
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-29T16:45Z"
-   },
    "time_s": {
-    "planning": 181
+    "planning": 181,
+    "lab: nothing found": 60
    },
-   "mark_utc": "2026-12-29T16:45:01Z"
+   "mark_utc": "2026-12-29T16:46:01Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -86241,10 +86239,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-28T18:17Z",
-     "run": "cse_014eaiSaZRjshyKXdEvaoXAg",
+     "last_utc": "2026-12-29T16:46Z",
+     "run": "cse_014eaiSehmPyp151gGtzgLoK",
      "project": null,
-     "result": "Lens search-demand, 28 Dec 2026 (session cse_014eaiSaZRjshyKXdEvaoXAg). Evidence: the newest Search Console page read in ops/cloud.json (audit session, period 25 Nov-22 Dec, read 26 Dec) and the query read (same period); the routine-fire payload's Make read (to 20 Dec, older); today's first results page for 'assisted living cost evanston il'. FACT: 19 pages sit at positions 8 to 40 with 40 or more impressions. 9 are inside active projects; 7 more had their title or description changed in #497 (merged 25 Dec 15:33Z), which is read 28 days after its merge, so a second change now would only blur…",
+     "result": "Lens search-demand, 29 Dec 2026, session cse_014eaiSehmPyp151gGtzgLoK. Sources read today: Search Console payload of this launch (Make read 23 Dec, period 23 Nov to 20 Dec, the same read as on file); today's first results pages (web search tool, a stand-in for Google) for \"memory care evanston il\", \"assisted living cost evanston il\", \"nursing homes evanston il\": hosts aplaceformom.com, caring.com, seniorly.com, seniorliving.org, alzheimers.net, visitingangels.com, cityofevanston.org, propublica.org, nursinghomedata.org, elderguide.com, assistedlivingmagazine.com; live site crawl (200 sitemap …",
      "marker": "2026-12-24T23:36Z"
     },
     "local-intent": {
@@ -86375,6 +86373,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T16:46Z",
+     "run": "cse_014eaiSehmPyp151gGtzgLoK",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens search-demand, 29 Dec 2026, session cse_014eaiSehmPyp151gGtzgLoK. Sources read today: Search Console payload of this launch (Make read 23 Dec, period 23 Nov to 20 Dec, the same read as on file); today's first results pages (web search tool, a stand-in for Google) for \"memory care evanston il\", \"assisted living cost evanston il\", \"nursing homes evanston il\": hosts aplaceformom.com, caring.com, seniorly.com, seniorliving.org, alzheimers.net, visitingangels.com, cityofevanston.org, propublica.org, nursinghomedata.org, elderguide.com, assistedlivingmagazine.com; live site crawl (200 sitemap URLs, inbound links to /help/ and /senior-living-prices/). Candidates weighed: 1. Memory care / dementia / Alzheimer's care Evanston cluster (about 130 showings, places 68 to 91, 0 clicks): served by owner-held PR #433 (line D) and the live Evanston directory of 28 Dec; no read yet covers the directory. Not a new project. 2. Nursing homes Evanston (31 showings, places 80 to 85): owner-held PR #434 (line D). Not new. 3. Assisted living cost Evanston (47 showings, place 73): the price page went live 29 Dec; PR #597 links it from /assisted-living-evanston/ and the cost guides. The results page shows only unsourced averages (3,930 to 5,929 dollars a month, four aggregators disagreeing), none dated per place: the price page is the differentiated answer; wait for its first read. Not new. 4. Medicare and assisted living cluster (several hundred showings, statewide/national, /guides/does-medicare-pay-for-senior-care/ 969 showings at place 45.7): statewide; title test already running (lab assumption, earlier session); P5 holds statewide work until 26 Jan. Verdict: no new project. Every local choosing cluster is either already served by a page live since 28-29 Dec (no Search Console read covers it yet; ACQ-2006 reads on 30 Dec) or by a PR held for the owner's line D decision. Empty sprint, said plainly."
+    },
     {
      "utc": "2026-12-29T16:17Z",
      "run": "cse_014eaiSbu8vaMxhJVjGDp2hE",
@@ -87107,18 +87117,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lab look, markets lens, 26 Dec 2026 (cse_014eaiSf7QCoaNw4TjtrvTZx). Own narrowing: older parents already living in an independent (often subsidized) senior apartment building near Evanston who now need more help than the building gives. Sources read today: web results for 'parent in senior apartment building needs more care assisted living next step Illinois' (provider blogs: Arbor Company Glenview/Highland Park/Park Ridge, A Place for Mom, Caring.com, Brookdale; Shirley Ryan AbilityLab assisted living list; Illinois Legal Aid Online health page); web results for Evanston Section 202 buildings and HUD's Service Coordinator program pages (hud.gov program description; directory listings for 1900 Sherman Ave and Ebenezer Primm Towers, 1001 Emerson); news and trade pieces on seniors asked to leave senior apartments (KOMO News 84-year-old asked to move out of low-income senior housing; Buildium on residents in failing health; KFF Health News on assisted living move-outs); lssi.org Shore Line Place page (200); cityofevanston.org housing document and epl.org housing directory (both 404 today); our live independent-living-evanston page (HACC building passage). Candidates weighed: (1) a page 'Parent in an Illinois senior apartment needs more help: services in place, Supportive Living, what the lease allows' - the group is real but small (a handful of subsidized senior buildings in Evanston, a few hundred units), almost all low-income, so the next step is Community Care Program services or the Supportive Living Program, both already live pages (illinois-community-care-program, illinois-supportive-living-program, assisted-living-money-runs-out-illinois); no Search Console query for it in the 23 Dec read; the public questions found are national news, not local family questions; its path to a tour request or an earning relationship is weak. (2) Service coordinators of those buildings as a channel: already screened 12-13 Dec (ops/proposals/senior-housing-question-2026-12-12.md, senior-housing-and-pta-questions-2026-12-13.md), the class 'senior apartments' is in the stock record. (3) Working adult children needing time off: looked 16 Dec (needs-time-off-work-care-parent-illinois), no new evidence today. Verdict: empty sprint. Nothing built: the need is answered by three live pages, the group is small and low on the four numbers, and the channel was already worked. Reopen if a Search Console read shows queries about senior apartments or HUD buildings and more care, or a building's service coordinator replies asking for such a page."
-    },
-    {
-     "utc": "2026-12-26T01:30Z",
-     "run": "cse_014eaiSdVK1oZywYHFjbLVvs",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 26 Dec 2026 01:5xZ (cse_014eaiSdVK1oZywYHFjbLVvs), lens objectives. Evidence read: strategy Q1 objectives; ops/cloud.json daily rows 10-25 Dec; the Search Console read of 23 Dec (23 Nov-20 Dec) carried by this launch's payload. Q1-7 (tour requests) and the first-inquiry milestone: no movement (0); their cheapest tests (line F smaller ask, line C channel tag, line D local pages) are the owner's. Q1-3 (page ladder): by page, about 25 guides stand at positions 4-9 with 10+ impressions (e.g. parent-driving 50 at 5.9, bed-hold 28 at 6.5, come-and-go 31 at 7.1, staffing 30 at 7.1, what-must-provide 27 at 7.6, camera 28 at 8.8) and nearly all have 0 clicks; by query no search with 10+ impressions is at 10 or better. FACT: the ranking pages win scattered long-tail searches; HYPOTHESIS: titles that do not carry the searcher's words lose the click. This is the running ledger entry TITLES-QUERY-WORDS (titles pass of 24 Dec, not live yet) and the lesson of 24 Dec: nothing new to start; it is read when that pass is live 28 days. No project started."
     }
    ],
    "lenses": [
@@ -87269,9 +87267,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 6,
+    "empty_streak": 7,
     "empty_minutes": 2,
-    "last_utc": "2026-12-29T16:17Z",
+    "last_utc": "2026-12-29T16:46Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
