@@ -882,6 +882,25 @@
    "score": 8.0,
    "found_utc": "2026-12-29T02:15Z",
    "supervisor_note": "29 Dec 2026 (supervising session): read first netlify/functions/help-answer.mjs at #581's head, the function that writes the answer's paragraph on paying. When the choice includes Medicaid it already says that Medicaid does not pay in a licensed assisted living place, names the Supportive Living Program and links /guides/does-medicaid-pay-for-assisted-living-illinois/, and for a Medicaid-only choice that paragraph comes second in the answer. So the verdict branch of done_when may apply; what could still be added is the State's own locator for those buildings, if the guide's page does not carry it."
+  },
+  {
+   "id": "ACQ-2008",
+   "task": "LIVE ACCURACY, one stale deadline: on the live guide illinois-medicaid-prepaid-funeral the IDHS manual quotation (PM 22-06-01, Funerals and Burials: Who Qualifies, dhs.state.il.us item 18647) reads 'Application has to be made within 3 months after the calendar month of death' and lists 'Assist, Moms and Babies, or AABD Medical'; the page read today says 'within 2 months' and 'All Kids Assist, FamilyCare Assist, Moms and Babies, Family Assist or AABD Medical'. Correct both quotations to the source's words in one commit on a review pull request against main (claude/accuracy-20261229), then have an independent reader verify the changed sentences.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit-fix:illinois-medicaid-prepaid-funeral:deceased-application-deadline",
+   "priority": 1,
+   "evidence": "python3 ops/quotecheck.py --site <main 79b28e8> --all, 29 Dec 2026: illinois-medicaid-prepaid-funeral 35/37 found, the two NOT FOUND are these quotations (37/37 FOUND on 24 Dec, ACQ-1621); curl of https://www.dhs.state.il.us/page.aspx?item=18647 on 29 Dec 2026 prints 'Application has to be made within 2 months after the calendar month of death.'",
+   "expected_tour_acquisition_value": "a wrong deadline on a live page is a family acting a month late; trust in every page the request for help links from",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both quotations in the source's words, build and site checks passing, quotecheck 37/37 for the page, and a verify-live task finished by an independent reader",
+   "score": 15.0,
+   "status": "ready",
+   "found_utc": "2026-12-29T12:53Z"
   }
  ],
  "completed": [
@@ -52848,17 +52867,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeBUjkHX2A6aCXeMkQ",
-   "utc": "2026-12-29T12:43Z",
+   "utc": "2026-12-29T12:53Z",
    "since_utc": "2026-12-29T12:42Z",
    "stock_ready_start": 36,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-29T12:43Z"
-   },
    "time_s": {
-    "planning": 90
+    "planning": 672
    },
-   "mark_utc": "2026-12-29T12:43:30Z"
+   "mark_utc": "2026-12-29T12:53:12Z",
+   "productive_min": 10
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -65040,10 +65056,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-28T16:35Z",
-    "next_check_utc": "2026-12-29T04:35Z",
-    "last_result": "28 Dec 16:4xZ: main moved 9bf983b -> 34c6634 (package #584 with publish batch #585). The 27 new guide pages all answer 200 live; each went through a review packet before packaging; the two live-guide changes in the package (check-illinois-inspection-records, levels-of-senior-care-explained) have pa…",
-    "last_added": 0
+    "last_checked_utc": "2026-12-29T12:53Z",
+    "next_check_utc": "2026-12-30T00:53Z",
+    "last_result": "29 Dec: quotecheck --all on main 79b28e8 (moved from 34c6634 by #589 only). First pass flagged 24 guides; re-run of those: 2 clean on retry, the rest NOT FOUND only where the cited page could not be read (Niles Township bot check, ACQ-1641; nssc.org Cloudflare block, 4 town pages; abe.illinois.gov …",
+    "last_added": 1
    },
    {
     "id": "demand-questions",
@@ -65199,6 +65215,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-29T12:53Z live-accuracy +1: 29 Dec: quotecheck --all on main 79b28e8 (moved from 34c6634 by #589 only). First pass flagged 24 guides; re-run of those: 2 clean on retry, the rest NOT FOUND…",
    "2026-12-29T12:13Z publish-ready +0: 29 Dec 12:2xZ: drafts head 522b3ef unchanged; open PR list read via API (no new publish batch candidate; #384 stays under owner line D). Nothing new qualifies.",
    "2026-12-29T12:13Z draft-review +0: 29 Dec 12:2xZ: drafts head still 522b3ef (git ls-remote), unchanged since the 27 Dec sweep; every draft not on main has a packet. Nothing to review.",
    "2026-12-28T18:44Z demand-questions +0: 28 Dec: DEMAND.md Open on drafts holds 2 worker topics (contract/responsible party; homestead exemption when a parent moves to a facility), room for 1. Searche…",
@@ -65257,8 +65274,7 @@
    "2026-12-24T01:17Z asset-gaps +0: 24 Dec 01:2xZ: new evidence is the 23 Dec read compared with 16 Dec (SC3 ACQ-1587): 35 new decision-stage guides at positions 3.5-11.5 within days, so decision…",
    "2026-12-23T22:43Z channel-yield +0: 23 Dec 22:5xZ: outcomes 17-23 Dec: 20 qualified visitors where separated (fb 0, referral 1, search 1), 0 tour-form views, 0 inquiries; 5 of 7 days not separate…",
    "2026-12-23T17:57Z search-console +0: Checked the fire payload's Search Console block: read=2026-12-16T19:11Z, period 16 Nov to 13 Dec, older than the newest read on file (2026-12-19T15:31Z, 20 Nov…",
-   "2026-12-23T14:58Z publish-ready +0: Only qualifying drafts page, licensed-assisted-living-near-evanston-idph-list, is in open batch #384 (head 5d5bfdb, held for owner line D, conflicts with main)…",
-   "2026-12-23T14:58Z draft-review +0: drafts has 1 page not on main (licensed-assisted-living-near-evanston-idph-list); its packet exists with counts, verdict and 'Corrections verified' (agent read…"
+   "2026-12-23T14:58Z publish-ready +0: Only qualifying drafts page, licensed-assisted-living-near-evanston-idph-list, is in open batch #384 (head 5d5bfdb, held for owner line D, conflicts with main)…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
