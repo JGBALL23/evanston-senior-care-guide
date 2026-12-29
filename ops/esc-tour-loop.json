@@ -805,6 +805,21 @@
    "done_when": "packet at ops/reviews/evanston-record-titles-599.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-29T21:32Z"
+  },
+  {
+   "id": "ACQ-2021",
+   "task": "Verify commit 2f21a94 on draft #591 (five record titles without 'Starting Price') under the review rules, by a reader that did not write it: each changed title against its page's price section; the eleven other titles unchanged.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:town-record-pages-591:2f21a94",
+   "priority": 1,
+   "evidence": "commit 2f21a94 on claude/town-record-pages-20261228",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-29T21:36Z"
   }
  ],
  "completed": [
@@ -52067,6 +52082,35 @@
    ],
    "lesson": "The held town pages use 'Starting Price' in every record title, even for places that print no care price (#591's reader may want to check that against each card).",
    "done_utc": "2026-12-29T21:32Z"
+  },
+  {
+   "id": "ACQ-2020",
+   "task": "CORRECTION to draft #591 (branch claude/town-record-pages-20261228, head 8f03d30): five record pages carry 'Starting Price' in their title while their price section prints no price (Vi at The Glen, Wellshire Morton Grove, Covenant Living of Northbrook, Inspirations of Northbrook, Northbrook Inn Memory Care). tools/build_towns.py gives every record page '<Name>, <Town>: Assisted Living License, Inspections and Starting Price'. A title promises only what the page shows: 'Starting Price' where the card prints an assisted living, memory care or unnamed-kind price, otherwise '<Name>, <Town>: Assisted Living License and Inspections' (the rule of #599 for Evanston). One commit, the suites, then one verify task by an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "fix:591-title-price-promise",
+   "evidence": "#591 head 8f03d30, built pages read 29 Dec 2026: 16 record titles all carry 'Starting Price'; 5 price sections print 'no price printed' for every kind of care shown and no other price.",
+   "expected_tour_acquisition_value": "a search result that promises a price the page does not show sends a choosing family back to the results; a true title keeps these pages ready for the cut that releases #591 (private row recczAAau8nywkepd, P1), so that place-name searches lead to /help/.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on #591's branch, suites pass, the five titles without 'Starting Price' and the eleven others unchanged; verify task added and run by an independent reader",
+   "score": 8.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-29T21:36Z",
+   "result": "Commit 2f21a94 on draft #591 (branch claude/town-record-pages-20261228): tools/build_towns.py now puts 'Starting Price' in a record page's title only where the place's price prints an assisted living, memory care or unnamed-kind price. Five titles changed to '<Name>, <Town>: Assisted Living License and Inspections' (Vi at The Glen, The Wellshire Morton Grove, Covenant Living of Northbrook, Inspirations of Northbrook, Northbrook Inn Memory Care). The other eleven are unchanged. Suites on the head: test.js 863/863, check-guides.js 12709/0, mobile nav pass. #591 stays a held draft. Verify task ACQ-2021.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "2f21a94"
+   },
+   "sources": [
+    "#591 built pages, 29 Dec 2026"
+   ],
+   "done_utc": "2026-12-29T21:36Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -52077,7 +52121,7 @@
   "picked": "none",
   "why": "Worked: monitor (0 tour requests, first yes to the adviser-note offer) and a reply draft for the operator; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec or a new reply"
  },
- "last_verified_action": "ACQ-2018 done 2026-12-29T21:32Z: Review PR #599 (branch claude/evanston-record-titles-20261229, head 14d2296) against main. The titles of The Mather and Three Crowns Park now read '<Name>, Eva…",
+ "last_verified_action": "ACQ-2020 done 2026-12-29T21:36Z: Commit 2f21a94 on draft #591 (branch claude/town-record-pages-20261228): tools/build_towns.py now puts 'Starting Price' in a record page's title only where the…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53192,17 +53236,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeBykdN59KstADzh39",
-   "utc": "2026-12-29T21:30Z",
+   "utc": "2026-12-29T21:36Z",
    "since_utc": "2026-12-29T21:27Z",
    "stock_ready_start": 68,
    "time_s": {
     "planning": 213,
-    "tasks": 128
+    "tasks": 363
    },
-   "mark_utc": "2026-12-29T21:32:41Z",
+   "mark_utc": "2026-12-29T21:36:36Z",
    "deliverables": [
-    "pr:599"
-   ]
+    "pr:599",
+    "correction:2f21a94"
+   ],
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
