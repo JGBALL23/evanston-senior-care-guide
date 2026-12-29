@@ -882,24 +882,6 @@
    "score": 8.0,
    "found_utc": "2026-12-29T02:15Z",
    "supervisor_note": "29 Dec 2026 (supervising session): read first netlify/functions/help-answer.mjs at #581's head, the function that writes the answer's paragraph on paying. When the choice includes Medicaid it already says that Medicaid does not pay in a licensed assisted living place, names the Supportive Living Program and links /guides/does-medicaid-pay-for-assisted-living-illinois/, and for a Medicaid-only choice that paragraph comes second in the answer. So the verdict branch of done_when may apply; what could still be added is the State's own locator for those buildings, if the guide's page does not carry it."
-  },
-  {
-   "id": "ACQ-2011",
-   "task": "Independent reader check of commit 65e4443 on claude/prices-no-wp-figure-20261229 (PR #595): the changed sentences of /senior-living-prices/.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify:senior-living-prices:65e4443",
-   "priority": 1,
-   "evidence": "PR #595",
-   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
-   "impact": 4,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet ops/reviews/prices-no-wp-figure-595.md ends 'Corrections verified' or 'Reopened'",
-   "status": "ready",
-   "found_utc": "2026-12-29T13:42Z"
   }
  ],
  "completed": [
@@ -51824,6 +51806,56 @@
    },
    "lesson": "A release check that reads every value against its source can still pass a value the site's own policy forbids: the package trial reads each new page once against the disclosure policy's Never list (Westminster Place's prices) before the cut.",
    "done_utc": "2026-12-29T13:44Z"
+  },
+  {
+   "id": "ACQ-2011",
+   "task": "Independent reader check of commit 65e4443 on claude/prices-no-wp-figure-20261229 (PR #595): the changed sentences of /senior-living-prices/.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify:senior-living-prices:65e4443",
+   "priority": 1,
+   "evidence": "PR #595",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "impact": 4,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet ops/reviews/prices-no-wp-figure-595.md ends 'Corrections verified' or 'Reopened'",
+   "status": "done",
+   "found_utc": "2026-12-29T13:42Z",
+   "result": "Reader agent (fresh context) checked 65e4443 on #595: the Westminster Place line matches the record page's words and disclosure-policy section 3; the count '8 of the other 25' holds (9 of 26 cards show no amount, one is Westminster Place); the rent and entrance-fee ranges leave it out as the page says; The Mather $734,900 and Vi at The Glen $459,900 match their pages today. One scope defect: both sources print their fees as 2026 prices, the range named no year. Corrected with the reader's sentence word for word in b6abc5e; verify task added. The three presbyterianliving.org pages answered 403 to the reader (Lake Forest Place's $245,900 rests on the 28 Dec reading). Packet ops/reviews/prices-no-wp-figure-595.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/prices-no-wp-figure-595.md"
+   },
+   "done_utc": "2026-12-29T13:47Z",
+   "minutes": 5
+  },
+  {
+   "id": "ACQ-2012",
+   "task": "Independent reader check of commit b6abc5e on claude/prices-no-wp-figure-20261229 (PR #595): the corrected entrance-fee sentence of /senior-living-prices/.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify:senior-living-prices:b6abc5e",
+   "priority": 1,
+   "evidence": "PR #595, packet ops/reviews/prices-no-wp-figure-595.md",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "impact": 4,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the packet ends 'Corrections verified' or 'Reopened'",
+   "status": "done",
+   "found_utc": "2026-12-29T13:47Z",
+   "result": "Second reader agent (fresh context) checked b6abc5e on #595: the one changed sentence is the first reader's corrected sentence word for word; The Mather (floor-plans page, 'Prices effective January 1, 2026') and Vi at The Glen ('View 2026 pricing', lowest $459,900) read today match; the year is stated only for those two. Lake Forest Place's page answered 403 (its $245,900 rests on the 28 Dec reading). Corrections verified. #595 enters the 29 Dec cut at b6abc5e.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/prices-no-wp-figure-595.md"
+   },
+   "done_utc": "2026-12-29T13:49Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -51834,7 +51866,7 @@
   "picked": "ACQ-2008 done, ACQ-2009 done",
   "why": "Worked: live-accuracy sweep found a stale IDHS deadline; PR #594 corrected and verified; stopped: no-worthwhile-work; resume: 14:00Z cut"
  },
- "last_verified_action": "ACQ-2010 done 2026-12-29T13:44Z: Review PR #595 (claude/prices-no-wp-figure-20261229, commit 65e4443, on top of #593's head f86501f5): on /senior-living-prices/ Westminster Place's independent…",
+ "last_verified_action": "ACQ-2012 done 2026-12-29T13:49Z: Second reader agent (fresh context) checked b6abc5e on #595: the one changed sentence is the first reader's corrected sentence word for word; The Mather (floor…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52949,22 +52981,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScwvtF5tCw3g8QYkmq",
-   "utc": "2026-12-29T13:44Z",
+   "utc": "2026-12-29T13:50Z",
    "since_utc": "2026-12-29T13:27Z",
    "stock_ready_start": 36,
    "time_s": {
     "planning": 168,
     "lab: nothing found": 46,
-    "tasks": 854
+    "tasks": 1107
    },
-   "mark_utc": "2026-12-29T13:44:48Z",
-   "productive_min": 3,
-   "current": {
-    "what": "ACQ-2011",
-    "since_utc": "2026-12-29T13:42Z"
-   },
+   "mark_utc": "2026-12-29T13:49:01Z",
+   "productive_min": 10,
    "deliverables": [
-    "pr:#595"
+    "pr:#595",
+    "verification:ops/reviews/prices-no-wp-figure-595.md",
+    "verification:ops/reviews/prices-no-wp-figure-595.md"
    ]
   },
   "monitor": {
