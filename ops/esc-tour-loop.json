@@ -860,6 +860,27 @@
    "executor": "worker",
    "done_when": "the four points are answered in the result, each with what was read; on a failure the line for the supervising session is at the top of NEXT.md",
    "found_utc": "2026-12-29T01:52Z"
+  },
+  {
+   "id": "ACQ-2007",
+   "task": "REQUEST FOR HELP: A FAMILY THAT CHOOSES ONLY MEDICAID GETS NO NEXT STEP. FACT (read 29 Dec 2026 02:40Z at #581's head 8803717: help/index.html, help.js, netlify/functions/find-help.mjs): the page asks 'How will it be paid?' with Medicaid as a choice, but the answer is the same list of State-licensed assisted living and shared housing for every payer; pay is only copied into the notice (find-help.mjs line 125). The answer says 'Not on it: ... supportive living (Medicaid's program)' and links nowhere. Illinois Medicaid pays for assisted-living-style care through the Supportive Living Program (HFS, hfs.illinois.gov/medicalprograms/slf.html; locator /medicalprograms/slf/locate.html), and the live guide /guides/illinois-supportive-living-program/ already explains it and says no SLP site is in Evanston or the nearby suburbs (HFS list read 17 Nov 2026). DO, only after #581 is merged and /help/ answers 200, cut from current main, nothing stacked: when the chosen payers are Medicaid alone (or Medicaid with 'Not sure'), show one more sentence in the answer, above the list: that the places listed are mostly paid privately, that Medicaid's route to this kind of care is the Supportive Living Program, with links to the guide and to HFS's locator. No new field, nothing collected, no change to consent, privacy text or the notice; no place named. Tests: the sentence shows for Medicaid-only, not otherwise. Reader check under ANNEX review before it goes to a cut.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:help-medicaid-only-next-step",
+   "priority": "3",
+   "evidence": "PR #581 head 8803717 read 29 Dec 2026 (help/index.html, help.js, find-help.mjs); hfs.illinois.gov SLP pages read 29 Dec 2026; live guide illinois-supportive-living-program read 29 Dec 2026; Search Console 23 Nov-20 Dec: illinois-supportive-living-program 44 showings, 1 click; 'memory care facilities that accept medicaid in illinois' 9 showings.",
+   "expected_tour_acquisition_value": "A family on Medicaid that sends the request gets a usable next step instead of a list it cannot use; it keeps trust in the guide (objective 2) and is the condition for that family returning or recommending it. Small group (estimate), so impact is modest.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR from current main with the sentence and its test, reader-checked, on the lane's open_prs; or a verdict that #581 as merged already gives a Medicaid family a next step",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-29T16:00Z",
+   "waiting_for": "#581 merged and https://evanstonseniorcareguide.com/help/ answering 200",
+   "score": 8.0,
+   "found_utc": "2026-12-29T02:15Z"
   }
  ],
  "completed": [
@@ -52826,7 +52847,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbdijanSxZWE1ncNtw",
-   "utc": "2026-12-29T02:13Z",
+   "utc": "2026-12-29T02:15Z",
    "since_utc": "2026-12-29T02:12Z",
    "stock_ready_start": 36,
    "productive_min": 0,
@@ -52839,8 +52860,8 @@
    },
    "mark_utc": "2026-12-29T02:13:26Z",
    "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-29T02:13Z"
+    "what": "discover:markets",
+    "since_utc": "2026-12-29T02:15Z"
    }
   },
   "monitor": {
