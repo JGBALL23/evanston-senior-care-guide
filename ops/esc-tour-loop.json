@@ -53112,15 +53112,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCG8E1RHNZucTyWCH",
-   "utc": "2026-12-29T15:44Z",
+   "utc": "2026-12-29T15:46Z",
    "since_utc": "2026-12-29T14:57Z",
    "stock_ready_start": 36,
    "time_s": {
     "tasks": 2796,
-    "planning": 21
+    "planning": 21,
+    "lab: nothing found": 113
    },
-   "mark_utc": "2026-12-29T15:43:57Z",
-   "productive_min": 6,
+   "mark_utc": "2026-12-29T15:45:50Z",
+   "productive_min": 7,
    "deliverables": [
     "email_draft:ops/proposals/note-for-advisers-offer-2026-12-21.md, ops/proposals/answerers-to-listings-2026-12-28.md, ops…",
     "verification:ops/reviews/help-links-597.md",
@@ -53130,11 +53131,7 @@
     "pr:PR #598",
     "verification:ops/reviews/help-links-597.md",
     "pr:PR #597"
-   ],
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-29T15:41Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -86303,10 +86300,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-28T16:37Z",
-     "run": "cse_014eaiSchQWg7Rh5JbBBJzjF",
+     "last_utc": "2026-12-29T15:45Z",
+     "run": "cse_014eaiSeCG8E1RHNZucTyWCH",
      "project": null,
-     "result": "Lens assumptions, 28 Dec 2026: assumption 24 (the 'other' visits are families), second of three package-day reads asked for on 26 Dec; Netlify keeps 24 h, so today's hours could only be read today. Read: one hourly timeseries of browser-class /styles.css loads, 27 Dec 17:00Z to 28 Dec 16:36Z: 22 loads, 11 of them (50%) in 16:00-16:36Z, the half hour package #584 went live (16:32Z record). Same share as 26 Dec (13 of 26). KEEP the change of 26 Dec, hypothesis strengthened: about half of a package day's browser visits may be our own checks; the 28 Dec daily row reads 16:00Z as possibly ours. Th…",
+     "result": "ASSUMPTION 25 (new, 29 Dec 2026): a family searching can find the request page and the price page at all. If false (noindex, wrong canonical, missing from the sitemap, blocked in robots.txt, no internal links), every search play aimed at /help/ would be wasted. LOOKED (curl of the live site, 29 Dec 15:5xZ, after package #596 went live at 15:32Z): /help/ and /senior-living-prices/ answer 200; robots meta 'max-image-preview:large' (no noindex), no X-Robots-Tag header; each canonical is its own address; both are in sitemap.xml; robots.txt allows all but /t/; /llms.txt answers 200 and names both;…",
      "marker": null
     },
     "operations": {
@@ -86325,6 +86322,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T15:45Z",
+     "run": "cse_014eaiSeCG8E1RHNZucTyWCH",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "ASSUMPTION 25 (new, 29 Dec 2026): a family searching can find the request page and the price page at all. If false (noindex, wrong canonical, missing from the sitemap, blocked in robots.txt, no internal links), every search play aimed at /help/ would be wasted. LOOKED (curl of the live site, 29 Dec 15:5xZ, after package #596 went live at 15:32Z): /help/ and /senior-living-prices/ answer 200; robots meta 'max-image-preview:large' (no noindex), no X-Robots-Tag header; each canonical is its own address; both are in sitemap.xml; robots.txt allows all but /t/; /llms.txt answers 200 and names both; the home page links /help/ three times and the cost guide four times. DECISION: KEEP, it holds. What changes from tomorrow: nothing in the build work; whether they rank is a Search Console question (the first read with a period ending after 29 Dec), and asking Google to index both is the supervising session's step on launch day. Added to the list in ops/GROWTH-LOOP.md."
+    },
     {
      "utc": "2026-12-29T13:30Z",
      "run": "cse_014eaiScwvtF5tCw3g8QYkmq",
@@ -87057,18 +87066,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens competitors, a question of my own (the audit read the referral sites' Evanston pages and homepages on 25 Dec, so not again): which statewide Illinois family questions do the large referral sites and planning sites answer and rank for that this guide has no page for? Read 26 Dec 01:1xZ by web search: Caring.com and A Place for Mom Illinois pages (assisted living regulations Illinois, Illinois assisted living cost, memory care licensing, SLP), medicaidplanningassistance.org and brevy.com (Illinois personal needs allowance), the state's respite program listings (omb.illinois.gov CSFA, the Respite Program Act), and the shared housing vs assisted living question (210 ILCS 9/10, ILAO). Checked against main's build-guides.py text, not slugs: personal needs allowance has its own section in the Medicaid long-term care guide (HFS notice of 25 Jan 2024, $60); shared housing is named 234 times across guides; emergency and voucher respite are covered in the respite and caregiver guides; regulations, cost, memory care licensing and SLP each have a live page. FACT: no gap found among these. Empty sprint, said plainly. What would reopen it: a Search Console query with impressions for a statewide question with no page, or IDHS/ilsos.gov becoming readable (demand study 2 rows 11 and 12)."
-    },
-    {
-     "utc": "2026-12-25T23:51Z",
-     "run": "cse_014eaiSeCos6dvEsELUES7K3",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens assets, 25 Dec 2026 (cse_014eaiSeCos6dvEsELUES7K3). Read ops/research/gsc-2026-12-24-chrome.md (Search Console, 16-22 Dec, by page). Question 2 (pages in the first ten without a click): 18 pages stood at places 4.0 to 9.8 with no click; the largest has 33 impressions in the week (assisted-living-come-and-go-illinois, 7.6), then 32, 32, 22 and below. FACT: at those counts no click is what chance gives (at roughly 2 to 3 clicks per 100 impressions at places 5 to 10, 33 impressions give 0 or 1 click); there is no evidence that a title or description is the cause, and a rewrite now would change an element of a page with too few impressions to read its effect (the rule of measuring the first change). HYPOTHESIS for later: a page that keeps 100 or more impressions a week at place 10 or better with no click has a snippet problem. Question 1 (a new format for an existing asset): the free-help pages (SHIP, Medicare appeals, the bill-or-denial page built this session on drafts 807b4df) could form a one-page sheet an intermediary hands out; that is the WHO-TO-CALL printable pattern already in the repository, held for its own measure (one printable opened in 28 days: checklist_opens 1). Result: no project; reopen when a page shows 100+ weekly impressions at place 10 or better with no click (next Search Console read after 27 Dec), or when a printable records more than 3 opens in 28 days."
     }
    ],
    "lenses": [
@@ -87219,9 +87216,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
+    "empty_streak": 5,
     "empty_minutes": 2,
-    "last_utc": "2026-12-29T13:30Z",
+    "last_utc": "2026-12-29T15:45Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

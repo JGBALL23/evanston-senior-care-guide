@@ -199,6 +199,8 @@ The assumptions lens takes the one whose failure would change the most work, say
 
 24. The visits counted as "other" are families. (Added and read 26 Dec 2026, cse_014eaiSbXpH4c8wvMTRiQejY, ops/research/assumption-other-visits-are-families-2026-12-26.md: 13 of 26 browser stylesheet loads in the 24 hours to 16:52Z fell in the three hours when packages went live and were checked. CHANGED, as a hypothesis: part of 'other' (63% of the 28-day count) may be our own live checks. Proposal ops/improve/proposals/2026-12-26-mark-own-live-checks.md; re-read at the next three package days. SECOND READ 28 Dec 2026 (cse_014eaiSchQWg7Rh5JbBBJzjF, private row recctJrKw2qan2DV3): 11 of 22 browser stylesheet loads in the 24 hours fell in the half hour package #584 went live; same share as 26 Dec. Kept, strengthened; one more package-day read.)
 
+25. The request page and the price page can be found by search at all. (Added and read 29 Dec 2026, cse_014eaiSeCG8E1RHNZucTyWCH, live site after package #596: both 200, no noindex, own canonical, in sitemap.xml and /llms.txt, robots.txt allows them, linked from the home page and the guides. KEPT. Whether they rank is the first Search Console read with a period ending after 29 Dec.)
+
 ## Idea bank (supervising session, 11 December 2026)
 
 Hypotheses, not orders. Each must be checked against evidence read that day. The first five were opened as projects on 11 December (see planner/projects); the others wait for a sprint.
