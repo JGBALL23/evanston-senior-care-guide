@@ -52765,9 +52765,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWg9frxemNriVapxK",
-   "utc": "2026-12-29T01:42Z",
+   "utc": "2026-12-29T01:45Z",
    "since_utc": "2026-12-29T01:42Z",
-   "stock_ready_start": 36
+   "stock_ready_start": 36,
+   "productive_min": 1,
+   "deliverables": [
+    "lab:objectives built packet:ops/research/lab-objectives-2026-12-29.md"
+   ],
+   "time_s": {
+    "lab": 170
+   },
+   "mark_utc": "2026-12-29T01:44:50Z"
   },
   "monitor": {
    "last_utc": "2026-12-28T22:03Z"
@@ -85796,10 +85804,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-27T22:18Z",
-     "run": "cse_014eaiSbZ8Q3oTBooDGhNwdH",
+     "last_utc": "2026-12-29T01:44Z",
+     "run": "cse_014eaiSeWg9frxemNriVapxK",
      "project": null,
-     "result": "LENS objectives, 27 Dec 2026. QUESTION: which Q1 objective has not moved in 14 days, and what is the cheapest test? EVIDENCE (the fire payload's Search Console read of 23 Dec, period 23 Nov to 20 Dec, queries with 3 or more impressions): FACT, Q1-2 local intent: queries naming Evanston had about 348 impressions in 28 days, about 87 a week, against 5 a week in the baseline of 16-22 Nov and a working target of 300 a week by February. They got 0 clicks, at positions 53 to 91 (assisted living cost evanston il 47 at 72.9; memory care evanston il 24 at 78.1; /assisted-living-evanston/ 313 impressio…",
+     "result": "Lens objectives: Q1-3 page ladder moved from 3 (25 Nov) to 25 pages at page level (proxy), 688 impressions, 12 clicks; the unmoved number is clicks and the step after them, already tested by P5 (ACQ-1985, 26 Jan) once the cut links every guide to /help/. No new project; packet ops/research/lab-objectives-2026-12-29.md.",
      "marker": null
     },
     "intermediaries": {
@@ -85944,6 +85952,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-29T01:44Z",
+     "run": "cse_014eaiSeWg9frxemNriVapxK",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/lab-objectives-2026-12-29.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens objectives: Q1-3 page ladder moved from 3 (25 Nov) to 25 pages at page level (proxy), 688 impressions, 12 clicks; the unmoved number is clicks and the step after them, already tested by P5 (ACQ-1985, 26 Jan) once the cut links every guide to /help/. No new project; packet ops/research/lab-objectives-2026-12-29.md."
+    },
     {
      "utc": "2026-12-29T00:44Z",
      "run": "cse_014eaiSeJi4frveFktTL33As",
@@ -86674,18 +86696,6 @@
      "minutes": 2,
      "quick": true,
      "result": "LAB LOOK, lens seekers, 25 Dec 2026 (Christmas Day), question of my own: what does a family search right after a holiday visit where they noticed a parent declining, and does a page of ours answer it within seven days at no cost? Read today: two web searches (this week's Evanston senior-care news: national directories only, newest dated item July 2026; 'noticed parent declining during holiday visit what to do next Illinois': TV-station and agency articles of 7-21 Dec 2026, a Patch Wilmette brand post, a Daily Herald item of 2019, no Illinois step-by-step page); the live sitemap (guides/noticed-changes-in-parent-holiday-visit/, tour-assisted-living-holiday-week-evanston/ and new-year-changes-older-parents-illinois/ are live); ops/growth.json (the holiday-visit page is already linked in 117 stocked or shipped items). FACT: the decision moment is real and seasonal; the page that answers it exists and its distribution through the operator's stock exists. HYPOTHESIS: its reach shows only in a Search Console period after 27 Dec. Verdict: an empty sprint, said plainly; nothing new to build. Reopens with the first Search Console read whose period ends after 27 Dec (impressions for holiday-visit and 'signs parent needs help' searches on that page)."
-    },
-    {
-     "utc": "2026-12-25T18:48Z",
-     "run": "cse_014eaiSbypiARwefiSZhGc1h",
-     "lens": "model",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "{\"result\":\"Lens model, 25 Dec 2026 (cse_014eaiSbypiARwefiSZhGc1h). Read the private table today (30 rows). The supervising session's rows of 25 Dec 00:23-00:39Z already hold the reverse-engineered path, the first paid test prepared for one yes with its sample, and the questions for a lawyer, an accountant and HR; the 22 Dec row on revenue independent of local traffic holds its reopen conditions (statewide product pages near 1,000 visits a month, or his choice of a path). Nothing has changed since: no owner answer recorded in owner_decisions after 24 Dec 23:23Z, and the traffic that would reopen the independent-revenue row has not moved (92 qualified visitors in 28 days). A further look today would repeat those rows. No project; the next step is his yes or no on the prepared test (held on his board). Nothing written to the private table or to the site.\"}"
     }
    ],
    "lenses": [
@@ -86836,9 +86846,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
+    "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-29T00:44Z",
+    "last_utc": "2026-12-29T01:44Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
