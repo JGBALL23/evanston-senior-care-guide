@@ -53146,15 +53146,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSav3iNgUU6HU7M2hUD",
-   "utc": "2026-12-29T18:44Z",
+   "utc": "2026-12-29T18:46Z",
    "since_utc": "2026-12-29T18:42Z",
    "stock_ready_start": 31,
    "time_s": {
     "lab: nothing found": 129,
-    "planning": 0
+    "planning": 143
    },
-   "mark_utc": "2026-12-29T18:44:09Z",
-   "productive_min": 0
+   "mark_utc": "2026-12-29T18:46:32Z",
+   "productive_min": 0,
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-29T18:46Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
@@ -64751,11 +64755,11 @@
     ],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T16:16Z",
-    "last_plan_result": "29 Dec: 21 review packets marked publish-ready whose slug is not in main's build-guides.py: all are pages that name communities (held for owner line D, ACQ-1435), held pull requests (#591, #598) or sheets and PRs that ship through the daily package; no guide packet is waiting for a publish batch.",
+    "last_planned_utc": "2026-12-29T18:46Z",
+    "last_plan_result": "Every ops/reviews packet with a publish-ready verdict checked against the live site: those not under /guides/ are packets of site pull requests already in the package or held (590-598, 591 held), not guides waiting to be ported; nothing new since the 16:16Z pass.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSbu8vaMxhJVjGDp2hE"
+    "last_plan_run": "cse_014eaiSav3iNgUU6HU7M2hUD"
    },
    {
     "id": "demand",
@@ -64830,9 +64834,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T15:41Z",
-    "last_plan_result": "Looked at the lane's evidence on 29 Dec 15:4xZ: scoreboard 28 days to 29 Dec (5 tour-form views, 4 assessment starts, 0 inquiries) and the first read of the request page's six steps (live 15:32Z; only the marked owner test, which reached 'request saved'). No measured step to plan against yet: the r…",
-    "last_plan_run": "cse_014eaiSeCG8E1RHNZucTyWCH",
+    "last_planned_utc": "2026-12-29T18:46Z",
+    "last_plan_result": "Read the live /help/ page and help.js today: the closed notice is hidden by default and /api/find-help answers open:true; links resolve to the directory, price page and four record pages; no defect. Changes argued from conversion numbers wait for the owner's 25-view review; nothing else on the path…",
+    "last_plan_run": "cse_014eaiSav3iNgUU6HU7M2hUD",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -65328,6 +65332,8 @@
    }
   ],
   "log": [
+   "2026-12-29T18:46Z publish +0: Every ops/reviews packet with a publish-ready verdict checked against the live site: those not under /guides/ are packets of site pull requests already in the …",
+   "2026-12-29T18:46Z conversion +0: Read the live /help/ page and help.js today: the closed notice is hidden by default and /api/find-help answers open:true; links resolve to the directory, price…",
    "2026-12-29T18:16Z distribution +0: 29 Dec 18:2xZ: new since 13:28Z: #581 and #593 merged, /help/ and the price PDF answer 200, ACQ-1959 and ACQ-1990 done (texts for the request page prepared). T…",
    "2026-12-29T18:16Z search +0: 29 Dec 18:2xZ: the evidence is the same as the 17:13Z pass (the payload's Search Console read of 23 Dec, period to 20 Dec; newest on file 24 Dec). Strongest un…",
    "2026-12-29T17:14Z partnerships +0: 29 Dec 17:2xZ: what this lane could take on is held (communities, placement advisers, hospital and rehab desks: row recXxQMpOxxrjavnN). DIRECTORIES reads on 5 …",
@@ -65365,9 +65371,7 @@
    "2026-12-28T18:11Z distribution +0: No facebook_post pending within 48 h in state.json; post_text items for 3 and 9 Jan already ready; ledger FB-LINK-POSTS exhausted-market (reopens with a new to…",
    "2026-12-28T18:11Z search +0: Looked at the routine-fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; the store already holds a newer read of 24 Dec) and the lane's done tasks…",
    "2026-12-28T16:59Z partnerships +0: Looked at: the 4 partnerships ACT items (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry; all worked, read-replies only) and a new pool…",
-   "2026-12-28T16:35Z distribution +0: Evidence: operator stock 66 ready (by_day 29 Dec 62), the launch texts for /help/ already prepared and held for TEST PASSED (ACQ-1959), FB-LINK-POSTS exhausted…",
-   "2026-12-28T16:35Z search +0: Evidence: the Search Console data in this run's payload (period 23 Nov-20 Dec, read 23 Dec) is older than the read on file (24 Dec, period to 22 Dec); its larg…",
-   "2026-12-28T15:18Z build +1: Read #581's publication gate on head faf8b6e: 3 entries with one reader; one task (ACQ-1968) for their second reading by fresh readers on a new branch. Other b…"
+   "2026-12-28T16:35Z distribution +0: Evidence: operator stock 66 ready (by_day 29 Dec 62), the launch texts for /help/ already prepared and held for TEST PASSED (ACQ-1959), FB-LINK-POSTS exhausted…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
