@@ -823,11 +823,13 @@
    "executor": "worker (build), then two readers, then an independent release check",
    "done_when": "the pull request is open with both readings entered; the release check's verdict names the full head; on a pass it is off the excluded list",
    "deliverable": {
-    "type": "verification",
-    "ref": "ops/reviews/lake-forest-release.md"
+    "type": "pr",
+    "ref": "600"
    },
-   "status": "ready",
-   "found_utc": "2026-12-29T23:12Z"
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-29T23:12Z",
+   "waiting_for": "Private table row recG9kY5YUcPI8QMR: one word adds the two Lake Forest pages to the list in check-guides.js (MAY) of pages that may name Westminster Place; an assertion of that kind is never changed by a worker.",
+   "result": "Pull request #600 (draft) opened on top of #591 (branch claude/lake-forest-pages-20261229, head a84cdd7e): /senior-living-lake-forest/ and /senior-living-lake-forest/lake-forest-place/, built by tools/build_towns.py from the record kept under held. Two readers who did not see each other's reading agree on every value (ops/reviews/lake-forest-readings.md). The disclosure sentence stands once on each of the two pages, in the wording of the price page; no other page changed except the price page's link to the new town page. test.js 862/862 (root-entry list + senior-living-lake-forest, listed under Tests changed); check-guides.js 2 failed, MAY only. Release check queued as ACQ-2031 for a session that built none of it. 600 added to controller/package/excluded and to the build lane's open_prs."
   },
   {
    "id": "ACQ-2030",
@@ -843,6 +845,28 @@
    "done_when": "three ledger entries, each with a first test in the operator's hands, a page pull request, or a needs-owner recommendation with its smallest first step; the result says which is which",
    "status": "ready",
    "found_utc": "2026-12-29T23:23Z"
+  },
+  {
+   "id": "ACQ-2031",
+   "task": "RELEASE CHECK OF PULL REQUEST #600 (Lake Forest town page and Lake Forest Place record page, on top of #591), by a session that built none of it, at the pull request's head (a84cdd7e on 30 Dec 2026). The same six checks as ACQ-2027 for #591 (changed lines against source and ops/reviews/lake-forest-readings.md; suites on the tree merged with main and the build reproducing the committed pages; the same treatment as every other place; the disclosure sentence exactly once on each of the two pages and nowhere else, in the wording of the price page; every outside link opens, sitemap, reachable from the price page's list of towns; no promise of an introduction, placement or arrangement). Known: check-guides.js fails 2 checks because its list of pages that may name Westminster Place (MAY) lacks the two pages; that list is a decision named in owner_review_needed. Write ops/reviews/lake-forest-release.md, last line 'VERDICT: PASS at <full head>' (naming the MAY item as open in owner_review_needed) or 'VERDICT: NOT READY'. On a PASS, and once the MAY item in owner_review_needed is closed, take 600 off controller/package/excluded.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": "1",
+   "key": "release:lake-forest-600",
+   "evidence": "PR #600 opened 30 Dec 2026 by cse_014eaiSc5HN43CHvbjz2NHj6 (ACQ-2028); two readings agree (ops/reviews/lake-forest-readings.md).",
+   "expected_tour_acquisition_value": "quality gate before publication of the Lake Forest pages (private row recDIYXWnI6J6A7ty)",
+   "executor": "worker in a later session (built none of it)",
+   "done_when": "ops/reviews/lake-forest-release.md ends with a verdict naming the full head",
+   "not_run": [
+    "cse_014eaiSc5HN43CHvbjz2NHj6"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/lake-forest-release.md"
+   },
+   "status": "ready",
+   "found_utc": "2026-12-29T23:56Z"
   }
  ],
  "completed": [
@@ -53439,7 +53463,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc5HN43CHvbjz2NHj6",
-   "utc": "2026-12-29T23:44Z",
+   "utc": "2026-12-29T23:57Z",
    "since_utc": "2026-12-29T23:42Z",
    "stock_ready_start": 68,
    "productive_min": 2,
@@ -53447,9 +53471,13 @@
     "data:ops/operator/verify_funnel.py"
    ],
    "time_s": {
-    "tasks": 141
+    "tasks": 931
    },
-   "mark_utc": "2026-12-29T23:44:21Z"
+   "mark_utc": "2026-12-29T23:57:31Z",
+   "current": {
+    "what": "ACQ-2028",
+    "since_utc": "2026-12-29T23:45Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -65154,7 +65182,8 @@
     439,
     546,
     577,
-    591
+    591,
+    600
    ],
    "superseded": [
     90,
@@ -65415,9 +65444,10 @@
      518,
      560,
      591,
-     598
+     598,
+     600
     ],
-    "owner_open": 14,
+    "owner_open": 15,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-29T22:53Z",
     "last_plan_result": "29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 28 Dec and no Search Console period ending after 27 Dec exists yet; unshipped #518, #560, #598 already have tasks. Any further page now would…",
