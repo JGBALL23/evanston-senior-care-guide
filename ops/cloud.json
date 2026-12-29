@@ -425,7 +425,33 @@
     }
    ]
   },
-  "per_tag_note": "per_tag is what the last monitoring pass wrote for each tag. It is not a total and not a record: fb-lkf-1129 read 4 here on 3 Dec 2026 and 0 from 5 Dec on. Read days later it shows 0 for a tag whatever the tag brought, and a tag missing from it is unread, not zero. A tag's history is the tag record: python3 -I ops/operator/tagrecord.py TAG (the daily rows and ops/tag_ledger.json, which keeps every day). No report and no decision reads per_tag. (ACQ-1837 and the audit, 26 Dec 2026)"
+  "per_tag_note": "per_tag is what the last monitoring pass wrote for each tag. It is not a total and not a record: fb-lkf-1129 read 4 here on 3 Dec 2026 and 0 from 5 Dec on. Read days later it shows 0 for a tag whatever the tag brought, and a tag missing from it is unread, not zero. A tag's history is the tag record: python3 -I ops/operator/tagrecord.py TAG (the daily rows and ops/tag_ledger.json, which keeps every day). No report and no decision reads per_tag. (ACQ-1837 and the audit, 26 Dec 2026)",
+  "help_page_first_read": {
+   "window_utc": "2026-12-29T15:30Z/2026-12-29T16:00Z",
+   "read_by": "supervising session, the host's totals (get-topk, urls with their query, browser class)",
+   "help_view_by_note": {
+    "owner-test": 1,
+    "fb-nsw-1229": 1,
+    "fb-esn-1229": 1,
+    "facebook": 1
+   },
+   "later_steps_by_note": {
+    "help-started": {
+     "owner-test": 1
+    },
+    "help-email": {
+     "owner-test": 1
+    },
+    "help-tried": {
+     "owner-test": 1
+    },
+    "help-saved": {
+     "owner-test": 1
+    },
+    "help-out": "no row"
+   },
+   "reading": "owner-test is the marked test. The three other openings came in the minutes after two posts were submitted (15:47Z, pending; 15:59Z, live): the platform's own loads by the finding of 27 Dec, one of them with the tag of a post no member could see yet. No family counted in this window."
+  }
  },
  "summary": {
   "last_utc": "2026-11-19T01:24Z",
@@ -1870,7 +1896,13 @@
     "help_email": 0,
     "help_tried": 0,
     "help_saved": 0,
-    "help_out": 0
+    "help_out": 0,
+    "help_requests": 0,
+    "help_copies_in_time": 0,
+    "help_later_sent": 0,
+    "help_replies": 0,
+    "help_outcomes": 0,
+    "help_note": "help_requests and the four counts after it: read by the supervising session on 29 Dec between 15:41Z and 15:45Z (the notices searched by their sender and the words of their subject: one, the marked test, left out). The day's last read is the evening block's. The marked test left one each of help-view, help-started, help-email, help-tried and help-saved with the note owner-test at 15:34Z: leave them out of help_views and the other step counts."
    }
   ],
   "totals": {
