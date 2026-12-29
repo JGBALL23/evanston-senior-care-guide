@@ -790,24 +790,6 @@
    "executor": "worker",
    "done_when": "the four points are answered in the result, each with what was read; on a failure the line for the supervising session is at the top of NEXT.md",
    "found_utc": "2026-12-29T01:52Z"
-  },
-  {
-   "id": "ACQ-2017",
-   "task": "A ROUTE FOR THE NOTE ans-0109 (and the accuracy note an-1228cev). Both are written for the City of Evanston's senior services, and both name as their thread the City's service-desk ticket of 7 to 9 Dec 2026 (em-1207ve): a message in that thread reaches the desk's ticket system, not the staff who keep the Dementia Friendly Evanston resources or the Levy Senior Center desk. Read the City's own pages for a general address that its senior services print (the Levy Senior Center, the long term care ombudsman's office, the Dementia Friendly Evanston page, the department's contact page). If one is printed: put it on both items as send_to with the page and the day it was read, and turn each text into a first email of its own (greeting without a name, the opt-out line last, ops/operator/disclosure_check.py kind email, ops/tools/stock_check.py). If none is printed: mark both items 'no route' with what was read, and say whether the City's contact form takes such a message (fields, CAPTCHA, account). No person is named in the repository.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "followup",
-   "key": "ans-0109-route-20261229",
-   "priority": 2,
-   "status": "ready",
-   "evidence": "ops/growth.json items ans-0109 (operator_note_1229) and an-1228cev (operator_note_1228); ops/state.json actions E-em-1207ve, A-em-1207ve-ack, P-em-1207ve.",
-   "expected_tour_acquisition_value": "The City's senior services meet Evanston families at the desk and keep a resource page: one note that reaches them offers the Evanston list, the page for organizations and the dated price sheet.",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (preparation in growth.json); the operator sends",
-   "done_when": "both items carry a route read on the City's own pages that day, or the words 'no route' with what was read",
-   "found_utc": "2026-12-29T16:11Z"
   }
  ],
  "completed": [
@@ -52004,6 +51986,41 @@
     "ref": "PR #597"
    },
    "done_utc": "2026-12-29T15:43Z"
+  },
+  {
+   "id": "ACQ-2017",
+   "task": "A ROUTE FOR THE NOTE ans-0109 (and the accuracy note an-1228cev). Both are written for the City of Evanston's senior services, and both name as their thread the City's service-desk ticket of 7 to 9 Dec 2026 (em-1207ve): a message in that thread reaches the desk's ticket system, not the staff who keep the Dementia Friendly Evanston resources or the Levy Senior Center desk. Read the City's own pages for a general address that its senior services print (the Levy Senior Center, the long term care ombudsman's office, the Dementia Friendly Evanston page, the department's contact page). If one is printed: put it on both items as send_to with the page and the day it was read, and turn each text into a first email of its own (greeting without a name, the opt-out line last, ops/operator/disclosure_check.py kind email, ops/tools/stock_check.py). If none is printed: mark both items 'no route' with what was read, and say whether the City's contact form takes such a message (fields, CAPTCHA, account). No person is named in the repository.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "ans-0109-route-20261229",
+   "priority": 2,
+   "status": "done",
+   "evidence": "ops/growth.json items ans-0109 (operator_note_1229) and an-1228cev (operator_note_1228); ops/state.json actions E-em-1207ve, A-em-1207ve-ack, P-em-1207ve.",
+   "expected_tour_acquisition_value": "The City's senior services meet Evanston families at the desk and keep a resource page: one note that reaches them offers the Evanston list, the page for organizations and the dated price sheet.",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (preparation in growth.json); the operator sends",
+   "done_when": "both items carry a route read on the City's own pages that day, or the words 'no route' with what was read",
+   "found_utc": "2026-12-29T16:11Z",
+   "result": "Route read 29 Dec on the City's own pages: aging@ (Senior Services division) is printed under Contact Us on the Dementia Friendly Evanston Resources page and the DFE page; levycenter@ and ombudsman@ on the Levy Center senior services page. Gmail in:sent shows aging@ already had two resource offers (18 Nov from the earlier mailbox, 3 Dec) with no answer, not recorded in state.json or growth.json. an-1228cev: all five findings re-read today, rewritten as an email in our own thread to aging@ (disclosure_check email PASS, 142 words, opt-out last, stock_check 0 problems), ready from 30 Dec 14:30Z. ans-0109: hold, no route: the address has had the same kind of offer twice unanswered; reopens when a person answers an-1228cev.",
+   "verdicts": {
+    "an-1228cev": "ACT: route aging@, in our thread",
+    "ans-0109": "WATCH: no route; reopens on a person's answer to an-1228cev"
+   },
+   "sources": [
+    "https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php",
+    "https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston.php",
+    "https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/index.php"
+   ],
+   "lesson": "A duplicate check from state.json alone misses emails sent before the records began (from the earlier mailbox in November): the Gmail in:sent search by address, without a date limit, is the check that holds.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/growth.json ready tag an-1228cev"
+   },
+   "done_utc": "2026-12-29T16:15Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -52014,7 +52031,7 @@
   "picked": "ACQ-1990 done, ACQ-1958 done, ACQ-2007 done, ACQ-1959 done, ACQ-2014 done, ACQ-2015 done, ACQ-1978 done, ACQ-2016 done, ACQ-492 waiting_on_data, ACQ-810 waiting_on_data, ACQ-1841 waiting_on_data",
   "why": "Worked: request page live; links PR 597 and card PR 598 reader-checked; price-sheet sentence in 15 planned answers. stopped: no-worthwhile-work; resume: help_* counts or new Search Console read"
  },
- "last_verified_action": "ACQ-1959 done 2026-12-29T15:43Z: Parts 1 and 2 (28 Dec): post texts and the organisation email in ops/proposals/help-launch-texts-2026-12-28.md and growth.json, status hold until the launch li…",
+ "last_verified_action": "ACQ-2017 done 2026-12-29T16:15Z: Route read 29 Dec on the City's own pages: aging@ (Senior Services division) is printed under Contact Us on the Dementia Friendly Evanston Resources page and t…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53129,9 +53146,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbu8vaMxhJVjGDp2hE",
-   "utc": "2026-12-29T16:12Z",
+   "utc": "2026-12-29T16:15Z",
    "since_utc": "2026-12-29T16:12Z",
-   "stock_ready_start": 31
+   "stock_ready_start": 31,
+   "productive_min": 3,
+   "deliverables": [
+    "email_draft:ops/growth.json ready tag an-1228cev"
+   ],
+   "time_s": {
+    "tasks": 196
+   },
+   "mark_utc": "2026-12-29T16:15:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T08:59Z"
