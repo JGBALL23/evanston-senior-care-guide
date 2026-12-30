@@ -54837,17 +54837,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeF1p4orGeHpHfbmcf",
-   "utc": "2026-12-30T22:48Z",
+   "utc": "2026-12-30T22:50Z",
    "since_utc": "2026-12-30T22:42Z",
    "stock_ready_start": 102,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-30T22:47Z"
-   },
    "time_s": {
-    "planning": 336
+    "planning": 336,
+    "lab: nothing found": 163
    },
-   "mark_utc": "2026-12-30T22:47:36Z"
+   "mark_utc": "2026-12-30T22:50:19Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
@@ -89862,10 +89860,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-30T02:28Z",
-     "run": "cse_014eaiSfCQ5kSsXQsig3m94f",
+     "last_utc": "2026-12-30T22:50Z",
+     "run": "cse_014eaiSeF1p4orGeHpHfbmcf",
      "project": null,
-     "result": "Lens assumptions, assumption 24 (the 'other' visits are families), third package-day read owed since 28 Dec. Sources read today: Netlify observability hourly timeseries of browser /styles.css (29 Dec 03Z-30 Dec 02:27Z, 43 loads), Netlify referrer top-k for the same loads (31 pages), ops/research/assumption-other-visits-are-families-2026-12-26.md, ops/cloud.json daily row notes of 29 Dec, the ledger. Candidates weighed: (1) assumption 24 third read: taken, it decides how every lane's visitor count is read; (2) assumption 3 (families ask a guide for a tour): not retaken, its trigger of 10 genui…",
+     "result": "Lab look, 30 Dec 2026 (cse_014eaiSeF1p4orGeHpHfbmcf), lens assumptions. Belief tested: \"nobody else near Evanston shows the starting price each place prints, with a date\" (the reason the price page and /help/ are ours alone; reassessment row recxb0BJvVoGohsCK, P3). Sources read today: web search \"assisted living cost Evanston IL monthly prices 2026\" (caring.com, seniorliving.org, aplaceformom.com, seniorly.com, seniorsite.org, miradorliving.com in the results); web search \"memory care Evanston IL prices compare communities\"; www.seniorly.com/memory-care/illinois/evanston, which now answers 30…",
      "marker": null
     },
     "operations": {
@@ -89898,6 +89896,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T22:50Z",
+     "run": "cse_014eaiSeF1p4orGeHpHfbmcf",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lab look, 30 Dec 2026 (cse_014eaiSeF1p4orGeHpHfbmcf), lens assumptions. Belief tested: \"nobody else near Evanston shows the starting price each place prints, with a date\" (the reason the price page and /help/ are ours alone; reassessment row recxb0BJvVoGohsCK, P3). Sources read today: web search \"assisted living cost Evanston IL monthly prices 2026\" (caring.com, seniorliving.org, aplaceformom.com, seniorly.com, seniorsite.org, miradorliving.com in the results); web search \"memory care Evanston IL prices compare communities\"; www.seniorly.com/memory-care/illinois/evanston, which now answers 308 to www.carescout.com/memory-care/illinois/evanston (read); www.aplaceformom.com/memory-care/illinois/evanston (read, first 100,000 characters); caring.com Evanston page answered 403. FACTS: CareScout (Seniorly's pages now redirect there) shows \"From $X/mo\" on 21 of 23 cards, with no source or date per price (\"Last updated November 01, 2026\" is the page's); its Evanston memory care figure for one place is $4,295 a month, below every memory care price the places print on the guide's price page (lowest $6,999). A Place for Mom shows \"Starting at $X,XXX/mo\" placeholders behind \"Get pricing\" and an Evanston average of $8,084 built from what residents of its partner communities paid in 2023-2024. VERDICT on the belief: it holds. Neither site shows the price a place prints, with where and when it was read; one shows undated figures that can be lower than any place's own, and the other asks for contact details first. Candidates weighed: (1) one sentence on /senior-living-prices/ saying why its figures can differ from the \"from\" figures of referral sites: a live-page change with no evidence yet that a family leaves over the difference; not built; worth it if the openings of /help/ or the price page show exits at the price step once enough are counted. (2) Use the contrast in the operator's texts (\"the price each place prints, dated, no contact details asked\"): the texts already say this (no change). (3) Nothing for the held channels. Verdict: empty sprint; the belief holds; nothing built."
+    },
     {
      "utc": "2026-12-30T22:13Z",
      "run": "cse_014eaiSb7dz8UJyomUj6H3Li",
@@ -90624,18 +90634,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens markets, 27 Dec 23:5xZ. Groups the lens names, checked against the 148 live guides on main: far away (senior-living-no-family-nearby-illinois), a couple with different needs (couple-different-care-needs-assisted-living-illinois), a veteran (va-aid-and-attendance-benefit, va-home-based-primary-care-and-aide, parent-losing-sight-medicare-va-illinois), another language (parent-limited-english-interpreter-illinois), a short stay (evanston-respite-care; a trial stay in assisted living has no official source found today, recorded as row 3 of build order 4), younger-onset and LGBTQ parents (pages live): each has a page. Against the service area of 27 Dec: who-to-call pages exist for 17 towns; Glencoe and Kenilworth stay walled (403, ledger TOWN-PAGES); Lake Bluff, not screened before, is covered by the live lake-forest-who-to-call page (Shields Township, Dickinson Hall's lending for Lake Bluff residents), and Bannockburn is named on deerfield-who-to-call, so pages for them would be near-duplicates (as Highwood, dropped 25 Dec). Today's 68 local results pages show this guide in none of the first ten for '<kind> <town> il' in 17 towns: the unserved group is not a kind of family but every family searching a town's name with a kind of care, and that is the TOWN-PAGES and EASIER-LOCAL-SEARCHES plays already running and waiting on a Search Console read. Empty sprint: nothing new to build this week."
-    },
-    {
-     "utc": "2026-12-27T22:18Z",
-     "run": "cse_014eaiSbZ8Q3oTBooDGhNwdH",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "LENS objectives, 27 Dec 2026. QUESTION: which Q1 objective has not moved in 14 days, and what is the cheapest test? EVIDENCE (the fire payload's Search Console read of 23 Dec, period 23 Nov to 20 Dec, queries with 3 or more impressions): FACT, Q1-2 local intent: queries naming Evanston had about 348 impressions in 28 days, about 87 a week, against 5 a week in the baseline of 16-22 Nov and a working target of 300 a week by February. They got 0 clicks, at positions 53 to 91 (assisted living cost evanston il 47 at 72.9; memory care evanston il 24 at 78.1; /assisted-living-evanston/ 313 impressions at 72.7). So impressions moved; position and clicks did not. FACT, Q1-3: by page average, at least 12 guides with 10 or more impressions stand at 10 or better (for example estate recovery 8.6, supportive living 9.0, medication help 6.5, unsafe driving 5.9, closing 4.1, bed hold 6.5). That is an ESTIMATE of the query-level measure, and it is near the target of 12. HYPOTHESIS: the local block is domain authority on the paid-directory searches (investigation competitor-advantages, 22 Dec), not page coverage. The cheapest tests that would move it (local record and comparison pages, a referral listing, local press) are already ledger plays held for owner decisions. No new project: a new page for local queries would duplicate /assisted-living-evanston/ and the town pages. Next read: the first Search Console read whose period ends after 27 Dec, for local-intent positions. Empty sprint, said plainly."
     }
    ],
    "lenses": [
@@ -90806,9 +90804,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-30T22:13Z",
+    "empty_streak": 4,
+    "empty_minutes": 1,
+    "last_utc": "2026-12-30T22:50Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
