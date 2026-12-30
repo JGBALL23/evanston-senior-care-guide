@@ -63,6 +63,19 @@ def build():
     # The record pages are reached from the Evanston list. They are not listed here by name: this file carries the
     # default line only, and the disclosure policy keeps the author's workplace off pages that do not carry the
     # disclosure sentence (check-guides.js, "Westminster Place is named only on the listed pages").
+    # 30 Dec 2026 (ESCG worker ACQ-2044): the town pages live since #591 (one page per town: every licensed place,
+    # nothing ranked, a link to /help/), found from the built folders so a new town page is listed when it is built.
+    # A town page that names the author's workplace is left out, for the same reason as the record pages above.
+    towns = sorted(d for d in os.listdir(DIST if os.path.isdir(DIST) else ".")
+                   if d.startswith("senior-living-") and d not in ("senior-living-evanston", "senior-living-prices"))
+    town_lines = []
+    for d in towns:
+        h = page(d + "/index.html")
+        if h is None or "Westminster Place" in h:
+            continue
+        town_lines.append(line(d + "/index.html"))
+    if town_lines:
+        out += ["", "## Licensed places by town, near Evanston", ""] + town_lines
     out += ["", "## Guides to the State's records", ""]
     out += [l for l in map(line, guides) if l]
     out += ["", "## Optional", "", "- [Every guide](%s/guides/): the full list of guides." % SITE,

@@ -103,8 +103,11 @@ def town_page(town, recs, help_places, shell, d):
     cards = "\n".join(card(x, by_name.get(x["name"]), x, ts) for x in entries)
     n = len(entries)
     title = "Assisted Living and Memory Care in %s, IL: Every Licensed Place" % town
-    desc = ("Every licensed assisted living and memory care place in %s, IL that the State&rsquo;s record lists: its license, "
-            "its units, its last yearly inspection, the starting price it prints and how to open each report." % town)
+    # 30 Dec 2026 (ESCG worker ACQ-2045, reader check of #602): the description says what the page lists, as its first
+    # paragraph does: places licensed for assisted living or for sheltered care alone, nursing homes not listed, and a
+    # starting price only where the place prints one (the sheltered-care entries carry no price and no record page).
+    desc = ("Every place in %s, IL that the State licenses for assisted living, or for sheltered care alone (nursing homes "
+            "are not listed), with the facts from the State&rsquo;s record and the starting price where the place prints one." % town)
     main = """<main class="band" id="main">
   <div class="wrap hub">
     <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; <a href="/help/">Help finding a community</a></p>
