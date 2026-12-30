@@ -1930,6 +1930,150 @@
    "updated_by": "cse_014eaiSc5HN43CHvbjz2NHj6",
    "first_utc": "2026-12-28T20:02Z",
    "running_since_utc": "2026-12-28T20:02Z"
+  },
+  {
+   "id": "CAREGIVER-QA-FORUMS",
+   "approach": "Answers in public caregiver question forums that families find by search (national forums with question threads)",
+   "status": "needs-owner",
+   "hypothesis": "An adult child choosing for a parent near Evanston asks in a caregiver forum; a sourced answer that points to the dated price page or a town's record page reaches that family and the readers who find the thread by search.",
+   "tried": "30 Dec 2026 (ACQ-2030): rules read. AgingCare's help page says advertisement of any sort is not permitted, and that promotional content and links to outside sources are disabled or removed (agingcare.com/help, read 30 Dec 2026). Caring.com's community code permits mentioning other sites when it is not habitual or self-interested (caring.com/about/community_guidelines, search result read 30 Dec 2026). Reddit's rules could not be fetched from this environment.",
+   "result": "None yet: not tested.",
+   "why": "Posting needs an account and a person's own voice; a worker never posts.",
+   "unknown": "How many threads a month name a North Shore town (expected few); whether answers without a link (AgingCare) bring any visit.",
+   "reopen_when": "Private table row recaNl7w72Ydt9qU2.",
+   "volume": {
+    "attempt": "One answer to one question that names a town in the 17, with at most one link where the forum allows one.",
+    "now": "Not started.",
+    "result": "None.",
+    "ceiling": {
+     "what": "Few questions name a North Shore town; AgingCare removes links.",
+     "held_by": "market"
+    },
+    "ten_times": "Not available: the pool of local questions is small.",
+    "next_step": "Owner: the smallest first step and the recommendation are in Private table row recaNl7w72Ydt9qU2. Worker: on a yes, a weekly read-only list of threads that name a town in the 17, and drafted answers.",
+    "who": "owner",
+    "scale_when": "A tagged landing from a forum answer within 30 days of the answer.",
+    "stop_when": "Four answers without a tagged landing.",
+    "risks": "Self-promotion in a forum that forbids it; the employment disclosure if a thread asks who runs the guide.",
+    "updated_utc": "2026-12-29T23:59Z",
+    "changes": [
+     {
+      "utc": "2026-12-29T23:59Z",
+      "by": "cse_014eaiSc5HN43CHvbjz2NHj6",
+      "keys": [
+       "attempt",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "risks",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   },
+   "updated_utc": "2026-12-29T23:59Z",
+   "updated_by": "cse_014eaiSc5HN43CHvbjz2NHj6",
+   "first_utc": "2026-12-29T23:59Z"
+  },
+  {
+   "id": "VIDEO-TOWN-COSTS",
+   "approach": "Short caption-only videos that answer what senior living costs in a named town, from the dated price page",
+   "status": "needs-owner",
+   "hypothesis": "Video search and the answer engines that quote video show families short answers to 'what does assisted living cost in <town>'. A 60-second screen recording of the price page's town section, with captions, no face and no voice, gives the guide a place in those results.",
+   "tried": "30 Dec 2026 (ACQ-2030): the idea was checked against the ledger; no entry holds video in any form.",
+   "result": "None yet: not tested.",
+   "why": "A channel needs an account in the guide's name; publishing is not a worker's.",
+   "unknown": "Whether town-named cost videos are searched at all at this scale; whether viewers follow a link in the description.",
+   "reopen_when": "Private table row recaNl7w72Ydt9qU2.",
+   "volume": {
+    "attempt": "One video per town (9 towns with a page), each linking its town page with a tag.",
+    "now": "Not started.",
+    "result": "None.",
+    "ceiling": {
+     "what": "Searches of cost by town name: a handful a month per town (Search Console shows 47 showings for 'assisted living cost evanston il' in 28 days).",
+     "held_by": "market"
+    },
+    "ten_times": "One video per place record (24 pages), once the town videos show views.",
+    "next_step": "Owner: the smallest first step and the recommendation are in Private table row recaNl7w72Ydt9qU2. Worker: on a yes, three caption scripts from /senior-living-prices/, every figure dated.",
+    "who": "owner",
+    "scale_when": "10 or more tagged landings from the three videos in 30 days.",
+    "stop_when": "Under 3 tagged landings from the three videos in 30 days.",
+    "risks": "A figure that goes stale in a video that cannot be edited: each video says its read date.",
+    "updated_utc": "2026-12-29T23:59Z",
+    "changes": [
+     {
+      "utc": "2026-12-29T23:59Z",
+      "by": "cse_014eaiSc5HN43CHvbjz2NHj6",
+      "keys": [
+       "attempt",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "risks",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   },
+   "updated_utc": "2026-12-29T23:59Z",
+   "updated_by": "cse_014eaiSc5HN43CHvbjz2NHj6",
+   "first_utc": "2026-12-29T23:59Z"
+  },
+  {
+   "id": "MEDICAID-ASSISTED-LIVING-NEAR",
+   "approach": "A page that answers 'which assisted living near Evanston takes Medicaid': the State's supportive living buildings in the 17 towns, from the official list",
+   "status": "needs-owner",
+   "hypothesis": "Families whose parent will run out of money search for assisted living or memory care that takes Medicaid. In Illinois that is the Supportive Living Program, and no local page lists those buildings with their record. Search Console (23 Nov to 20 Dec 2026): 'memory care facilities that accept medicaid in illinois' 9 showings at 40.3, 'illinois supportive living program' 3 at 40.3; /guides/illinois-supportive-living-program/ 44 showings, 1 click.",
+   "tried": "30 Dec 2026 (ACQ-2030): demand read from the Search Console payload of 23 Dec. The page is not built.",
+   "result": "None yet: not tested.",
+   "why": "The page names places; its release is a decision named in Private table row recaNl7w72Ydt9qU2.",
+   "unknown": "How many supportive living buildings the official list shows in the 17 towns, and whether any has a dementia care setting.",
+   "reopen_when": "Private table row recaNl7w72Ydt9qU2.",
+   "volume": {
+    "attempt": "One page, one read per Search Console week.",
+    "now": "Not started.",
+    "result": "None.",
+    "ceiling": {
+     "what": "Medicaid-and-assisted-living searches in Illinois: tens of showings a month for this site.",
+     "held_by": "market"
+    },
+    "ten_times": "A record page for each building, by the rule of #591.",
+    "next_step": "Owner: the smallest first step and the recommendation are in Private table row recaNl7w72Ydt9qU2. Worker: on a yes, the page as a draft pull request with two readings and its own release check.",
+    "who": "owner",
+    "scale_when": "Showings for Medicaid-and-assisted-living searches double within 4 weeks of going live.",
+    "stop_when": "No showing for those searches 6 weeks after going live.",
+    "risks": "Medicaid rules stated wrongly: each rule is cited to HFS.",
+    "updated_utc": "2026-12-29T23:59Z",
+    "changes": [
+     {
+      "utc": "2026-12-29T23:59Z",
+      "by": "cse_014eaiSc5HN43CHvbjz2NHj6",
+      "keys": [
+       "attempt",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "risks",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   },
+   "updated_utc": "2026-12-29T23:59Z",
+   "updated_by": "cse_014eaiSc5HN43CHvbjz2NHj6",
+   "first_utc": "2026-12-29T23:59Z"
   }
  ]
 }
