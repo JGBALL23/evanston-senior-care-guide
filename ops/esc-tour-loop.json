@@ -834,24 +834,6 @@
     "type": "email_draft",
     "ref": "ops/proposals/nfa-first-note-2027-01-04.md; branch claude/new-year-sheet-20261230 01ec96e"
    }
-  },
-  {
-   "id": "ACQ-2047",
-   "task": "Re-read Arbor Terrace Glenview's license on the IDPH facility lookup (the live town page shows a probationary license ending 29 Dec 2026, a date now past) and, if the State's record changed, correct its record and town entry by a small review pull request with its reader check",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "audit:arbor-terrace-glenview-license-20261230",
-   "priority": 2,
-   "evidence": "Reader check of PR #602, 30 Dec 2026 (ops/reviews/llms-town-pages-acq2044.md): /senior-living-glenview/ shows a probationary license ending 29 Dec 2026; the lookup is script-driven (plain fetch 301), so a browser read is needed",
-   "expected_tour_acquisition_value": "a Glenview family reading the page live since 30 Dec sees the State's current license status, the fact the page exists to give",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the lookup read in a browser on or after 30 Dec 2026 with its date; either 'record unchanged' with the reason the page still holds, or a review PR correcting the entry and its reader check",
-   "status": "ready",
-   "found_utc": "2026-12-30T01:53Z"
   }
  ],
  "completed": [
@@ -52752,6 +52734,37 @@
    },
    "done_utc": "2026-12-30T01:53Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2047",
+   "task": "Re-read Arbor Terrace Glenview's license on the IDPH facility lookup (the live town page shows a probationary license ending 29 Dec 2026, a date now past) and, if the State's record changed, correct its record and town entry by a small review pull request with its reader check",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "audit:arbor-terrace-glenview-license-20261230",
+   "priority": 2,
+   "evidence": "Reader check of PR #602, 30 Dec 2026 (ops/reviews/llms-town-pages-acq2044.md): /senior-living-glenview/ shows a probationary license ending 29 Dec 2026; the lookup is script-driven (plain fetch 301), so a browser read is needed",
+   "expected_tour_acquisition_value": "a Glenview family reading the page live since 30 Dec sees the State's current license status, the fact the page exists to give",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the lookup read in a browser on or after 30 Dec 2026 with its date; either 'record unchanged' with the reason the page still holds, or a review PR correcting the entry and its reader check",
+   "status": "done",
+   "found_utc": "2026-12-30T01:53Z",
+   "result": "IDPH Facility Lookup read in a headless browser 30 Dec 2026 01:56Z (typeahead option, as the record pages instruct): Arbor Terrace Glenview, facility status Active, Assisted Living/Shared Housing Establishment, license Probationary, effective 09/01/2026, expiration 12/29/2026; 59 permanent, 0 floating, 24 Alzheimer's, 0 independent units; Alzheimer's Special Care Program Yes. Identical to /senior-living-glenview/ and data/help-places.json (read 28 Dec). Verdict: holds. The page repeats the State's record, and the record has not moved past the expiration date; the page already says the lookup is always the current one. No correction. Worth reading again when the State posts a renewal (a later session's read, not a rule).",
+   "verdicts": [
+    "holds"
+   ],
+   "sources": [
+    "https://llcs.dph.illinois.gov/s/facility-lookup (read 30 Dec 2026)"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "data/help-places.json Arbor Terrace Glenview"
+   },
+   "done_utc": "2026-12-30T01:56Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -52762,7 +52775,7 @@
   "picked": "ACQ-2035 done, ACQ-2036 done, ACQ-2037 done, ACQ-2038 done (reopened), ACQ-2039 done, ACQ-2040 done, ACQ-2041 done, ACQ-2042 done, ACQ-2043 done",
   "why": "Worked: PR #601 corrects two live guides, every commit verified; first help request found and owner alerted; stopped: no-worthwhile-work; resume: the 30 Dec package cut or the request's arrival read"
  },
- "last_verified_action": "ACQ-2046 done 2026-12-30T01:53Z: Second independent reader (agent in this session) re-read every sentence commit c2c806a changed: the 8 town lines now match each page's own first paragraph (as…",
+ "last_verified_action": "ACQ-2047 done 2026-12-30T01:56Z: IDPH Facility Lookup read in a headless browser 30 Dec 2026 01:56Z (typeahead option, as the record pages instruct): Arbor Terrace Glenview, facility status Ac…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53877,20 +53890,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJkGWoqiQW7mWGJNM",
-   "utc": "2026-12-30T01:53Z",
+   "utc": "2026-12-30T01:56Z",
    "since_utc": "2026-12-30T01:42Z",
    "stock_ready_start": 68,
-   "productive_min": 4,
+   "productive_min": 8,
    "time_s": {
     "lab: nothing found": 153,
-    "tasks": 500,
-    "planning": 14
+    "tasks": 717,
+    "planning": 26
    },
-   "mark_utc": "2026-12-30T01:53:07Z",
+   "mark_utc": "2026-12-30T01:56:56Z",
    "deliverables": [
     "pr:PR #602",
     "review_packet:ops/reviews/llms-town-pages-acq2044.md",
-    "verification:ops/reviews/llms-town-pages-acq2044.md"
+    "verification:ops/reviews/llms-town-pages-acq2044.md",
+    "verification:data/help-places.json Arbor Terrace Glenview"
    ]
   },
   "monitor": {
@@ -66150,9 +66164,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T18:46Z",
-    "last_plan_result": "Read the live /help/ page and help.js today: the closed notice is hidden by default and /api/find-help answers open:true; links resolve to the directory, price page and four record pages; no defect. Changes argued from conversion numbers wait for the owner's 25-view review; nothing else on the path…",
-    "last_plan_run": "cse_014eaiSav3iNgUU6HU7M2hUD",
+    "last_planned_utc": "2026-12-30T01:53Z",
+    "last_plan_result": "30 Dec 01:5xZ: /help/ served from main's build (d29902f) in a headless browser, iPhone SE and desktop, /api and /t requests stubbed or blocked so no count moved: 38 inputs, 17 towns, link prefill (town, care) checks the right boxes, no horizontal scroll at 320px, 0 console errors. No defect; the fo…",
+    "last_plan_run": "cse_014eaiSdJkGWoqiQW7mWGJNM",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -66648,6 +66662,7 @@
    }
   ],
   "log": [
+   "2026-12-30T01:53Z conversion +0: 30 Dec 01:5xZ: /help/ served from main's build (d29902f) in a headless browser, iPhone SE and desktop, /api and /t requests stubbed or blocked so no count move…",
    "2026-12-30T01:49Z search +1: 30 Dec 01:4xZ: crawl of the live sitemap (224 URLs, all 200, canonical and h1 correct; long titles are front-loaded and not a defect); the 8 town pages live si…",
    "2026-12-30T00:02Z distribution +0: Distribution: posts stocked day by day to 5 Jan (FB-LINK-POSTS), 37 em-help follow-ups for 30 Dec and 4 Jan, PR #597 waiting for the cut; the funnel read (veri…",
    "2026-12-30T00:02Z search +0: Search Console read of 23 Dec (period 23 Nov-20 Dec, the payload of this run) re-read: the local-intent cluster (assisted living / memory care / nursing homes …",
@@ -66686,8 +66701,7 @@
    "2026-12-28T20:54Z distribution +0: Looked at stock (short_by 356) and its used-up classes (19, each recorded empty). The prepared texts that carry /help/ wait on its go-live (ACQ-1959). The pric…",
    "2026-12-28T20:54Z search +0: Looked at the Search Console cluster of the 28 Dec payload. The largest choosing searches either already have a task or will be served by pages waiting to go l…",
    "2026-12-28T18:16Z conversion +0: 5 tour-form views and 4 assessment starts in 28 days (constraint numbers); the owner's reviews come at 25, 50 and 100 genuine tour-form views and no defect was…",
-   "2026-12-28T18:16Z demand +0: DEMAND.md Open holds 2 worker topics, both already answered on main (asset-gaps sweep this session). The payload's queries with impressions (advance directive …",
-   "2026-12-28T18:16Z technical +0: Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, exc…"
+   "2026-12-28T18:16Z demand +0: DEMAND.md Open holds 2 worker topics, both already answered on main (asset-gaps sweep this session). The payload's queries with impressions (advance directive …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -92206,7 +92220,7 @@
    ]
   },
   "evidence": {
-   "fp": "92653be91a66",
+   "fp": "0eb368287da4",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -92227,14 +92241,14 @@
     "procedure": "1e3d363561f4",
     "proposals": "cc0e4ff04032",
     "research": "41ed74983fe1",
-    "reviews": "f603f1ecd93e",
+    "reviews": "b55f62612efd",
     "strategy": "c35e056d6faa",
     "tools": "fb64309a7bea",
     "loop:activation": "a8cea986c3b2",
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "0a7dcc05c06c",
+    "loop:completed": "e9143419b566",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/migrated_from": "a8c11ef3116b",
     "loop:controller/package": "6102e94ea245",
@@ -92244,7 +92258,7 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "54d92da70419",
+    "loop:last_verified_action": "4b934823c3c2",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "603ef725f905",
@@ -92288,7 +92302,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "4d856716ab66",
+    "loop:queue": "95912e766a8c",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -92297,18 +92311,18 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-30T01:49Z",
+   "since_utc": "2026-12-30T01:53Z",
    "moved": [
-    "live.json",
     "loop:completed",
     "loop:last_verified_action",
-    "loop:planner/lanes",
     "loop:queue",
     "reviews"
    ],
-   "lanes_empty": {},
+   "lanes_empty": {
+    "conversion": "2026-12-30T01:53Z"
+   },
    "stop": null,
-   "epoch": 9
+   "epoch": 10
   }
  },
  "owner_decisions": [
