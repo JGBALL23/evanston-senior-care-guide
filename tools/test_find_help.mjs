@@ -211,28 +211,78 @@ check("due by the end of the next working day, weekends and holidays skipped", F
 }
 
 
-/* ---- 3b. THE SHORT NOTE (30 Dec 2026, ACQ-2051): the prototype's matrix, the words that rank or promise, the mail ---- */
+/* ---- 3b. THE SHORT NOTE AND THE LIST (30 Dec 2026, ACQ-2051; version 2, ACQ-2056): the prototype's matrix, the words that
+   rank or promise, the document's facts and links against the answer, the mail ---- */
 {
   const T = PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] }));
   const day = (() => { const r = [...new Set(T.map((p) => p.read))].sort().pop(); return r; })();
   const townSets = [["Evanston"], ["Evanston", "Glenview"], ["Deerfield", "Evanston", "Lake Forest", "Morton Grove"], ["Glenview", "Lincolnwood", "Morton Grove", "Northbrook", "Skokie", "Wilmette"], A.TOWNS, ["Bannockburn"], ["Lake Forest"], ["Winnetka", "Kenilworth"]];
   const RANKS = /\b(best|top|recommend(ed|s)?|perfect|guarantee[ds]?|ideal|great fit|we chose|our pick|should choose|must|urgent|act now|limited|promise[ds]?|ensure[ds]?|introduc(e|tion)|placement|place you|arrange)\b/i;
+  const D = await import(join(ROOT, "tools/help_list_pdf.mjs"));
+  const un = (h) => h.replace(/<style>[\s\S]*?<\/style>/, "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/\s+/g, " ");
+  const GROUP = /^(Assisted living|Memory care) starts (below|inside|above) your range: |^(Assisted living|Memory care), starting prices: |^A starting price printed without saying for which kind of care: |^No price printed for /;
+  /* Every price wording of every place is one the document understands (a wording it does not know is shown as the site words it). */
+  const loose = [];
+  for (const p of T) for (const care of Object.keys(A.CARE)) { const m = A.answer(T, { care, towns: [p.town], when: "soon", budget: "unsure", pay: ["own"], followUp: false }, day); for (const s of m.secs.filter((s) => s.places)) for (const q of s.places) { const v = q.lines.find((l) => l.k === "Starting price it prints").v; if (!D.parsePrice(v).covered) loose.push(q.name + ": " + v); } }
+  check("the document understands every price wording of the entries", loose.length === 0, loose.slice(0, 2).join(" | "));
+  const docBad = [];
+  /* The document's checks of the prototype's version 2, for one answer and its document. */
+  function docCheck(b, req, id) {
+    const bad = (k, d) => docBad.push(k + " " + id + (d ? ": " + d : ""));
+    const h = D.html(b, { nofonts: true }), text = un(h), low = text.toLowerCase(), has = (q) => { q = String(q).replace(/\s+/g, " ").trim(); return !q || low.includes(q.toLowerCase()); }, R = D.rows(b);
+    for (const s of b.made.secs.filter((s) => !s.mail)) {
+      for (let t of s.lines || []) {
+        if (s.h === "Starting prices, as each place prints them" && GROUP.test(t)) continue;
+        t = t.replace("Every one of them is below,", "Every one of them is listed here,").replace("Question 2 below", "Question 2 on the first page").replace(/^\d+\. /, "").replace(/ Three questions by phone save visits:$/, "");
+        for (const part of t.split(/https:\/\/[^\s)]+[^\s).,]/)) if (part.trim().length > 3 && !has(part)) bad("a line of the answer missing from the document", part.trim().slice(0, 70));
+        for (const u of t.match(/https:\/\/[^\s)]+[^\s).,]/g) || []) if (!h.includes(`href="${u}"`)) bad("a link of the answer missing from the document", u);
+      }
+      for (const p of s.places || []) {
+        if (!has(p.name)) bad("a place missing", p.name);
+        for (const l of p.lines) {
+          if (["Address", "Starting price it prints", "Licensed for", "Also licensed", "Also there", "License", "Last yearly State inspection"].includes(l.k)) for (const q of String(l.v).split(". ")) if (!has(q.replace(/\.$/, ""))) bad("a fact of a place missing from the document", p.name + " / " + l.k);
+          if (l.k === "Phone" && (!has(l.v) || !h.includes(`href="tel:+1${l.v.replace(/\D/g, "")}"`))) bad("a phone or its link missing", p.name);
+          if (l.k === "Price read" && !has((l.after || "").replace(/^, /, ""))) bad("the day a price was read is missing", p.name);
+          if (l.k === "Inspection reports") { const m = (l.after || "").match(/type "([^"]+)"/); if (m && !text.includes(`Search “${m[1]}”`)) bad("the lookup hint is missing", p.name); }
+          if (l.u && !h.includes(`href="${l.u.replace(/&/g, "&amp;")}"`)) bad("a link of a place missing", p.name + " / " + l.k);
+        }
+      }
+    }
+    for (const g of b.groups) for (const x of g.items) { const r = R.find((r) => r.name === x.name); if (!r) { bad("a priced place has no row", x.name); continue; }
+      if (x.from && !r.main.join(" ").includes(x.from)) bad("a row does not show the posted amount", x.name + " " + x.from);
+      if (req.care !== "unsure" && A.BUDGET[req.budget] && ["below", "inside", "above"].includes(g.where) && r.tag !== (g.where === "inside" ? "In" : g.where[0].toUpperCase() + g.where.slice(1)) + " range") bad("a row's range mark is not the answer's own", x.name);
+      if (req.care !== "unsure" && g.where === "silent" && r.posted) bad("a row shows a price the answer says is not posted", x.name); }
+    if (R.some((r) => r.tag && (req.care === "unsure" || !A.BUDGET[req.budget]))) bad("a range mark without a range");
+    for (const t of b.fine) for (const part of t.replace(/ Full disclosure: https:\S+$/, "").split(/https:\/\/\S+/)) if (part.trim().length > 3 && !text.includes(part.replace(/\s+/g, " ").trim())) bad("a required line missing from the document");
+    if (b.listed.length && !/Three questions for your first call/.test(text)) bad("no questions block");
+    if (/narrow/i.test(text)) bad("the document offers to narrow the list");
+    { const rowsPosted = R.filter((r) => r.mine).length, m = text.match(/(\w+) posts? (?:an? )?(assisted living |memory care )price;/); if (req.care !== "unsure" && m && (/^no$/i.test(m[1]) || m[1].toLowerCase() !== (rowsPosted <= 12 ? ["no","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve"][rowsPosted] : String(rowsPosted)))) bad("page 1 counts a price of another kind", m[0]); }
+    if (/\ball two\b|\bNo post/.test(text)) bad("'all two' or 'No post' in the document");
+    for (const r of R) if (r.main.length > 1 && r.note.some((t) => !/^(Assisted living|Memory care): |^Its page does not say|^A community/.test(t) && !/^Ask for/.test(t))) bad("a note under two prices that names neither kind", r.name + ": " + r.note.join(" "));
+    if (/\ba (assisted|eleven|eight|[aeiou])/i.test(b.note.lead + " " + text.replace(/a apartment|a opening/g, ""))) bad("a wrong article");
+    if (b.listed.some((p) => T.find((x) => x.name === p.name).same_operator) !== /works at Westminster Place\. Lake Forest Place and Westminster Place have the same operator\./.test(text)) bad("the sentence on the shared operator is wrong");
+    if (!/Disclosure: the author of this guide works at Westminster Place\./.test(text)) bad("the disclosure sentence is missing from the document");
+    if (RANKS.test(text.replace(/Nothing here is a recommendation|Nothing here is ranked or recommended/g, "").replace(/https?:\S+|evanstonseniorcareguide\.com\S*/g, "").replace(/independent living/g, ""))) bad("a word that ranks or promises in the document", (text.match(RANKS) || [""])[0]);
+  }
   let n = 0, bad = [], minW = 999, maxW = 0;
   for (const care of Object.keys(A.CARE)) for (const towns of townSets) for (const when of Object.keys(A.WHEN)) for (const budget of Object.keys(A.BUDGET)) for (const followUp of [false, true]) {
     const req = { care, towns, when, budget, pay: ["unsure"], followUp }, id = `${care}/${towns.length}/${when}/${budget}/${followUp}`;
     let made, b; try { made = A.answer(T, req, day); b = A.note(T, req, day, made); } catch (e) { bad.push("build " + id + " " + e.message); continue; }
     n++; minW = Math.min(minW, b.leadWords); maxW = Math.max(maxW, b.leadWords);
-    if (b.leadWords < 60 || b.leadWords > 100) bad.push("words " + b.leadWords + " " + id);
+    if (b.leadWords < A.NOTE_WORDS.min || b.leadWords > A.NOTE_WORDS.max) bad.push("words " + b.leadWords + " " + id);
     if ((b.lead.match(/\?/g) || []).length !== 1) bad.push("questions " + id);
     if (RANKS.test(b.lead) || b.summary.some((t) => RANKS.test(t))) bad.push("a word that ranks or promises " + id + ": " + (b.lead.match(RANKS) || b.summary.join(" ").match(RANKS))[0]);
     for (const m of b.lead.matchAll(/([A-Z][^.:;]*?) \(from (\$[\d,]+)\)/g)) { const pair = `${m[1].replace(/^.*: /, "").replace(/^and /, "")} (from ${m[2]})`.replace(/^.*(?:, | and )(?=[A-Z])/, ""); if (!made.text.includes(pair)) bad.push("pair not in the answer " + id + " " + pair); }
     if (/Westminster Place/.test(b.lead) || T.filter((p) => p.same_operator).some((p) => b.lead.includes(p.name))) bad.push("names a place of the disclosure sentence " + id);
-    if (made.count && !new RegExp(`(There are ${made.count} |There is one )`).test(b.lead)) bad.push("count " + id);
+    if (made.count && !new RegExp(made.count === 2 ? "has both " : `(has all ${made.count} |has the one )`).test(b.lead)) bad.push("count " + id);
+    if (/\ball 2\b/.test(b.lead) || (made.count === 1 && /posts no .*price/.test(b.lead) && /posted price/.test(b.lead))) bad.push("a count or a price said two ways " + id);
     for (const t of [A.DEFAULT_LINE, A.SAID + " Full disclosure: " + A.SITE + "/sourcing/#disclosure", "read with AI tools", "reply DELETE", A.TRUST, followUp ? "one more message comes in about two weeks" : "Nothing more is sent unless you reply."]) if (!b.text.includes(t)) bad.push("missing " + t.slice(0, 30) + " " + id);
     if (!b.text.trim().endsWith(A.DEFAULT_LINE)) bad.push("last line " + id);
     if (JSON.stringify(JSON.parse(b.codes)) !== JSON.stringify({ care, towns: [...towns].sort(), when, budget, pay: ["unsure"], followUp })) bad.push("codes " + id);
+    docCheck(D.build(req, day, T), req, id);
   }
-  check("the note: 960 choices built, 60 to 100 words before the signature, one question, the required lines", n === 960 && bad.length === 0, `${n} built, words ${minW}-${maxW}; ` + bad.slice(0, 4).join(" | "));
+  check("the note: 960 choices built, 50 to 80 words before the signature, one question, the required lines", n === 960 && bad.length === 0 && A.NOTE_WORDS.min === 50 && A.NOTE_WORDS.max === 80, `${n} built, words ${minW}-${maxW}; ` + bad.slice(0, 4).join(" | "));
+  check("the list of each of the 960: every fact and link of the answer, the range marks the answer's own, the disclosure, no ranking word", docBad.length === 0, docBad.length + ": " + docBad.slice(0, 3).join(" | "));
   {
     const none = A.note(T, { care: "memory", towns: ["Bannockburn"], when: "soon", budget: "u5", pay: ["medicaid"], followUp: false }, day);
     check("no place in the towns chosen: the page's summary names the other towns itself", none.summary.some((x) => /other towns this guide covers: [A-Z]/.test(x)) && !none.summary.some((x) => /attached|list below names/.test(x)), none.summary.join(" "));
@@ -244,7 +294,7 @@ check("due by the end of the next working day, weekends and holidays skipped", F
   const live = stops(() => A.answer(two, base, F.chicagoDay(Date.now()))) === "";
   if (live) {
     const t = mails[0].text, nt = A.note(T, { ...base, followUp: true }, F.chicagoDay(Date.now()));
-    check("the mailbox gets the note under 'the answer', the file to attach and the choices as codes", t.includes("----- the answer -----") && t.includes("Attach: Your-senior-living-list-") && /CODES: \{"care":/.test(t) && t.includes(nt.lead) && !t.includes("ASK EACH ONE FIRST") && t.includes("node tools/help_list_pdf.mjs '"));
+    check("the mailbox gets the note under 'the answer', the file to attach and the choices as codes", t.includes("----- the answer -----") && t.includes("Attach: " + nt.file) && /^Your-(memory-care|assisted-living|senior-living)-list-\d{4}-\d\d-\d\d\.pdf$/.test(nt.file) && /CODES: \{"care":/.test(t) && t.includes(nt.lead) && !t.includes("ASK EACH ONE FIRST") && t.includes("node tools/help_list_pdf.mjs '"));
     check("the document is made for the Chicago day of the note and its file", t.includes("node tools/help_list_pdf.mjs '" + nt.codes + "' " + F.chicagoDay(Date.now()) + " (it writes " + nt.file + ")") && nt.day === F.chicagoDay(Date.now()));
     check("the codes hold the choices and nothing of the person", !/family@|reference|[0-9A-F]{6}"/.test(t.match(/CODES: (.*)/)[1]));
     check("asked for, the later message is in the mail with its day", t.includes("----- the later message, on or after ") && t.includes(A.FOLLOW_UP));
@@ -318,7 +368,7 @@ reset();
   check("the answer, or the day it comes, shows in place of the form", !seen.form && seen.top >= 0 && seen.top < 300 && (live ? seen.h === "The places that fit" && /Emerald Place/.test(seen.body) : /Your request is in/.test(seen.h)), JSON.stringify([seen.h, seen.top]));
   check("it says where the copy goes, by when, and gives the reference", /family@example\.org by the end of \w+ \d+, \d{4}/.test(seen.when) && /Your reference is [0-9A-F]{6}/.test(seen.foot), seen.when);
   check("the copy is said to be a short note with the full list attached", live ? /A short note with the full list attached comes to family@example\.org/.test(seen.when) : true, seen.when);
-  check("the answer on the screen starts with the short summary, the whole list below it", live ? await page.evaluate(() => { const b = document.querySelector("#answer-body"), s = b.querySelector(".help__summary"); return !!s && b.firstElementChild === s && /State-licensed place/.test(s.innerText) && b.innerText.indexOf(s.innerText) === 0; }) : true);
+  check("the answer on the screen starts with the short summary, the whole list below it", live ? await page.evaluate(() => { const b = document.querySelector("#answer-body"), s = b.querySelector(".help__summary"); return !!s && b.firstElementChild === s && /licensed for|licensed communit/.test(s.innerText) && b.innerText.indexOf(s.innerText) === 0; }) : true);
   check("the page shows the author's work once", (await page.evaluate(() => (document.body.innerText.match(/works at Westminster Place/g) || []).length)) === 1);
   await page.evaluate(() => { const a = document.querySelector("#answer-body a"); a.addEventListener("click", (e) => e.preventDefault()); a.click(); a.click(); });
   await page.waitForTimeout(150);
@@ -354,11 +404,12 @@ reset();
     const info = execFileSync("pdfinfo", [file]).toString(), text = execFileSync("pdftotext", ["-layout", file, "-"]).toString().replace(/\s+/g, " ");
     const places = b.made.secs.filter((s) => s.places).flatMap((s) => s.places.map((p) => p.name));
     const ok = /Tagged:\s+yes/.test(info) && /612 x 792/.test(info) && places.every((x) => text.includes(x)) && text.includes("passed to no community") && text.includes(A.SAID) && text.includes(A.DEFAULT_LINE)
-      && (places.length < 2 || text.includes("At a glance")) && !/@|reference/i.test(text.replace(/hello@evanstonseniorcareguide\.com/g, ""));
+      && (!places.length || (text.includes("Three questions for your first call") && text.includes("Addresses and State records") && /Tap a phone number to call/.test(text))) && text.includes("Good to know")
+      && !/@|reference/i.test(text.replace(/hello@evanstonseniorcareguide\.com/g, ""));
     if (!ok) { okAll = false; why += " " + req.care + "/" + req.towns.length; }
   }
   rmSync(out, { recursive: true, force: true });
-  check("the document: tagged, Letter, every place, the safeguards, the table first, nothing of the person", okAll, why);
+  check("the document: tagged, Letter, every place, the safeguards, the summary page first, nothing of the person", okAll, why);
   check("the document tool refuses a field the form does not have", (() => { try { D.request('{"care":"assisted","towns":["Evanston"],"when":"now","budget":"5to7","pay":["own"],"followUp":false,"email":"a@b.co"}'); return false; } catch (e) { return true; } })());
 }
 await browser.close(); server.close(); console.error = log; rmSync(COPY, { recursive: true, force: true });
