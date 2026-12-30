@@ -45,6 +45,7 @@ def journey():
 # carry is a day not read: it is never printed as 0.
 HELP_STEPS = ("help_views", "help_starts", "help_email", "help_tried", "help_saved", "help_out")
 HELP_HANDLED = ("help_requests", "help_copies_in_time", "help_later_sent", "help_replies", "help_outcomes")
+HELP_APART = ("help_families", "help_submissions", "help_tests", "own_checks")   # 30 Dec 2026 (ACQ-2061): kept apart, never added together
 HELP_WORDS = {"help_views": "page opened", "help_starts": "first choice made", "help_email": "email field reached", "help_tried": "button pressed",
               "help_saved": "request saved", "help_out": "a link or number in the answer followed", "help_requests": "genuine requests (tests left out)",
               "help_copies_in_time": "copies sent within a working day", "help_later_sent": "later messages sent", "help_replies": "replies",
@@ -58,8 +59,18 @@ def help_line(w):
     def part(k):
         n = w[k + "_days_read"]
         return "%s %s" % (HELP_WORDS[k], ("%s (read on %s of %s days)" % (w[k], n, w["days"])) if n else "not read")
-    return ("B2. The request for help (/help/), %s days. Steps (counts of steps, not of people): %s. Handled: %s." % (
-        w["days"], "; ".join(part(k) for k in HELP_STEPS), "; ".join(part(k) for k in HELP_HANDLED)))
+    return ("B2. The request for help (/help/), %s days. Steps (counts of steps, not of people): %s. Handled: %s. %s" % (
+        w["days"], "; ".join(part(k) for k in HELP_STEPS), "; ".join(part(k) for k in HELP_HANDLED), apart_line(w)))
+
+
+def apart_line(w):
+    """30 Dec 2026 (ACQ-2061): families, submissions, tests and the sessions' own checks, each apart. A count read on no
+    day says so; none of them is added to another."""
+    def part(k, words):
+        n = w.get(k + "_days_read")
+        return "%s %s" % (words, ("%s (read on %s of %s days)" % (w[k], n, w["days"])) if n else "not read")
+    return "Kept apart: %s; %s; %s; %s." % (part("help_families", "families, each counted once"), part("help_submissions", "submissions (a family may send twice)"),
+                                          part("help_tests", "marked tests"), part("own_checks", "the sessions' own marked checks"))
 
 
 def weekly_line(daily):
@@ -83,7 +94,7 @@ def window(daily, days, end=None):
     rows = tagrecord.last_rows(daily, days, end)      # the one definition, shared with verify_funnel.py and metrics_check.py
     out = {"from": rows[0]["date_chicago"] if rows else None, "to": rows[-1]["date_chicago"] if rows else None}
     for k in ("genuine_visitors", "assessment_starts", "assessment_completions", "tour_form_views", "tour_requests", "checklist_opens",
-              "evanston_page_loads", "community_site_clicks") + HELP_STEPS + HELP_HANDLED:
+              "evanston_page_loads", "community_site_clicks") + HELP_STEPS + HELP_HANDLED + HELP_APART:
         vals = [r.get(k) for r in rows]
         out[k] = sum(v for v in vals if isinstance(v, (int, float)))
         out[k + "_days_read"] = sum(1 for v in vals if isinstance(v, (int, float)))

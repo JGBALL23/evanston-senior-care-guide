@@ -73,6 +73,15 @@ def check(cloud, journey, by_org, state=None, growth=None, ledger=None, payload_
             % (len(last), ", ".join("%s %d" % (k, v) for k, v in unread.items() if v)))
     # 2. Totals that contradict each other inside a row.
     for r in last:
+        # 30 Dec 2026 (ACQ-2061, private row reck8tWqMN0nMi82m, point 4): a family is counted once
+        # however often it submits; help_requests is the count of families, help_submissions of saved requests without the test.
+        hf, hs, hr, hv = r.get("help_families"), r.get("help_submissions"), r.get("help_requests"), r.get("help_saved")
+        if num(hf) and num(hs) and hf > hs:
+            add("ERROR", "help-families-over-submissions", "%s: help_families %s is more than help_submissions %s. A family is counted only when it submitted." % (r["date_chicago"], hf, hs))
+        if num(hr) and num(hf) and hr != hf:
+            add("ERROR", "help-requests-not-families", "%s: help_requests %s and help_families %s differ. Genuine requests are counted by family, once each." % (r["date_chicago"], hr, hf))
+        if num(hv) and num(hs) and hv != hs:
+            add("ERROR", "help-saved-not-submissions", "%s: help_saved %s (the test left out) and help_submissions %s differ. Every saved request is a submission." % (r["date_chicago"], hv, hs))
         gv, bs = r.get("genuine_visitors"), r.get("by_source")
         if num(gv) and isinstance(bs, dict) and sum(v for v in bs.values() if num(v)) != gv:
             add("ERROR", "row-total", "%s: by_source adds to %s and genuine_visitors says %s." % (r["date_chicago"], sum(v for v in bs.values() if num(v)), gv))
@@ -365,7 +374,12 @@ def selftest():
     day = dt.date(2026, 12, 26)
     assert "placements-stale" not in codes(check(read, None, None, today=day)) and "placements-stale" in codes(check(read, None, None, today=dt.date(2027, 1, 4)))
     assert "payload-size" in codes(check(read, None, None, payload_chars=50000, today=day)) and "payload-size" not in codes(check(read, None, None, payload_chars=18000, today=day))
-    print("selftest ok: %d kinds of fault found in the made-up records" % (len(want) + 5))
+    fam = lambda **k: {"scoreboard": {"daily": [row("2026-12-29", own_checks=0, **k)], "family_inquiries": []}}
+    FC = {"help-families-over-submissions", "help-requests-not-families", "help-saved-not-submissions"}
+    assert FC <= codes(check(fam(help_families=3, help_submissions=2, help_requests=1, help_saved=1), None, None, today=day))
+    assert not FC & codes(check(fam(help_families=1, help_submissions=2, help_requests=1, help_saved=2), None, None, today=day))
+    assert not FC & codes(check(fam(help_saved=2), None, None, today=day))     # a count not read is not compared
+    print("selftest ok: %d kinds of fault found in the made-up records" % (len(want) + 5 + len(FC)))
 
 
 def two_texts(growth):
