@@ -862,7 +862,7 @@
    "source": "followup",
    "key": "probationary-reread-20261230",
    "priority": 1,
-   "status": "ready",
+   "status": "waiting_on_data",
    "evidence": "Supervising session, own read of the State's lookup on 30 Dec 2026, 00:16Z to 00:30Z (review comment on pull request #591).",
    "expected_tour_acquisition_value": "A family reading one of these pages from 30 Dec sees a license period that has ended. The page is right about the record only until the State lists the next license, and a wrong status on a named place is the costliest error these pages can carry.",
    "impact": 3,
@@ -870,7 +870,16 @@
    "effort": 1,
    "executor": "worker",
    "done_when": "both pages show the license the State lists after 29 Dec 2026, by a pull request with its reader check; until then one read each working day on record",
-   "found_utc": "2026-12-30T01:43Z"
+   "found_utc": "2026-12-30T01:43Z",
+   "not_before_utc": "2026-12-31T12:00Z",
+   "result": "Read 30 Dec 2026 12:15Z on the State's facility lookup (llcs.dph.illinois.gov/s/facility-lookup), both entries of each name, License Information tab. ARBOR TERRACE GLENVIEW (current entry): license 3001384, 4700 W Lake Ave Opco LLC, 09/01/2026 to 12/29/2026, Probationary, newest row; no following license listed. ARBOR TERRACE HIGHLAND PARK (current entry): license 3001389, 1000 Central Ave Opco LLC, 09/01/2026 to 12/29/2026, Probationary, newest row; no following license listed. Earlier holders' entries unchanged (last rows ending 10/20/2026 and 12/18/2026). Pages not changed, as the task says. Next read: next working day; The Carrington at Lincolnwood from 27 Jan 2027.",
+   "reads": [
+    {
+     "utc": "2026-12-30T12:15Z",
+     "glenview": "no following license",
+     "highland_park": "no following license"
+    }
+   ]
   },
   {
    "id": "ACQ-2050",
@@ -53963,9 +53972,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf2diLGgBgXDpjHeg7",
-   "utc": "2026-12-30T12:12Z",
+   "utc": "2026-12-30T12:16Z",
    "since_utc": "2026-12-30T12:12Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "current": {
+    "what": "ACQ-2049",
+    "since_utc": "2026-12-30T12:12Z"
+   },
+   "time_s": {
+    "tasks": 282
+   },
+   "mark_utc": "2026-12-30T12:16:42Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
