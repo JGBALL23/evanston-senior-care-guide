@@ -836,22 +836,19 @@
    }
   },
   {
-   "id": "ACQ-2041",
-   "task": "Review new-year-changes-older-parents-illinois under the review rules (full live packet with the counts line; consider the two recommended additions of the 30 Dec reader check)",
+   "id": "ACQ-2043",
+   "task": "Verify the corrections to new-year-changes-older-parents-illinois (commits 8343e13 and 57512d1 on claude/accuracy-20261230)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "rereview:new-year-changes-older-parents-illinois",
-   "priority": 2,
-   "evidence": "Reader check 30 Dec 2026 in ops/reviews/live/new-year-changes-older-parents-illinois.md: no full packet with a counts line",
-   "expected_tour_acquisition_value": "quality gate before the page is packaged; a page families and an ombudsman program are pointed to",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
+   "key": "verify-live:new-year-changes-older-parents-illinois:57512d1",
+   "priority": 1,
+   "evidence": "correction commit 57512d1 on claude/accuracy-20261230",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
-   "done_when": "packet at ops/reviews/live/new-year-changes-older-parents-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-30T01:00Z"
+   "found_utc": "2026-12-30T01:07Z"
   }
  ],
  "completed": [
@@ -52596,6 +52593,59 @@
     "ref": "PR #601 09c0890"
    },
    "done_utc": "2026-12-30T01:00Z"
+  },
+  {
+   "id": "ACQ-2041",
+   "task": "Review new-year-changes-older-parents-illinois under the review rules (full live packet with the counts line; consider the two recommended additions of the 30 Dec reader check)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "rereview:new-year-changes-older-parents-illinois",
+   "priority": 2,
+   "evidence": "Reader check 30 Dec 2026 in ops/reviews/live/new-year-changes-older-parents-illinois.md: no full packet with a counts line",
+   "expected_tour_acquisition_value": "quality gate before the page is packaged; a page families and an ombudsman program are pointed to",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
+   "done_when": "packet at ops/reviews/live/new-year-changes-older-parents-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-30T01:00Z",
+   "result": "Full review by an independent reader agent of new-year-changes-older-parents-illinois at 09c0890: 26 quotations all found (2 by hand on the CMS bulletin, 403 to the checker), 40 claims scope-checked, 1 scope defect (Extra Help $0 premium 'in whatever Medicare drug plan'), 3 corrections required (plus the P.A. 104-0666 Acts and the figures date line). Verdict: publish-ready after corrections. Four recommended additions listed.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/live/new-year-changes-older-parents-illinois.md"
+   },
+   "done_utc": "2026-12-30T01:07Z",
+   "minutes": 7
+  },
+  {
+   "id": "ACQ-2042",
+   "task": "Apply the three required corrections and the recommended additions of the full review in ops/reviews/live/new-year-changes-older-parents-illinois.md to the live guide on claude/accuracy-20261230 (PR #601)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct-live:new-year-changes-older-parents-illinois",
+   "priority": 1,
+   "evidence": "Full review ACQ-2041, 30 Dec 2026: 1 scope defect, 3 corrections required, 4 recommended additions",
+   "expected_tour_acquisition_value": "a page families and an ombudsman program are pointed to states Extra Help, the new Act and its dates for the right reader",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
+   "done_when": "correction commits in PR #601 and 'Corrections verified' in the packet",
+   "status": "done",
+   "found_utc": "2026-12-30T01:07Z",
+   "result": "Applied the full review's three corrections (Extra Help premium without the every-plan claim; P.A. 104-0666's Community Living Facilities and Life Care Facilities Acts named; figures line dates the Department on Aging figures 19 Dec via figures_except) in 8343e13, and additions 2-4 (SHIP help and joint Extra Help/MSP application from the Medicare.gov drug-costs page read today; HFS two-month sentence; 'Always ask your doctor or hospital staff...') in 57512d1, PR #601. Addition 1 (small estate affidavit, ilga.gov source) not applied: this environment does not request ilga.gov. Suites 862/862, 14740/14740; quotecheck 26/28 (2 on the 403 CMS PDF, found by hand earlier). Verify task follows.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #601 57512d1"
+   },
+   "done_utc": "2026-12-30T01:07Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -52606,7 +52656,7 @@
   "picked": "ACQ-2031 done; ACQ-2032 blocked (PR refused); ACQ-2033 done; ACQ-2034 done; ACQ-2035 ready; ACQ-2036 ready",
   "why": "Worked: #600 release check NOT READY (disclosure wording), 1 Jan printable built and verified on branch (PR refused by permission check), 2 live audits (1 holds, 1 correction queued); stopped: permission; resume: a session that can open pull requests"
  },
- "last_verified_action": "ACQ-2035 done 2026-12-30T01:00Z: Skilled nursing line of the live guide new-year-changes-older-parents-illinois now gives the conditions Medicare.gov puts on SNF coverage (short-term basis, Or…",
+ "last_verified_action": "ACQ-2042 done 2026-12-30T01:07Z: Applied the full review's three corrections (Extra Help premium without the every-plan claim; P.A. 104-0666's Community Living Facilities and Life Care Facilit…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53721,23 +53771,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgjnvFqZ9CFxf4eA8",
-   "utc": "2026-12-30T01:00Z",
+   "utc": "2026-12-30T01:07Z",
    "since_utc": "2026-12-30T00:43Z",
    "stock_ready_start": 68,
-   "productive_min": 8,
+   "productive_min": 16,
    "deliverables": [
     "verification:ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md",
     "correction:PR #601 b931b19",
     "verification:ops/reviews/live/new-year-changes-older-parents-illinois.md",
     "verification:ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md",
     "verification:ops/reviews/live/new-year-changes-older-parents-illinois.md",
-    "correction:PR #601 09c0890"
+    "correction:PR #601 09c0890",
+    "review_packet:ops/reviews/live/new-year-changes-older-parents-illinois.md",
+    "correction:PR #601 57512d1"
    ],
    "time_s": {
-    "tasks": 968,
+    "tasks": 1428,
     "lab: nothing found": 69
    },
-   "mark_utc": "2026-12-30T01:00:17Z"
+   "mark_utc": "2026-12-30T01:07:57Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
