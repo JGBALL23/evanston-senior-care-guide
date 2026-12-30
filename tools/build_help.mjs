@@ -82,7 +82,7 @@ ${nav}
   <div class="wrap hub help">
     <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; Evanston and the North Shore</p>
     <h1 class="h2">Help finding a senior living community</h1>
-    <p class="hub__dek">Say which towns, what kind of care and what monthly range, and see right away, on this page, every licensed place that fits: what the State&rsquo;s record shows about each one, the starting price it prints and what to ask first. Nobody needs your name or number first.</p>
+    <p class="hub__dek">Answer five short questions and give an email address, and you see every licensed place that fits: what the State&rsquo;s record shows about each one, the starting price it prints and what to ask first. It shows on this page at once, unless its records are being read again; then it comes by email by the end of the next working day.</p>
     <ul class="help__facts">
       <li>Free. No name and no phone number.</li>
       <li>No calls. Your request is passed to no community.</li>
