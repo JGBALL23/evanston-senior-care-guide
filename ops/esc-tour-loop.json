@@ -790,10 +790,10 @@
     "type": "pr",
     "ref": "600"
    },
-   "status": "waiting_on_owner",
+   "status": "blocked",
    "found_utc": "2026-12-29T23:12Z",
-   "waiting_for": "Private table row recG9kY5YUcPI8QMR: one word adds the two Lake Forest pages to the list in check-guides.js (MAY) of pages that may name Westminster Place; an assertion of that kind is never changed by a worker.",
-   "result": "Pull request #600 (draft) opened on top of #591 (branch claude/lake-forest-pages-20261229, head a84cdd7e): /senior-living-lake-forest/ and /senior-living-lake-forest/lake-forest-place/, built by tools/build_towns.py from the record kept under held. Two readers who did not see each other's reading agree on every value (ops/reviews/lake-forest-readings.md). The disclosure sentence stands once on each of the two pages, in the wording of the price page; no other page changed except the price page's link to the new town page. test.js 862/862 (root-entry list + senior-living-lake-forest, listed under Tests changed); check-guides.js 2 failed, MAY only. Release check queued as ACQ-2031 for a session that built none of it. 600 added to controller/package/excluded and to the build lane's open_prs."
+   "result": "Pull request #600 (draft) opened on top of #591 (branch claude/lake-forest-pages-20261229, head a84cdd7e): /senior-living-lake-forest/ and /senior-living-lake-forest/lake-forest-place/, built by tools/build_towns.py from the record kept under held. Two readers who did not see each other's reading agree on every value (ops/reviews/lake-forest-readings.md). The disclosure sentence stands once on each of the two pages, in the wording of the price page; no other page changed except the price page's link to the new town page. test.js 862/862 (root-entry list + senior-living-lake-forest, listed under Tests changed); check-guides.js 2 failed, MAY only. Release check queued as ACQ-2031 for a session that built none of it. 600 added to controller/package/excluded and to the build lane's open_prs.",
+   "blocked_reason": "30 Dec 2026: the site check's lists were settled (commit 5f2e8421 on the branch; private table row recG9kY5YUcPI8QMR). It now waits for the second release check (task key release:lake-forest-600:second-20261230); on a pass the supervising session takes 600 off the excluded list and merges."
   },
   {
    "id": "ACQ-2032",
@@ -862,6 +862,60 @@
    "not_before_utc": "2026-12-31T15:00Z",
    "waiting_for": "#603 merged into main (both #603 and #606 are open; #606 is mergeable with main as it stands, its only collision is with #603's change to the same Lincolnwood Place page). A cut from today's main would carry the same collision, so the re-cut is made from main once #603 is in it.",
    "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
+  },
+  {
+   "id": "ACQ-2069",
+   "task": "SECOND RELEASE CHECK OF PULL REQUEST #600 (the Lake Forest town page and the record page of Lake Forest Place), after the two open points of ops/reviews/lake-forest-release.md were settled on 30 Dec 2026. (1) THE LISTS: check-guides.js now holds the two pages in both lists of pages that carry the disclosure sentence (LAKE_FOREST_PAGES; commit 5f2e8421 on the branch, by the supervising session; 14740 passed, 0 failed at that head). (2) THE CLAUSE on the shared operator stays as built, in the per-place form that /senior-living-evanston/ carries for another place; that is settled in the private table (row recG9kY5YUcPI8QMR) and is not a fault any more. FIRST, BY A BUILDING SESSION: correct the comment in tools/build_towns.py that says the clause is the price page's wording (it is the per-place form of /senior-living-evanston/); merge main into the branch (main is at c46b1c28 or later) and rebuild; change no page text. THEN, BY A SESSION THAT BUILT NONE OF IT: the same six checks as ACQ-2031 at the new head, with check (4) read against the per-place form. The verdict names the full head.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "release:lake-forest-600:second-20261230",
+   "priority": 2,
+   "status": "ready",
+   "evidence": "ops/reviews/lake-forest-release.md (first verdict, 30 Dec 2026); commit 5f2e8421 on claude/lake-forest-pages-20261229; private table row recG9kY5YUcPI8QMR",
+   "expected_tour_acquisition_value": "A family looking in Lake Forest finds the town's licensed places and one place's State record on the guide, with the same facts as every other town.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "ops/reviews/lake-forest-release.md ends with a second verdict that names the full head. On a pass the result says so; the supervising session then takes 600 off controller/package/excluded and merges by the merge rule.",
+   "found_utc": "2026-12-30T16:42Z"
+  },
+  {
+   "id": "ACQ-2070",
+   "task": "THE INVITATION TO ASK FOR HELP COMPARING, ONCE ON EVERYTHING A FAMILY SEES. The wording is fixed in the private table (row recTNcOuH2qwSq9k1; read its field 'Next step' first). Build on top of #613. THE SENTENCES: 'Would you like help narrowing down your options? Tell us what matters most to your family, and we'll help you compare them.' Put them, once each: (1) IN THE EMAILED NOTE as its one question, in place of the questions chosen by timing, followed by 'Just reply to this email.'; the note stays inside NOTE_WORDS with exactly one question mark (use the shorter forms the generator already has when a note would run over). (2) ON THE FIRST PAGE OF THE LIST, in place of 'Questions? Reply to the email it came with.', followed by 'Reply to the email this list came with.', set off so that it is seen at a glance and not among the small print. (3) IN THE ANSWER ON /help/, as a block of its own right after the table and before the three questions, with the two ways to answer: a reply to the note that comes by email, or a message to the guide's public address as a mailto link with the subject 'Help comparing'. No new field, no button that sends anything, nothing stored. (4) IN THE LATER MESSAGE as its one question (FOLLOW_UP of #613, reworded to carry it, still inside NOTE_WORDS with its four assurances). (5) ONE LINE BEFORE THE FORM on /help/, with the three ticks: that after the list a person can ask for help comparing, and that nothing depends on asking. RULES: an offer, made once on each of the five; nothing is shown later or less because of it and nothing else changes its order; no word of urgency or scarcity; it promises a comparison of the listed places on what the person names and nothing more (no recommendation, no ranking, no tour, no introduction, no word on openings). The form's fields, the consent sentence, the stored consent statement and the privacy notice stay as they are: if the privacy notice's words do not already cover a message a person sends to the public address, stop and say so in the result instead of changing the notice. TESTS in tools/test_find_help.mjs: the sentences stand once in each of the five places over the 960 choices; the note inside NOTE_WORDS with one question; no ranking word; the mailto link and its subject; nothing wider than the screen at 390 px. One pull request with its release check, pictures at 390 by 844 and 1280 by 800 in the check.",
+   "workstream": "acquisition",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "help-offer-visible-20261230",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "private table row recTNcOuH2qwSq9k1; the merged build of #608 to #611 and pull request #613",
+   "expected_tour_acquisition_value": "A person who has the list in hand sees in one glance that they can ask for help comparing, and how; a reply is a conversation, which the day's record counts.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "one pull request with its release check: the sentences stand once in each of the five places, the note and the later message keep one question and stay inside NOTE_WORDS for the 960 choices, nothing else moved, the privacy notice untouched, suites green",
+   "found_utc": "2026-12-30T17:24Z"
+  },
+  {
+   "id": "ACQ-2071",
+   "task": "THE OPERATOR'S COMPARISON SHEET, for the person who answers the invitation of task help-offer-visible-20261230. A tool beside tools/help_list_pdf.mjs (tools/help_compare_pdf.mjs): it takes the choices' codes, the names of two to five places from that answer, and up to four points from a fixed list (posted starting price and what its page says it covers; kind of license and program; license status and period; last annual State inspection, and where the guide has a record page the visits and plans of correction listed there; size; address and phone), and writes ONE page in the list's design with those places side by side on those points. Every value comes from netlify/functions/help-answer.mjs, help-places.mjs or the record pages' data; a value that is not published reads 'not published: ask', with the question to ask. Columns in the answer's own order (town, then name); nothing ranked, nothing marked best, no recommendation, no word on openings; the same disclosure lines as the list (the sentence on the shared operator when such a place is among them). It holds nothing of the person but the choices and the points named. It refuses where the generator refuses. With a test over every pair of places and every set of points, and a release check with one page looked at on a phone's width.",
+   "workstream": "acquisition",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "help-compare-sheet-20261230",
+   "priority": 2,
+   "status": "ready",
+   "evidence": "private table row recTNcOuH2qwSq9k1, field 'Next step', point (4)",
+   "expected_tour_acquisition_value": "A person who says what matters most gets one page that sets their places side by side on exactly that, the same day.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "one pull request with the tool, its test and its release check; the supervising session can make a sheet from a notice's codes and a list of names in one command",
+   "found_utc": "2026-12-30T17:24Z"
   }
  ],
  "completed": [
@@ -53349,7 +53403,6 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 30 Dec (one merge, 5 minutes): merge #607. It holds the request for help and price page offered as the next step on the cost and adviser guides (#597), the short family note with the full list attached (#604, under 'Look at these'), record-page and list fixes (#598, #599, #603, #605), /llms.txt with the town pages (#602) and two verified accuracy corrections (#601); it brings more choosing readers to /help/ and a clearer answer to each request. After the merge the publish task puts it live within the hour. #606 rides a later package (conflict with #603).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "D. THE COMMUNITY PAGES. The list of Evanston's places and four record pages (site pull request #580) are live since 2026-12-28T16:32Z (package #584; release check ops/reviews/evanston-directory-580.md); #546 and #307 are closed. One question from that check is on the board in the private table (how the pages treat one mark in Medicare's data: by one rule for all eight nursing homes they tell the reader to look for it and state it for none). Everything else of the kind stays out of every package until it is released by name: #432 to #438, #418, #384, record pages of other towns, and #439 (another assistant's: nobody merges, closes or edits it). One-screen notes for the older drafts: ops/reviews/owner/.",
   "H. MESSAGES TO OTHER SENIOR LIVING COMMUNITIES: none is sent until the exact words of a message have been released (private table, rows recPtNEVHQBZsCpJb and recSNqshsxI8U5qo6; ops/operator/disclosure-policy.md, section 0, point 6). Prepared and on hold: cc-1228r, cc-1228m, cc-1228t.",
@@ -94724,6 +94777,16 @@
    "note": "Not written in this repository: the private table 'Strategy (private)', row reck8tWqMN0nMi82m. Recorded here 2026-12-30T15:36Z.",
    "applied": {
     "supervising session": "2026-12-30T15:36Z: the row was written at 15:33Z and is read first by every session. The note and the list were rebuilt to the row's standard the same hour (ops/proposals/family-note-prototype, version 2: 960 combinations, 0 failures) and are what the operator sends from now. Six tasks carry the builds and the reads (keys family-note-v2-20261230, help-answer-page-v2-20261230, fb-offer-next-groups-20261230, family-screens-look-20261230, placement-agencies-public-study-20261230, count-families-once-20261230). Nothing held was released."
+   }
+  },
+  {
+   "utc": "2026-12-30T17:18Z",
+   "source": "the supervising chat (Wed 30 Dec 2026, 11:18 Chicago)",
+   "for": "worker, supervising session and audit session",
+   "recorded_by": "Claude, the supervising session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recTNcOuH2qwSq9k1. Recorded here 2026-12-30T17:24Z.",
+   "applied": {
+    "supervising session": "2026-12-30T17:24Z: the row was written at 17:23Z; its field 'Next step' is read by every session before anything a family sees is written or changed. Two tasks carry the builds (keys help-offer-visible-20261230 and help-compare-sheet-20261230). Nothing held was released."
    }
   }
  ],
