@@ -851,6 +851,44 @@
    "executor": "worker (the text, the printable, the checks); the operator sends on 4 Jan",
    "done_when": "a ready item for 4 Jan in ops/growth.json with its file block and body_sha256_16; the printable live or in a pull request with every figure read that day on its official page; the measure named on the item: openings of the page of changes, of the printable and of the request page with the note's tag within 7 days",
    "found_utc": "2026-12-29T23:48Z"
+  },
+  {
+   "id": "ACQ-2033",
+   "task": "Accuracy audit of the live guide incontinence-supplies-medicare-medicaid-illinois under the review rules (quotation checker, wording, scope, figures, links, advice), packet at ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:incontinence-supplies-medicare-medicaid-illinois",
+   "priority": 2,
+   "evidence": "Sweep live-accuracy 30 Dec 2026: 90 of 188 live guides have no packet in ops/reviews/live/; this one had Search Console impressions in 23 Nov to 20 Dec 2026 and states Medicare/Medicaid rules a family acts on.",
+   "expected_tour_acquisition_value": "a wrong rule on a page that search sends families to costs trust; a holding verdict or a correction keeps the page safe to rank",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only); the reading by a reviewer agent with a fresh context",
+   "done_when": "packet at ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md ends 'Verdict: holds' or lists each correction with the source sentence behind it",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-30T00:35Z"
+  },
+  {
+   "id": "ACQ-2034",
+   "task": "Accuracy audit of the live guide call-medicare-for-parent-authorization under the review rules (quotation checker, wording, scope, figures, links, advice), packet at ops/reviews/live/call-medicare-for-parent-authorization.md.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:call-medicare-for-parent-authorization",
+   "priority": 2,
+   "evidence": "Sweep live-accuracy 30 Dec 2026: 90 of 188 live guides have no packet in ops/reviews/live/; this one had Search Console impressions in 23 Nov to 20 Dec 2026 and states Medicare/Medicaid rules a family acts on.",
+   "expected_tour_acquisition_value": "a wrong rule on a page that search sends families to costs trust; a holding verdict or a correction keeps the page safe to rank",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only); the reading by a reviewer agent with a fresh context",
+   "done_when": "packet at ops/reviews/live/call-medicare-for-parent-authorization.md ends 'Verdict: holds' or lists each correction with the source sentence behind it",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-30T00:35Z"
   }
  ],
  "completed": [
@@ -53491,9 +53529,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdG1KaxE4Bo2qRC5gE",
-   "utc": "2026-12-30T00:27Z",
+   "utc": "2026-12-30T00:36Z",
    "since_utc": "2026-12-30T00:27Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 542
+   },
+   "mark_utc": "2026-12-30T00:36:02Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -66252,10 +66295,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-29T12:53Z",
-    "next_check_utc": "2026-12-30T00:53Z",
-    "last_result": "29 Dec: quotecheck --all on main 79b28e8 (moved from 34c6634 by #589 only). First pass flagged 24 guides; re-run of those: 2 clean on retry, the rest NOT FOUND only where the cited page could not be read (Niles Township bot check, ACQ-1641; nssc.org Cloudflare block, 4 town pages; abe.illinois.gov …",
-    "last_added": 1
+    "last_checked_utc": "2026-12-30T00:36Z",
+    "next_check_utc": "2026-12-30T12:36Z",
+    "last_result": "30 Dec: 188 slugs in main's build-guides.py, 126 packets in ops/reviews/live/, 90 live guides without one. Queued audits for the two unaudited guides with Search Console impressions (23 Nov-20 Dec) and Medicare/Medicaid rules a family acts on: incontinence-supplies-medicare-medicaid-illinois (26 im…",
+    "last_added": 2
    },
    {
     "id": "demand-questions",
@@ -66411,6 +66454,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-30T00:36Z live-accuracy +2: 30 Dec: 188 slugs in main's build-guides.py, 126 packets in ops/reviews/live/, 90 live guides without one. Queued audits for the two unaudited guides with Sear…",
    "2026-12-29T22:53Z channel-yield +0: Read cloud.json scoreboard daily rows 22 to 29 Dec (29 Dec 22:5xZ): 6 days read, 126 qualified visitors; facebook 12 (6 on 26 Dec with tag hol-fm-1226 landing …",
    "2026-12-29T18:44Z demand-questions +0: Eight family searches read today (cost, memory care, rate letters, discharge, caregiver groups) plus the payload query list: every decision-stage question foun…",
    "2026-12-29T18:13Z search-console +0: 29 Dec 18:1xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is the 24 Dec read (period to 22 D…",
@@ -66469,8 +66513,7 @@
    "2026-12-24T14:28Z publish-ready +0: Qualifying pages: idph-list (open batch #384, held for owner line D) and parent-on-dialysis (open batch #479, ported from drafts 83be571 = current drafts HEAD;…",
    "2026-12-24T14:28Z draft-review +0: drafts vs main _dist/guides slug diff on 24 Dec: 2 pages not on main (licensed-assisted-living-near-evanston-idph-list, parent-on-dialysis-assisted-living-or-n…",
    "2026-12-24T14:02Z demand-questions +0: 24 Dec 14:0xZ: two public-question searches in family wording. (1) A parent's Social Security check and spend-down in Illinois assisted living: results were be…",
-   "2026-12-24T13:17Z asset-gaps +0: 24 Dec 13:1xZ: no evidence newer than the 01:2xZ pass. The fire payload carries the same Search Console read (23 Dec 18:56Z, period 23 Nov to 20 Dec). Rechecke…",
-   "2026-12-24T12:43Z live-accuracy +0: 24 Dec 12:4xZ: quotecheck on main 9a1335e (#473 merged 23 Dec) for the 10 guides #473 changed. The 4 whose sources all load (caregiver-support-groups-evanston,…"
+   "2026-12-24T13:17Z asset-gaps +0: 24 Dec 13:1xZ: no evidence newer than the 01:2xZ pass. The fire payload carries the same Search Console read (23 Dec 18:56Z, period 23 Nov to 20 Dec). Rechecke…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
