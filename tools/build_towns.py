@@ -29,6 +29,16 @@ def key(name):
     return re.sub(r"^The ", "", name).lower()
 
 
+def same(name, help_places):
+    return bool(next((x for x in help_places if x["name"] == name), {}).get("same_operator"))
+
+
+def same_operator(name):
+    """The one standard sentence, with the operator clause in the per-place form that /senior-living-evanston/ carries
+    for another place ("<name> has the same operator."), settled in the private table on 30 Dec 2026."""
+    return "%s %s has the same operator. %s" % (hub.SAID, br.esc(name), hub.FULL)
+
+
 def record_page(p, d, others, nav, price, help_places):
     town, ts = p["town"], town_slug(p["town"])
     c = {"name": p["name"], "contact": {"url": p["contact"], "label": "Its own site"}}
@@ -58,8 +68,11 @@ def record_page(p, d, others, nav, price, help_places):
     h = h.replace("%s: State License and Inspection Record" % p["name"],
                   ("%s, %s: Assisted Living License, Inspections and Starting Price" if priced else
                    "%s, %s: Assisted Living License and Inspections") % (p["name"], town))
-    # The disclosure policy: the one-sentence disclosure stands on the pages that list Westminster Place; these do not.
-    h = h.replace('\n    <p class="hub__key">%s</p>' % br.disclosure(), "")
+    # The disclosure policy: the one-sentence disclosure stands on the pages that list Westminster Place; these do not,
+    # except the page of a place that data/help-places.json marks same_operator (private table row recDIYXWnI6J6A7ty),
+    # where it stands once, with the operator clause in the per-place form of /senior-living-evanston/.
+    h = h.replace('\n    <p class="hub__key">%s</p>' % br.disclosure(),
+                  '\n    <p class="hub__key">%s</p>' % same_operator(p["name"]) if same(p["name"], help_places) else "")
     if not others:
         h = re.sub(r'\n  <section class="kind" id="others".*?</section>\n', "\n", h, flags=re.S)
     return h
@@ -86,14 +99,16 @@ def card(p, rec, help_entry, ts):
         "Its long term care record is on the State&rsquo;s lookup."
     return """      <li class="place" id="%s">
         <h3 class="place__name">%s</h3>
-        <p class="place__addr">%s, %s</p>
+        <p class="place__addr">%s, %s</p>%s
         <dl class="rec">
 %s
         </dl>
         <p class="place__acts">%s
           <a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>Its own site <span aria-hidden="true">&#8599;</span></a></p>
       </li>""" % (rec["slug"] if rec else br.esc(re.sub(r"[^a-z0-9]+", "-", key(help_entry["name"])).strip("-")),
-                  br.esc(help_entry["name"]), br.esc(help_entry["address"]), help_entry["town"], facts, go, help_entry["contact"])
+                  br.esc(help_entry["name"]), br.esc(help_entry["address"]), help_entry["town"],
+                  ('\n        <p class="hub__key">%s</p>' % same_operator(help_entry["name"])) if help_entry.get("same_operator") else "",
+                  facts, go, help_entry["contact"])
 
 
 def town_page(town, recs, help_places, shell, d):

@@ -14,6 +14,11 @@ const DIST = path.join(__dirname, "_dist");
 const RECORDS = (() => { const f = path.join(__dirname, "data", "evanston-records.json");
   return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : { places: [] }; })();
 const RECORD_PAGES = RECORDS.places.map((p) => "senior-living-evanston/" + p.slug + "/index.html");
+/* 30 Dec 2026: the Lake Forest town page and the record page of Lake Forest Place.
+   That place has the same operator as the author's workplace, so each of the two
+   pages carries the disclosure sentence once, with a clause on the shared operator
+   of the kind the price page has. */
+const LAKE_FOREST_PAGES = ["senior-living-lake-forest/index.html", "senior-living-lake-forest/lake-forest-place/index.html"];
 /* 28 Dec 2026. THE ONE SHORT DISCLOSURE, word for word the same wherever the author's job bears on what a page
    shows, and the link to the one full disclosure. It is said once on a page. */
 const SAID = "<strong>Disclosure:</strong> the author of this guide works at Westminster Place.";
@@ -1383,7 +1388,9 @@ check("the inspection guide tells families to check every place the same way, an
     /* 28 Dec 2026: the record pages, one per licensed assisted living place in
        Evanston, name every one of them, the author's workplace included; each
        carries the disclosure (recordPages below holds it). */
-    .concat(RECORD_PAGES);
+    .concat(RECORD_PAGES)
+    /* 30 Dec 2026: the two Lake Forest pages (LAKE_FOREST_PAGES above). */
+    .concat(LAKE_FOREST_PAGES);
   const walkAll = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walkAll(path.join(d, e.name)) : (/\.(html|js|css|json|txt|xml|webmanifest)$/.test(e.name) ? [path.join(d, e.name)] : []));
   /* The sitemap lists the record pages' addresses; anything else in it is
@@ -1409,7 +1416,7 @@ check("the inspection guide tells families to check every place the same way, an
   check("the author's job is said in one sentence, once on a page, with the link to the full disclosure", uneven.length === 0, uneven.slice(0, 5).join(", "));
   check("the pages that say it are the ones that list, describe or offer a tour of that community",
     JSON.stringify(sayers.sort()) === JSON.stringify(["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
-      "guides/licensed-assisted-living-evanston-idph-list/index.html", "help/index.html", "index.html", "privacy.html", "senior-living-evanston/index.html", "senior-living-prices/index.html"].concat(RECORD_PAGES).sort()),
+      "guides/licensed-assisted-living-evanston-idph-list/index.html", "help/index.html", "index.html", "privacy.html", "senior-living-evanston/index.html", "senior-living-prices/index.html"].concat(RECORD_PAGES).concat(LAKE_FOREST_PAGES).sort()),
     sayers.join(", "));
   const TOUR_PAGES = ["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html", "index.html"];
   const touring = walkAll(DIST).filter((f) => f.endsWith(".html") && /href="[^"]*(?:tour=|#plan-visit)/.test(read(f)))
