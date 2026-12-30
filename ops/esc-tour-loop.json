@@ -900,24 +900,6 @@
    "found_utc": "2026-12-30T15:36Z"
   },
   {
-   "id": "ACQ-2058",
-   "task": "THE OFFER THAT BROUGHT THE FIRST REQUEST, WHERE IT HAS NOT RUN YET (follows ACQ-2048; private row reck8tWqMN0nMi82m, message 2, point 5). The post fb-esn-1229 (29 Dec) brought 4 openings of the request page and one family's request within seven hours. (1) In three sentences: what that post offered, to whom, and what it asked for (from its text in ops/growth.json). (2) For every group on the operator's list whose rules allow a post and where none ran in the last seven days: the same offer in that group's own words, each a different text (similarity_guard), each with its own arrival note, disclosure_check kind fb, and the first day it may go by that group's rules. (3) Two more texts of the same offer for the two things the scoreboard shows families searching for (memory care; what assisted living costs). (4) A kit for a page of the guide's own on Facebook (name, category, description, the first three posts, the words on its picture): prepared only; creating a page is not a session's step. Every text carries the Facebook default line unchanged, names no workplace and links neither the tour request nor a page that offers it.",
-   "workstream": "acquisition",
-   "lane": "acquisition",
-   "source": "followup",
-   "key": "fb-offer-next-groups-20261230",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "host totals 29 Dec 15:30Z to 30 Dec 01:40Z: request page opened 11 times, 4 with the note fb-esn-1229; both submissions carried that note",
-   "expected_tour_acquisition_value": "The one channel that has brought a request, repeated where it has not run.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "the result gives the three sentences; each new text is a ready item in ops/growth.json with its group, its first day and its arrival note; the page kit is a file under ops/proposals/",
-   "found_utc": "2026-12-30T15:36Z"
-  },
-  {
    "id": "ACQ-2059",
    "task": "THE OTHER SCREENS A FAMILY REACHES, LOOKED AT ONCE AT A PHONE'S WIDTH (private row reck8tWqMN0nMi82m, next step, point 1). Four screens: the assessment's result, the request page before the form is started, the confirmation after a tour request, the line that invites an emailed question. For each, at 390 px: is the most important thing understood in 15 seconds; is there one clear next step; does anything read like a form letter. Fix what fails, in copy and layout, in one pull request with its reader check. Inside the worker's limits: not the assessment's questions, not the tour form's fields or consent text, not the privacy notice, not what the site collects, not how any place is presented. A screen that passes is left alone and named as passing: no change for its own sake.",
    "workstream": "acquisition",
@@ -53114,6 +53096,32 @@
    "lesson": "Two of four target pages refused the reader (403, a bot check); the chamber listing and the agency's own site were enough for the first screen and the way a family starts.",
    "done_utc": "2026-12-30T15:50Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2058",
+   "task": "THE OFFER THAT BROUGHT THE FIRST REQUEST, WHERE IT HAS NOT RUN YET (follows ACQ-2048; private row reck8tWqMN0nMi82m, message 2, point 5). The post fb-esn-1229 (29 Dec) brought 4 openings of the request page and one family's request within seven hours. (1) In three sentences: what that post offered, to whom, and what it asked for (from its text in ops/growth.json). (2) For every group on the operator's list whose rules allow a post and where none ran in the last seven days: the same offer in that group's own words, each a different text (similarity_guard), each with its own arrival note, disclosure_check kind fb, and the first day it may go by that group's rules. (3) Two more texts of the same offer for the two things the scoreboard shows families searching for (memory care; what assisted living costs). (4) A kit for a page of the guide's own on Facebook (name, category, description, the first three posts, the words on its picture): prepared only; creating a page is not a session's step. Every text carries the Facebook default line unchanged, names no workplace and links neither the tour request nor a page that offers it.",
+   "workstream": "acquisition",
+   "lane": "acquisition",
+   "source": "followup",
+   "key": "fb-offer-next-groups-20261230",
+   "priority": 1,
+   "status": "done",
+   "evidence": "host totals 29 Dec 15:30Z to 30 Dec 01:40Z: request page opened 11 times, 4 with the note fb-esn-1229; both submissions carried that note",
+   "expected_tour_acquisition_value": "The one channel that has brought a request, repeated where it has not run.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "the result gives the three sentences; each new text is a ready item in ops/growth.json with its group, its first day and its arrival note; the page kit is a file under ops/proposals/",
+   "found_utc": "2026-12-30T15:36Z",
+   "result": "(1) The offer of fb-esn-1229, in three sentences, is at the top of ops/proposals/help-posts-memory-cost-2026-12-30.md: a free page that from three choices shows at once every State-licensed place that fits, A to Z, with its State record and dated posted price, nothing ranked; written to one audience in its own towns, with a line of its own that nobody calls; one ask, the link last with its tag. (2) Groups where none ran in 7 days: already prepared today by ACQ-2048 (Rogers Park News from 31 Dec, Everything Evanston from 1 or 4 Jan; the rest named there with why not); nothing to add. (3) Two new texts for the two things families search for, both for Evanston/Skokie neighbors where the offer worked: P-HELP-ESN-MEM (memory care, link ?care=memory) from 5 Jan 16:00Z, P-HELP-ESN-COST (what assisted living costs, ?care=assisted) from 12 Jan 16:00Z; ready items in ops/growth.json with tag fb-esn-MMDD; disclosure_check --kind fb PASS, similarity_guard none held, stock_check 0 problems. (4) Page kit: ops/proposals/fb-page-kit-2026-12-30.md (name, category, description, about, cover words, three posts to /help/, the prices page and the tour checklist; creating the Page is the owner's step).",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/proposals/help-posts-memory-cost-2026-12-30.md; ops/proposals/fb-page-kit-2026-12-30.md"
+   },
+   "lesson": "disclosure_check.py has no kind for a post by a Page (the guide speaking, not a member): --kind fb demands the 'I run' line and --kind email demands a signature; the kit names this for the supervising session.",
+   "done_utc": "2026-12-30T15:53Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -53124,7 +53132,7 @@
   "picked": "ACQ-1399 waiting_on_data (to 2027-01-14)",
   "why": "Worked: ACQ-1399 recheck moved to 14 Jan; PJ24 read (0 of 4 replied); demand and distribution planned +0; model lens empty. stopped: no-worthwhile-work; resume: Search Console read 30 Dec 18:41Z (ACQ-2006 18:50Z)"
  },
- "last_verified_action": "ACQ-2060 done 2026-12-30T15:50Z: Three local placement services read from their own public pages (and a franchise release where the site refused the reader); no form, call or message to any of…",
+ "last_verified_action": "ACQ-2058 done 2026-12-30T15:53Z: (1) The offer of fb-esn-1229, in three sentences, is at the top of ops/proposals/help-posts-memory-cost-2026-12-30.md: a free page that from three choices show…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54240,18 +54248,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbhKXnwbYQBZmUyP2W",
-   "utc": "2026-12-30T15:50Z",
+   "utc": "2026-12-30T15:53Z",
    "since_utc": "2026-12-30T15:42Z",
    "stock_ready_start": 85,
-   "productive_min": 4,
+   "productive_min": 8,
    "deliverables": [
     "data:ops/operator/metrics_check.py, ops/operator/scorecard.py",
-    "research_report:private row receNVfmMJSfdNBq1; task ACQ-2062"
+    "research_report:private row receNVfmMJSfdNBq1; task ACQ-2062",
+    "post_text:ops/proposals/help-posts-memory-cost-2026-12-30.md; ops/proposals/fb-page-kit-2026-12-30.md"
    ],
    "time_s": {
-    "tasks": 482
+    "tasks": 696
    },
-   "mark_utc": "2026-12-30T15:50:02Z"
+   "mark_utc": "2026-12-30T15:53:36Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
