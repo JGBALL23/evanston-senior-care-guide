@@ -758,23 +758,6 @@
    "found_utc": "2026-12-28T22:38Z"
   },
   {
-   "id": "ACQ-2006",
-   "task": "THE SEARCH CONSOLE READ OF 30 DEC, CHECKED (work order W3; it takes the place of a check-in of the audit session). The first weekly read since module 22 of Make scenario 7147062 was raised from 500 to 5,000 rows (26 Dec 18:36Z) is due at the timer run of 30 Dec 18:41Z. In the first session after it: (1) ops/research/gsc-2026-12-30-make.md exists and has its 'Payload:' line; (2) its searches run past the letter p; (3) python3 -I -B ops/operator/metrics_check.py prints 0 errors; (4) no start was refused since the read (the session log and the text that started this session). If the read failed, or a start was refused because of the payload's size: put one line for the supervising session at the very top of ops/operator/NEXT.md that says so and names the recorded undo (module 22's limit back to 500), and name it in OUTCOME. Change nothing in Make.",
-   "workstream": "operations",
-   "lane": "measurement",
-   "source": "audit",
-   "priority": "1",
-   "key": "gsc-read-2026-12-30-checked",
-   "status": "waiting_on_data",
-   "waiting_for": "the timer run of 30 Dec 18:41Z, which carries the weekly Search Console read",
-   "not_before_utc": "2026-12-30T18:50Z",
-   "evidence": "Audit session, 26 Dec 2026 18:36Z: the row limit of the weekly read was raised; the payload was expected to be about 18,000 characters and a timer start takes 65,536.",
-   "expected_tour_acquisition_value": "the weekly read is what the plays that wait for search evidence are read from; a failed read would hold seven of them",
-   "executor": "worker",
-   "done_when": "the four points are answered in the result, each with what was read; on a failure the line for the supervising session is at the top of NEXT.md",
-   "found_utc": "2026-12-29T01:52Z"
-  },
-  {
    "id": "ACQ-2028",
    "task": "LAKE FOREST: THE TOWN PAGE AND THE RECORD PAGE OF LAKE FOREST PLACE, BY THE SAME RULE AND THE SAME CHECKS AS THE OTHER TOWNS (released on 29 Dec 2026 23:10Z; private row named in owner_decisions). A new pull request on top of #591's branch, built with tools/build_towns.py: the record kept under 'held' in data/town-records.json becomes a published record, and Lake Forest gets its town page with every licensed place the State's lists show there, each under the rule of #591 (a record page where that rule gives one). Verification equal to the others: each value of each State record read by two readers who do not see each other's reading; the same fields, the same sentence about inspection reports, a price only where the place prints one, with date and source. THE DISCLOSURE: the one standard sentence in the wording the price page already carries for this place, on Lake Forest Place's record page and at its entry on the Lake Forest town page, and nowhere else; no other sentence on any page says where the author works; ops/operator/disclosure-policy.md section 0 and disclosure_check.py decide a doubt. The same facts in the same order as for every other place: nothing more is said of this place, and nothing less. Then its own release check by a session that built none of it (ops/reviews/lake-forest-release.md, last line 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY'); the pull request stays on controller/package/excluded until that pass.",
    "workstream": "acquisition",
@@ -53427,6 +53410,31 @@
     "ref": "PR #615"
    },
    "done_utc": "2026-12-30T17:50Z"
+  },
+  {
+   "id": "ACQ-2006",
+   "task": "THE SEARCH CONSOLE READ OF 30 DEC, CHECKED (work order W3; it takes the place of a check-in of the audit session). The first weekly read since module 22 of Make scenario 7147062 was raised from 500 to 5,000 rows (26 Dec 18:36Z) is due at the timer run of 30 Dec 18:41Z. In the first session after it: (1) ops/research/gsc-2026-12-30-make.md exists and has its 'Payload:' line; (2) its searches run past the letter p; (3) python3 -I -B ops/operator/metrics_check.py prints 0 errors; (4) no start was refused since the read (the session log and the text that started this session). If the read failed, or a start was refused because of the payload's size: put one line for the supervising session at the very top of ops/operator/NEXT.md that says so and names the recorded undo (module 22's limit back to 500), and name it in OUTCOME. Change nothing in Make.",
+   "workstream": "operations",
+   "lane": "measurement",
+   "source": "audit",
+   "priority": "1",
+   "key": "gsc-read-2026-12-30-checked",
+   "status": "done",
+   "waiting_for": "the timer run of 30 Dec 18:41Z, which carries the weekly Search Console read",
+   "not_before_utc": "2026-12-30T18:50Z",
+   "evidence": "Audit session, 26 Dec 2026 18:36Z: the row limit of the weekly read was raised; the payload was expected to be about 18,000 characters and a timer start takes 65,536.",
+   "expected_tour_acquisition_value": "the weekly read is what the plays that wait for search evidence are read from; a failed read would hold seven of them",
+   "executor": "worker",
+   "done_when": "the four points are answered in the result, each with what was read; on a failure the line for the supervising session is at the top of NEXT.md",
+   "found_utc": "2026-12-29T01:52Z",
+   "result": "Answered from this session's own start (the timer run of 30 Dec 18:41Z). (1) No: ops/research/gsc-2026-12-30-make.md does not exist and was not written, because the payload holds no new read: read=2026-12-23T18:56Z, period 2026-11-23..2026-12-20, day rows equal to gsc-2026-12-23-make.md. (2) No: its searches end at 'pcafc va program', letter p, as on 23 Dec. (3) metrics_check.py ran: notes only, no errors printed. (4) No refused start seen: this start arrived; payload about 14,000 characters, under 65,536. The read failed (stale); the line for the supervising session with the recorded undo (module 22 back to 500) stands at the top of ops/operator/NEXT.md. The newest search evidence stays the Chrome read of 24 Dec 23:36Z. Nothing changed in Make.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/operator/NEXT.md"
+   },
+   "lesson": "A timer start can carry the previous week's stored read; check the read= time before treating a payload as new.",
+   "done_utc": "2026-12-30T18:43Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -53437,7 +53445,7 @@
   "picked": "none",
   "why": "Worked: one lab look (competitors, cost and memory-care searches), empty; stopped: no-worthwhile-work; resume: Search Console read ending after 27 Dec, a merge, a reply, or 31 Dec 12:00Z"
  },
- "last_verified_action": "ACQ-2071 done 2026-12-30T17:50Z: PR #615 (review only; head 1d39e15c, cut from main e9ff1689, not stacked on #614): tools/help_compare_pdf.mjs makes one page setting 2 to 5 places of one answe…",
+ "last_verified_action": "ACQ-2006 done 2026-12-30T18:43Z: Answered from this session's own start (the timer run of 30 Dec 18:41Z). (1) No: ops/research/gsc-2026-12-30-make.md does not exist and was not written, becaus…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54553,9 +54561,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbsh7Pkb8An3aPpUA6",
-   "utc": "2026-12-30T18:42Z",
+   "utc": "2026-12-30T18:43Z",
    "since_utc": "2026-12-30T18:42Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "productive_min": 0,
+   "deliverables": [
+    "verification:ops/operator/NEXT.md"
+   ],
+   "time_s": {
+    "tasks": 70
+   },
+   "mark_utc": "2026-12-30T18:43:10Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
