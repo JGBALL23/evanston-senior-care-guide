@@ -54050,15 +54050,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdgTk1eUmHKMGfXJRK",
-   "utc": "2026-12-30T13:33Z",
+   "utc": "2026-12-30T13:34Z",
    "since_utc": "2026-12-30T13:10Z",
    "stock_ready_start": 68,
    "time_s": {
-    "planning": 1291,
-    "tasks": 111
+    "planning": 1334,
+    "tasks": 111,
+    "lab: nothing found": 44
    },
-   "mark_utc": "2026-12-30T13:33:22Z",
-   "productive_min": 11,
+   "mark_utc": "2026-12-30T13:34:49Z",
+   "productive_min": 12,
    "deliverables": [
     "verification:ops/reviews/notes-sorted-2026-12.md"
    ]
@@ -67077,9 +67078,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-30T01:58Z",
-    "next_check_utc": "2026-12-30T13:58Z",
-    "last_result": "30 Dec 02:0xZ: payload Search Console read is the 23 Dec one (period 23 Nov-20 Dec), on file; its local choosing clusters each have a live page (memory-care-evanston, nursing-homes-evanston, /senior-living-prices/ for cost, illinois-life-plan-contracts for CCRC) and the 8 town pages plus 16 record …",
+    "last_checked_utc": "2026-12-30T13:34Z",
+    "next_check_utc": "2026-12-31T01:34Z",
+    "last_result": "30 Dec 13:4xZ: no Search Console read newer than the 23-24 Dec one, which the 02:0xZ pass already matched to live pages. Fresh check of the towns /help/ serves (17) against town pages on main d29902f: 9 have one (Evanston and the 8 of #591); Lake Forest's is held for its own release check (data/tow…",
     "last_added": 0
    },
    {
@@ -67281,6 +67282,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-30T13:34Z asset-gaps +0: 30 Dec 13:4xZ: no Search Console read newer than the 23-24 Dec one, which the 02:0xZ pass already matched to live pages. Fresh check of the towns /help/ serves…",
    "2026-12-30T13:33Z operator-next +0: 30 Dec 13:3xZ: re-read growth.json (49 items ready and dated on or before today) and state.json posts; every linked page answers 200, /help/ and the price-shee…",
    "2026-12-30T13:31Z live-accuracy +0: 30 Dec 13:3xZ: quotecheck --all on main d29902f: 188 guides, 3,441 quotations, 3,391 FOUND, 2 NEAR MATCH, 48 NOT FOUND in 22 guides. Every NOT FOUND traced to …",
    "2026-12-30T13:16Z draft-review +0: 30 Dec 13:1xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the checks of 29 and 30 Dec; no new draft and no new packet. Nothing …",
@@ -67339,8 +67341,7 @@
    "2026-12-25T17:29Z demand-questions +0: 25 Dec 17:5xZ: three public-question searches in family wording (an Illinois mother's first steps toward assisted living after the holidays; memory care waitli…",
    "2026-12-25T16:31Z live-accuracy +0: 25 Dec: the two live pages with the most impressions after the Medicare page checked against their sources today. illinois-benefit-access-program: age, disabil…",
    "2026-12-25T16:30Z publish-ready +0: 25 Dec: of the 2 drafts-only pages, the hearing timetable page is in publish batch PR #543 (cut today) and licensed-assisted-living-near-evanston-idph-list (pa…",
-   "2026-12-25T16:30Z draft-review +0: 25 Dec: drafts has 85 slugs, main 150; 2 drafts-only pages (illinois-nursing-home-discharge-hearing-timeline, licensed-assisted-living-near-evanston-idph-list)…",
-   "2026-12-25T16:30Z seasonal +0: 25 Dec: moments to 8 Feb checked on their official pages today. Tax season: irs.gov p502 and p501 still 'For use in preparing 2025 Returns' (ACQ-887 stays date…"
+   "2026-12-25T16:30Z draft-review +0: 25 Dec: drafts has 85 slugs, main 150; 2 drafts-only pages (illinois-nursing-home-discharge-hearing-timeline, licensed-assisted-living-near-evanston-idph-list)…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -87999,10 +88000,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-29T17:14Z",
-     "run": "cse_014eaiSeUcNeQjWjf5LkjAif",
+     "last_utc": "2026-12-30T13:34Z",
+     "run": "cse_014eaiSdgTk1eUmHKMGfXJRK",
      "project": null,
-     "result": "Lens conversion, 29 Dec 17:2xZ. The question: on the day /help/ went live, do the pages that choosing families land on lead to /help/ and to the price page? I fetched the live site with curl: the home page, assisted-living-evanston, and the guides does-medicare-pay-for-senior-care, illinois-memory-care-assisted-living, pay-for-memory-care-illinois, assisted-living-cost-illinois, nursing-homes-evanston, independent-living-evanston, licensed-assisted-living-evanston-idph-list, senior-care-cost-calculator and home-care-or-assisted-living-illinois. FACT: each of them links to /help/ 2 to 5 times …",
+     "result": "30 Dec 2026 13:4xZ, lens conversion. LOOK: main d29902f built, Playwright at 390x844 with every count request blocked: the five statewide guides with clicks in the 24 Dec Search Console read (preadmission screening, medication help, smoking, night staffing, cameras; search brings 33 of 39 clicks to such pages). Every one of the 188 guides links /help/; on all five the first two /help/ links sit at 83 and 121 px from the top (inside the first screen) and a third ('See the places that fit') near the end. /help/ itself was walked at 320 px and on desktop at 01:5xZ today with no defect. FACT: not…",
      "marker": null
     },
     "competitors": {
@@ -88091,6 +88092,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T13:34Z",
+     "run": "cse_014eaiSdgTk1eUmHKMGfXJRK",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "30 Dec 2026 13:4xZ, lens conversion. LOOK: main d29902f built, Playwright at 390x844 with every count request blocked: the five statewide guides with clicks in the 24 Dec Search Console read (preadmission screening, medication help, smoking, night staffing, cameras; search brings 33 of 39 clicks to such pages). Every one of the 188 guides links /help/; on all five the first two /help/ links sit at 83 and 121 px from the top (inside the first screen) and a third ('See the places that fit') near the end. /help/ itself was walked at 320 px and on desktop at 01:5xZ today with no defect. FACT: nothing on this path is at fault, so nothing is built. The four numbers: if search doubles, openings of /help/ move first; requests per 100 openings cannot be judged yet (page live since 29 Dec). ENOUGH VIEWS: 30 openings from statewide guides, the threshold P5 (26 Jan) already sets; the owner's reviews of the tour form come at 25, 50 and 100 views. Nearest communities and the top directory were not re-read: the 28 Dec reassessment read them (private row recxb0BJvVoGohsCK) and nothing since changes it. REOPENS WHEN: the first 30 openings from statewide guides, or a defect report, or a new Search Console read showing a new landing group."
+    },
     {
      "utc": "2026-12-30T03:27Z",
      "run": "cse_014eaiSawbjhRRJ4u5dp6eSb",
@@ -88817,18 +88830,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Retrospective lens, 27 Dec 2026 (read this session: ops/state.json outreach.replies_by_version and proofs, the outcomes for 28 days, the opportunity_map statuses, STATUS.projects). WHAT WORKED SHARES ONE SHAPE: a message that quotes the organisation's own line on a page of ours and asks whether it is right (verify-our-line 15 of 35; the verify frame for a new listing 4 of 6), and a keeper that puts the guide on a public page families read (the state representative's seniors page; the 2-1-1 listing). Both placements came from a question or an application, not from an offer. WHAT FAILED: offers of a page or a printable (6 of 105), the linked and unlinked versions A to D (3 of 64), and 25 cold classes now recorded used up. Placements still send no tagged visit (the link on the representative's page drops the referrer), so the funnel cannot yet be credited. Nothing here is new against the owner's 24 Dec finding or the 26 Dec audit: the verify frame is already the first stock class, and 18 projects are live (under 20, so none is parked). NEXT MONTH, as a recommendation, not a rule: put the operator's slots behind verify-our-line wherever a live page can name an organisation, which depends on owner line D (the community and hub pages). Empty sprint: no project, task or packet built, because none would move a number before line D or a fresh Search Console read."
-    },
-    {
-     "utc": "2026-12-27T01:01Z",
-     "run": "cse_014eaiSeXbxa6yapJHvoEJ7f",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "27 Dec 01:2xZ, lens local-seo, a question not asked before here: does the guide show on Bing or DuckDuckGo for local decision searches (Search Console covers Google only)? Read from this cloud server: DuckDuckGo's html endpoint returned its front page (no results), and Bing returned results unrelated to the query even for site:evanstonseniorcareguide.com (a credit union) and for the queries 'memory care evanston il', 'respite care evanston il', 'adult day care evanston il', 'senior living evanston il' (dictionary and St Louis pages). So no usable reading of either engine is possible from here: UNKNOWN, not zero. Google's side is unchanged since the 24 Dec read (local decision searches at place 54 or worse), and the pages that would answer them better name communities (owner line D). Empty sprint. What would reopen it: a Bing Webmaster Tools read by someone signed in (the owner's account, or the supervising session in his browser), or the Search Console read whose period ends after 27 Dec."
     }
    ],
    "lenses": [
@@ -88999,9 +89000,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 10,
+    "empty_streak": 11,
     "empty_minutes": 4,
-    "last_utc": "2026-12-30T03:27Z",
+    "last_utc": "2026-12-30T13:34Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
