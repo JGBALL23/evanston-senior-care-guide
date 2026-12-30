@@ -385,11 +385,11 @@ export function note(places, req, today, made = answer(places, req, today)) {
       return s;
     }
     const com = n === 1 ? "community" : "communities";
-    const what = req.care === "memory" ? `state-licensed ${com} with a memory care program`
+    const what = req.care === "memory" ? `State-licensed ${com} with a memory care program`
       : req.care === "assisted" ? `${com} licensed for assisted living${sheltered ? " or sheltered care" : ""}`
       : `${com} licensed for assisted living${sheltered ? ", sheltered care" : ""} or memory care`;
-    s.push(n === 1 ? `The attached page has the one ${what} in ${where}, with its phone number, price and State record.`
-      : `The attached list has all ${n} ${what} in ${where}, with phone numbers you can tap.`);
+    s.push(n === 1 ? `The attached page has the one ${what} in ${where}, with its phone number${groups.some((g) => g.where !== "silent") ? ", posted price" : ""} and State record.`
+      : `The attached list has ${n === 2 ? "both" : "all " + n} ${what} in ${where}, with phone numbers you can tap.`);
     const named = (xs) => join(xs.map((x) => `${x.name} (from ${x.from})`)), posts = (k) => (k === 1 ? "posts" : "post");
     if (req.care !== "unsure" && band) {
       const pick = (w) => groups.filter((g) => g.where === w).flatMap((g) => g.items), inside = pick("inside"), below = pick("below"), above = pick("above");

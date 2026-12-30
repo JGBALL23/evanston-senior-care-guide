@@ -255,9 +255,11 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     if (R.some((r) => r.tag && (req.care === "unsure" || !A.BUDGET[req.budget]))) bad("a range mark without a range");
     for (const t of b.fine) for (const part of t.replace(/ Full disclosure: https:\S+$/, "").split(/https:\/\/\S+/)) if (part.trim().length > 3 && !text.includes(part.replace(/\s+/g, " ").trim())) bad("a required line missing from the document");
     if (b.listed.length && !/Three questions for your first call/.test(text)) bad("no questions block");
+    if (/narrow/i.test(text)) bad("the document offers to narrow the list");
+    { const rowsPosted = R.filter((r) => r.mine).length, m = text.match(/(\w+) posts? (?:an? )?(assisted living |memory care )price;/); if (req.care !== "unsure" && m && m[1].toLowerCase() !== (rowsPosted <= 12 ? ["no","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve"][rowsPosted] : String(rowsPosted))) bad("page 1 counts a price of another kind", m[0]); }
     if (/\ba (assisted|eleven|eight|[aeiou])/i.test(b.note.lead + " " + text.replace(/a apartment|a opening/g, ""))) bad("a wrong article");
     if (b.listed.some((p) => T.find((x) => x.name === p.name).same_operator) !== /works at Westminster Place\. Lake Forest Place and Westminster Place have the same operator\./.test(text)) bad("the sentence on the shared operator is wrong");
-    if (!/Disclosure: the author of this guide works at Westminster Place\./.test(text)) bad("the disclosure sentence is missing from page 1");
+    if (!/Disclosure: the author of this guide works at Westminster Place\./.test(text)) bad("the disclosure sentence is missing from the document");
     if (RANKS.test(text.replace(/Nothing here is a recommendation|Nothing here is ranked or recommended/g, "").replace(/https?:\S+|evanstonseniorcareguide\.com\S*/g, "").replace(/independent living/g, ""))) bad("a word that ranks or promises in the document", (text.match(RANKS) || [""])[0]);
   }
   let n = 0, bad = [], minW = 999, maxW = 0;
@@ -270,7 +272,8 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     if (RANKS.test(b.lead) || b.summary.some((t) => RANKS.test(t))) bad.push("a word that ranks or promises " + id + ": " + (b.lead.match(RANKS) || b.summary.join(" ").match(RANKS))[0]);
     for (const m of b.lead.matchAll(/([A-Z][^.:;]*?) \(from (\$[\d,]+)\)/g)) { const pair = `${m[1].replace(/^.*: /, "").replace(/^and /, "")} (from ${m[2]})`.replace(/^.*(?:, | and )(?=[A-Z])/, ""); if (!made.text.includes(pair)) bad.push("pair not in the answer " + id + " " + pair); }
     if (/Westminster Place/.test(b.lead) || T.filter((p) => p.same_operator).some((p) => b.lead.includes(p.name))) bad.push("names a place of the disclosure sentence " + id);
-    if (made.count && !new RegExp(`(has all ${made.count} |has the one )`).test(b.lead)) bad.push("count " + id);
+    if (made.count && !new RegExp(made.count === 2 ? "has both " : `(has all ${made.count} |has the one )`).test(b.lead)) bad.push("count " + id);
+    if (/\ball 2\b/.test(b.lead) || (made.count === 1 && /posts no .*price/.test(b.lead) && /posted price/.test(b.lead))) bad.push("a count or a price said two ways " + id);
     for (const t of [A.DEFAULT_LINE, A.SAID + " Full disclosure: " + A.SITE + "/sourcing/#disclosure", "read with AI tools", "reply DELETE", A.TRUST, followUp ? "one more message comes in about two weeks" : "Nothing more is sent unless you reply."]) if (!b.text.includes(t)) bad.push("missing " + t.slice(0, 30) + " " + id);
     if (!b.text.trim().endsWith(A.DEFAULT_LINE)) bad.push("last line " + id);
     if (JSON.stringify(JSON.parse(b.codes)) !== JSON.stringify({ care, towns: [...towns].sort(), when, budget, pay: ["unsure"], followUp })) bad.push("codes " + id);

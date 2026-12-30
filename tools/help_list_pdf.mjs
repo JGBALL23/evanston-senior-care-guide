@@ -95,12 +95,14 @@ function costCell(p, req, groups) {
   if (pr.tail && posted) note.push(pr.tail + ".");
   let tag = "";
   if (req.care !== "unsure" && BUDGET[req.budget]) for (const w of ["below", "inside", "above"]) if (groups.some((g) => g.where === w && g.items.some((x) => x.name === p.name))) tag = (w === "inside" ? "In" : cap(w)) + " range";
-  return { main, note: [...new Set(note)], tag, posted };
+  /* A note that another note of the same row already begins with is left out ("Studio." beside "Studio, care included."). */
+  const uniq = [...new Set(note)], notes = uniq.filter((t) => !uniq.some((u) => u !== t && u.startsWith(t.replace(/\.$/, ""))));
+  return { main, note: notes, tag, posted, mine: mine.length > 0 };
 }
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const shortDate = (iso) => `${MON[+iso.slice(5, 7) - 1]} ${+iso.slice(8, 10)}, ${iso.slice(0, 4)}`;
-export function recordsDate(b) { const d = b.listed.map((p) => rec(p.name).read).filter(Boolean).sort(); return shortDate(d.length ? d[d.length - 1] : b.today); }
+export function recordsDate(b) { const d = b.listed.map((p) => rec(p.name).read).filter(Boolean).sort(); return d.length ? shortDate(d[d.length - 1]) : ""; }
 
 /* The typefaces of the guide's sample (Playfair Display, DM Sans), from the npm packages @fontsource/playfair-display
    and @fontsource/dm-sans where they are installed (npm i --no-save @fontsource/playfair-display @fontsource/dm-sans,
@@ -135,17 +137,18 @@ export function html(b, opt = {}) {
     P.push(`<h1>${esc(kindTitle + (pt.length <= 3 ? " in " + join(pt) : " on the North Shore"))}</h1>`);
     P.push(`<p class="sub">${esc(cap(num(n)))} ${n === 1 ? "community" : "communities"} in ${esc(num(pt.length))} ${pt.length === 1 ? "town" : "towns"}${n > 1 ? ", listed by town" : ""}. Tap a phone number to call.</p>`);
     P.push(`<p class="for">Your request: ${esc(reqLine)}</p>`);
-    const inside = cells.filter((c) => /^In /.test(c.tag)).length, rest = n - posted;
+    /* A price printed without its kind of care is not counted as a price of the kind asked about (release check, 30 Dec 2026). */
+    const inside = cells.filter((c) => /^In /.test(c.tag)).length, pk = kind ? cells.filter((c) => c.mine).length : posted;
     let head, sup = "";
     if (n === 1) head = posted ? "This community posts a starting price." : `This community posts no ${k}price online.`;
     else if (band && kind && posted) {
       head = inside ? `${cap(num(inside))} of the ${num(n)} ${inside === 1 ? "posts" : "post"} a starting price inside your range.` : `None of the ${num(n)} posts a starting price inside your range.`;
-      sup = rest ? `${cap(num(posted))} ${posted === 1 ? "posts" : "post"} ${an(kind)} ${k}price at all; for the other ${num(rest)} you have to ask. ` : "";
-    } else { head = posted ? `We found ${k}starting prices on ${posted === n ? "all " + num(n) : num(posted) + " of the " + num(n)} sites.` : `None of the ${num(n)} posts ${an(kind)} ${k}price online.`; sup = posted && rest ? `For the other ${num(rest)} you have to ask. ` : ""; }
+      sup = n - pk ? `${cap(num(pk))} ${pk === 1 ? "posts" : "post"} ${an(kind)} ${k}price; for the other ${num(n - pk)} you have to ask. ` : "";
+    } else { head = pk ? `We found ${k}starting prices on ${pk === n ? "all " + num(n) : num(pk) + " of the " + num(n)} sites.` : `None of the ${num(n)} posts ${an(kind)} ${k}price online.`; sup = pk && n - pk ? `For the other ${num(n - pk)} you have to ask. ` : ""; }
     sup += "Starting prices are not the full cost: ask each for a written monthly total that includes care, plus any fees due before move-in.";
     P.push(`<div class="call"><b>${esc(head)}</b><span>${esc(sup)}</span></div>`);
     const ask = secs.find((s) => s.h === "Ask each one first"), qs = ask ? ask.lines.slice(1).map((t) => t.replace(/^\d+\. /, "")) : [];
-    const questions = ask ? `<div class="qb"><h2>Three questions for your first call</h2><ol class="q">${qs.map((t, i) => `<li><span class="qn">0${i + 1}</span><span>${esc(t)}</span></li>`).join("")}</ol><p class="note">${esc(ask.lines[0].replace(/ Three questions by phone save visits:$/, ""))} Want help narrowing this list? Reply to the email it came with.</p></div>` : "";
+    const questions = ask ? `<div class="qb"><h2>Three questions for your first call</h2><ol class="q">${qs.map((t, i) => `<li><span class="qn">0${i + 1}</span><span>${esc(t)}</span></li>`).join("")}</ol><p class="note">${esc(ask.lines[0].replace(/ Three questions by phone save visits:$/, ""))} Questions? Reply to the email it came with.</p></div>` : "";
     const head3 = req.care === "unsure" ? "Starting price posted" : cap(kind) + " cost";
     const row = (c) => `<tr><th scope="row"><span class="nm">${esc(c.name)}</span><span class="tw">${esc(c.town)}</span></th><td><span class="pm${c.posted ? " y" : ""}">${c.main.map(esc).join("<br>")}${c.tag ? ` <span class="tg">${esc(c.tag)}</span>` : ""}</span><span class="pn">${esc(c.note.join(" "))}</span></td><td class="ph"><a href="${tel(c.phone)}">${esc(c.phone)}</a></td></tr>`;
     const table = `<table><colgroup><col class="c1"><col class="c2"><col class="c3"></colgroup><thead><tr><th scope="col">Community</th><th scope="col">${esc(head3)}</th><th scope="col">Phone</th></tr></thead><tbody>${cells.map(row).join("")}</tbody></table>`;
@@ -208,7 +211,7 @@ td.ph{vertical-align:middle;white-space:nowrap;font-size:11.5pt}a{color:#00675f;
 .s2{font-size:11pt}.card{padding:6pt 12pt 5.5pt;border-radius:6pt;break-inside:avoid}.card.alt{background:#f0f5f6}.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:10pt}
 .card h3{font-size:12pt;margin:0;font-family:inherit}.card .links{font-size:9.6pt;white-space:nowrap}.card p{margin:2pt 0 0;font-size:10.4pt}.card .two{display:flex;gap:14pt;color:#405b68}.card .two p{flex:1}.card .more{font-size:8.4pt;line-height:1.33;color:#405b68}
 .gkw h2{margin-top:11pt}.gk{columns:2;column-gap:26pt;font-size:8.6pt;line-height:1.34}.gk h3{font-size:10.4pt;margin:8pt 0 2pt;break-after:avoid;font-family:inherit}.gk h3:first-child{margin-top:0}
-.gk p{margin:0 0 4pt}.gk a{font-weight:400;word-break:break-word}.fine{break-inside:avoid;margin-top:7pt;padding-top:6pt;border-top:1pt solid #cfd8dc;color:#405b68}`;
+.gk p{margin:0 0 4pt}.gk a{font-weight:400;word-break:break-word}.fine{margin-top:7pt;padding-top:6pt;border-top:1pt solid #cfd8dc;color:#405b68}`;
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(b.subject)}</title><meta name="author" content="Evanston Senior Care Guide"><style>${opt.nofonts ? "" : fonts()}${css}</style></head><body>${P.join("\n")}</body></html>`;
 }
 
@@ -217,9 +220,10 @@ export async function pdf(b, out) {
   /* The site's own mark (favicon-180.png), drawn at 22 px in the header. */
   const mark = "data:image/png;base64," + fs.readFileSync(path.join(ROOT, "favicon-180.png")).toString("base64");
   const font = "font-family:'DM Sans',Arial,Helvetica,sans-serif;font-size:8.6pt;font-weight:700;letter-spacing:.4pt;-webkit-print-color-adjust:exact";
-  const header = `<div style="width:100%;${font}"><div style="position:fixed;top:0;left:0;right:0;height:8px;background:#00675f"></div>
-<div style="display:flex;justify-content:space-between;align-items:center;margin:0 0.62in;padding-top:13px"><span style="color:#00675f;display:flex;align-items:center;gap:8px"><img src="${mark}" style="width:22px;height:22px;border-radius:5px">EVANSTON SENIOR CARE GUIDE</span><span style="color:#405b68">RECORDS &nbsp;/&nbsp; ${recordsDate(b).toUpperCase()}</span></div></div>`;
-  const footer = `<div style="width:100%;${font}"><div style="margin:0 0.62in;border-top:1px solid #cfd8dc;padding-top:7px;display:flex;justify-content:space-between"><span style="color:#00675f">Evanston Senior Care Guide</span><span style="color:#405b68"><span class="pageNumber"></span> / <span class="totalPages"></span></span></div></div>`;
+  const face = `<style>${fonts()}</style>`;
+  const header = `${face}<div style="width:100%;${font}"><div style="position:fixed;top:0;left:0;right:0;height:8px;background:#00675f"></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin:0 0.62in;padding-top:13px"><span style="color:#00675f;display:flex;align-items:center;gap:8px"><img src="${mark}" style="width:22px;height:22px;border-radius:5px">EVANSTON SENIOR CARE GUIDE</span><span style="color:#405b68">${recordsDate(b) ? "RECORDS &nbsp;/&nbsp; " + recordsDate(b).toUpperCase() : ""}</span></div></div>`;
+  const footer = `${face}<div style="width:100%;${font}"><div style="margin:0 0.62in;border-top:1px solid #cfd8dc;padding-top:7px;display:flex;justify-content:space-between"><span style="color:#00675f">Evanston Senior Care Guide</span><span style="color:#405b68"><span class="pageNumber"></span> / <span class="totalPages"></span></span></div></div>`;
   const browser = await chromium.launch(); const page = await browser.newPage();
   await page.setContent(html(b), { waitUntil: "load" }); await page.evaluate(() => document.fonts.ready);
   await page.pdf({ path: out, format: "Letter", printBackground: true, preferCSSPageSize: true, tagged: true, displayHeaderFooter: true, headerTemplate: header, footerTemplate: footer });
