@@ -864,24 +864,6 @@
    "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
   },
   {
-   "id": "ACQ-2056",
-   "task": "THE NOTE AND THE LIST, VERSION 2 (on top of pull request #604; the standard is in private row reck8tWqMN0nMi82m: read it first). ops/proposals/family-note-prototype/ now holds version 2 (note.mjs, test.mjs, README.md, mark66.png). The note is 50 to 80 words before the signature (was 60 to 100). The list is a designed document: page 1 a summary (title, count, the request in one line, one tinted finding on posted prices, a table of community, cost and a phone number that dials, a small mark in range, above range or below range where a range was given, the three questions of 'Ask each one first', the disclosure sentence and the default line), then one card for each place, then 'Good to know' with the rest of the answer word for word. BUILD: port version 2 into netlify/functions/help-answer.mjs (the note) and tools/help_list_pdf.mjs (the document), with the typefaces from the npm packages @fontsource/playfair-display and @fontsource/dm-sans and the site's own mark; port the checks of test.mjs into tools/test_find_help.mjs (every combination of the form's choices: 50 to 80 words, exactly one question, no ranking word, no named price that is not in the answer, no place of the disclosure sentence and none marked same_operator named in the note, every fact and link of the answer in the document, the range marks equal to the answer's own price lines). The page's sentence about the emailed copy stays true. NOT TO BE CHANGED: the form's fields, the consent sentence, the stored consent statement and its version, the privacy notice, what the site collects, how any place is presented, the disclosure sentences, the required lines after the signature. One pull request with its own release check (two readers; the lists of three requests rendered and looked at: 7 places, 23 places, none).",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "family-note-v2-20261230",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "prototype version 2, 30 Dec 2026 15:31Z: 960 combinations, 0 failures; 62 to 80 words; 7 places 3 pages, 23 places 8 pages (ops/proposals/family-note-prototype/README.md)",
-   "expected_tour_acquisition_value": "A family that asks gets a note it can read in a quarter of a minute and a list it can call from; until this is merged the operator makes both by hand from the prototype.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "the pull request is open with the release check's verdict; the matrix passes; the three rendered lists are named in the check with their page counts",
-   "found_utc": "2026-12-30T15:36Z"
-  },
-  {
    "id": "ACQ-2057",
    "task": "THE REQUEST PAGE'S ANSWER IN THE SAME ORDER AS THE LIST (private row reck8tWqMN0nMi82m). Today /help/ shows the whole answer as one long text. Rebuild what the page shows after a request, from the same generator and with the same facts: (1) the finding first, in one tinted box: what the posted starting prices say, against the range where one was given, and that a starting price is not the full cost; (2) a short table: community and town, posted cost for the kind asked about, a phone number that dials (tel: link); nothing ranked, the order stays town, then name; (3) the three questions; (4) behind each name, closed until tapped (details and summary, readable without script): address, license, last yearly State inspection, the links, the rest of its record; (5) 'Good to know', closed until tapped: timing, paying, what the list cannot tell, changes and deleting; (6) the sentence on the emailed copy and the line on writing back with a question stay. Readable without zoom at 390 px; nothing wider than the screen; every link and number at least 44 px high. TEST THE WHOLE PATH on a local build at 390 by 844 and at 1280 by 800: the page, each step of the form, the answer for three requests (7 places, 23 places, none), the pictures named in the release check. No request is sent to the live site: its one marked test is spent. NOT TO BE CHANGED: the form's fields, the consent sentence, the stored consent statement and its version, the privacy notice, what the site collects, how any place is presented, the disclosure sentences, the required lines after the signature. One pull request with its own release check.",
    "workstream": "acquisition",
@@ -53130,6 +53112,31 @@
    "lesson": "Only one path of the assessment was opened; a later look at the paths that end in assisted living or memory care would complete it.",
    "done_utc": "2026-12-30T16:00Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-2056",
+   "task": "THE NOTE AND THE LIST, VERSION 2 (on top of pull request #604; the standard is in private row reck8tWqMN0nMi82m: read it first). ops/proposals/family-note-prototype/ now holds version 2 (note.mjs, test.mjs, README.md, mark66.png). The note is 50 to 80 words before the signature (was 60 to 100). The list is a designed document: page 1 a summary (title, count, the request in one line, one tinted finding on posted prices, a table of community, cost and a phone number that dials, a small mark in range, above range or below range where a range was given, the three questions of 'Ask each one first', the disclosure sentence and the default line), then one card for each place, then 'Good to know' with the rest of the answer word for word. BUILD: port version 2 into netlify/functions/help-answer.mjs (the note) and tools/help_list_pdf.mjs (the document), with the typefaces from the npm packages @fontsource/playfair-display and @fontsource/dm-sans and the site's own mark; port the checks of test.mjs into tools/test_find_help.mjs (every combination of the form's choices: 50 to 80 words, exactly one question, no ranking word, no named price that is not in the answer, no place of the disclosure sentence and none marked same_operator named in the note, every fact and link of the answer in the document, the range marks equal to the answer's own price lines). The page's sentence about the emailed copy stays true. NOT TO BE CHANGED: the form's fields, the consent sentence, the stored consent statement and its version, the privacy notice, what the site collects, how any place is presented, the disclosure sentences, the required lines after the signature. One pull request with its own release check (two readers; the lists of three requests rendered and looked at: 7 places, 23 places, none).",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "family-note-v2-20261230",
+   "priority": 1,
+   "status": "done",
+   "evidence": "prototype version 2, 30 Dec 2026 15:31Z: 960 combinations, 0 failures; 62 to 80 words; 7 places 3 pages, 23 places 8 pages (ops/proposals/family-note-prototype/README.md)",
+   "expected_tour_acquisition_value": "A family that asks gets a note it can read in a quarter of a minute and a list it can call from; until this is merged the operator makes both by hand from the prototype.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "the pull request is open with the release check's verdict; the matrix passes; the three rendered lists are named in the check with their page counts",
+   "found_utc": "2026-12-30T15:36Z",
+   "result": "PR #608 open (branch claude/family-note-v2-20261230, on top of #604; merging it merges #604). The note: 50 to 80 words before the signature (65 to 80 over the 960 combinations, mean 72.8; the whole email 218 words on average against 1,270 for the answer as text); the list: page 1 summary with the tinted finding, table with tel: links and range marks, the three questions, disclosure and default line; then records cards; then Good to know. Typefaces from @fontsource packages, the site's own mark. Tests: the prototype's checks over the 960 combinations for note and document. Release check by independent readers (agents in this session): 030c37b release-ready after 4 corrections; 6f23652 reopened (2 defects from the fixes); eb1b63b Corrections verified, 0 of 9,180 combinations with the defects. Renders named in the check: 7 places 3 pages, 23 places 8 pages, none 1 page. Suites at eb1b63b: test_find_help 106/0, test.js 862/862, check-guides 14740/0. Packet: ops/reviews/family-note-v2-608-release.md.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#608"
+   },
+   "lesson": "A fix suggested by a reader, applied to the letter (drop a note another note begins with), lost which price a note belonged to; the second reading caught it. Fix to the meaning, then test the meaning.",
+   "done_utc": "2026-12-30T16:02Z"
   }
  ],
  "blocked": [],
@@ -53140,7 +53147,7 @@
   "picked": "ACQ-1399 waiting_on_data (to 2027-01-14)",
   "why": "Worked: ACQ-1399 recheck moved to 14 Jan; PJ24 read (0 of 4 replied); demand and distribution planned +0; model lens empty. stopped: no-worthwhile-work; resume: Search Console read 30 Dec 18:41Z (ACQ-2006 18:50Z)"
  },
- "last_verified_action": "ACQ-2059 done 2026-12-30T16:00Z: Four screens looked at once at 390x844 on a local build of branch claude/help-answer-order-20261230 (pictures in the session's scratchpad, not committed). (1) …",
+ "last_verified_action": "ACQ-2056 done 2026-12-30T16:02Z: PR #608 open (branch claude/family-note-v2-20261230, on top of #604; merging it merges #604). The note: 50 to 80 words before the signature (65 to 80 over the …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54256,7 +54263,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbhKXnwbYQBZmUyP2W",
-   "utc": "2026-12-30T16:00Z",
+   "utc": "2026-12-30T16:02Z",
    "since_utc": "2026-12-30T15:42Z",
    "stock_ready_start": 85,
    "productive_min": 11,
@@ -54264,12 +54271,17 @@
     "data:ops/operator/metrics_check.py, ops/operator/scorecard.py",
     "research_report:private row receNVfmMJSfdNBq1; task ACQ-2062",
     "post_text:ops/proposals/help-posts-memory-cost-2026-12-30.md; ops/proposals/fb-page-kit-2026-12-30.md",
-    "audit:ACQ-2059 result; screens at 390 px"
+    "audit:ACQ-2059 result; screens at 390 px",
+    "pr:#608"
    ],
    "time_s": {
-    "tasks": 1135
+    "tasks": 1215
    },
-   "mark_utc": "2026-12-30T16:00:55Z"
+   "mark_utc": "2026-12-30T16:02:15Z",
+   "current": {
+    "what": "ACQ-2062",
+    "since_utc": "2026-12-30T16:01Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -66835,9 +66847,11 @@
      603,
      604,
      605,
-     606
+     606,
+     608,
+     609
     ],
-    "owner_open": 18,
+    "owner_open": 20,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-29T22:53Z",
     "last_plan_result": "29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 28 Dec and no Search Console period ending after 27 Dec exists yet; unshipped #518, #560, #598 already have tasks. Any further page now would…",
@@ -66936,8 +66950,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     610
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T01:53Z",
     "last_plan_result": "30 Dec 01:5xZ: /help/ served from main's build (d29902f) in a headless browser, iPhone SE and desktop, /api and /t requests stubbed or blocked so no count moved: 38 inputs, 17 towns, link prefill (town, care) checks the right boxes, no horizontal scroll at 320px, 0 console errors. No defect; the fo…",

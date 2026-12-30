@@ -48,3 +48,57 @@ Nothing on the NOT TO BE CHANGED list changed:
 - tools/test_find_help.mjs, in docCheck: the message says "the disclosure sentence is missing from page 1", but the check searches the whole document. In the 23-place list the sentence is on page 3. Fix: correct the label, or check page 1 of the PDF.
 
 Verdict: release-ready after corrections: "all 2" → "both" (help-answer.mjs:392); remove "price" from the one-place sentence when none is posted (help-answer.mjs:391); count only prices of the chosen kind in the page-1 finding and drop "at all" (help_list_pdf.mjs:143); remove or reword "Want help narrowing this list?" (help_list_pdf.mjs:148)
+
+## Reader check 2026-12-30 (commit 6f23652)
+Read in /tmp/reader-notev2b (branch claude/family-note-v2-20261230, HEAD 6f236521). The commit changes help-answer.mjs (note() only), help_list_pdf.mjs and test_find_help.mjs. Working tree clean after all runs.
+- "all 2" (help-answer.mjs:392): fixed. 0 of 9,180 notes or summaries say "all 2"; two places now read "both". Still wrong, not introduced by this commit: the document's page-1 finding says "We found assisted living starting prices on all two sites." in 476 of 9,180 (e.g. assisted, Bannockburn and Highland Park, budget unsure; help_list_pdf.mjs:147 `pk === n ? "all " + num(n)`).
+- One-place note names a price that is not posted (help-answer.mjs:391): fixed. "posted price" only when a price line is posted. 0 of 9,180 one-place notes both name a posted price and say none is posted.
+- Page-1 count of prices of the kind asked about (help_list_pdf.mjs:143): fixed for the case found. The render now says "One posts a memory care price; for the other six you have to ask.", and "at all" is gone. NEW DEFECT from this fix: when the only prices posted are of unstated kind, pk is 0 and the sentence reads "No post an assisted living price; for the other three you have to ask." 320 of 9,180 (e.g. assisted, Bannockburn and Northbrook, u5). The new test misses it, because "No".toLowerCase() equals NUM[0].
+- Repeated cost notes (help_list_pdf.mjs:98): "Studio. Studio, care included." is gone. NEW DEFECT from this fix: when care is "unsure", Trulee's row now has one note, "Studio, care included.", under both "Assisted living from $7,575" and "Memory care from $11,750". The site says "care included" only for memory care ("assisted living from $7,575 (studio); memory care from $11,750 (studio, care included)"), so the row now suggests the assisted living price includes care. 340 of 9,180. It shows on page 1 of the 23-place render.
+- "Want help narrowing this list?" (help_list_pdf.mjs:148): fixed. It now reads "Questions? Reply to the email it came with." No "narrow" in any of the 9,180 documents. The note has exactly one question in all 9,180.
+- Fine print on a page of its own: fixed. The 23-place list is 8 pages, and page 8 holds "Changes and deleting" as well as the fine print.
+- Header and footer font: fixed. pdffonts lists only PlayfairDisplay and DMSans in all three PDFs, with no LiberationSans.
+- Records date with nothing listed: fixed. The Bannockburn header shows no "RECORDS / date". The lists show DEC 28, 2026.
+- "state-licensed": fixed ("State-licensed").
+- docCheck label: fixed ("missing from the document").
+- Suite (NODE_PATH=/opt/node-tools/node_modules:/tmp/readerfonts2/node_modules):
+  - build_help: `wrote help/index.html (23 places; the example names 4) and netlify/functions/help-places.mjs`
+  - test_find_help: `106 passed, 0 failed`
+  - test.js: `862/862 passed`
+  - check-guides: `14740 passed, 0 failed   (14740 checks)`
+- Renders 2026-12-30:
+  - Memory care in Evanston and Northbrook, 7to10: 3 pages.
+  - Unsure in all 17 towns, budget unsure: 8 pages.
+  - Memory care in Bannockburn: 1 page.
+  - Page 1 of each was viewed as an image. All are clear, and the disclosure sentence is on page 1 of each.
+- Matrix: every 1- and 2-town combination × care × timing × budget (9,180) through note() and html(). None threw, none says "all 2", and no one-place note both names a posted price and says none is posted.
+- New defects:
+  - (1) "No post an assisted living price; …" on page 1 (320 combinations, help_list_pdf.mjs:146). Fix: when pk is 0, say "None posts an assisted living price; for all N you have to ask", or fall back to the "None of the N posts …" form.
+  - (2) "care included" shown under an assisted living price that does not include it (Trulee, care unsure, 340 combinations, help_list_pdf.mjs:98-99). Fix: when two kinds are shown, keep each kind's note beside its own price line (or label it "Memory care: studio, care included."), and drop only identical notes.
+  - Minor, pre-existing: "on all two sites" (476 combinations). Fix: "on both sites".
+Reopened: page 1 says "No post an assisted living price" in 320 combinations, and Trulee's "care included" now stands under its assisted living price as well (340 combinations, care unsure). Both were introduced by 6f23652.
+
+## Reader check 2026-12-30 (commit eb1b63b)
+Read in /tmp/reader-notev2c (branch claude/family-note-v2-20261230, HEAD eb1b63bf). The commit changes only tools/help_list_pdf.mjs (costCell notes and the page-1 sentence) and tools/test_find_help.mjs. The working tree was clean after all runs.
+- "No post an assisted living price" (help_list_pdf.mjs:146): fixed. When none of the places posts a price of the kind asked about, page 1 now says "None posts an assisted living price, so ask each one." (or "a memory care price"). Example: assisted, Bannockburn and Northbrook, u5 gives "None of the three posts a starting price inside your range. None posts an assisted living price, so ask each one." This is true against the rows: two show "No price posted", and North Shore Place shows $10,104 with its kind not stated. 0 of 9,180 contain "No post".
+- Trulee's "care included" under the assisted living price (help_list_pdf.mjs:98-99): fixed. With two kinds of care shown, each note now names its kind: "Assisted living: studio. Memory care: studio, care included." That matches the price line. I checked every note under two prices in all 9,180 (Trulee, Arbor Terrace Glenview and Highland Park, Sunrise, Modena, Carrington, Montclair) against the places' own price lines. Every kind-named note stands with its own kind. Three notes name no kind, and each one covers the whole line, as on the site: "Its page does not say "a month"" (Trulee, Modena) and "A community service fee of $6,000." (Carrington, listed after both kinds).
+- "on all two sites" (pre-existing): fixed. It now reads "on both sites". 0 of 9,180 contain "all two".
+- The earlier fixes still hold. No document or note contains "all 2" or "narrow", and none ranks or recommends.
+- Suite (NODE_PATH=/opt/node-tools/node_modules:/tmp/readerfonts3/node_modules):
+  - build_help: `wrote help/index.html (23 places; the example names 4) and netlify/functions/help-places.mjs`
+  - test_find_help: `106 passed, 0 failed`
+  - test.js: `862/862 passed`
+  - check-guides: `14740 passed, 0 failed   (14740 checks)`
+- Matrix: every 1- and 2-town combination × care × timing × budget (9,180) through build(), note() and html({nofonts:true}). None threw.
+  - "No post": 0
+  - "all two": 0
+  - "all 2": 0
+  - Rows where one note stands under two prices without naming its kind: 0. Strictly, 1,020 kindless notes sit in two-price rows, but every one applies to the whole line: "Its page does not say "a month"" ×680, and Carrington's community service fee ×340.
+- Render: unsure, all 17 towns, budget unsure → Your-senior-living-list-2026-12-30.pdf, 8 pages, tagged, Letter, only PlayfairDisplay and DMSans embedded. I viewed page 1 as an image.
+  - It is clear. "We found starting prices on twelve of the 23 sites." I counted twelve, which is correct.
+  - The questions come before the table.
+  - The Trulee row reads "Assisted living: studio. Memory care: studio, care included. Its page does not say "a month"."
+- New defects: none found.
+Corrections verified
+
+Reader: agents in cse_014eaiSbhKXnwbYQBZmUyP2W (three readings: 030c37b, 6f23652, eb1b63b)
