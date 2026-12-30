@@ -854,19 +854,34 @@
    "found_utc": "2026-12-30T00:40Z"
   },
   {
-   "id": "ACQ-2038",
-   "task": "Verify the corrections to new-year-changes-older-parents-illinois (commit d42a525 on claude/accuracy-20261230)",
+   "id": "ACQ-2039",
+   "task": "Verify the corrections to incontinence-supplies-medicare-medicaid-illinois (commit 09c0890 on claude/accuracy-20261230)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:new-year-changes-older-parents-illinois:d42a525",
+   "key": "verify-live:incontinence-supplies-medicare-medicaid-illinois:09c0890",
    "priority": 1,
-   "evidence": "correction commit d42a525 on claude/accuracy-20261230",
+   "evidence": "correction commit 09c0890 on claude/accuracy-20261230",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-30T00:50Z"
+   "found_utc": "2026-12-30T00:55Z"
+  },
+  {
+   "id": "ACQ-2040",
+   "task": "Verify the corrections to new-year-changes-older-parents-illinois (commit 09c0890 on claude/accuracy-20261230)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:new-year-changes-older-parents-illinois:09c0890",
+   "priority": 1,
+   "evidence": "correction commit 09c0890 on claude/accuracy-20261230",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-30T00:55Z"
   }
  ],
  "completed": [
@@ -52514,6 +52529,30 @@
     "ref": "PR #601 b931b19"
    },
    "done_utc": "2026-12-30T00:54Z"
+  },
+  {
+   "id": "ACQ-2038",
+   "task": "Verify the corrections to new-year-changes-older-parents-illinois (commit d42a525 on claude/accuracy-20261230)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:new-year-changes-older-parents-illinois:d42a525",
+   "priority": 1,
+   "evidence": "correction commit d42a525 on claude/accuracy-20261230",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-30T00:50Z",
+   "result": "Reader agent reopened commit d42a525: (1) scope defect, the 3-day hospital stay presented for every parent although the page names an ACO 3-Day Rule Waiver and Medicare Advantage waivers; (2) the moved review date made the page claim every figure read on 30 Dec. Both fixed in 09c0890 (Original Medicare scope, both waivers, observation-time note, other-settings sentence; review date back to 2026-12-28); a new verify task checks 09c0890.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/new-year-changes-older-parents-illinois.md"
+   },
+   "done_utc": "2026-12-30T00:55Z"
   }
  ],
  "blocked": [],
@@ -52524,7 +52563,7 @@
   "picked": "ACQ-2031 done; ACQ-2032 blocked (PR refused); ACQ-2033 done; ACQ-2034 done; ACQ-2035 ready; ACQ-2036 ready",
   "why": "Worked: #600 release check NOT READY (disclosure wording), 1 Jan printable built and verified on branch (PR refused by permission check), 2 live audits (1 holds, 1 correction queued); stopped: permission; resume: a session that can open pull requests"
  },
- "last_verified_action": "ACQ-2036 done 2026-12-30T00:54Z: C1 and the three recommended additions applied to the live guide as commit b931b19 on rolling branch claude/accuracy-20261230, review PR #601 against main (rev…",
+ "last_verified_action": "ACQ-2038 done 2026-12-30T00:55Z: Reader agent reopened commit d42a525: (1) scope defect, the 3-day hospital stay presented for every parent although the page names an ACO 3-Day Rule Waiver and…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53639,18 +53678,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgjnvFqZ9CFxf4eA8",
-   "utc": "2026-12-30T00:54Z",
+   "utc": "2026-12-30T00:56Z",
    "since_utc": "2026-12-30T00:43Z",
    "stock_ready_start": 68,
    "productive_min": 5,
    "deliverables": [
     "verification:ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md",
-    "correction:PR #601 b931b19"
+    "correction:PR #601 b931b19",
+    "verification:ops/reviews/live/new-year-changes-older-parents-illinois.md"
    ],
    "time_s": {
-    "tasks": 698
+    "tasks": 761
    },
-   "mark_utc": "2026-12-30T00:54:38Z"
+   "mark_utc": "2026-12-30T00:55:41Z",
+   "current": {
+    "what": "ACQ-2039",
+    "since_utc": "2026-12-30T00:55Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"

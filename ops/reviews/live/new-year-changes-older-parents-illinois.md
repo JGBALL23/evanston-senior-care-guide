@@ -38,3 +38,6 @@ Quotations checked: 3 (new in this commit) plus 2 unchanged NOT FOUND, which I f
 
 Reader: independent agent, 30 Dec 2026
 Reopened: (1) SCOPE DEFECT: "It covers them only if conditions are met, among them a "qualifying inpatient hospital stay" of at least 3 days in a row ..." presents the 3-day rule as applying to every parent. The same Medicare.gov page says an ACO "Skilled Nursing Facility 3-Day Rule Waiver" can remove it and that "Medicare Advantage Plans may also waive the 3-day minimum inpatient hospital stay". Limit the sentence to Original Medicare and add both waivers (corrected sentence above; also say "doctor or other health care provider"). (2) "Every figure on this page was read ... on 30 December 2026" is not supported, because the CMS bulletin answered 403 to the worker, and it contradicts the "19 or 28 December 2026" lines that were left on the page. Make the dates consistent.
+
+Reader: agent in cse_014eaiSbgjnvFqZ9CFxf4eA8
+Corrections applied: claude/accuracy-20261230 09c0890 (PR #601), 2026-12-30, cse_014eaiSbgjnvFqZ9CFxf4eA8 (both reopened points and the recommended addition)

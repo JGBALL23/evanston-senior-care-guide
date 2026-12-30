@@ -74,3 +74,4 @@ Corrections verified
 
 Reader: agent in cse_014eaiSbgjnvFqZ9CFxf4eA8
 Corrections applied: claude/accuracy-20261230 b931b19 (PR #601), 2026-12-30, cse_014eaiSbgjnvFqZ9CFxf4eA8
+Corrections applied: claude/accuracy-20261230 09c0890 (PR #601), 2026-12-30, cse_014eaiSbgjnvFqZ9CFxf4eA8 (the recommended addition of the reader check)
