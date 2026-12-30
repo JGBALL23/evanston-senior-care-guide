@@ -17383,7 +17383,7 @@ GUIDES = [
                    "is part of the record a supplier must keep; a parent in a "
                    "Medicaid managed care plan should ask the plan what it needs."),
         "sources": srcs("medicare_incontinence", "medicare_supplies",
-                        "medicare_prosthetics", "hfs_591", "hfs_m200", "irs_p502"),
+                        "medicare_prosthetics", "hfs_591", "hfs_fed_changes_retro", "hfs_m200", "irs_p502"),
         "body": [
             ("What Original Medicare pays, and what it does not", [
                 "<p>Medicare.gov&rsquo;s page on incontinence supplies and adult "
@@ -17495,6 +17495,15 @@ GUIDES = [
                 "tell your caseworker about them. Payment may be made for covered "
                 "medical bills if you qualify.&rdquo; It does not say whether "
                 "supplies already bought at a store are paid back.</p>",
+                "<p>HFS 591 predates a federal change. "
+                '<a href="https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html">'
+                "HFS&rsquo;s page on how federal changes affect Medicaid</a> says: "
+                "&ldquo;Beginning January 2027, Medicaid will only provide two months "
+                "of retroactive coverage to eligible people at application instead of "
+                "three months.&rdquo; So for an application made in January 2027 or "
+                "later, count on at most two months before the month you apply, not "
+                "three. HFS&rsquo;s page does not say whether an application submitted "
+                "before 1 January keeps three months.</p>",
             ]),
             ("If your parent lives in a nursing home or Supportive Living", [
                 "<p>For nursing home residents whose Illinois Medicaid is billed to "
