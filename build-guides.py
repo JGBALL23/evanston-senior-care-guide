@@ -29385,7 +29385,7 @@ GUIDES = [
     },
     {
         "slug": "new-year-changes-older-parents-illinois",
-        "reviewed": "2026-12-28",
+        "reviewed": "2026-12-30",
         "listed": "2026-12-19",
         "bridge": ("A list of new figures tells you what changes on 1 January; it "
                    "does not tell you which kind of care your parent needs now."),
@@ -29446,7 +29446,16 @@ GUIDES = [
                 "already paid for a hospital stay in the same benefit period. The "
                 "same page says: &ldquo;If you&rsquo;re in a Medicare Advantage "
                 "Plan, you may be charged copayments during the first 20 "
-                "days.&rdquo;</li>"
+                "days.&rdquo; These amounts are for a covered skilled nursing "
+                "stay. The page says: &ldquo;Medicare covers certain daily SNF "
+                "services on a short-term basis.&rdquo; It covers them only if "
+                "conditions are met, "
+                "among them a &ldquo;qualifying inpatient hospital stay&rdquo; of "
+                "at least 3 days in a row, entering the facility generally within "
+                "30 days of leaving the hospital, and a doctor&rsquo;s decision "
+                "that your parent needs daily skilled care. The page gives no "
+                "Medicare amount for a nursing home stay that does not meet "
+                "them.</li>"
                 "</ul>",
             ]),
             ("Help with Medicare costs", [
