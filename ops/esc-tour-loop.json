@@ -54769,21 +54769,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb5Zib7nmJxGGtqpYF",
-   "utc": "2026-12-30T20:40Z",
+   "utc": "2026-12-30T20:41Z",
    "since_utc": "2026-12-30T20:27Z",
    "stock_ready_start": 68,
    "time_s": {
     "monitor": 239,
     "tasks": 527,
-    "planning": 33
+    "planning": 33,
+    "lab": 49
    },
-   "mark_utc": "2026-12-30T20:40:19Z",
+   "mark_utc": "2026-12-30T20:41:08Z",
    "productive_min": 5,
    "deliverables": [
     "verification:controller/package/live_check",
     "pr:619",
     "pr:620",
-    "verdict:ledger TITLES-QUERY-WORDS"
+    "verdict:ledger TITLES-QUERY-WORDS",
+    "lab:search-demand built task:ACQ-2079"
    ]
   },
   "monitor": {
@@ -89483,11 +89485,11 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-30T03:27Z",
-     "run": "cse_014eaiSawbjhRRJ4u5dp6eSb",
+     "last_utc": "2026-12-30T20:41Z",
+     "run": "cse_014eaiSb5Zib7nmJxGGtqpYF",
      "project": null,
-     "result": "Empty sprint, search-demand lens. Evidence: the routine-fire payload's Search Console read (period 2026-11-23..2026-12-20, read 2026-12-23) set beside scoreboard.search_console_queries/pages in ops/cloud.json (period 2026-11-25..2026-12-22): the payload is the older read and moves no number. Clusters weighed: (1) Evanston clusters (assisted living cost evanston il, 47 impressions at 72.9; memory care evanston il, six wordings at 68 to 81; /assisted-living-evanston/ 313 at 72.7) are covered by live projects and by the pages of #564 and #591, live since 26 and 30 Dec, which no read yet measures…",
-     "marker": "2026-12-24T23:36Z"
+     "result": "Lens search-demand, on the Make Search Console read of 30 Dec 18:41Z (period 30 Nov-27 Dec; 6,916 showings, 45 clicks, position 29.7). Looked at the clusters that have impressions and a reachable gain: (1) Evanston choosing searches. Nursing home and skilled nursing (nursing home(s) evanston il 21+19 at 82-86, skilled nursing (facility) evanston il 9+9 at 78-84, long term care evanston il 13 at 72), memory and dementia care (about 220 showings at 65-85) and assisted living cost (56 at 72). Already the subject of ACQ-1840 and ACQ-1842, which wait for the read of about 6 Jan with their method. …",
+     "marker": "2026-12-30T18:41Z"
     },
     "local-intent": {
      "last_utc": "2026-11-28T18:07Z",
@@ -89631,6 +89633,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T20:41Z",
+     "run": "cse_014eaiSb5Zib7nmJxGGtqpYF",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-2079"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lens search-demand, on the Make Search Console read of 30 Dec 18:41Z (period 30 Nov-27 Dec; 6,916 showings, 45 clicks, position 29.7). Looked at the clusters that have impressions and a reachable gain: (1) Evanston choosing searches. Nursing home and skilled nursing (nursing home(s) evanston il 21+19 at 82-86, skilled nursing (facility) evanston il 9+9 at 78-84, long term care evanston il 13 at 72), memory and dementia care (about 220 showings at 65-85) and assisted living cost (56 at 72). Already the subject of ACQ-1840 and ACQ-1842, which wait for the read of about 6 Jan with their method. /guides/nursing-homes-evanston/ itself got only 3 showings, at 38; ACQ-1840 covers which page Google picks. No new project. (2) Pages inside the top 10 without clicks: medicaid-pending (91 showings at 9.0; 'pending hfs' 26 at 5.7). Its description changed on 25 Dec in the TITLES-QUERY-WORDS test, so the verdict is watch (ACQ-2079) and the ledger is updated. Preadmission screening (253 at 10.3) already gets 2 clicks. (3) Statewide clusters ranking 8 to 40: Benefit Access (568 at 19.7), care-facility complaint (416 at 27.6), FIDE SNP (318 at 20.5, 0 clicks). These are national or statewide program searches, not families choosing a place near Evanston; a gain there brings few who can tour. Weighed below the local clusters by the lens's own rule. Result: nothing that no live task or play covers. What would reopen: the 6 Jan read showing a local cluster move with no task attached, or a top-10 page with 0 clicks outside the title test."
+    },
     {
      "utc": "2026-12-30T19:59Z",
      "run": "cse_014eaiScmogg4oqJdSK2SKaq",
@@ -90357,18 +90373,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lens assets, 27 Dec 2026, read from the routine-fire payload's Search Console page rows (period 23 Nov to 20 Dec; already on file as the 23 Dec read). QUESTION: which pages inside the top 10 get no clicks because of their title or description? FACT: 13 guide pages at an average position of 5.2 to 11.4 drew 327 impressions and 0 clicks in those 28 days. Each is listed as impressions/clicks/position: - illinois-parent-unsafe-driving-family-report 50/0/5.9 - illinois-medicaid-redetermination-renewal 39/0/10.4 - assisted-living-staffing-night-illinois 30/0/7.1 - camera-in-assisted-living-room-illinois 28/0/8.8 - illinois-nursing-home-bed-hold-hospitalization 28/0/6.5 - parent-hearing-loss-hearing-aids-illinois 27/0/10.8 - younger-onset-dementia-care-illinois 27/0/11.4 - incontinence-supplies-medicare-medicaid-illinois 26/0/8.7 - hospice-in-assisted-living-illinois 23/0/9.3 - parent-keeps-falling-at-home-illinois 17/0/5.2 - pets-assisted-living-illinois 14/0/6.1 - how-long-to-move-into-assisted-living-illinois 13/0/6.1 - dementia-behavior-assisted-living-illinois 13/0/5.2 None of the 13 is among the 12 pages of the running test TITLES-QUERY-WORDS (#492, #497). HYPOTHESIS: at an expected click rate of about 3% at these positions, about 10 clicks would be due, so 0 is unlikely by chance in total, though not for any one page. UNKNOWN: which searches each page is shown for. A page-level average position can hide one query at position 2 and many at 40, and the Make read gives queries and pages apart, not by page. VERDICT: nothing is built now. The same question is already under test (TITLES-QUERY-WORDS), and its scale rule waits for the 28-day read after the #492 merge (about 22 Jan 2027). Rewriting these titles without query-by-page data would be a guess. REOPENS WHEN: (a) the TITLES-QUERY-WORDS read shows at least two of its pages gaining clicks, in which case these 13 are the next wave; or (b) a Search Console read gives queries per page for these slugs (the ceiling named in the ledger)."
-    },
-    {
-     "utc": "2026-12-27T16:29Z",
-     "run": "cse_014eaiSdh8vX49TxBA7LicLc",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "LENS experiments, 27 Dec 2026 (cse_014eaiSdh8vX49TxBA7LicLc). Read every row of ops/experiments.md for a read date that has come. X02: per round, covered by X10/X16. X03: reads 31 Dec. X04: next read is the first Make read whose window starts on or after 28 Nov (about 30 Dec); the fire payload of this launch is the 23 Dec read (period to 20 Dec) already worked, so nothing new. X05: next read 14 days after #378 is live. X06: 4 Jan. X07: decision by 28 Feb. X11: weekly, last read 25 Dec, next 1 Jan. X13: 28 days after live. X14: +48 h per ship; state.json posts and cloud.json per_tag (29 tags) show no winter-tagged ship, so there is nothing to read. X16 25 Jan, X17/X18 15 Jan. Ledger experiments ACQ-1399/1401/1402 read 16 Jan, 23 Jan and 31 Jan. Verdict: empty sprint, no test due and no number moved. A next version is not built because none of the tests has a read yet."
     }
    ],
    "lenses": [
@@ -90539,9 +90543,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 21,
-    "empty_minutes": 7,
-    "last_utc": "2026-12-30T19:59Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-30T20:41Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
