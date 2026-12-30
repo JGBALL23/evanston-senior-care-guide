@@ -556,7 +556,9 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     check("the mailbox gets the note under 'the answer', the file to attach and the choices as codes", t.includes("----- the answer -----") && t.includes("Attach: " + nt.file) && /^Your-(memory-care|assisted-living|senior-living)-list-\d{4}-\d\d-\d\d\.pdf$/.test(nt.file) && /CODES: \{"care":/.test(t) && t.includes(nt.lead) && !t.includes("ASK EACH ONE FIRST") && t.includes("node tools/help_list_pdf.mjs '"));
     check("the document is made for the Chicago day of the note and its file", t.includes("node tools/help_list_pdf.mjs '" + nt.codes + "' " + F.chicagoDay(Date.now()) + " (it writes " + nt.file + ")") && nt.day === F.chicagoDay(Date.now()));
     check("the codes hold the choices and nothing of the person", !/family@|reference|[0-9A-F]{6}"/.test(t.match(/CODES: (.*)/)[1]));
-    check("asked for, the later message is in the mail with its day", t.includes("----- the later message, on or after ") && t.includes(A.FOLLOW_UP));
+    /* 30 Dec 2026 (ACQ-2076): the mailbox now carries the later message built from the request (kind of care, number of
+       places), the same text note() returns as followUp. Before: the generic A.FOLLOW_UP. */
+    check("asked for, the later message is in the mail with its day", t.includes("----- the later message, on or after ") && t.includes(nt.followUp) && nt.followUp !== A.followUpText());
     /* 30 Dec 2026 (ACQ-2076): the summary is the note's sentences of fact (version 3); where the note has one line per
        place, the summary names them in its sentence. Before: every summary sentence, with "The list below" read as "The
        attached list", stood in the note as it is. */
