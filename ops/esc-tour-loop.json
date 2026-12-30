@@ -54605,9 +54605,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSafKSWXNQAaEdqHVF9",
-   "utc": "2026-12-30T19:12Z",
+   "utc": "2026-12-30T19:15Z",
    "since_utc": "2026-12-30T19:12Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ30 search"
+   ],
+   "time_s": {
+    "projects": 142
+   },
+   "mark_utc": "2026-12-30T19:14:22Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -88938,7 +88946,7 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "Up to three pages a day in the order above (supervising session, 14 Dec 2026: it was one a day, and on 14 Dec from 02:18 to 04:00Z three sessions found nothing they were allowed to build; the pages do not confound each other, since each has its own baseline and its own 28 days; these pull requests count among the day's six fixes of BUILD WHAT YOU FIND), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "At the Make Search Console read of about 30 Dec (the first after 23 Dec 19:00Z): position, impressions, clicks of all seven pages against the 9 Dec baseline; kill rule at the 4 Jan read.",
+    "next_step": "At the Make Search Console read of about 6 Jan 2027 (the first after 30 Dec 18:41Z): the same seven rows against the 9 Dec baseline and this read; apply the kill rule: unless a shipped page holds +3 positions with a click or doubles clicks on at least 3, stop the project and write what the results pages rewarded instead.",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
     "status": "waiting",
@@ -89034,10 +89042,16 @@
       "run": "cse_014eaiSdLkp95c4j5H4dvifW",
       "result": "Interim reading, not the scheduled measure (Make read 23 Dec 18:56Z, period 23 Nov-20 Dec, overlaps the baseline period 9 Nov-6 Dec by two weeks). Impressions, position, clicks against the 9 Dec baseline: estate-recovery 122/8.0/1 -> 120/8.6/1; medicaid-long-term-care 22/8.0/0 -> 87/29.0/0; supportive-living 35/9.5/1 -> 44/9.0/1; care-facility-complaint 49/11.4/0 -> 244/28.0/1; preadmission-screening 184/11.7/1 -> 250/11.5/3; involuntary-move-out 12/15.0/0 -> 19/11.3/0; benefit-access 290/15.2/4 -> 518/18.7/5. Clicks 7 -> 11. No page entered the top five; two pages show wider reach at a deeper average (long-term care, complaint: more impressions for deeper queries, not a fall for the original ones; no per-page query split in the read). FACT: the numbers above. HYPOTHESIS: the impression growth is the site's age and links, not the title changes. Kill rule unchanged: 4 Jan read.",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-30T19:14Z",
+      "run": "cse_014eaiSafKSWXNQAaEdqHVF9",
+      "result": "SCHEDULED MEASURE, Make Search Console read of 30 Dec 2026 18:41Z (period 30 Nov to 27 Dec; rows from the launch payload; totals in ops/cloud.json scoreboard.search_console). Impressions / position / clicks against the 9 Dec baseline (9 Nov to 6 Dec; the windows do not overlap). SHIPPED (merged 14 and 16 Dec, PRs #297 #315 #350 #351, merge times read from the pulls API today): estate-recovery 122/8.0/1 -> 104/8.4/1; medicaid-long-term-care 22/8.0/0 -> 143/25.5/0 (6.5 times the showings, deeper queries); involuntary-move-out 12/15.0/0 -> 19/11.3/0 (+3.7 positions, the only page past the three-position mark, no click); preadmission-screening (inbound link only) 184/11.7/1 -> 253/10.3/2. NOT CHANGED by the project: supportive-living 35/9.5/1 -> 43/9.1/0; care-facility-complaint 49/11.4/0 -> 416/27.6/1; benefit-access 290/15.2/4 -> 568/19.7/2. Seven pages: 7 clicks -> 6. Site: 6,916 showings, 45 clicks, position 29.7; last 7 days (21-27 Dec) 2,528 showings and 15 clicks against 1,444 and 16 the week before. FACT: no page of the seven is in the top five; one shipped page gained three positions (move-out) and one doubled its clicks (preadmission, 1 to 2): counts too small to separate from chance. HYPOTHESIS: impressions grow site-wide (+75% week on week) from age and links, not from the title changes; the shipped pages did not outgrow the unchanged ones. Kill rule stands for the next weekly read (Make reads on Wednesdays, so 6 Jan, not 4 Jan).",
+      "stage": "search"
      }
     ],
-    "not_before_utc": "2026-12-30T19:00Z",
-    "updated_utc": "2026-12-23T20:21Z"
+    "not_before_utc": "2027-01-06T19:00Z",
+    "updated_utc": "2026-12-30T19:14Z"
    },
    {
     "name": "Every answer becomes a place where families see us: one next step to warm answerers",
