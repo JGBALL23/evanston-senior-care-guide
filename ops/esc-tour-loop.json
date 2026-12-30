@@ -864,24 +864,6 @@
    "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
   },
   {
-   "id": "ACQ-2069",
-   "task": "SECOND RELEASE CHECK OF PULL REQUEST #600 (the Lake Forest town page and the record page of Lake Forest Place), after the two open points of ops/reviews/lake-forest-release.md were settled on 30 Dec 2026. (1) THE LISTS: check-guides.js now holds the two pages in both lists of pages that carry the disclosure sentence (LAKE_FOREST_PAGES; commit 5f2e8421 on the branch, by the supervising session; 14740 passed, 0 failed at that head). (2) THE CLAUSE on the shared operator stays as built, in the per-place form that /senior-living-evanston/ carries for another place; that is settled in the private table (row recG9kY5YUcPI8QMR) and is not a fault any more. FIRST, BY A BUILDING SESSION: correct the comment in tools/build_towns.py that says the clause is the price page's wording (it is the per-place form of /senior-living-evanston/); merge main into the branch (main is at c46b1c28 or later) and rebuild; change no page text. THEN, BY A SESSION THAT BUILT NONE OF IT: the same six checks as ACQ-2031 at the new head, with check (4) read against the per-place form. The verdict names the full head.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "release:lake-forest-600:second-20261230",
-   "priority": 2,
-   "status": "ready",
-   "evidence": "ops/reviews/lake-forest-release.md (first verdict, 30 Dec 2026); commit 5f2e8421 on claude/lake-forest-pages-20261229; private table row recG9kY5YUcPI8QMR",
-   "expected_tour_acquisition_value": "A family looking in Lake Forest finds the town's licensed places and one place's State record on the guide, with the same facts as every other town.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "ops/reviews/lake-forest-release.md ends with a second verdict that names the full head. On a pass the result says so; the supervising session then takes 600 off controller/package/excluded and merges by the merge rule.",
-   "found_utc": "2026-12-30T16:42Z"
-  },
-  {
    "id": "ACQ-2070",
    "task": "THE INVITATION TO ASK FOR HELP COMPARING, ONCE ON EVERYTHING A FAMILY SEES. The wording is fixed in the private table (row recTNcOuH2qwSq9k1; read its field 'Next step' first). Build on top of #613. THE SENTENCES: 'Would you like help narrowing down your options? Tell us what matters most to your family, and we'll help you compare them.' Put them, once each: (1) IN THE EMAILED NOTE as its one question, in place of the questions chosen by timing, followed by 'Just reply to this email.'; the note stays inside NOTE_WORDS with exactly one question mark (use the shorter forms the generator already has when a note would run over). (2) ON THE FIRST PAGE OF THE LIST, in place of 'Questions? Reply to the email it came with.', followed by 'Reply to the email this list came with.', set off so that it is seen at a glance and not among the small print. (3) IN THE ANSWER ON /help/, as a block of its own right after the table and before the three questions, with the two ways to answer: a reply to the note that comes by email, or a message to the guide's public address as a mailto link with the subject 'Help comparing'. No new field, no button that sends anything, nothing stored. (4) IN THE LATER MESSAGE as its one question (FOLLOW_UP of #613, reworded to carry it, still inside NOTE_WORDS with its four assurances). (5) ONE LINE BEFORE THE FORM on /help/, with the three ticks: that after the list a person can ask for help comparing, and that nothing depends on asking. RULES: an offer, made once on each of the five; nothing is shown later or less because of it and nothing else changes its order; no word of urgency or scarcity; it promises a comparison of the listed places on what the person names and nothing more (no recommendation, no ranking, no tour, no introduction, no word on openings). The form's fields, the consent sentence, the stored consent statement and the privacy notice stay as they are: if the privacy notice's words do not already cover a message a person sends to the public address, stop and say so in the result instead of changing the notice. TESTS in tools/test_find_help.mjs: the sentences stand once in each of the five places over the 960 choices; the note inside NOTE_WORDS with one question; no ranking word; the mailto link and its subject; nothing wider than the screen at 390 px. One pull request with its release check, pictures at 390 by 844 and 1280 by 800 in the check.",
    "workstream": "acquisition",
@@ -53358,6 +53340,37 @@
     "ref": "613"
    },
    "done_utc": "2026-12-30T16:58Z"
+  },
+  {
+   "id": "ACQ-2069",
+   "task": "SECOND RELEASE CHECK OF PULL REQUEST #600 (the Lake Forest town page and the record page of Lake Forest Place), after the two open points of ops/reviews/lake-forest-release.md were settled on 30 Dec 2026. (1) THE LISTS: check-guides.js now holds the two pages in both lists of pages that carry the disclosure sentence (LAKE_FOREST_PAGES; commit 5f2e8421 on the branch, by the supervising session; 14740 passed, 0 failed at that head). (2) THE CLAUSE on the shared operator stays as built, in the per-place form that /senior-living-evanston/ carries for another place; that is settled in the private table (row recG9kY5YUcPI8QMR) and is not a fault any more. FIRST, BY A BUILDING SESSION: correct the comment in tools/build_towns.py that says the clause is the price page's wording (it is the per-place form of /senior-living-evanston/); merge main into the branch (main is at c46b1c28 or later) and rebuild; change no page text. THEN, BY A SESSION THAT BUILT NONE OF IT: the same six checks as ACQ-2031 at the new head, with check (4) read against the per-place form. The verdict names the full head.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "release:lake-forest-600:second-20261230",
+   "priority": 2,
+   "status": "done",
+   "evidence": "ops/reviews/lake-forest-release.md (first verdict, 30 Dec 2026); commit 5f2e8421 on claude/lake-forest-pages-20261229; private table row recG9kY5YUcPI8QMR",
+   "expected_tour_acquisition_value": "A family looking in Lake Forest finds the town's licensed places and one place's State record on the guide, with the same facts as every other town.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "ops/reviews/lake-forest-release.md ends with a second verdict that names the full head. On a pass the result says so; the supervising session then takes 600 off controller/package/excluded and merges by the merge rule.",
+   "found_utc": "2026-12-30T16:42Z",
+   "result": "Building part: comment in tools/build_towns.py corrected to name the per-place form (84b882d1), main e9ff1689 merged (a210c287), rebuilt (3a6b1bd1: only the Lake Forest town page's description, now main's town-page form as Lake Bluff carries it; Mather drift left out). Second release check by a fresh-context reader that built none of it, at head 3a6b1bd11ae89f1118b89c582242e62dbddabf4a: all six checks hold; check-guides.js 14740/0, test.js 862/862, test_find_help 112/0; VERDICT: READY (ops/reviews/lake-forest-release.md). The supervising session can take 600 off controller/package/excluded and merge by the merge rule; the worker merges nothing.",
+   "verdicts": [
+    "READY"
+   ],
+   "sources": [
+    "ops/reviews/lake-forest-release.md",
+    "PR #600 head 3a6b1bd1"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/lake-forest-release.md; PR #600 3a6b1bd1"
+   },
+   "done_utc": "2026-12-30T17:40Z"
   }
  ],
  "blocked": [],
@@ -53368,7 +53381,7 @@
   "picked": "none",
   "why": "Worked: planned publish and build (+0 each), lab look on the path to /help/ (intact on 13 pages) and town search results (directories only); stopped: no-worthwhile-work; resume: Search Console read due 18:13Z"
  },
- "last_verified_action": "ACQ-2066 done 2026-12-30T16:58Z: PR #613 (claude/help-texts-second-pass-20261230, commit 007e10b). (1) finding() names the one or two places inside the range with the answer's own price, on th…",
+ "last_verified_action": "ACQ-2069 done 2026-12-30T17:40Z: Building part: comment in tools/build_towns.py corrected to name the per-place form (84b882d1), main e9ff1689 merged (a210c287), rebuilt (3a6b1bd1: only the La…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54483,9 +54496,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbJZJJTZMdX13JoJqg",
-   "utc": "2026-12-30T17:27Z",
+   "utc": "2026-12-30T17:40Z",
    "since_utc": "2026-12-30T17:27Z",
-   "stock_ready_start": 69
+   "stock_ready_start": 69,
+   "current": {
+    "what": "ACQ-2071",
+    "since_utc": "2026-12-30T17:35Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/lake-forest-release.md; PR #600 3a6b1bd1"
+   ],
+   "time_s": {
+    "tasks": 796
+   },
+   "mark_utc": "2026-12-30T17:40:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
