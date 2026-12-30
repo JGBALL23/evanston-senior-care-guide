@@ -785,6 +785,26 @@
    "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
    "done_when": "A pull request whose note() gives, for the six requests of the file, its six examples word for word, or whose release check names each difference and why it is better for the reader; tools/test_find_help.mjs green; the walk's pictures.",
    "found_utc": "2026-12-30T20:00Z"
+  },
+  {
+   "id": "ACQ-2079",
+   "title": "'PENDING HFS': THE WORDS FAMILIES TYPE ARE NOT IN THE TITLE. Search Console (Make read 30 Dec 18:41Z, period 30 Nov-27 Dec): query 'pending hfs' 26 showings, 0 clicks, position 5.7; the page /guides/illinois-medicaid-pending-nursing-home/ 91 showings, 0 clicks, position 9.0. Its title ('Medicaid Pending in an Illinois Nursing Home: Who Pays, How Long') and description name HFS only in the description's second half. In a clone of main: put the agency's short name into the title and the description's first words where it reads naturally (e.g. 'Medicaid Pending (HFS) in an Illinois Nursing Home: ...'), same facts, no new claims; LIBRARY DATE rule (listed) if the reviewed date moves; the suites; one small review pull request with the before-numbers in its body; independent reader before it ships.",
+   "task": "As the title says.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:pending-hfs-title",
+   "evidence": "cloud.json scoreboard.search_console_queries and _pages, read_utc 2026-12-30T18:41Z (Make); live title and description read 30 Dec 2026 by curl",
+   "expected_tour_acquisition_value": "Clicks from families whose parent is already in a nursing home waiting on Medicaid (decision stage); measured at the first read with a period that ends 28 days after merge: clicks and CTR for 'pending hfs' and the page.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request changing only the title and description of that guide, suites green, reader-verified; or the verdict that the snippet already answers the query, with the reason.",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-30T20:39Z"
   }
  ],
  "completed": [
@@ -54744,9 +54764,10 @@
    "stock_ready_start": 68,
    "time_s": {
     "monitor": 239,
-    "tasks": 486
+    "tasks": 486,
+    "planning": 33
    },
-   "mark_utc": "2026-12-30T20:39:05Z",
+   "mark_utc": "2026-12-30T20:39:38Z",
    "productive_min": 4,
    "deliverables": [
     "verification:controller/package/live_check",
@@ -67972,9 +67993,9 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T19:25Z",
-    "last_plan_result": "30 Dec Make read (30 Nov-27 Dec) checked for candidates: 'pending hfs' 26 impr. at 5.7 with 0 clicks (illinois-medicaid-pending-nursing-home), 'idph complaint lookup/hotline' 36 at 12-18 (care-facility complaint, title locked to 2 Jan by the 28-day rule), 'parent wants to leave assisted living' 27 …",
-    "last_plan_run": "cse_014eaiSafKSWXNQAaEdqHVF9"
+    "last_planned_utc": "2026-12-30T20:39Z",
+    "last_plan_result": "Search Console read of 30 Dec (period 30 Nov-27 Dec). Passed: 'pending hfs' (26 showings, position 5.7, 0 clicks) on a page whose title leaves out HFS (ACQ-2079). Not added: the Evanston memory and dementia and cost queries (positions 65-85), already measured by ACQ-1840 and ACQ-1842 at the 6 Jan r…",
+    "last_plan_run": "cse_014eaiSb5Zib7nmJxGGtqpYF"
    },
    {
     "id": "technical",
@@ -68503,6 +68524,7 @@
    }
   ],
   "log": [
+   "2026-12-30T20:39Z search +1: Search Console read of 30 Dec (period 30 Nov-27 Dec). Passed: 'pending hfs' (26 showings, position 5.7, 0 clicks) on a page whose title leaves out HFS (ACQ-207…",
    "2026-12-30T19:25Z search +0: 30 Dec Make read (30 Nov-27 Dec) checked for candidates: 'pending hfs' 26 impr. at 5.7 with 0 clicks (illinois-medicaid-pending-nursing-home), 'idph complaint …",
    "2026-12-30T17:54Z demand +0: Read the stored Search Console list (119 rows, 25 Nov-22 Dec) against 120+ guide slugs on drafts, the live sitemap and DEMAND.md (2 Open): Medicare-and-assiste…",
    "2026-12-30T17:53Z technical +0: Live crawl 30 Dec 17:58Z: 224 sitemap URLs all 200, 256 internal link and asset targets all 200, robots.txt and llms.txt 200; no defect on a visitor page, so n…",
@@ -68541,8 +68563,7 @@
    "2026-12-29T13:28Z distribution +0: Lane evidence: the six groups used up (ledger FB-LINK-POSTS), stock stocked to 5 Jan, and every new text for the request page is ACQ-1959 and ACQ-1990, both wa…",
    "2026-12-29T13:28Z search +0: Crawled all 198 sitemap URLs at 13:3xZ: every page 200 with one h1, a title, a description (privacy.html none, site-wide file) and a self canonical; no broken …",
    "2026-12-29T12:43Z conversion +0: Read the 28-day counts (5 tour-form views, 4 assessment starts, 0 inquiries) and the queue. /help/ (#581) is not live yet (GET 404 at 12:5xZ); its known defect…",
-   "2026-12-29T12:43Z search +0: Read Search Console rows on file (25 Nov-22 Dec; the fire payload's read of 23 Dec is older) and the queue. Candidates: (1) Medicare+assisted-living cluster (~…",
-   "2026-12-29T03:12Z search +0: Read the Search Console figures in this session's launch payload (read 23 Dec, period 23 Nov to 20 Dec): older than the read already recorded (24 Dec, to 22 De…"
+   "2026-12-29T12:43Z search +0: Read Search Console rows on file (25 Nov-22 Dec; the fire payload's read of 23 Dec is older) and the queue. Candidates: (1) Medicare+assisted-living cluster (~…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -94086,12 +94107,12 @@
    ]
   },
   "evidence": {
-   "fp": "14829c93904b",
+   "fp": "9ccceaaa9838",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "bf13cf748d38",
+    "cloud.json": "348aa953d782",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
     "growth.json": "02be50c675e1",
@@ -94099,13 +94120,13 @@
     "loopctl.py": "d54ede3108f3",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "2b59be4d20f0",
+    "state.json": "568a0644825a",
     "tag_ledger.json": "436305b209f9",
     "certs": "945a536720c1",
     "improve": "1f2d6c46cf01",
-    "operator": "cc62cb8bf75c",
+    "operator": "06b77024126c",
     "procedure": "1e3d363561f4",
-    "proposals": "8f569637f7bd",
+    "proposals": "35853656e338",
     "research": "41ed74983fe1",
     "reviews": "c7cddf7a4d54",
     "strategy": "2d8f0892f927",
@@ -94114,21 +94135,21 @@
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "838b7e55c127",
+    "loop:completed": "7f99ca0a2c8d",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/migrated_from": "a8c11ef3116b",
-    "loop:controller/package": "815fd93961c3",
+    "loop:controller/package": "09b4e864c037",
     "loop:controller/procedure": "082f5fd95d8b",
     "loop:controller/procedure_core": "81c78c6a03bf",
     "loop:controller/since_utc": "8f7d73371191",
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "62ae72d7fbc5",
+    "loop:last_verified_action": "5ed9cd7d63cf",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "603ef725f905",
-    "loop:owner_decisions": "e2acc1552549",
+    "loop:owner_decisions": "53cb565672fc",
     "loop:owner_review_needed": "d9c790dc63a5",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
@@ -94150,14 +94171,14 @@
     "loop:planner/idle_wake_floor_minutes": "b6589fc6ab0d",
     "loop:planner/improve": "518fcad33d7c",
     "loop:planner/investigation": "93dbabc0757d",
-    "loop:planner/lanes": "7eda73b3542d",
+    "loop:planner/lanes": "ee9206e04480",
     "loop:planner/learn_hours_per_day": "1574bddb75c7",
     "loop:planner/low_water": "77de68daecd8",
     "loop:planner/make_ops_about": "f10abcfe62a3",
     "loop:planner/make_ops_per_day": "2be88ca4242c",
     "loop:planner/min_score": "70142f66475a",
     "loop:planner/operating_window": "ad3eea556fd2",
-    "loop:planner/outcomes": "6f27fed677d2",
+    "loop:planner/outcomes": "6dab117ebd98",
     "loop:planner/package": "b4783a5f316c",
     "loop:planner/project_discovery": "54ee72e28a45",
     "loop:planner/projects": "3f9fd477e54d",
@@ -94168,7 +94189,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "b9bbf954c848",
+    "loop:queue": "1f0deab24234",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -94177,48 +94198,23 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-30T19:59Z",
+   "since_utc": "2026-12-30T20:39Z",
    "moved": [
-    "live.json",
+    "cloud.json",
     "loop:completed",
+    "loop:controller/package",
     "loop:last_verified_action",
+    "loop:owner_decisions",
+    "loop:planner/lanes",
+    "loop:planner/outcomes",
     "loop:queue",
+    "operator",
+    "proposals",
     "state.json"
    ],
    "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiScmogg4oqJdSK2SKaq",
-    "utc": "2026-12-30T19:59Z",
-    "day": "2026-12-30",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "The eight worker plays each wait on a Search Console period ending after 27 Dec (next Make read about 6 Jan), 1 Jan for the IDPH flyer, 4 Jan, 23 Jan, or merge plus 28 days; package 616 unlocks none of them."
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "42 items are ready for 31 Dec; 627 referral emails brought 11 visits and 0 requests in 28 days, and the classes left are recorded as used up, so more stock now would not bring a family to /help/."
-     },
-     "project discovery": {
-      "basis": "needs-evidence",
-      "why": "local-seo looked at this session (empty, recorded); search-demand rests on the same 30 Dec read already used in full at 19:25Z; the new pages need the 6 Jan read."
-     },
-     "planning": {
-      "basis": "low-value",
-      "why": "Build, publish, demand, search, technical, conversion, distribution and partnerships were all planned between 14:44Z and 19:25Z today with +0; the only new record since (merge of 616) adds no candidate that passes the g…"
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "Fallback avenues were swept at 14:12Z today with 0 added, and the one new evidence (the 30 Dec read) was used in full by the previous session."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the requests needs ten times the choosing families reaching /help/. Local search gives that only once the Evanston town, price and record pages replace /assisted-living-evanston/ at positions under 20; the 6 Jan read is the first to show whether the indexing of 26-29 Dec did that.",
-     "next_best": "Measure the local pages and /senior-living-prices/ at the 6 Jan read (ACQ-1840, PJ30), then put effort where yield per attempt is higher: outside links to the price page, or /help/ posts.",
-     "worthwhile_when": "A Search Console read whose period ends after 27 Dec, a merge of an open pull request, an owner answer on the board, or 1 Jan for the IDPH flyer."
-    }
-   },
-   "epoch": 31
+   "stop": null,
+   "epoch": 32
   }
  },
  "owner_decisions": [
