@@ -365,7 +365,8 @@ export function finding(cells, req, n) {
    assuming who the care is for; what the attached list holds, for the kind of care and the towns chosen; with a range
    given, what the posted starting prices say against it (one or two places are named, with their prices, only when
    they are inside the range and none is Westminster Place or a place marked same_operator; otherwise counts); ONE
-   question chosen by the timing given, which promises only what the guide's pages can give. After the signature, word
+   question: the invitation to ask for help comparing (OFFER_MAIL; it replaced the questions chosen by timing on 30 Dec
+   2026, task ACQ-2070), which promises only a comparison from the same records. After the signature, word
    for word: the reply and DELETE line, one line with three safeguards, the sentence on how the answer was made, the
    disclosure sentence with its link, the default line. It ranks and recommends nothing.
    ============================================================ */
@@ -376,10 +377,21 @@ export const wordCount = (t) => t.trim().split(/\s+/).filter(Boolean).length;
 export const NOTE_WORDS = { min: 50, max: 80 };
 const an = (w) => (/^[aeiou]/i.test(w || "") ? "an" : "a");
 export const TRUST = "Nothing here is a recommendation, no place pays to be listed, and your request was passed to no community.";
+/* THE INVITATION (30 Dec 2026, task ACQ-2070; the owner's own words of that day, kept in the private table). It is an
+   offer, made once on each thing a family sees: the emailed note (as its one question, in place of the questions chosen
+   by timing), the first page of the list, the answer on /help/, the later message and one line before the form. Nothing
+   waits for it and nothing is shown later or less without it. It promises a comparison of the listed places on what the
+   person names, from the same records, and nothing more: no ranking, no recommendation, no tour, no introduction. */
+export const OFFER = "Would you like help narrowing down your options? Tell us what matters most to your family, and we'll help you compare them.";
+export const OFFER_MAIL = OFFER + " Just reply to this email.";
+export const OFFER_LIST = "Reply to the email this list came with.";
+export const OFFER_ADDRESS = "hello@evanstonseniorcareguide.com";
+export const OFFER_SUBJECT = "Help comparing";
+export const OFFER_FORM = "After the list, you can ask for help comparing the places. Nothing depends on asking.";
 /* The later message, sent once and only to whoever ticked the box, in about two weeks. */
-export const FOLLOW_UP = "Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and said I "
-  + "could write to you once, so this is that one message. Did the list help? One word is enough: VISITED, CHOSE, LOOKING "
-  + "or STOPPED. If something was missing or wrong, a line about it helps the next family. Nothing else is sent unless you reply, and your reply goes to no community.";
+export const FOLLOW_UP = "Hello, two weeks ago you asked Evanston Senior Care Guide for a list of places and said I could write "
+  + "to you once, so this is that one message. " + OFFER + " Just reply to this email, or send one word: VISITED, CHOSE, "
+  + "LOOKING or STOPPED. Nothing else is sent unless you reply, and your reply goes to no community.";
 export function followUpText() {
   return FOLLOW_UP + "\n\n" + DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide\n";
 }
@@ -408,12 +420,6 @@ const ACK = {
   assisted: ["Looking into assisted living is a lot to take on, so here is the short version.", "Looking into assisted living is a lot to take on."],
   unsure: ["Not knowing yet which kind of care fits is normal, so here is the short version.", "Not knowing yet which kind of care fits is normal."]
 };
-const ASK = {
-  now: "Are you working toward a date, such as a hospital discharge? Reply and I'll tell you what to ask first.",
-  soon: "Is there a date you are working toward? Reply and I'll tell you what to ask first.",
-  later: "Is this for a change at home, or planning ahead? Reply and I'll point you to what matters first.",
-  learning: "Which would help more: what care costs, or what to look for on a first visit? Reply and I'll send the short answer."
-};
 
 /* The choices as codes, one line, so that the document can be made from them (tools/help_list_pdf.mjs). They are the
    choices of the form and nothing else: no address, no reference. */
@@ -441,7 +447,7 @@ export function note(places, req, today, made = answer(places, req, today)) {
       const kind = what0.replace(/^places/, "place").replace(/^licensed places/, "licensed place");
       s.push(`The State's record shows no ${kind} in ${where}.`);
       s.push(others.length ? `It does show ${others.length === 1 ? "one" : "them"} in ${num(others.length)} of the other towns this guide covers, and the attached page names ${others.length === 1 ? "that town" : "those towns"}.` : "The attached page says what the record does show.");
-      s.push(others.length ? `Would ${others.length === 1 ? "that town" : "one of those towns"} work for you? Reply with ${others.length === 1 ? "a yes" : "it"} and I'll send that list.` : "Is there a town outside these that would work for you? Reply with it and I'll say what the record shows there.");
+      s.push(OFFER_MAIL);
       return s;
     }
     const com = n === 1 ? "community" : "communities";
@@ -449,7 +455,7 @@ export function note(places, req, today, made = answer(places, req, today)) {
       : req.care === "assisted" ? `${com} licensed for assisted living${sheltered ? " or sheltered care" : ""}`
       : `${com} licensed for assisted living${sheltered ? ", sheltered care" : ""} or memory care`;
     s.push(n === 1 ? `The attached page has the one ${what} in ${where}, with its phone number${groups.some((g) => g.where !== "silent") ? ", posted price" : ""} and State record.`
-      : `The attached list has ${n === 2 ? "both" : "all " + n} ${what} in ${where}, with phone numbers you can tap.`);
+      : `The attached list has ${n === 2 ? "both" : "all " + n} ${what} in ${where}${form.tap === 0 ? "" : ", with phone numbers you can tap"}.`);
     const named = (xs) => join(xs.map((x) => `${x.name} (from ${x.from})`)), posts = (k) => (k === 1 ? "posts" : "post");
     if (req.care !== "unsure" && band) {
       const pick = (w) => groups.filter((g) => g.where === w).flatMap((g) => g.items), inside = pick("inside"), below = pick("below"), above = pick("above");
@@ -463,12 +469,12 @@ export function note(places, req, today, made = answer(places, req, today)) {
       s.push(n === 1 ? (k ? "It posts a starting price." : "It posts no price online, so that is the first thing to ask.")
         : k === n ? "All of them post a starting price." : k ? `${cap(num(k))} of them ${posts(k)} a starting price; the others you will need to ask.` : "None posts a price online, so that is the first thing to ask.");
     }
-    s.push(ASK[req.when]);
+    s.push(OFFER_MAIL);
     return s;
   };
   /* The fullest form that stays inside the limit. */
   let sent = null, used = null;
-  for (const form of [{ ack: 1, towns: 1, names: 1 }, { ack: 1, towns: 0, names: 1 }, { ack: 1, towns: 1, names: 0 }, { ack: 1, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 1 }, { ack: 0, towns: 0, names: 0 }]) {
+  for (const form of [{ ack: 1, towns: 1, names: 1 }, { ack: 1, towns: 0, names: 1 }, { ack: 1, towns: 1, names: 0 }, { ack: 1, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 1 }, { ack: 0, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 0, tap: 0 }]) {
     const b = body(form);
     if (wordCount("Hello, " + b.join(" ")) <= NOTE_WORDS.max) { sent = b; used = form; break; }
   }
@@ -497,6 +503,10 @@ export function note(places, req, today, made = answer(places, req, today)) {
    answer, word for word. Every line of onPage(secs) is in it. Links to a place's own site and price page carry
    data-own-site (nav.js counts them once). It ranks and recommends nothing.
    ============================================================ */
+/* The invitation on the page, a block of its own after the table (30 Dec 2026, ACQ-2070): two ways to answer, a reply to
+   the note that comes by email or a message to the guide's public address. Nothing is sent from the page. */
+export const offerHtml = () => `<div class="ha__offer"><p class="ha__offer-q">${esc(OFFER)}</p>`
+  + `<p>Reply to the note that comes by email, or write to <a href="mailto:${OFFER_ADDRESS}?subject=${encodeURIComponent(OFFER_SUBJECT)}">${OFFER_ADDRESS}</a> with the subject “${OFFER_SUBJECT}”.</p></div>`;
 export function pageHtml(places, req, made) {
   const secs = onPage(made.secs), n = made.count, groups = priceGroups(made.secs);
   const listed = secs.filter((s) => s.places).flatMap((s) => s.places.map((p) => ({ town: s.h, ...p })));
@@ -524,6 +534,7 @@ export function pageHtml(places, req, made) {
     out.push(`<table class="ha__table"><thead><tr><th scope="col">Community</th><th scope="col">${esc(head3)}</th><th scope="col">Phone</th></tr></thead><tbody>${cells.map(row).join("")}</tbody></table>`);
     const sister = (secs.flatMap((s) => s.lines || []).find((t) => / and Westminster Place have the same operator\.$/.test(t)));
     if (sister) out.push(`<p class="ha__small">${esc(sister)}</p>`);
+    out.push(offerHtml());
     const ask = secs.find((s) => s.h === "Ask each one first");
     if (ask) out.push(`<h3 class="ha__h">Three questions for your first call</h3><ol class="ha__q">${ask.lines.slice(1).map((t) => `<li>${esc(t.replace(/^\d+\. /, ""))}</li>`).join("")}</ol>`
       + `<p class="ha__small">${esc(ask.lines[0].replace(/ Three questions by phone save visits:$/, ""))}</p>`);
@@ -535,6 +546,7 @@ export function pageHtml(places, req, made) {
     const others = TOWNS.filter((t) => !towns.includes(t) && places.some((p) => p.town === t && fits(p, req.care)));
     const none = (secs[0].lines[0].match(/The State's record shows no .+? there\./) || [secs[0].lines[0]])[0].replace(/ there\.$/, ` in ${all ? "the 17 towns this guide covers" : join(towns)}.`);
     out.push(`<div class="ha__finding"><strong>${esc(none)}</strong>${others.length ? `<span>Towns where the record does show them, in alphabetical order among the 17 this guide covers: ${esc(join(others))}.</span>` : ""}</div>`);
+    out.push(offerHtml());
   }
   /* Good to know: every other line of the answer, word for word, under its own heading. Lines without a heading of
      their own (the towns with none, the places left out) go under "About this list", wherever the generator put them. */
