@@ -862,39 +862,6 @@
    "not_before_utc": "2026-12-31T15:00Z",
    "waiting_for": "#603 merged into main (both #603 and #606 are open; #606 is mergeable with main as it stands, its only collision is with #603's change to the same Lincolnwood Place page). A cut from today's main would carry the same collision, so the re-cut is made from main once #603 is in it.",
    "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
-  },
-  {
-   "id": "ACQ-2066",
-   "task": "THREE TEXTS A FAMILY SEES, SECOND PASS (from the merge review of #608 to #611, the phone's first screens looked at). Wording and layout only; the form's fields, the consent sentence, the stored consent statement and the privacy notice stay as they are. (1) THE FINDING NAMES WHAT IT COUNTS. On /help/ and in the list the finding says 'One of the seven posts a starting price inside your range' and the reader then has to find the mark, on a phone up to three screens down. Let finding() name the one or two places inside the range with their prices, by the note's own rule and nothing wider: at most two, and none named when one of them is Westminster Place or a place marked same_operator (then the count alone, as now). No order of the table changes. (2) THE FIRST PARAGRAPH OF /help/ is one sentence of 62 words with a condition in its middle. Say it in two or three short sentences a person takes in at a glance: what to do (five short questions and an email address), what shows (every licensed place that fits, with its phone number, its posted starting price and the State's record), and when (on the page at once; by email by the end of the next working day in the rare hour when a record is being read again). Every statement stays true of what the function does. (3) THE ONE LATER MESSAGE (followUpText) has 83 words before its signature and reads like a form ('This is it.'). Bring it inside the note's own limits (NOTE_WORDS) with one question, in the note's voice; keep that it is the one message agreed to, that nothing else is sent unless they reply, that a reply goes to no community, and the default line. Extend tools/test_find_help.mjs for all three; one pull request with its release check, pictures at 390 by 844 in the check.",
-   "workstream": "acquisition",
-   "lane": "conversion",
-   "source": "followup",
-   "key": "help-texts-second-pass-20261230",
-   "priority": 2,
-   "status": "ready",
-   "evidence": "merge review of #608 to #611, 30 Dec 2026 (review comment 8227392760): phone pictures of the form's first screen and of the answer for 7 places",
-   "expected_tour_acquisition_value": "A person who opens /help/ on a phone sees in one glance what it gives, and after sending sees which place meets the range without hunting for it.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "one pull request with its release check: finding() names at most two places inside the range and never one of the two excluded kinds (tested over the 960 choices, on the page and in the list); the first paragraph of /help/ in sentences of at most 25 words, each true of the function; the later message inside NOTE_WORDS with one question and its four assurances; suites green",
-   "found_utc": "2026-12-30T16:31Z"
-  },
-  {
-   "id": "ACQ-2068",
-   "task": "Release check of commit 007e10b on claude/help-texts-second-pass-20261230 (ACQ-2066) by a reader that built none of it",
-   "workstream": "acquisition",
-   "lane": "conversion",
-   "source": "followup",
-   "key": "release:help-texts-second-pass-20261230:007e10b",
-   "priority": 1,
-   "evidence": "commit 007e10b (ACQ-2066)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "independent reader agent inside the session",
-   "done_when": "release check at ops/reviews/help-texts-second-pass-20261230.md with its last line",
-   "status": "ready",
-   "found_utc": "2026-12-30T16:54Z"
   }
  ],
  "completed": [
@@ -53292,6 +53259,51 @@
     "https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs591.html"
    ],
    "done_utc": "2026-12-30T16:52Z"
+  },
+  {
+   "id": "ACQ-2068",
+   "task": "Release check of commit 007e10b on claude/help-texts-second-pass-20261230 (ACQ-2066) by a reader that built none of it",
+   "workstream": "acquisition",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "release:help-texts-second-pass-20261230:007e10b",
+   "priority": 1,
+   "evidence": "commit 007e10b (ACQ-2066)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "independent reader agent inside the session",
+   "done_when": "release check at ops/reviews/help-texts-second-pass-20261230.md with its last line",
+   "status": "done",
+   "found_utc": "2026-12-30T16:54Z",
+   "result": "Fresh-context reader agent: release check of commit 007e10b. All six points hold: scope, the first paragraph true of find-help.mjs, finding() and both callers (104 cells probed, the named price equals the table's), the later message (72 words, 1 question, 4 assurances), builds and suites green with an empty git status afterwards, tests not loosened. Last line: Release check: passes.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/help-texts-second-pass-20261230.md"
+   },
+   "done_utc": "2026-12-30T16:58Z"
+  },
+  {
+   "id": "ACQ-2066",
+   "task": "THREE TEXTS A FAMILY SEES, SECOND PASS (from the merge review of #608 to #611, the phone's first screens looked at). Wording and layout only; the form's fields, the consent sentence, the stored consent statement and the privacy notice stay as they are. (1) THE FINDING NAMES WHAT IT COUNTS. On /help/ and in the list the finding says 'One of the seven posts a starting price inside your range' and the reader then has to find the mark, on a phone up to three screens down. Let finding() name the one or two places inside the range with their prices, by the note's own rule and nothing wider: at most two, and none named when one of them is Westminster Place or a place marked same_operator (then the count alone, as now). No order of the table changes. (2) THE FIRST PARAGRAPH OF /help/ is one sentence of 62 words with a condition in its middle. Say it in two or three short sentences a person takes in at a glance: what to do (five short questions and an email address), what shows (every licensed place that fits, with its phone number, its posted starting price and the State's record), and when (on the page at once; by email by the end of the next working day in the rare hour when a record is being read again). Every statement stays true of what the function does. (3) THE ONE LATER MESSAGE (followUpText) has 83 words before its signature and reads like a form ('This is it.'). Bring it inside the note's own limits (NOTE_WORDS) with one question, in the note's voice; keep that it is the one message agreed to, that nothing else is sent unless they reply, that a reply goes to no community, and the default line. Extend tools/test_find_help.mjs for all three; one pull request with its release check, pictures at 390 by 844 in the check.",
+   "workstream": "acquisition",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "help-texts-second-pass-20261230",
+   "priority": 2,
+   "status": "done",
+   "evidence": "merge review of #608 to #611, 30 Dec 2026 (review comment 8227392760): phone pictures of the form's first screen and of the answer for 7 places",
+   "expected_tour_acquisition_value": "A person who opens /help/ on a phone sees in one glance what it gives, and after sending sees which place meets the range without hunting for it.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "one pull request with its release check: finding() names at most two places inside the range and never one of the two excluded kinds (tested over the 960 choices, on the page and in the list); the first paragraph of /help/ in sentences of at most 25 words, each true of the function; the later message inside NOTE_WORDS with one question and its four assurances; suites green",
+   "found_utc": "2026-12-30T16:31Z",
+   "result": "PR #613 (claude/help-texts-second-pass-20261230, commit 007e10b). (1) finding() names the one or two places inside the range with the answer's own price, on the page and in the list; it gives the count alone when one of them is Westminster Place or a same_operator place, or when three or more are inside. (2) The first paragraph of /help/ is now 4 sentences of 9, 21, 8 and 20 words, each true of the function. (3) FOLLOW_UP is 72 words (NOTE_WORDS 50-80), with 1 question and the four assurances, and 'This is it.' is gone. Tests: test_find_help 112/0 (4 checks added, 1 assertion re-pinned with a dated comment), test.js 862/862, check-guides 14740/0. Phone pictures at 390x844 are in ops/reviews/shots/help-texts-20261230/. The release check passes (ACQ-2068). It goes into the next package cut.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "613"
+   },
+   "done_utc": "2026-12-30T16:58Z"
   }
  ],
  "blocked": [],
@@ -53302,7 +53314,7 @@
   "picked": "ACQ-2064 done",
   "why": "Worked: journey checked at 390 and 1280 (all passing), seekers lab look empty; stopped: no-worthwhile-work; resume: Search Console read 30 Dec 18:41Z"
  },
- "last_verified_action": "ACQ-2065 done 2026-12-30T16:52Z: PR #612 (claude/retro-coverage-2027-20261230, commit a61b791). In the built site, only the incontinence-supplies guide gave HFS 591's three months without the …",
+ "last_verified_action": "ACQ-2066 done 2026-12-30T16:58Z: PR #613 (claude/help-texts-second-pass-20261230, commit 007e10b). (1) finding() names the one or two places inside the range with the answer's own price, on th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54418,20 +54430,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSedG2iFLReezb4pdbQ",
-   "utc": "2026-12-30T16:56Z",
+   "utc": "2026-12-30T16:58Z",
    "since_utc": "2026-12-30T16:42Z",
    "stock_ready_start": 59,
    "deliverables": [
     "verification:ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md",
     "pr:612",
-    "project:PJ03 execute"
+    "project:PJ03 execute",
+    "verification:ops/reviews/help-texts-second-pass-20261230.md",
+    "pr:613"
    ],
    "time_s": {
-    "tasks": 616,
+    "tasks": 737,
     "projects": 196,
     "planning": 31
    },
-   "mark_utc": "2026-12-30T16:56:03Z",
+   "mark_utc": "2026-12-30T16:58:04Z",
    "productive_min": 2,
    "current": {
     "what": "plan:conversion",
@@ -67210,9 +67224,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      610,
-     611
+     611,
+     613
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T16:56Z",
     "last_plan_result": "Read Netlify for the 24 h to 30 Dec 16:5xZ: the fb-esn-1229 arrivals walk through /help/ (view 3, started 2, email 2, tried 2, saved 2 beacons), which is the request already on record. The elements a conversion change would touch (the finding, the first paragraph, the later message, the email hint)…",
