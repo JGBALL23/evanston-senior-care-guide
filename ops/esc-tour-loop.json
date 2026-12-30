@@ -90,11 +90,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with both changes, all suites pass, reader verified; or a note that the first change already lifted clicks",
    "score": 6.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T10:07Z",
-   "not_before_utc": "2026-12-31T15:00Z",
-   "note": "30 Dec 14:42Z, cse_014eaiSbMzB7hsGdb8YoEXYz: recheck; the routine-fire payload and cloud.json still carry the Search Console read of 23 Dec (period 23 Nov-20 Dec); none after 28 Dec. Postponed 24 hours (3rd postponement): for the next package cut as one lettered line, what is late: a Search Console read with a period ending after 27 Dec; who supplies it: Make's weekly read (scenario 7147062). Earlier: 29 Dec 14:58Z, cse_014eaiSeCG8E1RHNZucTyWCH: recheck; newest Search Console read in cloud.json is still the Make read of 23 Dec (period 23 Nov-20 Dec), none dated after 28 Dec. Postponed 24 hours (2nd postponement). Earlier: 28 Dec, 1st postponement."
+   "not_before_utc": null,
+   "note": "30 Dec 19:3xZ (cse_014eaiSafKSWXNQAaEdqHVF9): released. The Search Console read it waited for is here: Make read 2026-12-30T18:41Z, period 30 Nov-27 Dec, totals in ops/cloud.json scoreboard.search_console.",
+   "waiting_for": ""
   },
   {
    "id": "ACQ-515",
@@ -582,13 +583,13 @@
    "done_when": "Each of the five groups has a live page whose title and first screen answer it and that the front door and /assisted-living-evanston/ link to in those words; the pages are named for indexing; the next Search Console read is on file.",
    "status": "waiting_on_data",
    "found_utc": "2026-12-26T18:05Z",
-   "waiting_for": "#564 is on main and live since 26 Dec, 22:31Z (package 566). INDEXING, the supervising session's part: /guides/memory-care-evanston/ was requested on 26 Dec between 22:33Z and 22:37Z and accepted; /senior-living-evanston/ on 26 Dec at 15:36Z. The day's twelfth request of 26 Dec was refused for quota. The four pages left were requested and accepted on 27 Dec: /assisted-living-evanston/ between 15:31Z and 15:32Z; /guides/nursing-homes-evanston/, /guides/assisted-living-cost-illinois/ and /guides/independent-living-evanston/ between 15:33Z and 15:38Z; the home page between 15:38Z and 15:40Z (each answered 'Indexing requested'; five of the day's requests used). IndexNow answered 200 for the package's seven changed addresses at 15:33Z. Then the next two Search Console reads (30 Dec and the one after) measure the five groups.",
+   "waiting_for": "The second of the two measuring reads: the Make Search Console read of about 6 Jan 2027. FIRST READ RECORDED 30 Dec 2026 (Make read 18:41Z, period 30 Nov-27 Dec, queries with 3 or more showings only, so a floor; against the Chrome read of 26 Dec, period 25 Nov-22 Dec, which overlaps by 23 days): memory/dementia care in Evanston 11 searches, 241 showings, place 74.3 (was 150, 81); assisted living 8, 118, 66.2 (was 96, 67); nursing home/long-term/skilled 5, 71, 81.0 (was 52+18, 80-84); cost 'assisted living cost evanston il' 56, 72.4 (was 51, 73); senior living/life care/CCRC 4, 33, 65.7 (was 26, 66). No click in any group. Pages: /assisted-living-evanston/ 425 showings at 72.4 still takes almost all of them; /guides/memory-care-evanston/ 39 showings at 37.4 (was 1 at 10); /guides/nursing-homes-evanston/ 3 at 38.0; /senior-living-evanston/ 5 at 55.4; /guides/independent-living-evanston/ not in the rows. FACT: the read ends 27 Dec, the day the last pages were submitted for indexing, so it cannot yet show their effect. HYPOTHESIS unchanged.",
    "result": "(1) Live /assisted-living-evanston/ linked memory care and skilled nursing to the generic levels guide and never linked /guides/memory-care-evanston/ or /guides/nursing-homes-evanston/; PR #564 links both (in 'memory care in Evanston', 'nursing homes and short-term rehab in Evanston') and renames the cost link 'what assisted living costs in Evanston'. /senior-living-evanston/ already links memory care, nursing homes, independent living and the licensed list in those words; it has no cost link of its own (cost is the home page's #cost), left as is (#562 open on it). (2) Titles: memory-care-evanston, nursing-homes-evanston, independent-living-evanston and assisted-living-cost-illinois each say the kind of care and Evanston; no title change needed. Life care / CCRC (4 searches, 26 showings): no live page names it in its title; the candidates are held PRs #438 and #10, owner's decision. (3) Cost: /guides/assisted-living-cost-illinois/ (title 'Assisted Living Cost in Evanston, IL and Across Illinois') states the CareScout 2025 Illinois median $6,219 a month with its source in the short answer; /assisted-living-evanston/#cost does the same. No new page built. (4) For indexing at the next read: /guides/memory-care-evanston/, /guides/nursing-homes-evanston/, /guides/assisted-living-cost-illinois/, /guides/independent-living-evanston/, /senior-living-evanston/, and /assisted-living-evanston/ after #564 merges. Checks: test.js 840/840, check-guides.js 12750/0, citations 16 dead all pre-existing on other pages.",
    "deliverable": {
     "type": "pr",
     "ref": "PR #564"
    },
-   "not_before_utc": "2026-12-30T20:00Z",
+   "not_before_utc": "2027-01-06T19:30Z",
    "audit_note_o_to_z": "26 Dec 2026 (audit session): searches the Make reads could not see until today, because the request was cut at the letter n (fixed 18:36Z; proposal of 17 Dec). From the audit's read of Search Console, 25 Nov to 22 Dec: senior respite care evanston il 14 showings at place 29; respite care evanston il 6 at 19; respite care evanston 5 at 14 (the page /guides/evanston-respite-care/: 39 showings, place 22, no click); skilled nursing evanston il and skilled nursing facility evanston il 9 each at 78 and 84; senior care evanston 2 at 46; retirement home evanston il 1 at 61. The next Make read (about 30 Dec) carries o to z.",
    "note": "27 Dec 15:0xZ: the data this task waits for is the next Search Console read (its own text: about 30 Dec). The newest read on file is 24 Dec 23:36Z; the payload of this session carries the 23 Dec read (23 Nov to 20 Dec), already on file. Moved from 15:30Z today to after the 30 Dec read, so that no session starts for it before the data can exist. Postponement 1."
   },
@@ -676,11 +677,11 @@
    "expected_tour_acquisition_value": "Pages that a family reads while it is choosing a community are the ones from which a request for help can come; the question line on each is the way to ask.",
    "executor": "worker",
    "done_when": "ops/research/build-order-4-2026-12-28.md holds the rows with sources and reasons, the first pages from it are in a publish batch with their readers' checks, and the open rows of orders 1 to 3 are re-sorted.",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-27T23:12Z",
-   "not_before_utc": "2026-12-31T19:00Z",
-   "note": "27 Dec 23:1xZ, cse_014eaiSbCEZCXtdGonSz9XaM: row recXIWLKtey4K8gyt read first. First pass of the order is in the private table, row recf3RYxLGrB3tuNa (the push check refused it as a file under ops/research/). 5 rows so far; 9 of the task's 12 examples are answered by live pages. Rows whose rule is 210 ILCS 9, Part 295 or 210 ILCS 40 wait for their text: no ilga.gov host (www, ftp, lrb, my, witnessslips) opens from this environment (no connection or TLS failure through the proxy; not routed around). No page built. Step 3 done in the same row (order 3's open rows re-sorted; all need ilga.gov). Resume: a session that can open ilga.gov, or more choosing results pages read to grow the order. | 28 Dec 00:5xZ, cse_014eaiSdDn7vSUmWHKuPBXpv: the resume condition holds. ftp.ilga.gov opens from this environment through the repository's own route (bash ops/tools/ilga.sh ilcs 210 9 75 returned the section text; it adds the Sectigo intermediate under ops/certs, which plain curl lacks). Rows 1 and 2 of the first pass (what the contract must say; whether the community fee is refundable) are answered live by assisted-living-quote-checklist-illinois, section 'What the state says the contract must show' (quotes 210 ILCS 9/90 and 77 IAC 295.2030 on fees, refunds and the community fee): drop both as covered. Open: row 3 (trial stay), row 4 (independent to assisted in one community), row 5 (likely covered), and more choosing results pages to reach 30 rows. Row 4 (independent to assisted in one community): answered live by independent-living-evanston (the floating-license section, 210 ILCS 9/32, build order row 23 of 25 Dec): drop as covered. Row 3 (trial stay): Part 295 read today with ops/tools/ilga.sh for 'respite', 'trial stay', 'short-term stay', 'temporary stay': no match in any of its 57 section files, so no State rule to build it from (an official source would have to be another one). | 28 Dec 02:1x-03:0xZ, cse_014eaiSaw5yg8H9kmLBedtgd: five next choosing results pages read (waiting-list deposit, second-person fee, monthly fee contents, independent living with home care vs assisted living, signing as power of attorney, move-in assessment): all covered by live pages, recorded in the private row recf3RYxLGrB3tuNa. New row 6 (arbitration agreement in an assisted living contract) built as assisted-living-arbitration-agreement-illinois (branch claude/arbitration-al-20261228), reviewed by a reader agent (ACQ-1939, publish-ready after corrections), corrected twice, verified (ACQ-1940, ACQ-1941), ported to claude/publish-batch-20261227-1 as 421df79. Order: 6 rows, 1 built. Resume: more choosing results pages (next queries in the private row). | 28 Dec 02:3xZ, cse_014eaiSdsewXVs4UMHsqvLfa: four more choosing questions and order 3 row 29 checked against main and the batch branch with sources read today (77 IAC 295.2010 and 755 ILCS 40/25 via ilga.sh; three results pages): all five already answered by live pages; row 29 dropped as covered. Order 4: 6 rows, 1 built; about 15 of 16 choosing questions read since 27 Dec are answered live. Detail in the private row recf3RYxLGrB3tuNa. Resume: the next Search Console read (queries with impressions on the choosing pages) as the source of new rows. | 28 Dec 15:1xZ, cse_014eaiSdviUe66R3SS4pTtK5: resume condition checked: the newest Search Console read in ops/cloud.json is of 2026-12-23 (period to 20 Dec); none newer. The order's first page is in publish batch #585 (inside package #584 since today's third cut). Nothing else built; waiting on the read. | 30 Dec 18:5xZ, cse_014eaiSbsh7Pkb8An3aPpUA6: resume condition checked: the weekly Make read due at 30 Dec 18:41Z did not arrive (the payload repeats the read of 23 Dec; ACQ-2006, line at the top of ops/operator/NEXT.md); the newest read stays the Chrome read of 24 Dec 23:36Z, already used. ilga.gov still does not answer from this environment (no connection). Postponed 24 hours.",
-   "waiting_for": "The next Search Console read (scoreboard.search_console in ops/cloud.json dated after 2026-12-23T18:56Z), whose queries with impressions on the choosing pages are the source of new rows (the resume condition the session of 28 Dec 02:3xZ recorded)."
+   "not_before_utc": null,
+   "note": "30 Dec 19:3xZ (cse_014eaiSafKSWXNQAaEdqHVF9): released. The Search Console read it waited for is here: Make read 2026-12-30T18:41Z, period 30 Nov-27 Dec, totals in ops/cloud.json scoreboard.search_console.",
+   "waiting_for": ""
   },
   {
    "id": "ACQ-1960",
@@ -54605,7 +54606,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSafKSWXNQAaEdqHVF9",
-   "utc": "2026-12-30T19:15Z",
+   "utc": "2026-12-30T19:16Z",
    "since_utc": "2026-12-30T19:12Z",
    "stock_ready_start": 68,
    "productive_min": 0,
@@ -54613,9 +54614,14 @@
     "project:PJ30 search"
    ],
    "time_s": {
-    "projects": 142
+    "projects": 142,
+    "tasks": 112
    },
-   "mark_utc": "2026-12-30T19:14:22Z"
+   "mark_utc": "2026-12-30T19:16:14Z",
+   "current": {
+    "what": "ACQ-1840",
+    "since_utc": "2026-12-30T19:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
