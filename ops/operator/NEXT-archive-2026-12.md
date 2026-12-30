@@ -90,12 +90,6 @@ Mon 21 Dec, holiday follow-ups, fifth set (idea 16, PJ15; in-thread replies, lin
 
 ## 2. EMAIL (Mon 21 Dec, by purpose; cold outreach stops at the second bounce, answers to incoming mail go on; three a day to one large domain)
 
-Moved 30 Dec 2026, second pass (RESULT, Wed 23 Dec, EVENING):
-
-RESULT, Wed 23 Dec, EVENING (supervising session, 22:00-22:17Z): REPLIES TO THE DAY'S ROUND, all four from congregations and all the same day: a substantive answer from the person who leads one's weekly visits to a rehab and nursing center (ANSWERED 22:04Z with the reply draft em-1223fo1: two guides free to share, nothing asked); a church office that takes the question to its pastoral team after the holidays; a church office that keeps the guide's information (to the domain address, the first reply from a person there); ONE NO, closed for good. The placement organisation thanked the guide for the news of its listing. No delivery failure for the 64 in either mailbox by 22:04Z. FACEBOOK: hol-rp-1223 APPROVED and visible (one member's thanks, no question, not answered); Winnetka, Evanston/Skokie and Everything Evanston still hold one pending post each; no comment by others under the North Shore, Lake Forest and Wilmette posts. THE OWNER'S BOARD rewritten 22:13Z. NOT DONE: #474 to #478 (the worker's review pull requests of 23 Dec) are not verified; they go into the 24 Dec package. Still the owner's: the one-sentence disclosure note (owner list, line G).
-
-## 2. EMAIL (Mon 21 Dec, by purpose; cold outreach stops at the second bounce, answers to incoming mail go on; three a day to one large domain)
-
 Moved 30 Dec 2026, second pass (RESULT, Tue 22 Dec, LATER):
 
 RESULT, Tue 22 Dec, LATER (supervising session, 15:46-16:49Z): em-1222h03 sent 15:46Z (the day's first send to that mail domain). PACKAGE #460 LIVE 16:32Z; 275 of 275 published files equal the merged build; IndexNow 200 for 9 addresses; Search Console indexing requested for the six new guides and the sitemap resubmitted: none of this is to be done again. The five new town pages and the memory care page answer 200, so ACQ-1520 and ACQ-1509 can go on.
