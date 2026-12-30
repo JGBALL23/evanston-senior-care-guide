@@ -53152,6 +53152,31 @@
    },
    "lesson": "Folding the answer hid lines the generator had deliberately put first (Medicaid alone). Before folding, ask which lines the generator orders on purpose.",
    "done_utc": "2026-12-30T16:09Z"
+  },
+  {
+   "id": "ACQ-2063",
+   "task": "THE HINT UNDER THE EMAIL FIELD OF /help/ SAYS 'right away' WITHOUT ITS CONDITION (found by the reader of #610, ops/reviews/help-first-screen-610-release.md). The hint reads 'The answer shows on this page right away.' while the function answers by email by the end of the next working day when a record is over 31 days old. Make the hint say the same as the first sentence of #610, in as few words. On top of #610's branch; wording only; not the form's fields, consent sentence, stored consent statement or privacy notice. One review pull request with its reader check.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "help-email-hint-condition-20261230",
+   "priority": 2,
+   "evidence": "reader check of #610, 30 Dec 2026; netlify/functions/find-help.mjs MAX_AGE 31",
+   "expected_tour_acquisition_value": "A family is never told the answer shows at once on a day it comes by email instead.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the pull request is open with its reader check",
+   "status": "done",
+   "found_utc": "2026-12-30T16:09Z",
+   "result": "PR #611 (branch claude/help-email-hint-20261230, on top of #610). The hint under the email field of /help/ now says: the answer shows on the page at once and a short note with the list comes by the end of the next working day; while records are read again, the answer comes by email by then instead. Reader check: edb6a70 reopened ('Either way' promised the note when none is made); 061bd88 Corrections verified. Suites: test.js 862/862, check-guides 14740/0, test_find_help 108/0. Noted, older: if note() fails the mailbox sends the answer as text.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#611"
+   },
+   "done_utc": "2026-12-30T16:13Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -53162,7 +53187,7 @@
   "picked": "ACQ-1399 waiting_on_data (to 2027-01-14)",
   "why": "Worked: ACQ-1399 recheck moved to 14 Jan; PJ24 read (0 of 4 replied); demand and distribution planned +0; model lens empty. stopped: no-worthwhile-work; resume: Search Console read 30 Dec 18:41Z (ACQ-2006 18:50Z)"
  },
- "last_verified_action": "ACQ-2057 done 2026-12-30T16:09Z: PR #609 (branch claude/help-answer-order-20261230, on top of #608 and #604). What /help/ shows after a request is now in the order of the emailed list. It open…",
+ "last_verified_action": "ACQ-2063 done 2026-12-30T16:13Z: PR #611 (branch claude/help-email-hint-20261230, on top of #610). The hint under the email field of /help/ now says: the answer shows on the page at once and a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54278,10 +54303,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbhKXnwbYQBZmUyP2W",
-   "utc": "2026-12-30T16:09Z",
+   "utc": "2026-12-30T16:13Z",
    "since_utc": "2026-12-30T15:42Z",
    "stock_ready_start": 85,
-   "productive_min": 17,
+   "productive_min": 22,
    "deliverables": [
     "data:ops/operator/metrics_check.py, ops/operator/scorecard.py",
     "research_report:private row receNVfmMJSfdNBq1; task ACQ-2062",
@@ -54289,12 +54314,13 @@
     "audit:ACQ-2059 result; screens at 390 px",
     "pr:#608",
     "pr:#610",
-    "pr:#609"
+    "pr:#609",
+    "pr:#611"
    ],
    "time_s": {
-    "tasks": 1627
+    "tasks": 1903
    },
-   "mark_utc": "2026-12-30T16:09:07Z"
+   "mark_utc": "2026-12-30T16:13:43Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -66964,7 +66990,8 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     610
+     610,
+     611
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
