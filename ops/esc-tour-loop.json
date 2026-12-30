@@ -93,8 +93,8 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-03T10:07Z",
-   "not_before_utc": "2026-12-30T15:00Z",
-   "note": "29 Dec 14:58Z, cse_014eaiSeCG8E1RHNZucTyWCH: recheck; newest Search Console read in cloud.json is still the Make read of 23 Dec (period 23 Nov-20 Dec), none dated after 28 Dec. Postponed 24 hours (2nd postponement). Earlier: 28 Dec, 1st postponement."
+   "not_before_utc": "2026-12-31T15:00Z",
+   "note": "30 Dec 14:42Z, cse_014eaiSbMzB7hsGdb8YoEXYz: recheck; the routine-fire payload and cloud.json still carry the Search Console read of 23 Dec (period 23 Nov-20 Dec); none after 28 Dec. Postponed 24 hours (3rd postponement): for the next package cut as one lettered line, what is late: a Search Console read with a period ending after 27 Dec; who supplies it: Make's weekly read (scenario 7147062). Earlier: 29 Dec 14:58Z, cse_014eaiSeCG8E1RHNZucTyWCH: recheck; newest Search Console read in cloud.json is still the Make read of 23 Dec (period 23 Nov-20 Dec), none dated after 28 Dec. Postponed 24 hours (2nd postponement). Earlier: 28 Dec, 1st postponement."
   },
   {
    "id": "ACQ-515",
@@ -175,11 +175,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the worked example from the 2027 OPM Chicago table and the VA fact sheet, all suites pass, quotecheck FOUND, an independent reader's 'Corrections verified', and the PR in lanes search open_prs",
    "status": "waiting_on_data",
-   "not_before_utc": "2026-12-30T15:00Z",
+   "not_before_utc": "2026-12-31T15:00Z",
    "score": 3.0,
    "priority": 2,
    "found_utc": "2026-12-10T05:17Z",
-   "note": "29 Dec 14:58Z, cse_014eaiSeCG8E1RHNZucTyWCH: recheck; web search found only OPM's 2026 Chicago tables (26Tables/CHI); no 2027 General Schedule locality table published yet. Postponed 24 hours (2nd postponement). Earlier: 28 Dec, 1st postponement."
+   "note": "30 Dec 14:42Z, cse_014eaiSbMzB7hsGdb8YoEXYz: recheck; web search (30 Dec) and opm.gov show only the 2026 Chicago tables (26Tables/CHI); no 2027 GS locality table yet. Postponed 24 hours (3rd postponement): for the next package cut as one lettered line, what is late: OPM's 2027 GS tables; who supplies it: OPM (external event; usually published around the new year once the pay order is signed). Earlier: 29 Dec 14:58Z, cse_014eaiSeCG8E1RHNZucTyWCH: recheck; web search found only OPM's 2026 Chicago tables (26Tables/CHI); no 2027 General Schedule locality table published yet. Postponed 24 hours (2nd postponement). Earlier: 28 Dec, 1st postponement."
   },
   {
    "id": "ACQ-837",
@@ -560,11 +560,12 @@
    "done_when": "The checks print no line 'to put right', and a daily row carries own_checks and tags_active.",
    "status": "waiting_on_data",
    "found_utc": "2026-12-26T18:00Z",
-   "not_before_utc": "2026-12-30T15:00Z",
+   "not_before_utc": "2026-12-31T15:00Z",
    "waiting_for": "The next monitoring pass (due 20:28Z): it writes own_checks and tags_active into the daily row and runs tagrecord.py --fold after the night watch closes a day. Parts (1) marking our own live checks, (3) the tue-gvnb-1222 record, (4) the Search Console read and (6) are the supervising session's; this session opened no live page in a browser (curl only), so it added no own checks.",
    "audit_note_steps": "26 Dec 2026 19:09Z (audit session): read day by day, none of the 6 tour-form views on file can be tied to a family (ops/research/after-the-audit-2026-12-26.md). So that the next ones can be: tagrecord.py --row DAY --steps '{\"tour_form_views\": {\"<tag or search|facebook|direct|other>\": n}, \"assessment_starts\": {...}, \"checklist_opens\": {...}}' writes each step with the link it came by (the s= token of the beacon; a count per link, no visitor). The scorecard's line B then counts the steps that came by search, a post, a listed link, a sheet or a family link. If the host's totals do not give the step beacons by their token, say so here and the line stays as it is.",
    "progress": "26 Dec 20:3xZ (cse_014eaiSdSdnqdiTm28JV2Z7W, monitor pass): (1) and (2) are in place for the row of 2026-12-26: own_checks 0 and tags_active written with tagrecord.py --row, ledger folded; a full beacon set from user agent 'ESCG-live-check' (15:00Z hour) was left out of the steps by name. metrics_check.py now prints 2 lines 'to put right', neither of them (1) or (2): family-tag-no-date (sheet-evanston has 2 landings and no public_from in ops/tag_ledger.json; no record of ours says when that sheet's link went public: the session that made the sheet, or the supervising session, writes it) and post-says-two-things (fb-wnk-1213 reads pending and visible in ops/state.json: the operator's next Facebook pass settles it). Both need a fact this worker cannot see. Recheck at the next monitor pass.",
-   "supervising_session_note": "2026-12-27T09:54Z, the supervising session, daily check of 27 Dec: this session's requests to the live site carry the user agent ESCG-live-check and a page it opens in a browser carries ?ref=test-do-not-count; the tag ledger is folded in this commit; the count toward the form reviews says 'up to'. Left of this task: the Search Console read due 30 Dec, entered with both lists and their period."
+   "supervising_session_note": "2026-12-27T09:54Z, the supervising session, daily check of 27 Dec: this session's requests to the live site carry the user agent ESCG-live-check and a page it opens in a browser carries ?ref=test-do-not-count; the tag ledger is folded in this commit; the count toward the form reviews says 'up to'. Left of this task: the Search Console read due 30 Dec, entered with both lists and their period.",
+   "note": "30 Dec 14:42Z, cse_014eaiSbMzB7hsGdb8YoEXYz: recheck; the Search Console read due about 30 Dec has not arrived (the payload's read is still that of 23 Dec, whose query list ends at 'pcafc', the old 500-row cut). Postponed 24 hours. Earlier: "
   },
   {
    "id": "ACQ-1840",
@@ -842,6 +843,24 @@
      "highland_park": "no following license"
     }
    ]
+  },
+  {
+   "id": "ACQ-2055",
+   "priority": 1,
+   "status": "waiting_on_data",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:606",
+   "task": "Cut pull request #606 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-30T14:09Z: source conflict with #603 in senior-living-lincolnwood/lincolnwood-place/index.html",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-30T14:43Z",
+   "not_before_utc": "2026-12-31T15:00Z",
+   "waiting_for": "#603 merged into main (both #603 and #606 are open; #606 is mergeable with main as it stands, its only collision is with #603's change to the same Lincolnwood Place page). A cut from today's main would carry the same collision, so the re-cut is made from main once #603 is in it.",
+   "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
   }
  ],
  "completed": [
@@ -54073,9 +54092,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbMzB7hsGdb8YoEXYz",
-   "utc": "2026-12-30T14:42Z",
+   "utc": "2026-12-30T14:43Z",
    "since_utc": "2026-12-30T14:42Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "time_s": {
+    "tasks": 94
+   },
+   "mark_utc": "2026-12-30T14:43:34Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
