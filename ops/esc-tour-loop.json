@@ -54092,13 +54092,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbMzB7hsGdb8YoEXYz",
-   "utc": "2026-12-30T14:43Z",
+   "utc": "2026-12-30T14:44Z",
    "since_utc": "2026-12-30T14:42Z",
    "stock_ready_start": 68,
    "time_s": {
-    "tasks": 94
+    "tasks": 94,
+    "planning": 72
    },
-   "mark_utc": "2026-12-30T14:43:34Z"
+   "mark_utc": "2026-12-30T14:44:46Z",
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-30T14:44Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -66602,9 +66607,9 @@
     ],
     "owner_open": 10,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T13:21Z",
-    "last_plan_result": "30 Dec 13:2xZ: main still d29902f, the build crawled by the 01:4xZ pass; live crawl again: 224 sitemap URLs all 200, 245 internal link targets all 200. No Search Console read newer than the 24 Dec one (period to 22 Dec), so no new search evidence; #599 and #602 already carry the town-page search fi…",
-    "last_plan_run": "cse_014eaiSdgTk1eUmHKMGfXJRK"
+    "last_planned_utc": "2026-12-30T14:44Z",
+    "last_plan_result": "30 Dec 15:0xZ: main still d29902f (ls-remote), the same build the 13:21Z pass crawled; the routine-fire payload of this run carries the Search Console read of 23 Dec (period 23 Nov-20 Dec), already on file and re-read at 00:02Z; no read with a period after 27 Dec, which every open search play waits…",
+    "last_plan_run": "cse_014eaiSbMzB7hsGdb8YoEXYz"
    },
    {
     "id": "technical",
@@ -66671,9 +66676,9 @@
     "open_prs": [],
     "owner_open": 36,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T17:14Z",
-    "last_plan_result": "29 Dec 17:2xZ: what this lane could take on is held (communities, placement advisers, hospital and rehab desks: row recXxQMpOxxrjavnN). DIRECTORIES reads on 5 Jan. The price-sheet sentence (ACQ-1990) is done; #593 merged 15:18Z. The planned answers (ACQ-1811, ACQ-1819, NOTE-FOR-ADVISERS) already ca…",
-    "last_plan_run": "cse_014eaiSeUcNeQjWjf5LkjAif"
+    "last_planned_utc": "2026-12-30T14:44Z",
+    "last_plan_result": "30 Dec 15:0xZ: read opportunity_map items of the lane: 4 ACT (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) each already has its handoff shipped or ready and waits on replies (D-weak-ties kill date 8 Jan); referral_partnerships 3 waiting, 9 drop. No ACT target without a h…",
+    "last_plan_run": "cse_014eaiSbMzB7hsGdb8YoEXYz"
    }
   ],
   "outcomes": [
@@ -67134,6 +67139,8 @@
    }
   ],
   "log": [
+   "2026-12-30T14:44Z search +0: 30 Dec 15:0xZ: main still d29902f (ls-remote), the same build the 13:21Z pass crawled; the routine-fire payload of this run carries the Search Console read of …",
+   "2026-12-30T14:44Z partnerships +0: 30 Dec 15:0xZ: read opportunity_map items of the lane: 4 ACT (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) each already has its han…",
    "2026-12-30T13:32Z technical +0: 30 Dec 13:3xZ on main d29902f (first technical pass since #591's 24 pages): test.js 862/862, check-guides.js 14,740/14,740; check-citations.sh 828 citations, 1…",
    "2026-12-30T13:21Z search +0: 30 Dec 13:2xZ: main still d29902f, the build crawled by the 01:4xZ pass; live crawl again: 224 sitemap URLs all 200, 245 internal link targets all 200. No Sear…",
    "2026-12-30T01:53Z conversion +0: 30 Dec 01:5xZ: /help/ served from main's build (d29902f) in a headless browser, iPhone SE and desktop, /api and /t requests stubbed or blocked so no count move…",
@@ -67171,9 +67178,7 @@
    "2026-12-28T23:14Z build +0: Ranked by private row recXxQMpOxxrjavnN. Candidates from the 23 Dec Search Console payload: the statewide topics with impressions (advance directive, power of …",
    "2026-12-28T23:14Z technical +0: Crawled the live sitemap at 23:3xZ 28 Dec: 198 URLs and 228 internal links/assets found on them all answer 200; robots.txt 200. No defect on a page genuine vis…",
    "2026-12-28T22:45Z conversion +0: The step that matters now is /help/ (rank of row recXxQMpOxxrjavnN: bring a choosing family to the request or make it likelier to send it). /help/ answers 404 …",
-   "2026-12-28T22:45Z distribution +0: Looked at the answerers' table (ops/operator/answerers.md, by mail domain): of 9 desks, 6 have a dated next step (NOTE-FOR-ADVISERS offers, which ACQ-1990 adds…",
-   "2026-12-28T20:54Z distribution +0: Looked at stock (short_by 356) and its used-up classes (19, each recorded empty). The prepared texts that carry /help/ wait on its go-live (ACQ-1959). The pric…",
-   "2026-12-28T20:54Z search +0: Looked at the Search Console cluster of the 28 Dec payload. The largest choosing searches either already have a task or will be served by pages waiting to go l…"
+   "2026-12-28T22:45Z distribution +0: Looked at the answerers' table (ops/operator/answerers.md, by mail domain): of 9 desks, 6 have a dated next step (NOTE-FOR-ADVISERS offers, which ACQ-1990 adds…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -92690,7 +92695,7 @@
    ]
   },
   "evidence": {
-   "fp": "dd9c9da93898",
+   "fp": "c2eab9973678",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -92772,7 +92777,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "2a0ac97422a4",
+    "loop:queue": "4abaaca5b3c0",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -92781,54 +92786,16 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-30T14:13Z",
+   "since_utc": "2026-12-30T14:44Z",
    "moved": [
-    "loop:completed",
-    "loop:controller/package",
-    "loop:last_verified_action",
-    "loop:owner_review_needed",
-    "loop:planner/lanes",
-    "loop:queue",
-    "operator"
+    "loop:queue"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSdgTk1eUmHKMGfXJRK",
-    "utc": "2026-12-30T14:13Z",
-    "day": "2026-12-30",
-    "open": {
-     "play": {
-      "basis": "needs-evidence",
-      "why": "Every worker play's next step is a dated read: TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES, PAYER-PAGES need a Search Console read with a period after 27 Dec (none on file newer than 24 Dec, read only in the owner's…"
-     },
-     "unshipped work": {
-      "basis": "external-event",
-      "why": "#606 conflicts only with #603, which is inside package #607; once #607 is merged, #606 is cut again on main by unshipped-queue in the next session."
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "49 items are ready and dated on or before today (17 of them /help/ follow-ups written yesterday, unread yet); the reassessment of 28 Dec counts more first emails of the kinds sent (592 for 11 visits) among activities th…"
-     },
-     "project discovery": {
-      "basis": "needs-evidence",
-      "why": "The conversion lens was looked at today (path from the top statewide landings to /help/ clean at 390 px); the ask itself needs about 30 openings from statewide guides before it can be judged (P5 read of 26 Jan); the cal…"
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "Search and technical planned today with fresh crawls and suites (nothing passes); build and publish are fed by drafts, unchanged at 522b3efc; demand needs a new Search Console read; conversion was walked at 01:5xZ and a…"
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "Avenues quality and search explored today on fresh evidence with nothing qualifying; channels (iii) depend on reads of the operator's sends of 28 to 30 Dec and on holds the owner keeps (hospital outreach, advisers, paid…"
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times today's acquisition means about 600 to 1,500 openings of /help/ a month: bought searches (prepared and held, row recCjyzHmoYmdSYqa), place and town pages on the first results page (built, waiting for crawl and a Search Console read), or desks sending families; the worker's side of the first two is done.",
-     "next_best": "Merge package #607 (more choosing readers routed to /help/ and the family note), then read the first Search Console period after 27 Dec for the town and record pages, and the replies to today's sends.",
-     "worthwhile_when": "A Search Console read dated after 27 Dec, the merge of #607, replies from today's operator round, a renewal on the State's license records, or a change on the board of row recXxQMpOxxrjavnN."
-    }
+   "lanes_empty": {
+    "partnerships": "2026-12-30T14:44Z",
+    "search": "2026-12-30T14:44Z"
    },
-   "epoch": 17
+   "stop": null,
+   "epoch": 18
   }
  },
  "owner_decisions": [
