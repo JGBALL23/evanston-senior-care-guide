@@ -255,7 +255,9 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     if (R.some((r) => r.tag && (req.care === "unsure" || !A.BUDGET[req.budget]))) bad("a range mark without a range");
     for (const t of b.fine) for (const part of t.replace(/ Full disclosure: https:\S+$/, "").split(/https:\/\/\S+/)) if (part.trim().length > 3 && !text.includes(part.replace(/\s+/g, " ").trim())) bad("a required line missing from the document");
     if (b.listed.length && !/Three questions for your first call/.test(text)) bad("no questions block");
-    if (/narrow/i.test(text)) bad("the document offers to narrow the list");
+    /* 30 Dec 2026 (ACQ-2070): the owner's own invitation (A.OFFER) now stands once on the list's first page; outside it,
+       the document still may not offer to narrow the list. Before: any "narrow" failed. */
+    if (/narrow/i.test(text.split(A.OFFER.replace(/'/g, "&#39;")).join(" ").split(A.OFFER).join(" "))) bad("the document offers to narrow the list");
     { const rowsPosted = R.filter((r) => r.mine).length, m = text.match(/(\w+) posts? (?:an? )?(assisted living |memory care )price;/); if (req.care !== "unsure" && m && (/^no$/i.test(m[1]) || m[1].toLowerCase() !== (rowsPosted <= 12 ? ["no","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve"][rowsPosted] : String(rowsPosted)))) bad("page 1 counts a price of another kind", m[0]); }
     if (/\ball two\b|\bNo post/.test(text)) bad("'all two' or 'No post' in the document");
     for (const r of R) if (r.main.length > 1 && r.note.some((t) => !/^(Assisted living|Memory care): |^Its page does not say|^A community/.test(t) && !/^Ask for/.test(t))) bad("a note under two prices that names neither kind", r.name + ": " + r.note.join(" "));
@@ -357,9 +359,40 @@ check("due by the end of the next working day, weekends and holidays skipped", F
   check("a word that ranks or promises fails the test", RANKS.test("This is the best place for your mother.") && RANKS.test("We recommend two of them.") && !RANKS.test("There are 4 State-licensed places for assisted living in Evanston."));
   /* 30 Dec 2026 (ACQ-2066): the later message was shortened to the note's own limits (it read "... and allowed one later
      message. This is it. Did the list help? ..." in 83 words); this assertion pins the new opening word for word, and the
-     check after it holds the limits, the one question and the four assurances. */
-  check("the later message is word for word, with the default line and the signature", A.followUpText().startsWith("Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and said I could write to you once, so this is that one message. Did the list help? One word is enough: VISITED, CHOSE, LOOKING or STOPPED.")
+     check after it holds the limits, the one question and the four assurances.
+     30 Dec 2026 (ACQ-2070): its one question is now the owner's invitation (A.OFFER), in place of "Did the list help? One
+     word is enough: ..."; "a list of senior living places" became "a list of places" to stay inside NOTE_WORDS. The
+     assertion pins the new opening word for word; the four assurances are held by the check above, unchanged. */
+  check("the later message is word for word, with the default line and the signature", A.followUpText().startsWith("Hello, two weeks ago you asked Evanston Senior Care Guide for a list of places and said I could write to you once, so this is that one message. " + A.OFFER + " Just reply to this email, or send one word: VISITED, CHOSE, LOOKING or STOPPED.")
     && A.followUpText().includes("your reply goes to no community.\n\n" + A.DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide"));
+  /* ---- ACQ-2070 (30 Dec 2026): the invitation to ask for help comparing, once on each of the five things a family sees ---- */
+  {
+    const D = await import(join(ROOT, "tools/help_list_pdf.mjs"));
+    const times = (h, s) => h.split(s).length - 1;
+    const strip = (h) => h.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/\s+/g, " ");
+    let n = 0, bad = [];
+    for (const care of Object.keys(A.CARE)) for (const towns of townSets) for (const when of Object.keys(A.WHEN)) for (const budget of Object.keys(A.BUDGET)) for (const followUp of [false, true]) {
+      const req = { care, towns, when, budget, pay: ["unsure"], followUp }, id = `${care}/${towns.length}/${when}/${budget}/${followUp}`;
+      let made, b, doc, page; try { made = A.answer(T, req, day); b = A.note(T, req, day, made); doc = D.html(D.build(req, day, T)); page = A.pageHtml(T, req, made); } catch (e) { bad.push("build " + id + " " + e.message); continue; }
+      n++;
+      if (times(b.text, A.OFFER) !== 1 || !b.lead.endsWith(A.OFFER_MAIL) || (b.lead.match(/\?/g) || []).length !== 1) bad.push("note " + id);
+      if (b.leadWords < A.NOTE_WORDS.min || b.leadWords > A.NOTE_WORDS.max) bad.push("note words " + b.leadWords + " " + id);
+      if (b.summary.some((x) => x.includes(A.OFFER))) bad.push("the page summary repeats the note's question " + id);
+      const first = doc.split('class="pb"')[0];
+      if (times(doc, A.OFFER) !== 1 || times(first, A.OFFER) !== 1 || !first.includes(`<div class="offer"><b>${A.OFFER}</b><span>${A.OFFER_LIST}</span></div>`) || /Questions\? Reply/.test(doc)) bad.push("list " + id);
+      const mail = `href="mailto:${A.OFFER_ADDRESS}?subject=Help%20comparing"`;
+      if (times(page, A.OFFER) !== 1 || times(page, mail) !== 1 || !page.includes(`<p class="ha__offer-q">${A.OFFER}</p>`)) bad.push("page " + id);
+      const tb = page.indexOf('class="ha__table"'), of = page.indexOf('class="ha__offer"'), q = page.indexOf('class="ha__q"');
+      if (made.count && !(tb >= 0 && of > tb && (q < 0 || of < q))) bad.push("page order " + id);
+      if (/<(form|button|input)\b/.test(page)) bad.push("the answer holds a control " + id);
+      if (RANKS.test(strip(page).replace(/Nothing here is (a recommendation|ranked or recommended)/g, ""))) bad.push("ranking word on the page " + id);
+    }
+    check("the invitation over the 960: once in the note as its one question, once on the list's first page, once in the page's answer after the table", n === 960 && bad.length === 0, `${n} built; ` + bad.slice(0, 4).join(" | "));
+    check("the invitation in the later message: once, its one question, inside NOTE_WORDS", times(A.FOLLOW_UP, A.OFFER) === 1 && (A.FOLLOW_UP.match(/\?/g) || []).length === 1 && A.wordCount(A.FOLLOW_UP) <= A.NOTE_WORDS.max && A.wordCount(A.FOLLOW_UP) >= A.NOTE_WORDS.min, A.wordCount(A.FOLLOW_UP) + " words");
+    const hp = readFileSync(join(ROOT, "help/index.html"), "utf8"), facts = (hp.match(/<ul class="help__facts">([\s\S]*?)<\/ul>/) || ["", ""])[1];
+    check("one line before the form, with the three ticks: help comparing can be asked for, nothing depends on it", times(hp, A.OFFER_FORM) === 1 && facts.includes(`<li>${A.OFFER_FORM}</li>`) && (facts.match(/<li>/g) || []).length === 4 && hp.indexOf(A.OFFER_FORM) < hp.indexOf('<form id="help-form"'));
+    check("the invitation's words promise nothing more and rank nothing", ![A.OFFER, A.OFFER_MAIL, A.OFFER_LIST, A.OFFER_FORM].some((x) => RANKS.test(x) || /\b(today|now|soon|only|hurry|last|few|deadline|spots?|openings?)\b/i.test(x)));
+  }
   reset(); const r = await (await post(good)).json();
   const live = stops(() => A.answer(two, base, F.chicagoDay(Date.now()))) === "";
   if (live) {

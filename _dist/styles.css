@@ -3163,6 +3163,11 @@ main { overflow-wrap: break-word; }
 .ha__note { margin: 0 0 14px; font-size: 16.5px; }
 .ha__note p { margin: 0 0 6px; }
 .ha__tel { font-weight: 600; }
+.ha__offer { border: 2px solid var(--forest-2); border-radius: 12px; padding: 12px 16px 4px; margin: 4px 0 18px; }
+.ha__offer p { margin: 0 0 6px; font-size: 16.5px; line-height: 1.5; }
+.ha__offer .ha__offer-q { color: var(--forest-2); font-size: 18px; font-weight: 600; line-height: 1.4; }
+/* The address stays on one line from 320 px up: its size follows the screen (16.5px from 435 px, never under 12px). */
+.ha__offer a { display: inline-block; min-height: 44px; line-height: 44px; overflow-wrap: anywhere; font-size: clamp(12px, 3.8vw, 16.5px); }
 .ha__small { font-size: 15.5px; color: var(--ink-soft); margin: 6px 0 12px; }
 .ha__h { margin: 22px 0 8px; font-size: 19px; }
 .ha__q { margin: 0 0 6px; padding-left: 24px; }
