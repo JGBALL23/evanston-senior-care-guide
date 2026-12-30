@@ -54418,7 +54418,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSedG2iFLReezb4pdbQ",
-   "utc": "2026-12-30T16:55Z",
+   "utc": "2026-12-30T16:56Z",
    "since_utc": "2026-12-30T16:42Z",
    "stock_ready_start": 59,
    "deliverables": [
@@ -54428,10 +54428,15 @@
    ],
    "time_s": {
     "tasks": 616,
-    "projects": 196
+    "projects": 196,
+    "planning": 31
    },
-   "mark_utc": "2026-12-30T16:55:32Z",
-   "productive_min": 2
+   "mark_utc": "2026-12-30T16:56:03Z",
+   "productive_min": 2,
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-30T16:56Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -67171,9 +67176,9 @@
     ],
     "owner_open": 10,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T14:44Z",
-    "last_plan_result": "30 Dec 15:0xZ: main still d29902f (ls-remote), the same build the 13:21Z pass crawled; the routine-fire payload of this run carries the Search Console read of 23 Dec (period 23 Nov-20 Dec), already on file and re-read at 00:02Z; no read with a period after 27 Dec, which every open search play waits…",
-    "last_plan_run": "cse_014eaiSbMzB7hsGdb8YoEXYz"
+    "last_planned_utc": "2026-12-30T16:56Z",
+    "last_plan_result": "Looked at the launch payload's Search Console read (period 23 Nov to 20 Dec, read 23 Dec). It is older than the read on record (to 22 Dec, read 24 Dec), so it is not new evidence. Its top pages by impressions (does-medicare-pay-for-senior-care 969, assisted-living-evanston 313, benefit-access 518, …",
+    "last_plan_run": "cse_014eaiSedG2iFLReezb4pdbQ"
    },
    {
     "id": "technical",
@@ -67209,9 +67214,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T16:17Z",
-    "last_plan_result": "30 Dec 16:3xZ: read private row reck8tWqMN0nMi82m and ACQ-2059's lesson (one assessment path, 390 px only); passed: the remaining assessment paths, /help/ and home at 390 and 1280 for defects (ACQ-2064). Not added: copy changes to the assessment or tour form (held by ACQ-515's rule).",
-    "last_plan_run": "cse_014eaiScrbuQ8aQ4C8k1Pfex",
+    "last_planned_utc": "2026-12-30T16:56Z",
+    "last_plan_result": "Read Netlify for the 24 h to 30 Dec 16:5xZ: the fb-esn-1229 arrivals walk through /help/ (view 3, started 2, email 2, tried 2, saved 2 beacons), which is the request already on record. The elements a conversion change would touch (the finding, the first paragraph, the later message, the email hint)…",
+    "last_plan_run": "cse_014eaiSedG2iFLReezb4pdbQ",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -67707,6 +67712,8 @@
    }
   ],
   "log": [
+   "2026-12-30T16:56Z conversion +0: Read Netlify for the 24 h to 30 Dec 16:5xZ: the fb-esn-1229 arrivals walk through /help/ (view 3, started 2, email 2, tried 2, saved 2 beacons), which is the r…",
+   "2026-12-30T16:56Z search +0: Looked at the launch payload's Search Console read (period 23 Nov to 20 Dec, read 23 Dec). It is older than the read on record (to 22 Dec, read 24 Dec), so it …",
    "2026-12-30T16:17Z conversion +1: 30 Dec 16:3xZ: read private row reck8tWqMN0nMi82m and ACQ-2059's lesson (one assessment path, 390 px only); passed: the remaining assessment paths, /help/ and …",
    "2026-12-30T15:14Z distribution +0: 30 Dec 15:5xZ: read the lane's 20 map items and channel_yield, and ledger FB-LINK-POSTS (exhausted-market; posts already stocked day by day to 5 Jan), D13 (pos…",
    "2026-12-30T15:13Z demand +0: 30 Dec 15:3xZ: this run's payload Search Console read (23 Dec, period 23 Nov-20 Dec) queries held against the 109 slugs on drafts, main's _dist/guides and DEMA…",
@@ -67744,9 +67751,7 @@
    "2026-12-29T02:13Z search +0: Read the Search Console rows in this session's launch data (23 Nov-20 Dec): no new evidence beyond the 25 Nov-22 Dec read already behind queued ACQ-1840, ACQ-1…",
    "2026-12-29T01:15Z technical +1: Trial merge of the six PRs of the 29 Dec cut onto main with all suites: clean merge, 2 gate failures until build-guides.py is rerun (27 pages of #585), all pas…",
    "2026-12-28T23:45Z demand +0: Read the Search Console rows of 23 Nov to 20 Dec (fire payload) against live slugs. Local choosing searches already have pages (memory care, nursing homes, ass…",
-   "2026-12-28T23:45Z demand +0: x",
-   "2026-12-28T23:44Z conversion +0: Walked #581's head on a phone-sized screen from five landings to /help/ (lab, this session). One gap: /assisted-living-evanston/ has no body ask; folded into A…",
-   "2026-12-28T23:14Z build +0: Ranked by private row recXxQMpOxxrjavnN. Candidates from the 23 Dec Search Console payload: the statewide topics with impressions (advance directive, power of …"
+   "2026-12-28T23:45Z demand +0: x"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -93285,7 +93290,7 @@
    ]
   },
   "evidence": {
-   "fp": "eb0dbb29991e",
+   "fp": "0b9df81f0a8c",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -93293,12 +93298,12 @@
     "cloud.json": "a5c16b8cf31a",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
-    "growth.json": "60abbe02b94e",
-    "live.json": "c0a3fda2526c",
+    "growth.json": "600392a042a9",
+    "live.json": "11b1a9f7d3c6",
     "loopctl.py": "d54ede3108f3",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "dc8e4dbebebd",
+    "state.json": "4f50b74bc30e",
     "tag_ledger.json": "436305b209f9",
     "certs": "945a536720c1",
     "improve": "e0f77e75be27",
@@ -93306,14 +93311,14 @@
     "procedure": "1e3d363561f4",
     "proposals": "747673d4353e",
     "research": "41ed74983fe1",
-    "reviews": "4aa16054b5d8",
+    "reviews": "37f2a9b2a7fa",
     "strategy": "27d1557b4c86",
     "tools": "d987e81ca689",
     "loop:activation": "a8cea986c3b2",
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "19c423cb4d7a",
+    "loop:completed": "31be9885584d",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/migrated_from": "a8c11ef3116b",
     "loop:controller/package": "a45f0eab87be",
@@ -93323,7 +93328,7 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "57f3d13abb15",
+    "loop:last_verified_action": "d3aca271297a",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "603ef725f905",
@@ -93349,7 +93354,7 @@
     "loop:planner/idle_wake_floor_minutes": "b6589fc6ab0d",
     "loop:planner/improve": "518fcad33d7c",
     "loop:planner/investigation": "93dbabc0757d",
-    "loop:planner/lanes": "be211300650b",
+    "loop:planner/lanes": "34a5754ef6c0",
     "loop:planner/learn_hours_per_day": "1574bddb75c7",
     "loop:planner/low_water": "77de68daecd8",
     "loop:planner/make_ops_about": "f10abcfe62a3",
@@ -93359,7 +93364,7 @@
     "loop:planner/outcomes": "6f27fed677d2",
     "loop:planner/package": "b4783a5f316c",
     "loop:planner/project_discovery": "54ee72e28a45",
-    "loop:planner/projects": "df287687632a",
+    "loop:planner/projects": "ec94ac63cb61",
     "loop:planner/projects_about": "52075977543d",
     "loop:planner/retry_minutes": "22d200f8670d",
     "loop:planner/revenue": "a42261aac448",
@@ -93367,7 +93372,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "4efa9d07ccd1",
+    "loop:queue": "c02a93c8b852",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -93376,46 +93381,24 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-30T16:22Z",
+   "since_utc": "2026-12-30T16:56Z",
    "moved": [
+    "growth.json",
+    "live.json",
     "loop:completed",
     "loop:last_verified_action",
-    "loop:queue"
+    "loop:planner/lanes",
+    "loop:planner/projects",
+    "loop:queue",
+    "reviews",
+    "state.json"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiScrbuQ8aQ4C8k1Pfex",
-    "utc": "2026-12-30T16:22Z",
-    "day": "2026-12-30",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "Every worker play (TOWN-PAGES, LOCAL-INTENT, ANSWER-ENGINES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, HOME-CARE-STATE-LIST, ILLINOIS-RULE-QUESTIONS, PAYER-PAGES) has its next step at the Search Console read due 30 Dec 1…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "The classes are recorded used up (STATUS.stock.used_up) and private row recxb0BJvVoGohsCK part 6 (8) applies; the one channel that brought a request is already stocked for the other groups (ACQ-2058)."
-     },
-     "project discovery": {
-      "basis": "needs-evidence",
-      "why": "Seekers looked at today with nothing new; the 29 Dec offer's reads in other groups and the 18:41Z Search Console read are the next new evidence."
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "build, publish, demand, search, technical, distribution and partnerships were planned between 13:32Z and 15:14Z today with +0 on the same evidence; nothing has moved since but this session's own look; conversion planned…"
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "STATUS says the lab sprint replaces the fallback avenues while a lens is offered; this session's sprint (seekers) found no new reachable family, and the avenues were worked today on the same evidence."
-     }
-    },
-    "constraint": {
-     "ten_times": "The Facebook offer of 29 Dec brought the most per attempt (one family request from one post); ten times as many attempts means the other groups, already stocked by ACQ-2058 for the operator, and channels held in private row recxb0BJvVoGohsCK part 6 (6).",
-     "next_best": "Another plan pass on the evidence read 1 to 3 hours ago, or a second lab lens on the same data: both repeat looks without new data.",
-     "worthwhile_when": "The Search Console read of 30 Dec 18:41Z, an owner answer, a family request or organisation reply, or the next package cut at 31 Dec 14:00Z."
-    }
+   "lanes_empty": {
+    "search": "2026-12-30T16:56Z",
+    "conversion": "2026-12-30T16:56Z"
    },
-   "epoch": 24
+   "stop": null,
+   "epoch": 25
   }
  },
  "owner_decisions": [
