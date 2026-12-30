@@ -394,7 +394,7 @@ PAGE = """<!DOCTYPE html>
     <ol class="res__list">
       <li>Open <a href="%(lookup)s" target="_blank" rel="noopener">the State&rsquo;s facility lookup</a>.</li>
       <li>Under Facility Name, type &ldquo;%(type_in)s&rdquo; and choose the name from the list that appears. Do not press Search with part of a name: it answers &ldquo;No Results!&rdquo; even for a licensed place.%(twin)s</li>
-      <li>Open the Surveys tab. &ldquo;View 2567&rdquo; is the State&rsquo;s report. &ldquo;View 2567/POC&rdquo; is the place&rsquo;s plan of correction.</li>
+      <li>Open the Surveys tab. &ldquo;View 2567&rdquo; is the State&rsquo;s report. &ldquo;View 2567/POC&rdquo; opens the place&rsquo;s plan of correction, for some visits together with the State&rsquo;s report.</li>
     </ol>
     <p class="kind__note">A report either says the place was in compliance on that visit or sets out each rule it did not meet. The State&rsquo;s rule defines three types of violation: Type 1 is severe harm or death, or a strong chance of severe harm; Type 2 is harm, or a strong chance of harm; Type 3 is a significant negative effect on how services are delivered. <a href="/guides/check-illinois-inspection-records/">How to read an Illinois inspection record</a></p>
   </section>%(nursing)s
