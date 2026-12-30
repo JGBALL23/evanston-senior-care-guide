@@ -313,8 +313,52 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     const none = A.note(T, { care: "memory", towns: ["Bannockburn"], when: "soon", budget: "u5", pay: ["medicaid"], followUp: false }, day);
     check("no place in the towns chosen: the page's summary names the other towns itself", none.summary.some((x) => /other towns this guide covers: [A-Z]/.test(x)) && !none.summary.some((x) => /attached|list below names/.test(x)), none.summary.join(" "));
   }
+  /* ---- ACQ-2066 (30 Dec 2026): the finding names what it counts; the later message inside the note's limits ---- */
+  {
+    let fn = 0, fBad = [], namedSeen = 0, withheld = 0;
+    const own = (name) => name === "Westminster Place" || !!(T.find((p) => p.name === name) || {}).same_operator;
+    const headOf = (h, re) => ((h.match(re) || [])[1] || "").replace(/&amp;/g, "&").replace(/&#39;|&rsquo;/g, "'");
+    for (const care of Object.keys(A.CARE)) for (const towns of townSets) for (const when of Object.keys(A.WHEN)) for (const budget of Object.keys(A.BUDGET)) for (const followUp of [false, true]) {
+      const req = { care, towns, when, budget, pay: ["unsure"], followUp }, id = `${care}/${towns.length}/${when}/${budget}/${followUp}`;
+      let made, b; try { made = A.answer(T, req, day); b = A.note(T, req, day, made); } catch (e) { continue; }
+      fn++;
+      if (!made.count) continue;
+      const inside = b.groups.filter((g) => g.where === "inside").flatMap((g) => g.items);
+      const shouldName = care !== "unsure" && !!A.BUDGET[budget] && made.count > 1 && inside.length >= 1 && inside.length <= 2 && !inside.some((x) => own(x.name));
+      const page = headOf(A.pageHtml(T, req, made), /<div class="ha__finding"><strong>([^<]*)<\/strong>/);
+      const list = headOf(D.html(D.build(req, day, T)), /<div class="call"><b>([^<]*)<\/b>/);
+      for (const [where, h] of [["page", page], ["list", list]]) {
+        const pairs = [...h.matchAll(/([A-Z][^:,(]*?) \(from (\$[\d,]+)\)/g)].map((m) => ({ name: m[1].replace(/^and /, ""), from: m[2] }));
+        if (pairs.length > 2) fBad.push(where + " names more than two " + id);
+        if (pairs.some((x) => own(x.name))) fBad.push(where + " names a place of the disclosure sentence " + id);
+        if (pairs.some((x) => !inside.some((y) => y.name === x.name && y.from === x.from))) fBad.push(where + " names a place or price not inside the range " + id + ": " + h);
+        if (shouldName && pairs.length !== inside.length) fBad.push(where + " does not name the places inside the range " + id + ": " + h);
+        if (!shouldName && pairs.length) fBad.push(where + " names places when the count alone is due " + id + ": " + h);
+      }
+      if (shouldName) namedSeen++; else if (inside.length && inside.some((x) => own(x.name))) withheld++;
+    }
+    check("the finding, page and list, over the 960: at most two named, only places inside the range, never Westminster Place or its operator's", fn === 960 && fBad.length === 0 && namedSeen > 0, `${fn} built, ${namedSeen} named, ${withheld} withheld; ` + fBad.slice(0, 3).join(" | "));
+    const cell = (name, own) => ({ name, town: "Evanston", phone: "", main: ["$5,000 a month to start"], note: [], tag: "In range", from: "$5,000", posted: true, mine: true, own });
+    const fr = { care: "assisted", budget: "5to7" };
+    check("the finding names one or two places inside the range, and gives the count alone when one is Westminster Place or its operator's",
+      A.finding([cell("A Place", false), cell("B Place", false), { ...cell("C Place", false), tag: "", from: "" }], fr, 3).head === "Two of the three post a starting price inside your range: A Place (from $5,000) and B Place (from $5,000)."
+      && A.finding([cell("A Place", false), cell("Westminster Place", true), { ...cell("C Place", false), tag: "", from: "" }], fr, 3).head === "Two of the three post a starting price inside your range."
+      && A.finding([cell("A Place", false), cell("B Place", false), cell("C Place", false)], fr, 4).head === "Three of the four post a starting price inside your range.");
+    const fu = A.FOLLOW_UP, fw = A.wordCount(fu);
+    check("the later message: inside NOTE_WORDS, one question, the one message agreed to, nothing else unless they reply, no community, the default line",
+      fw >= A.NOTE_WORDS.min && fw <= A.NOTE_WORDS.max && (fu.match(/\?/g) || []).length === 1 && /said I could write to you once, so this is that one message/.test(fu)
+      && fu.includes("Nothing else is sent unless you reply") && fu.includes("your reply goes to no community") && A.followUpText().includes("\n\n" + A.DEFAULT_LINE + "\n\n") && !/This is it\./.test(fu), fw + " words");
+    const dek = (readFileSync(join(ROOT, "help/index.html"), "utf8").match(/<p class="hub__dek">([^<]*)<\/p>/) || [])[1] || "";
+    const sentences = dek.replace(/&rsquo;/g, "'").split(/(?<=\.) /);
+    check("the first paragraph of /help/: short sentences (at most 25 words), what to do, what shows, and when", sentences.length >= 3 && sentences.every((x) => A.wordCount(x) <= 25)
+      && /five short questions/.test(dek) && /email address/.test(dek) && /phone number/.test(dek) && /starting price/.test(dek) && /State.{1,7}s record/.test(dek)
+      && /on this page at once/.test(dek) && /end of the next working day/.test(dek), sentences.map((x) => A.wordCount(x)).join(","));
+  }
   check("a word that ranks or promises fails the test", RANKS.test("This is the best place for your mother.") && RANKS.test("We recommend two of them.") && !RANKS.test("There are 4 State-licensed places for assisted living in Evanston."));
-  check("the later message is word for word, with the default line and the signature", A.followUpText().startsWith("Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and allowed one later message. This is it. Did the list help? One word is enough: VISITED, CHOSE, LOOKING or STOPPED.")
+  /* 30 Dec 2026 (ACQ-2066): the later message was shortened to the note's own limits (it read "... and allowed one later
+     message. This is it. Did the list help? ..." in 83 words); this assertion pins the new opening word for word, and the
+     check after it holds the limits, the one question and the four assurances. */
+  check("the later message is word for word, with the default line and the signature", A.followUpText().startsWith("Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and said I could write to you once, so this is that one message. Did the list help? One word is enough: VISITED, CHOSE, LOOKING or STOPPED.")
     && A.followUpText().includes("your reply goes to no community.\n\n" + A.DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide"));
   reset(); const r = await (await post(good)).json();
   const live = stops(() => A.answer(two, base, F.chicagoDay(Date.now()))) === "";

@@ -323,16 +323,22 @@ export function costCell(p, req, groups) {
   } else if (pr.loose) { main.push(`${pr.loose.amt}${pr.loose.month ? " a month" : ""} starting price`); note.push("Its page does not say for which kind of care."); }
   else { posted = false; main.push(pr.none || kinds.length > 1 ? "No price posted" : `No ${kinds[0]} price posted`); note.push("Ask for a written quote."); }
   if (pr.tail && posted) note.push(pr.tail + ".");
-  let tag = "";
-  if (req.care !== "unsure" && BUDGET[req.budget]) for (const w of ["below", "inside", "above"]) if (groups.some((g) => g.where === w && g.items.some((x) => x.name === p.name))) tag = (w === "inside" ? "In" : cap(w)) + " range";
+  let tag = "", from = "";
+  if (req.care !== "unsure" && BUDGET[req.budget]) for (const w of ["below", "inside", "above"]) {
+    const hit = groups.filter((g) => g.where === w).flatMap((g) => g.items).find((x) => x.name === p.name);
+    if (hit) { tag = (w === "inside" ? "In" : cap(w)) + " range"; if (w === "inside") from = hit.from; }
+  }
   /* Where two kinds of care are shown, each note names its kind, so a note stays beside its own price (reader check, 30 Dec 2026). */
   const notes = [...new Set(note)];
-  return { main, note: notes, tag, posted, mine: mine.length > 0 };
+  return { main, note: notes, tag, from, posted, mine: mine.length > 0 };
 }
 
 
 /* The finding the list and the page show first, from the rows of costCell (30 Dec 2026, ACQ-2056 and ACQ-2057). A
-   price printed without its kind of care is not counted as a price of the kind asked about (release check, 30 Dec 2026). */
+   price printed without its kind of care is not counted as a price of the kind asked about (release check, 30 Dec 2026).
+   With one or two places inside the range, it names them with the starting price the answer gives for them, by the
+   note's own rule: never when one of them is Westminster Place or a place marked same_operator (a cell's `own`); then
+   the count alone (30 Dec 2026, ACQ-2066). */
 export function finding(cells, req, n) {
   const kind = req.care === "unsure" ? "" : CARE[req.care], k = kind ? kind + " " : "", band = BUDGET[req.budget];
   const posted = cells.filter((c) => c.posted).length;
@@ -340,7 +346,8 @@ export function finding(cells, req, n) {
     let head, sup = "";
     if (n === 1) head = posted ? "This community posts a starting price." : `This community posts no ${k}price online.`;
     else if (band && kind && posted) {
-      head = inside ? `${cap(num(inside))} of the ${num(n)} ${inside === 1 ? "posts" : "post"} a starting price inside your range.` : `None of the ${num(n)} posts a starting price inside your range.`;
+      const ins = cells.filter((c) => /^In /.test(c.tag)), name = ins.length <= 2 && ins.every((c) => c.from && !c.own);
+      head = inside ? `${cap(num(inside))} of the ${num(n)} ${inside === 1 ? "posts" : "post"} a starting price inside your range${name ? ": " + join(ins.map((c) => `${c.name} (from ${c.from})`)) : ""}.` : `None of the ${num(n)} posts a starting price inside your range.`;
       sup = !(n - pk) ? "" : pk ? `${cap(num(pk))} ${pk === 1 ? "posts" : "post"} ${an(kind)} ${k}price; for the other ${num(n - pk)} you have to ask. ` : `None posts ${an(kind)} ${k}price, so ask each one. `;
     } else { head = pk ? `We found ${k}starting prices on ${pk === n ? (n === 2 ? "both" : "all " + num(n)) : num(pk) + " of the " + num(n)} sites.` : `None of the ${num(n)} posts ${an(kind)} ${k}price online.`; sup = pk && n - pk ? `For the other ${num(n - pk)} you have to ask. ` : ""; }
     sup += "Starting prices are not the full cost: ask each for a written monthly total that includes care, plus any fees due before move-in.";
@@ -370,9 +377,9 @@ export const NOTE_WORDS = { min: 50, max: 80 };
 const an = (w) => (/^[aeiou]/i.test(w || "") ? "an" : "a");
 export const TRUST = "Nothing here is a recommendation, no place pays to be listed, and your request was passed to no community.";
 /* The later message, sent once and only to whoever ticked the box, in about two weeks. */
-export const FOLLOW_UP = "Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and allowed one later "
-  + "message. This is it. Did the list help? One word is enough: VISITED, CHOSE, LOOKING or STOPPED. If something was missing or "
-  + "wrong, a line about it helps the next family. Nothing else is sent unless you reply, and your reply goes to no community.";
+export const FOLLOW_UP = "Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and said I "
+  + "could write to you once, so this is that one message. Did the list help? One word is enough: VISITED, CHOSE, LOOKING "
+  + "or STOPPED. If something was missing or wrong, a line about it helps the next family. Nothing else is sent unless you reply, and your reply goes to no community.";
 export function followUpText() {
   return FOLLOW_UP + "\n\n" + DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide\n";
 }
@@ -499,7 +506,8 @@ export function pageHtml(places, req, made) {
   const own = ' data-own-site target="_blank" rel="noopener"';
   const out = [];
   if (n) {
-    const cells = listed.map((p) => ({ name: p.name, town: p.town, phone: val(p, "Phone"), ...costCell(p, req, groups) }));
+    const ownOp = (name) => name === "Westminster Place" || !!(places.find((x) => x.name === name) || {}).same_operator;
+    const cells = listed.map((p) => ({ name: p.name, town: p.town, phone: val(p, "Phone"), own: ownOp(p.name), ...costCell(p, req, groups) }));
     const pt = [...new Set(listed.map((p) => p.town))];
     out.push(`<p class="ha__count">${esc(cap(num(n)))} ${n === 1 ? "community" : "communities"} in ${esc(num(pt.length))} ${pt.length === 1 ? "town" : "towns"}${n > 1 ? ", listed by town and then by name" : ""}. Tap a phone number to call.</p>`);
     const { head, sup } = finding(cells, req, n);

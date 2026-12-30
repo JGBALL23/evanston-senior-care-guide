@@ -88,7 +88,11 @@ function fonts() {
 export const fontsFound = () => (fonts().match(/@font-face/g) || []).length;
 
 /* One row for each listed place: what the summary table shows. */
-export function rows(b) { return b.listed.map((p) => ({ name: p.name, town: p.town, phone: val(p, "Phone"), ...costCell(p, b.req, b.groups) })); }
+/* `own` marks Westminster Place and a place marked same_operator, which the finding never names (30 Dec 2026, ACQ-2066). */
+export function rows(b) {
+  const own = (name) => name === "Westminster Place" || !!(PLACES.find((x) => x.name === name) || {}).same_operator;
+  return b.listed.map((p) => ({ name: p.name, town: p.town, phone: val(p, "Phone"), own: own(p.name), ...costCell(p, b.req, b.groups) }));
+}
 
 export function html(b, opt = {}) {
   const { made, req, today, listed } = b, secs = made.secs.filter((s) => !s.mail), n = listed.length;
