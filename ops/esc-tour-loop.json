@@ -785,26 +785,6 @@
    "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
    "done_when": "A pull request whose note() gives, for the six requests of the file, its six examples word for word, or whose release check names each difference and why it is better for the reader; tools/test_find_help.mjs green; the walk's pictures.",
    "found_utc": "2026-12-30T20:00Z"
-  },
-  {
-   "id": "ACQ-2079",
-   "title": "'PENDING HFS': THE WORDS FAMILIES TYPE ARE NOT IN THE TITLE. Search Console (Make read 30 Dec 18:41Z, period 30 Nov-27 Dec): query 'pending hfs' 26 showings, 0 clicks, position 5.7; the page /guides/illinois-medicaid-pending-nursing-home/ 91 showings, 0 clicks, position 9.0. Its title ('Medicaid Pending in an Illinois Nursing Home: Who Pays, How Long') and description name HFS only in the description's second half. In a clone of main: put the agency's short name into the title and the description's first words where it reads naturally (e.g. 'Medicaid Pending (HFS) in an Illinois Nursing Home: ...'), same facts, no new claims; LIBRARY DATE rule (listed) if the reviewed date moves; the suites; one small review pull request with the before-numbers in its body; independent reader before it ships.",
-   "task": "As the title says.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:pending-hfs-title",
-   "evidence": "cloud.json scoreboard.search_console_queries and _pages, read_utc 2026-12-30T18:41Z (Make); live title and description read 30 Dec 2026 by curl",
-   "expected_tour_acquisition_value": "Clicks from families whose parent is already in a nursing home waiting on Medicaid (decision stage); measured at the first read with a period that ends 28 days after merge: clicks and CTR for 'pending hfs' and the page.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review pull request changing only the title and description of that guide, suites green, reader-verified; or the verdict that the snippet already answers the query, with the reason.",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-30T20:39Z"
   }
  ],
  "completed": [
@@ -53633,6 +53613,36 @@
    },
    "done_utc": "2026-12-30T20:39Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2079",
+   "title": "'PENDING HFS': THE WORDS FAMILIES TYPE ARE NOT IN THE TITLE. Search Console (Make read 30 Dec 18:41Z, period 30 Nov-27 Dec): query 'pending hfs' 26 showings, 0 clicks, position 5.7; the page /guides/illinois-medicaid-pending-nursing-home/ 91 showings, 0 clicks, position 9.0. Its title ('Medicaid Pending in an Illinois Nursing Home: Who Pays, How Long') and description name HFS only in the description's second half. In a clone of main: put the agency's short name into the title and the description's first words where it reads naturally (e.g. 'Medicaid Pending (HFS) in an Illinois Nursing Home: ...'), same facts, no new claims; LIBRARY DATE rule (listed) if the reviewed date moves; the suites; one small review pull request with the before-numbers in its body; independent reader before it ships.",
+   "task": "As the title says.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:pending-hfs-title",
+   "evidence": "cloud.json scoreboard.search_console_queries and _pages, read_utc 2026-12-30T18:41Z (Make); live title and description read 30 Dec 2026 by curl",
+   "expected_tour_acquisition_value": "Clicks from families whose parent is already in a nursing home waiting on Medicaid (decision stage); measured at the first read with a period that ends 28 days after merge: clicks and CTR for 'pending hfs' and the page.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request changing only the title and description of that guide, suites green, reader-verified; or the verdict that the snippet already answers the query, with the reason.",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-30T20:39Z",
+   "result": "Verdict, no change. The page's description was changed on 25 Dec (ACQ-1650, PR #497, merged 25 Dec 15:33Z) as one change per page for the 28-day test of play TITLES-QUERY-WORDS. A second change to the title before that read would make neither measurable. 'pending hfs' (26 showings, position 5.7, 0 clicks; page 91/0/9.0 against the baseline of 34/0/14.3, in a period ending only 2 days after the merge) is recorded as evidence in the ledger entry. Reopen: if the read whose period ends on or after 22 Jan 2027 still shows 0 clicks for 'pending hfs' at a position of 10 or better, put HFS into the title. Ledger TITLES-QUERY-WORDS updated: both PRs live, blocked_by cleared, next step dated.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ledger TITLES-QUERY-WORDS"
+   },
+   "verdicts": [
+    "watch: pending-hfs title until the read ending >= 22 Jan 2027"
+   ],
+   "done_utc": "2026-12-30T20:40Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -53643,7 +53653,7 @@
   "picked": "none (0 ready)",
   "why": "Worked: local-seo look (page one is national directories; price page live since 29 Dec, measured at 6 Jan read), Lake Forest llms.txt omission checked (by design); stopped: no-worthwhile-work; resume: 6 Jan read or a merge"
  },
- "last_verified_action": "ACQ-2078 done 2026-12-30T20:39Z: Since #603 the generator (tools/build_records.py 485-489) has kept a place's contact page from data/help-places.json when its record cites only the bare home p…",
+ "last_verified_action": "ACQ-2079 done 2026-12-30T20:40Z: Verdict, no change. The page's description was changed on 25 Dec (ACQ-1650, PR #497, merged 25 Dec 15:33Z) as one change per page for the 28-day test of play T…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54759,20 +54769,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb5Zib7nmJxGGtqpYF",
-   "utc": "2026-12-30T20:39Z",
+   "utc": "2026-12-30T20:40Z",
    "since_utc": "2026-12-30T20:27Z",
    "stock_ready_start": 68,
    "time_s": {
     "monitor": 239,
-    "tasks": 486,
+    "tasks": 527,
     "planning": 33
    },
-   "mark_utc": "2026-12-30T20:39:38Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-30T20:40:19Z",
+   "productive_min": 5,
    "deliverables": [
     "verification:controller/package/live_check",
     "pr:619",
-    "pr:620"
+    "pr:620",
+    "verdict:ledger TITLES-QUERY-WORDS"
    ]
   },
   "monitor": {

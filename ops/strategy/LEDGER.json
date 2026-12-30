@@ -1579,26 +1579,26 @@
    "status": "running",
    "hypothesis": "A page already on the first or second results page wins clicks when its title carries the words of the search, or its description the answer.",
    "tried": "24 Dec 2026 (ACQ-1632, cse_014eaiSf3scpLm3ecZUYqzhj): five pages, one change each, PR #492 (a309600). Baseline Search Console 23 Nov-20 Dec: skokie-who-to-call 10 impr 0 clicks 11.5; senior-transportation-evanston 10/0/8.7; medication-help 51/1/6.5; come-and-go 31/0/7.1; must-provide 27/0/7.6. 25 Dec 2026 (ACQ-1650, cse_014eaiScrJYie3ruGcqUqrth): second pass, seven pages, PR #497 (698764c, c323503). Baseline 28 days to 20 Dec: doctors 14/0/6.4; ombudsman 18/0/10.3; medicaid-pending 34/0/14.3; estate-recovery 120/1/8.6; no-family 7/0/4.0; complaint 244/1/28.0; benefit-access 518/5/18.7.",
-   "result": "Not live yet.",
+   "result": "Live since 25 Dec 2026. Interim read (Make, period 30 Nov-27 Dec, only 3 days after the merges, so not yet a test): medicaid-pending 91/0/9.0 (baseline 34/0/14.3); estate-recovery 104/1/8.4; complaint 416/1/27.6; benefit-access 568/2/19.7; ombudsman 78/1/10.5; medication-help 94/1/7.4; come-and-go 55/0/14.2; must-provide 65/0/11.9; senior-transportation 32/1/10.4.",
    "why": "ops/research/audience-and-channels-2026-12-24.md section 4: directories hold the head terms; clicks in 60 days can come from pages at 4 to 30.",
    "unknown": "Whether one change moves click-through at these impression counts (10 to 51 in 28 days).",
    "reopen_when": "Running.",
    "sources": "PR #492",
    "volume": {
     "attempt": "One title or description change on one page already at 4 to 30, read 28 days later.",
-    "now": "12 pages in PRs #492 (5) and #497 (7), neither merged.",
+    "now": "12 pages live: #492 (5) merged 25 Dec 00:16Z, #497 (7) merged 25 Dec 15:33Z (gh api, read 30 Dec).",
     "result": "None yet.",
     "ceiling": {
-     "what": "#492 is merged (package 495, 25 Dec). The second pass (#497) waits for its reader and the next package, which the supervising session merges. Then: the number of pages at 4 to 30 whose title lacks the search words.",
-     "held_by": "operator"
+     "what": "Both passes are live. More attempts need pages at 4 to 30 whose titles lack the search words; the read of 30 Dec adds one: 'pending hfs' (26 showings, position 5.7, 0 clicks) on medicaid-pending, which is already in this test (ACQ-2079: no second change before the read).",
+     "held_by": "worker"
     },
     "ten_times": "Ten times needs Search Console query-by-page data for each page (the Make read gives queries and pages separately).",
     "scale_when": "At least two of the five pages gain clicks in the 28 days after merge at similar impressions.",
     "stop_when": "No page gains a click in 28 days: revert a309600.",
-    "next_step": "Read the twelve pages' clicks and positions in the first Search Console read 28 days after each merge. Undo: git revert a309600; git revert c323503 698764c.",
+    "next_step": "Worker: at the first Make Search Console read whose period ends on or after 22 Jan 2027, read the twelve pages' clicks and positions against the baselines in 'tried'. Undo: git revert a309600; git revert c323503 698764c.",
     "who": "worker",
-    "blocked_by": "PR #492 and #497 merges",
-    "updated_utc": "2026-12-25T00:30Z",
+    "blocked_by": null,
+    "updated_utc": "2026-12-30T20:40Z",
     "changes": [
      {
       "utc": "2026-12-24T22:54Z",
@@ -1631,11 +1631,21 @@
       "keys": [
        "ceiling"
       ]
+     },
+     {
+      "utc": "2026-12-30T20:40Z",
+      "by": "cse_014eaiSb5Zib7nmJxGGtqpYF",
+      "keys": [
+       "blocked_by",
+       "ceiling",
+       "next_step",
+       "now"
+      ]
      }
     ]
    },
-   "updated_utc": "2026-12-25T00:30Z",
-   "updated_by": "cse_014eaiScb9jN1NTRKnTTZEb8",
+   "updated_utc": "2026-12-30T20:40Z",
+   "updated_by": "cse_014eaiSb5Zib7nmJxGGtqpYF",
    "first_utc": "2026-12-24T22:54Z",
    "running_since_utc": "2026-12-24T22:54Z"
   },
