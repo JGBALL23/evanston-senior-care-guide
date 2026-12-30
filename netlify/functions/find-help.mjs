@@ -128,7 +128,7 @@ export function notification(row, made, short = null) {
     "ONE LATER MESSAGE: " + (r.followUp ? "yes, on or after " + words(row.followUpFrom) : "no, not asked for"),
     "",
     made && short ? "The page showed the answer at once. Send the note below by email from the guide's own address, with the complete list attached:"
-      + " make it with node tools/help_list_pdf.mjs '" + short.codes + "' " + row.receivedAt.slice(0, 10) + " (it writes " + short.file + ")."
+      + " make it with node tools/help_list_pdf.mjs '" + short.codes + "' " + short.day + " (it writes " + short.file + ")."
       : made ? "The page showed the answer below at once. Send the same text by email from the guide's own address."
       : "THE PAGE SHOWED NO ANSWER: a record it would use was read more than 31 days ago. Read the records again, make the answer and send it by the day above.",
     "",

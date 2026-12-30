@@ -233,6 +233,10 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     if (JSON.stringify(JSON.parse(b.codes)) !== JSON.stringify({ care, towns: [...towns].sort(), when, budget, pay: ["unsure"], followUp })) bad.push("codes " + id);
   }
   check("the note: 960 choices built, 60 to 100 words before the signature, one question, the required lines", n === 960 && bad.length === 0, `${n} built, words ${minW}-${maxW}; ` + bad.slice(0, 4).join(" | "));
+  {
+    const none = A.note(T, { care: "memory", towns: ["Bannockburn"], when: "soon", budget: "u5", pay: ["medicaid"], followUp: false }, day);
+    check("no place in the towns chosen: the page's summary names the other towns itself", none.summary.some((x) => /other towns this guide covers: [A-Z]/.test(x)) && !none.summary.some((x) => /attached|list below names/.test(x)), none.summary.join(" "));
+  }
   check("a word that ranks or promises fails the test", RANKS.test("This is the best place for your mother.") && RANKS.test("We recommend two of them.") && !RANKS.test("There are 4 State-licensed places for assisted living in Evanston."));
   check("the later message is word for word, with the default line and the signature", A.followUpText().startsWith("Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and allowed one later message. This is it. Did the list help? One word is enough: VISITED, CHOSE, LOOKING or STOPPED.")
     && A.followUpText().includes("your reply goes to no community.\n\n" + A.DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide"));
@@ -241,6 +245,7 @@ check("due by the end of the next working day, weekends and holidays skipped", F
   if (live) {
     const t = mails[0].text, nt = A.note(T, { ...base, followUp: true }, F.chicagoDay(Date.now()));
     check("the mailbox gets the note under 'the answer', the file to attach and the choices as codes", t.includes("----- the answer -----") && t.includes("Attach: Your-senior-living-list-") && /CODES: \{"care":/.test(t) && t.includes(nt.lead) && !t.includes("ASK EACH ONE FIRST") && t.includes("node tools/help_list_pdf.mjs '"));
+    check("the document is made for the Chicago day of the note and its file", t.includes("node tools/help_list_pdf.mjs '" + nt.codes + "' " + F.chicagoDay(Date.now()) + " (it writes " + nt.file + ")") && nt.day === F.chicagoDay(Date.now()));
     check("the codes hold the choices and nothing of the person", !/family@|reference|[0-9A-F]{6}"/.test(t.match(/CODES: (.*)/)[1]));
     check("asked for, the later message is in the mail with its day", t.includes("----- the later message, on or after ") && t.includes(A.FOLLOW_UP));
     check("the page gets the same summary first", Array.isArray(r.answer.summary) && r.answer.summary.length >= 2 && r.answer.summary.every((x) => nt.lead.includes(x.replace("The list below", "The attached list").replace("the list below names", "the attached page names"))));

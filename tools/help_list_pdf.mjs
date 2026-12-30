@@ -11,12 +11,13 @@
    nothing and exits 3, and the answer is made by hand, as the notification says.
 
    Use, from the repository root:
-     node tools/help_list_pdf.mjs '<codes>' [YYYY-MM-DD] [OUTDIR]       (default: today in Chicago, the current folder)
+     node tools/help_list_pdf.mjs '<codes>' [YYYY-MM-DD] [OUTDIR]       (default: today in Chicago, the system's temporary folder)
    It prints the file it wrote and the note's subject. Exit 0 written, 2 the codes are not a request, 3 refused.
 */
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
+/* The day passed is the Chicago day of the request, as the notification gives it: the note, its file name and the answer use it. */
 import { answer, note, fits, join, words, Stop, TOWNS, CARE, WHEN, BUDGET, PAY } from "../netlify/functions/help-answer.mjs";
 import { PLACES } from "../netlify/functions/help-places.mjs";
 
@@ -109,7 +110,7 @@ const chicagoToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "America
 if (process.argv[1] && process.argv[1].endsWith("help_list_pdf.mjs")) {
   let req;
   try { req = request(process.argv[2]); } catch (e) { console.error("help_list_pdf: " + e.message); process.exit(2); }
-  const today = process.argv[3] || chicagoToday(), outdir = process.argv[4] || ".";
+  const today = process.argv[3] || chicagoToday(), outdir = process.argv[4] || (await import("node:os")).tmpdir();
   if (!/^\d{4}-\d\d-\d\d$/.test(today)) { console.error("help_list_pdf: the day is YYYY-MM-DD"); process.exit(2); }
   let b;
   try { b = build(req, today); } catch (e) {

@@ -392,7 +392,7 @@ export function note(places, req, today, made = answer(places, req, today)) {
       s.push(names.size ? (band ? `Of these, ${num(names.size)} print${names.size === 1 ? "s" : ""} a starting price; the list sets each against the range you gave.` : `Of these, ${num(names.size)} print${names.size === 1 ? "s" : ""} a starting price; for the others you have to ask.`)
         : "None prints a starting price, so that has to be asked.");
     }
-    s.push(n === 1 ? "The attached page has its address, phone, printed price, license and last State inspection." : `The attached list has all ${n}, each with address, phone, printed price, license and last State inspection.`);
+    s.push(n === 1 ? "The attached page has its address, phone, printed price, license and last State inspection." : `The attached list has ${n === 2 ? "both" : "all " + n}, each with address, phone, printed price, license and last State inspection.`);
     s.push(ASK[req.when]);
     return s;
   };
@@ -409,6 +409,10 @@ export function note(places, req, today, made = answer(places, req, today)) {
   const text = lead + "\n\n" + sign.join("\n") + "\n\n" + [reply, TRUST].concat(fine).join("\n\n") + "\n";
   /* The summary the page shows first: the note's own sentences of fact, without the greeting, the first sentence (it
      speaks as a letter) and the question (the page has no one to reply to). */
-  const summary = sent.slice(1, -1).map((t) => t.replace(/^The attached (list|page)/, "The list below").replace(/the attached page names/, "the list below names"));
-  return { subject, lead, text, leadWords: wordCount(lead), words: wordCount(text), used, file: listFile(today), groups, summary, codes: codes(req) };
+  /* With no place in the towns chosen, the page's list names no other town, so the summary names them itself
+     (release check of 30 Dec 2026). */
+  const others = TOWNS.filter((t) => !towns.includes(t) && places.some((p) => p.town === t && fits(p, req.care)));
+  const summary = sent.slice(1, -1).map((t) => t.replace(/^The attached (list|page)/, "The list below")
+    .replace(/, and the attached page names (that town|those towns)\.$/, `: ${join(others)}.`));
+  return { subject, lead, text, leadWords: wordCount(lead), words: wordCount(text), used, file: listFile(today), day: today, groups, summary, codes: codes(req) };
 }
