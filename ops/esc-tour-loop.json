@@ -53891,9 +53891,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaod1ZKc97DZhSXZ1H",
-   "utc": "2026-12-30T02:57Z",
+   "utc": "2026-12-30T02:58Z",
    "since_utc": "2026-12-30T02:57Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "productive_min": 1,
+   "time_s": {
+    "lab: nothing found": 53
+   },
+   "mark_utc": "2026-12-30T02:57:53Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -87703,10 +87708,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-29T16:17Z",
-     "run": "cse_014eaiSbu8vaMxhJVjGDp2hE",
+     "last_utc": "2026-12-30T02:57Z",
+     "run": "cse_014eaiSaod1ZKc97DZhSXZ1H",
      "project": null,
-     "result": "Lens assets, 29 Dec 2026, from the Search Console payload of this session's firing (period 23 Nov-20 Dec, pages and queries) and live reads of 9 guides. (1) Pages inside the top 10 with no click: 13 statewide guides at average position 4 to 10 with 13 to 50 impressions each (about 330 in all, 0 clicks; e.g. parent-unsafe-driving 50 at 5.9, bed-hold 28 at 6.5, come-and-go 31 at 7.1). FACT: a page's average position mixes many queries, so the counts per page are too small to blame a title; HYPOTHESIS only. The test of titles that carry the query words is already running (play TITLES-QUERY-WORDS…",
+     "result": "Lens assets, second question (pages inside Google's top 10 with no clicks: is the title or description the cause?). Source opened this session: the live pages on evanstonseniorcareguide.com (curl, 30 Dec 2026) and the Search Console numbers already on record for 23 Nov to 20 Dec 2026 (the read in the start payload is the same read as ops/research/gsc-2026-12-23-make.md; no new period). Nine pages at positions 5.9 to 9.3 with 14 to 50 impressions and 0 clicks were checked: unsafe-driving report, come-and-go, night staffing, camera in room, bed-hold, what assisted living must provide, hospice i…",
      "marker": null
     },
     "benchmarks": {
@@ -87823,6 +87828,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T02:57Z",
+     "run": "cse_014eaiSaod1ZKc97DZhSXZ1H",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens assets, second question (pages inside Google's top 10 with no clicks: is the title or description the cause?). Source opened this session: the live pages on evanstonseniorcareguide.com (curl, 30 Dec 2026) and the Search Console numbers already on record for 23 Nov to 20 Dec 2026 (the read in the start payload is the same read as ops/research/gsc-2026-12-23-make.md; no new period). Nine pages at positions 5.9 to 9.3 with 14 to 50 impressions and 0 clicks were checked: unsafe-driving report, come-and-go, night staffing, camera in room, bed-hold, what assisted living must provide, hospice in assisted living, doctors, pets. FACT: every title states the family's question with Illinois in it, and every description answers it in its first clause with a rule or a date; none is truncated in a way that hides the answer, none is generic. HYPOTHESIS: zero clicks here is sample size, not wording: at about 3% expected click rate for places 6 to 9, 14 to 50 impressions give 0.4 to 1.5 expected clicks each, so 0 is within chance. Verdict: empty sprint, no rewrite worth a pull request. Reopens when a Search Console read whose period ends after 27 Dec shows one of these pages at 100 or more impressions in the top 10 with 0 clicks."
+    },
     {
      "utc": "2026-12-30T02:28Z",
      "run": "cse_014eaiSfCQ5kSsXQsig3m94f",
@@ -88549,18 +88566,6 @@
      "minutes": 0,
      "quick": true,
      "result": "LENS search-demand, 27 Dec 2026 (cse_014eaiSazvekUNpjviqqTAfb). Sources read today: this launch's Search Console payload (read 23 Dec, period 23 Nov-20 Dec); scoreboard read on file (25 Nov-22 Dec); web search results pages for 'Illinois nursing home pre-admission screening PAS OBRA' (dhs.state.il.us, hfs.illinois.gov, ilga.gov, regulations.justia.com, team-iha.org) and 'idph complaint lookup nursing home illinois' (idph.illinois.gov, dph.illinois.gov, cms.gov, illinoislegalaid.org, brevy.com). Candidates weighed: (1) /guides/illinois-nursing-home-preadmission-screening/ 250 impr, place 11.5, 3 clicks: closest page to page one; already in the PJ30 set, interim numbers logged; first results are state agency and Admin Code pages, a page change now would disturb a reading under way: covered. (2) /guides/illinois-care-facility-complaint/ 244 impr place 28, 'idph complaint lookup' 13 at 20.6: results are IDPH's own pages and one directory; statewide, SEARCH-STATEWIDE failed-hypothesis for tours: covered. (3) fide-snp, va-caregiver, benefit-access, Medicare-pays clusters: national/statewide, restructured and in measurement (PJ30): covered. (4) Local decision cluster (assisted living cost / memory care / nursing home + Evanston, place 60-90): held by owner line D and ACQ-1840/1842 (due 27 Dec 15:30Z, 3 Jan). Verdict: no project; every cluster with real impressions is covered by a live project or held by the owner; the next fact is the Search Console read whose period ends after 27 Dec."
-    },
-    {
-     "utc": "2026-12-27T00:00Z",
-     "run": "cse_014eaiSdbki4th9wezL3tLtG",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, lens markets, 27 Dec 2026 (cse_014eaiSdbki4th9wezL3tLtG). Own narrowing, not tested before on this lens: families of an older parent who is a Holocaust survivor (Skokie, West Rogers Park, Evanston) at the point of moving to assisted living or a nursing home, with the question of what reparations do to Medicaid. Sources read today: cje.net/holocaustcommunityservices (Holocaust Community Services, CJE SeniorLife with the Jewish Federation: about 1,700 Chicagoland survivors aged 79 to 103, more than 90% from the former Soviet Union; financial help for food, medication and home care after an assessment, reparations assistance, transportation; 773-508-1004); SSA POMS SI 01130.610 (payments to victims of Nazi persecution excluded from income and resources, P.L. 103-286, rev. 12/12/2014); govinfo/house.gov text of P.L. 103-286 (search result: disregarded for every needs-based federal or federally assisted program); juf.org guide entry for HCS; dhs.state.il.us PM 08-04-04-v (503 today) and ilga.gov Title 89 Part 120 (403 today): the Illinois medical rule could not be read. Candidates weighed: (1) a statewide guide 'parent is a Holocaust survivor: paying for care in Illinois': the need is already answered by a dedicated local office with case managers in the family's language, no search in the Search Console read of 23 Dec touches it, and its central Illinois Medicaid claim cannot be cited from an Illinois source today: not built. (2) one sourced sentence in illinois-medicaid-long-term-care on the P.L. 103-286 exclusion with the HCS referral: worth it only with the Illinois rule read; reopen when ilga.gov Part 120.335 or the HFS manual is readable. (3) outreach to HCS: CJE is already in the contacted pool (fallback log 17 Dec). Verdict: empty sprint, no project; reopen on a readable Illinois rule or a survivor-related search in a Search Console read."
     }
    ],
    "lenses": [
@@ -88731,9 +88736,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 8,
+    "empty_streak": 9,
     "empty_minutes": 4,
-    "last_utc": "2026-12-30T02:28Z",
+    "last_utc": "2026-12-30T02:57Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
