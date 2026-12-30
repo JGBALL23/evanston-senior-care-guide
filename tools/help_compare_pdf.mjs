@@ -59,6 +59,7 @@ export const LIMITS = { places: [2, 5], points: [1, 4] };
 const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const val = (p, k) => ((p.lines.find((l) => l.k === k) || {}).v || "");
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const short = (d) => d.replace(/^([A-Z][a-z]{2})[a-z]* /, "$1 ");
 const usDate = (d) => { const m = String(d).match(/^(\d{1,2}) ([A-Z][a-z]+) (\d{4})$/); return m ? `${m[2]} ${+m[1]}, ${m[3]}` : d; };
 
 /* The record page's data for a listed place, found by the link the answer itself gives to its record page. */
@@ -100,8 +101,8 @@ export function cell(point, p, b) {
     const rec = recordOf(p);
     if (rec) {
       const v = rec.r.visits, plans = v.filter((x) => x.posted.includes("plan")).map((x) => usDate(x.ended));
-      out.push(`${v.length} State ${v.length === 1 ? "visit" : "visits"} listed since ${usDate(rec.from)} on the guide's record page`);
-      out.push(plans.length ? `Plan of correction posted: ${join(plans)}` : "No plan of correction posted");
+      /* One line, so that five columns still print on one page (release check of ACQ-2071). */
+      out.push(`${v.length} State ${v.length === 1 ? "visit" : "visits"} since ${usDate(rec.from)} on the guide's record page; ${plans.length ? `plan of correction posted: ${join(plans.map(short))}` : "no plan of correction posted"}.`);
     }
     return out.length ? out : null;
   }

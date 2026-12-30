@@ -58,10 +58,10 @@ for (const [x, y] of pairs) for (const care of ["unsure", "assisted"]) {
         const dated = p.lines.find((l) => l.k === "Last yearly State inspection").v.split(". ")[0];
         if (/\d{4}/.test(dated) ? c[0] !== dated : /\d{4}/.test(c[0]) && !/since/.test(c[0])) bad.push("inspection date not the answer's " + id);
         const rec = C.recordOf(p);
-        if (rec && !c.some((t) => t.startsWith(`${rec.r.visits.length} State visit`))) bad.push("visits not the record page's " + id);
+        if (rec && !c.some((t) => t.startsWith(`${rec.r.visits.length} State visit`) || t.startsWith(`${rec.r.visits.length} State visits`))) bad.push("visits not the record page's " + id);
         if (rec && !c.some((t) => /plan of correction/i.test(t))) bad.push("plans of correction missing " + id);
         if (rec) { const plans = rec.r.visits.filter((v) => v.posted.includes("plan")).length; const line = c.find((t) => /plan of correction/i.test(t)) || "";
-          if (plans ? (line.match(/\d{4}/g) || []).length !== plans : line !== "No plan of correction posted") bad.push("plan dates not the record's " + id); }
+          if (plans ? ((line.split("plan of correction posted:")[1] || "").match(/\d{4}/g) || []).length !== plans : !/; no plan of correction posted\.$/.test(line)) bad.push("plan dates not the record's " + id); }
       }
     });
     const text = un(h);
@@ -98,8 +98,15 @@ let chromium = null; try { ({ chromium } = createRequire(import.meta.url)("playw
 if (!chromium) console.log("SKIP  the page checks: playwright is not installed here");
 else {
   const browser = await chromium.launch();
-  const wide = C.sheet({ ...req, towns: A.TOWNS, care: "unsure", budget: "unsure" }, T.slice(0, 5).map((p) => p.name), ["price", "status", "inspection", "size"], day, T);
-  for (const [label, s] of [["five places, four points", wide], ["two places, four points", C.sheet(req, ev.slice(0, 2), ["price", "license", "inspection", "contact"], day, T)]]) {
+  /* The widest sheets: the five places whose cells are longest on the four longest points, and a set the release check
+     found (release check of ACQ-2071: the first five in the data were not the worst case). */
+  const all = { ...req, towns: A.TOWNS, care: "unsure", budget: "unsure" }, P4 = ["price", "status", "inspection", "size"];
+  const full = C.sheet(all, T.slice(0, 5).map((p) => p.name), P4, day, T).b.listed;
+  const len = (p) => P4.map((k) => (C.cell(k, p, C.sheet(all, [p.name, full.find((q) => q.name !== p.name).name], P4, day, T).b) || [C.ASK[k]]).join(" ").length).reduce((a, x) => a + x, 0);
+  const longest = [...full].sort((a, b) => len(b) - len(a)).slice(0, 5).map((p) => p.name);
+  const wide = C.sheet(all, longest, P4, day, T);
+  const found = C.sheet({ care: "unsure", towns: ["Evanston", "Glenview"], when: "soon", budget: "unsure", pay: ["own"], followUp: false }, ["The Mather", "Trulee Evanston", "Westminster Place", "Emerald Place", "Arbor Terrace Glenview"], P4, day, T);
+  for (const [label, s] of [["five places, four points, the longest cells", wide], ["five places, four points, the release check's set", found], ["two places, four points", C.sheet(req, ev.slice(0, 2), ["price", "license", "inspection", "contact"], day, T)]]) {
     const page = await browser.newPage(); await page.setContent(C.html(s), { waitUntil: "load" });
     const buf = await page.pdf({ format: "Letter", printBackground: true, preferCSSPageSize: true });
     check(`one page as a PDF: ${label}`, (buf.toString("latin1").match(/\/Type\s*\/Page\b/g) || []).length === 1);
