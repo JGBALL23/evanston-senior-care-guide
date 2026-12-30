@@ -2447,9 +2447,17 @@ if (fs.existsSync(ROUTINE)) {
 /* 25 Dec 2026 (front-door proposal, owner's review): + 6. The page of every
    Evanston community (/senior-living-evanston/) is a sixth page that is not
    a guide and is listed in the sitemap. */
+const TOWN_PAGE_COUNT = (() => {
+  const f = path.join(__dirname, "data", "town-records.json");
+  if (!fs.existsSync(f)) return 0;
+  const d = JSON.parse(read(f));
+  return d.places.length + new Set(d.places.map((p) => p.town)).size;
+})();
 check("sitemap has one url per page",
-  /* 28 Dec 2026: + 8, the request for help (/help/) and the page of printed prices. */
-  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 8 + RECORD_PAGES.length,
+  /* 28 Dec 2026: + 8, the request for help (/help/) and the page of printed prices.
+     28 Dec 2026 (ESCG worker ACQ-1981, draft): + the record pages and town pages of the nine other towns that /help/
+     lists, one per entry of data/town-records.json and one per town (tools/build_towns.py). */
+  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 8 + RECORD_PAGES.length + TOWN_PAGE_COUNT,
   (sitemap.match(/<url>/g) || []).length + " urls for "
     + SLUGS.length + " guides");
 (function forOrganizations() {

@@ -41460,6 +41460,7 @@ def build_sitemap():
     # The record pages of the licensed assisted living places; the date is the
     # day the State's record was read (data/evanston-records.json).
     urls += [(SITE + "/" + p[:-len("index.html")], "0.6", "monthly", "2026-12-28") for p in RECORD_PAGES]
+    urls += [(SITE + "/" + p[:-len("index.html")], "0.6", "monthly", "2026-12-28") for p in TOWN_PAGES]
     # 24 Dec 2026 (ACQ-1626): the page for organizations; its date is the day
     # it was written, and it does not move with the newest guide.
     urls.append((FOR_ORGS_URL, "0.5", "yearly", "2026-12-24"))
@@ -41529,6 +41530,19 @@ RECORD_PAGES = (["senior-living-evanston/%s/index.html" % p["slug"] for p in
                  json.load(io.open("data/evanston-records.json", encoding="utf-8"))["places"]]
                 if os.path.isfile("data/evanston-records.json") else [])
 SHARED_ASSETS += RECORD_PAGES
+# 28 Dec 2026 (private table row recczAAau8nywkepd): the record pages of the licensed assisted living places
+# in the nine other towns that /help/ lists, and one page per town, written by tools/build_towns.py from
+# data/town-records.json.
+def _town_pages():
+    if not os.path.isfile("data/town-records.json"):
+        return []
+    import re as _re
+    d = json.load(io.open("data/town-records.json", encoding="utf-8"))
+    ts = lambda t: "senior-living-" + _re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+    towns = sorted({p["town"] for p in d["places"]})
+    return ["%s/index.html" % ts(t) for t in towns] + ["%s/%s/index.html" % (ts(p["town"]), p["slug"]) for p in d["places"]]
+TOWN_PAGES = _town_pages()
+SHARED_ASSETS += TOWN_PAGES
 
 
 def write_pay_plan_figures():
