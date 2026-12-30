@@ -862,6 +862,42 @@
    "not_before_utc": "2026-12-31T15:00Z",
    "waiting_for": "#603 merged into main (both #603 and #606 are open; #606 is mergeable with main as it stands, its only collision is with #603's change to the same Lincolnwood Place page). A cut from today's main would carry the same collision, so the re-cut is made from main once #603 is in it.",
    "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
+  },
+  {
+   "id": "ACQ-2065",
+   "task": "BEFORE 1 JANUARY 2027: THE MONTHS OF MEDICAID COVERAGE BEFORE AN APPLICATION. Two live guides quote HFS 591, 'you may qualify for medical benefits to cover up to three months before the month you apply' (build-guides.py: the incontinence-supplies guide, added in package #607, and one older guide near line 10263; search the whole source for 'three months before'). The new-year guide quotes HFS's page on the federal changes: 'Beginning January 2027, Medicaid will only provide two months of retroactive coverage to eligible people at application instead of three months.' Both are word for word from their sources today, and from 1 January the first misleads when it stands alone. In every place that gives the three months: add HFS's sentence on January 2027 beside it, word for word with its link, and say plainly which applies to an application made in January or later; read HFS's page again that hour for anything it says about who gets one month. One pull request with its reader check, in the cut of 31 December, so that it is live before 1 January.",
+   "workstream": "acquisition",
+   "lane": "accuracy",
+   "source": "followup",
+   "key": "medicaid-lookback-2027-20261230",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "merge review of #607, 30 Dec 2026 (review comment 8226173723): both quotations matched their sources by a fetch of that hour",
+   "expected_tour_acquisition_value": "A family that applies in January is not told a rule that ended in December.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "the pull request is in the cut of 31 Dec 2026 with its reader check; a search of the built site for 'three months before' finds no place without the January 2027 sentence beside it",
+   "found_utc": "2026-12-30T16:03Z"
+  },
+  {
+   "id": "ACQ-2066",
+   "task": "THREE TEXTS A FAMILY SEES, SECOND PASS (from the merge review of #608 to #611, the phone's first screens looked at). Wording and layout only; the form's fields, the consent sentence, the stored consent statement and the privacy notice stay as they are. (1) THE FINDING NAMES WHAT IT COUNTS. On /help/ and in the list the finding says 'One of the seven posts a starting price inside your range' and the reader then has to find the mark, on a phone up to three screens down. Let finding() name the one or two places inside the range with their prices, by the note's own rule and nothing wider: at most two, and none named when one of them is Westminster Place or a place marked same_operator (then the count alone, as now). No order of the table changes. (2) THE FIRST PARAGRAPH OF /help/ is one sentence of 62 words with a condition in its middle. Say it in two or three short sentences a person takes in at a glance: what to do (five short questions and an email address), what shows (every licensed place that fits, with its phone number, its posted starting price and the State's record), and when (on the page at once; by email by the end of the next working day in the rare hour when a record is being read again). Every statement stays true of what the function does. (3) THE ONE LATER MESSAGE (followUpText) has 83 words before its signature and reads like a form ('This is it.'). Bring it inside the note's own limits (NOTE_WORDS) with one question, in the note's voice; keep that it is the one message agreed to, that nothing else is sent unless they reply, that a reply goes to no community, and the default line. Extend tools/test_find_help.mjs for all three; one pull request with its release check, pictures at 390 by 844 in the check.",
+   "workstream": "acquisition",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "help-texts-second-pass-20261230",
+   "priority": 2,
+   "status": "ready",
+   "evidence": "merge review of #608 to #611, 30 Dec 2026 (review comment 8227392760): phone pictures of the form's first screen and of the answer for 7 places",
+   "expected_tour_acquisition_value": "A person who opens /help/ on a phone sees in one glance what it gives, and after sending sees which place meets the range without hunting for it.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "one pull request with its release check: finding() names at most two places inside the range and never one of the two excluded kinds (tested over the 960 choices, on the page and in the list); the first paragraph of /help/ in sentences of at most 25 words, each true of the function; the later message inside NOTE_WORDS with one question and its four assurances; suites green",
+   "found_utc": "2026-12-30T16:31Z"
   }
  ],
  "completed": [
