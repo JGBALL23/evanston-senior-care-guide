@@ -870,6 +870,36 @@
    "done_when": "correction commit in a review pull request against main and 'Corrections verified' in the packet",
    "status": "ready",
    "found_utc": "2026-12-30T00:41Z"
+  },
+  {
+   "id": "ACQ-2037",
+   "task": "Verify the corrections to incontinence-supplies-medicare-medicaid-illinois (commit b931b19 on claude/accuracy-20261230)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:incontinence-supplies-medicare-medicaid-illinois:b931b19",
+   "priority": 1,
+   "evidence": "correction commit b931b19 on claude/accuracy-20261230",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-30T00:50Z"
+  },
+  {
+   "id": "ACQ-2038",
+   "task": "Verify the corrections to new-year-changes-older-parents-illinois (commit d42a525 on claude/accuracy-20261230)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:new-year-changes-older-parents-illinois:d42a525",
+   "priority": 1,
+   "evidence": "correction commit d42a525 on claude/accuracy-20261230",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-30T00:50Z"
   }
  ],
  "completed": [
@@ -53593,9 +53623,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgjnvFqZ9CFxf4eA8",
-   "utc": "2026-12-30T00:43Z",
+   "utc": "2026-12-30T00:54Z",
    "since_utc": "2026-12-30T00:43Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "current": {
+    "what": "ACQ-2037",
+    "since_utc": "2026-12-30T00:50Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -65375,7 +65409,7 @@
     595
    ],
    "batch": null,
-   "accuracy": 594,
+   "accuracy": 601,
    "out": [
     {
      "n": 591,
@@ -65756,8 +65790,10 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     601
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-29T16:45Z",
     "last_plan_result": "29 Dec 16:5xZ crawl of the live site: 200 sitemap URLs all 200, 232 internal link targets all 200, no redirects; robots.txt and /llms.txt 200; Playwright at 390 and 1280 px on /, /help/, /senior-living-prices/, /senior-living-evanston/: no page error, console error or failed request, no sideways sc…",
