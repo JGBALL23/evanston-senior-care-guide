@@ -886,24 +886,6 @@
     "type": "publish_pr",
     "ref": "PR #614"
    }
-  },
-  {
-   "id": "ACQ-2071",
-   "task": "THE OPERATOR'S COMPARISON SHEET, for the person who answers the invitation of task help-offer-visible-20261230. A tool beside tools/help_list_pdf.mjs (tools/help_compare_pdf.mjs): it takes the choices' codes, the names of two to five places from that answer, and up to four points from a fixed list (posted starting price and what its page says it covers; kind of license and program; license status and period; last annual State inspection, and where the guide has a record page the visits and plans of correction listed there; size; address and phone), and writes ONE page in the list's design with those places side by side on those points. Every value comes from netlify/functions/help-answer.mjs, help-places.mjs or the record pages' data; a value that is not published reads 'not published: ask', with the question to ask. Columns in the answer's own order (town, then name); nothing ranked, nothing marked best, no recommendation, no word on openings; the same disclosure lines as the list (the sentence on the shared operator when such a place is among them). It holds nothing of the person but the choices and the points named. It refuses where the generator refuses. With a test over every pair of places and every set of points, and a release check with one page looked at on a phone's width.",
-   "workstream": "acquisition",
-   "lane": "conversion",
-   "source": "followup",
-   "key": "help-compare-sheet-20261230",
-   "priority": 2,
-   "status": "ready",
-   "evidence": "private table row recTNcOuH2qwSq9k1, field 'Next step', point (4)",
-   "expected_tour_acquisition_value": "A person who says what matters most gets one page that sets their places side by side on exactly that, the same day.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "one pull request with the tool, its test and its release check; the supervising session can make a sheet from a notice's codes and a list of names in one command",
-   "found_utc": "2026-12-30T17:24Z"
   }
  ],
  "completed": [
@@ -53377,6 +53359,38 @@
     "ref": "ops/reviews/lake-forest-release.md; PR #600 3a6b1bd1"
    },
    "done_utc": "2026-12-30T17:40Z"
+  },
+  {
+   "id": "ACQ-2071",
+   "task": "THE OPERATOR'S COMPARISON SHEET, for the person who answers the invitation of task help-offer-visible-20261230. A tool beside tools/help_list_pdf.mjs (tools/help_compare_pdf.mjs): it takes the choices' codes, the names of two to five places from that answer, and up to four points from a fixed list (posted starting price and what its page says it covers; kind of license and program; license status and period; last annual State inspection, and where the guide has a record page the visits and plans of correction listed there; size; address and phone), and writes ONE page in the list's design with those places side by side on those points. Every value comes from netlify/functions/help-answer.mjs, help-places.mjs or the record pages' data; a value that is not published reads 'not published: ask', with the question to ask. Columns in the answer's own order (town, then name); nothing ranked, nothing marked best, no recommendation, no word on openings; the same disclosure lines as the list (the sentence on the shared operator when such a place is among them). It holds nothing of the person but the choices and the points named. It refuses where the generator refuses. With a test over every pair of places and every set of points, and a release check with one page looked at on a phone's width.",
+   "workstream": "acquisition",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "help-compare-sheet-20261230",
+   "priority": 2,
+   "status": "done",
+   "evidence": "private table row recTNcOuH2qwSq9k1, field 'Next step', point (4)",
+   "expected_tour_acquisition_value": "A person who says what matters most gets one page that sets their places side by side on exactly that, the same day.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "one pull request with the tool, its test and its release check; the supervising session can make a sheet from a notice's codes and a list of names in one command",
+   "found_utc": "2026-12-30T17:24Z",
+   "result": "PR #615 (review only; head 1d39e15c, cut from main e9ff1689, not stacked on #614): tools/help_compare_pdf.mjs makes one page setting 2 to 5 places of one answer side by side on 1 to 4 fixed points (price, license, status, inspection, size, contact) from the answer, help-places and the record data; 'not published: ask' with the question; nothing ranked; list's disclosure lines and the shared-operator sentence when such a place is a column; refuses as the generator refuses (exit 3); scaled to one page (never below 0.72). One command: node tools/help_compare_pdf.mjs '<codes>' 'A|B' 'price,inspection'. Tests: tools/test_help_compare.mjs 9/0 (253 pairs x 56 point sets; refusals; one page on the widest five-place sets; 390 px). test.js 862/862, check-guides 14740/0, test_find_help 112/0. Release check by a fresh reader over four readings: passes (ops/reviews/help-compare-sheet-20261230.md).",
+   "verdicts": [
+    "Release check: passes"
+   ],
+   "sources": [
+    "PR #615",
+    "ops/reviews/help-compare-sheet-20261230.md"
+   ],
+   "lesson": "A one-page rule needs a test over the worst case, not a fixed sample: the first sample (first five places) hid overflow that longer inspection cells caused.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #615"
+   },
+   "done_utc": "2026-12-30T17:50Z"
   }
  ],
  "blocked": [],
@@ -53387,7 +53401,7 @@
   "picked": "none",
   "why": "Worked: planned publish and build (+0 each), lab look on the path to /help/ (intact on 13 pages) and town search results (directories only); stopped: no-worthwhile-work; resume: Search Console read due 18:13Z"
  },
- "last_verified_action": "ACQ-2069 done 2026-12-30T17:40Z: Building part: comment in tools/build_towns.py corrected to name the per-place form (84b882d1), main e9ff1689 merged (a210c287), rebuilt (3a6b1bd1: only the La…",
+ "last_verified_action": "ACQ-2071 done 2026-12-30T17:50Z: PR #615 (review only; head 1d39e15c, cut from main e9ff1689, not stacked on #614): tools/help_compare_pdf.mjs makes one page setting 2 to 5 places of one answe…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54502,20 +54516,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbJZJJTZMdX13JoJqg",
-   "utc": "2026-12-30T17:45Z",
+   "utc": "2026-12-30T17:50Z",
    "since_utc": "2026-12-30T17:27Z",
    "stock_ready_start": 69,
-   "current": {
-    "what": "ACQ-2071",
-    "since_utc": "2026-12-30T17:35Z"
-   },
    "deliverables": [
-    "verification:ops/reviews/lake-forest-release.md; PR #600 3a6b1bd1"
+    "verification:ops/reviews/lake-forest-release.md; PR #600 3a6b1bd1",
+    "pr:PR #615"
    ],
    "time_s": {
-    "tasks": 1097
+    "tasks": 1173,
+    "planning": 209
    },
-   "mark_utc": "2026-12-30T17:45:17Z"
+   "mark_utc": "2026-12-30T17:50:02Z",
+   "productive_min": 1,
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-30T17:49Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -67373,9 +67390,10 @@
      610,
      611,
      613,
-     614
+     614,
+     615
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T16:56Z",
     "last_plan_result": "Read Netlify for the 24 h to 30 Dec 16:5xZ: the fb-esn-1229 arrivals walk through /help/ (view 3, started 2, email 2, tried 2, saved 2 beacons), which is the request already on record. The elements a conversion change would touch (the finding, the first paragraph, the later message, the email hint)…",
@@ -68020,9 +68038,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-29T18:13Z",
-    "next_check_utc": "2026-12-30T18:13Z",
-    "last_result": "29 Dec 18:1xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is the 24 Dec read (period to 22 Dec). No newer read: nothing new to map. The 30 Dec timer read is ACQ-2006's.",
+    "last_checked_utc": "2026-12-30T17:48Z",
+    "next_check_utc": "2026-12-31T17:48Z",
+    "last_result": "30 Dec 17:4xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is still the 24 Dec read (period to 22 Dec). No newer read: nothing new to map; the next read is ACQ-2006's.",
     "last_added": 0
    },
    {
@@ -68133,6 +68151,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-30T17:48Z search-console +0: 30 Dec 17:4xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is still the 24 Dec read (period t…",
    "2026-12-30T13:34Z asset-gaps +0: 30 Dec 13:4xZ: no Search Console read newer than the 23-24 Dec one, which the 02:0xZ pass already matched to live pages. Fresh check of the towns /help/ serves…",
    "2026-12-30T13:33Z operator-next +0: 30 Dec 13:3xZ: re-read growth.json (49 items ready and dated on or before today) and state.json posts; every linked page answers 200, /help/ and the price-shee…",
    "2026-12-30T13:31Z live-accuracy +0: 30 Dec 13:3xZ: quotecheck --all on main d29902f: 188 guides, 3,441 quotations, 3,391 FOUND, 2 NEAR MATCH, 48 NOT FOUND in 22 guides. Every NOT FOUND traced to …",
@@ -68191,8 +68210,7 @@
    "2026-12-25T17:31Z operator-next +0: 25 Dec 17:3xZ: NEXT.md UPDATE written. 24 Dec block shipped (8 sends, 1 bounce; cg01/cg02 rolled to 28 Dec). Defect found and fixed: 7 post rows sat minutes in…",
    "2026-12-25T17:29Z demand-questions +0: 25 Dec 17:5xZ: three public-question searches in family wording (an Illinois mother's first steps toward assisted living after the holidays; memory care waitli…",
    "2026-12-25T16:31Z live-accuracy +0: 25 Dec: the two live pages with the most impressions after the Medicare page checked against their sources today. illinois-benefit-access-program: age, disabil…",
-   "2026-12-25T16:30Z publish-ready +0: 25 Dec: of the 2 drafts-only pages, the hearing timetable page is in publish batch PR #543 (cut today) and licensed-assisted-living-near-evanston-idph-list (pa…",
-   "2026-12-25T16:30Z draft-review +0: 25 Dec: drafts has 85 slugs, main 150; 2 drafts-only pages (illinois-nursing-home-discharge-hearing-timeline, licensed-assisted-living-near-evanston-idph-list)…"
+   "2026-12-25T16:30Z publish-ready +0: 25 Dec: of the 2 drafts-only pages, the hearing timetable page is in publish batch PR #543 (cut today) and licensed-assisted-living-near-evanston-idph-list (pa…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
