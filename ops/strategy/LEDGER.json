@@ -1888,25 +1888,25 @@
    "approach": "The request for help (/help/) with the page of printed starting prices",
    "status": "running",
    "tried": "Built 28 Dec 2026 as site pull request #581 (23 places in 10 towns, every value read twice; release check PASS at 8803717, ops/reviews/family-help-581.md). Live 29 Dec 15:32Z; marked test passed 15:41Z. 29 Dec (worker cse_014eaiSdyZ8uTTo7zrw49azp): 42 in-thread follow-ups stocked that bring /help/ to organisations in its 17 towns whose first email went unanswered (25 congregations' care ministries for 4 Jan; 10 accountants and planners, 4 move managers and downsizing agents, 2 elder law offices, 1 library memory cafe for 30 Dec), tags em-help-1230NN and em-help-0104NN.",
-   "result": "None yet: not live on 28 Dec.",
+   "result": "First families: 2 genuine requests for help (29 Dec, 30 Dec), each from one neighbourhood-group post with the offer (fb-esn-1229, fb-rp-1230); the two other posts with the link (an events group held a day by its admins, a personal profile) brought loads and no start. Host totals 29 Dec 18:44Z to 30 Dec 18:44Z, browser class: fb-esn-1229 3 loads, 2 starts, 2 saved (one family); fb-rp-1230 3 loads, 1 start, 1 saved. Tours and move-ins: none known.",
    "why": "Running from go-live.",
-   "unknown": "Whether the page converts; which arrival channel sends families who finish it.",
+   "unknown": "Whether the page converts at a rate worth scaling (two requests cannot give a rate); which element of the two posts did it (own town in the first words, a residents' group, live at once); whether a second post in the same group repeats it; whether a request leads to a tour.",
    "reopen_when": "Every Monday: the scorecard's lines B2 and B3 (private table, row rec5KC6mX3WhHXY6i).",
    "volume": {
     "attempt": "One opening of the request page (the totals count steps, not people).",
-    "now": "Live from 29 Dec 2026; 37 follow-ups with an em-help tag stocked for 30 Dec and 4 Jan. 29 Dec (ACQ-2023, work order T1): in each batch every second item by tag order rewritten in the short-question form (18 items, 43 to 58 words before the required lines; one question the organisation can answer in a line, one sentence on the request page with its tag); 19 left as written. Every item carries variant short-question or as-written; verify_funnel.py prints answers BY VARIANT.",
-    "result": "None yet.",
+    "now": "30 Dec 2026 (worker cse_014eaiSbsh7Pkb8An3aPpUA6, ACQ-2072): ops/proposals/help-posts-that-worked-2026-12-30.md holds the table of the four posts with the link and five new texts in the form that brought the requests (a town's residents, family caregivers, a faith community, neighbours, people over 55; tags fb-res/cg/fth/nbr/55), facts read on the live page that day, disclosure_check PASS. No group in the 17 towns could be read without an account.",
+    "result": "2 families' requests from 2 neighbourhood-group posts (29 and 30 Dec); 0 from an events-group post and a profile post. Email follow-ups with em-help tags: em-help-123028 2 loads, 1 start, 0 saved in the same 24 hours.",
     "ceiling": {
      "what": "How many families reach the page: about five qualified visits a day reach the site at all (28 days to 28 Dec).",
      "held_by": "market"
     },
     "ten_times": "Private table, row recxb0BJvVoGohsCK.",
-    "next_step": "Operator: send both forms of a batch on the same day (30 Dec batch: 17 items; 4 Jan batch: 20 items) with their send-day checks, and the day's count of genuine requests into the daily row. Worker: READ the form test on 6 Jan 2027 (batch of 30 Dec) and on 11 Jan 2027 (batch of 4 Jan) with verify_funnel.py, section WHAT REACHED FAMILIES, BY VARIANT, short-question against as-written. WHAT DECIDES (ACQ-2029, 29 Dec 2026): the better form is the one with more openings of the request page (reqpage) and more organisations that SHOWED distribution (their page carries the link, read by us, or their own words that it was handed out or posted) per 100 sent; answers from a person per 100 delivered are given beside it as an early sign only; a form with answers and no opening is not the better form; a count that cannot be read is said to be unread, never 0. And at the first monitoring pass on or after 13 Jan 2027, the same five counts on the em-help tags BY CLASS.",
+    "next_step": "Operator: from 2 Jan 2027 (the post pace allows), one H5 text a day in a residents' group of one of the 17 towns not yet given the offer, live at once or approved within hours, the group's rules read that day; send both forms of the em-help batches as before. Worker: at +48 hours of each post being visible, read loads, starts and saved requests by tag (host totals, browser class) and enter them in the table of help-posts-that-worked-2026-12-30.md; READ the form test on 6 Jan and 11 Jan 2027 with verify_funnel.py as before.",
     "who": "operator",
     "scale_when": "Private table, row rec5KC6mX3WhHXY6i.",
     "stop_when": "Private table, row rec5KC6mX3WhHXY6i.",
     "risks": "A promise the answer cannot keep: no text that sends a family here may say more than the page does.",
-    "updated_utc": "2026-12-29T23:44Z",
+    "updated_utc": "2026-12-30T18:52Z",
     "changes": [
      {
       "utc": "2026-12-28T20:02Z",
@@ -1946,11 +1946,20 @@
       "keys": [
        "next_step"
       ]
+     },
+     {
+      "utc": "2026-12-30T18:52Z",
+      "by": "cse_014eaiSbsh7Pkb8An3aPpUA6",
+      "keys": [
+       "next_step",
+       "now",
+       "result"
+      ]
      }
     ]
    },
-   "updated_utc": "2026-12-29T23:44Z",
-   "updated_by": "cse_014eaiSc5HN43CHvbjz2NHj6",
+   "updated_utc": "2026-12-30T18:52Z",
+   "updated_by": "cse_014eaiSbsh7Pkb8An3aPpUA6",
    "first_utc": "2026-12-28T20:02Z",
    "running_since_utc": "2026-12-28T20:02Z"
   },

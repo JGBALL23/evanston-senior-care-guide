@@ -54605,7 +54605,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbsh7Pkb8An3aPpUA6",
-   "utc": "2026-12-30T18:51Z",
+   "utc": "2026-12-30T18:52Z",
    "since_utc": "2026-12-30T18:42Z",
    "stock_ready_start": 68,
    "productive_min": 3,
@@ -54617,9 +54617,10 @@
    ],
    "time_s": {
     "tasks": 373,
-    "planning": 177
+    "planning": 177,
+    "lab: nothing found": 72
    },
-   "mark_utc": "2026-12-30T18:51:10Z"
+   "mark_utc": "2026-12-30T18:52:22Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -89146,10 +89147,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-29T22:14Z",
-     "run": "cse_014eaiSe1zF8FkTPMVhV7aS1",
+     "last_utc": "2026-12-30T18:52Z",
+     "run": "cse_014eaiSbsh7Pkb8An3aPpUA6",
      "project": null,
-     "result": "Lab look, 29 Dec 2026 (cse_014eaiSe1zF8FkTPMVhV7aS1), lens objectives, narrowed to the largest local query in the newest Search Console read ('assisted living cost evanston il', 47 showings, place 72.9, 0 clicks; period 23 Nov to 20 Dec, read 23 Dec, already recorded). LOOKED today: web results page for that query (FACT: page one is seniorliving.org, caring.com, seniorly.com, aplaceformom.com, one small pages.dev directory; their Evanston averages disagree, about 3,930 to 5,917 dollars a month, one says it used Chicago data; none dates a price per place). Live site by curl: /senior-living-pri…",
+     "result": "LAB LOOK, lens objectives, 30 Dec 2026, worker cse_014eaiSbsh7Pkb8An3aPpUA6. Question: with the first two family requests for help in hand (each from one neighbourhood-group post), which other places reach North Shore families at the choosing stage and could carry the /help/ offer? Sources read today: evanstonseniorcareguide.com/help/ (live page and /api/find-help); Netlify host totals for the six /t/help-*.txt marks (24 h); web search results pages on Patch Evanston (patch.com calendar and neighbor posts), Daily Herald submitted content for Evanston (dailyherald.com), Evanston RoundTable (mu…",
      "marker": null
     },
     "intermediaries": {
@@ -89308,6 +89309,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T18:52Z",
+     "run": "cse_014eaiSbsh7Pkb8An3aPpUA6",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "LAB LOOK, lens objectives, 30 Dec 2026, worker cse_014eaiSbsh7Pkb8An3aPpUA6. Question: with the first two family requests for help in hand (each from one neighbourhood-group post), which other places reach North Shore families at the choosing stage and could carry the /help/ offer? Sources read today: evanstonseniorcareguide.com/help/ (live page and /api/find-help); Netlify host totals for the six /t/help-*.txt marks (24 h); web search results pages on Patch Evanston (patch.com calendar and neighbor posts), Daily Herald submitted content for Evanston (dailyherald.com), Evanston RoundTable (muckrack.com, linktr.ee), the City of Evanston events calendar (cityofevanston.org), and a results page for 'help finding assisted living Evanston Wilmette Skokie' (seniorliving.org, aplaceformom.com, caring.com, seniorly.com, bbb.org, epl.org directory); ABC7 Chicago on a local Buy Nothing group. Records read: LEDGER (FB-LINK-POSTS, REQUEST-FOR-HELP, LOCAL-PRESS, NEXTDOOR, DIRECTORIES), ops/research on epl.org (library class tried 18 Nov, used up 18 Dec). Candidates weighed: (1) Patch neighbor posts, one per town (Evanston, Skokie, Wilmette, Glenview, Northbrook, Highland Park, Lake Forest): a resident-facing local channel with town pages; needs an account of the owner's (as NEXTDOOR); fits the hypothesis of ACQ-2072 (own town, residents); not built: a worker creates no account, and LOCAL-PRESS already holds local outlets as needs-owner. (2) Daily Herald 'submitted content' for Evanston: a submission form; a form is the operator's (ONLY YOU line); its readers are older households; same class as LOCAL-PRESS. (3) Event calendars (City of Evanston, Patch calendar): the offer is not an event; Patch says commercial events are not published; dropped. (4) The library's community organisations directory (epl.org, housing and senior categories): tried in November, class used up; nothing new. (5) Results pages for help finding assisted living near Evanston are held by national referral directories and advisers; the page's difference (every licensed place, nothing ranked, no calls) is the offer the posts already carry; no new move. Built: no new project. The step this look found worth taking is the existing play REQUEST-FOR-HELP moved to residents' groups of the 17 towns: five texts and the read rule (ops/proposals/help-posts-that-worked-2026-12-30.md, ACQ-2072) and the ledger's next step set this session. Verdict: empty sprint for a new project; Patch neighbor posts are a candidate for the owner beside LOCAL-PRESS and NEXTDOOR (an account of his), worth raising only if the residents'-group posts of 2 to 9 Jan bring requests at the rate of the first two."
+    },
     {
      "utc": "2026-12-30T18:13Z",
      "run": "cse_014eaiSdx3MHD6E3Ctu7WJze",
@@ -90034,18 +90047,6 @@
      "minutes": 0,
      "quick": true,
      "result": "LAB LOOK, lens channels, 27 Dec 2026 (cse_014eaiSatG4JT69td9RhtXGP). Sources read today (curl, grep for the guide's domain): cityofevanston.org aging-well and levy-senior-center paths (both 404 now: the city's senior pages moved); epl.org home (200, guide not named); skokielibrary.info home (200, not named); wilmette.gov/326 (200, now a storm-water page, not a senior page); nilestownshipgov.com/senior-services (200, 1 KB shell); villageofskokie.org (no answer); mortongroveil.org (403). Records read: ledger (37 entries), opportunity_map and research notes by keyword for 22 avenues (Ascension Saint Francis, township offices, New Trier, Northwestern Medicine, Alzheimer's Association, Aging Life Care, pharmacies, audiologists, hospice, dialysis, PACE, Medicare Advantage, SHIP, senior centers, YouTube, Quora, Patch, RoundTable, Wikipedia, Yelp, Google Business Profile, Bing Places). Candidates weighed: (1) a keeper page near Evanston not naming the guide: every host above is already on file with a verdict (libraries, township and village senior pages read 17 Dec; Endeavor/discharge in DISCHARGE; keeper accuracy notes in KEEPER-ACCURACY-NOTE, audit pending), so no new keeper page today. (2) untried channel: only Bing Places and OpenStreetMap have no record. OpenStreetMap maps physical places; the guide is a website, so a listing would misrepresent it: dropped. Bing Places needs an account the owner holds and a service location: same class as Google Business Profile, already on file, so not a new channel. Verdict: empty sprint. Nothing built. Reopen when the Evanston city senior pages reappear at a new address (a new keeper page to read), or when a Search Console read whose period ends after 27 Dec arrives (TOWN-PAGES, EASIER-LOCAL-SEARCHES)."
-    },
-    {
-     "utc": "2026-12-27T15:01Z",
-     "run": "cse_014eaiSfC1X9VhPUZKTVHMEB",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens partners, 27 Dec 2026 15:1xZ. READ TODAY: (1) ops/research/placement_watch.py over its 26 pages, all HTTP 200: 2 name and link the guide (the State representative's page and 211 Metro Chicago, both known); 24 do not, including the Skokie library's resources page, the Elderwerks directory and the Northbrook congregation's page, whose keepers answered between 18 and 23 Dec. (2) The guide's inbox, last four days, against ops/state.json and ops/growth.json: every message from an organisation since 23 Dec is recorded as a reply, and each one either has its answer sent (8 of 9 domains) or a reply text ready for the operator (the library, ready since 24 Dec); two congregations closed (an opt-out, a Christmas-week deferral). (3) PJ18 and PJ26: 0 replies from 18 first contacts at +5 to +13 days. FINDING: no answering organisation lacks its one next step; the open steps are the operator's (the ready library reply, the 28 Dec follow-ups) or a read date. HYPOTHESIS (not tested): the answerers' pages change after the holiday week, so the next placement read is the measure. No project: nothing here a session can build that is not already prepared. REOPENS: a watched page that names the guide, a new organisation reply, or the first week of January when the keepers return."
     }
    ],
    "lenses": [
@@ -90216,9 +90217,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 18,
+    "empty_streak": 19,
     "empty_minutes": 7,
-    "last_utc": "2026-12-30T18:13Z",
+    "last_utc": "2026-12-30T18:52Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
