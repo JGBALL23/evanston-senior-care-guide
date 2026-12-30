@@ -880,24 +880,6 @@
    "executor": "worker",
    "done_when": "#600 holds main and rebuilds clean; the comparison tool exists and its run on all 21 records is on file; Lincolnwood Place's steps name the entry to choose; The Mather's page reproduces",
    "found_utc": "2026-12-30T01:43Z"
-  },
-  {
-   "id": "ACQ-2051",
-   "task": "MESSAGES TO FAMILIES: THE SHORT FORM (private table row rectFuIn9aW16E54b). The emailed copy of an answer to a request for help becomes a short note with the complete answer attached as one document. THE RULES. (a) 60 to 100 words before the signature: one sentence that acknowledges the situation without assuming who the care is for; how many State-licensed places and where, in the generator's own description; with a range given, what the printed starting prices say against it (names with prices only when at most three are inside the range and none of them is a place of the disclosure sentence or marked same_operator; otherwise counts); what is attached; ONE question that invites a reply and promises only what the guide's pages can give. (b) After the signature, word for word: the reply and DELETE line, one line with three safeguards (no recommendation, no place pays to be listed, the request was passed to no community), the sentence on how the answer was made, the disclosure sentence with its link, the default line. (c) The document: every section of the answer, an at-a-glance table first, a tagged PDF with real text, Letter; it holds the choices made on the form and nothing else of the person who asked. THE PROTOTYPE with its tests is in ops/proposals/family-note-prototype (note.mjs, test.mjs: 960 combinations of choices, 0 failures, leads of 64 to 100 words, three rendered documents). BUILD, as one pull request with its own release check: (1) netlify/functions/help-answer.mjs makes the note from the sections (take the prototype's rules; change a wording only where a reader finds it truer or plainer, and say why); the notification carries the note under 'the answer' in place of the long text, and the choices as codes so that the document can be made from them. (2) tools/help_list_pdf.mjs makes the document from those codes with the generator and Chromium, as the price sheet is made, and refuses where the generator refuses. (3) The page /help/: the answer on the screen starts with the same short summary and keeps the whole list below it; its sentence about the emailed copy says what is sent (a short note with the full list attached); nothing else on the page changes. (4) The later message in the same form: 'Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and allowed one later message. This is it. Did the list help? One word is enough: VISITED, CHOSE, LOOKING or STOPPED. If something was missing or wrong, a line about it helps the next family. Nothing else is sent unless you reply, and your reply goes to no community.', then the default line and the signature. (5) ops/proposals/line-f-question-answering-procedure-2026-12-25.md gets a section on the form of an answer: 60 to 100 words before its required closing paragraph, in the order acknowledge, answer, the office to call, one question. (6) Tests: the prototype's matrix inside tools/test_find_help.mjs, a test that fails on a word that ranks or promises, and a rendered-document test like the other sheets'. NOT TO BE CHANGED: the form's fields, the consent sentence, the stored consent statement and its version, the privacy notice, what the site collects, how Westminster Place is presented. If the page's sentence about the copy cannot be made true without touching the privacy notice, stop there and say so on the pull request.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "family-note-short-form-20261230",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "The two emailed copies of 29 Dec carried the page's whole answer as their text: 1,338 and 3,218 words. The prototype gives the same two kinds of request 237 and 238 words (97 and 98 before the signature) with a document of 6 and 14 pages; its test run of 30 Dec 04:05Z is in the prototype's folder (README.md).",
-   "expected_tour_acquisition_value": "The email is the first thing a family that asked for help hears back. A note it can read in half a minute, with one question, is what turns a request into a conversation; a list of thousands of words in the body of an email does the opposite.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "a pull request with (1) to (6) whose release check passed; the notification of a request carries the note and the codes; the operator's kit makes the document with tools/help_list_pdf.mjs",
-   "found_utc": "2026-12-30T04:09Z"
   }
  ],
  "completed": [
@@ -52855,6 +52837,31 @@
    "lesson": "A text describing /help/ must not name towns with no licensed place (Skokie has none) or call the budget a filter; the readers caught both.",
    "done_utc": "2026-12-30T12:26Z",
    "minutes": 11
+  },
+  {
+   "id": "ACQ-2051",
+   "task": "MESSAGES TO FAMILIES: THE SHORT FORM (private table row rectFuIn9aW16E54b). The emailed copy of an answer to a request for help becomes a short note with the complete answer attached as one document. THE RULES. (a) 60 to 100 words before the signature: one sentence that acknowledges the situation without assuming who the care is for; how many State-licensed places and where, in the generator's own description; with a range given, what the printed starting prices say against it (names with prices only when at most three are inside the range and none of them is a place of the disclosure sentence or marked same_operator; otherwise counts); what is attached; ONE question that invites a reply and promises only what the guide's pages can give. (b) After the signature, word for word: the reply and DELETE line, one line with three safeguards (no recommendation, no place pays to be listed, the request was passed to no community), the sentence on how the answer was made, the disclosure sentence with its link, the default line. (c) The document: every section of the answer, an at-a-glance table first, a tagged PDF with real text, Letter; it holds the choices made on the form and nothing else of the person who asked. THE PROTOTYPE with its tests is in ops/proposals/family-note-prototype (note.mjs, test.mjs: 960 combinations of choices, 0 failures, leads of 64 to 100 words, three rendered documents). BUILD, as one pull request with its own release check: (1) netlify/functions/help-answer.mjs makes the note from the sections (take the prototype's rules; change a wording only where a reader finds it truer or plainer, and say why); the notification carries the note under 'the answer' in place of the long text, and the choices as codes so that the document can be made from them. (2) tools/help_list_pdf.mjs makes the document from those codes with the generator and Chromium, as the price sheet is made, and refuses where the generator refuses. (3) The page /help/: the answer on the screen starts with the same short summary and keeps the whole list below it; its sentence about the emailed copy says what is sent (a short note with the full list attached); nothing else on the page changes. (4) The later message in the same form: 'Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and allowed one later message. This is it. Did the list help? One word is enough: VISITED, CHOSE, LOOKING or STOPPED. If something was missing or wrong, a line about it helps the next family. Nothing else is sent unless you reply, and your reply goes to no community.', then the default line and the signature. (5) ops/proposals/line-f-question-answering-procedure-2026-12-25.md gets a section on the form of an answer: 60 to 100 words before its required closing paragraph, in the order acknowledge, answer, the office to call, one question. (6) Tests: the prototype's matrix inside tools/test_find_help.mjs, a test that fails on a word that ranks or promises, and a rendered-document test like the other sheets'. NOT TO BE CHANGED: the form's fields, the consent sentence, the stored consent statement and its version, the privacy notice, what the site collects, how Westminster Place is presented. If the page's sentence about the copy cannot be made true without touching the privacy notice, stop there and say so on the pull request.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "family-note-short-form-20261230",
+   "priority": 1,
+   "status": "done",
+   "evidence": "The two emailed copies of 29 Dec carried the page's whole answer as their text: 1,338 and 3,218 words. The prototype gives the same two kinds of request 237 and 238 words (97 and 98 before the signature) with a document of 6 and 14 pages; its test run of 30 Dec 04:05Z is in the prototype's folder (README.md).",
+   "expected_tour_acquisition_value": "The email is the first thing a family that asked for help hears back. A note it can read in half a minute, with one question, is what turns a request into a conversation; a list of thousands of words in the body of an email does the opposite.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "a pull request with (1) to (6) whose release check passed; the notification of a request carries the note and the codes; the operator's kit makes the document with tools/help_list_pdf.mjs",
+   "found_utc": "2026-12-30T04:09Z",
+   "result": "Pull request #604 (branch claude/family-note-20261230, head f7646a0) with parts 1-4 and 6: help-answer.mjs note() by the prototype's rules; the notification carries the note under 'the answer', the file to attach and the choices as codes, and the later message when asked for; tools/help_list_pdf.mjs makes the tagged Letter document from the codes and the Chicago day, refusing where the generator refuses; /help/ shows the same summary first and says a short note with the full list attached is sent; tests: 960-choice matrix, ranking/promising words, mail, document rendering (test_find_help 104/104; test.js 862/862; check-guides 14740/0; check-mobile-nav not runnable here, on main too). Part 5 on ops/operator-state (question-answering procedure, section on the form of an answer). Release check by independent automated readers: first reading failed on 2 points (summary sentence with no place; UTC date to the PDF tool), fixed; second and third readings: Corrections verified (ops/reviews/family-note-604-release.md). Privacy notice, form fields and consent unchanged. The operator's kit makes the document with tools/help_list_pdf.mjs once merged; until then the prototype.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#604"
+   },
+   "lesson": "Text written for the page from a note written for email must be re-read for what the page actually shows; and a date for a tool must be the same calendar day the note uses (Chicago, not UTC).",
+   "done_utc": "2026-12-30T12:49Z"
   }
  ],
  "blocked": [],
@@ -52865,7 +52872,7 @@
   "picked": "none",
   "why": "Worked: night-watch monitor (site 4/4 ok, 0 tour requests, 0 new replies, no new merges); stopped: no-worthwhile-work (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-2048 done 2026-12-30T12:26Z: Two new request-for-help posts prepared (ops/proposals/help-posts-other-groups-2026-12-30.md; growth.json ready P-HELP-RP, P-HELP-EE2), each in its own words, …",
+ "last_verified_action": "ACQ-2051 done 2026-12-30T12:49Z: Pull request #604 (branch claude/family-note-20261230, head f7646a0) with parts 1-4 and 6: help-answer.mjs note() by the prototype's rules; the notification ca…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53980,16 +53987,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf2diLGgBgXDpjHeg7",
-   "utc": "2026-12-30T12:45Z",
+   "utc": "2026-12-30T12:49Z",
    "since_utc": "2026-12-30T12:12Z",
    "stock_ready_start": 68,
    "time_s": {
-    "tasks": 888
+    "tasks": 2221
    },
-   "mark_utc": "2026-12-30T12:26:48Z",
+   "mark_utc": "2026-12-30T12:49:01Z",
    "productive_min": 11,
    "deliverables": [
-    "post_text:ops/proposals/help-posts-other-groups-2026-12-30.md"
+    "post_text:ops/proposals/help-posts-other-groups-2026-12-30.md",
+    "pr:#604"
    ]
   },
   "monitor": {
@@ -66321,9 +66329,10 @@
      560,
      598,
      600,
-     603
+     603,
+     604
     ],
-    "owner_open": 15,
+    "owner_open": 16,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-29T22:53Z",
     "last_plan_result": "29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 28 Dec and no Search Console period ending after 27 Dec exists yet; unshipped #518, #560, #598 already have tasks. Any further page now would…",
