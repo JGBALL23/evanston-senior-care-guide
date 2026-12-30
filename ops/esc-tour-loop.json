@@ -813,28 +813,6 @@
    "result": "Pull request #600 (draft) opened on top of #591 (branch claude/lake-forest-pages-20261229, head a84cdd7e): /senior-living-lake-forest/ and /senior-living-lake-forest/lake-forest-place/, built by tools/build_towns.py from the record kept under held. Two readers who did not see each other's reading agree on every value (ops/reviews/lake-forest-readings.md). The disclosure sentence stands once on each of the two pages, in the wording of the price page; no other page changed except the price page's link to the new town page. test.js 862/862 (root-entry list + senior-living-lake-forest, listed under Tests changed); check-guides.js 2 failed, MAY only. Release check queued as ACQ-2031 for a session that built none of it. 600 added to controller/package/excluded and to the build lane's open_prs."
   },
   {
-   "id": "ACQ-2031",
-   "task": "RELEASE CHECK OF PULL REQUEST #600 (Lake Forest town page and Lake Forest Place record page, on top of #591), by a session that built none of it, at the pull request's head (a84cdd7e on 30 Dec 2026). The same six checks as ACQ-2027 for #591 (changed lines against source and ops/reviews/lake-forest-readings.md; suites on the tree merged with main and the build reproducing the committed pages; the same treatment as every other place; the disclosure sentence exactly once on each of the two pages and nowhere else, in the wording of the price page; every outside link opens, sitemap, reachable from the price page's list of towns; no promise of an introduction, placement or arrangement). Known: check-guides.js fails 2 checks because its list of pages that may name Westminster Place (MAY) lacks the two pages; that list is a decision named in owner_review_needed. Write ops/reviews/lake-forest-release.md, last line 'VERDICT: PASS at <full head>' (naming the MAY item as open in owner_review_needed) or 'VERDICT: NOT READY'. On a PASS, and once the MAY item in owner_review_needed is closed, take 600 off controller/package/excluded.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "priority": "1",
-   "key": "release:lake-forest-600",
-   "evidence": "PR #600 opened 30 Dec 2026 by cse_014eaiSc5HN43CHvbjz2NHj6 (ACQ-2028); two readings agree (ops/reviews/lake-forest-readings.md).",
-   "expected_tour_acquisition_value": "quality gate before publication of the Lake Forest pages (private row recDIYXWnI6J6A7ty)",
-   "executor": "worker in a later session (built none of it)",
-   "done_when": "ops/reviews/lake-forest-release.md ends with a verdict naming the full head",
-   "not_run": [
-    "cse_014eaiSc5HN43CHvbjz2NHj6"
-   ],
-   "deliverable": {
-    "type": "verification",
-    "ref": "ops/reviews/lake-forest-release.md"
-   },
-   "status": "ready",
-   "found_utc": "2026-12-29T23:56Z"
-  },
-  {
    "id": "ACQ-2032",
    "task": "THE FIRST NOTE TO THE ORGANISATIONS THAT SAID YES TO SHORT NOTES (one so far: the State long-term care ombudsman program, P-nfa-0102 of 29 Dec; the yes came from the side that trains ombudsmen; our thanks is A-nfa-0102). What changes for residents and their families on 1 January 2027, as one note of at most 120 words before the required lines: the page of the changes, and the same content as ONE PRINTABLE PAGE that a trainer can attach or hand on (build it like the dated price sheet: a file under downloads, dated, every figure with its official source, nothing about any community). One line says that a family choosing a place can ask the guide for the list of State-licensed places with printed prices (the request page, with this note's tag). No ask beyond 'pass it on if it is useful'; kind reply; no P.S. Ready for Mon 4 Jan 2027 (State offices are closed on 1 Jan). The operator sends it in the program's thread. If the printable needs a pull request, open it so that it can ride a cut before 4 Jan.",
    "workstream": "acquisition",
@@ -52404,6 +52382,33 @@
    "found_utc": "2026-12-29T23:12Z",
    "result": "Release check of #591 by an independent reader agent (built none of it): first at 2f21a944 NOT READY with three open points: (1) after merging main the 16 record pages were not reproduced and would carry structured-data addressLocality Evanston (main's build_records.py, #592); (2) no page outside the 24 linked the town pages; (3) disclosure_check.py flags the site-wide /#tour nav link (owner's, outside this release; private row recijRsszNP37Hmqc). Build faults corrected on the branch in a61773fb (main merged; build_towns.py writes each place's town; /senior-living-prices/ links each town page). Re-check by the same independent reader, by the diff: PASS at a61773fbb279ae1d7229fad055ad7d575dc7d978 (check-guides 14740/0, test.js 862/862, every tool test; build reproduces every #591 page; the Mather page drift is main's own). 591 taken off controller/package/excluded, out of draft with a title that says what it is, one line at the top of ops/operator/NEXT.md.",
    "done_utc": "2026-12-30T00:01Z"
+  },
+  {
+   "id": "ACQ-2031",
+   "task": "RELEASE CHECK OF PULL REQUEST #600 (Lake Forest town page and Lake Forest Place record page, on top of #591), by a session that built none of it, at the pull request's head (a84cdd7e on 30 Dec 2026). The same six checks as ACQ-2027 for #591 (changed lines against source and ops/reviews/lake-forest-readings.md; suites on the tree merged with main and the build reproducing the committed pages; the same treatment as every other place; the disclosure sentence exactly once on each of the two pages and nowhere else, in the wording of the price page; every outside link opens, sitemap, reachable from the price page's list of towns; no promise of an introduction, placement or arrangement). Known: check-guides.js fails 2 checks because its list of pages that may name Westminster Place (MAY) lacks the two pages; that list is a decision named in owner_review_needed. Write ops/reviews/lake-forest-release.md, last line 'VERDICT: PASS at <full head>' (naming the MAY item as open in owner_review_needed) or 'VERDICT: NOT READY'. On a PASS, and once the MAY item in owner_review_needed is closed, take 600 off controller/package/excluded.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "priority": "1",
+   "key": "release:lake-forest-600",
+   "evidence": "PR #600 opened 30 Dec 2026 by cse_014eaiSc5HN43CHvbjz2NHj6 (ACQ-2028); two readings agree (ops/reviews/lake-forest-readings.md).",
+   "expected_tour_acquisition_value": "quality gate before publication of the Lake Forest pages (private row recDIYXWnI6J6A7ty)",
+   "executor": "worker in a later session (built none of it)",
+   "done_when": "ops/reviews/lake-forest-release.md ends with a verdict naming the full head",
+   "not_run": [
+    "cse_014eaiSc5HN43CHvbjz2NHj6"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/lake-forest-release.md"
+   },
+   "status": "done",
+   "found_utc": "2026-12-29T23:56Z",
+   "result": "Release check of #600 by an independent reader agent (built none of it) at head 703062ded3293d0742cc8b817df6454cc1134fd4 (3 commits after a84cdd7e, no page changed): VERDICT NOT READY. Open: the disclosure sentence on the two new pages reads 'Lake Forest Place has the same operator.' while /senior-living-prices/ reads 'Lake Forest Place and Ten Twenty Grove have the same operator.'; the build_towns.py comment claims the price page's wording; check-guides.js does not catch it. A disclosure wording is not changed by a session (disclosure-policy point 4), so it is left for the supervising session/owner: write the price page's sentence word for word, or approve the singular form. Otherwise passes: sources match both readings and CMS 145986; check-guides 14738/2 (only the 2 known MAY checks), test.js 862/862, every tool test; build reproduces; uniform treatment; links open; no promises. Also: #591 head moved to 261b7d4c (a Lincolnwood Place visit of 29 Aug 2026) which #600 lacks; merge #591 first. 600 stays on controller/package/excluded.",
+   "verdicts": {
+    "pr600": "NOT READY"
+   },
+   "done_utc": "2026-12-30T00:38Z"
   }
  ],
  "blocked": [],
@@ -52414,7 +52419,7 @@
   "picked": "ACQ-2027 done; ACQ-2028 waiting_on_owner; ACQ-2029 done; ACQ-2030 done; ACQ-2031 added (not_run this session)",
   "why": "Worked: #591 release check PASS at a61773fb after build fixes (off held list, out of draft); Lake Forest PR #600 drafted with two readings; funnel counts what reaches families; 3 new reach ways in the ledger; stopped: no-worthwhile-work; resume: ACQ-2031 in a new session"
  },
- "last_verified_action": "ACQ-2027 done 2026-12-30T00:01Z: Release check of #591 by an independent reader agent (built none of it): first at 2f21a944 NOT READY with three open points: (1) after merging main the 16 reco…",
+ "last_verified_action": "ACQ-2031 done 2026-12-30T00:38Z: Release check of #600 by an independent reader agent (built none of it) at head 703062ded3293d0742cc8b817df6454cc1134fd4 (3 commits after a84cdd7e, no page cha…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53529,14 +53534,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdG1KaxE4Bo2qRC5gE",
-   "utc": "2026-12-30T00:36Z",
+   "utc": "2026-12-30T00:38Z",
    "since_utc": "2026-12-30T00:27Z",
    "stock_ready_start": 68,
-   "productive_min": 1,
+   "productive_min": 3,
    "time_s": {
-    "planning": 542
+    "planning": 592,
+    "tasks": 80
    },
-   "mark_utc": "2026-12-30T00:36:02Z"
+   "mark_utc": "2026-12-30T00:38:12Z",
+   "deliverables": [
+    "verification:ops/reviews/lake-forest-release.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -66265,9 +66274,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-29T12:13Z",
-    "next_check_utc": "2026-12-30T00:13Z",
-    "last_result": "29 Dec 12:2xZ: drafts head 522b3ef unchanged; open PR list read via API (no new publish batch candidate; #384 stays under owner line D). Nothing new qualifies.",
+    "last_checked_utc": "2026-12-30T00:36Z",
+    "next_check_utc": "2026-12-30T12:36Z",
+    "last_result": "30 Dec 00:4xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the 29 Dec checks; no new draft and no new packet since. Nothing qualifies.",
     "last_added": 0
    },
    {
@@ -66280,9 +66289,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-29T12:13Z",
-    "next_check_utc": "2026-12-30T00:13Z",
-    "last_result": "29 Dec 12:2xZ: drafts head still 522b3ef (git ls-remote), unchanged since the 27 Dec sweep; every draft not on main has a packet. Nothing to review.",
+    "last_checked_utc": "2026-12-30T00:36Z",
+    "next_check_utc": "2026-12-30T12:36Z",
+    "last_result": "30 Dec 00:4xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the 29 Dec checks; no new draft and no new packet since. Nothing qualifies.",
     "last_added": 0
    },
    {
@@ -66454,6 +66463,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-30T00:36Z publish-ready +0: 30 Dec 00:4xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the 29 Dec checks; no new draft and no new packet since. Nothing qual…",
+   "2026-12-30T00:36Z draft-review +0: 30 Dec 00:4xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the 29 Dec checks; no new draft and no new packet since. Nothing qual…",
    "2026-12-30T00:36Z live-accuracy +2: 30 Dec: 188 slugs in main's build-guides.py, 126 packets in ops/reviews/live/, 90 live guides without one. Queued audits for the two unaudited guides with Sear…",
    "2026-12-29T22:53Z channel-yield +0: Read cloud.json scoreboard daily rows 22 to 29 Dec (29 Dec 22:5xZ): 6 days read, 126 qualified visitors; facebook 12 (6 on 26 Dec with tag hol-fm-1226 landing …",
    "2026-12-29T18:44Z demand-questions +0: Eight family searches read today (cost, memory care, rate letters, discharge, caregiver groups) plus the payload query list: every decision-stage question foun…",
@@ -66511,9 +66522,7 @@
    "2026-12-25T15:56Z page-ladder +0: Fifth ladder pass on Make's read of 23 Dec (23 Nov-20 Dec, 120 pages) with the 7-day page table of the 24 Dec Chrome read: strategy/ladder/pages rewritten (122…",
    "2026-12-24T17:58Z search-console +0: Payload read 2026-12-23T18:56Z (23 Nov-20 Dec) is the newest on file and was already used today by ACQ-1072, ACQ-1588, ACQ-1603, ACQ-1608. Rechecked the remain…",
    "2026-12-24T14:28Z publish-ready +0: Qualifying pages: idph-list (open batch #384, held for owner line D) and parent-on-dialysis (open batch #479, ported from drafts 83be571 = current drafts HEAD;…",
-   "2026-12-24T14:28Z draft-review +0: drafts vs main _dist/guides slug diff on 24 Dec: 2 pages not on main (licensed-assisted-living-near-evanston-idph-list, parent-on-dialysis-assisted-living-or-n…",
-   "2026-12-24T14:02Z demand-questions +0: 24 Dec 14:0xZ: two public-question searches in family wording. (1) A parent's Social Security check and spend-down in Illinois assisted living: results were be…",
-   "2026-12-24T13:17Z asset-gaps +0: 24 Dec 13:1xZ: no evidence newer than the 01:2xZ pass. The fire payload carries the same Search Console read (23 Dec 18:56Z, period 23 Nov to 20 Dec). Rechecke…"
+   "2026-12-24T14:28Z draft-review +0: drafts vs main _dist/guides slug diff on 24 Dec: 2 pages not on main (licensed-assisted-living-near-evanston-idph-list, parent-on-dialysis-assisted-living-or-n…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
