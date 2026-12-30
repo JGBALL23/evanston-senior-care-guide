@@ -53891,9 +53891,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfCQ5kSsXQsig3m94f",
-   "utc": "2026-12-30T02:27Z",
+   "utc": "2026-12-30T02:29Z",
    "since_utc": "2026-12-30T02:27Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "productive_min": 1,
+   "time_s": {
+    "lab: nothing found": 106
+   },
+   "mark_utc": "2026-12-30T02:28:46Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -87744,10 +87749,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-29T15:45Z",
-     "run": "cse_014eaiSeCG8E1RHNZucTyWCH",
+     "last_utc": "2026-12-30T02:28Z",
+     "run": "cse_014eaiSfCQ5kSsXQsig3m94f",
      "project": null,
-     "result": "ASSUMPTION 25 (new, 29 Dec 2026): a family searching can find the request page and the price page at all. If false (noindex, wrong canonical, missing from the sitemap, blocked in robots.txt, no internal links), every search play aimed at /help/ would be wasted. LOOKED (curl of the live site, 29 Dec 15:5xZ, after package #596 went live at 15:32Z): /help/ and /senior-living-prices/ answer 200; robots meta 'max-image-preview:large' (no noindex), no X-Robots-Tag header; each canonical is its own address; both are in sitemap.xml; robots.txt allows all but /t/; /llms.txt answers 200 and names both;…",
+     "result": "Lens assumptions, assumption 24 (the 'other' visits are families), third package-day read owed since 28 Dec. Sources read today: Netlify observability hourly timeseries of browser /styles.css (29 Dec 03Z-30 Dec 02:27Z, 43 loads), Netlify referrer top-k for the same loads (31 pages), ops/research/assumption-other-visits-are-families-2026-12-26.md, ops/cloud.json daily row notes of 29 Dec, the ledger. Candidates weighed: (1) assumption 24 third read: taken, it decides how every lane's visitor count is read; (2) assumption 3 (families ask a guide for a tour): not retaken, its trigger of 10 genui…",
      "marker": null
     },
     "operations": {
@@ -87780,6 +87785,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T02:28Z",
+     "run": "cse_014eaiSfCQ5kSsXQsig3m94f",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens assumptions, assumption 24 (the 'other' visits are families), third package-day read owed since 28 Dec. Sources read today: Netlify observability hourly timeseries of browser /styles.css (29 Dec 03Z-30 Dec 02:27Z, 43 loads), Netlify referrer top-k for the same loads (31 pages), ops/research/assumption-other-visits-are-families-2026-12-26.md, ops/cloud.json daily row notes of 29 Dec, the ledger. Candidates weighed: (1) assumption 24 third read: taken, it decides how every lane's visitor count is read; (2) assumption 3 (families ask a guide for a tour): not retaken, its trigger of 10 genuine form views is not reached (5 in 28 days); (3) assumption 25 (request and price pages rank): needs a Search Console read with a period after 29 Dec, not yet available. Verdict: CHANGE. The #591 deploy hour had 0 browser loads; at most 4 of 43 loads (9%) look like own checks, 1 marked; 27 untagged loads on 24 pages, 22 statewide guides. 'Other' is read as readers less own_checks (HYPOTHESIS for who they are). Nothing built: an empty sprint for building, a changed reading for measurement."
+    },
     {
      "utc": "2026-12-30T01:59Z",
      "run": "cse_014eaiSdJkGWoqiQW7mWGJNM",
@@ -88506,18 +88523,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, lens markets, 27 Dec 2026 (cse_014eaiSdbki4th9wezL3tLtG). Own narrowing, not tested before on this lens: families of an older parent who is a Holocaust survivor (Skokie, West Rogers Park, Evanston) at the point of moving to assisted living or a nursing home, with the question of what reparations do to Medicaid. Sources read today: cje.net/holocaustcommunityservices (Holocaust Community Services, CJE SeniorLife with the Jewish Federation: about 1,700 Chicagoland survivors aged 79 to 103, more than 90% from the former Soviet Union; financial help for food, medication and home care after an assessment, reparations assistance, transportation; 773-508-1004); SSA POMS SI 01130.610 (payments to victims of Nazi persecution excluded from income and resources, P.L. 103-286, rev. 12/12/2014); govinfo/house.gov text of P.L. 103-286 (search result: disregarded for every needs-based federal or federally assisted program); juf.org guide entry for HCS; dhs.state.il.us PM 08-04-04-v (503 today) and ilga.gov Title 89 Part 120 (403 today): the Illinois medical rule could not be read. Candidates weighed: (1) a statewide guide 'parent is a Holocaust survivor: paying for care in Illinois': the need is already answered by a dedicated local office with case managers in the family's language, no search in the Search Console read of 23 Dec touches it, and its central Illinois Medicaid claim cannot be cited from an Illinois source today: not built. (2) one sourced sentence in illinois-medicaid-long-term-care on the P.L. 103-286 exclusion with the HCS referral: worth it only with the Illinois rule read; reopen when ilga.gov Part 120.335 or the HFS manual is readable. (3) outreach to HCS: CJE is already in the contacted pool (fallback log 17 Dec). Verdict: empty sprint, no project; reopen on a readable Illinois rule or a survivor-related search in a Search Console read."
-    },
-    {
-     "utc": "2026-12-26T23:37Z",
-     "run": "cse_014eaiSbBvxBM78zqZKUdxHV",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LENS objectives, 26 Dec 2026. Evidence: the Search Console read in this session's fire payload (period 23 Nov to 20 Dec 2026, read 23 Dec), strategy Q1-2 and Q1-3. FACT: 26 queries naming Evanston had 348 impressions in the 28 days (about 87 a week against the Q1-2 baseline of 5 in 16-22 Nov) and 0 clicks; every one sits at average position 53 to 91 except 'caregiver support evanston' (10 impressions, 22.9). The biggest: assisted living cost evanston il 47 (72.9), memory care evanston il 24 (78.1), dementia care evanston il 20 (90.7), alzheimer's care evanston il 19 (89.7), memory care communities evanston il 18 (68.2), assisted living facilities evanston il 18 (68.9). /assisted-living-evanston/ 313 impressions at 72.7. FACT: statewide pages hold top-10 positions at page level (e.g. medicaid estate recovery 8.6, supportive living 9.0, unsafe driving 5.9) but with small impressions. So Q1-2 has moved on impressions and not on position: the local decision searches see the site and never on page one. HYPOTHESIS: the cheapest test that would move position is the one already prepared and held: the local record and comparison pages (owner line D: #432-#438, #418, #384, hub #439), the play LOCAL-INTENT. No new project: a new local page built around the hold would be a keyword variant of a held one. What would reopen it: the owner's answer on line D, or a read whose period ends after 27 Dec showing the Evanston groups page (EASIER-LOCAL-SEARCHES) under position 20."
     }
    ],
    "lenses": [
@@ -88688,9 +88693,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 7,
+    "empty_streak": 8,
     "empty_minutes": 4,
-    "last_utc": "2026-12-30T01:59Z",
+    "last_utc": "2026-12-30T02:28Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
