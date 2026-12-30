@@ -63,7 +63,7 @@ Hello,
 
 When a Winnetka owner's family starts thinking about a move, do they usually look on the North Shore, or nearer where the children live?
 
-Since my note the guide opened a free page for that step: tick the towns, the kind of care and a monthly range, and it shows the State-licensed places that fit, prices dated and sourced.
+Since my note, a free page does that step: tick the towns, the kind of care and a monthly range, and it shows the State-licensed places that fit, prices dated and sourced.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123031
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
