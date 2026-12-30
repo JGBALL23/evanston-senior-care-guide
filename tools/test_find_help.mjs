@@ -297,14 +297,16 @@ check("due by the end of the next working day, weekends and holidays skipped", F
   const KEY = { "assisted living": "assisted", "memory care": "memory" };
   const CHOICES = ["location", "affordability", "the level of care", "State inspection results", "the size of the community"];
   const QS = {
-    town: ["Would one of those towns work for you? Reply with its name and I'll send that list.", "Would that town work for you? Reply with a yes and I'll send that list.",
-      "Is there a town outside these that would work for you? Reply with its name and I'll check what the record shows there."],
+    /* Release check of #621: only the table's own question for this row. Before: two more ("Would that town work ...",
+       "Is there a town outside these ..."), which are not in the proposal's table. */
+    town: ["Would one of those towns work for you? Reply with its name and I'll send that list."],
     medicaid: ["Would it help to see how the Supportive Living Program works, or are you comparing private-pay options too?"],
     care: ["Would it help to walk through which level of care fits, or to compare costs first?"],
     "price-unknown": ["Would it help to have the questions to ask about price on a first call, or is location the bigger concern right now?"],
     limited: (all, pay) => { const how = pay.includes("va") ? "at how VA benefits might help with the cost" : pay.includes("ltci") ? "at what to ask your long-term care insurer" : "at ways families pay for care";
       return [all ? `Would it help more to see what those prices include, or to look ${how}?` : `Would it help to look at nearby towns, or ${how}?`]; },
-    one: (towns) => [`Would you like to see nearby towns too, or is staying in ${towns.length === 1 ? towns[0] : "these towns"} the priority?`],
+    /* Release check of #621: the town's name, the town of the one place. Before: "these towns" where several were chosen. */
+    one: (town) => [`Would you like to see nearby towns too, or is staying in ${town} the priority?`],
     urgent: (c) => [`What matters most right now — ${c[0]}, ${c[1]}, or how soon a move could happen?`],
     default: (c) => [`What's most important to your family right now — ${c[0]}, ${c[1]}, or ${c[2]}?`]
   };
@@ -317,7 +319,8 @@ check("due by the end of the next working day, weekends and holidays skipped", F
   const ASKED = /\b(budget|which towns?|what towns?|move date|when (?:do|would|will) you|how (?:will|would|do) you pay|which kind of care|what kind of care)\b/i;
   const HEALTH = /\b(health|diagnos\w*|medical|medication|conditions?|dementia|alzheimer\w*|memory loss|falls?|mobility|symptoms?)\b/i;
   const OFFERS = /\b(introduc\w*|tours?|call from|have (?:them|a place|the place) call|pass(?:ing)? on|your details|contact (?:you|them)|put you in touch|arrange\w*)\b/i;
-  const BULLET = /^- (.+?)(?:, ([A-Z][A-Za-z ]+))? — (from )?(\$[\d,]+)(\/month)?(?: \((?!not stated)([a-z ]+)\))?( \(not stated as monthly\))?(?:, plus a (\$[\d,]+) (community (?:service )?fee))?$/;
+  /* One bracket after the amount: "(studio)", "(not stated as monthly)" or "(studio, not stated as monthly)" (release check of #621). */
+  const BULLET = /^- (.+?)(?:, ([A-Z][A-Za-z ]+))? — (from )?(\$[\d,]+)(\/month)?(?: \((?:(?!not stated)([a-z ]+?)(?:, |(?=\))))?(not stated as monthly)?\))?(?:, plus a (\$[\d,]+) (community (?:service )?fee))?$/;
   const own3 = (name) => name === "Westminster Place" || !!(T.find((p) => p.name === name) || {}).same_operator;
   const v3 = { named: 0, over: 0, q: {}, seen: { noPrice: 0, limited: 0, now: 0, unsure: 0 } };
   function noteV3(b, made, req, id, bad) {
@@ -342,7 +345,7 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     const medicaid = n > 0 && (req.pay || []).includes("medicaid");
     const left = CHOICES.filter((c) => !(c === "location" && all) && !(c === "the level of care" && req.care !== "assisted"));
     const key = !n ? "town" : medicaid ? "medicaid" : req.care === "unsure" ? "care" : noPrice ? "price-unknown" : limited ? "limited" : n === 1 && !all ? "one" : req.when === "now" ? "urgent" : "default";
-    const want = { limited: () => QS.limited(all, req.pay || []), one: () => QS.one([...req.towns].sort()), urgent: () => QS.urgent(left), default: () => QS.default(left) }[key];
+    const want = { limited: () => QS.limited(all, req.pay || []), one: () => QS.one((b.listed[0] || {}).town), urgent: () => QS.urgent(left), default: () => QS.default(left) }[key];
     if (!(want ? want() : QS[key]).includes(q)) no("the question is not the table's row " + key, q);
     v3.q[key] = (v3.q[key] || 0) + 1;
     if (ASKED.test(q) || HEALTH.test(q) || OFFERS.test(q)) no("the question asks what the form asked, about health, or offers what the guide does not do", q);
@@ -351,10 +354,18 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     if (req.when !== "now" && /how soon a move/.test(q)) no("asks how soon where the move is not as soon as possible");
     /* the four situations */
     if (noPrice && !medicaid) { v3.seen.noPrice++; if (!/first thing to ask/.test(b.lead) || /\$/.test(b.lead)) no("no price published: not said plainly"); }
-    if (limited && n > 1 && !medicaid) { v3.seen.limited++; const low = at("above").map((x) => x.from).sort((x, y) => +x.replace(/\D/g, "") - +y.replace(/\D/g, ""))[0];
-      if (!new RegExp(`the lowest published is \\${low}( a month| \\(not stated as monthly\\))`).test(b.lead) || b.bullets || at("above").some((x) => b.lead.includes(x.name))) no("nothing inside the range: the lowest amount, without a name"); }
+    /* Release check of #621: held for one place too. Before: only n > 1 (a single place above the range was named with its amount). */
+    if (limited && !medicaid) { v3.seen.limited++; if (n === 1) v3.seen.limitedOne = (v3.seen.limitedOne || 0) + 1; const low = at("above").map((x) => x.from).sort((x, y) => +x.replace(/\D/g, "") - +y.replace(/\D/g, ""))[0];
+      if (!new RegExp(`(the lowest published is|its published starting price is) \\${low}( a month| \\(not stated as monthly\\))`).test(b.lead) || b.bullets
+        || at("above").some((x) => b.lead.includes(x.name) || (T.find((p) => p.name === x.name).short && b.lead.includes(T.find((p) => p.name === x.name).short)))) no("nothing inside the range: the lowest amount, without a name"); }
     if (req.when === "now" && n) v3.seen.now++;
-    if (req.care === "unsure" && n) { v3.seen.unsure++; if (/(assisted living|memory care) (communities|community) publish/.test(b.lead)) no("the kind of care not known: a kind of care is assumed"); }
+    if (req.care === "unsure" && n) { v3.seen.unsure++; if (/(assisted living|memory care) (communities|community) publish/.test(b.lead)) no("the kind of care not known: a kind of care is assumed");
+      /* Release check of #621: each starting price stands with its kind of care. */
+      for (const m of b.lead.matchAll(/\$[\d,]+( a month| \(not stated as monthly\))?/g)) if (!/^ for (assisted living|memory care)/.test(b.lead.slice(m.index + m[0].length)) && !medicaid) no("the kind of care not known: a price without its kind of care", m[0]); }
+    /* Release check of #621: a published price is claimed only where one is published; the verb agrees with "One of". */
+    if (/published (starting )?prices?\b/.test(b.lead.replace(/doesn't publish[^.;]*|None of the \d+ publishes[^.;]*|its published starting price is|the lowest published is/g, "")) && !priced.length) no("claims a published price where none is published");
+    if (/One of the \d+ publishes[^.]*\. They're/.test(b.lead)) no("'They're' after 'One of the'");
+    if (/\) \(/.test(b.lead)) no("two brackets in a row");
     /* what their own choices found: at most three places named, alphabetical, each against its own line */
     const lines = b.lead.split("\n").filter((l) => /^- /.test(l));
     if (lines.length !== b.bullets || lines.length > 3) no("more than three places named");
@@ -419,6 +430,25 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       if (made.count && pay.includes("medicaid") && (b.bullets || !/^Hi there,\n\n[^\n]+\n\nOne thing to know first: Illinois Medicaid doesn't pay in licensed assisted living\./.test(b.lead) || /\$/.test(b.lead))) pBad.push("Medicaid: its fact first, no place named, no price summed up " + id);
     }
     check("the note (version 3) with each way of paying (2,400 more): Medicaid's fact first and no place named; VA or insurance in the question", pn === 2400 && pBad.length === 0, `${pn} built; ` + pBad.slice(0, 3).join(" | "));
+  }
+  {
+    /* Release check of #621 (30 Dec 2026): each town alone, each kind of care, range and way of paying, and the same with
+       Westminster Place given a test price inside the $5,000 to $7,500 range, so that the rules on one place, on Medicaid
+       with one place, on "One of the ..." and on a place of the disclosure sentence are reached. */
+    let sn = 0; const sBad = [], before = v3.seen.limitedOne || 0;
+    const T2 = T.map((p) => (p.name === "Westminster Place" ? { ...p, price: { ...p.price, assisted: [6000, ""] } } : p));
+    for (const [places, tag] of [[T, "live"], [T2, "test price"]]) for (const town of A.TOWNS) for (const care of Object.keys(A.CARE)) for (const budget of Object.keys(A.BUDGET)) for (const pay of [["own"], ["medicaid"]]) {
+      const req = { care, towns: [town], when: "soon", budget, pay, followUp: false }, id = `${tag}/${town}/${care}/${budget}/${pay}`;
+      let made, b; try { made = A.answer(places, req, day); b = A.note(places, req, day, made); } catch (e) { sBad.push("build " + id + " " + e.message); continue; }
+      sn++; noteV3(b, made, req, id, sBad);
+    }
+    const lf = A.note(T, { care: "assisted", towns: ["Lake Forest"], when: "soon", budget: "5to7", pay: ["medicaid"], followUp: false }, day);
+    const df = A.note(T, { care: "assisted", towns: ["Deerfield"], when: "soon", budget: "u5", pay: ["own"], followUp: false }, day);
+    const wp = A.note(T2, { care: "assisted", towns: ["Evanston"], when: "soon", budget: "5to7", pay: ["own"], followUp: false }, day);
+    check("one place, Medicaid, no price published: no price is claimed (assisted living, Lake Forest), in the note and the page's summary", !/published price/.test(lf.lead + lf.summary.join(" ")) && lf.lead.includes("I've attached the one licensed community there, with its State record."));
+    check("one place whose only price is above the range: the amount without the name (assisted living, Deerfield, under $5,000)", !/Weinberg/.test(df.lead + df.summary.join(" ")) && /its published starting price is \$7,875 \(not stated as monthly\)/.test(df.lead) && df.question === "Would it help to look at nearby towns, or at ways families pay for care?");
+    check("'One of the 4 ...' is followed by 'It's marked', and the place of the disclosure sentence is not named", /One of the 4 publishes an assisted living starting price within your range\. It's marked on the attached list\./.test(wp.lead) && !/Westminster/.test(wp.lead));
+    check("each town alone, live and with a test price (1,020): the checks of the proposal, one place above the range included", sn === 1020 && sBad.length === 0 && (v3.seen.limitedOne || 0) > before, `${sn} built; ` + sBad.slice(0, 3).join(" | "));
   }
   {
     /* The six examples of the proposal (made on 30 Dec 2026 from the live records), word for word, with their word counts. */
