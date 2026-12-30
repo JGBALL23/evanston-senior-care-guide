@@ -803,6 +803,22 @@
    "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
    "done_when": "A pull request whose note() gives, for the six requests of the file, its six examples word for word, or whose release check names each difference and why it is better for the reader; tools/test_find_help.mjs green; the walk's pictures.",
    "found_utc": "2026-12-30T20:00Z"
+  },
+  {
+   "id": "ACQ-2077",
+   "title": "AFTER MERGE OF PACKAGE #607 (30 Dec): sort out what it contained. #607 (contains 597, 598, 599, 601, 602, 603, 604, 605) merged 30 Dec 15:45Z; also merged the same day outside the package: 600, 608-615 and 616 (16:29Z-18:34Z). live.json shows main 7c2256a published 19:32Z after merge. Confirm each contained change is live on the site (curl one page each changed against main's _dist), update any waiting task or owner_review_needed line tied to these merges with a dated read, and note the result in the package record.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:607",
+   "priority": 1,
+   "done_when": "Every PR in contains is confirmed merged and live or named; waiting tasks tied to these merges are updated with dated reads.",
+   "task": "As the title says.",
+   "evidence": "gh api pulls/607 merged_at 2026-12-30T15:45:47Z; ops/live.json main 7c2256a published 2026-12-30T19:32Z",
+   "expected_tour_acquisition_value": "low direct; keeps the record of what is live true so later work ranks on the real site",
+   "executor": "worker",
+   "status": "ready",
+   "found_utc": "2026-12-30T20:30Z"
   }
  ],
  "completed": [
@@ -54674,12 +54690,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb5Zib7nmJxGGtqpYF",
-   "utc": "2026-12-30T20:27Z",
+   "utc": "2026-12-30T20:30Z",
    "since_utc": "2026-12-30T20:27Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "time_s": {
+    "monitor": 239
+   },
+   "mark_utc": "2026-12-30T20:30:59Z"
   },
   "monitor": {
-   "last_utc": "2026-12-30T08:43Z"
+   "last_utc": "2026-12-30T20:30Z"
   },
   "sessions": [
    {
@@ -67615,7 +67635,8 @@
     554
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
-   "owner_actions": []
+   "owner_actions": [],
+   "merged_utc": "2026-12-30T15:45Z"
   },
   "next_discovery": "Next due: monitor at 20:43Z, lens first-request-24h at 00:56Z 31 Dec, sweep angles at 01:16Z; the worker plays wait for the next Make Search Console read (about 6 Jan) or 1 Jan for the IDPH flyer. Owner board items unchanged (private table row recXxQMpOxxrjavnN).",
   "addenda": [
@@ -67826,14 +67847,7 @@
     "open_prs": [
      518,
      560,
-     598,
-     600,
-     603,
-     604,
-     605,
      606,
-     608,
-     609,
      617
     ],
     "owner_open": 21,
@@ -67853,9 +67867,7 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     607
-    ],
+    "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T17:06Z",
@@ -67899,8 +67911,6 @@
      436,
      437,
      438,
-     599,
-     602,
      618
     ],
     "owner_open": 11,
@@ -67918,10 +67928,7 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     601,
-     612
-    ],
+    "open_prs": [],
     "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T17:53Z",
@@ -67937,13 +67944,7 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     610,
-     611,
-     613,
-     614,
-     615
-    ],
+    "open_prs": [],
     "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T17:50Z",
@@ -67960,9 +67961,7 @@
     "outcome": "genuine visitors by ref tag",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     597
-    ],
+    "open_prs": [],
     "owner_open": 23,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T15:14Z",
@@ -67987,6 +67986,24 @@
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-12-30",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 170,
+    "by_source": {
+     "facebook": 15,
+     "referral": 0,
+     "search": 52,
+     "other": 103
+    },
+    "inquiries": 0,
+    "tour_form_views": 0,
+    "org_replies_total": 71,
+    "placements_live_total": 2,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-12-30T20:30Z"
+   },
    {
     "to": "2026-12-29",
     "days": 7,
@@ -68423,24 +68440,6 @@
     "placements_live_total": 0,
     "tours_confirmed": "unverified",
     "recorded_utc": "2026-11-29T16:46Z"
-   },
-   {
-    "to": "2026-11-28",
-    "days": 7,
-    "days_with_rows": 7,
-    "qualified_visitors": 28,
-    "by_source": {
-     "facebook": 17,
-     "referral": 0,
-     "search": 3,
-     "other": 8
-    },
-    "inquiries": 0,
-    "tour_form_views": 0,
-    "org_replies_total": 0,
-    "placements_live_total": 0,
-    "tours_confirmed": "unverified",
-    "recorded_utc": "2026-11-28T17:43Z"
    }
   ],
   "log": [

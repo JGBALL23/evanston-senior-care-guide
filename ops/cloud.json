@@ -28,6 +28,16 @@
     "confirmed_utc": "2026-12-30T01:43Z",
     "confirmed_by": "supervising session",
     "confirmed": "read at 01:36Z: a family's request, not the marked test; its copy sent at 01:39Z; counted with the other notice of that minute as one family"
+   },
+   {
+    "sha256": "fc221042a215dfe55e657ec2a7c19c223231033012ce37f94ddac51484a74e02",
+    "utc": "2026-12-30T17:32Z",
+    "kind": "help request notice (request for help, /help/)",
+    "alerted_utc": "2026-12-30T20:4xZ",
+    "alerted_by": "cse_014eaiSb5Zib7nmJxGGtqpYF",
+    "marked_test": false,
+    "counts_as_tour_request": false,
+    "note": "one notice; matches the browser-class help-saved step (arrival note of a Facebook post of 30 Dec) in Netlify totals; unread at alert time; copy due by end of 31 Dec Chicago; the supervising session confirms and counts"
    }
   ],
   "note": "tour-request alerts: sha256(message id) and time only. excluded_tests: notifications of marked tests (same hash rule); a monitor skips them without an ALERT and never counts them.",
@@ -51,8 +61,8 @@
   ]
  },
  "metrics": {
-  "last_utc": "2026-12-30T08:43Z",
-  "window_utc": "2026-12-30T04:00Z/2026-12-30T08:43Z",
+  "last_utc": "2026-12-30T20:28Z",
+  "window_utc": "2026-12-30T08:43Z/2026-12-30T20:28Z",
   "note": "incremental since previous window; Netlify totals only (get-topk): referrers (a site's NAME only is kept, never the address of the page), urls_with_query (browser and text/plain), user_agent_categories; no request logs or request detail for visits, no client-address or country list (rule VISITORS' PRIVACY, as revised 16 Dec 2026)",
   "per_tag": {
    "fb-wil-1118": {
@@ -311,7 +321,7 @@
   "assessment_completions": 0,
   "tour_form_views": 0,
   "tour_requests": "0",
-  "genuine_detail": "21:59 29 Dec-02:4x 30 Dec Chicago (cse_014eaiScfqG98MGhLR7j1nbu, Netlify totals): 555 requests (crawler 240, ai-agent 151, browser 91, page-preview 50, tooling 16, other 7). Browser /styles.css 4 (stylesheet estimate 4, ESTIMATE). Browser HTML referrers: none 60, own pages ~16, google.com 1. Browser hits on the community record pages were 2 each across ~18 pages (pattern of an automated browser-class crawl, not counted). No /t/ beacons at all in the window; checklist PDF and /?tour=form not among browser URLs; 0 tour requests (both mailboxes, 3 days: the three notices are the 29 Dec ones already alerted); 0 new org replies (inbox since 04:00Z: automated notices only).",
+  "genuine_detail": "02:43-14:28 Chicago 30 Dec (cse_014eaiSb5Zib7nmJxGGtqpYF, Netlify totals): 4,570 requests (other 2,214, tooling 1,012, crawler 513, browser 359, ai-agent 296, page-preview 172). Browser /styles.css 26 answered 200 (+10 answered 304, repeats; stylesheet estimate 26, ESTIMATE). Browser HTML referrers: none 89, google.com 12, facebook 2 (lm.facebook.com 1, www.facebook.com 1), own pages the rest. Browser beacons: help-view 8 (fb-rp-1230 3, direct 3, em-help-123028 2), help-started 2, help-email 1, help-tried 1, help-saved 1 (fb-rp-1230), landed 2; no plan-visit, assessment or checklist beacons. POST /api/find-help answered 200: 18 (all classes, includes our own checks; not a count of people). /api/plan-visit: no requests. 1 new help-request notice (alerted); 0 tour requests (both mailboxes, 3 days); 4 new messages from a person in threads the guide wrote.",
   "tour_path_read": "TOUR-PATH READ (worker, 27 Nov 2026, frontier F03): the site records each tour-path step as a GET of a beacon file /t/<event>.txt?s=<arrival tag> (app.js, assessment.js, paying-nav.js on main). Read them with the Netlify observability tool: get-topk, query_name urls_with_query, one URL filter per event (filters on the same field are ORed), e.g. https://evanstonseniorcareguide.com/t/checklist-click.txt, /t/assessment-started.txt, /t/assessment-completed.txt, /t/direct-inquiry-form-view.txt, /t/plan-visit-form-view.txt, /t/inquiry-submitted.txt, /t/landed.txt, /t/viewed-tour-questions.txt. The key's ?s= value is the arrival channel. An event absent from the result had 0 requests in the window: record 0, not null. Map: checklist_opens = checklist-click beacons (plus browser fetches of the PDF from an outside link such as fbclid, named in the note); assessment_starts = assessment-started; tour_form_views = direct-inquiry-form-view + plan-visit-form-view; tour_requests = inquiry-submitted (Gmail stays the check). Netlify keeps 24 hours, so a window older than that stays null. CHANGED 9 Dec 2026 (pull request 244, live from the 03:27Z publish): plan-visit-form-view is now requested only when the form's first field is on screen (or a field is used), no longer when a result renders; direct-inquiry-form-view follows the same rule and is a SUBSET of it (arrivals by a tour link). So tour_form_views = plan-visit-form-view ALONE from that publish on; never add direct-inquiry-form-view to it. Counts before the change are finished assessments plus direct arrivals, not forms seen, and are not comparable. westminster-card-view likewise means the card on screen. result-no_need.txt is now requested for the no-need result (it never was before). The owner's marked test of 9 Dec 02:04-02:06Z (tag test-do-not-count, one inquiry-submitted) is not a visitor and not a tour request. CHANGED 16 Dec 2026 (supervising session, after a false tour-request alert): EVERY beacon read carries the filter UserAgentCategory = browser. The same files are requested by our own checks (the operator's live check and the publish check after every publish: user agent ESCG-harness or ESCG-publish-check, category other), by link previews and by crawlers. On 16 Dec the live check's one request of each file was read as 1 plan-visit-submitted, 1 plan-visit-saved and 1 inquiry-submitted. A count without that filter is never recorded. WHAT A FORM SUBMISSION IS (owner's instruction of 16 Dec 22:37Z, investigated the same hour): a POST to https://evanstonseniorcareguide.com/api/plan-visit answered 200. Read it with get-counts and that URL filter, query_name methods and query_name status_codes, over the same window. Confirmed by a control: our harness's GET (answered 405) at 22:41Z and its empty POST (answered 400) at 22:43Z on 16 Dec appeared in those counts within 90 seconds; before them the counts for that address were empty for 24 hours. Neither is a submission, and function_names alone is not the test (any request counts there). A 200 there with no 'Tour Inquiry' email in Gmail = ALERT 'a tour request was saved and its notification is missing': the record is in the store, which only the owner opens; get-counts with LogText 'plan-visit: notification rejected' or 'plan-visit: notification threw' says why. The /t/ steps alone never raise an alert. All of these are totals: no single request is opened. The owner-approved marked test of 16 Dec 22:52-22:54Z (tag test-do-not-count; ONE POST answered 200 at 22:53Z; one notification, listed in inquiries.excluded_tests) is not a visit, not a tour-form view and not a tour request: leave out everything tagged test-do-not-count, and subtract its three untagged browser-class steps from the window that holds them: 1 direct-inquiry-form-view, 1 plan-visit-form-view, 1 inquiry-submitted. The 200 POST of that minute is the test, not a lead.",
   "guide_landing_read": "GUIDE LANDINGS (worker, frontier I03, 2026-12-01T16:52Z): guide pages fire no beacon (nav.js on main; the privacy notice lists landing on the home page only, so no beacon is added). 12 of 13 waiting post texts link to a guide. Count a tagged guide landing from Netlify's request log instead: get-topk query_name user_agents with a URL filter on the tagged guide address (or urls_with_query on the guide path), then keep only browser user agents and drop every Meta crawler and preview agent ('facebookexternalhit', 'Facebot', 'meta-webindexer', 'HatchFeed ... link preview', 'meta-externalagent'), bots, curl/python/ESCG-publish-check and the worker's own phone walks (Playwright 'iPhone OS 15_0 ... Version/26.6 Mobile/15E148 Safari/604.1'). A Facebook in-app browser carries 'FBAN' or 'FBAV' or '[FB_IAB' in its agent: count those first. Record the guide landings per tag in per_tag.genuine_visitors (visits, from 16 Dec 2026) with the note 'from the topk totals (guide landing)'. Tested 2026-12-01T16:52Z on /guides/does-medicare-pay-for-senior-care/: the 24-hour top agents separate cleanly (curl 5, worker iPhone walk 5, meta-webindexer 8, HatchFeed preview 1, ExaSearchBot 2, publish check 2, one desktop Chrome). TOOL (lab, 14 Dec 2026; totals only from 16 Dec 2026, rule VISITORS' PRIVACY): python3 -I ops/research/tag_read.py --tag TAG FILE... applies these rules to the saved output of get-topk user_agents (URL filter on the tagged address) and prints visits per class with agents only as hashes; it refuses request-detail input. Never fetch get-request-detail or get-request-logs to count visits. Record per_tag.genuine_visitors as VISITS (the field keeps its name).",
   "pdf_tag_read": "5 Dec 2026 (worker), revised 16 Dec 2026 (rule VISITORS' PRIVACY, totals only): tagged PDF opens (?ref=... on /downloads/*.pdf) fire no beacon; read them with get-topk urls_with_query (page 2 holds the count-1 rows) and get-topk user_agents with the same URL filter. No get-request-detail. curl user agents are our own link checks.",
@@ -496,8 +506,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-30T08:43Z",
-  "last_check_method": "curl (cse_014eaiScfqG98MGhLR7j1nbu): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF /downloads/senior-living-tour-checklist.pdf 200 (application/pdf)"
+  "last_check_utc": "2026-12-30T20:30Z",
+  "last_check_method": "curl (cse_014eaiSb5Zib7nmJxGGtqpYF): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF /downloads/senior-living-tour-checklist.pdf 200 (application/pdf)"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -625,7 +635,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-12-28T03:59Z worker monitor (cse_014eaiScqg65bFJkmvb9jqMB): site 4/4 200; Netlify 1,805 requests since 21:36Z, browser 314, visits +1 (stylesheet method), facebook/google loads not counted (overlap the automated post-edit window); tour requests 0 (both mailboxes); org replies 0 new; #574 and #575 (with #576) merged 22:10Z and live (live.json 9bf983b, 22:32Z); open PRs 432, 439, 578, 579 clean; 307 newly dirty (task refresh-pr:307 added); 384, 418, 433-438, 518, 546, 560 dirty as before; GSC read of 23 Dec already recorded",
   "2026-12-27T21:36Z worker monitor (cse_014eaiSdzYvW9x7Knqvx7joa): site 4/4 200; Netlify 3,522 requests since 08:15Z, browser 353, visits +18 (stylesheet method), facebook ~6, google ~4; funnel beacons all automated (other/tooling, near the #572 publish); tour requests 0 (both mailboxes); org replies 0 new; package #572 (with #570, #571) merged 15:19Z and live (live.json 205e64c, 15:32Z); open PRs 307, 432, 439, 574, 575, 578 clean; 384, 418, 433-438, 518, 546, 560 dirty, all already under OUT of the package (known source conflicts, held or duplicates)",
   "2026-12-14T00:25Z worker monitor (cse_014eaiSbyLRym2fvkhSnEMaq): site 200 x4; 1 genuine Facebook visitor (hol-lf-1213), 0 funnel beacons from people (one ESCG-harness test burst); tour requests 0; 0 new org replies; package #295 merged 13 Dec and live (live.json d6aa5a0); open PRs 296-307 all mergeable; GSC read of 9 Dec already recorded",
   "2026-12-13T16:37Z worker walk (cse_014eaiSfAUzJgkbqvyoj3KTu): Playwright iPhone 13 walk of the live site with ref=walk-test, 16:36-16:40Z: /guides/illinois-medicaid-estate-recovery/, /guides/va-caregiver-support-program/, /assisted-living-evanston/, then guide -> 6 questions -> result. It fired /t/landed, assessment-started and assessment-completed with s=walk-test plus q2, q4, result-no_need, restarted, viewed-costs: NOT genuine, exclude from every count. No page error, no failed request; tour links resolve to /?tour=form#plan-visit.",
@@ -684,7 +693,8 @@
   "2026-12-25T07:59Z worker monitor (night watch cse_014eaiSdz6tNFSetkb14G2CF): site 4/4 200; Netlify 1641 requests since 20:38Z, browser 83, 1 POST (retention function, not a form); tour requests 0 (both mailboxes); org replies 1 new + 1 in a counted thread (56), 1 bounce; PACKAGE #495 MERGED 00:16Z (13 contained PRs all merged), live: publish task deployed 7fd3d5e = main at 00:31Z, assisted-living-cost page equals main _dist (Netlify URL rewriting only); merged numbers cleared from lane open_prs, after-merge:495 task added; dirty PRs 384, 433, 435-438 unchanged (source conflicts, OUT); GSC Make read 2026-12-23T18:56Z already recorded, skipped; referral_emails_sent raised to operator total 593",
   "2026-12-30T00:5xZ worker cse_014eaiSbgjnvFqZ9CFxf4eA8 (lab look, not the monitor pass): Netlify POST /api/find-help 3 in 24h (15:34Z the marked test; 22:35Z and 22:36Z new); Gmail: 2 help-request notices, same outside sender, unread; ALERT sent (push). Hashes only in inquiries.alerted. Not yet counted as genuine: the supervising session's day block reads and counts help_requests.",
   "2026-12-30T04:00Z worker monitor (cse_014eaiSb45QfyvL2aVnmxPBh, night watch): site 4/4 200; Netlify 1,799 requests since 20:59Z, browser 183, stylesheet estimate 14; tour requests 0 new (both mailboxes; the two 22:35Z/22:36Z help-request notices already alerted); org replies +1 (city department, sent thread); merges: #591 merged 00:30Z and live (live.json main d29902f, published 01:32Z), removed from build open_prs; GSC Make read 2026-12-23T18:56Z already recorded, skipped",
-  "2026-12-30T08:43Z worker monitor (cse_014eaiScfqG98MGhLR7j1nbu, night watch): site 4/4 200; Netlify 555 requests since 04:00Z, browser 91, stylesheet estimate 4; tour requests 0 new (both mailboxes); org replies 0 new; merges: none new (#596 package and its contents merged earlier; open PRs unchanged, #518 dirty but marked do-not-merge duplicate, #560 already in unshipped); GSC Make read 2026-12-23T18:56Z already recorded, skipped"
+  "2026-12-30T08:43Z worker monitor (cse_014eaiScfqG98MGhLR7j1nbu, night watch): site 4/4 200; Netlify 555 requests since 04:00Z, browser 91, stylesheet estimate 4; tour requests 0 new (both mailboxes); org replies 0 new; merges: none new (#596 package and its contents merged earlier; open PRs unchanged, #518 dirty but marked do-not-merge duplicate, #560 already in unshipped); GSC Make read 2026-12-23T18:56Z already recorded, skipped",
+  "2026-12-30T20:5xZ worker monitor (cse_014eaiSb5Zib7nmJxGGtqpYF): site ok; ~26 visits (estimate); 1 help request (alerted), 0 tour requests; 4 org messages from a person; Search Console read of 30 Dec recorded (6,916 impressions, 45 clicks, position 29.7)"
  ],
  "facebook_interruptions_past": [
   {
@@ -1174,6 +1184,30 @@
     "utc": "2026-12-29",
     "class": "city aging department",
     "kind": "reply from a person in a sent thread, about 5.5 hours after our message of 15:55Z (counted)"
+   },
+   {
+    "sha256": "446744b8101672b99a4b26b758ea4704d7f9b14bb0f3dd6f5e5ee6233f512743",
+    "utc": "2026-12-30",
+    "class": "library",
+    "kind": "message from a person in a thread the guide wrote (not opened by the worker; the supervising session reads it)"
+   },
+   {
+    "sha256": "a19a1a77f0bca54a4c2a88896cd2cf7d49d8f7aac01364831febab3631f54742",
+    "utc": "2026-12-30",
+    "class": "library",
+    "kind": "message from a person in a thread the guide wrote (not opened by the worker; the supervising session reads it)"
+   },
+   {
+    "sha256": "98dbdfb455471923bb9190fcef06db4d0833ed953db6ae0355f2e1f953d5c3a2",
+    "utc": "2026-12-30",
+    "class": "housing authority senior services",
+    "kind": "message from a person in a thread the guide wrote (not opened by the worker; the supervising session reads it)"
+   },
+   {
+    "sha256": "101df64374b21dbeabb7cbaedde438f47c4c99c7914ed5792969ad505b1f7a29",
+    "utc": "2026-12-30",
+    "class": "hospital system",
+    "kind": "message from a person in a thread the guide wrote (not opened by the worker; the supervising session reads it)"
    }
   ],
   "last_utc": "2026-12-30T04:00Z",
@@ -1365,21 +1399,6 @@
  "scoreboard": {
   "note": "one row per Chicago day; each hourly run adds its window; null = could not be read. 2026-11-22 row starts at the 16:25Z-17:25Z window (earlier windows that day logged 0 genuine). From 16 Dec 2026 (rule VISITORS' PRIVACY) the rows hold VISITS read from Netlify topk totals, not visitors: genuine_visitors and by_source keep their names, but a reader who loads a page twice counts twice and a cloud crawler with an ordinary browser agent may slip in. Rows before 16 Dec counted distinct visitors from request detail; the series breaks there. From 24 Dec 2026 the visits figure is the stylesheet-load estimate (browser-class requests for /styles.css; method in ops/improve/proposals/scoreboard-daily-row-2026-12-24.md) and the series breaks there: cached repeat loads are missed and a crawler that loads the stylesheet is counted. by_source is the referrer share of browser-class HTML requests scaled to that estimate, and the step counts are /t/ beacon totals of browser-class requests; each is an estimate, never clicks or people. assessment_completions (the /t/assessment-completed.txt total) is on the rows from 24 Dec. | 2026-12-26 (cse_014eaiSbyAGH61nqh5ySWa3T, ACQ-1837): PERMANENT GAPS. Visits on 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22, 2026-12-23 were never read and are lost for good (host keeps 24 hours); each of those rows carries lost: true. The series has three methods inside any 28-day window that crosses 16 Dec or 24 Dec (distinct visitors to 15 Dec, host totals 16-23 Dec, stylesheet-load estimate from 24 Dec); from 24 Dec one method is kept: the stylesheet-load estimate. These two gaps cannot be repaired, only named. ONE WINDOW: \"28 days\" in every report is the 28 Chicago days ending on the newest daily row (verify_funnel.py and metrics_check.py both). | From 26 Dec 2026 (ACQ-1808): each row carries evanston_page_loads = browser-class requests for /senior-living-evanston/ that Chicago day (Netlify get-counts user_agent_categories with URL filter), an estimate of page loads, not people. | 2026-12-29 (ACQ-1958): from 29 Dec the rows carry help_views, help_starts, help_email, help_tried, help_saved and help_out, each the browser-class Netlify total of one file (/t/help-view.txt, help-started, help-email, help-tried, help-saved, help-out) for the pass's window, read with a URL filter and urls_with_query so the arrival note (?s=) shows; hits marked ?s=owner-test and a pass's own checks are not counted, a step not read is left off the row (never 0), and each is a count of steps, never of people.",
   "daily": [
-   {
-    "date_chicago": "2026-11-25",
-    "genuine_visitors": 5,
-    "by_source": {
-     "facebook": 3,
-     "referral": 0,
-     "search": 1,
-     "other": 1
-    },
-    "checklist_opens": null,
-    "assessment_starts": null,
-    "tour_form_views": null,
-    "tour_requests": 0,
-    "note": "00:24 25 Nov-18:25 Chicago; fb-evsk-1125 post 3; 1 direct 13:11 Chicago; 1 Google visit (preadmission screening guide); email-tag beacons at send time not counted; checklist/assessment/tour-form not separable (null)"
-   },
    {
     "date_chicago": "2026-11-26",
     "genuine_visitors": 8,
@@ -1962,11 +1981,32 @@
     "help_submissions": 2,
     "help_families": 1,
     "help_tests": 1
+   },
+   {
+    "date_chicago": "2026-12-30",
+    "genuine_visitors": 26,
+    "by_source": {
+     "facebook": 2,
+     "referral": 0,
+     "search": 12,
+     "other": 12
+    },
+    "checklist_opens": 0,
+    "assessment_starts": 0,
+    "tour_form_views": 0,
+    "tour_requests": 0,
+    "note": " | 02:43-14:28 Chicago (cse_014eaiSb5Zib7nmJxGGtqpYF, Netlify totals): stylesheet estimate +26 (ESTIMATE); search +12 (google.com browser HTML referrers, ESTIMATE), facebook +2, other +12 (remainder); help steps +8 views/+2 started/+1 email/+1 tried/+1 saved; help_requests +1 (notice 17:32Z, alerted; the supervising session confirms); 0 tour-form views, 0 tour requests; 4 new messages from a person (hashed). A later pass adds only requests after 2026-12-30T20:28Z.",
+    "help_views": 8,
+    "help_starts": 2,
+    "help_email": 1,
+    "help_tried": 1,
+    "help_saved": 1,
+    "help_requests": 1
    }
   ],
   "totals": {
    "referral_emails_sent": 627,
-   "org_replies": 67,
+   "org_replies": 71,
    "placements_live": 2,
    "tours_confirmed": "unverified",
    "note_email_results": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works.",
@@ -2079,1593 +2119,566 @@
     "clicks": 36,
     "average_position": 31.8,
     "source": "make"
+   },
+   {
+    "read_utc": "2026-12-30T18:41Z",
+    "period": "2026-11-30..2026-12-27",
+    "impressions": 6916,
+    "clicks": 45,
+    "average_position": 29.7,
+    "source": "make"
    }
   ],
   "search_console_queries": {
-   "read_utc": "2026-12-26T17:45Z",
-   "period": "2026-11-25..2026-12-22",
-   "by": "audit session, in Search Console's own report (Chrome), the domain property",
+   "read_utc": "2026-12-30T18:41Z",
    "queries": [
     {
-     "query": "idph complaint lookup",
-     "clicks": 1,
-     "impressions": 15,
-     "position": 19.8
-    },
-    {
-     "query": "free rides for seniors to medical appointments",
-     "clicks": 1,
-     "impressions": 1,
-     "position": 2.0
-    },
-    {
      "query": "medicare assisted living",
+     "impressions": 79,
      "clicks": 0,
-     "impressions": 90,
-     "position": 61.3
-    },
-    {
-     "query": "how much does medicare pay for assisted living",
-     "clicks": 0,
-     "impressions": 62,
-     "position": 70.7
-    },
-    {
-     "query": "assisted living cost evanston il",
-     "clicks": 0,
-     "impressions": 51,
-     "position": 72.6
+     "position": 68.9
     },
     {
      "query": "does medicare pay for assisted living in illinois",
+     "impressions": 59,
      "clicks": 0,
-     "impressions": 44,
-     "position": 72.0
+     "position": 70.8
     },
     {
-     "query": "how much does medicare pay for assisted living facility",
+     "query": "assisted living cost evanston il",
+     "impressions": 56,
      "clicks": 0,
-     "impressions": 42,
-     "position": 70.9
-    },
-    {
-     "query": "does medicare cover assisted living",
-     "clicks": 0,
-     "impressions": 34,
-     "position": 31.4
-    },
-    {
-     "query": "how to pay for assisted living with medicare",
-     "clicks": 0,
-     "impressions": 31,
-     "position": 70.5
-    },
-    {
-     "query": "does medicare cover assisted living costs",
-     "clicks": 0,
-     "impressions": 30,
-     "position": 35.7
-    },
-    {
-     "query": "memory care evanston il",
-     "clicks": 0,
-     "impressions": 26,
-     "position": 79.3
-    },
-    {
-     "query": "does medicare pay for assisted living",
-     "clicks": 0,
-     "impressions": 23,
-     "position": 31.3
-    },
-    {
-     "query": "assisted living with medicare",
-     "clicks": 0,
-     "impressions": 23,
-     "position": 51.0
-    },
-    {
-     "query": "assisted living evanston il",
-     "clicks": 0,
-     "impressions": 22,
-     "position": 67.2
+     "position": 72.4
     },
     {
      "query": "dementia care evanston il",
+     "impressions": 43,
      "clicks": 0,
-     "impressions": 22,
-     "position": 90.3
+     "position": 79.3
+    },
+    {
+     "query": "how much does medicare pay for assisted living",
+     "impressions": 41,
+     "clicks": 0,
+     "position": 72.5
+    },
+    {
+     "query": "advance directive form illinois",
+     "impressions": 38,
+     "clicks": 0,
+     "position": 38.4
+    },
+    {
+     "query": "memory care evanston il",
+     "impressions": 38,
+     "clicks": 0,
+     "position": 77.2
     },
     {
      "query": "alzheimer's care evanston il",
+     "impressions": 33,
      "clicks": 0,
-     "impressions": 21,
-     "position": 90.4
-    },
-    {
-     "query": "assisted living medicare",
-     "clicks": 0,
-     "impressions": 20,
-     "position": 50.1
-    },
-    {
-     "query": "memory care communities evanston il",
-     "clicks": 0,
-     "impressions": 20,
-     "position": 68.0
-    },
-    {
-     "query": "assisted living facilities evanston il",
-     "clicks": 0,
-     "impressions": 20,
-     "position": 69.8
-    },
-    {
-     "query": "does medicare cover assisted living facilities",
-     "clicks": 0,
-     "impressions": 19,
-     "position": 15.1
+     "position": 84.6
     },
     {
      "query": "memory care facility evanston il",
+     "impressions": 30,
      "clicks": 0,
-     "impressions": 19,
-     "position": 81.1
-    },
-    {
-     "query": "memory care facilities evanston il",
-     "clicks": 0,
-     "impressions": 19,
-     "position": 81.4
-    },
-    {
-     "query": "memory care community evanston il",
-     "clicks": 0,
-     "impressions": 18,
-     "position": 76.8
-    },
-    {
-     "query": "nursing home evanston il",
-     "clicks": 0,
-     "impressions": 18,
-     "position": 81.2
-    },
-    {
-     "query": "nursing homes evanston il",
-     "clicks": 0,
-     "impressions": 17,
-     "position": 85.0
-    },
-    {
-     "query": "assisted living facility evanston il",
-     "clicks": 0,
-     "impressions": 16,
-     "position": 62.1
-    },
-    {
-     "query": "senior respite care evanston il",
-     "clicks": 0,
-     "impressions": 14,
-     "position": 28.7
-    },
-    {
-     "query": "assisted living community evanston il",
-     "clicks": 0,
-     "impressions": 14,
-     "position": 71.6
-    },
-    {
-     "query": "does medicare assist with assisted living",
-     "clicks": 0,
-     "impressions": 13,
-     "position": 15.8
-    },
-    {
-     "query": "long term care evanston il",
-     "clicks": 0,
-     "impressions": 11,
-     "position": 72.5
-    },
-    {
-     "query": "does medicare or medicaid pay for assisted living",
-     "clicks": 0,
-     "impressions": 11,
-     "position": 81.3
-    },
-    {
-     "query": "caregiver support evanston",
-     "clicks": 0,
-     "impressions": 10,
-     "position": 22.9
-    },
-    {
-     "query": "medicare pay for assisted living",
-     "clicks": 0,
-     "impressions": 10,
-     "position": 65.1
-    },
-    {
-     "query": "life care community evanston il",
-     "clicks": 0,
-     "impressions": 9,
-     "position": 66.0
-    },
-    {
-     "query": "evanston illinois assisted living",
-     "clicks": 0,
-     "impressions": 9,
-     "position": 67.3
-    },
-    {
-     "query": "skilled nursing evanston il",
-     "clicks": 0,
-     "impressions": 9,
-     "position": 77.9
-    },
-    {
-     "query": "skilled nursing facility evanston il",
-     "clicks": 0,
-     "impressions": 9,
-     "position": 83.9
-    },
-    {
-     "query": "dementia senior care advisor evanston il",
-     "clicks": 0,
-     "impressions": 8,
-     "position": 59.6
-    },
-    {
-     "query": "assisted living on medicare",
-     "clicks": 0,
-     "impressions": 8,
-     "position": 69.5
-    },
-    {
-     "query": "ccrc evanston il",
-     "clicks": 0,
-     "impressions": 8,
-     "position": 72.6
-    },
-    {
-     "query": "do assisted living facilities accept medicare",
-     "clicks": 0,
-     "impressions": 8,
-     "position": 72.9
-    },
-    {
-     "query": "medicare and assisted living",
-     "clicks": 0,
-     "impressions": 8,
-     "position": 78.6
-    },
-    {
-     "query": "does medicare cover assisted living facility",
-     "clicks": 0,
-     "impressions": 7,
-     "position": 23.3
-    },
-    {
-     "query": "assisted living communities evanston il",
-     "clicks": 0,
-     "impressions": 7,
-     "position": 54.3
-    },
-    {
-     "query": "respite care evanston il",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 18.7
-    },
-    {
-     "query": "maintenance free senior living evanston il",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 56.7
-    },
-    {
-     "query": "medicare assisted living benefits",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 69.0
-    },
-    {
-     "query": "paying for assisted living with medicare",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 77.8
-    },
-    {
-     "query": "medicare for assisted living",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 79.2
-    },
-    {
-     "query": "respite care evanston",
-     "clicks": 0,
-     "impressions": 5,
-     "position": 14.2
-    },
-    {
-     "query": "medicare requirements for assisted living",
-     "clicks": 0,
-     "impressions": 5,
-     "position": 24.4
-    },
-    {
-     "query": "does medicare cover any assisted living costs",
-     "clicks": 0,
-     "impressions": 5,
-     "position": 25.2
-    },
-    {
-     "query": "assisted living for medicare patients",
-     "clicks": 0,
-     "impressions": 5,
-     "position": 56.4
-    },
-    {
-     "query": "does medicare cover assisted living cost",
-     "clicks": 0,
-     "impressions": 5,
-     "position": 70.2
-    },
-    {
-     "query": "evanston assisted living",
-     "clicks": 0,
-     "impressions": 4,
-     "position": 58.8
-    },
-    {
-     "query": "will medicare pay for assisted living",
-     "clicks": 0,
-     "impressions": 4,
-     "position": 62.5
-    },
-    {
-     "query": "how much will medicare pay for assisted living",
-     "clicks": 0,
-     "impressions": 4,
      "position": 78.5
     },
     {
-     "query": "assisted living paid by medicare",
+     "query": "memory care facilities evanston il",
+     "impressions": 29,
      "clicks": 0,
-     "impressions": 4,
-     "position": 80.2
+     "position": 71.3
     },
     {
-     "query": "medicare and assisted living facilities",
+     "query": "how to pay for assisted living with medicare",
+     "impressions": 29,
      "clicks": 0,
-     "impressions": 3,
-     "position": 12.7
+     "position": 73.9
     },
     {
-     "query": "assisted living covered by medicare",
+     "query": "illinois nursing home abuse",
+     "impressions": 29,
      "clicks": 0,
-     "impressions": 3,
-     "position": 30.0
+     "position": 79.6
     },
     {
-     "query": "medicare assisted living facilities",
+     "query": "assisted living evanston il",
+     "impressions": 28,
      "clicks": 0,
-     "impressions": 3,
-     "position": 45.0
+     "position": 68.5
     },
     {
-     "query": "medicare and assisted living costs",
+     "query": "how much does medicare pay for assisted living facility",
+     "impressions": 28,
      "clicks": 0,
-     "impressions": 3,
-     "position": 47.3
+     "position": 69.6
     },
     {
-     "query": "evanston senior living",
+     "query": "fide dsnp",
+     "impressions": 27,
      "clicks": 0,
-     "impressions": 3,
-     "position": 62.3
+     "position": 44.3
     },
     {
-     "query": "can medicare pay for assisted living",
+     "query": "fide-snp",
+     "impressions": 27,
      "clicks": 0,
-     "impressions": 2,
-     "position": 15.0
+     "position": 36.9
     },
     {
-     "query": "does medicare cover assisted living 2025",
+     "query": "parent wants to leave assisted living",
+     "impressions": 27,
      "clicks": 0,
-     "impressions": 2,
-     "position": 24.0
+     "position": 37.1
     },
     {
-     "query": "caregiver services evanston",
+     "query": "assisted living facilities evanston il",
+     "impressions": 26,
      "clicks": 0,
-     "impressions": 2,
-     "position": 28.5
+     "position": 69.5
     },
     {
-     "query": "does medicare pay for assisted living facilities",
+     "query": "pending hfs",
+     "impressions": 26,
      "clicks": 0,
-     "impressions": 2,
-     "position": 30.0
+     "position": 5.7
     },
     {
-     "query": "what does medicare cover for assisted living",
+     "query": "illinois advance directive",
+     "impressions": 25,
      "clicks": 0,
-     "impressions": 2,
-     "position": 30.0
+     "position": 83.6
     },
     {
-     "query": "does medicare part b pay for assisted living",
+     "query": "memory care communities evanston il",
+     "impressions": 25,
      "clicks": 0,
-     "impressions": 2,
-     "position": 35.0
+     "position": 65.9
     },
     {
-     "query": "stair lift evanston",
+     "query": "home care agency reporting",
+     "impressions": 24,
      "clicks": 0,
-     "impressions": 2,
-     "position": 38.0
+     "position": 77.7
     },
     {
-     "query": "cognitive impairment evanston",
+     "query": "illinois assisted living ombudsman",
+     "impressions": 23,
      "clicks": 0,
-     "impressions": 2,
-     "position": 40.0
+     "position": 48.6
     },
     {
-     "query": "senior care evanston",
+     "query": "memory care community evanston il",
+     "impressions": 23,
      "clicks": 0,
-     "impressions": 2,
-     "position": 46.0
+     "position": 72.1
     },
     {
-     "query": "is assisted living covered under medicare",
+     "query": "responsible party assisted living",
+     "impressions": 23,
      "clicks": 0,
-     "impressions": 2,
-     "position": 51.0
+     "position": 35.8
     },
     {
-     "query": "does medicare pay assisted living facilities",
+     "query": "estate power of attorney",
+     "impressions": 22,
      "clicks": 0,
-     "impressions": 2,
-     "position": 53.5
+     "position": 60.0
     },
     {
-     "query": "evanston nursing home",
+     "query": "assisted living facility evanston il",
+     "impressions": 21,
      "clicks": 0,
-     "impressions": 2,
-     "position": 72.0
+     "position": 61.6
     },
     {
-     "query": "medicare payments for assisted living",
+     "query": "nursing home evanston il",
+     "impressions": 21,
      "clicks": 0,
-     "impressions": 2,
-     "position": 72.5
+     "position": 82.3
     },
     {
-     "query": "does assisted living take medicare",
+     "query": "senior respite care evanston il",
+     "impressions": 21,
      "clicks": 0,
-     "impressions": 2,
-     "position": 75.0
+     "position": 26.5
     },
     {
-     "query": "medicare assisted living coverage",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 80.5
-    },
-    {
-     "query": "nursing homes in evanston il",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 81.0
-    },
-    {
-     "query": "evanston memory care",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 85.5
-    },
-    {
-     "query": "does medicare or medicaid pay for assisted living facilities",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 89.5
-    },
-    {
-     "query": "assisted living service evanston",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 90.5
-    },
-    {
-     "query": "alzheimer's evanston",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 8.0
-    },
-    {
-     "query": "how does medicare pay for assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 10.0
-    },
-    {
-     "query": "skokie senior services",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 11.0
-    },
-    {
-     "query": "how much does medicare cover for assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 21.0
-    },
-    {
-     "query": "assisted living and medicare coverage",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 24.0
-    },
-    {
-     "query": "will medicare cover assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 24.0
-    },
-    {
-     "query": "does medicare pay for assisted living 2025",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 26.0
-    },
-    {
-     "query": "help at home skokie",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 27.0
-    },
-    {
-     "query": "medicare senior assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 27.0
-    },
-    {
-     "query": "evanston caregiver",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 28.0
-    },
-    {
-     "query": "senior assisted living medicare",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 30.0
-    },
-    {
-     "query": "does medicare help pay for assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 32.0
-    },
-    {
-     "query": "does medicare cover assisted living in california",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 34.0
-    },
-    {
-     "query": "is assisted living covered by medicare",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 35.0
-    },
-    {
-     "query": "does medicare advantage cover assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 43.0
-    },
-    {
-     "query": "does medicare pay for assisted living for seniors",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 46.0
-    },
-    {
-     "query": "retirement home evanston il",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 61.0
-    },
-    {
-     "query": "skokie healthcare directives",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 62.0
-    },
-    {
-     "query": "senior care homes near evanston",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 63.0
-    },
-    {
-     "query": "assisted living evanston illinois",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 64.0
-    },
-    {
-     "query": "assisted living evanston",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 66.0
-    },
-    {
-     "query": "how do you pay for assisted living with medicare",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 67.0
-    },
-    {
-     "query": "medicare covered assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 69.0
-    },
-    {
-     "query": "do assisted living facilities take medicare",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 71.0
-    },
-    {
-     "query": "does medicare pay for assisted living or nursing homes",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 71.0
-    },
-    {
-     "query": "does medicare pay assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 72.0
-    },
-    {
-     "query": "does medicare pay for nursing home or assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 72.0
-    },
-    {
-     "query": "does medicare pay for assisted living or nursing home",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 73.0
-    },
-    {
-     "query": "assisted living medicare coverage",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 74.0
-    },
-    {
-     "query": "evanston nursing homes",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 84.0
-    },
-    {
-     "query": "medicare cover assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 84.0
-    },
-    {
-     "query": "nursing home evanston",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 84.0
-    },
-    {
-     "query": "does medicare and medicaid pay for assisted living",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 85.0
-    },
-    {
-     "query": "is assisted living covered by medicare or medicaid",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 86.0
-    },
-    {
-     "query": "assisted living for medicare",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 87.0
-    },
-    {
-     "query": "memory care evanston",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 89.0
-    },
-    {
-     "query": "memory care facilities evanston",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 89.0
-    }
-   ],
-   "in_source": {
-    "queries": 700,
-    "impressions": 2699,
-    "clicks": 2,
-    "note": "What Search Console's table held for the period: 700 named searches (the table may stop at 700). It names the search for 2 of the 39 clicks and 2,699 of the 5,970 showings; the rest it keeps back as too rare."
-   },
-   "stored": "Every search that names Evanston or a nearby town, every search with a click, and every search with medicare and assisted living: 119 rows. Left out of this public file: 12 searches (19 showings, no click) that name one community or its street address.",
-   "rest": {
-    "queries": 569,
-    "impressions": 1623,
-    "clicks": 0,
-    "note": "the named searches not stored: none names Evanston or a nearby town, none has a click"
-   },
-   "choosing_in_source": {
-    "queries": 34,
-    "impressions": 376,
-    "clicks": 0,
-    "position": 75.0,
-    "note": "searches of a family choosing a place near Evanston, counted over all 700 with the scorecard's own test. This list gives 33 and 375: one search (1 showing) names a single community and is left out."
-   },
-   "later_period_read_the_same_hour": {
-    "period": "2026-11-27..2026-12-24",
-    "clicks": 42,
-    "impressions_rounded": "6.28K",
-    "average_position": 29.7,
-    "choosing": {
-     "queries": 34,
-     "impressions": 421,
-     "clicks": 0,
-     "position": 74.7
-    },
-    "last_7_days": {
-     "period": "2026-12-18..2026-12-24",
-     "clicks": 15,
-     "impressions_rounded": "2.11K",
-     "average_position": 22.3
-    },
-    "the_7_days_before": {
-     "period": "2026-12-11..2026-12-17",
-     "clicks": 12,
-     "impressions_rounded": "1.19K",
-     "average_position": 33.9
-    },
-    "note": "Totals only, not entered as search_console[0] because the lists above are for the earlier period; the next full read enters total and lists together."
-   },
-   "previous": {
-    "read_utc": "2026-12-23T18:56Z",
-    "period": "2026-11-23..2026-12-20",
-    "queries": 40,
-    "note": "replaced: it held the first 40 searches of another period, so the scorecard read 14 choosing searches and 271 showings where the source holds 34 and 376"
-   }
-  },
-  "search_console_pages": {
-   "read_utc": "2026-12-26T17:45Z",
-   "period": "2026-11-25..2026-12-22",
-   "by": "audit session, in Search Console's own report (Chrome), the domain property",
-   "pages": [
-    {
-     "page": "https://evanstonseniorcareguide.com/",
-     "clicks": 6,
-     "impressions": 105,
-     "position": 51.6
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-benefit-access-program/",
-     "clicks": 4,
-     "impressions": 533,
+     "query": "idph complaint lookup",
+     "impressions": 20,
+     "clicks": 1,
      "position": 18.4
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-nursing-home-preadmission-screening/",
-     "clicks": 3,
-     "impressions": 261,
-     "position": 10.9
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-nursing-home-assisted-living-closing-illinois/",
-     "clicks": 2,
-     "impressions": 40,
-     "position": 4.9
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/",
-     "clicks": 2,
-     "impressions": 36,
-     "position": 35.9
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-care-facility-complaint/",
-     "clicks": 1,
-     "impressions": 315,
-     "position": 28.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-medicaid-estate-recovery/",
-     "clicks": 1,
-     "impressions": 111,
-     "position": 8.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/assisted-living-medication-help-illinois/",
-     "clicks": 1,
-     "impressions": 62,
-     "position": 6.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/assisted-living-staffing-night-illinois/",
-     "clicks": 1,
-     "impressions": 45,
-     "position": 7.0
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-smokes-assisted-living-nursing-home-illinois/",
-     "clicks": 1,
-     "impressions": 45,
-     "position": 7.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/camera-in-assisted-living-room-illinois/",
-     "clicks": 1,
-     "impressions": 42,
-     "position": 8.1
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/assisted-living-money-runs-out-illinois/",
-     "clicks": 1,
-     "impressions": 40,
-     "position": 26.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/new-year-changes-older-parents-illinois/",
-     "clicks": 1,
-     "impressions": 36,
-     "position": 7.3
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/selling-parents-house-illinois-medicaid/",
-     "clicks": 1,
-     "impressions": 35,
-     "position": 7.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/hospice-in-assisted-living-illinois/",
-     "clicks": 1,
-     "impressions": 32,
-     "position": 8.3
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-wants-to-leave-assisted-living-illinois/",
-     "clicks": 1,
-     "impressions": 27,
-     "position": 25.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-medicaid-prepaid-funeral/",
-     "clicks": 1,
-     "impressions": 26,
-     "position": 7.2
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/senior-transportation-evanston/",
-     "clicks": 1,
-     "impressions": 20,
-     "position": 8.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-refuses-help-at-home-self-neglect-illinois/",
-     "clicks": 1,
-     "impressions": 17,
-     "position": 8.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/evanston-who-to-call/",
-     "clicks": 1,
-     "impressions": 17,
-     "position": 18.1
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-with-dementia-wandering-missing-illinois/",
-     "clicks": 1,
-     "impressions": 15,
-     "position": 5.6
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/assisted-living-move-in-specials-illinois/",
-     "clicks": 1,
-     "impressions": 15,
-     "position": 7.2
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/dementia-evaluation-parent-illinois/",
-     "clicks": 1,
-     "impressions": 11,
-     "position": 33.1
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-assisted-living-rate-increase/",
-     "clicks": 1,
-     "impressions": 10,
-     "position": 4.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/medicare-guide-model-dementia-care/",
-     "clicks": 1,
-     "impressions": 10,
-     "position": 33.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parkinsons-assisted-living-or-nursing-home-illinois/",
-     "clicks": 1,
-     "impressions": 9,
-     "position": 6.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-money-management-program/",
-     "clicks": 1,
-     "impressions": 8,
-     "position": 16.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/does-medicare-pay-for-senior-care/",
-     "clicks": 0,
-     "impressions": 852,
-     "position": 49.6
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/va-caregiver-support-program/",
-     "clicks": 0,
-     "impressions": 473,
-     "position": 51.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/assisted-living-evanston/",
-     "clicks": 0,
-     "impressions": 347,
-     "position": 73.1
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-fide-snp-explained/",
-     "clicks": 0,
-     "impressions": 313,
-     "position": 20.2
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-advance-directive-power-of-attorney/",
-     "clicks": 0,
-     "impressions": 190,
-     "position": 47.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-elder-abuse-reporting/",
-     "clicks": 0,
-     "impressions": 127,
-     "position": 35.3
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-medicaid-long-term-care/",
-     "clicks": 0,
-     "impressions": 99,
-     "position": 27.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/va-home-based-primary-care-and-aide/",
-     "clicks": 0,
-     "impressions": 78,
-     "position": 27.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-medicaid-look-back-period/",
-     "clicks": 0,
-     "impressions": 77,
-     "position": 15.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-home-care-ombudsman-program/",
-     "clicks": 0,
-     "impressions": 67,
-     "position": 26.9
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-nursing-home-responsible-party/",
-     "clicks": 0,
-     "impressions": 56,
-     "position": 30.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-parent-unsafe-driving-family-report/",
-     "clicks": 0,
-     "impressions": 53,
-     "position": 5.9
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-medicaid-pending-nursing-home/",
-     "clicks": 0,
-     "impressions": 52,
-     "position": 11.1
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/pay-for-memory-care-illinois/",
-     "clicks": 0,
-     "impressions": 49,
-     "position": 46.9
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/elderly-parent-scammed-illinois/",
-     "clicks": 0,
-     "impressions": 47,
-     "position": 14.2
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/what-illinois-assisted-living-must-provide/",
-     "clicks": 0,
-     "impressions": 44,
-     "position": 8.9
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-supportive-living-program/",
-     "clicks": 0,
-     "impressions": 44,
-     "position": 8.9
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-long-term-care-ombudsman/",
-     "clicks": 0,
-     "impressions": 44,
-     "position": 9.0
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/assisted-living-come-and-go-illinois/",
-     "clicks": 0,
-     "impressions": 41,
-     "position": 7.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-medicaid-redetermination-renewal/",
-     "clicks": 0,
-     "impressions": 40,
-     "position": 10.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/evanston-respite-care/",
-     "clicks": 0,
-     "impressions": 39,
-     "position": 21.6
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/call-medicare-for-parent-authorization/",
-     "clicks": 0,
-     "impressions": 38,
-     "position": 19.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/licensed-assisted-living-evanston-idph-list/",
-     "clicks": 0,
-     "impressions": 35,
-     "position": 44.0
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/younger-onset-dementia-care-illinois/",
-     "clicks": 0,
-     "impressions": 33,
-     "position": 12.3
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/rehab-hospital-or-nursing-home-rehab-medicare/",
-     "clicks": 0,
-     "impressions": 33,
-     "position": 42.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/assisted-living-doctors-illinois/",
-     "clicks": 0,
-     "impressions": 32,
-     "position": 9.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-dental-dentures-medicare-medicaid-illinois/",
-     "clicks": 0,
-     "impressions": 32,
-     "position": 34.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/who-qualifies-for-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 31,
-     "position": 16.0
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/senior-care-cost-calculator/",
-     "clicks": 0,
-     "impressions": 31,
-     "position": 43.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-power-of-attorney-for-property/",
-     "clicks": 0,
-     "impressions": 30,
-     "position": 52.2
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-hearing-loss-hearing-aids-illinois/",
-     "clicks": 0,
-     "impressions": 29,
-     "position": 10.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/morton-grove-who-to-call/",
-     "clicks": 0,
-     "impressions": 29,
-     "position": 16.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-nursing-home-bed-hold-hospitalization/",
-     "clicks": 0,
-     "impressions": 28,
-     "position": 6.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/moving-parent-to-illinois-from-another-state/",
-     "clicks": 0,
-     "impressions": 28,
-     "position": 13.0
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/adult-day-care-evanston/",
-     "clicks": 0,
-     "impressions": 27,
-     "position": 30.3
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/private-caregiver-in-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 27,
-     "position": 40.6
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/incontinence-supplies-medicare-medicaid-illinois/",
-     "clicks": 0,
-     "impressions": 26,
-     "position": 8.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-who-to-call/",
-     "clicks": 0,
-     "impressions": 24,
-     "position": 17.2
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/skokie-who-to-call/",
-     "clicks": 0,
-     "impressions": 23,
-     "position": 10.1
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-parent-refuses-to-move-guardianship/",
-     "clicks": 0,
-     "impressions": 22,
-     "position": 11.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/pets-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 21,
-     "position": 9.6
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-keeps-falling-at-home-illinois/",
-     "clicks": 0,
-     "impressions": 20,
-     "position": 5.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-serious-mental-illness-care-illinois/",
-     "clicks": 0,
-     "impressions": 20,
-     "position": 7.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-assisted-living-involuntary-move-out/",
-     "clicks": 0,
+     "query": "does medicare cover assisted living",
      "impressions": 19,
-     "position": 11.3
+     "clicks": 0,
+     "position": 69.2
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-home-caregiver-background-check/",
+     "query": "all age treatment will il",
+     "impressions": 19,
      "clicks": 0,
+     "position": 24.1
+    },
+    {
+     "query": "nursing homes evanston il",
+     "impressions": 19,
+     "clicks": 0,
+     "position": 85.6
+    },
+    {
+     "query": "home care reporting",
      "impressions": 18,
-     "position": 17.7
+     "clicks": 0,
+     "position": 86.1
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/medicare-home-health-care/",
-     "clicks": 0,
-     "impressions": 18,
-     "position": 49.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-medicare-savings-program/",
-     "clicks": 0,
+     "query": "does medicare pay for nursing home",
      "impressions": 17,
-     "position": 30.9
+     "clicks": 0,
+     "position": 24.5
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/senior-living-no-family-nearby-illinois/",
+     "query": "illinois assisted living regulations",
+     "impressions": 16,
      "clicks": 0,
-     "impressions": 15,
-     "position": 4.0
+     "position": 61.4
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/dementia-behavior-assisted-living-illinois/",
+     "query": "idph complaint hotline",
+     "impressions": 16,
      "clicks": 0,
+     "position": 12.2
+    },
+    {
+     "query": "life care community evanston il",
+     "impressions": 16,
+     "clicks": 0,
+     "position": 66.3
+    },
+    {
+     "query": "assisted living community evanston il",
      "impressions": 15,
+     "clicks": 0,
+     "position": 71.7
+    },
+    {
+     "query": "assisted living with medicare",
+     "impressions": 14,
+     "clicks": 0,
+     "position": 66.9
+    }
+   ]
+  },
+  "search_console_pages": {
+   "read_utc": "2026-12-30T18:41Z",
+   "note": "pages with 39 or more impressions plus every page with a click (51 of about 170 rows in the read); cse_014eaiSb5Zib7nmJxGGtqpYF",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 113,
+     "clicks": 6,
+     "position": 55.0
+    },
+    {
+     "page": "/guides/new-year-changes-older-parents-illinois/",
+     "impressions": 103,
+     "clicks": 3,
+     "position": 9.2
+    },
+    {
+     "page": "/guides/parent-nursing-home-assisted-living-closing-illinois/",
+     "impressions": 57,
+     "clicks": 3,
      "position": 6.0
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-hoarding-unsafe-home-illinois/",
-     "clicks": 0,
-     "impressions": 13,
-     "position": 5.5
+     "page": "/guides/",
+     "impressions": 45,
+     "clicks": 2,
+     "position": 48.6
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/how-long-to-move-into-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 13,
-     "position": 6.1
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/couple-different-care-needs-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 13,
-     "position": 13.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/lgbtq-parent-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 13,
+     "page": "/guides/hospice-in-assisted-living-illinois/",
+     "impressions": 50,
+     "clicks": 2,
      "position": 17.5
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/assisted-living-cost-illinois/",
-     "clicks": 0,
-     "impressions": 13,
-     "position": 60.8
+     "page": "/guides/illinois-benefit-access-program/",
+     "impressions": 568,
+     "clicks": 2,
+     "position": 19.7
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/check-illinois-inspection-records/",
-     "clicks": 0,
-     "impressions": 12,
-     "position": 10.8
+     "page": "/guides/illinois-nursing-home-preadmission-screening/",
+     "impressions": 253,
+     "clicks": 2,
+     "position": 10.3
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-move-in-with-you-or-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 12,
-     "position": 11.9
+     "page": "/guides/assisted-living-medication-help-illinois/",
+     "impressions": 94,
+     "clicks": 1,
+     "position": 7.4
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/home-modifications-stair-lift-ramp-illinois/",
-     "clicks": 0,
-     "impressions": 12,
-     "position": 28.3
+     "page": "/guides/assisted-living-money-runs-out-illinois/",
+     "impressions": 41,
+     "clicks": 1,
+     "position": 26.3
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/",
-     "clicks": 0,
-     "impressions": 10,
-     "position": 8.9
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/rogers-park-west-ridge-who-to-call/",
-     "clicks": 0,
-     "impressions": 10,
-     "position": 11.1
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/",
-     "clicks": 0,
-     "impressions": 10,
-     "position": 26.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-memory-care-assisted-living/",
-     "clicks": 0,
-     "impressions": 10,
-     "position": 34.6
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/wheelchair-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 9,
-     "position": 6.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-home-delivered-meals/",
-     "clicks": 0,
-     "impressions": 9,
-     "position": 39.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/long-term-care-insurance-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 9,
-     "position": 41.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/elderly-parent-refuses-to-bathe-illinois/",
-     "clicks": 0,
-     "impressions": 8,
-     "position": 4.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/medicare-fast-appeal-hospital-rehab-discharge/",
-     "clicks": 0,
-     "impressions": 8,
-     "position": 6.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/heart-failure-assisted-living-or-nursing-home-illinois/",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 6.0
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/glenview-who-to-call/",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 9.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-limited-english-interpreter-illinois/",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 22.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/adult-day-care-medicare-illinois-va/",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 24.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 59.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/va-nursing-home-and-respite-care/",
-     "clicks": 0,
-     "impressions": 5,
-     "position": 6.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-family-caregiver-support-program/",
-     "clicks": 0,
-     "impressions": 5,
-     "position": 10.4
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-belongings-moving-assisted-living-evanston/",
-     "clicks": 0,
-     "impressions": 4,
-     "position": 4.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/wilmette-who-to-call/",
-     "clicks": 0,
-     "impressions": 4,
-     "position": 7.8
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/medicare-durable-medical-equipment-coverage/",
-     "clicks": 0,
-     "impressions": 4,
-     "position": 28.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/family-meeting-parent-care-siblings-illinois/",
-     "clicks": 0,
-     "impressions": 3,
-     "position": 3.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-nursing-home-resident-rights/",
-     "clicks": 0,
-     "impressions": 3,
-     "position": 6.7
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/stroke-assisted-living-or-nursing-home-illinois/",
-     "clicks": 0,
-     "impressions": 3,
-     "position": 7.0
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-pace-program/",
-     "clicks": 0,
-     "impressions": 3,
+     "page": "/guides/assisted-living-move-in-specials-illinois/",
+     "impressions": 25,
+     "clicks": 1,
      "position": 7.7
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-community-care-program/",
-     "clicks": 0,
-     "impressions": 3,
-     "position": 8.7
+     "page": "/guides/assisted-living-staffing-night-illinois/",
+     "impressions": 58,
+     "clicks": 1,
+     "position": 6.9
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/reverse-mortgage-parent-assisted-living-nursing-home/",
-     "clicks": 0,
-     "impressions": 3,
-     "position": 29.7
+     "page": "/guides/camera-in-assisted-living-room-illinois/",
+     "impressions": 62,
+     "clicks": 1,
+     "position": 8.3
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-hire-family-member-caregiver/",
-     "clicks": 0,
-     "impressions": 3,
-     "position": 59.7
+     "page": "/guides/illinois-care-facility-complaint/",
+     "impressions": 416,
+     "clicks": 1,
+     "position": 27.6
     },
     {
-     "page": "https://evanstonseniorcareguide.com/sourcing/",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 1.0
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-life-plan-contracts/",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 3.5
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/park-ridge-who-to-call/",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 7.0
-    },
-    {
-     "page": "https://evanstonseniorcareguide.com/guides/highland-park-who-to-call/",
-     "clicks": 0,
-     "impressions": 2,
+     "page": "/guides/illinois-long-term-care-ombudsman/",
+     "impressions": 78,
+     "clicks": 1,
      "position": 10.5
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/lake-forest-who-to-call/",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 11.0
+     "page": "/guides/illinois-medicaid-estate-recovery/",
+     "impressions": 104,
+     "clicks": 1,
+     "position": 8.4
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-lease-moving-into-care-evanston/",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 13.5
+     "page": "/guides/illinois-medicaid-prepaid-funeral/",
+     "impressions": 38,
+     "clicks": 1,
+     "position": 16.1
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/life-insurance-pay-for-assisted-living-illinois/",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 48.0
+     "page": "/guides/parent-refuses-help-at-home-self-neglect-illinois/",
+     "impressions": 45,
+     "clicks": 1,
+     "position": 14.6
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-home-alone-winter-heat-illinois/",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 1.0
+     "page": "/guides/parent-serious-mental-illness-care-illinois/",
+     "impressions": 34,
+     "clicks": 1,
+     "position": 8.3
     },
     {
-     "page": "https://evanstonseniorcareguide.com/privacy.html",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 3.0
+     "page": "/guides/parent-smokes-assisted-living-nursing-home-illinois/",
+     "impressions": 51,
+     "clicks": 1,
+     "position": 7.1
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/elderly-parent-depressed-wont-get-help-illinois/",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 5.0
+     "page": "/guides/parent-wants-to-leave-assisted-living-illinois/",
+     "impressions": 49,
+     "clicks": 1,
+     "position": 26.7
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/elderly-parent-drinking-too-much-illinois/",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 5.0
+     "page": "/guides/selling-parents-house-illinois-medicaid/",
+     "impressions": 58,
+     "clicks": 1,
+     "position": 7.0
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/independent-living-evanston/",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 5.0
+     "page": "/guides/senior-transportation-evanston/",
+     "impressions": 32,
+     "clicks": 1,
+     "position": 10.4
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/religious-practice-assisted-living-illinois/",
+     "page": "/assisted-living-evanston/",
+     "impressions": 425,
      "clicks": 0,
-     "impressions": 1,
-     "position": 5.0
+     "position": 72.4
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/dementia-evenings-getting-harder-illinois/",
+     "page": "/guides/does-medicare-pay-for-senior-care/",
+     "impressions": 643,
      "clicks": 0,
-     "impressions": 1,
-     "position": 8.0
+     "position": 61.0
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/illinois-senior-health-insurance-program/",
+     "page": "/guides/va-caregiver-support-program/",
+     "impressions": 392,
      "clicks": 0,
-     "impressions": 1,
-     "position": 8.0
+     "position": 55.2
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/parent-losing-sight-medicare-va-illinois/",
+     "page": "/guides/illinois-fide-snp-explained/",
+     "impressions": 318,
      "clicks": 0,
-     "impressions": 1,
+     "position": 20.5
+    },
+    {
+     "page": "/guides/illinois-advance-directive-power-of-attorney/",
+     "impressions": 177,
+     "clicks": 0,
+     "position": 47.5
+    },
+    {
+     "page": "/guides/illinois-medicaid-long-term-care/",
+     "impressions": 143,
+     "clicks": 0,
+     "position": 25.5
+    },
+    {
+     "page": "/guides/illinois-elder-abuse-reporting/",
+     "impressions": 134,
+     "clicks": 0,
+     "position": 39.3
+    },
+    {
+     "page": "/guides/illinois-medicaid-look-back-period/",
+     "impressions": 103,
+     "clicks": 0,
+     "position": 16.5
+    },
+    {
+     "page": "/guides/illinois-medicaid-pending-nursing-home/",
+     "impressions": 91,
+     "clicks": 0,
      "position": 9.0
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/memory-care-evanston/",
+     "page": "/guides/va-home-based-primary-care-and-aide/",
+     "impressions": 78,
      "clicks": 0,
-     "impressions": 1,
-     "position": 10.0
+     "position": 27.8
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/des-plaines-who-to-call/",
+     "page": "/guides/report-illinois-home-care-agency/",
+     "impressions": 66,
      "clicks": 0,
-     "impressions": 1,
-     "position": 12.0
+     "position": 13.5
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/lincolnwood-who-to-call/",
+     "page": "/guides/what-illinois-assisted-living-must-provide/",
+     "impressions": 65,
      "clicks": 0,
-     "impressions": 1,
-     "position": 14.0
+     "position": 11.9
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/nursing-homes-evanston/",
+     "page": "/guides/illinois-home-care-ombudsman-program/",
+     "impressions": 62,
      "clicks": 0,
-     "impressions": 1,
-     "position": 18.0
+     "position": 28.9
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/tour-assisted-living-holiday-week-evanston/",
+     "page": "/guides/illinois-parent-unsafe-driving-family-report/",
+     "impressions": 61,
      "clicks": 0,
-     "impressions": 1,
-     "position": 23.0
+     "position": 5.7
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/assisted-living-tax-deduction-parent/",
+     "page": "/guides/illinois-nursing-home-responsible-party/",
+     "impressions": 57,
      "clicks": 0,
-     "impressions": 1,
-     "position": 38.0
+     "position": 30.3
     },
     {
-     "page": "https://evanstonseniorcareguide.com/guides/va-aid-and-attendance-benefit/",
+     "page": "/guides/assisted-living-come-and-go-illinois/",
+     "impressions": 55,
      "clicks": 0,
-     "impressions": 1,
-     "position": 60.0
+     "position": 14.2
+    },
+    {
+     "page": "/guides/elderly-parent-scammed-illinois/",
+     "impressions": 55,
+     "clicks": 0,
+     "position": 14.7
+    },
+    {
+     "page": "/guides/who-qualifies-for-assisted-living-illinois/",
+     "impressions": 55,
+     "clicks": 0,
+     "position": 27.7
+    },
+    {
+     "page": "/guides/younger-onset-dementia-care-illinois/",
+     "impressions": 51,
+     "clicks": 0,
+     "position": 15.7
+    },
+    {
+     "page": "/guides/adult-day-care-evanston/",
+     "impressions": 49,
+     "clicks": 0,
+     "position": 36.0
+    },
+    {
+     "page": "/guides/pay-for-memory-care-illinois/",
+     "impressions": 49,
+     "clicks": 0,
+     "position": 46.9
+    },
+    {
+     "page": "/guides/private-caregiver-in-assisted-living-illinois/",
+     "impressions": 43,
+     "clicks": 0,
+     "position": 40.5
+    },
+    {
+     "page": "/guides/illinois-supportive-living-program/",
+     "impressions": 43,
+     "clicks": 0,
+     "position": 9.1
+    },
+    {
+     "page": "/guides/assisted-living-doctors-illinois/",
+     "impressions": 42,
+     "clicks": 0,
+     "position": 10.7
+    },
+    {
+     "page": "/guides/evanston-respite-care/",
+     "impressions": 42,
+     "clicks": 0,
+     "position": 21.2
+    },
+    {
+     "page": "/guides/parent-hearing-loss-hearing-aids-illinois/",
+     "impressions": 42,
+     "clicks": 0,
+     "position": 13.6
+    },
+    {
+     "page": "/guides/illinois-medicaid-redetermination-renewal/",
+     "impressions": 41,
+     "clicks": 0,
+     "position": 10.3
+    },
+    {
+     "page": "/guides/memory-care-evanston/",
+     "impressions": 39,
+     "clicks": 0,
+     "position": 37.4
     }
-   ],
-   "sum_clicks": 39,
-   "note": "All 133 pages Search Console lists for the period. Their clicks add to 39, the total of the same period in search_console[0]: every click is on a listed page (homepage 6, the guides index 2, pages about Evanston 2, statewide and national guides 29). Their showings add to 6,063, more than the total's 5,970, because one search can show two pages.",
-   "previous": {
-    "read_utc": "2026-12-23T18:56Z",
-    "period": "2026-11-23..2026-12-20",
-    "pages": 120,
-    "sum_clicks": 36,
-    "note": "replaced: it covered other days than the total"
-   }
+   ]
   },
   "outside_links": {
    "checked_utc": "2026-12-26T18:50Z",
