@@ -54857,9 +54857,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwrddj8mirwSsjWee",
-   "utc": "2026-12-30T23:42Z",
+   "utc": "2026-12-30T23:43Z",
    "since_utc": "2026-12-30T23:42Z",
-   "stock_ready_start": 102
+   "stock_ready_start": 102,
+   "productive_min": 2,
+   "time_s": {
+    "lab: nothing found": 103
+   },
+   "mark_utc": "2026-12-30T23:43:43Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
@@ -89951,10 +89956,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-30T13:34Z",
-     "run": "cse_014eaiSdgTk1eUmHKMGfXJRK",
+     "last_utc": "2026-12-30T23:43Z",
+     "run": "cse_014eaiSbwrddj8mirwSsjWee",
      "project": null,
-     "result": "30 Dec 2026 13:4xZ, lens conversion. LOOK: main d29902f built, Playwright at 390x844 with every count request blocked: the five statewide guides with clicks in the 24 Dec Search Console read (preadmission screening, medication help, smoking, night staffing, cameras; search brings 33 of 39 clicks to such pages). Every one of the 188 guides links /help/; on all five the first two /help/ links sit at 83 and 121 px from the top (inside the first screen) and a third ('See the places that fit') near the end. /help/ itself was walked at 320 px and on desktop at 01:5xZ today with no defect. FACT: not…",
+     "result": "Lab look, lens conversion, 30 Dec 2026 (worker cse_014eaiSbwrddj8mirwSsjWee). Records read first: ops/research/conversion-path-2026-12-24.md, the ledger, STATUS.constraint. Sources read today (live site, iPhone 13 viewport, Playwright): / ; /guides/new-year-changes-older-parents-illinois/ ; /guides/parent-nursing-home-assisted-living-closing-illinois/ (the two guides with the most search clicks after the home page, Search Console 30 Nov to 27 Dec read at 18:41Z) ; /assisted-living-evanston/ ; /guides/does-medicare-pay-for-senior-care/ (643 showings, 0 clicks) ; /help/. FACT: every page answer…",
      "marker": null
     },
     "competitors": {
@@ -90043,6 +90048,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T23:43Z",
+     "run": "cse_014eaiSbwrddj8mirwSsjWee",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lab look, lens conversion, 30 Dec 2026 (worker cse_014eaiSbwrddj8mirwSsjWee). Records read first: ops/research/conversion-path-2026-12-24.md, the ledger, STATUS.constraint. Sources read today (live site, iPhone 13 viewport, Playwright): / ; /guides/new-year-changes-older-parents-illinois/ ; /guides/parent-nursing-home-assisted-living-closing-illinois/ (the two guides with the most search clicks after the home page, Search Console 30 Nov to 27 Dec read at 18:41Z) ; /assisted-living-evanston/ ; /guides/does-medicare-pay-for-senior-care/ (643 showings, 0 clicks) ; /help/. FACT: every page answered 200; each guide carries the request for help (/help/) at about 61 px from the top and again at the end; home shows \"Get my list\" at 315 px and \"Ask about a tour\" at 773 px; /help/ loads its form (care, towns, when, budget, pay, email) with no page error. FACT: Search Console 30 Nov to 27 Dec: Evanston decision searches still sit at places 54 to 85 (assisted living cost evanston il 56 showings place 72; memory care evanston il 38, place 77; dementia care evanston il 43, place 79) with 0 clicks. The source that could double is search, and its visitors do not yet reach the site from local searches. Candidates weighed: (1) another change to the ask on guides: no, the 24 Dec changes are live and the reading under way needs views, not a second change; (2) a smaller ask on statewide Medicare pages: already carried by the /help/ line at the top; (3) form or consent text: the owner's, not changed. Enough views to judge the ask: about 25 genuine tour-form or /help/ submissions-path views (owner's rule), 2 on record. Verdict: empty sprint. Nothing on the path is at fault today; the constraint is local search reach, which waits on the Search Console read whose period ends after 27 Dec."
+    },
     {
      "utc": "2026-12-30T23:13Z",
      "run": "cse_014eaiSf5St6eqrzzBYXycmZ",
@@ -90769,18 +90786,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens retrospective, read 28 Dec 2026 from the record (loopctl outcomes --days 28, ledger, build order 4 rows). FACT: 28 days to 27 Dec: 142 qualified visitors (search 21, facebook 18, referral 11, other 92), 5 tour-form views, 4 assessment starts, 0 inquiries; 592 referral emails, 61 organisation replies, 2 live placements. Search Console 16-22 Dec: 16 clicks at average position 23.0, up from 9 clicks the week before; the clicks come from rule-question pages. SHAPE OF WHAT WORKED: pages that answer one Illinois family's question from the rule (search, rising week on week) and keepers' pages that list the guide (2 placements); town link posts worked early and are now exhausted (ledger FB-LINK-POSTS). SHAPE OF WHAT FAILED: offer emails (about 1 reply in 20), anything that cannot end in a family's request. NEW FACT this session: of about 16 choosing-stage questions read on results pages since 27 Dec, 15 are already answered by a live or batched page (188 pages on the batch branch), so more rule pages from results-page reads now yield about one page per 15 reads. JUDGMENT: the search play's multiplier is no longer more pages but shipping the 26-page batch and ranking what exists; the constraint (no way for a choosing family to ask, owner decisions in the private row recXIWLKtey4K8gyt) is not moved by more pages or emails tonight. Next month differently: grow rows from Search Console queries with impressions on choosing pages, not results-page reads. No new project: the ideas this evidence supports are owner-gated (the request for help) or already running (PAYER-PAGES, WHO-HELPS-CHOOSE awaiting reads after 4 Jan)."
-    },
-    {
-     "utc": "2026-12-28T00:53Z",
-     "run": "cse_014eaiSdDn7vSUmWHKuPBXpv",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LENS local-seo, read 28 Dec 2026 (cse_014eaiSdDn7vSUmWHKuPBXpv). QUESTION: which local decision query has a first page weak enough to enter? SOURCES read today: fire payload Search Console rows (23 Nov to 20 Dec); desk read C (68 town searches, referral sites 80% of first-ten places, the guide 0) and desk read D (69 searches about a named place's record: referral sites 47.5%; 'inspection report' 23%, 'complaints' 46%, 'cost' 73.5%; the guide 0) whose counts are in the private table; two first pages read by this session: 'assisted living Evanston IL inspection report' (first page entirely federal nursing-home data sites; no page answers for assisted living, which the State licenses) and 'licensed assisted living Glenview IL list state' (directories and referral sites only; no page from the State's record). FACT: the live page licensed-assisted-living-evanston-idph-list already answers this for the test town from the State's record (31 impressions, position 48.9 in the payload). HYPOTHESIS: the same page per North Shore town, from the public record, would meet the weakest first pages found so far. WHY NOT BUILT: it names communities in public, which is held for the owner (names_published; the service-area decision of 27 Dec keeps naming closed). OUTCOME: decision card for the owner in the private table (the evidence and what one such page needs); no page, no task. Reopens when the owner releases naming for the service area."
     }
    ],
    "lenses": [
@@ -90951,9 +90956,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 5,
-    "empty_minutes": 1,
-    "last_utc": "2026-12-30T23:13Z",
+    "empty_streak": 6,
+    "empty_minutes": 2,
+    "last_utc": "2026-12-30T23:43Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
