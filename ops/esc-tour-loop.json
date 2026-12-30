@@ -52925,6 +52925,27 @@
    "result": "30 Dec 2026, second pass: 20 paragraphs of section 2 moved word for word to ops/operator/NEXT-archive-2026-12.md (commits dd8cf2a, 199d6e0): the RESULT records of 22 Dec later and 18 Dec, REPLY FIRST of 18 Dec, and the dated send lists of 15-18 Dec, each with every id shipped in growth.json and completed in state.json. NEXT.md 174,180 -> 163,268 characters (first pass 186,049 -> 174,179). The first reader reopened one block (RESULT of 23 Dec evening: three posts still pending); it was restored byte for byte and a second reader verified it ('Corrections verified'). Every block left in NEXT.md names an open item, a hold, a future date or a rule, or was kept under the task's own rule 'when in doubt about a block, it stays' (RESULT records of 20-24 Dec that state a rule or a conditional step). No paragraph was split or reworded.",
    "lesson": "A 'shipped' status in growth.json does not mean that a post is closed: state.json posts can still show 'pending admin approval'. Check both files before moving a post record.",
    "done_utc": "2026-12-30T13:17Z"
+  },
+  {
+   "id": "ACQ-2054",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261230",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-30T14:03Z",
+   "result": "Package 30 Dec cut at 14:09Z: PR #607 (branch claude/package-20261230 from main d29902f, head 9b032bf) merges #597, #598, #599, #601 (to its verified head 57512d1), #602, #603, #604 and #605, each with its independent reader check passed. #604 (the family note after a request) is under 'Look at these'. OUT: #606 (source conflict with #603 in Lincolnwood Place's record page), #560 (source conflict), #518 and #524 (duplicates), the held and excluded ones. After build-guides.py git status empty; test.js 862/862, check-guides 14740/0, test_paying_nav 1046505/0, direct_inquiry 29/29, simple_first 387/387, every tools test passes; check-mobile-nav.py not run here (websockets missing). controller/package and owner_review_needed rewritten (7 lines).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #607"
+   },
+   "done_utc": "2026-12-30T14:10Z"
   }
  ],
  "blocked": [],
@@ -52935,7 +52956,7 @@
   "picked": "ACQ-2049 waiting_on_data (no following license at 12:15Z); ACQ-2048 done; ACQ-2051 done (#604); ACQ-2050 done (#603, #600 merged with main, tool); ACQ-2052 done (#605); ACQ-2053 done (#606); ACQ-2004 first pass, ready for a second",
   "why": "Worked: 6 tasks done, 4 review PRs opened (#603-#606), help-offer posts for 2 more groups, survey comparison tool; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-2004 done 2026-12-30T13:17Z: 30 Dec 2026, second pass: 20 paragraphs of section 2 moved word for word to ops/operator/NEXT-archive-2026-12.md (commits dd8cf2a, 199d6e0): the RESULT records…",
+ "last_verified_action": "ACQ-2054 done 2026-12-30T14:10Z: Package 30 Dec cut at 14:09Z: PR #607 (branch claude/package-20261230 from main d29902f, head 9b032bf) merges #597, #598, #599, #601 (to its verified head 5751…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -52970,6 +52991,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 30 Dec (one merge, 5 minutes): merge #607. It holds the request for help and price page offered as the next step on the cost and adviser guides (#597), the short family note with the full list attached (#604, under 'Look at these'), record-page and list fixes (#598, #599, #603, #605), /llms.txt with the town pages (#602) and two verified accuracy corrections (#601); it brings more choosing readers to /help/ and a clearer answer to each request. After the merge the publish task puts it live within the hour. #606 rides a later package (conflict with #603).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "D. THE COMMUNITY PAGES. The list of Evanston's places and four record pages (site pull request #580) are live since 2026-12-28T16:32Z (package #584; release check ops/reviews/evanston-directory-580.md); #546 and #307 are closed. One question from that check is on the board in the private table (how the pages treat one mark in Medicare's data: by one rule for all eight nursing homes they tell the reader to look for it and state it for none). Everything else of the kind stays out of every package until it is released by name: #432 to #438, #418, #384, record pages of other towns, and #439 (another assistant's: nobody merges, closes or edits it). One-screen notes for the older drafts: ops/reviews/owner/.",
   "H. MESSAGES TO OTHER SENIOR LIVING COMMUNITIES: none is sent until the exact words of a message have been released (private table, rows recPtNEVHQBZsCpJb and recSNqshsxI8U5qo6; ops/operator/disclosure-policy.md, section 0, point 6). Prepared and on hold: cc-1228r, cc-1228m, cc-1228t.",
@@ -54050,18 +54072,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdgTk1eUmHKMGfXJRK",
-   "utc": "2026-12-30T13:53Z",
+   "utc": "2026-12-30T14:10Z",
    "since_utc": "2026-12-30T13:10Z",
    "stock_ready_start": 68,
    "time_s": {
     "planning": 1334,
-    "tasks": 111,
+    "tasks": 2228,
     "lab: nothing found": 44
    },
-   "mark_utc": "2026-12-30T13:34:49Z",
+   "mark_utc": "2026-12-30T14:10:06Z",
    "productive_min": 12,
    "deliverables": [
-    "verification:ops/reviews/notes-sorted-2026-12.md"
+    "verification:ops/reviews/notes-sorted-2026-12.md",
+    "publish_pr:PR #607"
    ]
   },
   "monitor": {
@@ -66104,27 +66127,26 @@
   },
   "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
-   "pr": 596,
-   "branch": "claude/package-20261229",
-   "head": "e7cda4350f7e2773f543afbd22a984f92592c9a3",
-   "cut_utc": "2026-12-29T14:02Z",
+   "pr": 607,
+   "branch": "claude/package-20261230",
+   "head": "9b032bf4e316ca780f90fe9da7db0584b52419ec",
+   "cut_utc": "2026-12-30T14:09Z",
    "contains": [
-    594,
-    581,
-    586,
-    587,
-    588,
-    590,
-    592,
-    593,
-    595
+    597,
+    598,
+    599,
+    601,
+    602,
+    603,
+    604,
+    605
    ],
    "batch": null,
    "accuracy": 601,
    "out": [
     {
-     "n": 591,
-     "why": "held draft (excluded)"
+     "n": 606,
+     "why": "source conflict with #603 in senior-living-lincolnwood/lincolnwood-place/index.html"
     },
     {
      "n": 560,
@@ -66139,10 +66161,12 @@
      "why": "duplicate of #499 (DO NOT MERGE)"
     },
     {
-     "n": "577, 432-439, 418, 384, 428, 307",
-     "why": "excluded until released by name"
+     "n": "600, 577, 432-439, 418, 384, 428, 307, 546",
+     "why": "held or excluded until released by name"
     }
    ],
+   "cut_by": "cse_014eaiSdgTk1eUmHKMGfXJRK",
+   "checks": "at 9b032bf after build-guides.py (git status empty): test.js 862/862; check-guides 14740/0; test_paying_nav 1046505/0; direct_inquiry 29/29; simple_first 387/387; 10 tools mjs and 16 tools py pass (test_find_help 104/0); not run here: check-mobile-nav.py (websockets not installed).",
    "excluded": [
     307,
     384,
@@ -66204,11 +66228,7 @@
     554
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
-   "owner_actions": [],
-   "cut_by": "cse_014eaiScwvtF5tCw3g8QYkmq",
-   "checks": "after build-guides.py (27 guides of batch #585 re-rendered with #581's template; git status empty): test.js 862/862; check-guides 14740/0; test_paying_nav 1046505/0; test_pay_plan 706670/0; direct_inquiry 29/29; simple_first 387/387; 10 tools mjs + 15 tools py pass; at e7cda43 again test.js, check-guides, test_find_help 91/0, test_price_sheet_pdf; not run here: check-mobile-nav.py (needs a DevTools browser).",
-   "merged_utc": "2026-12-29T15:18Z",
-   "supervisor_note": "2026-12-29T15:18Z merged by the supervising session at the cut's own head e7cda435 (main 79b28e8a; merge commit baabf6b1; tree 13912be2 = the tree its suites, browser gate, price, quotation and source checks ran on); live since 15:32Z. It carried #594, #581 (at the head its release check passed), #586, #587, #588, #590, #592, #593 and #595. Out of every cut until released by name: #591, #577, #432 to #439, #418, #384, #428."
+   "owner_actions": []
   },
   "next_discovery": "Next: the daily package cut (from 14:00Z), operator stock (short by 319), sweeps draft-review, live-accuracy, operator-next and publish-ready, and the second pass of ACQ-2004. ACQ-2049 rereads both Arbor Terrace licenses on the next working day. Waiting for a decision: pull requests #600 and #603 to #606, and the rows of the private table.",
   "addenda": [
@@ -66443,7 +66463,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
+    "open_prs": [
+     607
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-29T18:46Z",
