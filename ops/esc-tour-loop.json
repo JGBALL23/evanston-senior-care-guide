@@ -793,7 +793,7 @@
    "status": "blocked",
    "found_utc": "2026-12-29T23:12Z",
    "result": "Pull request #600 (draft) opened on top of #591 (branch claude/lake-forest-pages-20261229, head a84cdd7e): /senior-living-lake-forest/ and /senior-living-lake-forest/lake-forest-place/, built by tools/build_towns.py from the record kept under held. Two readers who did not see each other's reading agree on every value (ops/reviews/lake-forest-readings.md). The disclosure sentence stands once on each of the two pages, in the wording of the price page; no other page changed except the price page's link to the new town page. test.js 862/862 (root-entry list + senior-living-lake-forest, listed under Tests changed); check-guides.js 2 failed, MAY only. Release check queued as ACQ-2031 for a session that built none of it. 600 added to controller/package/excluded and to the build lane's open_prs.",
-   "blocked_reason": "30 Dec 2026: the site check's lists were settled (commit 5f2e8421 on the branch; private table row recG9kY5YUcPI8QMR). It now waits for the second release check (task key release:lake-forest-600:second-20261230); on a pass the supervising session takes 600 off the excluded list and merges."
+   "blocked_reason": "30 Dec 2026: the second release check ended READY at head 3a6b1bd1 (task ACQ-2069; ops/reviews/lake-forest-release.md). 600 is off the excluded list; it now waits only for the supervising session's merge by the merge rule."
   },
   {
    "id": "ACQ-2032",
@@ -871,7 +871,7 @@
    "source": "followup",
    "key": "help-offer-visible-20261230",
    "priority": 1,
-   "status": "waiting_on_owner",
+   "status": "blocked",
    "evidence": "private table row recTNcOuH2qwSq9k1; the merged build of #608 to #611 and pull request #613",
    "expected_tour_acquisition_value": "A person who has the list in hand sees in one glance that they can ask for help comparing, and how; a reply is a conversation, which the day's record counts.",
    "impact": 3,
@@ -880,12 +880,48 @@
    "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
    "done_when": "one pull request with its release check: the sentences stand once in each of the five places, the note and the later message keep one question and stay inside NOTE_WORDS for the 960 choices, nothing else moved, the privacy notice untouched, suites green",
    "found_utc": "2026-12-30T17:24Z",
-   "waiting_for": "The supervising session's choice (a), (b) or (c) in ops/reviews/help-offer-visible-20261230.md for PR #614: the invitation makes 468 of the 960 notes take a shorter form (112 lose the names of the places inside the range, which the list and the page still show). (a) as built [recommended]; (b) a higher NOTE_WORDS max for the note; (c) a shorter form in the note alone. The release check otherwise holds on points 1 to 6.",
    "result": "PR #614 (draft, review only; branch claude/help-offer-visible-20261230, head b4200e72): the owner's invitation once on the note (its one question), the list's first page (a box of its own), the /help/ answer (after the table, mailto with subject 'Help comparing'), the later message (79 words, one question, four assurances) and a fourth tick before the form. Privacy notice already covers messages to the public address; form, consent and privacy text unchanged. test_find_help 116/0, test.js 862/862, check-guides 14740/0, simple_first 387/387. Release check by a fresh reader: fails on 'nothing shown less' (spec conflict with the 80-word limit); no-place town offer partly restored (b4200e72). Pictures in ops/reviews/shots/help-offer-20261230/.",
    "deliverable": {
     "type": "publish_pr",
     "ref": "PR #614"
-   }
+   },
+   "blocked_reason": "30 Dec 2026: the choice asked in ops/reviews/help-offer-visible-20261230.md is (a), the note as built (every note keeps an acknowledgment, the count, the price finding and the invitation inside NOTE_WORDS; the names stay on the list's first page and on the page). One style correction by the supervising session on the branch (commit 9d9d8cc0: the address in the comparing block on one line from 320 px up). It now waits only for the supervising session's merge by the merge rule; nothing here is for a worker."
+  },
+  {
+   "id": "ACQ-2072",
+   "task": "THE POSTS THAT BROUGHT REQUESTS. Two requests for help came on 29 and 30 Dec 2026, each through one Facebook group post with the same offer (tags fb-esn-1229 and fb-rp-1230; the host's totals by arrival note). Other posts of those days carried the request page's link too (among them fb-nsw-1229 and fb-pro-1229). (1) From the post texts in ops/proposals and ops/state.json and from ops/cloud.json (scoreboard.daily, help_views_by_arrival) plus the host's totals of the last 24 hours (the mark files /t/help-*.txt by their ?s= notes, browser class; totals only), set out for each post that carried the link: loads of /help/ with its tag, forms started, requests saved, and what in the text differs (the first line, the offer, the town named, the length, the hour it went up, the kind of group). Say plainly what two requests can show and what they cannot. (2) Write five new post texts in the form of the two that brought a request, each for one kind of local group in the 17 towns (a town's residents, family caregivers, a faith community, neighbours or buy-nothing, people over 55), each with its own tag, the default line, the link to /help/ with that tag, no place named, nothing ranked, the employer not named, and every fact read on the live page that day. (3) Name groups in those towns only from public pages that can be read without an account; where none can be read, say so plainly: the operator then looks in the browser. A worker posts nothing and joins nothing.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "fb-posts-that-brought-requests-20261230",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "ops/state.json posts (fb-esn-1229, fb-rp-1230, fb-nsw-1229, fb-pro-1229); ops/cloud.json scoreboard.daily of 29 Dec (help_views_by_arrival); the log entry of this push",
+   "expected_tour_acquisition_value": "More posts in the form that brought the first two requests for help, ready for more groups of the 17 towns.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "ops/proposals/help-posts-that-worked-2026-12-30.md holds the table of the posts, the five new texts with their tags (python3 ops/operator/disclosure_check.py check --kind fb passes each), and the list of groups or the plain statement that none could be read.",
+   "found_utc": "2026-12-30T18:22Z"
+  },
+  {
+   "id": "ACQ-2073",
+   "task": "THE COMPARISON SHEET (tools/help_compare_pdf.mjs, pull request #615): three corrections found on a made sheet (three places; the points price, inspection, contact). (1) The phone numbers are plain text: make each a tel: link, as on the list. (2) The header's first cell ('Point') is dark green on the dark header and cannot be read: give it the header's light colour, or leave the cell empty. (3) The 'Full disclosure' link shows in the browser's default blue: give it the list's link style. Nothing else changes; the sheet stays one page.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-compare-sheet-polish-20261230",
+   "priority": 2,
+   "status": "ready",
+   "evidence": "a sheet made by the supervising session on 30 Dec 2026 at the combined tree of #600, #615 and #614: one link in the file (the disclosure), none with tel:",
+   "expected_tour_acquisition_value": "A person who answers the invitation gets a one-page comparison whose phone numbers can be tapped.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "One pull request (review only) with the three corrections; tools/test_help_compare.mjs extended (one tel: link for each place when the point contact is named) and green; one made sheet looked at as a picture.",
+   "found_utc": "2026-12-30T18:22Z"
   }
  ],
  "completed": [
@@ -53441,6 +53477,7 @@
   "H. MESSAGES TO OTHER SENIOR LIVING COMMUNITIES: none is sent until the exact words of a message have been released (private table, rows recPtNEVHQBZsCpJb and recSNqshsxI8U5qo6; ops/operator/disclosure-policy.md, section 0, point 6). Prepared and on hold: cc-1228r, cc-1228m, cc-1228t.",
   "I. THE SENTENCE THAT INVITES TO THE SIX QUESTIONS (24 Dec). On every guide it says what is not collected and never what the reader gets. Proposed: 'Which care fits? 6 questions — in two minutes you see which level fits, the answers that produced it, what is published about its cost and what to ask on a visit. No name, email or phone asked. Educational guidance, not a diagnosis.' Fact: 5 starts against 85 qualified visits in 28 days. It is yours because it is the assessment's own invitation and the reason is how few start (your word of 16 Dec). Cost: one string. Recommendation: yes. (What a guide ends with, by the reader's stage, is not held by that word and is in work.)",
   "J. ONE PREPARED PROPOSAL WAITS FOR YOUR YES (25 Dec; your words of 24 Dec: 'Prepare everything necessary to validate whether prospective customers are willing to pay.'). It is written out in the private table (rows of 25 Dec), with what only you can do before it could start; your reading of your employer's rules comes first. Nothing in it has been offered or sent to anyone, and nothing is until you say so.",
+  "K. A FACEBOOK GROUP'S PAID POSTING PLAN. The admin of a seven-town group answered the first email of 22 Dec (the answer sat in Spam until 30 Dec): a post with a link is allowed there only through the group's own paid plan. Held for the owner: what it is and the recommendation are in the private table (row rec81gcu8G3dEtPfH). No session agrees to anything, gives an address or pays.",
   "ONLY YOU: what waits for the owner is on the board in the private table (row recsr89bUNCtV2g4X), most valuable first; the open point about the publish task is row rec63yKcyUK1Pxcz3. LIVE: package #596 since 2026-12-29T15:32Z (the request for help at /help/, the price page and its one-page sheet, the starting price on the four record pages, /llms.txt), and package #584 of 28 Dec. || FOR THE OPERATOR. EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). TOUR PATH: the marked end-to-end test of 9 Dec, 02:04Z to 02:06Z (arrival tag test-do-not-count; one submission named TEST-DO-NOT-CONTACT E2E-TEST, reference e8a32a23, stored and verified by the server, notification delivered at 02:06:15Z) is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. A marked test of that kind runs only when it is asked for (private table, the board). The parts of this line that were about the mail domain's set-up and about older open points are on the board since 2026-12-27T22:58Z."
  ],
  "hourly_backlog_policy": {
@@ -67241,8 +67278,7 @@
     438,
     439,
     546,
-    577,
-    600
+    577
    ],
    "superseded": [
     90,
