@@ -769,22 +769,25 @@
    ]
   },
   {
-   "id": "ACQ-2076",
-   "task": "THE NOTE, VERSION 3, IN THE SITE'S GENERATOR. ops/proposals/help-note-v3-2026-12-30.md holds the form, the rules, the table of questions, six examples, the list of checks and a draft of the later message; ops/proposals/help-note-v3-reference-2026-12-30.js.txt is the part of the operator's builder that makes it. The reference both follow is in the private table (row rec7sjNav8XuIhhCL): read it first. (1) netlify/functions/help-answer.mjs, note(): that form and those rules, word for word where the file gives sentences. NOTE_WORDS gains flex 92 and its count leaves out a dash or a bullet mark standing alone. A place's short name is a field of help-places.mjs (today one), never a rule applied to names. (2) FOLLOW_UP in the same form, built from the request (the kind of care, the number of places), from the file's draft; one question, never a second message. (3) The page's summary uses the note's sentences of fact: it must still read as sentences where the note has one line for each place. (4) The notice to the mailbox carries the new note; the operator's step compares the generator's note with the notice word for word, so no other line of the notice changes. (5) tools/test_find_help.mjs: the checks the file lists, over the 960 choices and over its four situations (no price published; nothing inside the range; as soon as possible; the kind of care not known). The invitation's sentence stays on the list's first page, in the page's answer and before the form; in the note the question of the table takes its place. The form's fields, the consent sentence, the stored consent statement and the privacy notice are not touched. One pull request, review only, with a release check by a session that built none of it and the walk at a phone's and a desktop's width.",
-   "workstream": "acquisition",
-   "lane": "build",
+   "id": "ACQ-2080",
+   "title": "HELP NOTE v3, ONE NIT LEFT BY THE RELEASE CHECK OF #621: help-answer.mjs line 557 can print 'one of the 2 don't publish one' (example: kind of care not known, Lincolnwood only). Once #621 is merged, cut from main: make the verb agree, with a test over the single-town sweep that fails on the old text; one small review pull request; independent reader.",
+   "task": "As the title says.",
+   "workstream": "conversion",
+   "lane": "conversion",
    "source": "followup",
-   "key": "help-note-v3-20261230",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "ops/proposals/help-note-v3-2026-12-30.md (tested in the operator's builder over 1,200 combinations: 0 failures, 69 to 84 words); private table row rec7sjNav8XuIhhCL",
-   "expected_tour_acquisition_value": "Each person who asks gets a short note that shows their own choices were read and ends with a question that takes one word to answer; the site's generator and the operator's step agree again.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "A pull request whose note() gives, for the six requests of the file, its six examples word for word, or whose release check names each difference and why it is better for the reader; tools/test_find_help.mjs green; the walk's pictures.",
-   "found_utc": "2026-12-30T20:00Z"
+   "key": "help-note-v3-nit-557",
+   "priority": 2,
+   "evidence": "ops/reviews/help-note-v3-621.md, reader check of e26afe0 (30 Dec 2026)",
+   "expected_tour_acquisition_value": "A family's note reads as written by a person; a grammar slip in the first message undercuts trust at the point where a reply is asked for.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review PR from main after #621 merges with the verb agreeing, the test, suites green, reader PASS.",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-31T16:00Z",
+   "waiting_for": "#621 merged into main",
+   "found_utc": "2026-12-30T20:58Z"
   }
  ],
  "completed": [
@@ -53643,6 +53646,35 @@
    ],
    "done_utc": "2026-12-30T20:40Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-2076",
+   "task": "THE NOTE, VERSION 3, IN THE SITE'S GENERATOR. ops/proposals/help-note-v3-2026-12-30.md holds the form, the rules, the table of questions, six examples, the list of checks and a draft of the later message; ops/proposals/help-note-v3-reference-2026-12-30.js.txt is the part of the operator's builder that makes it. The reference both follow is in the private table (row rec7sjNav8XuIhhCL): read it first. (1) netlify/functions/help-answer.mjs, note(): that form and those rules, word for word where the file gives sentences. NOTE_WORDS gains flex 92 and its count leaves out a dash or a bullet mark standing alone. A place's short name is a field of help-places.mjs (today one), never a rule applied to names. (2) FOLLOW_UP in the same form, built from the request (the kind of care, the number of places), from the file's draft; one question, never a second message. (3) The page's summary uses the note's sentences of fact: it must still read as sentences where the note has one line for each place. (4) The notice to the mailbox carries the new note; the operator's step compares the generator's note with the notice word for word, so no other line of the notice changes. (5) tools/test_find_help.mjs: the checks the file lists, over the 960 choices and over its four situations (no price published; nothing inside the range; as soon as possible; the kind of care not known). The invitation's sentence stays on the list's first page, in the page's answer and before the form; in the note the question of the table takes its place. The form's fields, the consent sentence, the stored consent statement and the privacy notice are not touched. One pull request, review only, with a release check by a session that built none of it and the walk at a phone's and a desktop's width.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-note-v3-20261230",
+   "priority": 1,
+   "status": "done",
+   "evidence": "ops/proposals/help-note-v3-2026-12-30.md (tested in the operator's builder over 1,200 combinations: 0 failures, 69 to 84 words); private table row rec7sjNav8XuIhhCL",
+   "expected_tour_acquisition_value": "Each person who asks gets a short note that shows their own choices were read and ends with a question that takes one word to answer; the site's generator and the operator's step agree again.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "A pull request whose note() gives, for the six requests of the file, its six examples word for word, or whose release check names each difference and why it is better for the reader; tools/test_find_help.mjs green; the walk's pictures.",
+   "found_utc": "2026-12-30T20:00Z",
+   "result": "PR #621 (claude/help-note-v3-20261230, head e26afe0). note() in help-answer.mjs follows the form and rules of ops/proposals/help-note-v3-2026-12-30.md, and the six examples come out word for word (79, 80, 76, 76, 79, 78 words). NOTE_WORDS gains flex 92; the count leaves out lone dashes and bullet marks. The short name is a field of help-places (json + mjs, Montclair). FOLLOW_UP is built from the request, and find-help.mjs passes it to the mailbox notice; no other notice line changes. The summary uses the note's sentences of fact. tools/test_find_help.mjs adds the v3 checks over the 960 choices, 2,400 more by way of paying, a 1,020 single-town sweep, the four situations and the six examples. Form fields, consent, privacy notice and tracking are untouched. Release check by an independent reader agent: held at 7daea4b (a price claimed where none is published, Medicaid with one place; a single place named above the range; 4 nits), fixed in e26afe0, re-checked: Verdict: release. Its own 5,760-request sweep: 67-86 words, no rule failed, no employer place named. Walk at 390 and 1280 px, no errors. Suites: test_find_help 126/0, test_help_compare 9/0, test.js 862/862, check-guides 14740/0.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "621"
+   },
+   "sources": [
+    "ops/reviews/help-note-v3-621.md",
+    "private table row rec7sjNav8XuIhhCL (read)"
+   ],
+   "lesson": "A one-place request is where the note's sentences break (no price, price above range, kind of care unknown): sweep each town alone, not only the 960 combinations.",
+   "done_utc": "2026-12-30T20:58Z"
   }
  ],
  "blocked": [],
@@ -53653,7 +53685,7 @@
   "picked": "none (0 ready)",
   "why": "Worked: local-seo look (page one is national directories; price page live since 29 Dec, measured at 6 Jan read), Lake Forest llms.txt omission checked (by design); stopped: no-worthwhile-work; resume: 6 Jan read or a merge"
  },
- "last_verified_action": "ACQ-2079 done 2026-12-30T20:40Z: Verdict, no change. The page's description was changed on 25 Dec (ACQ-1650, PR #497, merged 25 Dec 15:33Z) as one change per page for the 28-day test of play T…",
+ "last_verified_action": "ACQ-2076 done 2026-12-30T20:58Z: PR #621 (claude/help-note-v3-20261230, head e26afe0). note() in help-answer.mjs follows the form and rules of ops/proposals/help-note-v3-2026-12-30.md, and the…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54769,23 +54801,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb5Zib7nmJxGGtqpYF",
-   "utc": "2026-12-30T20:52Z",
+   "utc": "2026-12-30T20:58Z",
    "since_utc": "2026-12-30T20:27Z",
    "stock_ready_start": 68,
    "time_s": {
     "monitor": 239,
-    "tasks": 527,
+    "tasks": 1553,
     "planning": 33,
     "lab": 49
    },
-   "mark_utc": "2026-12-30T20:41:08Z",
+   "mark_utc": "2026-12-30T20:58:14Z",
    "productive_min": 5,
    "deliverables": [
     "verification:controller/package/live_check",
     "pr:619",
     "pr:620",
     "verdict:ledger TITLES-QUERY-WORDS",
-    "lab:search-demand built task:ACQ-2079"
+    "lab:search-demand built task:ACQ-2079",
+    "pr:621"
    ]
   },
   "monitor": {
@@ -67939,7 +67972,8 @@
     "open_prs": [
      518,
      560,
-     617
+     617,
+     621
     ],
     "owner_open": 21,
     "cooldown_until_utc": "",

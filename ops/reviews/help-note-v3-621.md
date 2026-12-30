@@ -144,3 +144,27 @@ Everything else holds:
 Verdict: hold: the Medicaid one-place note says "with its published price" where none is published (help-answer.mjs:575, e.g. assisted living, Lake Forest, Medicaid), and a single place above the range is named with that amount, against "the lowest published amount is given without a name" (help-answer.mjs:522/526), which the tests skip for n = 1
 
 Reader: agent in cse_014eaiSb5Zib7nmJxGGtqpYF
+
+## Reader check 2026-12-30 (e26afe0)
+
+Checked out e26afe05 in /tmp/reader-621 (clean tree, nothing changed). I read `git diff 7daea4b7..e26afe05`: help-answer.mjs and tools/test_find_help.mjs only. I reran all four suites and my own sweep. The sweep was 5,760 requests: 16 sets of towns, now including Wilmette+Kenilworth, Lincolnwood, Morton Grove, Northbrook and Bannockburn; every kind of care, date and range; own, Medicaid and VA as ways of paying; each run on the live records and again with Westminster Place and Lake Forest Place given test prices inside the range. I also read in full the request behind each defect. Results: 67 to 86 words before Warmly, mean 76.8; 24 notes over 80, each stating a fee or a third place; my word count matched `leadWords` every time; no rule failed, and no Westminster Place or Presbyterian Living place was named before "Warmly" or in the summary. The six examples of ops/proposals/help-note-v3-2026-12-30.md still come out word for word with their word counts.
+
+- Defect 1 (Medicaid, one place, false price claim): fixed. Assisted living or memory care, Lake Forest, Medicaid now ends "I've attached the one licensed community there, with its State record." With two or more places and no price published (assisted living, Northbrook, Medicaid) it says "with their State records". The page summary follows.
+- Defect 2 (one place above the range named with its amount): fixed. Assisted living, Deerfield, under $5,000 (or $5,000 to $7,500, VA) now says "The one community licensed for assisted living in Deerfield doesn't publish a starting price under $5,000 a month; its published starting price is $7,875 (not stated as monthly)." Weinberg is not named, and the question is the table's "nothing inside the range" row. This matches the proposal's "the lowest published amount is given without a name". The test now holds this for n = 1 too.
+- Defect 3 ("They're" after "One of the"): fixed. With Westminster Place given a test price, "It's marked on the attached list." follows, and Westminster Place is not named.
+- Nit 4 (kind of care not known, one place, price without its kind): fixed. It now reads "begin at $7,875 (not stated as monthly) for assisted living."
+- Nit 5 (questions not in the table): fixed. `townOne` and `townNone` are removed. `one` now names the town of the one place, e.g. "is staying in Wilmette the priority?" for Wilmette+Kenilworth.
+- Nit 6 (two brackets in a row): fixed. The line reads "- Trulee Evanston — from $7,575 (studio, not stated as monthly)". The sweep found no ") (".
+- Item 7 (help.js does not show `answer.summary`): still as before. It predates this PR and lies outside it.
+- New observation (nit, not from this commit): help-answer.mjs line 557 can print "one of the 2 don't publish one". For example: kind of care not known, Lincolnwood only, no range. The verb should be "doesn't" when the count is one. The proposal's example D, "three of the 5 don't publish one", is unaffected.
+
+Suites' final lines at e26afe05:
+
+| Test | Final line |
+| --- | --- |
+| `node tools/test_find_help.mjs` | `126 passed, 0 failed` |
+| `node tools/test_help_compare.mjs` | `9 passed, 0 failed` |
+| `node test.js` | `862/862 passed` |
+| `node check-guides.js` | `14740 passed, 0 failed   (14740 checks)` |
+
+Verdict: release
