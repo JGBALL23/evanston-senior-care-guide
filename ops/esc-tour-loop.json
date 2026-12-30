@@ -803,22 +803,6 @@
    "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
    "done_when": "A pull request whose note() gives, for the six requests of the file, its six examples word for word, or whose release check names each difference and why it is better for the reader; tools/test_find_help.mjs green; the walk's pictures.",
    "found_utc": "2026-12-30T20:00Z"
-  },
-  {
-   "id": "ACQ-2077",
-   "title": "AFTER MERGE OF PACKAGE #607 (30 Dec): sort out what it contained. #607 (contains 597, 598, 599, 601, 602, 603, 604, 605) merged 30 Dec 15:45Z; also merged the same day outside the package: 600, 608-615 and 616 (16:29Z-18:34Z). live.json shows main 7c2256a published 19:32Z after merge. Confirm each contained change is live on the site (curl one page each changed against main's _dist), update any waiting task or owner_review_needed line tied to these merges with a dated read, and note the result in the package record.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "after-merge:607",
-   "priority": 1,
-   "done_when": "Every PR in contains is confirmed merged and live or named; waiting tasks tied to these merges are updated with dated reads.",
-   "task": "As the title says.",
-   "evidence": "gh api pulls/607 merged_at 2026-12-30T15:45:47Z; ops/live.json main 7c2256a published 2026-12-30T19:32Z",
-   "expected_tour_acquisition_value": "low direct; keeps the record of what is live true so later work ranks on the real site",
-   "executor": "worker",
-   "status": "ready",
-   "found_utc": "2026-12-30T20:30Z"
   }
  ],
  "completed": [
@@ -53564,6 +53548,34 @@
    "result": "Pull request #600 (draft) opened on top of #591 (branch claude/lake-forest-pages-20261229, head a84cdd7e): /senior-living-lake-forest/ and /senior-living-lake-forest/lake-forest-place/, built by tools/build_towns.py from the record kept under held. Two readers who did not see each other's reading agree on every value (ops/reviews/lake-forest-readings.md). The disclosure sentence stands once on each of the two pages, in the wording of the price page; no other page changed except the price page's link to the new town page. test.js 862/862 (root-entry list + senior-living-lake-forest, listed under Tests changed); check-guides.js 2 failed, MAY only. Release check queued as ACQ-2031 for a session that built none of it. 600 added to controller/package/excluded and to the build lane's open_prs. | MERGED 30 Dec 2026 at 18:34Z in package #616 (main 7c2256a2) at head 3a6b1bd1, after the second release check (ACQ-2069) ended READY and the pages' facts were matched again by the supervising session's own reads. Published 19:32Z; the live check found every file equal.",
    "blocked_reason": "30 Dec 2026: the second release check ended READY at head 3a6b1bd1 (task ACQ-2069; ops/reviews/lake-forest-release.md). 600 is off the excluded list; it now waits only for the supervising session's merge by the merge rule.",
    "done_utc": "2026-12-30T19:38Z"
+  },
+  {
+   "id": "ACQ-2077",
+   "title": "AFTER MERGE OF PACKAGE #607 (30 Dec): sort out what it contained. #607 (contains 597, 598, 599, 601, 602, 603, 604, 605) merged 30 Dec 15:45Z; also merged the same day outside the package: 600, 608-615 and 616 (16:29Z-18:34Z). live.json shows main 7c2256a published 19:32Z after merge. Confirm each contained change is live on the site (curl one page each changed against main's _dist), update any waiting task or owner_review_needed line tied to these merges with a dated read, and note the result in the package record.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:607",
+   "priority": 1,
+   "done_when": "Every PR in contains is confirmed merged and live or named; waiting tasks tied to these merges are updated with dated reads.",
+   "task": "As the title says.",
+   "evidence": "gh api pulls/607 merged_at 2026-12-30T15:45:47Z; ops/live.json main 7c2256a published 2026-12-30T19:32Z",
+   "expected_tour_acquisition_value": "low direct; keeps the record of what is live true so later work ranks on the real site",
+   "executor": "worker",
+   "status": "done",
+   "found_utc": "2026-12-30T20:30Z",
+   "result": "Package #607 (597, 598, 599, 601, 602, 603, 604, 605) merged 30 Dec 15:45Z; 600, 608-615 and package #616 merged 16:29Z-18:34Z. ops/live.json: main 7c2256a published 19:32Z. Read on the site at 20:5xZ: /assisted-living-evanston/, /senior-living-evanston/, the-mather record, incontinence-supplies guide (accuracy #601/#612), /senior-living-deerfield/, northbrook-inn-memory-care record, /senior-living-lake-forest/ (#600) and /help/ (#604, #610-#614) each equal main's _dist after normalising Netlify's pretty-URL rewriting (0 differing lines); /llms.txt equal to main. #608, #609, #615 change no built page (function/tools only). Merged numbers removed from the lanes' open_prs; controller/package merged_utc and live_check set. Still open: 606 and 560 (source conflicts, already under unshipped), 518 (duplicate), 418 and 432-438 (held/excluded), 617, 618 (clean).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "controller/package/live_check"
+   },
+   "sources": [
+    "gh api pulls/<n>",
+    "ops/live.json",
+    "curl of live pages vs main _dist at 7c2256a"
+   ],
+   "done_utc": "2026-12-30T20:34Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -53574,7 +53586,7 @@
   "picked": "none (0 ready)",
   "why": "Worked: local-seo look (page one is national directories; price page live since 29 Dec, measured at 6 Jan read), Lake Forest llms.txt omission checked (by design); stopped: no-worthwhile-work; resume: 6 Jan read or a merge"
  },
- "last_verified_action": "ACQ-2028 done 2026-12-30T19:38Z: Pull request #600 (draft) opened on top of #591 (branch claude/lake-forest-pages-20261229, head a84cdd7e): /senior-living-lake-forest/ and /senior-living-lake-…",
+ "last_verified_action": "ACQ-2077 done 2026-12-30T20:34Z: Package #607 (597, 598, 599, 601, 602, 603, 604, 605) merged 30 Dec 15:45Z; 600, 608-615 and package #616 merged 16:29Z-18:34Z. ops/live.json: main 7c2256a pub…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54690,13 +54702,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb5Zib7nmJxGGtqpYF",
-   "utc": "2026-12-30T20:30Z",
+   "utc": "2026-12-30T20:34Z",
    "since_utc": "2026-12-30T20:27Z",
    "stock_ready_start": 68,
    "time_s": {
-    "monitor": 239
+    "monitor": 239,
+    "tasks": 226
    },
-   "mark_utc": "2026-12-30T20:30:59Z"
+   "mark_utc": "2026-12-30T20:34:45Z",
+   "productive_min": 2,
+   "deliverables": [
+    "verification:controller/package/live_check"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
@@ -67636,7 +67653,8 @@
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
-   "merged_utc": "2026-12-30T15:45Z"
+   "merged_utc": "2026-12-30T15:45Z",
+   "live_check": "2026-12-30T20:5xZ (cse_014eaiSb5Zib7nmJxGGtqpYF, ACQ-2077): #607 and the later merges of 30 Dec (600, 608-616) live as main 7c2256a; 8 changed pages and /llms.txt read on the site equal main _dist except Netlify pretty-URL rewriting"
   },
   "next_discovery": "Next due: monitor at 20:43Z, lens first-request-24h at 00:56Z 31 Dec, sweep angles at 01:16Z; the worker plays wait for the next Make Search Console read (about 6 Jan) or 1 Jan for the IDPH flyer. Owner board items unchanged (private table row recXxQMpOxxrjavnN).",
   "addenda": [
