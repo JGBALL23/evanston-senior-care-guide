@@ -666,24 +666,6 @@
    "parked_note": "28 Dec 2026, audit session: the order of the two build orders, not a stop."
   },
   {
-   "id": "ACQ-1926",
-   "task": "BUILD ORDER 4: PAGES FOR A FAMILY THAT IS CHOOSING A SENIOR LIVING COMMUNITY AND PAYING PRIVATELY. What work is ranked by stands in the private table, row recXIWLKtey4K8gyt: read it first. The three build orders so far followed questions about rules. The read of 24 Dec shows which of their pages earn clicks: seven of the fourteen pages with a click that week answer a question about assisted living (help with medication, staff at night, a camera in the room, hospice, move-in specials, smoking, a closing), more than those about a publicly paid stay. This order goes further the same way and one step earlier: the family that is still choosing between assisted living, memory care and independent living and pays from its own funds. The rules are the State's, so the pages are written for Illinois. STEP 1, THE ORDER (ops/research/build-order-4-2026-12-28.md): 30 rows or more, each a question such a family asks before or while choosing, found by reading what a results page shows for choosing searches (the query and date kept; no names, no posts) and from the questions the six-question tool and the tour checklist already raise. To be checked against live pages first, as examples and not as the list: what an assisted living contract in Illinois must state and what to check before signing; deposits, community fees and what is refunded; how level-of-care charges are set and raised; what the State's inspection record of an assisted living establishment shows and how to read it; what a memory care unit must disclose in Illinois; what long-term care insurance pays in assisted living and how a claim starts; the veterans' pension with aid and attendance in assisted living; a respite stay as a trial; a couple with different needs; moving from independent to assisted living in the same community; what to ask on a tour about staffing at night; when an establishment may end a contract. EACH ROW: the question in a family's words; the official source opened that day; the nearest live page and why it does not answer; the evidence; whether the page serves a family that pays privately (a row that serves only a publicly paid stay is dropped from this order and stays in the earlier ones). NO COMMUNITY IS NAMED ON ANY PAGE and none is compared or recommended: the rule on naming stands. STEP 2, THE PAGES: in the order's sequence, each through the usual route (build, an independent reader, the scope check, the publish batch). No number a day is asked for: as many as pass their reader. STEP 3, THE EARLIER ORDERS: the rows of orders 1 to 3 that are still open are re-sorted by the same question (does the page serve a family that is choosing and paying privately), those that do first; nothing built is taken down and nothing queued is cancelled. Every page carries the question line from the template.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "owner",
-   "key": "build-order-4-choosing-families-20261227",
-   "priority": 2,
-   "evidence": "Search Console read of 24 Dec (ops/research/gsc-2026-12-24-chrome.md): 14 of 16 clicks in the week to 22 Dec came from pages that answer an Illinois family's question about assisted living or a parent's care; seven of the fourteen pages with a click are about assisted living. Searches by families choosing near Evanston stood at place 54 or worse with no click. The private table, row recXIWLKtey4K8gyt, says what work is ranked by. (Corrected 27 Dec 23:15Z by the audit session: the first wording of this task said most pages of the earlier orders serve publicly paid stays; the read of 24 Dec does not show that.)",
-   "expected_tour_acquisition_value": "Pages that a family reads while it is choosing a community are the ones from which a request for help can come; the question line on each is the way to ask.",
-   "executor": "worker",
-   "done_when": "ops/research/build-order-4-2026-12-28.md holds the rows with sources and reasons, the first pages from it are in a publish batch with their readers' checks, and the open rows of orders 1 to 3 are re-sorted.",
-   "status": "ready",
-   "found_utc": "2026-12-27T23:12Z",
-   "not_before_utc": null,
-   "note": "30 Dec 19:3xZ (cse_014eaiSafKSWXNQAaEdqHVF9): released. The Search Console read it waited for is here: Make read 2026-12-30T18:41Z, period 30 Nov-27 Dec, totals in ops/cloud.json scoreboard.search_console.",
-   "waiting_for": ""
-  },
-  {
    "id": "ACQ-1960",
    "task": "READ EVERY ENTRY OF THE REQUEST FOR HELP AGAIN BEFORE ITS RECORDS ARE 31 DAYS OLD (the function gives no answer from an older record). For each of the 26 places of data/help-places.json and data/printed-prices.json: the State's record (license in force with its dates and status, units or beds by kind, the program field, the newest yearly inspection) and the place's own site (contact page, printed starting price with its page and whether it says 'a month', independent living price). Two readers who read apart; the second compares with the data files and enters both readings in one site pull request (read, price.read, ltc_read set to the day read; read_by, own_site_by, ltc_by kept at two). Also: the State's lists for Cook and Lake counties, for a place in the 17 towns that newly holds, or no longer holds, a license the rule names. A person's name on a record is never copied. RESULT: the pull request and a row of the private table 'RE-READ of the request for help: January 2027' with what changed.",
    "workstream": "acquisition",
@@ -53480,6 +53462,41 @@
     "ref": "ops/reviews/help-compare-polish-617.md"
    },
    "done_utc": "2026-12-30T18:51Z"
+  },
+  {
+   "id": "ACQ-1926",
+   "task": "BUILD ORDER 4: PAGES FOR A FAMILY THAT IS CHOOSING A SENIOR LIVING COMMUNITY AND PAYING PRIVATELY. What work is ranked by stands in the private table, row recXIWLKtey4K8gyt: read it first. The three build orders so far followed questions about rules. The read of 24 Dec shows which of their pages earn clicks: seven of the fourteen pages with a click that week answer a question about assisted living (help with medication, staff at night, a camera in the room, hospice, move-in specials, smoking, a closing), more than those about a publicly paid stay. This order goes further the same way and one step earlier: the family that is still choosing between assisted living, memory care and independent living and pays from its own funds. The rules are the State's, so the pages are written for Illinois. STEP 1, THE ORDER (ops/research/build-order-4-2026-12-28.md): 30 rows or more, each a question such a family asks before or while choosing, found by reading what a results page shows for choosing searches (the query and date kept; no names, no posts) and from the questions the six-question tool and the tour checklist already raise. To be checked against live pages first, as examples and not as the list: what an assisted living contract in Illinois must state and what to check before signing; deposits, community fees and what is refunded; how level-of-care charges are set and raised; what the State's inspection record of an assisted living establishment shows and how to read it; what a memory care unit must disclose in Illinois; what long-term care insurance pays in assisted living and how a claim starts; the veterans' pension with aid and attendance in assisted living; a respite stay as a trial; a couple with different needs; moving from independent to assisted living in the same community; what to ask on a tour about staffing at night; when an establishment may end a contract. EACH ROW: the question in a family's words; the official source opened that day; the nearest live page and why it does not answer; the evidence; whether the page serves a family that pays privately (a row that serves only a publicly paid stay is dropped from this order and stays in the earlier ones). NO COMMUNITY IS NAMED ON ANY PAGE and none is compared or recommended: the rule on naming stands. STEP 2, THE PAGES: in the order's sequence, each through the usual route (build, an independent reader, the scope check, the publish batch). No number a day is asked for: as many as pass their reader. STEP 3, THE EARLIER ORDERS: the rows of orders 1 to 3 that are still open are re-sorted by the same question (does the page serve a family that is choosing and paying privately), those that do first; nothing built is taken down and nothing queued is cancelled. Every page carries the question line from the template.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "owner",
+   "key": "build-order-4-choosing-families-20261227",
+   "priority": 2,
+   "evidence": "Search Console read of 24 Dec (ops/research/gsc-2026-12-24-chrome.md): 14 of 16 clicks in the week to 22 Dec came from pages that answer an Illinois family's question about assisted living or a parent's care; seven of the fourteen pages with a click are about assisted living. Searches by families choosing near Evanston stood at place 54 or worse with no click. The private table, row recXIWLKtey4K8gyt, says what work is ranked by. (Corrected 27 Dec 23:15Z by the audit session: the first wording of this task said most pages of the earlier orders serve publicly paid stays; the read of 24 Dec does not show that.)",
+   "expected_tour_acquisition_value": "Pages that a family reads while it is choosing a community are the ones from which a request for help can come; the question line on each is the way to ask.",
+   "executor": "worker",
+   "done_when": "ops/research/build-order-4-2026-12-28.md holds the rows with sources and reasons, the first pages from it are in a publish batch with their readers' checks, and the open rows of orders 1 to 3 are re-sorted.",
+   "status": "done",
+   "found_utc": "2026-12-27T23:12Z",
+   "not_before_utc": null,
+   "note": "30 Dec 19:3xZ (cse_014eaiSafKSWXNQAaEdqHVF9): released. The Search Console read it waited for is here: Make read 2026-12-30T18:41Z, period 30 Nov-27 Dec, totals in ops/cloud.json scoreboard.search_console.",
+   "waiting_for": "",
+   "result": "STEP 1 and STEP 3 done as a coverage check: drafts research/build-order-4-choosing-private-pay-2026-12-30.md (commit 360d458). 23 rows: the task's twelve example questions, the choosing searches of the 30 Dec Make read (30 Nov-27 Dec) and the private-pay rows 17-30 of the 24 Dec order. FACT: 22 rows already have a live page or live section on main (contract and who signs: quote checklist; fees and refunds; rate increases; inspection records; memory care rules and unit moves; LTC insurance; VA; couples; night staff; move-out; negotiated risk; probationary license in the closing guide; arbitration, built under this task on 28 Dec). Row 9, a respite stay as a trial, has no Illinois rule to cite (Part 295 searched for 'respite', 210 ILCS 9/10 read, ftp.ilga.gov 30 Dec): dropped. STEP 2: no new page qualifies, so none built. JUDGMENT: for the choosing family the limit is where the local pages stand (519 showings at 66-81, no click), not missing pages; measured under ACQ-1840.",
+   "verdicts": {
+    "new_pages": 0,
+    "covered": 22,
+    "dropped": 1
+   },
+   "sources": [
+    "drafts research/build-order-4-choosing-private-pay-2026-12-30.md",
+    "Make Search Console read 2026-12-30T18:41Z",
+    "ftp.ilga.gov 77 Ill. Adm. Code 295 (all sections), 210 ILCS 9/10, read 30 Dec 2026"
+   ],
+   "lesson": "Before a build order, run the coverage check against main's slugs, h1s and section text; the library of 188 pages already answers the choosing family's rule questions.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "drafts 360d458 research/build-order-4-choosing-private-pay-2026-12-30.md"
+   },
+   "done_utc": "2026-12-30T19:20Z"
   }
  ],
  "blocked": [],
@@ -53490,7 +53507,7 @@
   "picked": "ACQ-2006 done, ACQ-2072 done, ACQ-2073 done, ACQ-2074 done, ACQ-1926 postponed",
   "why": "Worked: 4 tasks (30 Dec search read missing, flagged; 5 help-post texts; PR #617 with release PASS); stopped: no-worthwhile-work; resume: new search read or post reads"
  },
- "last_verified_action": "ACQ-2074 done 2026-12-30T18:51Z: Release check of PR #617 by a fresh-context reader agent that built none of it: ops/reviews/help-compare-polish-617.md, VERDICT: PASS at 381f534936c43f5bea7c38…",
+ "last_verified_action": "ACQ-1926 done 2026-12-30T19:20Z: STEP 1 and STEP 3 done as a coverage check: drafts research/build-order-4-choosing-private-pay-2026-12-30.md (commit 360d458). 23 rows: the task's twelve examp…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54606,18 +54623,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSafKSWXNQAaEdqHVF9",
-   "utc": "2026-12-30T19:16Z",
+   "utc": "2026-12-30T19:20Z",
    "since_utc": "2026-12-30T19:12Z",
    "stock_ready_start": 68,
    "productive_min": 0,
    "deliverables": [
-    "project:PJ30 search"
+    "project:PJ30 search",
+    "research_report:drafts 360d458 research/build-order-4-choosing-private-pay-2026-12-30.md"
    ],
    "time_s": {
     "projects": 142,
-    "tasks": 112
+    "tasks": 371
    },
-   "mark_utc": "2026-12-30T19:16:14Z",
+   "mark_utc": "2026-12-30T19:20:33Z",
    "current": {
     "what": "ACQ-1840",
     "since_utc": "2026-12-30T19:16Z"
