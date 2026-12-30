@@ -792,25 +792,6 @@
    "found_utc": "2026-12-29T01:52Z"
   },
   {
-   "id": "ACQ-2027",
-   "task": "RELEASE CHECK OF PULL REQUEST #591 (16 record pages of licensed places in 8 other towns, and one page per town), released for publication once every independent check has passed (private row named in owner_decisions, 29 Dec 2026 23:10Z). By a session and a reader that built none of it. At the pull request's head at the time of the check (2f21a944b8 on 29 Dec 23:11Z): (1) since the reader packet ops/reviews/town-record-pages-591.md, every changed line against its source (the titles of commit 2f21a94 among them: a price in a title only where the place prints one); (2) the tree merged with the current main: every suite (check-guides.js, test.js, the tools' tests) and the build reproducing the committed pages; (3) the same treatment for every place: the same fields in the same order, the towns and the places in alphabetical order, the same sentence about inspection reports on every record page with no finding from a report, a price only where the place prints one, with its date and its source; (4) ops/operator/disclosure_check.py on the 24 pages: none of them says where the author works, none links the tour request, none claims neutrality or a ranking; (5) every outside link opens; the pages are in the sitemap and reachable from the list of towns; (6) nothing on a page promises an introduction, a placement or an arrangement. Write ops/reviews/town-record-pages-591-release.md; its last line is 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY' with what is open. A fault of the build is corrected on the branch and checked again by the diff. ON A PASS: take 591 off controller/package/excluded, take the pull request out of draft with a title that says what it is, and put one line for the operator at the top of ops/operator/NEXT.md.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "audit",
-   "priority": "1",
-   "key": "release:town-record-pages-591",
-   "evidence": "Audit session, 29 Dec 2026 23:11Z: #591 is open, draft, mergeable with main, head 2f21a944b8; reader check ACQ-1987 found it publish-ready after corrections; commit 2f21a94 (ACQ-2020) came after that reading.",
-   "expected_tour_acquisition_value": "searches that name a place or a town are made by families who are choosing; the four Evanston record pages are the only pages of this kind that are live",
-   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
-   "done_when": "the verdict file's last line names the full head; on a pass 591 is off the excluded list and the pull request is out of draft",
-   "deliverable": {
-    "type": "verification",
-    "ref": "ops/reviews/town-record-pages-591-release.md"
-   },
-   "status": "ready",
-   "found_utc": "2026-12-29T23:12Z"
-  },
-  {
    "id": "ACQ-2028",
    "task": "LAKE FOREST: THE TOWN PAGE AND THE RECORD PAGE OF LAKE FOREST PLACE, BY THE SAME RULE AND THE SAME CHECKS AS THE OTHER TOWNS (released on 29 Dec 2026 23:10Z; private row named in owner_decisions). A new pull request on top of #591's branch, built with tools/build_towns.py: the record kept under 'held' in data/town-records.json becomes a published record, and Lake Forest gets its town page with every licensed place the State's lists show there, each under the rule of #591 (a record page where that rule gives one). Verification equal to the others: each value of each State record read by two readers who do not see each other's reading; the same fields, the same sentence about inspection reports, a price only where the place prints one, with date and source. THE DISCLOSURE: the one standard sentence in the wording the price page already carries for this place, on Lake Forest Place's record page and at its entry on the Lake Forest town page, and nowhere else; no other sentence on any page says where the author works; ops/operator/disclosure-policy.md section 0 and disclosure_check.py decide a doubt. The same facts in the same order as for every other place: nothing more is said of this place, and nothing less. Then its own release check by a session that built none of it (ops/reviews/lake-forest-release.md, last line 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY'); the pull request stays on controller/package/excluded until that pass.",
    "workstream": "acquisition",
@@ -52346,6 +52327,27 @@
    "lesson": "Leads that reach adult children through schools do not fit e-flyer rules; the genuinely new reach channels all need an account in the guide's name.",
    "done_utc": "2026-12-30T00:00Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-2027",
+   "task": "RELEASE CHECK OF PULL REQUEST #591 (16 record pages of licensed places in 8 other towns, and one page per town), released for publication once every independent check has passed (private row named in owner_decisions, 29 Dec 2026 23:10Z). By a session and a reader that built none of it. At the pull request's head at the time of the check (2f21a944b8 on 29 Dec 23:11Z): (1) since the reader packet ops/reviews/town-record-pages-591.md, every changed line against its source (the titles of commit 2f21a94 among them: a price in a title only where the place prints one); (2) the tree merged with the current main: every suite (check-guides.js, test.js, the tools' tests) and the build reproducing the committed pages; (3) the same treatment for every place: the same fields in the same order, the towns and the places in alphabetical order, the same sentence about inspection reports on every record page with no finding from a report, a price only where the place prints one, with its date and its source; (4) ops/operator/disclosure_check.py on the 24 pages: none of them says where the author works, none links the tour request, none claims neutrality or a ranking; (5) every outside link opens; the pages are in the sitemap and reachable from the list of towns; (6) nothing on a page promises an introduction, a placement or an arrangement. Write ops/reviews/town-record-pages-591-release.md; its last line is 'VERDICT: PASS at <full head>' or 'VERDICT: NOT READY' with what is open. A fault of the build is corrected on the branch and checked again by the diff. ON A PASS: take 591 off controller/package/excluded, take the pull request out of draft with a title that says what it is, and put one line for the operator at the top of ops/operator/NEXT.md.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "audit",
+   "priority": "1",
+   "key": "release:town-record-pages-591",
+   "evidence": "Audit session, 29 Dec 2026 23:11Z: #591 is open, draft, mergeable with main, head 2f21a944b8; reader check ACQ-1987 found it publish-ready after corrections; commit 2f21a94 (ACQ-2020) came after that reading.",
+   "expected_tour_acquisition_value": "searches that name a place or a town are made by families who are choosing; the four Evanston record pages are the only pages of this kind that are live",
+   "executor": "worker, independent reader (a reviewer agent with a fresh context)",
+   "done_when": "the verdict file's last line names the full head; on a pass 591 is off the excluded list and the pull request is out of draft",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/town-record-pages-591-release.md"
+   },
+   "status": "done",
+   "found_utc": "2026-12-29T23:12Z",
+   "result": "Release check of #591 by an independent reader agent (built none of it): first at 2f21a944 NOT READY with three open points: (1) after merging main the 16 record pages were not reproduced and would carry structured-data addressLocality Evanston (main's build_records.py, #592); (2) no page outside the 24 linked the town pages; (3) disclosure_check.py flags the site-wide /#tour nav link (owner's, outside this release; private row recijRsszNP37Hmqc). Build faults corrected on the branch in a61773fb (main merged; build_towns.py writes each place's town; /senior-living-prices/ links each town page). Re-check by the same independent reader, by the diff: PASS at a61773fbb279ae1d7229fad055ad7d575dc7d978 (check-guides 14740/0, test.js 862/862, every tool test; build reproduces every #591 page; the Mather page drift is main's own). 591 taken off controller/package/excluded, out of draft with a title that says what it is, one line at the top of ops/operator/NEXT.md.",
+   "done_utc": "2026-12-30T00:01Z"
   }
  ],
  "blocked": [],
@@ -52356,7 +52358,7 @@
   "picked": "none",
   "why": "Worked: lab look local-seo (empty); stopped: no-worthwhile-work; resume: Search Console read ending after 27 Dec. Control row flag: procedure length 37034 vs verified core 36807 - tell supervising session"
  },
- "last_verified_action": "ACQ-2030 done 2026-12-30T00:00Z: Three new ways, none held in the ledger in any form, each entered with a volume object, each needs-owner with its smallest first step in private row recaNl7w72…",
+ "last_verified_action": "ACQ-2027 done 2026-12-30T00:01Z: Release check of #591 by an independent reader agent (built none of it): first at 2f21a944 NOT READY with three open points: (1) after merging main the 16 reco…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53471,18 +53473,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc5HN43CHvbjz2NHj6",
-   "utc": "2026-12-30T00:00Z",
+   "utc": "2026-12-30T00:01Z",
    "since_utc": "2026-12-29T23:42Z",
    "stock_ready_start": 68,
    "productive_min": 2,
    "deliverables": [
     "data:ops/operator/verify_funnel.py",
-    "data:ops/strategy/LEDGER.json"
+    "data:ops/strategy/LEDGER.json",
+    "verification:ops/reviews/town-record-pages-591-release.md"
    ],
    "time_s": {
-    "tasks": 1082
+    "tasks": 1179
    },
-   "mark_utc": "2026-12-30T00:00:02Z"
+   "mark_utc": "2026-12-30T00:01:39Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -65187,7 +65190,6 @@
     439,
     546,
     577,
-    591,
     600
    ],
    "superseded": [
