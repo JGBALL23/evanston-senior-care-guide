@@ -253,7 +253,12 @@ IDLE_WAKE_FLOOR = 120
 # printed 105,328 characters, 54,000 of them after its first status, and the record could not say in which commands.
 # While the switch is on, the session's meter also counts calls and characters per command, and the session record
 # carries the ten largest under lean/by_cmd. Nothing else changes.
-HELPER_VERSION = "5.3.2 (29 Dec 2026)"
+# v5.3.3 (29 Dec 2026): A DEFECT. Six queued tasks carried their priority as text ("1") beside tasks that carry a
+# number. The list of ready tasks was sorted by the raw value, so the first number-priority task that became ready
+# beside a text-priority one would have stopped every command that computes the status (seen in a rehearsal, not in
+# a session). The sort now reads a priority as a number whatever its type (text that is no number counts as 99, as a
+# missing priority did); the same for sweep angles. Order is unchanged wherever priorities are numbers.
+HELPER_VERSION = "5.3.3 (29 Dec 2026)"
 # v4.12.4: STATUS CHARACTERS ARE COUNTED WHERE THEY ARE READ (worker's proposal of 16 Dec 2026, lens operations). The digest
 # script (ops/tools/status_digest.py) runs status with ESCG_STATUS_TO_FILE=1, keeps the full JSON in a file and prints about
 # 1,200 characters. Such a call now adds STATUS_DIGEST_CHARS to status_chars and to chars, and its full length to
@@ -1084,6 +1089,18 @@ def lean_close_needs(d, now, st, run, stop_file="", considered="", skipped="", s
     return needs
 
 
+def prio_num(v, default):
+    """v5.3.3: a priority as a number whatever its type; what is no number counts as the default."""
+    if isinstance(v, bool):
+        return default
+    if isinstance(v, (int, float)):
+        return v
+    try:
+        return int(str(v).strip())
+    except (TypeError, ValueError):
+        return default
+
+
 def save(path, data):
     try:
         account(data)
@@ -1480,7 +1497,7 @@ def sweep_view(d, now, lanes_info):
     pl = d.get("planner") or {}
     sat = {x["id"] for x in lanes_info if x.get("saturated")}
     due, waiting, later = [], [], []
-    for ang in sorted(pl.get("angles") or [], key=lambda x: (x.get("priority", 9), str(x.get("id")))):
+    for ang in sorted(pl.get("angles") or [], key=lambda x: (prio_num(x.get("priority"), 9), str(x.get("id")))):
         if not isinstance(ang, dict) or not ang.get("enabled", True):
             continue
         if ang.get("lane") in sat:
@@ -2744,7 +2761,7 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
                 future.append((when, t.get("id")))
         elif st == WAIT_OWNER:
             events.append(t)
-    ready.sort(key=lambda t: (t.get("priority", 99), str(t.get("id"))))
+    ready.sort(key=lambda t: (prio_num(t.get("priority"), 99), str(t.get("id"))))
 
     live = [t for t in queue if t.get("status") in (READY, WAIT_DATA)]
     queued_items = {t.get("map_item") for t in live if t.get("map_item")}
