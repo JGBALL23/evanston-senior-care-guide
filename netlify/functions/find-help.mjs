@@ -9,8 +9,10 @@
    WHAT IT DOES, in this order. It writes the request to the site's
    private store and reads it back; it makes the answer (help-answer.mjs)
    from places read before (help-places.mjs); it tells the guide's
-   mailbox, with the answer's text in the message, so that a copy can be
-   sent by email; it returns the answer to the page. It is never told to
+   mailbox, with the answer in the message, so that a copy can be sent by
+   email (since 30 Dec 2026 the copy is a short note with the complete list
+   attached as one document, made by tools/help_list_pdf.mjs from the
+   choices' codes that the message carries); it returns the answer to the page. It is never told to
    anyone else: no community, no list.
 
    WHAT IT NEVER SAYS. It never says "received" before the record can be
@@ -29,7 +31,7 @@
    ============================================================ */
 
 import { purgeExpired } from "./retention.mjs";
-import { answer, onPage, readTwice, toHtml, words, Stop, TOWNS, CARE, WHEN, BUDGET, PAY } from "./help-answer.mjs";
+import { answer, note, followUpText, onPage, pageHtml, readTwice, toHtml, words, Stop, TOWNS, CARE, WHEN, BUDGET, PAY } from "./help-answer.mjs";
 import { PLACES } from "./help-places.mjs";
 
 const env = (k) => process.env[k] || "";
@@ -109,7 +111,7 @@ async function store(row) {
 }
 
 /* ---------- the notification --------------------------------- */
-export function notification(row, made) {
+export function notification(row, made, short = null) {
   const r = row.request;
   return [
     "A family asked for help finding a community.",
@@ -125,16 +127,20 @@ export function notification(row, made) {
     "PAYING WITH:  " + r.pay.map((k) => PAY_WORDS[k]).join(", "),
     "ONE LATER MESSAGE: " + (r.followUp ? "yes, on or after " + words(row.followUpFrom) : "no, not asked for"),
     "",
-    made ? "The page showed the answer below at once. Send the same text by email from the guide's own address."
+    made && short ? "The page showed the answer at once. Send the note below by email from the guide's own address, with the complete list attached:"
+      + " make it with node tools/help_list_pdf.mjs '" + short.codes + "' " + short.day + " (it writes " + short.file + ")."
+      : made ? "The page showed the answer below at once. Send the same text by email from the guide's own address."
       : "THE PAGE SHOWED NO ANSWER: a record it would use was read more than 31 days ago. Read the records again, make the answer and send it by the day above.",
     "",
     "Nothing in this message is copied into a file, a table, a task or a report. The site deletes its own copy of the request",
     "after " + KEEP_DAYS + " days; this message is deleted when the family asks, and at the latest 180 days after the last message.",
-    ...(made ? ["", "----- the answer -----", "", "Subject: " + made.subject, "", made.text] : [])
+    ...(made && short ? ["", "----- the answer -----", "", "Subject: " + short.subject, "Attach: " + short.file, "CODES: " + short.codes, "", short.text]
+      : made ? ["", "----- the answer -----", "", "Subject: " + made.subject, "", made.text] : []),
+    ...(r.followUp ? ["", "----- the later message, on or after " + words(row.followUpFrom) + " -----", "", followUpText()] : [])
   ].join("\n");
 }
 
-async function notify(row, made) {
+async function notify(row, made, short) {
   const key = env("RESEND_API_KEY"), to = env("FIND_HELP_NOTIFY_TO") || env("PLAN_VISIT_NOTIFY_TO"), from = env("PLAN_VISIT_NOTIFY_FROM");
   if (!key || !to || !from) return "not_configured";
   try {
@@ -142,7 +148,7 @@ async function notify(row, made) {
       method: "POST",
       headers: { authorization: "Bearer " + key, "content-type": "application/json" },
       body: JSON.stringify({ from, to: [to], reply_to: row.request.email,
-        subject: `Help request ${row.reference}: copy due by ${words(row.dueBy)}`, text: notification(row, made) })
+        subject: `Help request ${row.reference}: copy due by ${words(row.dueBy)}`, text: notification(row, made, short) })
     });
     if (!res.ok) console.error("find-help: notification rejected, status " + res.status);
     return res.ok ? "sent" : "failed";
@@ -187,9 +193,12 @@ export default async (request) => {
     if (!(err instanceof Stop)) console.error("find-help: the answer could not be made");
     else console.error("find-help: no answer from the records: " + err.message);
   }
-  const told = await notify(row, made);
+  /* The emailed copy is a short note with the complete list attached (help-answer.mjs, note). */
+  let short = null;
+  if (made) { try { short = note(PLACES, r, today, made); } catch (err) { console.error("find-help: the note could not be made"); } }
+  const told = await notify(row, made, short);
   return json(200, { ok: true, reference: row.reference, dueBy: words(row.dueBy), told: told === "sent",
-    answer: made ? { count: made.count, html: toHtml(onPage(made.secs), false, true) } : null });
+    answer: made ? { count: made.count, summary: short ? short.summary : [], html: pageHtml(PLACES, r, made) } : null });
 };
 
 export const config = { path: "/api/find-help" };

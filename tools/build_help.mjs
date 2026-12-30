@@ -82,7 +82,7 @@ ${nav}
   <div class="wrap hub help">
     <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; Evanston and the North Shore</p>
     <h1 class="h2">Help finding a senior living community</h1>
-    <p class="hub__dek">Say which towns, what kind of care and what monthly range. You see every licensed place that fits, what the State&rsquo;s record shows about each one, the starting price it prints and what to ask first.</p>
+    <p class="hub__dek">Answer five short questions and give an email address. You then see every licensed place that fits, with its phone number, the starting price it prints and the State&rsquo;s record. The answer shows on this page at once. While its records are being read again, it comes by email instead, by the end of the next working day.</p>
     <ul class="help__facts">
       <li>Free. No name and no phone number.</li>
       <li>No calls. Your request is passed to no community.</li>
@@ -108,7 +108,7 @@ ${q("pay", "How will it be paid?", "Choose all that apply.",
     boxes("pay", [["own", "Own funds"], ["ltci", "Long-term care insurance"], ["va", "A veterans&rsquo; benefit"], ["medicaid", "Medicaid"], ["unsure", "Not sure"]]))}
       <div class="help__q" id="q-email">
         <label class="help__label" for="help-email">Your email address</label>
-        <p class="help__hint" id="hint-email">The answer shows on this page right away. A copy comes to this address by the end of the next working day.</p>
+        <p class="help__hint" id="hint-email">The answer shows on this page at once, and a short note with the full list attached comes to this address by the end of the next working day. While its records are being read again, the answer comes by email by then instead.</p>
         <input id="help-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" aria-describedby="hint-email err-email" />
         <p class="help__err" id="err-email" hidden></p>
       </div>

@@ -17361,7 +17361,8 @@ GUIDES = [
         "bridge": ("Finding out who pays for the supplies is a separate question "
                    "from whether the help your parent has at home is still "
                    "enough."),
-        "reviewed": "2026-12-03",
+        "reviewed": "2026-12-30",
+        "listed": "2026-12-03",
         "title": "Does Medicare or Illinois Medicaid Pay for Incontinence Supplies?",
         "h1": "Does Medicare or Illinois Medicaid pay for your parent&rsquo;s incontinence supplies?",
         "desc": ("Original Medicare does not pay for adult briefs or pads. What "
@@ -17382,7 +17383,7 @@ GUIDES = [
                    "is part of the record a supplier must keep; a parent in a "
                    "Medicaid managed care plan should ask the plan what it needs."),
         "sources": srcs("medicare_incontinence", "medicare_supplies",
-                        "medicare_prosthetics", "hfs_591", "hfs_m200", "irs_p502"),
+                        "medicare_prosthetics", "hfs_591", "hfs_fed_changes_retro", "hfs_m200", "irs_p502"),
         "body": [
             ("What Original Medicare pays, and what it does not", [
                 "<p>Medicare.gov&rsquo;s page on incontinence supplies and adult "
@@ -17422,15 +17423,19 @@ GUIDES = [
                 "(HFS) lists the services its Medical Programs pay for in its "
                 "brochure HFS 591. The list includes &ldquo;Medical equipment &amp; "
                 "supplies&rdquo;. HFS&rsquo;s handbook for providers of medical "
-                "equipment and supplies (Chapter M-200, issued September 2015) "
-                "says: &ldquo;Providers who dispense equipment or supplies, such as "
+                "equipment and supplies (Chapter M-200, issued September 2015), "
+                "which sets the rules for supplies billed to HFS under traditional "
+                "(fee-for-service) Medicaid, not a managed care plan, says: "
+                "&ldquo;Providers who dispense equipment or supplies, such as "
                 "incontinence supplies, on a monthly basis must confirm orders each "
                 "month prior to dispensing.&rdquo; It says confirmation by a live "
                 "caller is not required, and: &ldquo;Orders not confirmed should not "
                 "be dispensed. Confirmations must be made no more than 14 calendar "
                 "days prior to the scheduled shipment day of the equipment or supply "
-                "items.&rdquo; So expect the supplier to confirm each month&rsquo;s "
-                "order before it ships.</p>",
+                "items.&rdquo; So if your parent&rsquo;s Medicaid is billed to HFS "
+                "directly, expect the supplier to confirm each month&rsquo;s order "
+                "before it ships; the handbook does not say what a Medicaid managed "
+                "care plan requires, so a parent in one should ask the plan.</p>",
                 "<p>For a parent in traditional (fee-for-service) Illinois Medicaid, "
                 "not a managed care plan, the same handbook sets the ground rules a "
                 "supplier works to. "
@@ -17468,6 +17473,37 @@ GUIDES = [
                 "Medicaid eligibility works for an older parent is in "
                 '<a href="/guides/illinois-medicaid-long-term-care/">how Illinois '
                 "Medicaid pays for long-term care</a>.</p>",
+                "<p>Two more cases from the same handbook, for traditional "
+                "(fee-for-service) Medicaid. If your parent is 21 or older and "
+                "enrolled in HFS&rsquo;s hospice program, it says: &ldquo;medical "
+                "equipment and supplies are no longer covered for non-hospice "
+                "providers serving adult patients enrolled in the department&rsquo;s "
+                "hospice program&rdquo;, so ask the hospice about supplies rather "
+                "than a medical supplier. If your parent is coming home from the "
+                "hospital, it says supplies &ldquo;dispensed in the hospital for "
+                "continued use after hospital discharge must be included on the "
+                "hospital inpatient claim and cannot be separately billed "
+                "fee-for-service by a DME provider.&rdquo;</p>",
+                "<p>If your parent is applying for Illinois Medicaid now, HFS 591 "
+                "says: &ldquo;However, you may qualify for medical benefits to cover "
+                "up to three months before the month you apply.&rdquo; It also "
+                "says: &ldquo;If possible, you should not pay your medical bills "
+                "until you learn whether you qualify for medical benefits. Tell your "
+                "medical providers that you have applied for HFS medical "
+                "benefits.&rdquo; And: &ldquo;If you have medical expenses during "
+                "any of the three months before the month you apply, be sure to "
+                "tell your caseworker about them. Payment may be made for covered "
+                "medical bills if you qualify.&rdquo; It does not say whether "
+                "supplies already bought at a store are paid back.</p>",
+                "<p>HFS 591 predates a federal change. "
+                '<a href="https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html">'
+                "HFS&rsquo;s page on how federal changes affect Medicaid</a> says: "
+                "&ldquo;Beginning January 2027, Medicaid will only provide two months "
+                "of retroactive coverage to eligible people at application instead of "
+                "three months.&rdquo; So for an application made in January 2027 or "
+                "later, count on at most two months before the month you apply, not "
+                "three. HFS&rsquo;s page does not say whether an application submitted "
+                "before 1 January keeps three months.</p>",
             ]),
             ("If your parent lives in a nursing home or Supportive Living", [
                 "<p>For nursing home residents whose Illinois Medicaid is billed to "
@@ -29362,6 +29398,8 @@ GUIDES = [
     {
         "slug": "new-year-changes-older-parents-illinois",
         "reviewed": "2026-12-28",
+        "figures_except": ("the Illinois Department on Aging&rsquo;s figures, "
+                           "read on 19 December 2026"),
         "listed": "2026-12-19",
         "bridge": ("A list of new figures tells you what changes on 1 January; it "
                    "does not tell you which kind of care your parent needs now."),
@@ -29422,15 +29460,38 @@ GUIDES = [
                 "already paid for a hospital stay in the same benefit period. The "
                 "same page says: &ldquo;If you&rsquo;re in a Medicare Advantage "
                 "Plan, you may be charged copayments during the first 20 "
-                "days.&rdquo;</li>"
+                "days.&rdquo; These amounts are for a covered skilled nursing "
+                "stay. The page says: &ldquo;Medicare covers certain daily SNF "
+                "services on a short-term basis.&rdquo; Under Original Medicare, "
+                "a stay is covered only if conditions are met, among them a "
+                "&ldquo;qualifying inpatient hospital stay&rdquo; of at least 3 "
+                "days in a row (time under observation or in the emergency room "
+                "before admission does not count), entering the facility "
+                "generally within 30 days of leaving the hospital, and a decision "
+                "by your parent&rsquo;s doctor or other health care provider that "
+                "daily skilled care is needed. The same page says the 3-day stay "
+                "may not be needed if the doctor participates in an Accountable "
+                "Care Organization approved for a &ldquo;Skilled Nursing Facility "
+                "3-Day Rule Waiver&rdquo;, and that &ldquo;Medicare Advantage "
+                "Plans may also waive the 3-day minimum inpatient hospital "
+                "stay&rdquo;, so a parent in a plan should ask the plan. It adds: "
+                "&ldquo;Always ask your doctor or hospital staff if Medicare will "
+                "cover your SNF stay.&rdquo; Without "
+                "a qualifying stay, it says to ask whether care in other settings, "
+                "such as home health care, or other programs, such as Medicaid or "
+                "veterans&rsquo; benefits, can help. The page gives no Medicare "
+                "amount for a nursing home stay that does not meet these "
+                "conditions.</li>"
                 "</ul>",
             ]),
             ("Help with Medicare costs", [
                 "<ul>"
                 "<li><strong>Extra Help with drug costs:</strong> for a parent who "
-                "qualifies for Extra Help, in whatever Medicare drug plan they "
-                "have, Medicare.gov lists for 2027 a $0 plan premium and a $0 plan "
-                "deductible, and, at the plan&rsquo;s participating pharmacies, up "
+                "qualifies for Extra Help, Medicare.gov lists for 2027 a $0 plan "
+                "premium and a $0 plan deductible (the page does not say whether "
+                "this holds in every drug plan, so check the premium with the plan "
+                "your parent chooses), and, at the plan&rsquo;s participating "
+                "pharmacies, up "
                 "to $5.80 for each generic drug and up to $14.40 for each "
                 "brand-name drug. Once total drug costs reach $2,400, the parent "
                 "pays $0 for each covered drug, and a parent who also has full "
@@ -29439,7 +29500,10 @@ GUIDES = [
                 "Medicare.gov says a person gets Extra Help automatically with "
                 "full-benefit Medicaid, with help from the state paying Part B "
                 "premiums through a Medicare Savings Program, or with "
-                "Supplemental Security Income (SSI); others apply. The "
+                "Supplemental Security Income (SSI); others apply, and the page "
+                "says a parent can get free help applying from the local State "
+                "Health Insurance Assistance Program (SHIP) and can apply for Extra "
+                "Help and the Medicare Savings Programs at the same time. The "
                 '<a href="/guides/medicare-extra-help-prescription-drug-costs/">Extra '
                 "Help guide</a> covers who qualifies.</li>"
                 "<li><strong>Medicare Savings Programs</strong> (Medicaid help with "
@@ -29467,7 +29531,10 @@ GUIDES = [
                 "amount of time prior to your Medicaid application submission "
                 "date&rdquo;, and: &ldquo;Effective January 1, 2027, retroactive "
                 "coverage will be decreased from 3 months to 2 months for all "
-                "Illinois Medicaid customers.&rdquo; HFS&rsquo;s page does not say "
+                "Illinois Medicaid customers.&rdquo; The same page says: "
+                "&ldquo;Beginning January 2027, Medicaid will only provide two "
+                "months of retroactive coverage to eligible people at application "
+                "instead of three months.&rdquo; HFS&rsquo;s page does not say "
                 "whether an application submitted before 1 January keeps three "
                 "months, so a family with recent unpaid care should apply without "
                 "waiting and ask.</li>"
@@ -29524,8 +29591,9 @@ GUIDES = [
                 "referral as directing a resident to a provider the establishment "
                 "has no contract with. Because the rule is in the Assisted Living "
                 "and Shared Housing Act, it covers assisted living and shared "
-                "housing establishments; the same Act adds a like rule for "
-                "Community Living Facilities and life care facilities. It also "
+                "housing establishments; Public Act 104-0666 also adds a like rule "
+                "to the Community Living Facilities Licensing Act and the Life Care "
+                "Facilities Act. It also "
                 "says: &ldquo;The establishment shall provide the flyer to any "
                 "resident who is referred to home care services or who requests a "
                 "referral for home care services.&rdquo; What this means when a "
@@ -30310,6 +30378,22 @@ GUIDES = [
                 '<a href="/guides/licensed-assisted-living-evanston-idph-list/">The '
                 "establishments IDPH lists in Evanston</a> are on this site with "
                 "the same facts from the state&rsquo;s record for each.</p>",
+                # 29 Dec 2026 (ESCG worker ACQ-1959, part 3): the request for
+                # help, live since package #596, in the request page's words.
+                # Reader check of de7ece1 (ops/reviews/help-links-597.md on the
+                # loop branch): its scope, the email address, "where it prints
+                # one".
+                "<p><strong>This guide&rsquo;s request for help.</strong> On "
+                '<a href="/help/">the request for help</a> you say which towns '
+                "near Evanston, whether assisted living or memory care, and what "
+                "monthly range, and see every place there that the State "
+                "licenses for assisted living, shared housing or sheltered care, "
+                "with what the State&rsquo;s record shows and the starting price "
+                "each one prints, where it prints one; nursing homes and "
+                "supportive living (Medicaid&rsquo;s program) are not on it. It "
+                "is free, asks for no name and no phone number, only an email "
+                "address the site deletes after 30 days, and your request is "
+                "passed to no community.</p>",
                 "<p>Evanston Senior Care Guide is an independent educational "
                 "resource and currently receives no referral fees or "
                 "commissions.</p>",
@@ -39339,8 +39423,15 @@ FIND_BY_CATEGORY = {
     "Medicare": ("Need a nursing home or rehab in Evanston?",
                  "Where Medicare lists the eight in town, and what to check",
                  "#nursing-homes"),
-    "Costs": ("Pricing a place in Evanston?",
-              "Start with the kind of care, then ask each place for its own price sheet", ""),
+    # 29 Dec 2026 (ESCG worker ACQ-1959, part 5): /senior-living-prices/ is
+    # live (package #596) and prints the starting price each place near
+    # Evanston shows on its own site, with the day it was read. For a reader
+    # pricing a place it answers the next question better than the list of
+    # kinds of care, so the cost guides' next step goes there (an anchor that
+    # starts with "/" is a whole address; see find_line).
+    "Costs": ("Pricing assisted living or memory care near Evanston?",
+              "See the starting price each place prints, with the day it was read",
+              "/senior-living-prices/"),
     "Staying at home": ("If home stops being enough:",
                         "senior living in Evanston, by kind of care", ""),
     "Checking a community": ("Checking a place in Evanston?",
@@ -39363,8 +39454,9 @@ STRAP = ('<aside class="strap" aria-label="What this site is for">'
 
 def find_line(g):
     lead, text, anchor = FIND_BY_CATEGORY.get(CARDS[g["slug"]][0], FIND_DEFAULT)
-    return ('<p class="bridge__go bridge__go--find">%s <a href="%s%s">%s</a>.</p>'
-            % (lead, HUB_HREF, anchor, text))
+    href = anchor if anchor.startswith("/") else HUB_HREF + anchor
+    return ('<p class="bridge__go bridge__go--find">%s <a href="%s">%s</a>.</p>'
+            % (lead, href, text))
 
 
 def closing_find_block(g):
@@ -41349,6 +41441,19 @@ def build_for_orgs():
                 "evanstonseniorcareguide.com. To send people straight to the "
                 "local phone numbers, use "
                 "https://evanstonseniorcareguide.com/guides/evanston-who-to-call/.</p>")
+    # 29 Dec 2026 (ESCG worker ACQ-1959, part 3): the request for help is
+    # live (package #596); the words are the request page's own.
+    # Reader check of de7ece1 (ops/reviews/help-links-597.md): the scope of
+    # the request page.
+    copy.append("<p>For a family that is choosing assisted living or memory "
+                "care in Evanston or a nearby North Shore town, use "
+                "https://evanstonseniorcareguide.com/help/: they say which towns, "
+                "what kind of care and what monthly range, and see every place "
+                "there that the State licenses for assisted living, shared "
+                "housing or sheltered care, with what the State&rsquo;s record "
+                "shows and the starting price each one prints, where it prints "
+                "one. Nursing homes and supportive living (Medicaid&rsquo;s "
+                "program) are not on it. Free, no name, no calls.</p>")
     sec.append(("Words ready to copy", copy))
 
     items = []

@@ -293,3 +293,261 @@ export function answer(places, req, today) {
   return { count, subject: `${c} in ${area}: ${count ? count + (count === 1 ? " licensed place" : " licensed places") : "what the State's record shows"}`,
     text: toText(secs), html: toHtml(secs), secs };
 }
+
+
+/* The helpers of the list's rows (moved here from tools/help_list_pdf.mjs on 30 Dec 2026 so that the page and the
+   document say the same thing). */
+const getl = (p, k) => p.lines.find((l) => l.k === k);
+const val = (p, k) => (getl(p, k) || { v: "" }).v;
+/* "Starting price it prints", taken apart. `covered` says whether every character of the line was understood. */
+export function parsePrice(v) {
+  if (v === "none") return { none: true, segs: [], loose: null, fee: "", tail: "", covered: true };
+  let depth = 0, cut = -1;
+  for (let i = 0; i < v.length - 1; i++) { if (v[i] === "(") depth++; else if (v[i] === ")") depth--; else if (v[i] === "." && v[i + 1] === " " && !depth) { cut = i; break; } }
+  const bodyAll = cut < 0 ? v : v.slice(0, cut), tail = cut < 0 ? "" : v.slice(cut + 2);
+  const fm = bodyAll.match(/; (a community (?:service )?fee of \$[\d,]+)$/), fee = fm ? fm[1] : "", body = fm ? bodyAll.slice(0, fm.index) : bodyAll;
+  const lm = body.match(/^from (\$[\d,]+)( a month)?, without saying for which kind of care$/);
+  const segs = lm ? [] : [...body.matchAll(/(assisted living|memory care) from (\$[\d,]+)( a month)?(?: \(([^)]*)\))?/g)].map((m) => ({ kind: m[1], amt: m[2], month: !!m[3], note: m[4] || "" }));
+  const back = lm ? body : segs.map((s) => `${s.kind} from ${s.amt}${s.month ? " a month" : ""}${s.note ? ` (${s.note})` : ""}`).join("; ");
+  return { none: false, segs, loose: lm ? { amt: lm[1], month: !!lm[2] } : null, fee, tail, covered: back === body && (!!lm || segs.length > 0) };
+}
+
+export function costCell(p, req, groups) {
+  const raw = val(p, "Starting price it prints"), pr = parsePrice(raw), kinds = req.care === "unsure" ? ["assisted living", "memory care"] : [CARE[req.care]];
+  if (!pr.covered) return { main: [raw], note: [], tag: "", posted: true };   // a wording this file does not know: shown as the site words it
+  const main = [], note = [], mine = pr.segs.filter((s) => kinds.includes(s.kind));
+  let posted = true;
+  if (mine.length) {
+    for (const s of mine) { main.push(kinds.length > 1 ? `${cap(s.kind)} from ${s.amt}${s.month ? " a month" : ""}` : (s.month ? `${s.amt} a month to start` : `${s.amt} starting price`)); if (s.note) note.push(kinds.length > 1 ? `${cap(s.kind)}: ${s.note}.` : cap(s.note) + "."); }
+    if (pr.fee) note.push(cap(pr.fee) + ".");
+  } else if (pr.loose) { main.push(`${pr.loose.amt}${pr.loose.month ? " a month" : ""} starting price`); note.push("Its page does not say for which kind of care."); }
+  else { posted = false; main.push(pr.none || kinds.length > 1 ? "No price posted" : `No ${kinds[0]} price posted`); note.push("Ask for a written quote."); }
+  if (pr.tail && posted) note.push(pr.tail + ".");
+  let tag = "", from = "";
+  if (req.care !== "unsure" && BUDGET[req.budget]) for (const w of ["below", "inside", "above"]) {
+    const hit = groups.filter((g) => g.where === w).flatMap((g) => g.items).find((x) => x.name === p.name);
+    if (hit) { tag = (w === "inside" ? "In" : cap(w)) + " range"; if (w === "inside") from = hit.from; }
+  }
+  /* Where two kinds of care are shown, each note names its kind, so a note stays beside its own price (reader check, 30 Dec 2026). */
+  const notes = [...new Set(note)];
+  return { main, note: notes, tag, from, posted, mine: mine.length > 0 };
+}
+
+
+/* The finding the list and the page show first, from the rows of costCell (30 Dec 2026, ACQ-2056 and ACQ-2057). A
+   price printed without its kind of care is not counted as a price of the kind asked about (release check, 30 Dec 2026).
+   With one or two places inside the range, it names them with the starting price the answer gives for them, by the
+   note's own rule: never when one of them is Westminster Place or a place marked same_operator (a cell's `own`); then
+   the count alone (30 Dec 2026, ACQ-2066). */
+export function finding(cells, req, n) {
+  const kind = req.care === "unsure" ? "" : CARE[req.care], k = kind ? kind + " " : "", band = BUDGET[req.budget];
+  const posted = cells.filter((c) => c.posted).length;
+    const inside = cells.filter((c) => /^In /.test(c.tag)).length, pk = kind ? cells.filter((c) => c.mine).length : posted;
+    let head, sup = "";
+    if (n === 1) head = posted ? "This community posts a starting price." : `This community posts no ${k}price online.`;
+    else if (band && kind && posted) {
+      const ins = cells.filter((c) => /^In /.test(c.tag)), name = ins.length <= 2 && ins.every((c) => c.from && !c.own);
+      head = inside ? `${cap(num(inside))} of the ${num(n)} ${inside === 1 ? "posts" : "post"} a starting price inside your range${name ? ": " + join(ins.map((c) => `${c.name} (from ${c.from})`)) : ""}.` : `None of the ${num(n)} posts a starting price inside your range.`;
+      sup = !(n - pk) ? "" : pk ? `${cap(num(pk))} ${pk === 1 ? "posts" : "post"} ${an(kind)} ${k}price; for the other ${num(n - pk)} you have to ask. ` : `None posts ${an(kind)} ${k}price, so ask each one. `;
+    } else { head = pk ? `We found ${k}starting prices on ${pk === n ? (n === 2 ? "both" : "all " + num(n)) : num(pk) + " of the " + num(n)} sites.` : `None of the ${num(n)} posts ${an(kind)} ${k}price online.`; sup = pk && n - pk ? `For the other ${num(n - pk)} you have to ask. ` : ""; }
+    sup += "Starting prices are not the full cost: ask each for a written monthly total that includes care, plus any fees due before move-in.";
+  return { head, sup };
+}
+
+/* ============================================================
+   THE SHORT NOTE  (30 Dec 2026, task ACQ-2051; the rules of the private table row named in the task, taken from
+   the prototype in ops/proposals/family-note-prototype on the branch ops/operator-state)
+   ============================================================
+   The emailed copy of an answer is a short note with the complete answer attached as one document
+   (tools/help_list_pdf.mjs makes the document from the codes below). Every fact in the note comes from answer(): the
+   note only chooses what to say first. VERSION 2 (30 Dec 2026, task ACQ-2056, the prototype's version 2): 50 to 80
+   words before the signature (NOTE_WORDS), in this order: one sentence that acknowledges the situation without
+   assuming who the care is for; what the attached list holds, for the kind of care and the towns chosen; with a range
+   given, what the posted starting prices say against it (one or two places are named, with their prices, only when
+   they are inside the range and none is Westminster Place or a place marked same_operator; otherwise counts); ONE
+   question chosen by the timing given, which promises only what the guide's pages can give. After the signature, word
+   for word: the reply and DELETE line, one line with three safeguards, the sentence on how the answer was made, the
+   disclosure sentence with its link, the default line. It ranks and recommends nothing.
+   ============================================================ */
+const NUM = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+const num = (n) => (n <= 12 ? NUM[n] : String(n));
+export const wordCount = (t) => t.trim().split(/\s+/).filter(Boolean).length;
+/* The words of the note before the signature (version 2, 30 Dec 2026). */
+export const NOTE_WORDS = { min: 50, max: 80 };
+const an = (w) => (/^[aeiou]/i.test(w || "") ? "an" : "a");
+export const TRUST = "Nothing here is a recommendation, no place pays to be listed, and your request was passed to no community.";
+/* The later message, sent once and only to whoever ticked the box, in about two weeks. */
+export const FOLLOW_UP = "Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and said I "
+  + "could write to you once, so this is that one message. Did the list help? One word is enough: VISITED, CHOSE, LOOKING "
+  + "or STOPPED. If something was missing or wrong, a line about it helps the next family. Nothing else is sent unless you reply, and your reply goes to no community.";
+export function followUpText() {
+  return FOLLOW_UP + "\n\n" + DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide\n";
+}
+
+/* The price lines of the answer, read back: [{kind, where: below|inside|above|printed|loose|silent, items: [{name, from}]}] */
+function priceGroups(secs) {
+  const sec = secs.find((s) => s.h === "Starting prices, as each place prints them");
+  if (!sec) return [];
+  const out = [];
+  for (const l of sec.lines) {
+    let m;
+    if ((m = l.match(/^(Assisted living|Memory care) starts (below|inside|above) your range: (.*)\.$/))) out.push({ kind: m[1].toLowerCase(), where: m[2], raw: m[3] });
+    else if ((m = l.match(/^(Assisted living|Memory care), starting prices: (.*)\.$/))) out.push({ kind: m[1].toLowerCase(), where: "printed", raw: m[2] });
+    else if ((m = l.match(/^A starting price printed without saying for which kind of care: (.*)\.$/))) out.push({ kind: "", where: "loose", raw: m[1] });
+    else if ((m = l.match(/^No price printed for (assisted living|memory care): (.*)\.$/))) out.push({ kind: m[1], where: "silent", raw: m[2] });
+  }
+  for (const g of out) {
+    if (g.where === "silent") g.items = g.raw.split(/, | and /).map((name) => ({ name }));
+    else g.items = [...g.raw.matchAll(/(?:^|, | and )(.+?) \(from (\$[\d,]+)\)/g)].map((x) => ({ name: x[1], from: x[2] }));
+  }
+  return out;
+}
+
+const ACK = {
+  memory: ["Looking into memory care is a lot to take on, so here is the short version.", "Looking into memory care is a lot to take on."],
+  assisted: ["Looking into assisted living is a lot to take on, so here is the short version.", "Looking into assisted living is a lot to take on."],
+  unsure: ["Not knowing yet which kind of care fits is normal, so here is the short version.", "Not knowing yet which kind of care fits is normal."]
+};
+const ASK = {
+  now: "Are you working toward a date, such as a hospital discharge? Reply and I'll tell you what to ask first.",
+  soon: "Is there a date you are working toward? Reply and I'll tell you what to ask first.",
+  later: "Is this for a change at home, or planning ahead? Reply and I'll point you to what matters first.",
+  learning: "Which would help more: what care costs, or what to look for on a first visit? Reply and I'll send the short answer."
+};
+
+/* The choices as codes, one line, so that the document can be made from them (tools/help_list_pdf.mjs). They are the
+   choices of the form and nothing else: no address, no reference. */
+export const codes = (req) => JSON.stringify({ care: req.care, towns: [...new Set(req.towns)].sort(), when: req.when, budget: req.budget,
+  pay: [...(req.pay || [])].sort(), followUp: !!req.followUp });
+/* The attached file is named for the kind of care asked about (version 2). */
+export const listFile = (today, care) => `Your-${care === "memory" ? "memory-care" : care === "assisted" ? "assisted-living" : "senior-living"}-list-${today}.pdf`;
+
+export function note(places, req, today, made = answer(places, req, today)) {
+  const secs = made.secs, n = made.count;
+  const towns = [...new Set(req.towns)].sort(), all = towns.length === TOWNS.length;
+  const mail = secs.filter((s) => s.mail), fine = mail.filter((s) => s.lines).map((s) => s.lines[0]), sign = mail.find((s) => s.sign).sign;
+  const reply = secs.filter((s) => !s.mail && !s.h && s.lines && /reply DELETE/.test(s.lines[0])).map((s) => s.lines[0])[0];
+  const rec = (name) => places.find((p) => p.name === name) || {};
+  const own = (name) => name === "Westminster Place" || !!rec(name).same_operator;
+  const listed = secs.filter((s) => s.places).flatMap((s) => s.places.map((p) => ({ town: s.h, ...p })));
+  const sheltered = listed.some((p) => isSheltered(rec(p.name)));
+  const m = secs[0].lines[0].match(/The State's record shows (\d+|no) (.+?) there\./), what0 = m ? m[2] : "licensed places";
+  const groups = priceGroups(secs), band = !!BUDGET[req.budget];
+  const others = TOWNS.filter((t) => !towns.includes(t) && places.some((p) => p.town === t && fits(p, req.care)));
+  const body = (form) => {
+    const where = all ? "the 17 towns this guide covers" : (towns.length <= 2 || (form.towns && towns.length <= 4) ? join(towns) : `the ${num(towns.length)} towns you chose`);
+    const s = [ACK[req.care][form.ack ? 0 : 1]];
+    if (!n) {
+      const kind = what0.replace(/^places/, "place").replace(/^licensed places/, "licensed place");
+      s.push(`The State's record shows no ${kind} in ${where}.`);
+      s.push(others.length ? `It does show ${others.length === 1 ? "one" : "them"} in ${num(others.length)} of the other towns this guide covers, and the attached page names ${others.length === 1 ? "that town" : "those towns"}.` : "The attached page says what the record does show.");
+      s.push(others.length ? `Would ${others.length === 1 ? "that town" : "one of those towns"} work for you? Reply with ${others.length === 1 ? "a yes" : "it"} and I'll send that list.` : "Is there a town outside these that would work for you? Reply with it and I'll say what the record shows there.");
+      return s;
+    }
+    const com = n === 1 ? "community" : "communities";
+    const what = req.care === "memory" ? `State-licensed ${com} with a memory care program`
+      : req.care === "assisted" ? `${com} licensed for assisted living${sheltered ? " or sheltered care" : ""}`
+      : `${com} licensed for assisted living${sheltered ? ", sheltered care" : ""} or memory care`;
+    s.push(n === 1 ? `The attached page has the one ${what} in ${where}, with its phone number${groups.some((g) => g.where !== "silent") ? ", posted price" : ""} and State record.`
+      : `The attached list has ${n === 2 ? "both" : "all " + n} ${what} in ${where}, with phone numbers you can tap.`);
+    const named = (xs) => join(xs.map((x) => `${x.name} (from ${x.from})`)), posts = (k) => (k === 1 ? "posts" : "post");
+    if (req.care !== "unsure" && band) {
+      const pick = (w) => groups.filter((g) => g.where === w).flatMap((g) => g.items), inside = pick("inside"), below = pick("below"), above = pick("above");
+      if (n === 1) s.push(inside.length ? "Its starting price is inside your range." : below.length ? "Its starting price is below your range." : above.length ? "Its starting price is above your range." : `It posts no ${CARE[req.care]} price online, so that is the first thing to ask.`);
+      else if (inside.length && inside.length <= 2 && form.names && !inside.some((x) => own(x.name))) s.push(`${cap(num(inside.length))} ${posts(inside.length)} a starting price inside your range: ${named(inside)}.`);
+      else if (inside.length) s.push(`${cap(num(inside.length))} ${posts(inside.length)} a starting price inside your range.`);
+      else if (below.length || above.length) s.push(`None posts a starting price inside your range: ${[below.length ? `${num(below.length)} ${below.length === 1 ? "starts" : "start"} below it` : "", above.length ? `${num(above.length)} ${above.length === 1 ? "starts" : "start"} above it` : ""].filter(Boolean).join(" and ")}.`);
+      else s.push(`None posts ${an(CARE[req.care])} ${CARE[req.care]} price online, so that is the first thing to ask.`);
+    } else {
+      const k = new Set(groups.filter((g) => g.where !== "silent").flatMap((g) => g.items.map((x) => x.name))).size;
+      s.push(n === 1 ? (k ? "It posts a starting price." : "It posts no price online, so that is the first thing to ask.")
+        : k === n ? "All of them post a starting price." : k ? `${cap(num(k))} of them ${posts(k)} a starting price; the others you will need to ask.` : "None posts a price online, so that is the first thing to ask.");
+    }
+    s.push(ASK[req.when]);
+    return s;
+  };
+  /* The fullest form that stays inside the limit. */
+  let sent = null, used = null;
+  for (const form of [{ ack: 1, towns: 1, names: 1 }, { ack: 1, towns: 0, names: 1 }, { ack: 1, towns: 1, names: 0 }, { ack: 1, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 1 }, { ack: 0, towns: 0, names: 0 }]) {
+    const b = body(form);
+    if (wordCount("Hello, " + b.join(" ")) <= NOTE_WORDS.max) { sent = b; used = form; break; }
+  }
+  if (!sent) throw new Error("no form of the note stays inside " + NOTE_WORDS.max + " words");
+  const lead = "Hello,\n\n" + sent[0] + "\n\n" + sent.slice(1, -1).join(" ") + "\n\n" + sent[sent.length - 1];
+  const area = all ? "Evanston and the North Shore" : towns.length <= 3 ? join(towns) : `${num(towns.length)} towns`;
+  const subject = n ? `Your ${CARE[req.care]} list: ${n} ${n === 1 ? "community" : "communities"} in ${area}` : `Your ${CARE[req.care]} request for ${all ? area : join(towns)}`;
+  const text = lead + "\n\n" + sign.join("\n") + "\n\n" + [reply, TRUST].concat(fine).join("\n\n") + "\n";
+  /* The summary the page shows first: the note's own sentences of fact, without the greeting, the first sentence (it
+     speaks as a letter) and the question (the page has no one to reply to). With no place in the towns chosen, the
+     page's list names no other town, so the summary names them itself (release check of 30 Dec 2026). */
+  const summary = sent.slice(1, -1).map((t) => t.replace(/^The attached (list|page)/, "The list below")
+    .replace(/, and the attached page names (that town|those towns)\.$/, `: ${join(others)}.`));
+  return { subject, lead, text, leadWords: wordCount(lead), words: wordCount(text), used, file: listFile(today, req.care), day: today, groups, summary, codes: codes(req),
+    sign, fine, reply, trust: TRUST, listed, placeTowns: [...new Set(listed.map((p) => p.town))] };
+}
+
+/* ============================================================
+   THE ANSWER ON THE PAGE, IN THE ORDER OF THE LIST  (30 Dec 2026, task ACQ-2057)
+   ============================================================
+   What /help/ shows after a request, from the same generator and with the same facts as the emailed list
+   (tools/help_list_pdf.mjs): (1) the finding first, in one tinted box (costCell and finding, shared with the list);
+   (2) a short table: community and town, posted cost for the kind asked about, a phone number that dials; town, then
+   name, nothing ranked; (3) the three questions; (4) behind each name, closed until tapped (details and summary,
+   readable without script), every line of its record; (5) "Good to know", closed until tapped: the rest of the
+   answer, word for word. Every line of onPage(secs) is in it. Links to a place's own site and price page carry
+   data-own-site (nav.js counts them once). It ranks and recommends nothing.
+   ============================================================ */
+export function pageHtml(places, req, made) {
+  const secs = onPage(made.secs), n = made.count, groups = priceGroups(made.secs);
+  const listed = secs.filter((s) => s.places).flatMap((s) => s.places.map((p) => ({ town: s.h, ...p })));
+  const towns = [...new Set(req.towns)].sort(), all = towns.length === TOWNS.length;
+  const kind = req.care === "unsure" ? "" : CARE[req.care];
+  const telOf = (v) => "tel:+1" + v.replace(/\D/g, "");
+  const own = ' data-own-site target="_blank" rel="noopener"';
+  const out = [];
+  if (n) {
+    const ownOp = (name) => name === "Westminster Place" || !!(places.find((x) => x.name === name) || {}).same_operator;
+    const cells = listed.map((p) => ({ name: p.name, town: p.town, phone: val(p, "Phone"), own: ownOp(p.name), ...costCell(p, req, groups) }));
+    const pt = [...new Set(listed.map((p) => p.town))];
+    out.push(`<p class="ha__count">${esc(cap(num(n)))} ${n === 1 ? "community" : "communities"} in ${esc(num(pt.length))} ${pt.length === 1 ? "town" : "towns"}${n > 1 ? ", listed by town and then by name" : ""}. Tap a phone number to call.</p>`);
+    const { head, sup } = finding(cells, req, n);
+    out.push(`<div class="ha__finding"><strong>${esc(head)}</strong><span>${esc(sup)}</span></div>`);
+    /* Shown, not folded (release check, 30 Dec 2026): the towns with none, the places left out, and Medicaid when it is the
+       only way of paying chosen (the generator puts that before the list). */
+    const shown = secs.filter((s) => !s.places && !s.h && s !== secs[0] && !/reply DELETE/.test(s.lines[0])).flatMap((s) => s.lines);
+    const medicaidOnly = secs.indexOf(secs.find((s) => s.h === "Paying")) === 1 ? secs[1].lines : [];
+    if (shown.length || medicaidOnly.length) out.push(`<div class="ha__note">${shown.concat(medicaidOnly).map((t) => `<p>${link(t)}</p>`).join("")}</div>`);
+    const head3 = req.care === "unsure" ? "Starting price posted" : cap(kind) + " cost";
+    const row = (c) => `<tr><th scope="row"><span class="ha__nm">${esc(c.name)}</span><span class="ha__tw">${esc(c.town)}</span></th>`
+      + `<td><span class="ha__pm${c.posted ? " ha__pm--y" : ""}">${c.main.map(esc).join("<br>")}</span>${c.tag ? `<span class="ha__tag">${esc(c.tag)}</span>` : ""}${c.note.length ? `<span class="ha__pn">${esc(c.note.join(" "))}</span>` : ""}</td>`
+      + `<td class="ha__ph"><a class="ha__tel" href="${telOf(c.phone)}">${esc(c.phone)}</a></td></tr>`;
+    out.push(`<table class="ha__table"><thead><tr><th scope="col">Community</th><th scope="col">${esc(head3)}</th><th scope="col">Phone</th></tr></thead><tbody>${cells.map(row).join("")}</tbody></table>`);
+    const sister = (secs.flatMap((s) => s.lines || []).find((t) => / and Westminster Place have the same operator\.$/.test(t)));
+    if (sister) out.push(`<p class="ha__small">${esc(sister)}</p>`);
+    const ask = secs.find((s) => s.h === "Ask each one first");
+    if (ask) out.push(`<h3 class="ha__h">Three questions for your first call</h3><ol class="ha__q">${ask.lines.slice(1).map((t) => `<li>${esc(t.replace(/^\d+\. /, ""))}</li>`).join("")}</ol>`
+      + `<p class="ha__small">${esc(ask.lines[0].replace(/ Three questions by phone save visits:$/, ""))}</p>`);
+    const line = (l) => `<p class="ha__l"><strong>${esc(l.k)}:</strong> ` + (l.tel ? `<a class="ha__tel" href="${telOf(l.v)}">${esc(l.v)}</a>`
+      : l.u ? `<a href="${esc(l.u)}"${l.own || /^Price/.test(l.k) ? own : ""}>${esc(l.v)}</a>` : esc(l.v)) + esc(l.after || "") + "</p>";
+    out.push(`<h3 class="ha__h">Each place in full</h3><p class="ha__small">Tap a name for its address, license, last yearly State inspection and links.</p>`
+      + listed.map((p) => `<details class="ha__place"><summary><span class="ha__nm">${esc(p.name)}</span><span class="ha__tw">${esc(p.town)}</span></summary><div class="ha__body">${p.lines.map(line).join("")}</div></details>`).join(""));
+  } else {
+    const others = TOWNS.filter((t) => !towns.includes(t) && places.some((p) => p.town === t && fits(p, req.care)));
+    const none = (secs[0].lines[0].match(/The State's record shows no .+? there\./) || [secs[0].lines[0]])[0].replace(/ there\.$/, ` in ${all ? "the 17 towns this guide covers" : join(towns)}.`);
+    out.push(`<div class="ha__finding"><strong>${esc(none)}</strong>${others.length ? `<span>Towns where the record does show them, in alphabetical order among the 17 this guide covers: ${esc(join(others))}.</span>` : ""}</div>`);
+  }
+  /* Good to know: every other line of the answer, word for word, under its own heading. Lines without a heading of
+     their own (the towns with none, the places left out) go under "About this list", wherever the generator put them. */
+  const sister = (secs.flatMap((s) => s.lines || []).find((t) => / and Westminster Place have the same operator\.$/.test(t)));
+  const p_ = (t) => `<p>${link(t)}</p>`, h4 = (h) => `<h4 class="ha__gh">${esc(h)}</h4>`;
+  const loose = secs.filter((s) => !s.places && !s.h && s !== secs[0] && !/reply DELETE/.test(s.lines[0]));
+  const gk = [h4("About this list") + [secs[0], ...loose].flatMap((s) => s.lines).map(p_).join("")];
+  for (const s of secs) {
+    if (s.places || s.h === "Ask each one first" || !s.h) continue;
+    gk.push(h4(s.h) + s.lines.filter((t) => !(n && t === sister)).map(p_).join(""));
+  }
+  for (const s of secs.filter((s) => !s.h && s.lines && /reply DELETE/.test(s.lines[0]))) gk.push(h4("Changes and deleting") + s.lines.map(p_).join(""));
+  /* With no place listed there is nothing above it, so it stands open. */
+  out.push(`<details class="ha__more"${n ? "" : " open"}><summary>Good to know: timing, paying, what this list cannot tell you, changes and deleting</summary><div class="ha__body">${gk.join("")}</div></details>`);
+  return `<div class="ha">${out.join("\n")}</div>`;
+}
