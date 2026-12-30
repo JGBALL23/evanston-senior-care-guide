@@ -54801,20 +54801,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdfJnMgAjRaD9id5wH",
-   "utc": "2026-12-30T21:07Z",
+   "utc": "2026-12-30T21:10Z",
    "since_utc": "2026-12-30T20:59Z",
    "stock_ready_start": 68,
    "stock_ready_last": 102,
-   "productive_min": 3,
+   "productive_min": 4,
    "deliverables": [
     "stock:home care follow-up +14 (ready 82 of 384)",
     "stock:home health follow-up +13 (ready 95 of 384)",
     "stock:planner, mover and seniors real estate … +7 (ready 102 of 384)"
    ],
    "time_s": {
-    "stock": 533
+    "stock": 533,
+    "lab: nothing found": 161
    },
-   "mark_utc": "2026-12-30T21:07:53Z"
+   "mark_utc": "2026-12-30T21:10:34Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
@@ -89631,10 +89632,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-29T22:54Z",
-     "run": "cse_014eaiSbiH5PkCNfMbSyatCh",
+     "last_utc": "2026-12-30T21:10Z",
+     "run": "cse_014eaiSdfJnMgAjRaD9id5wH",
      "project": null,
-     "result": "Lens markets (families nobody near here serves well), 29 Dec 2026, worker cse_014eaiSbiH5PkCNfMbSyatCh. QUESTION: is there a family that is choosing near Evanston that the national referral sites skip and the request page (/help/) cannot serve, where a small change could bring genuine requests in January? LOOK (read today): live /help/ and help.js; netlify/functions/help-answer.mjs on main (baabf6b); live /guides/illinois-supportive-living-program/ and /guides/does-medicaid-pay-for-assisted-living-illinois/; the routine-fire payload's Search Console queries (23 Nov to 20 Dec). FOUND: (1) MEDI…",
+     "result": "Lens markets, 30 Dec 2026. Group looked at: families near Evanston who will pay with Medicaid alone. Evidence read today: the request page's own answer code (help-answer.mjs on main: a Medicaid-only answer says Medicaid does not pay in licensed assisted living, links the guide, names no building), the 23 places of data/help-places.json (none supportive living, by the page's rule), and the State's supportive living lists for Cook (41 operational buildings) and Lake (8). FACT: none of those buildings is in the 17 towns; nearest are 2 on Chicago's North Side, 1 in Des Plaines with a dementia car…",
      "marker": null
     },
     "experiments": {
@@ -89709,6 +89710,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T21:10Z",
+     "run": "cse_014eaiSdfJnMgAjRaD9id5wH",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens markets, 30 Dec 2026. Group looked at: families near Evanston who will pay with Medicaid alone. Evidence read today: the request page's own answer code (help-answer.mjs on main: a Medicaid-only answer says Medicaid does not pay in licensed assisted living, links the guide, names no building), the 23 places of data/help-places.json (none supportive living, by the page's rule), and the State's supportive living lists for Cook (41 operational buildings) and Lake (8). FACT: none of those buildings is in the 17 towns; nearest are 2 on Chicago's North Side, 1 in Des Plaines with a dementia care setting, 3 in Vernon Hills and Gurnee. So no local page answers this family, and the only page that could is one naming buildings outside the 17 towns. That is ledger MEDICAID-ASSISTED-LIVING-NEAR (waits for a decision, row recaNl7w72Ydt9qU2); its unknown is now answered there and in the ledger. Built nothing. Size (ESTIMATE): tens of showings a month; lower value than first stated because families must look outside their towns. Same session also stocked 34 follow-ups pointing to /help/ for 31 Dec (home care, home health, adult day, care managers, planners, move managers, SRES agents)."
+    },
     {
      "utc": "2026-12-30T20:41Z",
      "run": "cse_014eaiSb5Zib7nmJxGGtqpYF",
@@ -90437,18 +90450,6 @@
      "minutes": 0,
      "quick": false,
      "result": "Lab, lens operations, 27 Dec 2026 (cse_014eaiSc2qXwuceBnybbNvx2). Judging yesterday's change: planner/improve/log was not read for a specific change; no judgment is made of it here (unknown). The costliest defect found this session: ops/tools/stock_check.py section() ended a section only at the next '## ' heading. For a proposal file whose items sit under '### <tag>' headings (14 files in ops/proposals use ###), it returned everything from the item's heading to the end of the file. So outgoing() joined every later item's texts into that item's text. For answerers-to-listings-2026-12-28.md, ans-0101 read 28 texts instead of 2. Effect: the employment-rule check read other items' texts as this item's, so a failure in one could be charged to another, and any script that reuses section() to get an item's text gets the wrong text. This session lost about 10 minutes and one wrong write (reverted before commit) to it while adding the question line to 22 items (ACQ-1867). Fix built: section() now ends at the next heading of the same or a higher level. Check: ans-0101 2 texts, ans-0111 1, q-0105dhh 1, em-1216g06 1, fu-1228c01 1; stock_check over the stock: 25 checked, 0 problems, 97 texts read (unchanged), nl-host not found (unchanged). The checks read the same texts or fewer, and never another item's text; no check was loosened. Undo: git revert of this commit."
-    },
-    {
-     "utc": "2026-12-27T17:39Z",
-     "run": "cse_014eaiSaYYeVoSfcHphYF8sS",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "Lens assets, 27 Dec 2026, read from the routine-fire payload's Search Console page rows (period 23 Nov to 20 Dec; already on file as the 23 Dec read). QUESTION: which pages inside the top 10 get no clicks because of their title or description? FACT: 13 guide pages at an average position of 5.2 to 11.4 drew 327 impressions and 0 clicks in those 28 days. Each is listed as impressions/clicks/position: - illinois-parent-unsafe-driving-family-report 50/0/5.9 - illinois-medicaid-redetermination-renewal 39/0/10.4 - assisted-living-staffing-night-illinois 30/0/7.1 - camera-in-assisted-living-room-illinois 28/0/8.8 - illinois-nursing-home-bed-hold-hospitalization 28/0/6.5 - parent-hearing-loss-hearing-aids-illinois 27/0/10.8 - younger-onset-dementia-care-illinois 27/0/11.4 - incontinence-supplies-medicare-medicaid-illinois 26/0/8.7 - hospice-in-assisted-living-illinois 23/0/9.3 - parent-keeps-falling-at-home-illinois 17/0/5.2 - pets-assisted-living-illinois 14/0/6.1 - how-long-to-move-into-assisted-living-illinois 13/0/6.1 - dementia-behavior-assisted-living-illinois 13/0/5.2 None of the 13 is among the 12 pages of the running test TITLES-QUERY-WORDS (#492, #497). HYPOTHESIS: at an expected click rate of about 3% at these positions, about 10 clicks would be due, so 0 is unlikely by chance in total, though not for any one page. UNKNOWN: which searches each page is shown for. A page-level average position can hide one query at position 2 and many at 40, and the Make read gives queries and pages apart, not by page. VERDICT: nothing is built now. The same question is already under test (TITLES-QUERY-WORDS), and its scale rule waits for the 28-day read after the #492 merge (about 22 Jan 2027). Rewriting these titles without query-by-page data would be a guess. REOPENS WHEN: (a) the TITLES-QUERY-WORDS read shows at least two of its pages gaining clicks, in which case these 13 are the next wave; or (b) a Search Console read gives queries per page for these slugs (the ceiling named in the ledger)."
     }
    ],
    "lenses": [
@@ -90619,9 +90620,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "empty_minutes": 0,
-    "last_utc": "2026-12-30T20:41Z",
+    "last_utc": "2026-12-30T21:10Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
