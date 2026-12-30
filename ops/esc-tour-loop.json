@@ -769,24 +769,6 @@
    ]
   },
   {
-   "id": "ACQ-2055",
-   "priority": 1,
-   "status": "waiting_on_data",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "recut-pr:606",
-   "task": "Cut pull request #606 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
-   "evidence": "controller/package/out of the cut of 2026-12-30T14:09Z: source conflict with #603 in senior-living-lincolnwood/lincolnwood-place/index.html",
-   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
-   "executor": "worker (research and preparation only)",
-   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
-   "found_utc": "2026-12-30T14:43Z",
-   "not_before_utc": "2026-12-31T15:00Z",
-   "waiting_for": "#603 merged into main (both #603 and #606 are open; #606 is mergeable with main as it stands, its only collision is with #603's change to the same Lincolnwood Place page). A cut from today's main would carry the same collision, so the re-cut is made from main once #603 is in it.",
-   "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
-  },
-  {
    "id": "ACQ-2076",
    "task": "THE NOTE, VERSION 3, IN THE SITE'S GENERATOR. ops/proposals/help-note-v3-2026-12-30.md holds the form, the rules, the table of questions, six examples, the list of checks and a draft of the later message; ops/proposals/help-note-v3-reference-2026-12-30.js.txt is the part of the operator's builder that makes it. The reference both follow is in the private table (row rec7sjNav8XuIhhCL): read it first. (1) netlify/functions/help-answer.mjs, note(): that form and those rules, word for word where the file gives sentences. NOTE_WORDS gains flex 92 and its count leaves out a dash or a bullet mark standing alone. A place's short name is a field of help-places.mjs (today one), never a rule applied to names. (2) FOLLOW_UP in the same form, built from the request (the kind of care, the number of places), from the file's draft; one question, never a second message. (3) The page's summary uses the note's sentences of fact: it must still read as sentences where the note has one line for each place. (4) The notice to the mailbox carries the new note; the operator's step compares the generator's note with the notice word for word, so no other line of the notice changes. (5) tools/test_find_help.mjs: the checks the file lists, over the 960 choices and over its four situations (no price published; nothing inside the range; as soon as possible; the kind of care not known). The invitation's sentence stays on the list's first page, in the page's answer and before the form; in the note the question of the table takes its place. The form's fields, the consent sentence, the stored consent statement and the privacy notice are not touched. One pull request, review only, with a release check by a session that built none of it and the walk at a phone's and a desktop's width.",
    "workstream": "acquisition",
@@ -53576,6 +53558,35 @@
    ],
    "done_utc": "2026-12-30T20:34Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2055",
+   "priority": 1,
+   "status": "done",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "recut-pr:606",
+   "task": "Cut pull request #606 again from main so that its verified work can ship (RE-CUT ON MAIN: python3 ops/loopctl.py unshipped prints the method)",
+   "evidence": "controller/package/out of the cut of 2026-12-30T14:09Z: source conflict with #603 in senior-living-lincolnwood/lincolnwood-place/index.html",
+   "expected_tour_acquisition_value": "a finished, verified page or correction reaches families instead of waiting unmerged; nothing new is researched or written",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a new review pull request cut from current main carries the same verified text (independent reader: every sentence, figure, title and source identical), every suite passes and the old number is in controller/package/superseded; or the verdict that a newer verified change replaced it, naming the sentence",
+   "found_utc": "2026-12-30T14:43Z",
+   "not_before_utc": null,
+   "waiting_for": "#603 merged into main (both #603 and #606 are open; #606 is mergeable with main as it stands, its only collision is with #603's change to the same Lincolnwood Place page). A cut from today's main would carry the same collision, so the re-cut is made from main once #603 is in it.",
+   "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands).",
+   "note_30dec": "#603 merged 2026-12-30T15:45Z (gh api); condition met (cse_014eaiSb5Zib7nmJxGGtqpYF)",
+   "result": "Re-cut of #606 on main 7c2256a after #603 merged: PR #619 (branch claude/poc-link-sentence-recut-20261230). Same one-line change in tools/build_records.py; pages rebuilt with build_records.py, build_towns.py, build-guides.py: 21 record pages plus _dist (43 files, one line each), adding The Mather and Lake Forest Place to #606's 19. test.js 862/862; check-guides.js 14740/0. Independent reader (fresh agent, no part in the build) compared #619 and #606 patches via the REST API: PASS on all five checks (identical sentence, no other line, same generator change, all 19 pages covered, body matches the diff). Found: a rebuild of main changes The Mather's own-site link to its /contact-us/ page (generator data and committed page differ); left out of #619, named in its body. #606 added to controller/package/superseded; 619 in the technical lane's open_prs.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "619"
+   },
+   "verdicts": [
+    "#606 superseded by #619"
+   ],
+   "lesson": "Record pages outside Evanston are written by tools/build_towns.py, not build_records.py: a record-page change needs both scripts and then build-guides.py.",
+   "done_utc": "2026-12-30T20:37Z"
   }
  ],
  "blocked": [],
@@ -53586,7 +53597,7 @@
   "picked": "none (0 ready)",
   "why": "Worked: local-seo look (page one is national directories; price page live since 29 Dec, measured at 6 Jan read), Lake Forest llms.txt omission checked (by design); stopped: no-worthwhile-work; resume: 6 Jan read or a merge"
  },
- "last_verified_action": "ACQ-2077 done 2026-12-30T20:34Z: Package #607 (597, 598, 599, 601, 602, 603, 604, 605) merged 30 Dec 15:45Z; 600, 608-615 and package #616 merged 16:29Z-18:34Z. ops/live.json: main 7c2256a pub…",
+ "last_verified_action": "ACQ-2055 done 2026-12-30T20:37Z: Re-cut of #606 on main 7c2256a after #603 merged: PR #619 (branch claude/poc-link-sentence-recut-20261230). Same one-line change in tools/build_records.py; pag…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54702,17 +54713,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb5Zib7nmJxGGtqpYF",
-   "utc": "2026-12-30T20:34Z",
+   "utc": "2026-12-30T20:37Z",
    "since_utc": "2026-12-30T20:27Z",
    "stock_ready_start": 68,
    "time_s": {
     "monitor": 239,
-    "tasks": 226
+    "tasks": 378
    },
-   "mark_utc": "2026-12-30T20:34:45Z",
+   "mark_utc": "2026-12-30T20:37:17Z",
    "productive_min": 2,
    "deliverables": [
-    "verification:controller/package/live_check"
+    "verification:controller/package/live_check",
+    "pr:619"
    ]
   },
   "monitor": {
@@ -67649,7 +67661,8 @@
     440,
     427,
     524,
-    554
+    554,
+    606
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -67865,7 +67878,6 @@
     "open_prs": [
      518,
      560,
-     606,
      617
     ],
     "owner_open": 21,
@@ -67946,8 +67958,10 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 2,
+    "open_prs": [
+     619
+    ],
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T17:53Z",
     "last_plan_result": "Live crawl 30 Dec 17:58Z: 224 sitemap URLs all 200, 256 internal link and asset targets all 200, robots.txt and llms.txt 200; no defect on a visitor page, so no PR.",
