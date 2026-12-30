@@ -88,15 +88,15 @@ function costCell(p, req, groups) {
   const main = [], note = [], mine = pr.segs.filter((s) => kinds.includes(s.kind));
   let posted = true;
   if (mine.length) {
-    for (const s of mine) { main.push(kinds.length > 1 ? `${cap(s.kind)} from ${s.amt}${s.month ? " a month" : ""}` : (s.month ? `${s.amt} a month to start` : `${s.amt} starting price`)); if (s.note) note.push(cap(s.note) + "."); }
+    for (const s of mine) { main.push(kinds.length > 1 ? `${cap(s.kind)} from ${s.amt}${s.month ? " a month" : ""}` : (s.month ? `${s.amt} a month to start` : `${s.amt} starting price`)); if (s.note) note.push(kinds.length > 1 ? `${cap(s.kind)}: ${s.note}.` : cap(s.note) + "."); }
     if (pr.fee) note.push(cap(pr.fee) + ".");
   } else if (pr.loose) { main.push(`${pr.loose.amt}${pr.loose.month ? " a month" : ""} starting price`); note.push("Its page does not say for which kind of care."); }
   else { posted = false; main.push(pr.none || kinds.length > 1 ? "No price posted" : `No ${kinds[0]} price posted`); note.push("Ask for a written quote."); }
   if (pr.tail && posted) note.push(pr.tail + ".");
   let tag = "";
   if (req.care !== "unsure" && BUDGET[req.budget]) for (const w of ["below", "inside", "above"]) if (groups.some((g) => g.where === w && g.items.some((x) => x.name === p.name))) tag = (w === "inside" ? "In" : cap(w)) + " range";
-  /* A note that another note of the same row already begins with is left out ("Studio." beside "Studio, care included."). */
-  const uniq = [...new Set(note)], notes = uniq.filter((t) => !uniq.some((u) => u !== t && u.startsWith(t.replace(/\.$/, ""))));
+  /* Where two kinds of care are shown, each note names its kind, so a note stays beside its own price (reader check, 30 Dec 2026). */
+  const notes = [...new Set(note)];
   return { main, note: notes, tag, posted, mine: mine.length > 0 };
 }
 
@@ -143,8 +143,8 @@ export function html(b, opt = {}) {
     if (n === 1) head = posted ? "This community posts a starting price." : `This community posts no ${k}price online.`;
     else if (band && kind && posted) {
       head = inside ? `${cap(num(inside))} of the ${num(n)} ${inside === 1 ? "posts" : "post"} a starting price inside your range.` : `None of the ${num(n)} posts a starting price inside your range.`;
-      sup = n - pk ? `${cap(num(pk))} ${pk === 1 ? "posts" : "post"} ${an(kind)} ${k}price; for the other ${num(n - pk)} you have to ask. ` : "";
-    } else { head = pk ? `We found ${k}starting prices on ${pk === n ? "all " + num(n) : num(pk) + " of the " + num(n)} sites.` : `None of the ${num(n)} posts ${an(kind)} ${k}price online.`; sup = pk && n - pk ? `For the other ${num(n - pk)} you have to ask. ` : ""; }
+      sup = !(n - pk) ? "" : pk ? `${cap(num(pk))} ${pk === 1 ? "posts" : "post"} ${an(kind)} ${k}price; for the other ${num(n - pk)} you have to ask. ` : `None posts ${an(kind)} ${k}price, so ask each one. `;
+    } else { head = pk ? `We found ${k}starting prices on ${pk === n ? (n === 2 ? "both" : "all " + num(n)) : num(pk) + " of the " + num(n)} sites.` : `None of the ${num(n)} posts ${an(kind)} ${k}price online.`; sup = pk && n - pk ? `For the other ${num(n - pk)} you have to ask. ` : ""; }
     sup += "Starting prices are not the full cost: ask each for a written monthly total that includes care, plus any fees due before move-in.";
     P.push(`<div class="call"><b>${esc(head)}</b><span>${esc(sup)}</span></div>`);
     const ask = secs.find((s) => s.h === "Ask each one first"), qs = ask ? ask.lines.slice(1).map((t) => t.replace(/^\d+\. /, "")) : [];
