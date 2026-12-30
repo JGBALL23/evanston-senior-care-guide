@@ -936,22 +936,22 @@
    "found_utc": "2026-12-30T15:36Z"
   },
   {
-   "id": "ACQ-2060",
-   "task": "WHAT LOCAL PLACEMENT AGENCIES SHOW A FAMILY, FROM THEIR PUBLIC PAGES ONLY (private row reck8tWqMN0nMi82m, message 2, point 5, names the first one to read; then two or three others that serve the North Shore). Read each one's own site and public listings: what it promises on the first screen, how a family starts (form, phone, chat), what it asks for, how fast it says it answers, what it says a family pays, what families praise and complain about in public reviews. NO CONTACT with any of them: the hold on placement advisers stands; no form filled, no call, no message. OUTPUT: the findings and the assessment of each named business in ONE row of the private table, never in the repository. In the repository only tasks or pull requests for changes that follow and are already allowed: wording on /help/ and the home page, the offer in posts, a need they leave open that a page of the guide can meet. A finding without a change that follows is one line in the row, not a document.",
-   "workstream": "acquisition",
-   "lane": "research",
+   "id": "ACQ-2062",
+   "task": "THE FIRST SCREEN OF /help/ SAYS WHAT A FAMILY GETS THAT NO LOCAL ADVISER GIVES (private row receNVfmMJSfdNBq1). The three local placement services read on 30 Dec all ask for name and contact first and give a list only after a call; none states a response time. /help/ already shows the whole list, with posted prices and State records, on screen, with no phone number asked and nothing passed to any community. Make that the first thing a family reads on /help/ (its heading and one sentence above the form) and in the home page's link to it, in a family's words, under 15 seconds at 390 px. Wording only: NOT the form's fields, the consent sentence, the stored consent statement, the privacy notice, what the site collects, how any place is presented, the disclosure sentences. Never names or compares any business. One review pull request with its reader check; build on top of ACQ-2057's branch if that pull request is open, so the two do not conflict.",
+   "workstream": "conversion",
+   "lane": "conversion",
    "source": "followup",
-   "key": "placement-agencies-public-study-20261230",
+   "key": "help-first-screen-vs-advisers-20261230",
    "priority": 2,
-   "status": "ready",
-   "evidence": "private row reck8tWqMN0nMi82m",
-   "expected_tour_acquisition_value": "What families are offered elsewhere, turned into wording and pages of the guide.",
+   "evidence": "private row receNVfmMJSfdNBq1 (30 Dec 2026, public pages of three local placement services)",
+   "expected_tour_acquisition_value": "More of the families who open /help/ start the form, because the page says at once what they get and that no one will call them.",
    "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "the private row's id is in the result; each change that follows is a task or a pull request named in the result",
-   "found_utc": "2026-12-30T15:36Z"
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the pull request is open with its reader check; the before and after first screen at 390 px are named in the check",
+   "status": "ready",
+   "found_utc": "2026-12-30T15:49Z"
   }
  ],
  "completed": [
@@ -53083,6 +53083,37 @@
    "lesson": "A count of families and a count of submissions need their own fields; the checker compares them only on days both were read.",
    "done_utc": "2026-12-30T15:47Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2060",
+   "task": "WHAT LOCAL PLACEMENT AGENCIES SHOW A FAMILY, FROM THEIR PUBLIC PAGES ONLY (private row reck8tWqMN0nMi82m, message 2, point 5, names the first one to read; then two or three others that serve the North Shore). Read each one's own site and public listings: what it promises on the first screen, how a family starts (form, phone, chat), what it asks for, how fast it says it answers, what it says a family pays, what families praise and complain about in public reviews. NO CONTACT with any of them: the hold on placement advisers stands; no form filled, no call, no message. OUTPUT: the findings and the assessment of each named business in ONE row of the private table, never in the repository. In the repository only tasks or pull requests for changes that follow and are already allowed: wording on /help/ and the home page, the offer in posts, a need they leave open that a page of the guide can meet. A finding without a change that follows is one line in the row, not a document.",
+   "workstream": "acquisition",
+   "lane": "research",
+   "source": "followup",
+   "key": "placement-agencies-public-study-20261230",
+   "priority": 2,
+   "status": "done",
+   "evidence": "private row reck8tWqMN0nMi82m",
+   "expected_tour_acquisition_value": "What families are offered elsewhere, turned into wording and pages of the guide.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "the private row's id is in the result; each change that follows is a task or a pull request named in the result",
+   "found_utc": "2026-12-30T15:36Z",
+   "result": "Three local placement services read from their own public pages (and a franchise release where the site refused the reader); no form, call or message to any of them. Findings and the assessment of each are in private row receNVfmMJSfdNBq1, not here. The one difference that follows: every one asks for a name and contact first and gives a list only after a call, with no stated response time, while /help/ shows the whole list with posted prices and State records at once, with no phone asked and nothing passed on. Change that follows: task ACQ-2062 (the first screen of /help/ and the home page's link say this; wording only). The same angle is an input for the offer texts of ACQ-2058.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "private row receNVfmMJSfdNBq1; task ACQ-2062"
+   },
+   "sources": [
+    "newchapterslp.com (home, about-us)",
+    "amadaseniorcare.com north-shore senior-living-guidance",
+    "franchise.org release, Jan 2026"
+   ],
+   "lesson": "Two of four target pages refused the reader (403, a bot check); the chamber listing and the agency's own site were enough for the first screen and the way a family starts.",
+   "done_utc": "2026-12-30T15:50Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -53093,7 +53124,7 @@
   "picked": "ACQ-1399 waiting_on_data (to 2027-01-14)",
   "why": "Worked: ACQ-1399 recheck moved to 14 Jan; PJ24 read (0 of 4 replied); demand and distribution planned +0; model lens empty. stopped: no-worthwhile-work; resume: Search Console read 30 Dec 18:41Z (ACQ-2006 18:50Z)"
  },
- "last_verified_action": "ACQ-2061 done 2026-12-30T15:47Z: ops/operator/metrics_check.py now gives three errors per daily row: help-families-over-submissions (help_families > help_submissions), help-requests-not-famili…",
+ "last_verified_action": "ACQ-2060 done 2026-12-30T15:50Z: Three local placement services read from their own public pages (and a franchise release where the site refused the reader); no form, call or message to any of…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54209,17 +54240,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbhKXnwbYQBZmUyP2W",
-   "utc": "2026-12-30T15:47Z",
+   "utc": "2026-12-30T15:50Z",
    "since_utc": "2026-12-30T15:42Z",
    "stock_ready_start": 85,
-   "productive_min": 2,
+   "productive_min": 4,
    "deliverables": [
-    "data:ops/operator/metrics_check.py, ops/operator/scorecard.py"
+    "data:ops/operator/metrics_check.py, ops/operator/scorecard.py",
+    "research_report:private row receNVfmMJSfdNBq1; task ACQ-2062"
    ],
    "time_s": {
-    "tasks": 331
+    "tasks": 482
    },
-   "mark_utc": "2026-12-30T15:47:31Z"
+   "mark_utc": "2026-12-30T15:50:02Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
