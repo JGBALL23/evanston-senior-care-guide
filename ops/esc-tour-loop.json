@@ -871,24 +871,6 @@
    "blocked_reason": "30 Dec 2026: the choice asked in ops/reviews/help-offer-visible-20261230.md is (a), the note as built (every note keeps an acknowledgment, the count, the price finding and the invitation inside NOTE_WORDS; the names stay on the list's first page and on the page). One style correction by the supervising session on the branch (commit 9d9d8cc0: the address in the comparing block on one line from 320 px up). It now waits only for the supervising session's merge by the merge rule; nothing here is for a worker."
   },
   {
-   "id": "ACQ-2072",
-   "task": "THE POSTS THAT BROUGHT REQUESTS. Two requests for help came on 29 and 30 Dec 2026, each through one Facebook group post with the same offer (tags fb-esn-1229 and fb-rp-1230; the host's totals by arrival note). Other posts of those days carried the request page's link too (among them fb-nsw-1229 and fb-pro-1229). (1) From the post texts in ops/proposals and ops/state.json and from ops/cloud.json (scoreboard.daily, help_views_by_arrival) plus the host's totals of the last 24 hours (the mark files /t/help-*.txt by their ?s= notes, browser class; totals only), set out for each post that carried the link: loads of /help/ with its tag, forms started, requests saved, and what in the text differs (the first line, the offer, the town named, the length, the hour it went up, the kind of group). Say plainly what two requests can show and what they cannot. (2) Write five new post texts in the form of the two that brought a request, each for one kind of local group in the 17 towns (a town's residents, family caregivers, a faith community, neighbours or buy-nothing, people over 55), each with its own tag, the default line, the link to /help/ with that tag, no place named, nothing ranked, the employer not named, and every fact read on the live page that day. (3) Name groups in those towns only from public pages that can be read without an account; where none can be read, say so plainly: the operator then looks in the browser. A worker posts nothing and joins nothing.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "fb-posts-that-brought-requests-20261230",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "ops/state.json posts (fb-esn-1229, fb-rp-1230, fb-nsw-1229, fb-pro-1229); ops/cloud.json scoreboard.daily of 29 Dec (help_views_by_arrival); the log entry of this push",
-   "expected_tour_acquisition_value": "More posts in the form that brought the first two requests for help, ready for more groups of the 17 towns.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "ops/proposals/help-posts-that-worked-2026-12-30.md holds the table of the posts, the five new texts with their tags (python3 ops/operator/disclosure_check.py check --kind fb passes each), and the list of groups or the plain statement that none could be read.",
-   "found_utc": "2026-12-30T18:22Z"
-  },
-  {
    "id": "ACQ-2073",
    "task": "THE COMPARISON SHEET (tools/help_compare_pdf.mjs, pull request #615): three corrections found on a made sheet (three places; the points price, inspection, contact). (1) The phone numbers are plain text: make each a tel: link, as on the list. (2) The header's first cell ('Point') is dark green on the dark header and cannot be read: give it the header's light colour, or leave the cell empty. (3) The 'Full disclosure' link shows in the browser's default blue: give it the list's link style. Nothing else changes; the sheet stays one page.",
    "workstream": "acquisition",
@@ -53435,6 +53417,37 @@
    "lesson": "A timer start can carry the previous week's stored read; check the read= time before treating a payload as new.",
    "done_utc": "2026-12-30T18:43Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-2072",
+   "task": "THE POSTS THAT BROUGHT REQUESTS. Two requests for help came on 29 and 30 Dec 2026, each through one Facebook group post with the same offer (tags fb-esn-1229 and fb-rp-1230; the host's totals by arrival note). Other posts of those days carried the request page's link too (among them fb-nsw-1229 and fb-pro-1229). (1) From the post texts in ops/proposals and ops/state.json and from ops/cloud.json (scoreboard.daily, help_views_by_arrival) plus the host's totals of the last 24 hours (the mark files /t/help-*.txt by their ?s= notes, browser class; totals only), set out for each post that carried the link: loads of /help/ with its tag, forms started, requests saved, and what in the text differs (the first line, the offer, the town named, the length, the hour it went up, the kind of group). Say plainly what two requests can show and what they cannot. (2) Write five new post texts in the form of the two that brought a request, each for one kind of local group in the 17 towns (a town's residents, family caregivers, a faith community, neighbours or buy-nothing, people over 55), each with its own tag, the default line, the link to /help/ with that tag, no place named, nothing ranked, the employer not named, and every fact read on the live page that day. (3) Name groups in those towns only from public pages that can be read without an account; where none can be read, say so plainly: the operator then looks in the browser. A worker posts nothing and joins nothing.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "fb-posts-that-brought-requests-20261230",
+   "priority": 1,
+   "status": "done",
+   "evidence": "ops/state.json posts (fb-esn-1229, fb-rp-1230, fb-nsw-1229, fb-pro-1229); ops/cloud.json scoreboard.daily of 29 Dec (help_views_by_arrival); the log entry of this push",
+   "expected_tour_acquisition_value": "More posts in the form that brought the first two requests for help, ready for more groups of the 17 towns.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "ops/proposals/help-posts-that-worked-2026-12-30.md holds the table of the posts, the five new texts with their tags (python3 ops/operator/disclosure_check.py check --kind fb passes each), and the list of groups or the plain statement that none could be read.",
+   "found_utc": "2026-12-30T18:22Z",
+   "result": "ops/proposals/help-posts-that-worked-2026-12-30.md. (1) Table of the four posts with the /help/ link, from state.json and the host's totals of 29 Dec 18:44Z to 30 Dec 18:44Z (browser class, /t/help-*.txt by ?s=): fb-esn-1229 3 loads, 2 starts, 2 saved (one family); fb-rp-1230 3 loads, 1 start, 1 saved; fb-nsw-1229 and fb-pro-1229 0 in 24 h (first day 1 and 2 loads, no start). What separates them: the reader's own town or neighbourhood in the first words, a residents' group, live at once or approved within hours; hour and length do not separate them. Two requests show it can work; they cannot show which element did it or any rate (hypothesis stated). (2) Five new texts (residents, caregivers, faith community, neighbours, over 55), tags fb-res/cg/fth/nbr/55, facts read on the live /help/ page 30 Dec; disclosure_check --kind fb PASS for all five. (3) No group could be read without an account; the operator looks in the browser. Nothing posted.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/proposals/help-posts-that-worked-2026-12-30.md"
+   },
+   "sources": [
+    "ops/state.json posts 33-36, measurement_notes[4], log 30 Dec 18:22Z",
+    "Netlify observability, urls_with_query, 24 h to 2026-12-30T18:44Z",
+    "https://evanstonseniorcareguide.com/help/ read 2026-12-30"
+   ],
+   "lesson": "The /help/ page now carries the one-sentence employment disclosure; a link to it stays a general link (policy point 4), so post texts take the default line alone.",
+   "done_utc": "2026-12-30T18:45Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -53445,7 +53458,7 @@
   "picked": "none",
   "why": "Worked: one lab look (competitors, cost and memory-care searches), empty; stopped: no-worthwhile-work; resume: Search Console read ending after 27 Dec, a merge, a reply, or 31 Dec 12:00Z"
  },
- "last_verified_action": "ACQ-2006 done 2026-12-30T18:43Z: Answered from this session's own start (the timer run of 30 Dec 18:41Z). (1) No: ops/research/gsc-2026-12-30-make.md does not exist and was not written, becaus…",
+ "last_verified_action": "ACQ-2072 done 2026-12-30T18:45Z: ops/proposals/help-posts-that-worked-2026-12-30.md. (1) Table of the four posts with the /help/ link, from state.json and the host's totals of 29 Dec 18:44Z to…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54561,17 +54574,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbsh7Pkb8An3aPpUA6",
-   "utc": "2026-12-30T18:43Z",
+   "utc": "2026-12-30T18:45Z",
    "since_utc": "2026-12-30T18:42Z",
    "stock_ready_start": 68,
-   "productive_min": 0,
+   "productive_min": 1,
    "deliverables": [
-    "verification:ops/operator/NEXT.md"
+    "verification:ops/operator/NEXT.md",
+    "post_text:ops/proposals/help-posts-that-worked-2026-12-30.md"
    ],
    "time_s": {
-    "tasks": 70
+    "tasks": 224
    },
-   "mark_utc": "2026-12-30T18:43:10Z"
+   "mark_utc": "2026-12-30T18:45:44Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
