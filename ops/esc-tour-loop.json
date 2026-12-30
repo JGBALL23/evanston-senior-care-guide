@@ -329,7 +329,7 @@
    },
    "status": "waiting_on_data",
    "found_utc": "2026-12-19T18:32Z",
-   "not_before_utc": "2026-12-30T15:30Z",
+   "not_before_utc": "2027-01-14T15:30Z",
    "waiting_for": "(a) and the page measure: the Search Console read nearest 16 Jan 2027 (positions for 'respite care evanston il', 'caregiver support evanston'; clicks to /guides/caregiver-support-groups-evanston/ and /guides/evanston-respite-care/).",
    "note": "21 Dec 14:0xZ: ops/research/caregiver-support-evanston-2026-12-19.md unchanged since 19 Dec (the supervising session has not added the browser reads of the North Shore Senior Center and library pages); (b) still waits on them.",
    "note_1220": "20 Dec 14:58Z (cse_014eaiSbY3AmWM27YM65A4SH): recheck reached; the data is still missing. nssc.org caregiver page answers this session 403 (Cloudflare block page); evanston.libnet.info events redirects to google.com. The research file has no supervising-session reads added since 19 Dec. Postponed 24 h (first postponement).",
@@ -338,7 +338,8 @@
    "note_1222c": "22 Dec cse_014eaiScMnZ2KEmk83YatmhA: built (b) on claude/caregiver-groups-evanston (edeee5c), reader review (ACQ-1528) found 2 scope defects and 1 wording fault, all fixed with 4 additions in 8339183, verified (ACQ-1530); PR #464 opened. The library's own calendar listed no upcoming date for the Association's group; the Association's finder shows 20 April 2027 only, so the page tells readers to confirm with the Helpline.",
    "note_1223": "23 Dec 15:3xZ (cse_014eaiSePUokr7LhxCtA9EbF): recheck: PR #464 merged 23 Dec 00:17Z, /guides/caregiver-support-groups-evanston/ answers 200 live. Ready for (c): prepare verify-our-line texts for the operator, dated 24 Dec.",
    "note_1223c": "23 Dec 2026 (cse_014eaiSePUokr7LhxCtA9EbF): (c) verdicts, no email prepared. Evanston Public Library: epl.org/contact-us/ read today shows no published email, only a form (a form is the owner's hands; low value for one line, not put in the package). Alzheimer's Association: its route is the alz.org contact form (read 7 Dec per ops/proposals/verify-named-orgs-batch2-2026-12.md) and the Helpline phone; WATCH, reopen if a chapter email is published. City of Evanston memory café address (evanstonmemorycafe@cityofevanston.org, printed on the library listing): same Senior Services office already written 18 Nov and followed up 3 Dec without answer; em-1207vo is on hold under the one-follow-up rule, so a third unsolicited email is not prepared; reopen on any reply from that office. (b) live since 23 Dec 00:17Z (PR #464).",
-   "note_1223d": "not_before moved to 30 Dec: the next weekly Search Console read may come before 16 Jan; the experiment read stays at the reads nearest 16 Jan and 13 Feb."
+   "note_1223d": "not_before moved to 30 Dec: the next weekly Search Console read may come before 16 Jan; the experiment read stays at the reads nearest 16 Jan and 13 Feb.",
+   "note_1230": "30 Dec 15:2xZ (cse_014eaiScJe3pzCXA4mDWpdPC): recheck. The newest Search Console read on file is of 24 Dec (period to 22 Dec); this run's payload carries the 23 Dec read (period to 20 Dec), older still. The read the task waits for (nearest 16 Jan 2027) cannot exist before mid-January, so not_before moves to 14 Jan 2027."
   },
   {
    "id": "ACQ-1401",
@@ -54092,9 +54093,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScJe3pzCXA4mDWpdPC",
-   "utc": "2026-12-30T15:12Z",
+   "utc": "2026-12-30T15:14Z",
    "since_utc": "2026-12-30T15:12Z",
-   "stock_ready_start": 85
+   "stock_ready_start": 85,
+   "time_s": {
+    "tasks": 61,
+    "planning": 36,
+    "projects": 36
+   },
+   "mark_utc": "2026-12-30T15:14:13Z",
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ24 investigate"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -66640,9 +66651,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T22:53Z",
-    "last_plan_result": "29 Dec 22:5xZ: Search Console payload (period 23 Nov to 20 Dec, read 23 Dec) holds no query newer than the read on file; its uncovered statewide queries (benefit access renewal, FIDE-SNP, Medicare and assisted living variants) are covered by live guides, and by the owner's ranking of 28 Dec new sta…",
-    "last_plan_run": "cse_014eaiSbiH5PkCNfMbSyatCh"
+    "last_planned_utc": "2026-12-30T15:13Z",
+    "last_plan_result": "30 Dec 15:3xZ: this run's payload Search Console read (23 Dec, period 23 Nov-20 Dec) queries held against the 109 slugs on drafts, main's _dist/guides and DEMAND.md Open (2 open): every query with 3+ impressions maps to an existing guide or the open contract topic (care home terms, responsible part…",
+    "last_plan_run": "cse_014eaiScJe3pzCXA4mDWpdPC"
    },
    {
     "id": "search",
@@ -67199,6 +67210,7 @@
    }
   ],
   "log": [
+   "2026-12-30T15:13Z demand +0: 30 Dec 15:3xZ: this run's payload Search Console read (23 Dec, period 23 Nov-20 Dec) queries held against the 109 slugs on drafts, main's _dist/guides and DEMA…",
    "2026-12-30T14:44Z search +0: 30 Dec 15:0xZ: main still d29902f (ls-remote), the same build the 13:21Z pass crawled; the routine-fire payload of this run carries the Search Console read of …",
    "2026-12-30T14:44Z partnerships +0: 30 Dec 15:0xZ: read opportunity_map items of the lane: 4 ACT (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) each already has its han…",
    "2026-12-30T13:32Z technical +0: 30 Dec 13:3xZ on main d29902f (first technical pass since #591's 24 pages): test.js 862/862, check-guides.js 14,740/14,740; check-citations.sh 828 citations, 1…",
@@ -67237,8 +67249,7 @@
    "2026-12-28T23:44Z conversion +0: Walked #581's head on a phone-sized screen from five landings to /help/ (lab, this session). One gap: /assisted-living-evanston/ has no body ask; folded into A…",
    "2026-12-28T23:14Z build +0: Ranked by private row recXxQMpOxxrjavnN. Candidates from the 23 Dec Search Console payload: the statewide topics with impressions (advance directive, power of …",
    "2026-12-28T23:14Z technical +0: Crawled the live sitemap at 23:3xZ 28 Dec: 198 URLs and 228 internal links/assets found on them all answer 200; robots.txt 200. No defect on a page genuine vis…",
-   "2026-12-28T22:45Z conversion +0: The step that matters now is /help/ (rank of row recXxQMpOxxrjavnN: bring a choosing family to the request or make it likelier to send it). /help/ answers 404 …",
-   "2026-12-28T22:45Z distribution +0: Looked at the answerers' table (ops/operator/answerers.md, by mail domain): of 9 desks, 6 have a dated next step (NOTE-FOR-ADVISERS offers, which ACQ-1990 adds…"
+   "2026-12-28T22:45Z conversion +0: The step that matters now is /help/ (rank of row recXxQMpOxxrjavnN: bring a choosing family to the request or make it likelier to send it). /help/ answers 404 …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -87611,10 +87622,10 @@
     "metric": "Replies from a person per email; organisations that pass the guide on (a link, a line in a newsletter, a sheet at the desk); genuine visitors with em-1216v tags and their tour-path steps. Baseline 0.",
     "why": "Make's Search Console read of 9 Dec 2026 (period 9 Nov to 6 Dec): /guides/va-caregiver-support-program/ 548 impressions, position 52, no click; VA queries are the second-largest group after Medicare and assisted living, but nationwide. GROWTH-LOOP idea bank 13 (11 Dec). Research agent of this session, 11 Dec 2026: 18 veterans' organisations of the North Shore read on their own sites, 6 with a role address, 4 fit; most posts publish free mail or no site. The question frame is answered about four in ten times (state.json replies_by_version, verify-our-line 15 of 35).",
     "plan": "1 (11 Dec, done): four one-question emails for Wed 16 Dec. 2 Read replies at +7 days (23 Dec); build what an answer asks for (a one-page sheet for a post's desk on VA long-term care, from our VA guides). 3 If two or more answer: widen to the Cook County Veterans Assistance Commission's published route and the free-mail posts through the operator's contact forms. 4 Measure em-1216v tags at 28 days.",
-    "next_step": "Read again at the first session after 30 Dec (+13 days). Under the owner's one-follow-up rule of 22 Dec a follow-up is written only if it brings each organisation something new (a page or line of ours about veterans near Evanston that it would want); a bare reminder is not.",
+    "next_step": "Read em-1216v tagged visitors at the first monitoring pass on or after 31 Jan 2027; none: verdict failed (no reply by 30 Dec, no visitor by 31 Jan). One reply from a person before then reopens step 2.",
     "kill_when": "No reply from a person to the four by 30 Dec 2026, and no tagged visitor by 31 Jan 2027.",
     "id": "PJ24",
-    "status": "active",
+    "status": "waiting",
     "stage": "investigate",
     "added_utc": "2026-12-11T23:46Z",
     "added_by": "cse_014eaiSf38UeaiCNg2g8D8LB",
@@ -87630,11 +87641,17 @@
       "run": "cse_014eaiScGamsfcJBS2QYDq67",
       "result": "23 Dec 15:1xZ: replies read at +6 days for em-1216v01-v04 (4 veterans organisations, sent 17 Dec 15:42-15:43Z): ops/state.json outreach (to 22 Dec 18:37Z) holds no reply action for any of the four domain hashes, and a read-only search of both mailboxes (inbox since 17 Dec) shows no message from any of the four domains. 0 of 4 answered; no bounce. Nothing to build: no answer asks for anything.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-30T15:14Z",
+      "run": "cse_014eaiScJe3pzCXA4mDWpdPC",
+      "result": "30 Dec 2026 15:4xZ: replies read at +13 days for em-1216v01-v04 (4 veterans organisations, sent 17 Dec 15:42-15:43Z). Read-only search of both mailboxes for mail from the four domains since 16 Dec: none. ops/state.json outreach (updated 30 Dec 09:47Z): no reply for either recorded domain hash; ops/cloud.json holds no em-1216v tagged visit. 0 of 4 answered by a person; the first half of kill_when (no reply by 30 Dec) is met. No follow-up written: under the one-follow-up rule a follow-up needs something new for each organisation, and nothing new about veterans near Evanston has shipped since 17 Dec. The second half (a tagged visitor by 31 Jan 2027) stays open: the project waits for that read.",
+      "stage": "investigate"
      }
     ],
     "lens": "calendar",
-    "not_before_utc": "2026-12-30T15:00Z",
-    "updated_utc": "2026-12-23T15:02Z"
+    "not_before_utc": "2027-01-31T15:00Z",
+    "updated_utc": "2026-12-30T15:14Z"
    },
    {
     "name": "Families whose parent speaks little English: language help in senior care",
@@ -92753,7 +92770,7 @@
    ]
   },
   "evidence": {
-   "fp": "5cf6af1289eb",
+   "fp": "c05b2dae2629",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -92835,7 +92852,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "4abaaca5b3c0",
+    "loop:queue": "4efa9d07ccd1",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -92844,46 +92861,15 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-30T14:54Z",
+   "since_utc": "2026-12-30T15:13Z",
    "moved": [
-    "growth.json",
-    "operator",
-    "proposals"
+    "loop:queue"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSbMzB7hsGdb8YoEXYz",
-    "utc": "2026-12-30T14:54Z",
-    "day": "2026-12-30",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, PAYER-PAGES and ILLINOIS-RULE-QUESTIONS each wait for a Search Console read with a period ending after 27 Dec (Make's weekly read, due about 30-31 Dec);…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "17 follow-ups added today to every unanswered first contact in the 17 towns of /help/ whose class fits families who are choosing; what is left in the pool is outside those towns (Chicago neighbourhoods, Niles), held (ho…"
-     },
-     "project discovery": {
-      "basis": "owner-approval",
-      "why": "The lens left is model: the way of earning waits for the decision held in private rows recxb0BJvVoGohsCK and rec0M3I2WRXOEcWVl; more research before that decision would not change it."
-     },
-     "planning": {
-      "basis": "external-event",
-      "why": "technical and search were planned today on main d29902f, which has not moved; build has 7 unshipped PRs and publish 1 (#607) waiting for the daily cut, so another page now adds to the pile without reaching families; dem…"
-     },
-     "backlog discovery": {
-      "basis": "low-value",
-      "why": "The frontier has 991 questions explored and none open; the 13 areas of his list show no open area in this status; nothing found today that is not already a play, a stocked item or a held line for him."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the families reaching /help/ would take search placement for the local choosing searches (assisted living / memory care evanston il, at positions 65-90 with no click) or a placement on a page families already use. Search needs crawl time and the next read; placements need answers from keepers, and the held c…",
-     "next_best": "Read the first Search Console read with a period after 27 Dec against the town and record pages (TOWN-PAGES, LOCAL-INTENT), and read the answers to the 52 em-help follow-ups by 6 and 11 Jan (T1).",
-     "worthwhile_when": "A Search Console read dated after 27 Dec arrives, #603 or #602 is merged, an organisation answers an em-help follow-up, 1 Jan 2027 (IDPH home services re-read), or he chooses a way of earning or releases a held class."
-    }
+   "lanes_empty": {
+    "demand": "2026-12-30T15:13Z"
    },
-   "epoch": 19
+   "stop": null,
+   "epoch": 20
   }
  },
  "owner_decisions": [
