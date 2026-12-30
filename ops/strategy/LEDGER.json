@@ -433,8 +433,8 @@
    "unexplored": "",
    "sources": "strategy/programs P1 and P2; planner/projects PJ06",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-28T20:53Z",
-   "updated_by": "cse_014eaiSbXJGWfE9fgJPgjFk3",
+   "updated_utc": "2026-12-30T01:58Z",
+   "updated_by": "cse_014eaiSdJkGWoqiQW7mWGJNM",
    "append_tried": "20 Dec 2026: Evanston community register (16 communities by kind, sources dated) built as the one data source for the hub and record pages (ACQ-1433); #432 comparison readable on phones (ACQ-1434).",
    "running_since_utc": "2026-12-20T00:46Z",
    "volume": {
@@ -449,8 +449,8 @@
     "scale_when": "any local decision query reaches position 20 or better, or a click",
     "stop_when": "line D answered and live for eight weeks with no local decision query better than 40",
     "blocked_by": "",
-    "who": "owner",
-    "updated_utc": "2026-12-28T20:53Z",
+    "who": "worker",
+    "updated_utc": "2026-12-30T01:58Z",
     "changes": [
      {
       "utc": "2026-12-23T19:30Z",
@@ -485,9 +485,17 @@
        "next_step",
        "who"
       ]
+     },
+     {
+      "utc": "2026-12-30T01:58Z",
+      "by": "cse_014eaiSdJkGWoqiQW7mWGJNM",
+      "keys": [
+       "next_step",
+       "who"
+      ]
      }
     ],
-    "next_step": "Owner: the publishing decision for #591 (private row recczAAau8nywkepd, P1). Worker: after it is live, at the first Search Console read whose period covers four weeks of it, read impressions and position for the town and place searches."
+    "next_step": "Worker: #591 is live (merged 30 Dec 2026 00:30Z, deployed 01:32Z: 8 town pages and 16 record pages, all answering 200 in the sitemap crawl of 30 Dec). At the first Search Console read whose period covers four weeks of it (period ending on or after 27 Jan 2027), read impressions and position for the town and place searches."
    }
   },
   {
@@ -819,8 +827,8 @@
    "unexplored": "",
    "sources": "ops/GROWTH-LOOP.md assumption 2; planner/projects PJ13",
    "first_utc": "2026-12-18T00:00Z",
-   "updated_utc": "2026-12-29T20:24Z",
-   "updated_by": "cse_014eaiSdyZ8uTTo7zrw49azp",
+   "updated_utc": "2026-12-30T01:58Z",
+   "updated_by": "cse_014eaiSdJkGWoqiQW7mWGJNM",
    "volume": {
     "attempt": "One question put to an answer engine about a town, a kind of care or a cost, read for the sites it quotes.",
     "now": "0 since 11 Dec.",
@@ -830,11 +838,11 @@
      "held_by": "evidence"
     },
     "ten_times": "Private table, row recczAAau8nywkepd, part P2.",
-    "next_step": "Worker: #592 is live (/llms.txt answered 200 on 29 Dec 2026 20:2xZ, curl). On or after 12 Jan 2027, when crawlers have had two weeks with it, ask the same ten questions and count whether the guide's pages appear and which sites are quoted. A read today would measure a page no engine has crawled yet (judgment of 29 Dec, not a rule).",
+    "next_step": "Worker: #592 is live (/llms.txt answered 200 on 29 Dec 2026). PR #602 (30 Dec, reader-verified) adds the eight town pages live since #591 to /llms.txt and corrects their descriptions; it rides the next cut. On or after 12 Jan 2027 ask the same ten questions and count whether the guide's pages, town pages included, appear and which sites are quoted.",
     "who": "worker",
     "scale_when": "One answer names the guide or a listing page that carries it.",
     "stop_when": "Two reads four weeks apart after the pull request is live with no answer naming the guide or a page that lists it.",
-    "updated_utc": "2026-12-29T20:24Z",
+    "updated_utc": "2026-12-30T01:58Z",
     "changes": [
      {
       "utc": "2026-12-28T20:02Z",
@@ -862,6 +870,13 @@
      {
       "utc": "2026-12-29T20:24Z",
       "by": "cse_014eaiSdyZ8uTTo7zrw49azp",
+      "keys": [
+       "next_step"
+      ]
+     },
+     {
+      "utc": "2026-12-30T01:58Z",
+      "by": "cse_014eaiSdJkGWoqiQW7mWGJNM",
       "keys": [
        "next_step"
       ]
