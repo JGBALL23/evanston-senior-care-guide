@@ -53587,6 +53587,32 @@
    ],
    "lesson": "Record pages outside Evanston are written by tools/build_towns.py, not build_records.py: a record-page change needs both scripts and then build-guides.py.",
    "done_utc": "2026-12-30T20:37Z"
+  },
+  {
+   "id": "ACQ-2078",
+   "title": "THE MATHER'S RECORD PAGE AND ITS GENERATOR DISAGREE. On main 7c2256a (30 Dec), python3 tools/build_records.py rewrites senior-living-evanston/the-mather/index.html: its own-site link goes from https://www.thematherevanston.com/ ('Its own site, with its information request') to https://www.thematherevanston.com/contact-us/ ('Its own information request page'), in the link and in the structured data url. Found while re-cutting #606 as #619 (left out there). Read both addresses on The Mather's own site today, decide which one the page should carry, and make page and generator agree in one small review pull request from main, with the reading in its body.",
+   "task": "As the title says.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "mather-link-generator-20261230",
+   "priority": 2,
+   "evidence": "git diff after tools/build_records.py on main 7c2256a, 30 Dec 2026 (cse_014eaiSb5Zib7nmJxGGtqpYF); PR #619 body",
+   "expected_tour_acquisition_value": "A family on an Evanston record page reaches the place's own information request in one tap, and the next rebuild cannot silently change a live link.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request in which the committed page and the generator give the same link, the link opens the page it says, and the suites pass; or the verdict that one of them is right as it stands, with the reading.",
+   "status": "done",
+   "found_utc": "2026-12-30T20:37Z",
+   "result": "Since #603 the generator (tools/build_records.py 485-489) has kept a place's contact page from data/help-places.json when its record cites only the bare home page. The Mather's committed page was never rebuilt. PR #620 (claude/mather-contact-link-20261230, from main 7c2256a) is that rebuild alone: 2 files, 4 lines; own-site link and structured-data url changed to https://www.thematherevanston.com/contact-us/, labelled 'Its own information request page'. Read 30 Dec: the contact page answers 200, titled 'Contact Us | The Mather in Evanston', with HubSpot forms. test.js 862/862; check-guides.js 14740/0. Independent reader (fresh agent): PASS on all 5 items: diff scope, generator behaviour, page and form, body claims, and no conflict with #619 (hunks 171-177 vs 73-79/192-198).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "620"
+   },
+   "done_utc": "2026-12-30T20:39Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -53597,7 +53623,7 @@
   "picked": "none (0 ready)",
   "why": "Worked: local-seo look (page one is national directories; price page live since 29 Dec, measured at 6 Jan read), Lake Forest llms.txt omission checked (by design); stopped: no-worthwhile-work; resume: 6 Jan read or a merge"
  },
- "last_verified_action": "ACQ-2055 done 2026-12-30T20:37Z: Re-cut of #606 on main 7c2256a after #603 merged: PR #619 (branch claude/poc-link-sentence-recut-20261230). Same one-line change in tools/build_records.py; pag…",
+ "last_verified_action": "ACQ-2078 done 2026-12-30T20:39Z: Since #603 the generator (tools/build_records.py 485-489) has kept a place's contact page from data/help-places.json when its record cites only the bare home p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54713,18 +54739,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb5Zib7nmJxGGtqpYF",
-   "utc": "2026-12-30T20:37Z",
+   "utc": "2026-12-30T20:39Z",
    "since_utc": "2026-12-30T20:27Z",
    "stock_ready_start": 68,
    "time_s": {
     "monitor": 239,
-    "tasks": 378
+    "tasks": 486
    },
-   "mark_utc": "2026-12-30T20:37:17Z",
-   "productive_min": 2,
+   "mark_utc": "2026-12-30T20:39:05Z",
+   "productive_min": 4,
    "deliverables": [
     "verification:controller/package/live_check",
-    "pr:619"
+    "pr:619",
+    "pr:620"
    ]
   },
   "monitor": {
@@ -67959,9 +67986,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     619
+     619,
+     620
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T17:53Z",
     "last_plan_result": "Live crawl 30 Dec 17:58Z: 224 sitemap URLs all 200, 256 internal link and asset targets all 200, robots.txt and llms.txt 200; no defect on a visitor page, so no PR.",
