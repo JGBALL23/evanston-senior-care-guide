@@ -389,7 +389,8 @@ export function note(places, req, today, made = answer(places, req, today)) {
       else s.push(`None prints a starting price for ${CARE[req.care]}, so that has to be asked.`);
     } else {
       const names = new Set(groups.filter((g) => g.where !== "silent").flatMap((g) => g.items.map((x) => x.name)));
-      s.push(names.size ? (band ? `Of these, ${num(names.size)} print${names.size === 1 ? "s" : ""} a starting price; the list sets each against the range you gave.` : `Of these, ${num(names.size)} print${names.size === 1 ? "s" : ""} a starting price; for the others you have to ask.`)
+      s.push(names.size ? (band ? `Of these, ${num(names.size)} print${names.size === 1 ? "s" : ""} a starting price; the list sets each against the range you gave.` : names.size >= n ? (n === 1 ? "It prints a starting price." : n === 2 ? "Both print a starting price." : `All ${n} print a starting price.`)
+          : `Of these, ${num(names.size)} print${names.size === 1 ? "s" : ""} a starting price; for the others you have to ask.`)
         : "None prints a starting price, so that has to be asked.");
     }
     s.push(n === 1 ? "The attached page has its address, phone, printed price, license and last State inspection." : `The attached list has ${n === 2 ? "both" : "all " + n}, each with address, phone, printed price, license and last State inspection.`);
