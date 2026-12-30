@@ -32,3 +32,13 @@ Checks (1) and (2): all 21 removed paragraphs of ops/operator/NEXT.md stand word
 Reopened: block 1 ("RESULT, Wed 23 Dec, EVENING") reports three Facebook posts still pending (fb-wnk-1213, fb-evsk-1202, ee-costs = B-EE "blocked" in state.json), so it holds an open item and should go back to NEXT.md or be split; blocks 2 to 6 meet the rule.
 
 Reader: agent in cse_014eaiSdgTk1eUmHKMGfXJRK
+
+## Reader check 2026-12-30, the restore (commit 199d6e0)
+
+Check 1: the "RESULT, Wed 23 Dec, EVENING" paragraph in NEXT.md at 199d6e0 is byte-identical to the one at dd8cf2a^ (same SHA-256) and stands at the same line, between the same two unchanged paragraphs.
+Check 2: its pointer line is gone from NEXT.md; the archive holds no copy of it.
+Check 3: in NEXT.md exactly one line changed (pointer to paragraph); the archive is the archive at dd8cf2a minus that one block.
+Check 4: the other 20 lines removed from NEXT.md between dd8cf2a^ and 199d6e0 all stand word for word in the archive.
+Corrections verified
+
+Reader: agent in cse_014eaiSdgTk1eUmHKMGfXJRK

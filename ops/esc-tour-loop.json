@@ -755,29 +755,6 @@
    "found_utc": "2026-12-28T22:38Z"
   },
   {
-   "id": "ACQ-2004",
-   "task": "THE OPERATOR'S NOTES, SORTED INTO WHAT IS OPEN AND AN ARCHIVE (work order W1; private row recoEmfnutS9yBxCZ). ops/operator/NEXT.md is 174,378 characters and is read by section at every block of the supervising session. Move every block whose items are all shipped, closed, answered or superseded (by the statuses in ops/growth.json, the actions in ops/state.json and the dates in the block itself) into ops/operator/NEXT-archive-2026-12.md, word for word, under its original heading, with the day it was moved. Leave one line in its place that names the heading and the archive file. DO NOT move or reword: the first notes (points 1 to 3d and point 4), any hold, any item that is still open, any dated read that has not come, any rule or recipe. Section numbers and headings stay exactly as they are, so that a text which names a section still finds it. Nothing is deleted. Then an independent reader confirms from the diff that every line taken out of NEXT.md stands in the archive and that no hold, open item or dated read was moved. When in doubt about a block, it stays.",
-   "workstream": "operations",
-   "lane": "measurement",
-   "source": "audit",
-   "priority": 3,
-   "key": "notes-sorted-2026-12",
-   "status": "ready",
-   "waiting_for": "the day after the launch of the request page, so that no block of 29 Dec reads notes that are being moved",
-   "not_before_utc": "2026-12-30T12:00Z",
-   "evidence": "Audit session, 29 Dec 2026: the file's largest parts are 44,717 (the gates of 20 Dec), 20,294 (section 1), 18,740 (point 9), 10,340 (section 5), 9,936 (holiday follow-ups) and 8,007 characters (stale texts sorted 24 Dec).",
-   "expected_tour_acquisition_value": "none directly; every block of the supervising session reads these notes, and what it does not have to read is left for work that reaches families",
-   "executor": "worker, then an independent reader (a reviewer agent with a fresh context)",
-   "done_when": "the result gives the file's characters before and after; every block left in NEXT.md is open or a rule; the reader's confirmation is in ops/reviews/notes-sorted-2026-12.md; the archive's first line says what it is",
-   "deliverable": {
-    "type": "verification",
-    "ref": "ops/reviews/notes-sorted-2026-12.md"
-   },
-   "found_utc": "2026-12-29T01:52Z",
-   "note_recheck": "30 Dec 2026: the day after the launch of the request page has come; ready.",
-   "result_first_pass": "30 Dec 2026 (cse_014eaiSf2diLGgBgXDpjHeg7): eight fully shipped blocks of section 2 moved word for word to ops/operator/NEXT-archive-2026-12.md (commit 62d6bb9), 186,049 -> 174,179 characters; reader: Move confirmed (ops/reviews/notes-sorted-2026-12.md). NOT YET MET: 'every block left is open or a rule'. The mixed runs (RESULT records of 15-29 Dec, WITHDRAWN, TWO SENDING ADDRESSES, STALE TEXTS SORTED) hold open items beside shipped ones and must be split item by item; a second pass does that, by the same rule and the same reader check."
-  },
-  {
    "id": "ACQ-2006",
    "task": "THE SEARCH CONSOLE READ OF 30 DEC, CHECKED (work order W3; it takes the place of a check-in of the audit session). The first weekly read since module 22 of Make scenario 7147062 was raised from 500 to 5,000 rows (26 Dec 18:36Z) is due at the timer run of 30 Dec 18:41Z. In the first session after it: (1) ops/research/gsc-2026-12-30-make.md exists and has its 'Payload:' line; (2) its searches run past the letter p; (3) python3 -I -B ops/operator/metrics_check.py prints 0 errors; (4) no start was refused since the read (the session log and the text that started this session). If the read failed, or a start was refused because of the payload's size: put one line for the supervising session at the very top of ops/operator/NEXT.md that says so and names the recorded undo (module 22's limit back to 500), and name it in OUTCOME. Change nothing in Make.",
    "workstream": "operations",
@@ -52922,6 +52899,32 @@
    },
    "done_utc": "2026-12-30T13:09Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-2004",
+   "task": "THE OPERATOR'S NOTES, SORTED INTO WHAT IS OPEN AND AN ARCHIVE (work order W1; private row recoEmfnutS9yBxCZ). ops/operator/NEXT.md is 174,378 characters and is read by section at every block of the supervising session. Move every block whose items are all shipped, closed, answered or superseded (by the statuses in ops/growth.json, the actions in ops/state.json and the dates in the block itself) into ops/operator/NEXT-archive-2026-12.md, word for word, under its original heading, with the day it was moved. Leave one line in its place that names the heading and the archive file. DO NOT move or reword: the first notes (points 1 to 3d and point 4), any hold, any item that is still open, any dated read that has not come, any rule or recipe. Section numbers and headings stay exactly as they are, so that a text which names a section still finds it. Nothing is deleted. Then an independent reader confirms from the diff that every line taken out of NEXT.md stands in the archive and that no hold, open item or dated read was moved. When in doubt about a block, it stays.",
+   "workstream": "operations",
+   "lane": "measurement",
+   "source": "audit",
+   "priority": 3,
+   "key": "notes-sorted-2026-12",
+   "status": "done",
+   "waiting_for": "the day after the launch of the request page, so that no block of 29 Dec reads notes that are being moved",
+   "not_before_utc": "2026-12-30T12:00Z",
+   "evidence": "Audit session, 29 Dec 2026: the file's largest parts are 44,717 (the gates of 20 Dec), 20,294 (section 1), 18,740 (point 9), 10,340 (section 5), 9,936 (holiday follow-ups) and 8,007 characters (stale texts sorted 24 Dec).",
+   "expected_tour_acquisition_value": "none directly; every block of the supervising session reads these notes, and what it does not have to read is left for work that reaches families",
+   "executor": "worker, then an independent reader (a reviewer agent with a fresh context)",
+   "done_when": "the result gives the file's characters before and after; every block left in NEXT.md is open or a rule; the reader's confirmation is in ops/reviews/notes-sorted-2026-12.md; the archive's first line says what it is",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/notes-sorted-2026-12.md"
+   },
+   "found_utc": "2026-12-29T01:52Z",
+   "note_recheck": "30 Dec 2026: the day after the launch of the request page has come; ready.",
+   "result_first_pass": "30 Dec 2026 (cse_014eaiSf2diLGgBgXDpjHeg7): eight fully shipped blocks of section 2 moved word for word to ops/operator/NEXT-archive-2026-12.md (commit 62d6bb9), 186,049 -> 174,179 characters; reader: Move confirmed (ops/reviews/notes-sorted-2026-12.md). NOT YET MET: 'every block left is open or a rule'. The mixed runs (RESULT records of 15-29 Dec, WITHDRAWN, TWO SENDING ADDRESSES, STALE TEXTS SORTED) hold open items beside shipped ones and must be split item by item; a second pass does that, by the same rule and the same reader check.",
+   "result": "30 Dec 2026, second pass: 20 paragraphs of section 2 moved word for word to ops/operator/NEXT-archive-2026-12.md (commits dd8cf2a, 199d6e0): the RESULT records of 22 Dec later and 18 Dec, REPLY FIRST of 18 Dec, and the dated send lists of 15-18 Dec, each with every id shipped in growth.json and completed in state.json. NEXT.md 174,180 -> 163,268 characters (first pass 186,049 -> 174,179). The first reader reopened one block (RESULT of 23 Dec evening: three posts still pending); it was restored byte for byte and a second reader verified it ('Corrections verified'). Every block left in NEXT.md names an open item, a hold, a future date or a rule, or was kept under the task's own rule 'when in doubt about a block, it stays' (RESULT records of 20-24 Dec that state a rule or a conditional step). No paragraph was split or reworded.",
+   "lesson": "A 'shipped' status in growth.json does not mean that a post is closed: state.json posts can still show 'pending admin approval'. Check both files before moving a post record.",
+   "done_utc": "2026-12-30T13:17Z"
   }
  ],
  "blocked": [],
@@ -52932,7 +52935,7 @@
   "picked": "ACQ-2049 waiting_on_data (no following license at 12:15Z); ACQ-2048 done; ACQ-2051 done (#604); ACQ-2050 done (#603, #600 merged with main, tool); ACQ-2052 done (#605); ACQ-2053 done (#606); ACQ-2004 first pass, ready for a second",
   "why": "Worked: 6 tasks done, 4 review PRs opened (#603-#606), help-offer posts for 2 more groups, survey comparison tool; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-2053 done 2026-12-30T13:09Z: PR #606: the record pages say \"View 2567/POC\" opens the place's plan of correction, for some visits together with the State's report (template tools/build_reco…",
+ "last_verified_action": "ACQ-2004 done 2026-12-30T13:17Z: 30 Dec 2026, second pass: 20 paragraphs of section 2 moved word for word to ops/operator/NEXT-archive-2026-12.md (commits dd8cf2a, 199d6e0): the RESULT records…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54047,14 +54050,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdgTk1eUmHKMGfXJRK",
-   "utc": "2026-12-30T13:16Z",
+   "utc": "2026-12-30T13:17Z",
    "since_utc": "2026-12-30T13:10Z",
    "stock_ready_start": 68,
    "time_s": {
-    "planning": 365
+    "planning": 365,
+    "tasks": 111
    },
-   "mark_utc": "2026-12-30T13:16:05Z",
-   "productive_min": 0
+   "mark_utc": "2026-12-30T13:17:56Z",
+   "productive_min": 0,
+   "deliverables": [
+    "verification:ops/reviews/notes-sorted-2026-12.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
