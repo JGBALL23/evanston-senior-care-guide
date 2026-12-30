@@ -54050,18 +54050,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdgTk1eUmHKMGfXJRK",
-   "utc": "2026-12-30T13:17Z",
+   "utc": "2026-12-30T13:32Z",
    "since_utc": "2026-12-30T13:10Z",
    "stock_ready_start": 68,
    "time_s": {
-    "planning": 365,
+    "planning": 1222,
     "tasks": 111
    },
-   "mark_utc": "2026-12-30T13:17:56Z",
-   "productive_min": 0,
+   "mark_utc": "2026-12-30T13:32:13Z",
+   "productive_min": 10,
    "deliverables": [
     "verification:ops/reviews/notes-sorted-2026-12.md"
-   ]
+   ],
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-30T13:32Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -66491,9 +66495,9 @@
     ],
     "owner_open": 10,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T01:49Z",
-    "last_plan_result": "30 Dec 01:4xZ: crawl of the live sitemap (224 URLs, all 200, canonical and h1 correct; long titles are front-loaded and not a defect); the 8 town pages live since 01:32Z (#591) were absent from /llms.txt: ACQ-2044 added and worked (PR #602). Payload Search Console read is the 23 Dec one, already on…",
-    "last_plan_run": "cse_014eaiSdJkGWoqiQW7mWGJNM"
+    "last_planned_utc": "2026-12-30T13:21Z",
+    "last_plan_result": "30 Dec 13:2xZ: main still d29902f, the build crawled by the 01:4xZ pass; live crawl again: 224 sitemap URLs all 200, 245 internal link targets all 200. No Search Console read newer than the 24 Dec one (period to 22 Dec), so no new search evidence; #599 and #602 already carry the town-page search fi…",
+    "last_plan_run": "cse_014eaiSdgTk1eUmHKMGfXJRK"
    },
    {
     "id": "technical",
@@ -66509,9 +66513,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T16:45Z",
-    "last_plan_result": "29 Dec 16:5xZ crawl of the live site: 200 sitemap URLs all 200, 232 internal link targets all 200, no redirects; robots.txt and /llms.txt 200; Playwright at 390 and 1280 px on /, /help/, /senior-living-prices/, /senior-living-evanston/: no page error, console error or failed request, no sideways sc…",
-    "last_plan_run": "cse_014eaiSehmPyp151gGtzgLoK"
+    "last_planned_utc": "2026-12-30T13:32Z",
+    "last_plan_result": "30 Dec 13:3xZ on main d29902f (first technical pass since #591's 24 pages): test.js 862/862, check-guides.js 14,740/14,740; check-citations.sh 828 citations, 15 flagged are 403 refusals of this reader (acl.gov, dol.gov, medicaid.gov, nssc.org, two townships, one community), no 404; live crawl 224 s…",
+    "last_plan_run": "cse_014eaiSdgTk1eUmHKMGfXJRK"
    },
    {
     "id": "conversion",
@@ -67023,6 +67027,8 @@
    }
   ],
   "log": [
+   "2026-12-30T13:32Z technical +0: 30 Dec 13:3xZ on main d29902f (first technical pass since #591's 24 pages): test.js 862/862, check-guides.js 14,740/14,740; check-citations.sh 828 citations, 1…",
+   "2026-12-30T13:21Z search +0: 30 Dec 13:2xZ: main still d29902f, the build crawled by the 01:4xZ pass; live crawl again: 224 sitemap URLs all 200, 245 internal link targets all 200. No Sear…",
    "2026-12-30T01:53Z conversion +0: 30 Dec 01:5xZ: /help/ served from main's build (d29902f) in a headless browser, iPhone SE and desktop, /api and /t requests stubbed or blocked so no count move…",
    "2026-12-30T01:49Z search +1: 30 Dec 01:4xZ: crawl of the live sitemap (224 URLs, all 200, canonical and h1 correct; long titles are front-loaded and not a defect); the 8 town pages live si…",
    "2026-12-30T00:02Z distribution +0: Distribution: posts stocked day by day to 5 Jan (FB-LINK-POSTS), 37 em-help follow-ups for 30 Dec and 4 Jan, PR #597 waiting for the cut; the funnel read (veri…",
@@ -67060,9 +67066,7 @@
    "2026-12-28T22:45Z conversion +0: The step that matters now is /help/ (rank of row recXxQMpOxxrjavnN: bring a choosing family to the request or make it likelier to send it). /help/ answers 404 …",
    "2026-12-28T22:45Z distribution +0: Looked at the answerers' table (ops/operator/answerers.md, by mail domain): of 9 desks, 6 have a dated next step (NOTE-FOR-ADVISERS offers, which ACQ-1990 adds…",
    "2026-12-28T20:54Z distribution +0: Looked at stock (short_by 356) and its used-up classes (19, each recorded empty). The prepared texts that carry /help/ wait on its go-live (ACQ-1959). The pric…",
-   "2026-12-28T20:54Z search +0: Looked at the Search Console cluster of the 28 Dec payload. The largest choosing searches either already have a task or will be served by pages waiting to go l…",
-   "2026-12-28T18:16Z conversion +0: 5 tour-form views and 4 assessment starts in 28 days (constraint numbers); the owner's reviews come at 25, 50 and 100 genuine tour-form views and no defect was…",
-   "2026-12-28T18:16Z demand +0: DEMAND.md Open holds 2 worker topics, both already answered on main (asset-gaps sweep this session). The payload's queries with impressions (advance directive …"
+   "2026-12-28T20:54Z search +0: Looked at the Search Console cluster of the 28 Dec payload. The largest choosing searches either already have a task or will be served by pages waiting to go l…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -67122,10 +67126,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-30T00:36Z",
-    "next_check_utc": "2026-12-30T12:36Z",
-    "last_result": "30 Dec: 188 slugs in main's build-guides.py, 126 packets in ops/reviews/live/, 90 live guides without one. Queued audits for the two unaudited guides with Search Console impressions (23 Nov-20 Dec) and Medicare/Medicaid rules a family acts on: incontinence-supplies-medicare-medicaid-illinois (26 im…",
-    "last_added": 2
+    "last_checked_utc": "2026-12-30T13:31Z",
+    "next_check_utc": "2026-12-31T01:31Z",
+    "last_result": "30 Dec 13:3xZ: quotecheck --all on main d29902f: 188 guides, 3,441 quotations, 3,391 FOUND, 2 NEAR MATCH, 48 NOT FOUND in 22 guides. Every NOT FOUND traced to a source the checker cannot read here (ABE application behind sign-in, Niles Township FAQ accordion and bot check, Moraine Township, CVLS, n…",
+    "last_added": 0
    },
    {
     "id": "demand-questions",
@@ -67281,6 +67285,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-30T13:31Z live-accuracy +0: 30 Dec 13:3xZ: quotecheck --all on main d29902f: 188 guides, 3,441 quotations, 3,391 FOUND, 2 NEAR MATCH, 48 NOT FOUND in 22 guides. Every NOT FOUND traced to …",
    "2026-12-30T13:16Z draft-review +0: 30 Dec 13:1xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the checks of 29 and 30 Dec; no new draft and no new packet. Nothing …",
    "2026-12-30T13:16Z publish-ready +0: 30 Dec 13:1xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the checks of 29 and 30 Dec; no new draft and no new packet. Nothing …",
    "2026-12-30T01:58Z asset-gaps +0: 30 Dec 02:0xZ: payload Search Console read is the 23 Dec one (period 23 Nov-20 Dec), on file; its local choosing clusters each have a live page (memory-care-ev…",
@@ -67339,8 +67344,7 @@
    "2026-12-25T16:30Z publish-ready +0: 25 Dec: of the 2 drafts-only pages, the hearing timetable page is in publish batch PR #543 (cut today) and licensed-assisted-living-near-evanston-idph-list (pa…",
    "2026-12-25T16:30Z draft-review +0: 25 Dec: drafts has 85 slugs, main 150; 2 drafts-only pages (illinois-nursing-home-discharge-hearing-timeline, licensed-assisted-living-near-evanston-idph-list)…",
    "2026-12-25T16:30Z seasonal +0: 25 Dec: moments to 8 Feb checked on their official pages today. Tax season: irs.gov p502 and p501 still 'For use in preparing 2025 Returns' (ACQ-887 stays date…",
-   "2026-12-25T15:57Z asset-gaps +0: New evidence since the 24 Dec 13:1xZ pass: the Chrome Search Console read of 24 Dec 23:36Z (16-22 Dec, 165 searches, ops/research/gsc-2026-12-24-chrome.md). Ea…",
-   "2026-12-25T15:56Z page-ladder +0: Fifth ladder pass on Make's read of 23 Dec (23 Nov-20 Dec, 120 pages) with the 7-day page table of the 24 Dec Chrome read: strategy/ladder/pages rewritten (122…"
+   "2026-12-25T15:57Z asset-gaps +0: New evidence since the 24 Dec 13:1xZ pass: the Chrome Search Console read of 24 Dec 23:36Z (16-22 Dec, 165 searches, ops/research/gsc-2026-12-24-chrome.md). Ea…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -92581,7 +92585,7 @@
    ]
   },
   "evidence": {
-   "fp": "73a6008f3e12",
+   "fp": "29a49822cc55",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -92598,18 +92602,18 @@
     "tag_ledger.json": "436305b209f9",
     "certs": "945a536720c1",
     "improve": "e0f77e75be27",
-    "operator": "abeb60aa92b9",
+    "operator": "56f1a0959382",
     "procedure": "1e3d363561f4",
     "proposals": "f6cda7049e20",
     "research": "41ed74983fe1",
-    "reviews": "2cb7af835ed6",
+    "reviews": "7ca584d8a6c7",
     "strategy": "27d1557b4c86",
     "tools": "d987e81ca689",
     "loop:activation": "a8cea986c3b2",
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "331831c78973",
+    "loop:completed": "e94b388e2933",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/migrated_from": "a8c11ef3116b",
     "loop:controller/package": "6102e94ea245",
@@ -92619,7 +92623,7 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "155f1a5c88eb",
+    "loop:last_verified_action": "4d7a5b3719c2",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "603ef725f905",
@@ -92663,7 +92667,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "994ae5369b81",
+    "loop:queue": "39030d7e9904",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -92672,24 +92676,20 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-30T13:09Z",
+   "since_utc": "2026-12-30T13:21Z",
    "moved": [
-    "cloud.json",
-    "growth.json",
     "loop:completed",
     "loop:last_verified_action",
-    "loop:owner_decisions",
-    "loop:planner/lanes",
     "loop:queue",
     "operator",
-    "proposals",
-    "reviews",
-    "state.json",
-    "tools"
+    "reviews"
    ],
-   "lanes_empty": {},
+   "lanes_empty": {
+    "search": "2026-12-30T13:21Z",
+    "technical": "2026-12-30T13:32Z"
+   },
    "stop": null,
-   "epoch": 15
+   "epoch": 16
   }
  },
  "owner_decisions": [
