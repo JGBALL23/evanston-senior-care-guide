@@ -97,7 +97,7 @@
       ? "This is the whole answer. A short note with the full list attached comes to " + email + " by the end of " + r.dueBy + "."
       : "The answer comes to " + email + " by the end of " + r.dueBy + ": the records for these towns are being read again first.")
       + (r.told ? "" : " One thing did not work: the guide's mailbox was not told. To be sure of the email, write to hello@evanstonseniorcareguide.com and give the reference below.");
-    /* 30 Dec 2026 (ACQ-2057): the answer is laid out in the order of the emailed list (help-answer.mjs, pageHtml): the
+    /* The answer is laid out in the order of the emailed list (help-answer.mjs, pageHtml): the
        finding first, a short table with numbers that dial, the three questions, each place's record behind its name,
        the rest folded away. */
     if (r.answer) { $("answer-body").innerHTML = r.answer.html; }
