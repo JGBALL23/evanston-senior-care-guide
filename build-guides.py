@@ -41199,8 +41199,8 @@ FOR_ORGS_SHEETS = [
     # tools/new_year_changes_sheet.mjs; tools/test_new_year_changes_pdf.py.
     ("what-changes-1-january-2027-illinois.pdf",
      "What changes on 1 January 2027",
-     "For residents and their families in Illinois: Medicare&rsquo;s hospital "
-     "and skilled nursing amounts, Illinois Medicaid&rsquo;s retroactive "
+     "For residents and their families in Illinois: Medicare&rsquo;s premium "
+     "and deductibles, Illinois Medicaid&rsquo;s retroactive "
      "coverage and the allowances for a spouse at home, and Supportive Living, "
      "each with its official source.",
      "new-year-changes-older-parents-illinois"),

@@ -7,7 +7,7 @@
 // who talk with nursing home residents and their families said yes to short
 // notes. A page its trainers can attach or hand on travels where a link does
 // not. It takes the changes that bear on a resident and the family: Medicare's
-// hospital and skilled nursing amounts, Illinois Medicaid's retroactive
+// premium and deductibles, Illinois Medicaid's retroactive
 // coverage and the allowances for a spouse at home, Supportive Living. Every
 // figure and quotation here is one the guide already prints, and each was
 // re-read on its official source on CHECKED. The sheet names no community and
@@ -41,7 +41,6 @@ export const GUIDE_URL = `${SITE}/guides/new-year-changes-older-parents-illinois
 
 export const SRC = [
   ["Medicare.gov, Medicare costs", "https://www.medicare.gov/basics/costs/medicare-costs"],
-  ["Medicare.gov, Skilled nursing facility (SNF) care", "https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care"],
   ["Illinois HFS, How will Federal changes impact Medicaid?", "https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html"],
   ["Illinois HFS, Provider Notice, 7 December 2026: Spousal Impoverishment Standards for 2027", "https://hfs.illinois.gov/medicalproviders/notices/notice.prn261207b.html"],
   ["Illinois HFS, Provider Notice, 7 December 2026: Supportive Living room and board", "https://hfs.illinois.gov/medicalproviders/notices/notice.prn261207a.html"],
@@ -53,8 +52,6 @@ export const SRC = [
 export const QUOTES = [
   "$202.90 each month ($209.40 in 2027) (or higher depending on your income)",
   "You must have Part B and keep paying your Part B premium to stay in your plan.",
-  "You pay $217 each day ($222 in 2027).",
-  "If you’re in a Medicare Advantage Plan, you may be charged copayments during the first 20 days.",
   "Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.",
   "The CSRA standard will change from $143,172.00 to $152,016.00.",
   "The CSMNA standard will change from $4,066.50 to $4,218.00",
@@ -93,22 +90,21 @@ b { font-weight: 600; }
 .site { color: #12324a; font-size: 9pt; font-weight: 600; }
 </style></head><body>
 <h1>What changes on 1 January 2027 for residents and their families in Illinois</h1>
-<p class="lead">From this site&rsquo;s guide of the same name. Every figure was re-read on its official source on ${CHECKED}. Educational only: a caseworker, the plan or the agency decides each case.</p>
+<p class="lead">From this site&rsquo;s guide to what changes on 1 January 2027. Every figure was re-read on its official source on ${CHECKED}. Educational only: a caseworker, the plan or the agency decides each case.</p>
 
 <h2>MEDICARE</h2>
 <p><b>Part B premium.</b> Medicare.gov: ${q(QUOTES[0])}.<sup>1</sup> A parent in a Medicare Advantage Plan pays it too: ${q(QUOTES[1])}<sup>1</sup></p>
-<p><b>Original Medicare deductibles.</b> Part A hospital deductible: $1,736 for each benefit period in 2026, $1,776 in 2027. Part B deductible: $283 in 2026, $292 in 2027.<sup>1</sup></p>
-<p><b>Skilled nursing facility, days 21 to 100.</b> Under Original Medicare: ${q(QUOTES[2])}<sup>2</sup> And: ${q(QUOTES[3])}<sup>2</sup> A Medicare Advantage Plan sets its own amounts: check the plan&rsquo;s 2027 documents.</p>
+<p><b>Original Medicare deductibles</b> (a Medicare Advantage Plan sets its own: check the plan&rsquo;s 2027 documents). Part A hospital deductible: $1,736 for each benefit period in 2026, $1,776 in 2027. Part B deductible: $283 in 2026, $292 in 2027.<sup>1</sup></p>
 
 <h2>ILLINOIS MEDICAID</h2>
-<p><b>Retroactive coverage.</b> HFS: ${q(QUOTES[4])}<sup>3</sup> HFS&rsquo;s page does not say whether an application submitted before 1 January keeps three months, so a family with recent unpaid care should apply without waiting and ask.</p>
-<p><b>A spouse who stays at home</b> while the other lives in a nursing home or Supportive Living and applies for Medicaid. HFS&rsquo;s notice to long-term care facilities: ${q(QUOTES[5])} and ${q(QUOTES[6])}.<sup>4</sup> These are maximums; the amount actually allowed depends on the spouse&rsquo;s own resources or income. If the resource allowance ${q(QUOTES[7])}<sup>4</sup></p>
+<p><b>Retroactive coverage.</b> HFS: ${q(QUOTES[2])}<sup>2</sup> HFS&rsquo;s page does not say whether an application submitted before 1 January keeps three months, so a family with recent unpaid care should apply without waiting and ask.</p>
+<p><b>A spouse who stays at home</b> while the other lives in a nursing home or Supportive Living and applies for Medicaid. HFS&rsquo;s notice to long-term care facilities: ${q(QUOTES[3])} and ${q(QUOTES[4])}.<sup>3</sup> These are maximums; the amount actually allowed depends on the spouse&rsquo;s own resources or income. If the resource allowance ${q(QUOTES[5])}<sup>3</sup></p>
 
 <h2>SUPPORTIVE LIVING</h2>
-<p><b>Room and board.</b> For a single occupancy apartment it ${q(QUOTES[8])};<sup>5</sup> for a double occupancy apartment, from $625.50 to $652.00 per resident per month.<sup>5</sup></p>
-<p><b>Dementia care units for younger people.</b> From 1 January 2027, ${q(QUOTES[9])}, Supportive Living dementia care units may accept people aged 44 through 64 with an early-onset dementia diagnosis.<sup>6</sup></p>
+<p><b>Room and board.</b> For a single occupancy apartment it ${q(QUOTES[6])};<sup>4</sup> for a double occupancy apartment, from $625.50 to $652.00 per resident per month.<sup>4</sup></p>
+<p><b>Dementia care units for younger people.</b> From 1 January 2027, ${q(QUOTES[7])}, Supportive Living dementia care units may accept people aged 44 through 64 with an early-onset dementia diagnosis.<sup>5</sup></p>
 
-<p class="ask">The guide also covers Extra Help with drug costs, Medicare Savings Programs, the home equity limit, a new rule on assisted living referrals to home care agencies, and two Illinois laws that change on 1 January. A family choosing a place can ask the guide for the list of State-licensed places with the prices each one prints: evanstonseniorcareguide.com/help/.</p>
+<p class="ask">The guide also covers Extra Help with drug costs, Medicare Savings Programs, the home equity limit, a new rule on assisted living referrals to home care agencies, and two Illinois laws that change on 1 January. A family choosing a place can ask the guide for the list of State-licensed places with the starting price each one prints: evanstonseniorcareguide.com/help/.</p>
 
 <div class="foot">
   <div class="l"><div>Sources (re-read ${CHECKED}):</div><ol>${sources}</ol></div>
