@@ -280,6 +280,12 @@ check("due by the end of the next working day, weekends and holidays skipped", F
         if (l.tel && (h.match(new RegExp(`href="tel:\\+1${l.v.replace(/\D/g, "")}"`, "g")) || []).length < 2) pageBad.push(id + ": " + p.name + " phone not in the table and the record");
       }
     }
+    { const e40 = (x) => x.slice(0, 40).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      const secs = A.onPage(made.secs), t = h.indexOf('class="ha__table"'), more = h.indexOf('class="ha__more"');
+      const early = secs.filter((x) => !x.places && !x.h && x !== secs[0] && !/reply DELETE/.test(x.lines[0])).flatMap((x) => x.lines).concat(secs[1] && secs[1].h === "Paying" ? secs[1].lines : []);
+      for (const line of early) { const at = h.indexOf(e40(line)); if (made.count && (at < 0 || at > (t < 0 ? more : t))) pageBad.push(id + ": shown only in the fold: " + line.slice(0, 50)); }
+      const gk = h.slice(more), pay = gk.indexOf(">Paying<"), next = gk.indexOf("<h4", pay + 1);
+      if (pay >= 0 && early.some((line) => { const i = gk.indexOf(e40(line)); return i > pay && (next < 0 || i < next) && !(secs[1] && secs[1].h === "Paying" && secs[1].lines.includes(line)); })) pageBad.push(id + ": a line under the wrong heading"); }
     if (/\b(best|top|recommend(ed|s)?|perfect|ideal)\b/i.test(un(h).replace(/Nothing here is (a recommendation|ranked or recommended)/g, ""))) pageBad.push(id + ": a ranking word");
   }
   let n = 0, bad = [], minW = 999, maxW = 0;
