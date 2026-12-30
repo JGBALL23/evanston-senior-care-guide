@@ -837,24 +837,6 @@
    }
   },
   {
-   "id": "ACQ-2048",
-   "task": "THE POST THAT BROUGHT THE FIRST REQUEST FOR HELP. Both submissions of 29 Dec (22:35Z and 22:36Z, one sender) arrived with the note fb-esn-1229: the post of 15:59Z in the Evanston/Skokie group that links the request page. Read first what that post said (ops/state.json, posts, fb-esn-1229, and its text file) and what the openings with its note did (ops/cloud.json, the row of 29 Dec). Then prepare the same offer for every other group on the operator's list whose turn has come or comes this week: each in its own words (no text repeated between groups), each with its own tag on the request page's address, each checked with ops/operator/disclosure_check.py (kind fb) and against the group's rules as read that day; say for each group the first day it may go out. Keep what that post did and say what you kept. The operator posts, one group at a time.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "followup",
-   "key": "help-post-form-other-groups-20261230",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "Host totals read 30 Dec 01:40Z for 29 Dec 15:30Z to 30 Dec 01:40Z: openings of the request page with the note fb-esn-1229: 4; form starts, address steps, sends and saved requests with that note: 2 each; with every other note: 0 (the marked test apart).",
-   "expected_tour_acquisition_value": "The only request so far came from one group post within seven hours. The other groups on the list are the cheapest test of whether this is a channel that repeats.",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (texts and checks); the operator posts",
-   "done_when": "a ready post for each such group with its first possible day, tag and checks on the item; the measure named on each: openings, form starts and saved requests with its tag within 48 hours",
-   "found_utc": "2026-12-30T01:43Z"
-  },
-  {
    "id": "ACQ-2049",
    "task": "TWO LICENSES ON THE RECORD ENDED ON 29 DEC 2026: Arbor Terrace Glenview and Arbor Terrace Highland Park (probationary, 1 September to 29 December 2026). Their record pages went live on 30 Dec 01:32Z and say so, with the sentence 'Check which kind follows this one'. The State's lookup listed no following license at 00:16Z and 00:27Z on 30 Dec. Read both records once each working day (the License Information tab lists the rows, newest first). When a following license is listed: bring data/town-records.json and data/help-places.json in line (license, dates, the note that fits the new kind), read the survey rows again too, rebuild, and open a pull request the same day. While none is listed, set this task to wait until the next working day and do not change the pages. The same read for The Carrington at Lincolnwood from 27 January 2027 (its probationary license ends 26 January).",
    "workstream": "acquisition",
@@ -52847,6 +52829,32 @@
    },
    "done_utc": "2026-12-30T01:56Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-2048",
+   "task": "THE POST THAT BROUGHT THE FIRST REQUEST FOR HELP. Both submissions of 29 Dec (22:35Z and 22:36Z, one sender) arrived with the note fb-esn-1229: the post of 15:59Z in the Evanston/Skokie group that links the request page. Read first what that post said (ops/state.json, posts, fb-esn-1229, and its text file) and what the openings with its note did (ops/cloud.json, the row of 29 Dec). Then prepare the same offer for every other group on the operator's list whose turn has come or comes this week: each in its own words (no text repeated between groups), each with its own tag on the request page's address, each checked with ops/operator/disclosure_check.py (kind fb) and against the group's rules as read that day; say for each group the first day it may go out. Keep what that post did and say what you kept. The operator posts, one group at a time.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "help-post-form-other-groups-20261230",
+   "priority": 1,
+   "status": "done",
+   "evidence": "Host totals read 30 Dec 01:40Z for 29 Dec 15:30Z to 30 Dec 01:40Z: openings of the request page with the note fb-esn-1229: 4; form starts, address steps, sends and saved requests with that note: 2 each; with every other note: 0 (the marked test apart).",
+   "expected_tour_acquisition_value": "The only request so far came from one group post within seven hours. The other groups on the list are the cheapest test of whether this is a channel that repeats.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (texts and checks); the operator posts",
+   "done_when": "a ready post for each such group with its first possible day, tag and checks on the item; the measure named on each: openings, form starts and saved requests with its tag within 48 hours",
+   "found_utc": "2026-12-30T01:43Z",
+   "result": "Two new request-for-help posts prepared (ops/proposals/help-posts-other-groups-2026-12-30.md; growth.json ready P-HELP-RP, P-HELP-EE2), each in its own words, tags fb-rp-MMDD and fb-ee-MMDD, disclosure_check --kind fb PASS, claims checked by two independent automated readers against the live /help/ (4 findings, all corrected). First possible days: Rogers Park News 31 Dec after 15:30Z (posting_cap full until then), instead of hol-rp-1230; Everything Evanston first Monday or Friday after its pending post of 13 Nov is resolved (earliest 1 Jan). Not prepared, with reasons on file: North Shore What's Happening (its own help post pending), Edgewater (pending post; weaker case), the Wilmette/Winnetka/Lake Forest network (licensed businesses only), the source group and the profile (their turns later), Caregivers of Chicago (rules not on record). Kept from fb-esn-1229: town first, the three choices, at once, alphabetical and unranked, record and dated price, a separate privacy line, default line, link last. Measure on each: openings, form starts and saved requests with its tag within 48 hours.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/proposals/help-posts-other-groups-2026-12-30.md"
+   },
+   "lesson": "A text describing /help/ must not name towns with no licensed place (Skokie has none) or call the budget a filter; the readers caught both.",
+   "done_utc": "2026-12-30T12:26Z",
+   "minutes": 11
   }
  ],
  "blocked": [],
@@ -52857,7 +52865,7 @@
   "picked": "none",
   "why": "Worked: night-watch monitor (site 4/4 ok, 0 tour requests, 0 new replies, no new merges); stopped: no-worthwhile-work (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-2047 done 2026-12-30T01:56Z: IDPH Facility Lookup read in a headless browser 30 Dec 2026 01:56Z (typeahead option, as the record pages instruct): Arbor Terrace Glenview, facility status Ac…",
+ "last_verified_action": "ACQ-2048 done 2026-12-30T12:26Z: Two new request-for-help posts prepared (ops/proposals/help-posts-other-groups-2026-12-30.md; growth.json ready P-HELP-RP, P-HELP-EE2), each in its own words, …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53972,17 +53980,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf2diLGgBgXDpjHeg7",
-   "utc": "2026-12-30T12:16Z",
+   "utc": "2026-12-30T12:26Z",
    "since_utc": "2026-12-30T12:12Z",
    "stock_ready_start": 68,
-   "current": {
-    "what": "ACQ-2049",
-    "since_utc": "2026-12-30T12:12Z"
-   },
    "time_s": {
-    "tasks": 282
+    "tasks": 888
    },
-   "mark_utc": "2026-12-30T12:16:42Z"
+   "mark_utc": "2026-12-30T12:26:48Z",
+   "productive_min": 11,
+   "deliverables": [
+    "post_text:ops/proposals/help-posts-other-groups-2026-12-30.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
