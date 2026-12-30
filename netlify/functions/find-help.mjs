@@ -31,7 +31,7 @@
    ============================================================ */
 
 import { purgeExpired } from "./retention.mjs";
-import { answer, note, followUpText, onPage, readTwice, toHtml, words, Stop, TOWNS, CARE, WHEN, BUDGET, PAY } from "./help-answer.mjs";
+import { answer, note, followUpText, onPage, pageHtml, readTwice, toHtml, words, Stop, TOWNS, CARE, WHEN, BUDGET, PAY } from "./help-answer.mjs";
 import { PLACES } from "./help-places.mjs";
 
 const env = (k) => process.env[k] || "";
@@ -198,7 +198,7 @@ export default async (request) => {
   if (made) { try { short = note(PLACES, r, today, made); } catch (err) { console.error("find-help: the note could not be made"); } }
   const told = await notify(row, made, short);
   return json(200, { ok: true, reference: row.reference, dueBy: words(row.dueBy), told: told === "sent",
-    answer: made ? { count: made.count, summary: short ? short.summary : [], html: toHtml(onPage(made.secs), false, true) } : null });
+    answer: made ? { count: made.count, summary: short ? short.summary : [], html: pageHtml(PLACES, r, made) } : null });
 };
 
 export const config = { path: "/api/find-help" };

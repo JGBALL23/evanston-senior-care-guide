@@ -264,6 +264,24 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     if (!/Disclosure: the author of this guide works at Westminster Place\./.test(text)) bad("the disclosure sentence is missing from the document");
     if (RANKS.test(text.replace(/Nothing here is a recommendation|Nothing here is ranked or recommended/g, "").replace(/https?:\S+|evanstonseniorcareguide\.com\S*/g, "").replace(/independent living/g, ""))) bad("a word that ranks or promises in the document", (text.match(RANKS) || [""])[0]);
   }
+  /* The page's answer (pageHtml, ACQ-2057): every line, fact, link and number of onPage(secs) is in it, word for word. */
+  const pageBad = [];
+  function pageCheck(req, made, id) {
+    const h = A.pageHtml(T, req, made), text = un(h).toLowerCase(), has = (q) => { q = String(q).replace(/\s+/g, " ").trim().toLowerCase(); return !q || text.includes(q); };
+    for (const s of A.onPage(made.secs)) {
+      for (const t of s.lines || []) {
+        if (s.h === "Starting prices, as each place prints them" && GROUP.test(t) && made.count) continue;
+        for (const part of t.replace(/^\d+\. /, "").replace(/ Three questions by phone save visits:$/, "").split(/https:\/\/[^\s)]+[^\s).,]/)) if (part.trim().length > 3 && !has(part)) pageBad.push(id + ": " + part.trim().slice(0, 60));
+        for (const u of t.match(/https:\/\/[^\s)]+[^\s).,]/g) || []) if (!h.includes(`href="${u}"`)) pageBad.push(id + ": link " + u);
+      }
+      for (const p of s.places || []) for (const l of p.lines) {
+        if (!has(l.v) || (l.after && !has(l.after))) pageBad.push(id + ": " + p.name + " / " + l.k);
+        if (l.u && !h.includes(`href="${l.u.replace(/&/g, "&amp;")}"`)) pageBad.push(id + ": " + p.name + " link " + l.k);
+        if (l.tel && (h.match(new RegExp(`href="tel:\\+1${l.v.replace(/\D/g, "")}"`, "g")) || []).length < 2) pageBad.push(id + ": " + p.name + " phone not in the table and the record");
+      }
+    }
+    if (/\b(best|top|recommend(ed|s)?|perfect|ideal)\b/i.test(un(h).replace(/Nothing here is (a recommendation|ranked or recommended)/g, ""))) pageBad.push(id + ": a ranking word");
+  }
   let n = 0, bad = [], minW = 999, maxW = 0;
   for (const care of Object.keys(A.CARE)) for (const towns of townSets) for (const when of Object.keys(A.WHEN)) for (const budget of Object.keys(A.BUDGET)) for (const followUp of [false, true]) {
     const req = { care, towns, when, budget, pay: ["unsure"], followUp }, id = `${care}/${towns.length}/${when}/${budget}/${followUp}`;
@@ -280,8 +298,10 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     if (!b.text.trim().endsWith(A.DEFAULT_LINE)) bad.push("last line " + id);
     if (JSON.stringify(JSON.parse(b.codes)) !== JSON.stringify({ care, towns: [...towns].sort(), when, budget, pay: ["unsure"], followUp })) bad.push("codes " + id);
     docCheck(D.build(req, day, T), req, id);
+    pageCheck(req, made, id);
   }
   check("the note: 960 choices built, 50 to 80 words before the signature, one question, the required lines", n === 960 && bad.length === 0 && A.NOTE_WORDS.min === 50 && A.NOTE_WORDS.max === 80, `${n} built, words ${minW}-${maxW}; ` + bad.slice(0, 4).join(" | "));
+  check("the page's answer for each of the 960: every line, fact, link and number of the answer, no ranking word", pageBad.length === 0, pageBad.length + ": " + pageBad.slice(0, 3).join(" | "));
   check("the list of each of the 960: every fact and link of the answer, the range marks the answer's own, the disclosure, no ranking word", docBad.length === 0, docBad.length + ": " + docBad.slice(0, 3).join(" | "));
   {
     const none = A.note(T, { care: "memory", towns: ["Bannockburn"], when: "soon", budget: "u5", pay: ["medicaid"], followUp: false }, day);
@@ -368,7 +388,19 @@ reset();
   check("the answer, or the day it comes, shows in place of the form", !seen.form && seen.top >= 0 && seen.top < 300 && (live ? seen.h === "The places that fit" && /Emerald Place/.test(seen.body) : /Your request is in/.test(seen.h)), JSON.stringify([seen.h, seen.top]));
   check("it says where the copy goes, by when, and gives the reference", /family@example\.org by the end of \w+ \d+, \d{4}/.test(seen.when) && /Your reference is [0-9A-F]{6}/.test(seen.foot), seen.when);
   check("the copy is said to be a short note with the full list attached", live ? /A short note with the full list attached comes to family@example\.org/.test(seen.when) : true, seen.when);
-  check("the answer on the screen starts with the short summary, the whole list below it", live ? await page.evaluate(() => { const b = document.querySelector("#answer-body"), s = b.querySelector(".help__summary"); return !!s && b.firstElementChild === s && /licensed for|licensed communit/.test(s.innerText) && b.innerText.indexOf(s.innerText) === 0; }) : true);
+  check("the answer on the screen starts with the finding, then the table with numbers that dial, the three questions, each place folded", live ? await page.evaluate(() => {
+    const b = document.querySelector("#answer-body .ha"); if (!b) return false;
+    const kids = [...b.children].map((e) => e.className || e.tagName.toLowerCase());
+    const f = b.querySelector(".ha__finding"), t = b.querySelector(".ha__table"), q = b.querySelector(".ha__q"), d = b.querySelectorAll("details.ha__place");
+    return kids[0] === "ha__count" && kids[1] === "ha__finding" && !!t && f.compareDocumentPosition(t) & 4 && t.compareDocumentPosition(q) & 4
+      && t.querySelectorAll('a[href^="tel:+1"]').length === t.querySelectorAll("tbody tr").length && d.length === t.querySelectorAll("tbody tr").length
+      && [...d].every((x) => !x.open) && !b.querySelector("details.ha__more").open; }) : true);
+  check("the answer at 390 px: nothing wider than the screen, every link and number at least 44 px high", live ? await page.evaluate(() => {
+    document.querySelectorAll("#answer-body details").forEach((d) => (d.open = true));
+    const wide = document.documentElement.scrollWidth > innerWidth;
+    const low = [...document.querySelectorAll("#answer-body a, #answer-body summary")].filter((a) => a.getBoundingClientRect().height < 44);
+    document.querySelectorAll("#answer-body details").forEach((d) => (d.open = false));
+    return !wide && low.length === 0; }) : true);
   check("the page shows the author's work once", (await page.evaluate(() => (document.body.innerText.match(/works at Westminster Place/g) || []).length)) === 1);
   await page.evaluate(() => { const a = document.querySelector("#answer-body a"); a.addEventListener("click", (e) => e.preventDefault()); a.click(); a.click(); });
   await page.waitForTimeout(150);

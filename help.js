@@ -97,11 +97,11 @@
       ? "This is the whole answer. A short note with the full list attached comes to " + email + " by the end of " + r.dueBy + "."
       : "The answer comes to " + email + " by the end of " + r.dueBy + ": the records for these towns are being read again first.")
       + (r.told ? "" : " One thing did not work: the guide's mailbox was not told. To be sure of the email, write to hello@evanstonseniorcareguide.com and give the reference below.");
-    /* 30 Dec 2026: the answer starts with the same short summary as the emailed note (help-answer.mjs, note), then the whole list. */
-    if (r.answer) {
-      var lead = (r.answer.summary || []).map(function (t) { var p = document.createElement("p"); p.textContent = t; return p.outerHTML; }).join("");
-      $("answer-body").innerHTML = (lead ? '<div class="help__summary">' + lead + "</div>" : "") + r.answer.html;
-    } else { $("answer-body").hidden = true; }
+    /* 30 Dec 2026 (ACQ-2057): the answer is laid out in the order of the emailed list (help-answer.mjs, pageHtml): the
+       finding first, a short table with numbers that dial, the three questions, each place's record behind its name,
+       the rest folded away. */
+    if (r.answer) { $("answer-body").innerHTML = r.answer.html; }
+    else { $("answer-body").hidden = true; }
     $("answer-foot").textContent = "Your reference is " + r.reference + ". To add or change something, or to have your request deleted, write to hello@evanstonseniorcareguide.com and give it. In an emergency, call 911.";
     form.hidden = true;
     var box = $("help-answer"); box.hidden = false;
