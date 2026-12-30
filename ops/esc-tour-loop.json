@@ -53781,9 +53781,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJkGWoqiQW7mWGJNM",
-   "utc": "2026-12-30T01:42Z",
+   "utc": "2026-12-30T01:44Z",
    "since_utc": "2026-12-30T01:42Z",
-   "stock_ready_start": 68
+   "stock_ready_start": 68,
+   "productive_min": 2,
+   "time_s": {
+    "lab: nothing found": 153
+   },
+   "mark_utc": "2026-12-30T01:44:33Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -87597,9 +87602,28 @@
      "project": null,
      "result": "LENS first-request-24h, 30 Dec 2026 (cse_014eaiSbgjnvFqZ9CFxf4eA8). FACT, read today: Netlify, 24 h to 00:5xZ 30 Dec, browser class: /help/ 6 loads, help.js 10, /t/help-view beacon with the note fb-esn-1229 4 (the 29 Dec Facebook post is the only arrival note seen on the request page), /senior-living-prices/ 9, the price PDF 3, Evanston record pages 4-5 each. POST /api/find-help 3 (200): 15:34Z the marked test; 22:35Z and 22:36Z new. Gmail (guide's address): two help-request notices at those minutes, same outside sender, unread at the look: by every sign the first request a family sent throug…",
      "marker": null
+    },
+    "seller": {
+     "last_utc": "2026-12-30T01:44Z",
+     "run": "cse_014eaiSdJkGWoqiQW7mWGJNM",
+     "project": null,
+     "result": "Lab look, lens seller, 30 Dec 2026 (UTC; worker cse_014eaiSdJkGWoqiQW7mWGJNM). Question: the ask we have not made, with the relationships, pages and channels we have. SOURCES READ TODAY. Outside: buzzsprout.com, the Start With Occupancy episode on free referrals from local influencers (YMCA, clergy, barbers, clubs, realtors; ask = conversation first, then make referring easy: card with QR, one-page flyer, pre-written email; a contact rotation); web search results on how placement agencies win first clients (seniorhousingnews.com placement-agent piece, amadaseniorcare.com franchise marketing p…",
+     "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T01:44Z",
+     "run": "cse_014eaiSdJkGWoqiQW7mWGJNM",
+     "lens": "seller",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lab look, lens seller, 30 Dec 2026 (UTC; worker cse_014eaiSdJkGWoqiQW7mWGJNM). Question: the ask we have not made, with the relationships, pages and channels we have. SOURCES READ TODAY. Outside: buzzsprout.com, the Start With Occupancy episode on free referrals from local influencers (YMCA, clergy, barbers, clubs, realtors; ask = conversation first, then make referring easy: card with QR, one-page flyer, pre-written email; a contact rotation); web search results on how placement agencies win first clients (seniorhousingnews.com placement-agent piece, amadaseniorcare.com franchise marketing page, seniorliving.org): discharge planners and other professionals first, trust, follow-up systems; consumeraffairs.com and theseniorlist.com reviews of A Place for Mom: a call within about 10 minutes, about five communities, and the main complaint is the volume of calls after; communityresourcefinder.org listings of Evanston caregiver groups (Jan 2027 dates not posted). Records: ops/state.json action counts (638 emails, 67 replies, 53 email replies), the ledger (44 entries), research for seller, ask, business profile, referral card, forwardable, barber; ops/proposals/help-followups-movers-lawyers-2026-12-30.md; private rows recXxQMpOxxrjavnN, recxb0BJvVoGohsCK and recczAAau8nywkepd. Live site, curl today: /help/ and 11 choosing-family pages answer 200 and each links to /help/. CANDIDATES WEIGHED. (1) The ask to the offices that answered: bring /help/ to their families. Already prepared: 37 em-help follow-ups for 30 Dec and 4 Jan, the P3 price-sheet sentence, the NOTE-FOR-ADVISERS offers (29 Dec to 8 Jan). Adding to them would be a second message to the same desk, which the work orders rule out. (2) A pre-written paragraph a desk can forward to a family (the podcast's 'make referring easy'). This is a variant of (1) in texts that are already checked. There is no evidence that forwarding effort is what stops a desk; read it from the em-help tags instead (+14 days). Not built. (3) In-person influencers (barbers, clergy, clubs): needs a person on the ground, which is the owner's hands; congregations and clubs are used up by email (stock used_up 25 Dec / 17 Dec). (4) A competitor's first contact (a call within minutes): the guide's offer is the reverse (no calls), and the complaint in the reviews confirms that is the right difference. Nothing to change before the first 25 to 50 genuine /help/ openings are read (his review rule). (5) Bought searches, the other towns' pages, the neighbourhood network, the press essay: each already has its line in rows recxb0BJvVoGohsCK and recczAAau8nywkepd; nothing new to add here. Verdict: empty sprint. The seller's asks we have not made are already stocked for 30 Dec to 8 Jan, or have their line in the rows named above. The next evidence is the em-help tagged openings (read +14 days from send) and the first /help/ counts in the scoreboard's daily rows."
+    },
     {
      "utc": "2026-12-30T00:56Z",
      "run": "cse_014eaiSbgjnvFqZ9CFxf4eA8",
@@ -88326,18 +88350,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lab look, competitors lens, 26 Dec 2026, about 22:50Z (cse_014eaiSdBPkdUxWcgiu3UtRP). Question of my own inside the lens, from the launch payload's Search Console rows (23 Nov to 20 Dec): the local decision query with the most impressions is \"assisted living cost evanston il\", with 47 impressions at position 72.9; /assisted-living-evanston/ has 313 impressions at 72.7. FACT, web search today: the top results are directories (seniorliving.org, caring.com, seniorly.com, aplaceformom.com, a pages.dev aggregator). Each gives an Evanston average or starting price with its own method (from $3,930 to $5,917 a month), then a community list with a \"starting at\" price and a call or tour button. FACT, main today: /assisted-living-evanston/ and /guides/assisted-living-cost-illinois/ already give the sourced CareScout 2025 Illinois median ($6,219) and say that CareScout has no Evanston median, in the title and the meta description. What they have that the guide lacks: per-community starting prices and a ranked list. NOT FOR US: ranking or recommending communities is outside the limits, as are Westminster Place prices. A \"local average\" built from directory figures would be a figure without an official source. Verdict: empty. Every practice that fits the limits is already live. Reopen when: Search Console shows the cost page climbing into the top 20 without clicks (then the snippet is the problem), or an official source publishes an Evanston or Cook County figure."
-    },
-    {
-     "utc": "2026-12-26T21:59Z",
-     "run": "cse_014eaiSfC21pXGtrBYmBu4rS",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LENS assets, 26 Dec 2026 22:1xZ. Records read this session: the fire payload's Search Console rows (read 23 Dec, period 23 Nov-20 Dec, pages and queries with 3+ impressions); main's build-guides.py (192 guides, searched for a home-care-agency reporting page); drafts DEMAND.md Open (2 topics); completed tasks ACQ-1632/1640/1644/1650/1657/1658 (title passes #492 and #497); lessons 'title click'; the live title and description of six pages fetched today (curl, evanstonseniorcareguide.com). Candidates weighed: (1) a third title/description pass on the pages in the first ten with 20+ impressions and no click that the two passes did not touch: unsafe-driving (50 at 5.9), night staffing (30 at 7.1), camera in room (28 at 8.8), bed-hold (28 at 6.5), incontinence supplies (26 at 8.7), hospice in assisted living (23 at 9.3). Their live titles already ask the searcher's question and the descriptions give the answer first; no query on file with 3+ impressions points at a wording they lack. A change now would be a rewording without evidence and would blur the 28-day read of #492/#497. Not taken. (2) 'home care agency reporting' (22 impressions near 80): the page exists on main since 24 Dec (ACQ-1613); its first read is ahead. Not taken. (3) a printable or bundle from these statewide pages: they are not pages where Evanston families choose (THE CONSTRAINT); PRINTABLES waits on owner line C. Not taken. Verdict: nothing built. Worthwhile when the 28-day read of #492/#497 shows title changes moving clicks (then the six pages above are the next pass), or a Search Console read shows a query for one of them that its title lacks."
     }
    ],
    "lenses": [
@@ -88508,9 +88520,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 5,
-    "empty_minutes": 3,
-    "last_utc": "2026-12-30T00:56Z",
+    "empty_streak": 6,
+    "empty_minutes": 4,
+    "last_utc": "2026-12-30T01:44Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
