@@ -862,25 +862,6 @@
    "not_before_utc": "2026-12-31T15:00Z",
    "waiting_for": "#603 merged into main (both #603 and #606 are open; #606 is mergeable with main as it stands, its only collision is with #603's change to the same Lincolnwood Place page). A cut from today's main would carry the same collision, so the re-cut is made from main once #603 is in it.",
    "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
-  },
-  {
-   "id": "ACQ-2064",
-   "task": "THE REST OF THE FAMILY'S JOURNEY, LOOKED AT ONCE ON A PHONE AND ON A DESKTOP, FOR DEFECTS (private row reck8tWqMN0nMi82m point 1; follows ACQ-2059, which opened one assessment path at 390 px only). On a local build of main: (1) every result path of the assessment that ACQ-2059 did not open (the paths that end in assisted living, memory care, independent living and the mixed or unsure answers), each at 390x844 and 1280x800; (2) /help/ at 1280x800 from the first choice to the answer, for a memory-care choice and an assisted-living choice with a cost range; (3) the home page's first screen at both sizes. For each screen: the most important thing understood in 15 seconds, one clear next step, nothing cut off, overlapping, unreadable or broken, links and phone links that work. A DEFECT (broken layout, wrong or dead link, text that contradicts the page's own data, a step a family cannot complete) is repaired at once in one review pull request against main with its reader check. Wording or layout that works is named as passing and left alone: the hold of task ACQ-515 on the assessment and the tour form stands, and nothing outside the worker's limits is touched.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "conversion:journey-look-all-paths-desktop-20261230",
-   "evidence": "private row reck8tWqMN0nMi82m (30 Dec 2026); ACQ-2059 result and lesson (30 Dec 2026): one assessment path opened, 390 px only; host totals 29-30 Dec: the request page opened 11 times with two submissions",
-   "expected_tour_acquisition_value": "A family that reaches any result or the request page on either device can complete the next step; a defect found there costs requests from the one channel that has brought one.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the result names every screen and size looked at as passing or as a defect with its pull request; screenshots are not committed",
-   "score": 4.5,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-30T16:17Z"
   }
  ],
  "completed": [
@@ -53196,6 +53177,39 @@
    },
    "done_utc": "2026-12-30T16:13Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-2064",
+   "task": "THE REST OF THE FAMILY'S JOURNEY, LOOKED AT ONCE ON A PHONE AND ON A DESKTOP, FOR DEFECTS (private row reck8tWqMN0nMi82m point 1; follows ACQ-2059, which opened one assessment path at 390 px only). On a local build of main: (1) every result path of the assessment that ACQ-2059 did not open (the paths that end in assisted living, memory care, independent living and the mixed or unsure answers), each at 390x844 and 1280x800; (2) /help/ at 1280x800 from the first choice to the answer, for a memory-care choice and an assisted-living choice with a cost range; (3) the home page's first screen at both sizes. For each screen: the most important thing understood in 15 seconds, one clear next step, nothing cut off, overlapping, unreadable or broken, links and phone links that work. A DEFECT (broken layout, wrong or dead link, text that contradicts the page's own data, a step a family cannot complete) is repaired at once in one review pull request against main with its reader check. Wording or layout that works is named as passing and left alone: the hold of task ACQ-515 on the assessment and the tour form stands, and nothing outside the worker's limits is touched.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:journey-look-all-paths-desktop-20261230",
+   "evidence": "private row reck8tWqMN0nMi82m (30 Dec 2026); ACQ-2059 result and lesson (30 Dec 2026): one assessment path opened, 390 px only; host totals 29-30 Dec: the request page opened 11 times with two submissions",
+   "expected_tour_acquisition_value": "A family that reaches any result or the request page on either device can complete the next step; a defect found there costs requests from the one channel that has brought one.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the result names every screen and size looked at as passing or as a defect with its pull request; screenshots are not committed",
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-30T16:17Z",
+   "result": "Looked at once on a local build of main 0dd81a6 (served _dist; pictures in the session's scratchpad, not committed), at 390x844 and 1280x800. ASSESSMENT RESULTS, eight answer paths: assisted living (two paths), memory care (two), independent living (house-only and a mixed light-needs path), short-term rehabilitation and skilled nursing. All PASSING at both sizes: no page wider than the screen, no clipped box, no script error; the care type and one line on it come first, then the two buttons; every in-page target (costs, plan-visit, evaluating, paying-nav, tour) exists, every local link resolves in _dist, and the two outside links answer 200. The request-page link appears only on the assisted-living and memory-care results, which are the only kinds /help/ covers: correct, not a gap. HOME first screen and /help/ before the form, both sizes: PASSING (one primary button, the three promises, the disclosure once; nothing wider than the screen). The /help/ answer at both sizes was already covered by #609's release check (six pictures), so it was not repeated. No defect, so no pull request: nothing changed for its own sake, and the hold of ACQ-515 on the assessment stands.",
+   "verdicts": {
+    "assessment results (8 paths) 390+1280": "passing",
+    "home first screen 390+1280": "passing",
+    "/help/ before form 390+1280": "passing",
+    "/help/ answer": "covered by #609 release check"
+   },
+   "lesson": "With this look and ACQ-2059 together, every screen a family reaches before a request has been looked at on a phone and a desktop; the next look is earned only by a change to one of them or by a measured drop between steps.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ACQ-2064 result; main 0dd81a6"
+   },
+   "done_utc": "2026-12-30T16:20Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -53206,7 +53220,7 @@
   "picked": "ACQ-2056 done, ACQ-2057 done, ACQ-2058 done, ACQ-2059 done, ACQ-2060 done, ACQ-2061 done, ACQ-2062 done, ACQ-2063 done; PJ15 and PJ22 steps",
   "why": "Worked: request-for-help note and list v2 (#608), the page's answer in the list's order (#609), /help/ first sentence (#610) and email hint (#611), each reader-verified; memory-care and cost posts and a Facebook Page kit stocked; local advisers read (private row); a family counted once; stopped: context-full; resume: next session continues"
  },
- "last_verified_action": "ACQ-2063 done 2026-12-30T16:13Z: PR #611 (branch claude/help-email-hint-20261230, on top of #610). The hint under the email field of /help/ now says: the answer shows on the page at once and a…",
+ "last_verified_action": "ACQ-2064 done 2026-12-30T16:20Z: Looked at once on a local build of main 0dd81a6 (served _dist; pictures in the session's scratchpad, not committed), at 390x844 and 1280x800. ASSESSMENT RESULT…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54322,13 +54336,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScrbuQ8aQ4C8k1Pfex",
-   "utc": "2026-12-30T16:17Z",
+   "utc": "2026-12-30T16:20Z",
    "since_utc": "2026-12-30T16:16Z",
    "stock_ready_start": 85,
    "time_s": {
-    "planning": 100
+    "planning": 100,
+    "tasks": 181
    },
-   "mark_utc": "2026-12-30T16:17:40Z"
+   "mark_utc": "2026-12-30T16:20:41Z",
+   "productive_min": 4,
+   "deliverables": [
+    "audit:ACQ-2064 result; main 0dd81a6"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
