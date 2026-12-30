@@ -864,24 +864,6 @@
    "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
   },
   {
-   "id": "ACQ-2065",
-   "task": "BEFORE 1 JANUARY 2027: THE MONTHS OF MEDICAID COVERAGE BEFORE AN APPLICATION. Two live guides quote HFS 591, 'you may qualify for medical benefits to cover up to three months before the month you apply' (build-guides.py: the incontinence-supplies guide, added in package #607, and one older guide near line 10263; search the whole source for 'three months before'). The new-year guide quotes HFS's page on the federal changes: 'Beginning January 2027, Medicaid will only provide two months of retroactive coverage to eligible people at application instead of three months.' Both are word for word from their sources today, and from 1 January the first misleads when it stands alone. In every place that gives the three months: add HFS's sentence on January 2027 beside it, word for word with its link, and say plainly which applies to an application made in January or later; read HFS's page again that hour for anything it says about who gets one month. One pull request with its reader check, in the cut of 31 December, so that it is live before 1 January.",
-   "workstream": "acquisition",
-   "lane": "accuracy",
-   "source": "followup",
-   "key": "medicaid-lookback-2027-20261230",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "merge review of #607, 30 Dec 2026 (review comment 8226173723): both quotations matched their sources by a fetch of that hour",
-   "expected_tour_acquisition_value": "A family that applies in January is not told a rule that ended in December.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "the pull request is in the cut of 31 Dec 2026 with its reader check; a search of the built site for 'three months before' finds no place without the January 2027 sentence beside it",
-   "found_utc": "2026-12-30T16:03Z"
-  },
-  {
    "id": "ACQ-2066",
    "task": "THREE TEXTS A FAMILY SEES, SECOND PASS (from the merge review of #608 to #611, the phone's first screens looked at). Wording and layout only; the form's fields, the consent sentence, the stored consent statement and the privacy notice stay as they are. (1) THE FINDING NAMES WHAT IT COUNTS. On /help/ and in the list the finding says 'One of the seven posts a starting price inside your range' and the reader then has to find the mark, on a phone up to three screens down. Let finding() name the one or two places inside the range with their prices, by the note's own rule and nothing wider: at most two, and none named when one of them is Westminster Place or a place marked same_operator (then the count alone, as now). No order of the table changes. (2) THE FIRST PARAGRAPH OF /help/ is one sentence of 62 words with a condition in its middle. Say it in two or three short sentences a person takes in at a glance: what to do (five short questions and an email address), what shows (every licensed place that fits, with its phone number, its posted starting price and the State's record), and when (on the page at once; by email by the end of the next working day in the rare hour when a record is being read again). Every statement stays true of what the function does. (3) THE ONE LATER MESSAGE (followUpText) has 83 words before its signature and reads like a form ('This is it.'). Bring it inside the note's own limits (NOTE_WORDS) with one question, in the note's voice; keep that it is the one message agreed to, that nothing else is sent unless they reply, that a reply goes to no community, and the default line. Extend tools/test_find_help.mjs for all three; one pull request with its release check, pictures at 390 by 844 in the check.",
    "workstream": "acquisition",
@@ -53246,6 +53228,55 @@
    },
    "done_utc": "2026-12-30T16:20Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-2067",
+   "task": "Verify the corrections to incontinence-supplies-medicare-medicaid-illinois (commit a61b791 on claude/retro-coverage-2027-20261230): the added paragraph on HFS's January 2027 two-month retroactive coverage",
+   "workstream": "acquisition",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:incontinence-supplies-medicare-medicaid-illinois:a61b791",
+   "priority": 1,
+   "evidence": "commit a61b791 (ACQ-2065)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "independent reader agent inside the session",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-30T16:49Z",
+   "result": "Reader agent (fresh context) checked commit a61b791 in incontinence-supplies-medicare-medicaid-illinois. The checker found 20 of 20 quotations; the HFS FAQ sentence on two months from January 2027 is word for word and has the same scope (all Illinois Medicaid customers, at application); the 'does not say' sentence still holds; the new link answers 200. Packet line: Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md"
+   },
+   "done_utc": "2026-12-30T16:52Z"
+  },
+  {
+   "id": "ACQ-2065",
+   "task": "BEFORE 1 JANUARY 2027: THE MONTHS OF MEDICAID COVERAGE BEFORE AN APPLICATION. Two live guides quote HFS 591, 'you may qualify for medical benefits to cover up to three months before the month you apply' (build-guides.py: the incontinence-supplies guide, added in package #607, and one older guide near line 10263; search the whole source for 'three months before'). The new-year guide quotes HFS's page on the federal changes: 'Beginning January 2027, Medicaid will only provide two months of retroactive coverage to eligible people at application instead of three months.' Both are word for word from their sources today, and from 1 January the first misleads when it stands alone. In every place that gives the three months: add HFS's sentence on January 2027 beside it, word for word with its link, and say plainly which applies to an application made in January or later; read HFS's page again that hour for anything it says about who gets one month. One pull request with its reader check, in the cut of 31 December, so that it is live before 1 January.",
+   "workstream": "acquisition",
+   "lane": "accuracy",
+   "source": "followup",
+   "key": "medicaid-lookback-2027-20261230",
+   "priority": 1,
+   "status": "done",
+   "evidence": "merge review of #607, 30 Dec 2026 (review comment 8226173723): both quotations matched their sources by a fetch of that hour",
+   "expected_tour_acquisition_value": "A family that applies in January is not told a rule that ended in December.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "the pull request is in the cut of 31 Dec 2026 with its reader check; a search of the built site for 'three months before' finds no place without the January 2027 sentence beside it",
+   "found_utc": "2026-12-30T16:03Z",
+   "result": "PR #612 (claude/retro-coverage-2027-20261230, commit a61b791). In the built site, only the incontinence-supplies guide gave HFS 591's three months without the January 2027 sentence. The pending-nursing-home guide (the older one near line 10263), the prepaid-funeral guide (two places) and the long-term-care guide already had it. Added HFS's sentence 'Beginning January 2027, Medicaid will only provide two months of retroactive coverage to eligible people at application instead of three months.' word for word with its link, plus what applies from January and what HFS does not say. HFS's page was read again at 16:4xZ and says nothing about a one-month case. Checks: test.js 862/862, check-guides 14740/0, quotecheck 20/20; citations had 18 dead, all 403/429 on unrelated sites, and the new link answered 200; mobile-nav SKIPPED. Reader check: Corrections verified (ACQ-2067). It enters the package cut of 31 Dec.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "612"
+   },
+   "sources": [
+    "https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html",
+    "https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs591.html"
+   ],
+   "done_utc": "2026-12-30T16:52Z"
   }
  ],
  "blocked": [],
@@ -53256,7 +53287,7 @@
   "picked": "ACQ-2064 done",
   "why": "Worked: journey checked at 390 and 1280 (all passing), seekers lab look empty; stopped: no-worthwhile-work; resume: Search Console read 30 Dec 18:41Z"
  },
- "last_verified_action": "ACQ-2064 done 2026-12-30T16:20Z: Looked at once on a local build of main 0dd81a6 (served _dist; pictures in the session's scratchpad, not committed), at 390x844 and 1280x800. ASSESSMENT RESULT…",
+ "last_verified_action": "ACQ-2065 done 2026-12-30T16:52Z: PR #612 (claude/retro-coverage-2027-20261230, commit a61b791). In the built site, only the incontinence-supplies guide gave HFS 591's three months without the …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54372,9 +54403,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSedG2iFLReezb4pdbQ",
-   "utc": "2026-12-30T16:42Z",
+   "utc": "2026-12-30T16:52Z",
    "since_utc": "2026-12-30T16:42Z",
-   "stock_ready_start": 59
+   "stock_ready_start": 59,
+   "current": {
+    "what": "ACQ-2066",
+    "since_utc": "2026-12-30T16:49Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md",
+    "pr:612"
+   ],
+   "time_s": {
+    "tasks": 616
+   },
+   "mark_utc": "2026-12-30T16:52:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -67128,9 +67171,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     601
+     601,
+     612
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T13:32Z",
     "last_plan_result": "30 Dec 13:3xZ on main d29902f (first technical pass since #591's 24 pages): test.js 862/862, check-guides.js 14,740/14,740; check-citations.sh 828 citations, 15 flagged are 403 refusals of this reader (acl.gov, dol.gov, medicaid.gov, nssc.org, two townships, one community), no 404; live crawl 224 s…",
