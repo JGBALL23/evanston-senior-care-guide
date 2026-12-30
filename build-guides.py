@@ -17490,8 +17490,11 @@ GUIDES = [
                 "says: &ldquo;If possible, you should not pay your medical bills "
                 "until you learn whether you qualify for medical benefits. Tell your "
                 "medical providers that you have applied for HFS medical "
-                "benefits.&rdquo; It does not say whether supplies already bought "
-                "at a store are paid back.</p>",
+                "benefits.&rdquo; And: &ldquo;If you have medical expenses during "
+                "any of the three months before the month you apply, be sure to "
+                "tell your caseworker about them. Payment may be made for covered "
+                "medical bills if you qualify.&rdquo; It does not say whether "
+                "supplies already bought at a store are paid back.</p>",
             ]),
             ("If your parent lives in a nursing home or Supportive Living", [
                 "<p>For nursing home residents whose Illinois Medicaid is billed to "
@@ -29385,7 +29388,7 @@ GUIDES = [
     },
     {
         "slug": "new-year-changes-older-parents-illinois",
-        "reviewed": "2026-12-30",
+        "reviewed": "2026-12-28",
         "listed": "2026-12-19",
         "bridge": ("A list of new figures tells you what changes on 1 January; it "
                    "does not tell you which kind of care your parent needs now."),
@@ -29448,14 +29451,24 @@ GUIDES = [
                 "Plan, you may be charged copayments during the first 20 "
                 "days.&rdquo; These amounts are for a covered skilled nursing "
                 "stay. The page says: &ldquo;Medicare covers certain daily SNF "
-                "services on a short-term basis.&rdquo; It covers them only if "
-                "conditions are met, "
-                "among them a &ldquo;qualifying inpatient hospital stay&rdquo; of "
-                "at least 3 days in a row, entering the facility generally within "
-                "30 days of leaving the hospital, and a doctor&rsquo;s decision "
-                "that your parent needs daily skilled care. The page gives no "
-                "Medicare amount for a nursing home stay that does not meet "
-                "them.</li>"
+                "services on a short-term basis.&rdquo; Under Original Medicare, "
+                "a stay is covered only if conditions are met, among them a "
+                "&ldquo;qualifying inpatient hospital stay&rdquo; of at least 3 "
+                "days in a row (time under observation or in the emergency room "
+                "before admission does not count), entering the facility "
+                "generally within 30 days of leaving the hospital, and a decision "
+                "by your parent&rsquo;s doctor or other health care provider that "
+                "daily skilled care is needed. The same page says the 3-day stay "
+                "may not be needed if the doctor participates in an Accountable "
+                "Care Organization approved for a &ldquo;Skilled Nursing Facility "
+                "3-Day Rule Waiver&rdquo;, and that &ldquo;Medicare Advantage "
+                "Plans may also waive the 3-day minimum inpatient hospital "
+                "stay&rdquo;, so a parent in a plan should ask the plan. Without "
+                "a qualifying stay, it says to ask whether care in other settings, "
+                "such as home health care, or other programs, such as Medicaid or "
+                "veterans&rsquo; benefits, can help. The page gives no Medicare "
+                "amount for a nursing home stay that does not meet these "
+                "conditions.</li>"
                 "</ul>",
             ]),
             ("Help with Medicare costs", [
