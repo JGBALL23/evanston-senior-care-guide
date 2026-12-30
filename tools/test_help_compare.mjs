@@ -106,12 +106,26 @@ else {
   const longest = [...full].sort((a, b) => len(b) - len(a)).slice(0, 5).map((p) => p.name);
   const wide = C.sheet(all, longest, P4, day, T);
   const found = C.sheet({ care: "unsure", towns: ["Evanston", "Glenview"], when: "soon", budget: "unsure", pay: ["own"], followUp: false }, ["The Mather", "Trulee Evanston", "Westminster Place", "Emerald Place", "Arbor Terrace Glenview"], P4, day, T);
-  for (const [label, s] of [["five places, four points, the longest cells", wide], ["five places, four points, the release check's set", found], ["two places, four points", C.sheet(req, ev.slice(0, 2), ["price", "license", "inspection", "contact"], day, T)]]) {
-    const page = await browser.newPage(); await page.setContent(C.html(s), { waitUntil: "load" });
+  /* Every set of four points on the widest five-place sets: the five longest, the sets the release check found. */
+  const A5 = ["Emerald Place", "Trulee Evanston", "Arbor Terrace Highland Park", "The Carrington at Lincolnwood", "Vi at The Glen"];
+  const B5 = ["Emerald Place", "Lincolnwood Place", "The Carrington at Lincolnwood", "Montclair Senior Living and Memory Care", "The Wellshire Morton Grove"];
+  const fours = sets.filter((x) => x.length === 4);
+  const fives = [longest, found.cols.map((p) => p.name), A5, B5];
+  let printed = 0, over = [], minZoom = 1;
+  for (const names of fives) for (const pts of fours) {
+    const s = C.sheet(all, names, pts, day, T), page = await browser.newPage();
+    await page.setContent(C.html(s), { waitUntil: "load" });
+    const z = await C.fit(page, s.cols.length); minZoom = Math.min(minZoom, z);
     const buf = await page.pdf({ format: "Letter", printBackground: true, preferCSSPageSize: true });
-    check(`one page as a PDF: ${label}`, (buf.toString("latin1").match(/\/Type\s*\/Page\b/g) || []).length === 1);
+    const pages = (buf.toString("latin1").match(/\/Type\s*\/Page\b/g) || []).length; printed++;
+    if (pages !== 1 || z <= C.FIT_MIN) over.push(`${names[0]}.. ${pts.join(",")}: ${pages} pages, zoom ${z}`);
     await page.close();
   }
+  check(`one page as a PDF: ${fives.length} widest five-place sets on every set of four points, scaled no lower than ${C.FIT_MIN}`, printed === fives.length * fours.length && over.length === 0, `smallest zoom ${minZoom}; ` + over.slice(0, 3).join(" | "));
+  { const s = C.sheet(req, ev.slice(0, 2), ["price", "license", "inspection", "contact"], day, T), page = await browser.newPage();
+    await page.setContent(C.html(s), { waitUntil: "load" }); const z = await C.fit(page, 2);
+    const buf = await page.pdf({ format: "Letter", printBackground: true, preferCSSPageSize: true });
+    check("one page as a PDF: two places, four points, at full size", (buf.toString("latin1").match(/\/Type\s*\/Page\b/g) || []).length === 1 && z === 1); await page.close(); }
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true }); const page = await ctx.newPage();
   await page.setContent(C.html(wide), { waitUntil: "load" });
   check("at 390 px nothing is wider than the screen, and each value names its place", await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth

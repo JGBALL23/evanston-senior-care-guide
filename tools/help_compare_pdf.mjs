@@ -166,6 +166,22 @@ tbody td::before{content:attr(data-place);display:block;font-weight:700;color:#1
 </body></html>`;
 }
 
+/* ONE PAGE (release check of ACQ-2071): the sheet is measured at the printed page's own width and, when it would run
+   over, scaled down as a whole until it fits; never below FIT_MIN, and the test holds every sheet it prints above it. */
+export const FIT_MIN = 0.72;
+export async function fit(page, cols) {
+  await page.emulateMedia({ media: "print" });
+  const land = cols > 3, m = land ? [0.7, 0.5, 0.6] : [0.85, 0.62, 0.75];
+  const w = Math.floor(((land ? 11 : 8.5) - 2 * m[1]) * 96), h = Math.floor(((land ? 8.5 : 11) - m[0] - m[2]) * 96) - 4;
+  await page.setViewportSize({ width: w, height: h });
+  return page.evaluate(({ h, min }) => {
+    document.body.style.zoom = "1";
+    const need = document.documentElement.scrollHeight, z = need > h ? Math.max(min, Math.floor((h / need) * 100) / 100) : 1;
+    document.body.style.zoom = String(z);
+    return z;
+  }, { h, min: FIT_MIN });
+}
+
 const chicagoToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
 if (process.argv[1] && process.argv[1].endsWith("help_compare_pdf.mjs")) {
   const [codes, names, points] = process.argv.slice(2, 5);
@@ -180,6 +196,7 @@ if (process.argv[1] && process.argv[1].endsWith("help_compare_pdf.mjs")) {
   }
   fs.mkdirSync(outdir, { recursive: true });
   const out = path.join(outdir, s.file);
-  await pdf(s.b, out, html(s));
-  console.log(JSON.stringify({ wrote: out, places: s.cols.map((p) => p.name), points: s.rows.map((r) => r.k) }));
+  let zoom = 1;
+  await pdf(s.b, out, html(s), async (page) => { zoom = await fit(page, s.cols.length); });
+  console.log(JSON.stringify({ wrote: out, zoom, places: s.cols.map((p) => p.name), points: s.rows.map((r) => r.k) }));
 }

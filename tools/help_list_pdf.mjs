@@ -182,8 +182,9 @@ td.ph{vertical-align:middle;white-space:nowrap;font-size:11.5pt}a{color:#00675f;
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(b.subject)}</title><meta name="author" content="Evanston Senior Care Guide"><style>${opt.nofonts ? "" : fonts()}${css}</style></head><body>${P.join("\n")}</body></html>`;
 }
 
-/* doc: the HTML to print (the list by default; tools/help_compare_pdf.mjs passes its sheet). */
-export async function pdf(b, out, doc = html(b)) {
+/* doc: the HTML to print (the list by default; tools/help_compare_pdf.mjs passes its sheet, and prepare, which fits it
+   to one page before it is printed). */
+export async function pdf(b, out, doc = html(b), prepare = null) {
   const { chromium } = createRequire(import.meta.url)("playwright");
   /* The site's own mark (favicon-180.png), drawn at 22 px in the header. */
   const mark = "data:image/png;base64," + fs.readFileSync(path.join(ROOT, "favicon-180.png")).toString("base64");
@@ -194,6 +195,7 @@ export async function pdf(b, out, doc = html(b)) {
   const footer = `${face}<div style="width:100%;${font}"><div style="margin:0 0.62in;border-top:1px solid #cfd8dc;padding-top:7px;display:flex;justify-content:space-between"><span style="color:#00675f">Evanston Senior Care Guide</span><span style="color:#405b68"><span class="pageNumber"></span> / <span class="totalPages"></span></span></div></div>`;
   const browser = await chromium.launch(); const page = await browser.newPage();
   await page.setContent(doc, { waitUntil: "load" }); await page.evaluate(() => document.fonts.ready);
+  if (prepare) await prepare(page);
   await page.pdf({ path: out, format: "Letter", printBackground: true, preferCSSPageSize: true, tagged: true, displayHeaderFooter: true, headerTemplate: header, footerTemplate: footer });
   await browser.close();
 }
