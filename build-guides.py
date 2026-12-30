@@ -29389,6 +29389,8 @@ GUIDES = [
     {
         "slug": "new-year-changes-older-parents-illinois",
         "reviewed": "2026-12-28",
+        "figures_except": ("the Illinois Department on Aging&rsquo;s figures, "
+                           "read on 19 December 2026"),
         "listed": "2026-12-19",
         "bridge": ("A list of new figures tells you what changes on 1 January; it "
                    "does not tell you which kind of care your parent needs now."),
@@ -29474,9 +29476,11 @@ GUIDES = [
             ("Help with Medicare costs", [
                 "<ul>"
                 "<li><strong>Extra Help with drug costs:</strong> for a parent who "
-                "qualifies for Extra Help, in whatever Medicare drug plan they "
-                "have, Medicare.gov lists for 2027 a $0 plan premium and a $0 plan "
-                "deductible, and, at the plan&rsquo;s participating pharmacies, up "
+                "qualifies for Extra Help, Medicare.gov lists for 2027 a $0 plan "
+                "premium and a $0 plan deductible (the page does not say whether "
+                "this holds in every drug plan, so check the premium with the plan "
+                "your parent chooses), and, at the plan&rsquo;s participating "
+                "pharmacies, up "
                 "to $5.80 for each generic drug and up to $14.40 for each "
                 "brand-name drug. Once total drug costs reach $2,400, the parent "
                 "pays $0 for each covered drug, and a parent who also has full "
@@ -29570,8 +29574,9 @@ GUIDES = [
                 "referral as directing a resident to a provider the establishment "
                 "has no contract with. Because the rule is in the Assisted Living "
                 "and Shared Housing Act, it covers assisted living and shared "
-                "housing establishments; the same Act adds a like rule for "
-                "Community Living Facilities and life care facilities. It also "
+                "housing establishments; Public Act 104-0666 also adds a like rule "
+                "to the Community Living Facilities Licensing Act and the Life Care "
+                "Facilities Act. It also "
                 "says: &ldquo;The establishment shall provide the flyer to any "
                 "resident who is referred to home care services or who requests a "
                 "referral for home care services.&rdquo; What this means when a "
