@@ -53396,10 +53396,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-30T17:51Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make payload with the 23 Dec Search Console read)",
-  "picked": "ACQ-2069 done; ACQ-2071 done; ACQ-2070 waiting_on_owner",
-  "why": "Worked: #600 second check READY, comparison sheet PR #615 passes, invitation PR #614 waits on one wording choice; stopped: context-full; resume: next session"
+  "utc": "2026-12-30T17:55Z",
+  "event": "Make controller: completion of cse_014eaiSbJZJJTZMdX13JoJqg",
+  "picked": "none",
+  "why": "Worked: planned technical (clean live crawl) and demand (topics covered), +0; experiments sprint empty; stopped: no-worthwhile-work; resume: next Search Console read or 31 Dec X03 read"
  },
  "last_verified_action": "ACQ-2071 done 2026-12-30T17:50Z: PR #615 (review only; head 1d39e15c, cut from main e9ff1689, not stacked on #614): tools/help_compare_pdf.mjs makes one page setting 2 to 5 places of one answe…",
  "last_stop": {
@@ -54515,23 +54515,211 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeKt1nUHtH2U3LegsS",
-   "utc": "2026-12-30T17:54Z",
-   "since_utc": "2026-12-30T17:52Z",
-   "stock_ready_start": 69,
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-30T17:53Z"
-   },
-   "time_s": {
-    "planning": 142
-   },
-   "mark_utc": "2026-12-30T17:54:22Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeKt1nUHtH2U3LegsS",
+    "start_utc": "2026-12-30T17:52Z",
+    "end_utc": "2026-12-30T17:55Z",
+    "launch": "completion of cse_014eaiSbJZJJTZMdX13JoJqg",
+    "time_by_kind": {
+     "planning": 2,
+     "lab: nothing found": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 16,
+     "chars": 84166,
+     "status_calls": 1,
+     "status_chars": 49496,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 5857
+    },
+    "outcome": "Worked: planned technical (clean live crawl) and demand (topics covered), +0; experiments sprint empty; stopped: no-worthwhile-work; resume: next Search Console read or 31 Dec X03 read",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-30T18:44Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 27.0,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "class": "searched-nothing",
+    "stop": {
+     "reconsidered": "The constraint is demand: 212 qualified visitors in 28 days but 0 inquiries and 5 tour-form views; search brings 50, and searches of families choosing near Evanston sit at about position 75 with no click. I weighed a new demand topic (the stored Search Console list is covered by live guides), a technical defect hunt (live crawl clean), more operator email stock (592 sent so far, 11 referral visits, 0 inquiries), and a new test version (none due before the 31 Dec and next Search Console reads).",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE and PAYER-PAGES each read on a Search Console read whose period ends after 27 Dec; the latest stored read ends 22 Dec. HOME-CARE-STATE-LIST waits for 1 J…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "43 items are already stocked for 31 Dec and 25 for 4-5 Jan; the classes left are listed as used up after giving nothing, and 592 sends have produced 0 inquiries, so more of the same kind would not move the constraint to…"
+      },
+      "project discovery": {
+       "basis": "needs-evidence",
+       "why": "This session's experiments sprint was empty: X03 reads on 31 Dec, X06 on 4 Jan, and the Search Console tests need the next read. A next version before those numbers would be a guess."
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "Build and publish were planned at 17:06Z and distribution and partnerships earlier today, each +0, and no record has moved since (no merge, no read, no reply). Technical and demand were planned this session: +0, on a cl…"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "The frontier is not due (991 questions explored, 0 open), and the fallback avenues were swept by earlier sessions today on the same records."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the inquiries would need local choosing searches ranking on page one, since search is the channel that grows (50 visits against 2 the month before). That depends on the town and record pages live since 28-30 Dec being crawled, and on the decisions held in the private table, row recXxQMpOxxrjavnN.",
+      "next_best": "The next Search Console read (a period ending after 27 Dec): compare the town and record pages, then build the next version of whichever page is winning. X03's read on 31 Dec.",
+      "worthwhile_when": "A Search Console read dated after 27 Dec arrives, #602 or another open PR merges, a tour request or organisation reply comes in, or 31 Dec 12:00Z (X03 read and the stock day)."
+     }
+    },
+    "lean": {
+     "first_status": true,
+     "first_status_chars": 49496,
+     "parts": [
+      "constraint",
+      "fallback",
+      "lab",
+      "lessons",
+      "methods",
+      "rules",
+      "strategy"
+     ],
+     "records_moved": [],
+     "stop_by_reference": false,
+     "by_cmd": {
+      "status": [
+       1,
+       49496
+      ],
+      "part lab": [
+       1,
+       10724
+      ],
+      "plan": [
+       2,
+       9346
+      ],
+      "annex keep": [
+       1,
+       5912
+      ],
+      "stop-template": [
+       1,
+       4715
+      ],
+      "outcomes": [
+       1,
+       2416
+      ],
+      "project-discover": [
+       1,
+       631
+      ],
+      "lock": [
+       2,
+       339
+      ],
+      "plan-done": [
+       2,
+       239
+      ],
+      "start": [
+       3,
+       186
+      ]
+     }
+    },
+    "considered": "technical: crawl 224+256 URLs clean, +0; demand: 119 stored queries all covered, +0; build/publish/distribution/partnerships: planned earlier today +0, no record moved; experiments lens: empty, none due; plays: wait on Search Console read after 27 Dec, #602 merge, 1 Jan; stock: 68 stocked, classes used up; frontier not due",
+    "resume_when": "A Search Console read with a period ending after 27 Dec, a merge of #602 or another open PR, a tour request or reply, or 31 Dec 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-30T17:55Z",
+      "run": "cse_014eaiSeKt1nUHtH2U3LegsS",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "experiments",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "competitors"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 69,
+     "ready_end": 69,
+     "target": 384,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 17,
+     "empty_minutes": 6,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: LOCAL-INTENT, next step: Worker: #591 is live (merged 30 Dec 2026 00:30Z, deployed 01:32Z: 8 town pages and 16 record pages, all answering 200 in the sitemap crawl of 30 Dec). At the first Searc…",
+     "play: ANSWER-ENGINES, next step: Worker: #592 is live (/llms.txt answered 200 on 29 Dec 2026). PR #602 (30 Dec, reader-verified) adds the eight town pages live since #591 to /llms.txt and corrects their…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: new rows need a new source: choosing results pages, or the Search Console read on or after 23 Jan 2027 (the read that judges the rows of 24 to 26 Dec). Done befo…",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "operator stock: short by 316 (first day to fill: 2026-12-31)",
+     "project discovery: lens competitors",
+     "planning: build, publish, distribution, partnerships",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbJZJJTZMdX13JoJqg",
     "start_utc": "2026-12-30T17:27Z",
@@ -66922,97 +67110,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbdxd15nqKYZxxTi9J",
-    "start_utc": "2026-12-27T08:12Z",
-    "end_utc": "2026-12-27T08:15Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 2,
-     "close": 1
-    },
-    "helper": {
-     "calls": 25,
-     "chars": 115865,
-     "status_calls": 5,
-     "status_chars": 61012,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 0
-    },
-    "refused_by": {},
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep",
-      "monitor"
-     ],
-     "annex_chars": 15668
-    },
-    "outcome": "Worked: night monitor (site 4/4 ok, 0 tour requests, 0 org replies, PRs 561-568 merged and live, #560 dirty: ACQ-1857 queued); stopped: time (operating window closed); resume: window opens 12:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-1857 added (ready at window)",
-    "next": "no",
-    "wake_minutes": 225,
-    "next_due_utc": "2026-12-27T09:15Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.7,
-    "budget_used_hours_7d": 27.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "time",
-    "class": "monitor-only",
-    "stop": null,
-    "considered": "monitor: done (a-h; GSC payload read of 23 Dec already on file, skipped; outcomes not due before 05:00 Chicago); event_waits: 6, none changed (owner or supervising-session items); private-table rows reclrKtKCPQDEom7D, recPJ1yI1dDCIwwXf, rec4Z8bWQdvBnWK6R read as the newest owner_decisions entries ask; ACQ-1855 and ACQ-1857 wait for the window; plan, sweep, frontier, lab, package not due; Control row carries an extra field on procedure length 37034 vs verified 36807, for the supervising session",
-    "resume_when": "operating window reopens 2026-12-27T12:00Z (ACQ-1855, ACQ-1857, sweep operator-next)",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 64,
-     "ready_end": 64,
-     "target": 207,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 12,
-     "empty_minutes": 3,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-30T17:51Z",
+   "written_utc": "2026-12-30T17:55Z",
    "eligible_now": 4,
    "next_due": [
     {
@@ -67146,7 +67247,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: the Search Console read of 30 Dec 18:41Z is the first evidence on the town, place and respite pages (plays TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES); every journey screen passed at 390 and 1280 on 30 Dec (ACQ-2064). Waiting on private rows recxb0BJvVoGohsCK and recCjyzHmoYmdSYqa.",
+  "next_discovery": "Next due: the Search Console read with a period ending after 27 Dec (town, record and payer pages), X03 read and the stock day on 31 Dec, HOME-CARE-STATE-LIST on 1 Jan. Waiting on decisions held for the owner (private table row recXxQMpOxxrjavnN) and on the merge of #602.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -88990,10 +89091,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-29T21:02Z",
-     "run": "cse_014eaiSbdnCyBME6XP92ESJ6",
+     "last_utc": "2026-12-30T17:54Z",
+     "run": "cse_014eaiSeKt1nUHtH2U3LegsS",
      "project": null,
-     "result": "{\"result\":\"Lens experiments, read on NOTE-FOR-ADVISERS, the only test whose numbers moved today. Baseline: 0 yes answers (offers sending from 29 Dec, target 10 by 31 Jan). Read: 1 yes the same day from the state long-term care ombudsman program's training coordinator, who wrote that he had missed the Medicaid retroactive-coverage change until our page and that a different format helps. Decision: keep, change nothing; the remaining 18 offers are stocked through 8 Jan and their read is 11 Jan. Lesson: the value named is the plain dated digest of changes with sources, not the page itself, so the…",
+     "result": "Experiments lens, 30 Dec 2026 18:0xZ. Read ops/experiments.md X01-X18 for any test whose read date has come or whose number moved. None due today: X03 reads 31 Dec (28 days of g-* assessment starts), X09's stop date is 31 Dec, X06 reads 4 Jan, X16 25 Jan, X17 and X18 15 Jan; X04, X05, X11, X13, X14 read on Search Console, and the latest stored read (26 Dec, period to 22 Dec) is the one they were already read against; the next read needs a period ending after 27 Dec. Same-hour checks this session: live crawl clean (224 sitemap URLs and 256 internal targets 200, /llms.txt 200), so nothing on th…",
      "marker": null
     },
     "local-seo": {
@@ -89061,6 +89162,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T17:54Z",
+     "run": "cse_014eaiSeKt1nUHtH2U3LegsS",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Experiments lens, 30 Dec 2026 18:0xZ. Read ops/experiments.md X01-X18 for any test whose read date has come or whose number moved. None due today: X03 reads 31 Dec (28 days of g-* assessment starts), X09's stop date is 31 Dec, X06 reads 4 Jan, X16 25 Jan, X17 and X18 15 Jan; X04, X05, X11, X13, X14 read on Search Console, and the latest stored read (26 Dec, period to 22 Dec) is the one they were already read against; the next read needs a period ending after 27 Dec. Same-hour checks this session: live crawl clean (224 sitemap URLs and 256 internal targets 200, /llms.txt 200), so nothing on the site holds a test back. Empty sprint: no next version is warranted before X03's read tomorrow and the next Search Console read."
+    },
     {
      "utc": "2026-12-30T17:51Z",
      "run": "cse_014eaiSbJZJJTZMdX13JoJqg",
@@ -89787,18 +89900,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens seekers, 27 Dec 2026, read today: three results pages (news on senior and assisted living in Evanston, December 2026; 'memory care Evanston IL'; caregiver support groups in Evanston, January 2027). FACT: the results pages for the decision searches are held by national directories (A Place for Mom, Caring.com, Seniorly, seniorliving.org), with prices that disagree ($3,930 to $6,001 a month). The guide is not on page one; the community and comparison pages that would answer these searches are held for owner line D. FACT: the dated family event within reach is CJE's Care Collective at Evanston Public Library on 26 Jan 2027 (10:30 to noon). The live page /guides/caregiver-support-groups-evanston/ already lists it and its flyer, with the City's memory cafe. No local news this week sets families off (no closure or opening found; the affordable senior housing groundbreaking story carries no date in its snippet). VERDICT: no new no-cost placement within seven days that is not already stocked or held. What would reopen it: a closure or ownership change of a local community in the news, a new public calendar entry for families, or the owner's yes on line D."
-    },
-    {
-     "utc": "2026-12-27T14:02Z",
-     "run": "cse_014eaiSeGx9fkgA79Pr5YMAe",
-     "lens": "model",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens model, 27 Dec 2026. Read: the private table's rows on this lens (all titles; row rec0yUn3FHwiwZ0Tc in full), the Search Console rows carried by today's Make start (23 Nov to 20 Dec, read 23 Dec), and the cloud.json scoreboard (28 days to 27 Dec). Compared: (1) the reopen condition of row rec0yUn3FHwiwZ0Tc, a visit threshold on six statewide product pages: today 101 impressions and 0 clicks in 28 days, so not met and rejected; (2) a new pass on the other rows of the lens: each ends in a decision recorded in rows recsr89bUNCtV2g4X and recNht0UKbSazcXhk, so rejected as a repeat. Nothing built; the check is in row rec0yUn3FHwiwZ0Tc. Empty sprint."
     }
    ],
    "lenses": [
@@ -89969,9 +90070,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 16,
+    "empty_streak": 17,
     "empty_minutes": 6,
-    "last_utc": "2026-12-30T17:51Z",
+    "last_utc": "2026-12-30T17:54Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -93657,7 +93758,38 @@
     "technical": "2026-12-30T17:53Z",
     "demand": "2026-12-30T17:54Z"
    },
-   "stop": null,
+   "stop": {
+    "run": "cse_014eaiSeKt1nUHtH2U3LegsS",
+    "utc": "2026-12-30T17:55Z",
+    "day": "2026-12-30",
+    "open": {
+     "play": {
+      "basis": "external-event",
+      "why": "TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE and PAYER-PAGES each read on a Search Console read whose period ends after 27 Dec; the latest stored read ends 22 Dec. HOME-CARE-STATE-LIST waits for 1 J…"
+     },
+     "operator stock": {
+      "basis": "low-value",
+      "why": "43 items are already stocked for 31 Dec and 25 for 4-5 Jan; the classes left are listed as used up after giving nothing, and 592 sends have produced 0 inquiries, so more of the same kind would not move the constraint to…"
+     },
+     "project discovery": {
+      "basis": "needs-evidence",
+      "why": "This session's experiments sprint was empty: X03 reads on 31 Dec, X06 on 4 Jan, and the Search Console tests need the next read. A next version before those numbers would be a guess."
+     },
+     "planning": {
+      "basis": "low-value",
+      "why": "Build and publish were planned at 17:06Z and distribution and partnerships earlier today, each +0, and no record has moved since (no merge, no read, no reply). Technical and demand were planned this session: +0, on a cl…"
+     },
+     "backlog discovery": {
+      "basis": "low-value",
+      "why": "The frontier is not due (991 questions explored, 0 open), and the fallback avenues were swept by earlier sessions today on the same records."
+     }
+    },
+    "constraint": {
+     "ten_times": "Ten times the inquiries would need local choosing searches ranking on page one, since search is the channel that grows (50 visits against 2 the month before). That depends on the town and record pages live since 28-30 Dec being crawled, and on the decisions held in the private table, row recXxQMpOxxrjavnN.",
+     "next_best": "The next Search Console read (a period ending after 27 Dec): compare the town and record pages, then build the next version of whichever page is winning. X03's read on 31 Dec.",
+     "worthwhile_when": "A Search Console read dated after 27 Dec arrives, #602 or another open PR merges, a tour request or organisation reply comes in, or 31 Dec 12:00Z (X03 read and the stock day)."
+    }
+   },
    "epoch": 27
   }
  },
