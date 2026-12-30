@@ -293,3 +293,122 @@ export function answer(places, req, today) {
   return { count, subject: `${c} in ${area}: ${count ? count + (count === 1 ? " licensed place" : " licensed places") : "what the State's record shows"}`,
     text: toText(secs), html: toHtml(secs), secs };
 }
+
+/* ============================================================
+   THE SHORT NOTE  (30 Dec 2026, task ACQ-2051; the rules of the private table row named in the task, taken from
+   the prototype in ops/proposals/family-note-prototype on the branch ops/operator-state)
+   ============================================================
+   The emailed copy of an answer is a short note with the complete answer attached as one document
+   (tools/help_list_pdf.mjs makes the document from the codes below). Every fact in the note comes from answer(): the
+   note only chooses what to say first. 60 to 100 words before the signature, in this order: one sentence that
+   acknowledges the situation without assuming who the care is for; how many State-licensed places and where; with a
+   range given, what the printed starting prices say against it (names with prices only when at most three are inside
+   the range and none of them is Westminster Place or a place marked same_operator; otherwise counts); what is
+   attached; ONE question that invites a reply and promises only what the guide's pages can give. After the signature,
+   word for word: the reply and DELETE line, one line with three safeguards, the sentence on how the answer was made,
+   the disclosure sentence with its link, the default line. It ranks and recommends nothing.
+   ============================================================ */
+const NUM = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+const num = (n) => (n <= 12 ? NUM[n] : String(n));
+export const wordCount = (t) => t.trim().split(/\s+/).filter(Boolean).length;
+export const TRUST = "Nothing here is a recommendation, no place pays to be listed, and your request was passed to no community.";
+/* The later message, sent once and only to whoever ticked the box, in about two weeks. */
+export const FOLLOW_UP = "Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and allowed one later "
+  + "message. This is it. Did the list help? One word is enough: VISITED, CHOSE, LOOKING or STOPPED. If something was missing or "
+  + "wrong, a line about it helps the next family. Nothing else is sent unless you reply, and your reply goes to no community.";
+export function followUpText() {
+  return FOLLOW_UP + "\n\n" + DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide\n";
+}
+
+/* The price lines of the answer, read back: [{kind, where: below|inside|above|printed|loose|silent, items: [{name, from}]}] */
+function priceGroups(secs) {
+  const sec = secs.find((s) => s.h === "Starting prices, as each place prints them");
+  if (!sec) return [];
+  const out = [];
+  for (const l of sec.lines) {
+    let m;
+    if ((m = l.match(/^(Assisted living|Memory care) starts (below|inside|above) your range: (.*)\.$/))) out.push({ kind: m[1].toLowerCase(), where: m[2], raw: m[3] });
+    else if ((m = l.match(/^(Assisted living|Memory care), starting prices: (.*)\.$/))) out.push({ kind: m[1].toLowerCase(), where: "printed", raw: m[2] });
+    else if ((m = l.match(/^A starting price printed without saying for which kind of care: (.*)\.$/))) out.push({ kind: "", where: "loose", raw: m[1] });
+    else if ((m = l.match(/^No price printed for (assisted living|memory care): (.*)\.$/))) out.push({ kind: m[1], where: "silent", raw: m[2] });
+  }
+  for (const g of out) {
+    if (g.where === "silent") g.items = g.raw.split(/, | and /).map((name) => ({ name }));
+    else g.items = [...g.raw.matchAll(/(?:^|, | and )(.+?) \(from (\$[\d,]+)\)/g)].map((x) => ({ name: x[1], from: x[2] }));
+  }
+  return out;
+}
+
+const ACK = {
+  memory: "Looking into memory care is a lot to take on, so I'll keep this short.",
+  assisted: "Looking into assisted living is a lot to take on, so I'll keep this short.",
+  unsure: "Not being sure yet which kind of care fits is normal, so I'll keep this short."
+};
+const ASK = {
+  now: "Is there a date you are working toward, such as a hospital discharge? Reply and I'll tell you what to ask each place first.",
+  soon: "Is there a date you are working toward? Reply with it and I'll tell you what to ask each place first.",
+  later: "What has you looking now: a change at home, or planning ahead? Reply in a line and I'll point you to what matters first.",
+  learning: "What would help most right now: what each kind of care costs, or what to look for on a first visit? Reply with either and I'll send the short answer."
+};
+
+/* The choices as codes, one line, so that the document can be made from them (tools/help_list_pdf.mjs). They are the
+   choices of the form and nothing else: no address, no reference. */
+export const codes = (req) => JSON.stringify({ care: req.care, towns: [...new Set(req.towns)].sort(), when: req.when, budget: req.budget,
+  pay: [...(req.pay || [])].sort(), followUp: !!req.followUp });
+export const listFile = (today) => "Your-senior-living-list-" + today + ".pdf";
+
+export function note(places, req, today, made = answer(places, req, today)) {
+  const secs = made.secs, n = made.count;
+  const towns = [...new Set(req.towns)].sort(), all = towns.length === TOWNS.length;
+  const mail = secs.filter((s) => s.mail), fine = mail.filter((s) => s.lines).map((s) => s.lines[0]), sign = mail.find((s) => s.sign).sign;
+  const reply = secs.filter((s) => !s.mail && !s.h && s.lines && /reply DELETE/.test(s.lines[0])).map((s) => s.lines[0])[0];
+  const m = secs[0].lines[0].match(/The State's record shows (\d+|no) (.+?) there\./);
+  const what = m ? m[2] : "licensed places";
+  const groups = priceGroups(secs), band = !!BUDGET[req.budget];
+  const body = (form) => {
+    const where = all ? "the 17 towns this guide covers" : (form.towns && towns.length <= 4 ? join(towns) : `the ${num(towns.length)} towns you chose`);
+    const s = [ACK[req.care]];
+    if (!n) {
+      const kind = what.replace(/^places/, "place").replace(/^licensed places/, "licensed place");
+      const others = TOWNS.filter((t) => !towns.includes(t) && places.some((p) => p.town === t && fits(p, req.care)));
+      s.push(`The State's record shows no ${kind} in ${where}.`);
+      s.push(others.length ? `It does show ${others.length === 1 ? "one" : "them"} in ${num(others.length)} of the other towns this guide covers, and the attached page names ${others.length === 1 ? "that town" : "those towns"}.` : "The attached page says what the record does show.");
+      s.push(others.length ? `Would ${others.length === 1 ? "that town" : "one of those towns"} work for you? Reply with ${others.length === 1 ? "a yes" : "it"} and I'll send that list.` : "Is there a town outside these that would work for you? Reply with it and I'll say what the record shows there.");
+      return s;
+    }
+    const plain = what.replace(/^places? licensed for /, "").replace(/^licensed places? with /, "with ");
+    s.push(n === 1 ? `There is one State-licensed place ${/^with /.test(plain) ? plain : "for " + plain} in ${where}.` : `There are ${n} State-licensed places ${/^with /.test(plain) ? plain : "for " + plain} in ${where}.`);
+    const named = (xs) => join(xs.map((x) => `${x.name} (from ${x.from})`));
+    const own = (x) => x.name === "Westminster Place" || places.some((p) => p.name === x.name && p.same_operator);
+    if (req.care !== "unsure" && band) {
+      const inside = groups.filter((g) => g.where === "inside").flatMap((g) => g.items), below = groups.filter((g) => g.where === "below").flatMap((g) => g.items),
+        above = groups.filter((g) => g.where === "above").flatMap((g) => g.items);
+      if (inside.length && inside.length <= 3 && form.names && !inside.some(own)) s.push(`${cap(num(inside.length))} print${inside.length === 1 ? "s" : ""} a starting price (not the total cost) inside the range you gave: ${named(inside)}.`);
+      else if (inside.length) s.push(`${cap(num(inside.length))} print${inside.length === 1 ? "s" : ""} a starting price inside the range you gave.`);
+      else if (below.length || above.length) s.push(`None prints a starting price inside the range you gave: ${[below.length ? `${num(below.length)} start${below.length === 1 ? "s" : ""} below it` : "", above.length ? `${num(above.length)} start${above.length === 1 ? "s" : ""} above it` : ""].filter(Boolean).join(" and ")}.`);
+      else s.push(`None prints a starting price for ${CARE[req.care]}, so that has to be asked.`);
+    } else {
+      const names = new Set(groups.filter((g) => g.where !== "silent").flatMap((g) => g.items.map((x) => x.name)));
+      s.push(names.size ? (band ? `Of these, ${num(names.size)} print${names.size === 1 ? "s" : ""} a starting price; the list sets each against the range you gave.` : `Of these, ${num(names.size)} print${names.size === 1 ? "s" : ""} a starting price; for the others you have to ask.`)
+        : "None prints a starting price, so that has to be asked.");
+    }
+    s.push(n === 1 ? "The attached page has its address, phone, printed price, license and last State inspection." : `The attached list has all ${n}, each with address, phone, printed price, license and last State inspection.`);
+    s.push(ASK[req.when]);
+    return s;
+  };
+  /* The fullest form that stays inside 100 words. */
+  let sent = null, used = null;
+  for (const form of [{ towns: true, names: true }, { towns: false, names: true }, { towns: true, names: false }, { towns: false, names: false }]) {
+    const b = body(form);
+    if (wordCount("Hello, " + b.join(" ")) <= 100) { sent = b; used = form; break; }
+  }
+  if (!sent) throw new Error("no form of the note stays inside 100 words");
+  const lead = "Hello,\n\n" + sent[0] + "\n\n" + sent.slice(1, -1).join(" ") + "\n\n" + sent[sent.length - 1];
+  const area = all ? "Evanston and the North Shore" : join(towns);
+  const subject = n ? `Your ${CARE[req.care]} list for ${area} (${n} ${n === 1 ? "place" : "places"})` : `Your ${CARE[req.care]} request for ${area}`;
+  const text = lead + "\n\n" + sign.join("\n") + "\n\n" + [reply, TRUST].concat(fine).join("\n\n") + "\n";
+  /* The summary the page shows first: the note's own sentences of fact, without the greeting, the first sentence (it
+     speaks as a letter) and the question (the page has no one to reply to). */
+  const summary = sent.slice(1, -1).map((t) => t.replace(/^The attached (list|page)/, "The list below").replace(/the attached page names/, "the list below names"));
+  return { subject, lead, text, leadWords: wordCount(lead), words: wordCount(text), used, file: listFile(today), groups, summary, codes: codes(req) };
+}

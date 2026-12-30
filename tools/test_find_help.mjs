@@ -210,6 +210,43 @@ check("due by the end of the next working day, weekends and holidays skipped", F
   check("and by the daily run", !blobs.has(old));
 }
 
+
+/* ---- 3b. THE SHORT NOTE (30 Dec 2026, ACQ-2051): the prototype's matrix, the words that rank or promise, the mail ---- */
+{
+  const T = PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] }));
+  const day = (() => { const r = [...new Set(T.map((p) => p.read))].sort().pop(); return r; })();
+  const townSets = [["Evanston"], ["Evanston", "Glenview"], ["Deerfield", "Evanston", "Lake Forest", "Morton Grove"], ["Glenview", "Lincolnwood", "Morton Grove", "Northbrook", "Skokie", "Wilmette"], A.TOWNS, ["Bannockburn"], ["Lake Forest"], ["Winnetka", "Kenilworth"]];
+  const RANKS = /\b(best|top|recommend(ed|s)?|perfect|guarantee[ds]?|ideal|great fit|we chose|our pick|should choose|must|urgent|act now|limited|promise[ds]?|ensure[ds]?|introduc(e|tion)|placement|place you|arrange)\b/i;
+  let n = 0, bad = [], minW = 999, maxW = 0;
+  for (const care of Object.keys(A.CARE)) for (const towns of townSets) for (const when of Object.keys(A.WHEN)) for (const budget of Object.keys(A.BUDGET)) for (const followUp of [false, true]) {
+    const req = { care, towns, when, budget, pay: ["unsure"], followUp }, id = `${care}/${towns.length}/${when}/${budget}/${followUp}`;
+    let made, b; try { made = A.answer(T, req, day); b = A.note(T, req, day, made); } catch (e) { bad.push("build " + id + " " + e.message); continue; }
+    n++; minW = Math.min(minW, b.leadWords); maxW = Math.max(maxW, b.leadWords);
+    if (b.leadWords < 60 || b.leadWords > 100) bad.push("words " + b.leadWords + " " + id);
+    if ((b.lead.match(/\?/g) || []).length !== 1) bad.push("questions " + id);
+    if (RANKS.test(b.lead) || b.summary.some((t) => RANKS.test(t))) bad.push("a word that ranks or promises " + id + ": " + (b.lead.match(RANKS) || b.summary.join(" ").match(RANKS))[0]);
+    for (const m of b.lead.matchAll(/([A-Z][^.:;]*?) \(from (\$[\d,]+)\)/g)) { const pair = `${m[1].replace(/^.*: /, "").replace(/^and /, "")} (from ${m[2]})`.replace(/^.*(?:, | and )(?=[A-Z])/, ""); if (!made.text.includes(pair)) bad.push("pair not in the answer " + id + " " + pair); }
+    if (/Westminster Place/.test(b.lead) || T.filter((p) => p.same_operator).some((p) => b.lead.includes(p.name))) bad.push("names a place of the disclosure sentence " + id);
+    if (made.count && !new RegExp(`(There are ${made.count} |There is one )`).test(b.lead)) bad.push("count " + id);
+    for (const t of [A.DEFAULT_LINE, A.SAID + " Full disclosure: " + A.SITE + "/sourcing/#disclosure", "read with AI tools", "reply DELETE", A.TRUST, followUp ? "one more message comes in about two weeks" : "Nothing more is sent unless you reply."]) if (!b.text.includes(t)) bad.push("missing " + t.slice(0, 30) + " " + id);
+    if (!b.text.trim().endsWith(A.DEFAULT_LINE)) bad.push("last line " + id);
+    if (JSON.stringify(JSON.parse(b.codes)) !== JSON.stringify({ care, towns: [...towns].sort(), when, budget, pay: ["unsure"], followUp })) bad.push("codes " + id);
+  }
+  check("the note: 960 choices built, 60 to 100 words before the signature, one question, the required lines", n === 960 && bad.length === 0, `${n} built, words ${minW}-${maxW}; ` + bad.slice(0, 4).join(" | "));
+  check("a word that ranks or promises fails the test", RANKS.test("This is the best place for your mother.") && RANKS.test("We recommend two of them.") && !RANKS.test("There are 4 State-licensed places for assisted living in Evanston."));
+  check("the later message is word for word, with the default line and the signature", A.followUpText().startsWith("Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and allowed one later message. This is it. Did the list help? One word is enough: VISITED, CHOSE, LOOKING or STOPPED.")
+    && A.followUpText().includes("your reply goes to no community.\n\n" + A.DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide"));
+  reset(); const r = await (await post(good)).json();
+  const live = stops(() => A.answer(two, base, F.chicagoDay(Date.now()))) === "";
+  if (live) {
+    const t = mails[0].text, nt = A.note(T, { ...base, followUp: true }, F.chicagoDay(Date.now()));
+    check("the mailbox gets the note under 'the answer', the file to attach and the choices as codes", t.includes("----- the answer -----") && t.includes("Attach: Your-senior-living-list-") && /CODES: \{"care":/.test(t) && t.includes(nt.lead) && !t.includes("ASK EACH ONE FIRST") && t.includes("node tools/help_list_pdf.mjs '"));
+    check("the codes hold the choices and nothing of the person", !/family@|reference|[0-9A-F]{6}"/.test(t.match(/CODES: (.*)/)[1]));
+    check("asked for, the later message is in the mail with its day", t.includes("----- the later message, on or after ") && t.includes(A.FOLLOW_UP));
+    check("the page gets the same summary first", Array.isArray(r.answer.summary) && r.answer.summary.length >= 2 && r.answer.summary.every((x) => nt.lead.includes(x.replace("The list below", "The attached list").replace("the list below names", "the attached page names"))));
+  } else check("records too old today: the note is not tested through the function", true);
+}
+
 /* ---- 4. THE PAGE ---- */
 const html = readFileSync(join(ROOT, "_dist/help/index.html"), "utf8"), flat = html.replace(/\s+/g, " ");
 check("the page and the build are the same file", html === readFileSync(join(ROOT, "help/index.html"), "utf8"));
@@ -275,6 +312,8 @@ reset();
   const seen = await page.evaluate(() => ({ h: document.querySelector("#answer-h").textContent, when: document.querySelector("#answer-when").textContent, body: document.querySelector("#answer-body").innerText, foot: document.querySelector("#answer-foot").textContent, form: document.querySelector("#help-form").checkVisibility(), top: document.querySelector("#help-answer").getBoundingClientRect().top }));
   check("the answer, or the day it comes, shows in place of the form", !seen.form && seen.top >= 0 && seen.top < 300 && (live ? seen.h === "The places that fit" && /Emerald Place/.test(seen.body) : /Your request is in/.test(seen.h)), JSON.stringify([seen.h, seen.top]));
   check("it says where the copy goes, by when, and gives the reference", /family@example\.org by the end of \w+ \d+, \d{4}/.test(seen.when) && /Your reference is [0-9A-F]{6}/.test(seen.foot), seen.when);
+  check("the copy is said to be a short note with the full list attached", live ? /A short note with the full list attached comes to family@example\.org/.test(seen.when) : true, seen.when);
+  check("the answer on the screen starts with the short summary, the whole list below it", live ? await page.evaluate(() => { const b = document.querySelector("#answer-body"), s = b.querySelector(".help__summary"); return !!s && b.firstElementChild === s && /State-licensed place/.test(s.innerText) && b.innerText.indexOf(s.innerText) === 0; }) : true);
   check("the page shows the author's work once", (await page.evaluate(() => (document.body.innerText.match(/works at Westminster Place/g) || []).length)) === 1);
   await page.evaluate(() => { const a = document.querySelector("#answer-body a"); a.addEventListener("click", (e) => e.preventDefault()); a.click(); a.click(); });
   await page.waitForTimeout(150);
@@ -296,6 +335,26 @@ reset();
   await page.waitForTimeout(200);
   check("switched off: the page says so and shows no form", await page.evaluate(() => document.querySelector("#help-closed").checkVisibility() && !document.querySelector("#help-form").checkVisibility()));
   await ctx.close();
+}
+/* ---- 5. THE DOCUMENT (tools/help_list_pdf.mjs): a rendered one, like the other sheets' tests ---- */
+{
+  const { execFileSync } = await import("node:child_process");
+  const T = PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] })), day = [...new Set(T.map((p) => p.read))].sort().pop();
+  const D = await import(join(ROOT, "tools/help_list_pdf.mjs"));
+  const out = mkdtempSync(join(tmpdir(), "help-list-"));
+  let okAll = true, why = "";
+  for (const req of [{ care: "assisted", towns: ["Evanston"], when: "now", budget: "5to7", pay: ["own"], followUp: false }, { care: "unsure", towns: A.TOWNS, when: "learning", budget: "unsure", pay: ["unsure"], followUp: true }, { care: "memory", towns: ["Bannockburn"], when: "soon", budget: "u5", pay: ["medicaid"], followUp: false }]) {
+    let b; try { b = D.build(D.request(JSON.stringify(req)), day); } catch (e) { if (e instanceof A.Stop) { why = "records not read twice on this branch: " + e.message; continue; } throw e; }
+    const file = join(out, b.file); await D.pdf(b, file);
+    const info = execFileSync("pdfinfo", [file]).toString(), text = execFileSync("pdftotext", ["-layout", file, "-"]).toString().replace(/\s+/g, " ");
+    const places = b.made.secs.filter((s) => s.places).flatMap((s) => s.places.map((p) => p.name));
+    const ok = /Tagged:\s+yes/.test(info) && /612 x 792/.test(info) && places.every((x) => text.includes(x)) && text.includes("passed to no community") && text.includes(A.SAID) && text.includes(A.DEFAULT_LINE)
+      && (places.length < 2 || text.includes("At a glance")) && !/@|reference/i.test(text.replace(/hello@evanstonseniorcareguide\.com/g, ""));
+    if (!ok) { okAll = false; why += " " + req.care + "/" + req.towns.length; }
+  }
+  rmSync(out, { recursive: true, force: true });
+  check("the document: tagged, Letter, every place, the safeguards, the table first, nothing of the person", okAll, why);
+  check("the document tool refuses a field the form does not have", (() => { try { D.request('{"care":"assisted","towns":["Evanston"],"when":"now","budget":"5to7","pay":["own"],"followUp":false,"email":"a@b.co"}'); return false; } catch (e) { return true; } })());
 }
 await browser.close(); server.close(); console.error = log; rmSync(COPY, { recursive: true, force: true });
 console.log(`\n${pass} passed, ${fail} failed`);
