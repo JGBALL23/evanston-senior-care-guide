@@ -54303,10 +54303,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbhKXnwbYQBZmUyP2W",
-   "utc": "2026-12-30T16:13Z",
+   "utc": "2026-12-30T16:14Z",
    "since_utc": "2026-12-30T15:42Z",
    "stock_ready_start": 85,
-   "productive_min": 22,
+   "productive_min": 23,
    "deliverables": [
     "data:ops/operator/metrics_check.py, ops/operator/scorecard.py",
     "research_report:private row receNVfmMJSfdNBq1; task ACQ-2062",
@@ -54315,12 +54315,15 @@
     "pr:#608",
     "pr:#610",
     "pr:#609",
-    "pr:#611"
+    "pr:#611",
+    "project:PJ15 measure",
+    "project:PJ22 distribution"
    ],
    "time_s": {
-    "tasks": 1903
+    "tasks": 1903,
+    "projects": 57
    },
-   "mark_utc": "2026-12-30T16:13:43Z"
+   "mark_utc": "2026-12-30T16:14:40Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -87447,7 +87450,7 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "Next: the variant B follow-ups at +7 days (30 Dec) for a final count; kill rule read on 5 Jan 2027 (fewer than 20 genuine hol- visitors and no assessment start: 9 counted so far).",
+    "next_step": "On 5 Jan 2027 after the morning monitoring pass: read the kill rule (hol- genuine visitors in all, from scoreboard notes and Netlify page 1 and 2 of the 24 h top-k) and close the project won or failed.",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
     "status": "waiting",
@@ -87544,10 +87547,16 @@
       "run": "cse_014eaiSdviUe66R3SS4pTtK5",
       "result": "28 Dec 2026 read (counts only). Variant B holiday follow-ups: 27 sent 23 Dec; at +5 days every one of the 27 threads still ends with our message in the sending mailbox, and no message in the guide's mailbox mentions a hol-fu tag since 23 Dec: 0 replies of 27 (variant A stood at 1 of 41). hol- landings on record (ops/tag_ledger via tagrecord.py, Netlify totals, page loads not people): hol-fm-1226 3, hol-wil-1221 4, hol-lf-1213 1, hol-rp-1223 1, and three tags (hol-nsh-1218b, hol-fu-bgpd-ss, hol-fu-stmarks-ev) with a day on record but no count: 9 counted landings at least, 0 assessment starts attributable (beacons not separated), 0 tour requests. hol-nsh-1226 and hol-rp-1230: not posted (no action in state.json). Status: incomplete; estimate for landings.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-30T16:14Z",
+      "run": "cse_014eaiSbhKXnwbYQBZmUyP2W",
+      "result": "30 Dec 2026 ~16:20Z, Netlify observability, browser-class text/html requests, 29 Dec 16:14Z to 30 Dec 16:14Z, top 100 URLs with query (page 1 of more): no URL with a hol- tag. Page 2 (single loads) not read, so this is a floor, not a zero. The variant B follow-ups' +7 day count stays at the 9 genuine hol- visitors counted before; no assessment start among them on record. Kill rule read due 5 Jan 2027 (fewer than 20 genuine hol- visitors and no assessment start).",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-30T16:00Z",
-    "updated_utc": "2026-12-28T15:43Z"
+    "not_before_utc": "2027-01-05T16:00Z",
+    "updated_utc": "2026-12-30T16:14Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
@@ -87795,7 +87804,7 @@
     "metric": "Genuine visitors on the guide by ref tag from agency hand-offs and posts; assessment starts and tour-form views among them; agencies that pass it on (counted, not named here).",
     "why": "11 Dec 2026, read this session: idea bank 15 (supervising session, from two home-care agencies that answered on 10 Dec). Results page for the family's question (11 Dec) shows national forum threads, one trade-association guidance PDF and agency blogs, with no Illinois answer. The Illinois code answers parts of it: 77 Ill. Adm. Code 295.4010(i) 'Nothing in this Part limits a resident's ability to direct his or her own care and negotiate the terms of his or her own care.'; 295.4010(a) 'The establishment shall respect and accept the resident's choices regarding the service plan.'; 295.2000(c)(4) a person is not accepted who 'requires the assistance of more than one paid caregiver at any given time with an activity of daily living' (ilga.gov, read 11 Dec 2026). A family keeping its aide is a family choosing a community now, and the agency is the one in the house when it starts to choose. Not known: what communities near here ask of an outside caregiver.",
     "plan": "1. DEMAND.md topic on drafts (done 11 Dec, 6861489) so the 6 AM drafts routine writes the guide; if it has not by 13 Dec 06:00 Chicago, the worker builds it after 30 hours (Build rule (1) exception). 2. Independent reader review, then the publish batch in a daily package. 3. When live: one follow-up in each of the two open agency threads, asking what their clients ask about keeping a caregiver after a move, with the page as something to hand a family (text files under ops/proposals, operator sends). 4. One post text for a town group once live. Measure by tag.",
-    "next_step": "On 30 Dec from 16:00Z: read pc-fu-1210s17 and pc-fu-1210s24 tagged visitors and tour-path steps (monitor scoreboard rows and Netlify's last 24 h) and any reply in their threads.",
+    "next_step": "On 6 Jan 2027: read pc-fu-1210s17 and pc-fu-1210s24 tagged visitors over 7 days (Netlify top-k pages 1 and 2) and the two agency threads' replies (Gmail counts only); kill rule stands to 31 Jan 2027.",
     "kill_when": "By 31 Jan 2027: the page live, handed to at least two agencies, and fewer than 5 genuine visitors from those hand-offs and posts with no tour-path step.",
     "id": "PJ22",
     "status": "waiting",
@@ -87844,11 +87853,17 @@
       "run": "cse_014eaiSdbgVnzRpvYkNLuMbq",
       "result": "24 Dec 15:5xZ: the step's condition is a read 7 days after the send. pc-fu-1210s17 and pc-fu-1210s24 went out on 23 Dec (NEXT.md, RESULT of 23 Dec), so the read is due 30 Dec. Netlify's last 24 h (browser URLs with query, top 60) show no pc-fu-* landing yet. Nothing else to do before then.",
       "stage": "distribution"
+     },
+     {
+      "utc": "2026-12-30T16:14Z",
+      "run": "cse_014eaiSbhKXnwbYQBZmUyP2W",
+      "result": "30 Dec 2026 ~16:20Z, Netlify observability, browser-class text/html requests, 29 Dec 16:14Z to 30 Dec 16:14Z, top 100 URLs with query (page 1 of more): no URL with pc-fu-1210s17 or pc-fu-1210s24. Page 2 (single loads) not read: a floor, not a zero. The private-caregiver guide itself had 2 untagged browser loads in the window. Replies in the two agency threads: not read this session (Gmail not opened).",
+      "stage": "distribution"
      }
     ],
     "lens": "open-field",
-    "not_before_utc": "2026-12-30T16:00Z",
-    "updated_utc": "2026-12-24T15:34Z"
+    "not_before_utc": "2027-01-06T16:00Z",
+    "updated_utc": "2026-12-30T16:14Z"
    },
    {
     "name": "Reputable resource directories: repeat the 2-1-1 listing",
