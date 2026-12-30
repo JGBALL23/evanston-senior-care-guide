@@ -41194,6 +41194,16 @@ FOR_ORGS_SHEETS = [
      "Public Health, raised the rate; Supportive Living settings and nursing "
      "homes follow other rules.",
      "illinois-assisted-living-rate-increase"),
+    # ESCG worker ACQ-2032, 30 Dec 2026: for an office or a trainer who hands
+    # residents and families the 1 January changes. Built by
+    # tools/new_year_changes_sheet.mjs; tools/test_new_year_changes_pdf.py.
+    ("what-changes-1-january-2027-illinois.pdf",
+     "What changes on 1 January 2027",
+     "For residents and their families in Illinois: Medicare&rsquo;s hospital "
+     "and skilled nursing amounts, Illinois Medicaid&rsquo;s retroactive "
+     "coverage and the allowances for a spouse at home, and Supportive Living, "
+     "each with its official source.",
+     "new-year-changes-older-parents-illinois"),
 ]
 
 # (the question a family brings, guide slugs, sheet file or None). Taken from
