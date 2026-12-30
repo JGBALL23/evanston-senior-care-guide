@@ -75,3 +75,13 @@ Corrections verified
 Reader: agent in cse_014eaiSbgjnvFqZ9CFxf4eA8
 Corrections applied: claude/accuracy-20261230 b931b19 (PR #601), 2026-12-30, cse_014eaiSbgjnvFqZ9CFxf4eA8
 Corrections applied: claude/accuracy-20261230 09c0890 (PR #601), 2026-12-30, cse_014eaiSbgjnvFqZ9CFxf4eA8 (the recommended addition of the reader check)
+
+## Reader check 2026-12-30
+
+Commit 09c0890 on claude/accuracy-20261230, read in /tmp/reader-incontinence-supplies-medicare-medicaid-illinois. Nothing in the repository was changed. quotecheck: "19 quotations, 19 found, 0 NEAR MATCH, 0 NOT FOUND; 4 short terms (1 not found); 6 cited pages, 0 unreadable" (the one short term, "spend-down", is related-guide card text, not a quotation, and was not changed). I fetched HFS 591 myself today. In this page the commit changed one sentence only (the rest of 09c0890 is the new-year guide). It adds no link, and the page's review date stays 30 December 2026.
+
+- "And: "If you have medical expenses during any of the three months before the month you apply, be sure to tell your caseworker about them. Payment may be made for covered medical bills if you qualify."" (under "What Illinois Medicaid pays for", in the paragraph opening "If your parent is applying for Illinois Medicaid now, HFS 591 says") | HFS 591 (Healthcare and Family Services Medical Programs, all HFS Medical Programs in Illinois), under "If I qualify, when do my benefits begin?": "If you have medical expenses during any of the three months before the month you apply, be sure to tell your caseworker about them. Payment may be made for covered medical bills if you qualify." | Same scope: an Illinois HFS Medical Programs applicant, the three months before the month of application, covered medical bills, if eligible. The quotation is word for word (FOUND). The next sentence, "It does not say whether supplies already bought at a store are paid back.", is still true, because the brochure says "covered medical bills" and nothing about store purchases. This makes the recommended addition from the earlier reader check.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSbgjnvFqZ9CFxf4eA8

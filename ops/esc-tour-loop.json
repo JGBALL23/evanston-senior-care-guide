@@ -836,52 +836,22 @@
    }
   },
   {
-   "id": "ACQ-2035",
-   "task": "Improve the live guide new-year-changes-older-parents-illinois: its skilled nursing line (days 21 to 100, $217/$222) gives the amount without the conditions Medicare.gov puts on SNF coverage (short-term, after a qualifying inpatient hospital stay, daily skilled care), so a family of a long-stay nursing home resident could read it as covering an ongoing stay. One sentence with the source's own words, as a small review pull request against main, then the independent reader.",
+   "id": "ACQ-2041",
+   "task": "Review new-year-changes-older-parents-illinois under the review rules (full live packet with the counts line; consider the two recommended additions of the 30 Dec reader check)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "improve:new-year-changes-snf-scope",
+   "key": "rereview:new-year-changes-older-parents-illinois",
    "priority": 2,
-   "evidence": "Reader check of the 1 January printable, 30 Dec 2026 (ops/reviews/new-year-sheet.md): scope defect on the sheet; the guide carries the same sentence without the conditions. Medicare.gov skilled-nursing-facility-snf-care read 30 Dec 2026.",
-   "expected_tour_acquisition_value": "a page that families and an ombudsman training program are pointed to states the SNF cost rule for the right reader",
+   "evidence": "Reader check 30 Dec 2026 in ops/reviews/live/new-year-changes-older-parents-illinois.md: no full packet with a counts line",
+   "expected_tour_acquisition_value": "quality gate before the page is packaged; a page families and an ombudsman program are pointed to",
    "impact": 2,
    "confidence": 4,
-   "effort": 1,
+   "effort": 2,
    "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
-   "done_when": "a review pull request against main with the one sentence and its source, and a reader line 'Corrections verified' in ops/reviews/live/new-year-changes-older-parents-illinois.md",
+   "done_when": "packet at ops/reviews/live/new-year-changes-older-parents-illinois.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-30T00:40Z"
-  },
-  {
-   "id": "ACQ-2039",
-   "task": "Verify the corrections to incontinence-supplies-medicare-medicaid-illinois (commit 09c0890 on claude/accuracy-20261230)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:incontinence-supplies-medicare-medicaid-illinois:09c0890",
-   "priority": 1,
-   "evidence": "correction commit 09c0890 on claude/accuracy-20261230",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-30T00:55Z"
-  },
-  {
-   "id": "ACQ-2040",
-   "task": "Verify the corrections to new-year-changes-older-parents-illinois (commit 09c0890 on claude/accuracy-20261230)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:new-year-changes-older-parents-illinois:09c0890",
-   "priority": 1,
-   "evidence": "correction commit 09c0890 on claude/accuracy-20261230",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-30T00:55Z"
+   "found_utc": "2026-12-30T01:00Z"
   }
  ],
  "completed": [
@@ -52553,6 +52523,79 @@
     "ref": "ops/reviews/live/new-year-changes-older-parents-illinois.md"
    },
    "done_utc": "2026-12-30T00:55Z"
+  },
+  {
+   "id": "ACQ-2039",
+   "task": "Verify the corrections to incontinence-supplies-medicare-medicaid-illinois (commit 09c0890 on claude/accuracy-20261230)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:incontinence-supplies-medicare-medicaid-illinois:09c0890",
+   "priority": 1,
+   "evidence": "correction commit 09c0890 on claude/accuracy-20261230",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-30T00:55Z",
+   "result": "Independent reader agent checked the one sentence 09c0890 changed in incontinence-supplies-medicare-medicaid-illinois (HFS 591: tell the caseworker about medical expenses of the three months before applying): word for word under 'If I qualify, when do my benefits begin?', same scope (HFS Medical Programs applicants); quotecheck 19/19, 6 pages read. Corrections verified; no further recommended addition.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md"
+   },
+   "done_utc": "2026-12-30T00:58Z"
+  },
+  {
+   "id": "ACQ-2040",
+   "task": "Verify the corrections to new-year-changes-older-parents-illinois (commit 09c0890 on claude/accuracy-20261230)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:new-year-changes-older-parents-illinois:09c0890",
+   "priority": 1,
+   "evidence": "correction commit 09c0890 on claude/accuracy-20261230",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-30T00:55Z",
+   "result": "Independent reader agent checked 09c0890 in new-year-changes-older-parents-illinois: the 3-day rule now limited to Original Medicare with the ACO 3-Day Rule Waiver and the Medicare Advantage waiver quoted exactly, observation/ER exclusion, 30 days, 'doctor or other health care provider'; review dates back to 28 Dec as on main; the 2 quotations on the 403 CMS bulletin found by hand. Scope defects 0. Corrections verified. Two optional recommended additions noted; the page has no full packet with a counts line, so a rereview is queued.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/new-year-changes-older-parents-illinois.md"
+   },
+   "done_utc": "2026-12-30T01:00Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-2035",
+   "task": "Improve the live guide new-year-changes-older-parents-illinois: its skilled nursing line (days 21 to 100, $217/$222) gives the amount without the conditions Medicare.gov puts on SNF coverage (short-term, after a qualifying inpatient hospital stay, daily skilled care), so a family of a long-stay nursing home resident could read it as covering an ongoing stay. One sentence with the source's own words, as a small review pull request against main, then the independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:new-year-changes-snf-scope",
+   "priority": 2,
+   "evidence": "Reader check of the 1 January printable, 30 Dec 2026 (ops/reviews/new-year-sheet.md): scope defect on the sheet; the guide carries the same sentence without the conditions. Medicare.gov skilled-nursing-facility-snf-care read 30 Dec 2026.",
+   "expected_tour_acquisition_value": "a page that families and an ombudsman training program are pointed to states the SNF cost rule for the right reader",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
+   "done_when": "a review pull request against main with the one sentence and its source, and a reader line 'Corrections verified' in ops/reviews/live/new-year-changes-older-parents-illinois.md",
+   "status": "done",
+   "found_utc": "2026-12-30T00:40Z",
+   "result": "Skilled nursing line of the live guide new-year-changes-older-parents-illinois now gives the conditions Medicare.gov puts on SNF coverage (short-term basis, Original Medicare's qualifying 3-day inpatient stay with its ACO and Medicare Advantage waivers, entry generally within 30 days, daily skilled care, other settings without a qualifying stay), in commits d42a525 and 09c0890 of review PR #601 against main. First reader reopened d42a525 (scope, date line); both fixed; second reader: Corrections verified. Suites 862/862 and 14740/14740.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #601 09c0890"
+   },
+   "done_utc": "2026-12-30T01:00Z"
   }
  ],
  "blocked": [],
@@ -52563,7 +52606,7 @@
   "picked": "ACQ-2031 done; ACQ-2032 blocked (PR refused); ACQ-2033 done; ACQ-2034 done; ACQ-2035 ready; ACQ-2036 ready",
   "why": "Worked: #600 release check NOT READY (disclosure wording), 1 Jan printable built and verified on branch (PR refused by permission check), 2 live audits (1 holds, 1 correction queued); stopped: permission; resume: a session that can open pull requests"
  },
- "last_verified_action": "ACQ-2038 done 2026-12-30T00:55Z: Reader agent reopened commit d42a525: (1) scope defect, the 3-day hospital stay presented for every parent although the page names an ACO 3-Day Rule Waiver and…",
+ "last_verified_action": "ACQ-2035 done 2026-12-30T01:00Z: Skilled nursing line of the live guide new-year-changes-older-parents-illinois now gives the conditions Medicare.gov puts on SNF coverage (short-term basis, Or…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53678,23 +53721,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgjnvFqZ9CFxf4eA8",
-   "utc": "2026-12-30T00:56Z",
+   "utc": "2026-12-30T01:00Z",
    "since_utc": "2026-12-30T00:43Z",
    "stock_ready_start": 68,
-   "productive_min": 5,
+   "productive_min": 8,
    "deliverables": [
     "verification:ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md",
     "correction:PR #601 b931b19",
-    "verification:ops/reviews/live/new-year-changes-older-parents-illinois.md"
+    "verification:ops/reviews/live/new-year-changes-older-parents-illinois.md",
+    "verification:ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md",
+    "verification:ops/reviews/live/new-year-changes-older-parents-illinois.md",
+    "correction:PR #601 09c0890"
    ],
    "time_s": {
-    "tasks": 761
+    "tasks": 968,
+    "lab: nothing found": 69
    },
-   "mark_utc": "2026-12-30T00:55:41Z",
-   "current": {
-    "what": "ACQ-2039",
-    "since_utc": "2026-12-30T00:55Z"
-   }
+   "mark_utc": "2026-12-30T01:00:17Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -87425,9 +87468,28 @@
      "project": null,
      "result": "LENS model, 29 Dec 2026 18:2xZ (cse_014eaiSbtg9Pg7XhcsaVedKa). One source read today at an official host; the look and its result are in the private table, row recpPRbKhxLhRvp05. Nothing built on the site and no task queued (ledger MODEL, needs-owner). Reopens on the first genuine /help/ request or a later row of the private table.",
      "marker": null
+    },
+    "first-request-24h": {
+     "last_utc": "2026-12-30T00:56Z",
+     "run": "cse_014eaiSbgjnvFqZ9CFxf4eA8",
+     "project": null,
+     "result": "LENS first-request-24h, 30 Dec 2026 (cse_014eaiSbgjnvFqZ9CFxf4eA8). FACT, read today: Netlify, 24 h to 00:5xZ 30 Dec, browser class: /help/ 6 loads, help.js 10, /t/help-view beacon with the note fb-esn-1229 4 (the 29 Dec Facebook post is the only arrival note seen on the request page), /senior-living-prices/ 9, the price PDF 3, Evanston record pages 4-5 each. POST /api/find-help 3 (200): 15:34Z the marked test; 22:35Z and 22:36Z new. Gmail (guide's address): two help-request notices at those minutes, same outside sender, unread at the look: by every sign the first request a family sent throug…",
+     "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T00:56Z",
+     "run": "cse_014eaiSbgjnvFqZ9CFxf4eA8",
+     "lens": "first-request-24h",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS first-request-24h, 30 Dec 2026 (cse_014eaiSbgjnvFqZ9CFxf4eA8). FACT, read today: Netlify, 24 h to 00:5xZ 30 Dec, browser class: /help/ 6 loads, help.js 10, /t/help-view beacon with the note fb-esn-1229 4 (the 29 Dec Facebook post is the only arrival note seen on the request page), /senior-living-prices/ 9, the price PDF 3, Evanston record pages 4-5 each. POST /api/find-help 3 (200): 15:34Z the marked test; 22:35Z and 22:36Z new. Gmail (guide's address): two help-request notices at those minutes, same outside sender, unread at the look: by every sign the first request a family sent through /help/, arrived after the 20:59Z monitor and before any session read it. ALERT sent to the owner (push, no details); hashes only in cloud.json inquiries.alerted. Not counted as genuine here: the supervising session confirms and writes help_requests. WHAT THIS CHANGES: the answer to the lens question today is not a new build but the copy promised to that family by end of 30 Dec Chicago, which is the operator's and the owner's, not a worker's. The number to read tomorrow: whether the copy went in time (help_copies_in_time) and the family's reply; second, openings of /help/ by the note fb-esn-1229 versus email tags of the 30 Dec em-help round (17 items, outgoing_check 0 failed for em-help-1230*). HYPOTHESIS: the Facebook post of 29 Dec brought the request (the only tagged arrival on the page that day); unknown until the request's arrival note is read in the store. Outgoing check also found 4 failing items (em-0104a01 no text; em-1228ch02 and em-1228lh03 past-dated count mismatches; em-help-1231w07 P.S. line under the reply rule, already left open to the operator in NEXT.md 3g c): nothing changed by the worker. Built: nothing; worthwhile next: the read of the request's arrival note, then more of whatever brought it."
+    },
     {
      "utc": "2026-12-30T00:02Z",
      "run": "cse_014eaiSc5HN43CHvbjz2NHj6",
@@ -88154,18 +88216,6 @@
      "minutes": 0,
      "quick": true,
      "result": "LENS assets, 26 Dec 2026 22:1xZ. Records read this session: the fire payload's Search Console rows (read 23 Dec, period 23 Nov-20 Dec, pages and queries with 3+ impressions); main's build-guides.py (192 guides, searched for a home-care-agency reporting page); drafts DEMAND.md Open (2 topics); completed tasks ACQ-1632/1640/1644/1650/1657/1658 (title passes #492 and #497); lessons 'title click'; the live title and description of six pages fetched today (curl, evanstonseniorcareguide.com). Candidates weighed: (1) a third title/description pass on the pages in the first ten with 20+ impressions and no click that the two passes did not touch: unsafe-driving (50 at 5.9), night staffing (30 at 7.1), camera in room (28 at 8.8), bed-hold (28 at 6.5), incontinence supplies (26 at 8.7), hospice in assisted living (23 at 9.3). Their live titles already ask the searcher's question and the descriptions give the answer first; no query on file with 3+ impressions points at a wording they lack. A change now would be a rewording without evidence and would blur the 28-day read of #492/#497. Not taken. (2) 'home care agency reporting' (22 impressions near 80): the page exists on main since 24 Dec (ACQ-1613); its first read is ahead. Not taken. (3) a printable or bundle from these statewide pages: they are not pages where Evanston families choose (THE CONSTRAINT); PRINTABLES waits on owner line C. Not taken. Verdict: nothing built. Worthwhile when the 28-day read of #492/#497 shows title changes moving clicks (then the six pages above are the next pass), or a Search Console read shows a query for one of them that its title lacks."
-    },
-    {
-     "utc": "2026-12-26T21:31Z",
-     "run": "cse_014eaiSbufS6FxDeESThDDRy",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LENS experiments, 26 Dec 2026, about 22:10Z (cse_014eaiSbufS6FxDeESThDDRy). Read every row of ops/experiments.md for a read date that has come or numbers that have moved since the full read of 25 Dec (cse_014eaiSeddMLgA5Dz6sWrdx2). Read dates: X09 stop date 31 Dec; X04 next read about 30 Dec (first Make read whose window starts on or after 28 Nov); X03 31 Dec; X08 kill clock 28 Dec; X11 weekly read 1 Jan; X06 4 Jan; X12 by 5 Jan; X13, X16, X17 and X18 in January. None has come today. Moved numbers: the only new figures are the audit's corrections of 26 Dec (ops/research/metrics-audit-2026-12-26.md). The audit session already re-read the decisions that rested on them and acted on them: the tour-checklist posts re-ordered in NEXT.md section 1, and ACQ-1840/1841/1842 queued. This start's Search Console payload (23 Nov to 20 Dec) is older than the 24 Dec read on file, so it moves no row. Verdict: nothing to read, decide or build today. This was an empty sprint, said plainly. Next: X08 on 28 Dec, then X04 and X09 at the end of the month."
     }
    ],
    "lenses": [
@@ -88336,9 +88386,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
+    "empty_streak": 5,
     "empty_minutes": 3,
-    "last_utc": "2026-12-30T00:02Z",
+    "last_utc": "2026-12-30T00:56Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
