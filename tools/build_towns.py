@@ -6,8 +6,8 @@
 - /senior-living-<town>/index.html: one page for each town, every licensed place that /help/ lists there in
   alphabetical order, the same facts for each, nothing ranked, a link to each record page and to /help/.
 
-DRAFT (work order P1 of 28 Dec 2026, private table row recczAAau8nywkepd): publication of these pages is held, and waits for the
-reader check of their values. Nothing here ranks, scores or recommends a place; no person's name is copied.
+Released after a reader check of their values and a release check (private table row recczAAau8nywkepd). Nothing here
+ranks, scores or recommends a place; no person's name is copied.
 
 Run from the repository root, after tools/build_records.py:
     python3 tools/build_towns.py

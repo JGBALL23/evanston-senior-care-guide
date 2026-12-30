@@ -41530,7 +41530,7 @@ RECORD_PAGES = (["senior-living-evanston/%s/index.html" % p["slug"] for p in
                  json.load(io.open("data/evanston-records.json", encoding="utf-8"))["places"]]
                 if os.path.isfile("data/evanston-records.json") else [])
 SHARED_ASSETS += RECORD_PAGES
-# 28 Dec 2026 (work order P1, a draft held on private table row recczAAau8nywkepd): the record pages of the licensed assisted living places
+# 28 Dec 2026 (private table row recczAAau8nywkepd): the record pages of the licensed assisted living places
 # in the nine other towns that /help/ lists, and one page per town, written by tools/build_towns.py from
 # data/town-records.json.
 def _town_pages():
