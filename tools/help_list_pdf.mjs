@@ -34,7 +34,7 @@ import path from "node:path";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 /* The day passed is the Chicago day of the request, as the notification gives it: the note, its file name and the answer use it. */
-import { answer, note, fits, join, words, Stop, TOWNS, CARE, WHEN, BUDGET, PAY, parsePrice, costCell, finding } from "../netlify/functions/help-answer.mjs";
+import { answer, note, fits, join, words, Stop, TOWNS, CARE, WHEN, BUDGET, PAY, parsePrice, costCell, finding, OFFER, OFFER_LIST } from "../netlify/functions/help-answer.mjs";
 export { parsePrice };
 import { PLACES } from "../netlify/functions/help-places.mjs";
 
@@ -115,17 +115,20 @@ export function html(b, opt = {}) {
     const { head, sup } = finding(cells, req, n);
     P.push(`<div class="call"><b>${esc(head)}</b><span>${esc(sup)}</span></div>`);
     const ask = secs.find((s) => s.h === "Ask each one first"), qs = ask ? ask.lines.slice(1).map((t) => t.replace(/^\d+\. /, "")) : [];
-    const questions = ask ? `<div class="qb"><h2>Three questions for your first call</h2><ol class="q">${qs.map((t, i) => `<li><span class="qn">0${i + 1}</span><span>${esc(t)}</span></li>`).join("")}</ol><p class="note">${esc(ask.lines[0].replace(/ Three questions by phone save visits:$/, ""))} Questions? Reply to the email it came with.</p></div>` : "";
+    const questions = ask ? `<div class="qb"><h2>Three questions for your first call</h2><ol class="q">${qs.map((t, i) => `<li><span class="qn">0${i + 1}</span><span>${esc(t)}</span></li>`).join("")}</ol><p class="note">${esc(ask.lines[0].replace(/ Three questions by phone save visits:$/, ""))}</p></div>` : "";
+    /* The invitation (30 Dec 2026, ACQ-2070), set off in a box of its own so it is seen at a glance. */
+    const offer = `<div class="offer"><b>${esc(OFFER)}</b><span>${esc(OFFER_LIST)}</span></div>`;
     const head3 = req.care === "unsure" ? "Starting price posted" : cap(kind) + " cost";
     const row = (c) => `<tr><th scope="row"><span class="nm">${esc(c.name)}</span><span class="tw">${esc(c.town)}</span></th><td><span class="pm${c.posted ? " y" : ""}">${c.main.map(esc).join("<br>")}${c.tag ? ` <span class="tg">${esc(c.tag)}</span>` : ""}</span><span class="pn">${esc(c.note.join(" "))}</span></td><td class="ph"><a href="${tel(c.phone)}">${esc(c.phone)}</a></td></tr>`;
     const table = `<table><colgroup><col class="c1"><col class="c2"><col class="c3"></colgroup><thead><tr><th scope="col">Community</th><th scope="col">${esc(head3)}</th><th scope="col">Phone</th></tr></thead><tbody>${cells.map(row).join("")}</tbody></table>`;
-    P.push(n > 7 ? questions + `<h2>All ${n}, by town</h2>` + table : table + questions);
+    P.push(n > 7 ? questions + offer + `<h2>All ${n}, by town</h2>` + table : table + questions + offer);
     P.push(`<p class="foot">${discHtml} ${esc(dflt)} Addresses, State records and sources are on the next page.</p>`);
   } else {
     P.push(`<h1>${esc(kindTitle)}: what the State's record shows</h1>`);
     P.push(`<p class="for">Your request: ${esc(reqLine)}</p>`);
     const others = TOWNS.filter((t) => !req.towns.includes(t) && PLACES.some((p) => p.town === t && fits(p, req.care)));
     P.push(`<div class="call"><b>${esc((secs[0].lines[0].match(/The State's record shows no .+? there\./) || [secs[0].lines[0]])[0].replace(/ there\.$/, ` in ${all ? "the 17 towns this guide covers" : join(towns)}.`))}</b>${others.length ? `<span>Towns where the record does show them, in alphabetical order among the 17 this guide covers: ${esc(join(others))}.</span>` : ""}</div>`);
+    P.push(`<div class="offer"><b>${esc(OFFER)}</b><span>${esc(OFFER_LIST)}</span></div>`);
     P.push(`<p class="foot">${discHtml} ${esc(dflt)}</p>`);
   }
   /* page 2: addresses and State records */
@@ -173,7 +176,7 @@ tbody th,tbody td{padding:6pt 11pt;vertical-align:top;text-align:left;font-weigh
 .nm{display:block;font-weight:700;font-size:11.5pt;line-height:1.3}.tw,.pn{display:block;font-size:9.2pt;color:#405b68}.pm{display:block;font-size:11pt;line-height:1.3}.pm.y{font-weight:700}
 .tg{display:inline-block;font-size:7.4pt;font-weight:700;color:#00675f;background:#fff;border:.75pt solid #00675f;border-radius:8pt;padding:.5pt 5pt;text-transform:uppercase;letter-spacing:.3pt;white-space:nowrap;vertical-align:1pt;margin-left:3pt}
 td.ph{vertical-align:middle;white-space:nowrap;font-size:11.5pt}a{color:#00675f;font-weight:700;text-decoration:underline;text-underline-offset:2pt}
-.qb{break-inside:avoid}ol.q{list-style:none;margin:0 0 4pt;padding:0}ol.q li{display:flex;gap:13pt;margin:0 0 3pt}.qn{color:#00675f;font-weight:700;font-size:10pt;padding-top:1pt}
+.offer{border:1.5pt solid #00675f;border-radius:10pt;padding:9pt 14pt 10pt;margin:10pt 0 12pt;break-inside:avoid}.offer b{display:block;color:#00675f;font-size:12.5pt;line-height:1.35;margin-bottom:3pt}.offer span{display:block;color:#21323b;font-size:10.8pt;font-weight:600}.qb{break-inside:avoid}ol.q{list-style:none;margin:0 0 4pt;padding:0}ol.q li{display:flex;gap:13pt;margin:0 0 3pt}.qn{color:#00675f;font-weight:700;font-size:10pt;padding-top:1pt}
 .note,.foot{font-size:9.4pt;color:#405b68}.foot{margin-top:7pt}.pb{break-before:page}
 .s2{font-size:11pt}.card{padding:6pt 12pt 5.5pt;border-radius:6pt;break-inside:avoid}.card.alt{background:#f0f5f6}.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:10pt}
 .card h3{font-size:12pt;margin:0;font-family:inherit}.card .links{font-size:9.6pt;white-space:nowrap}.card p{margin:2pt 0 0;font-size:10.4pt}.card .two{display:flex;gap:14pt;color:#405b68}.card .two p{flex:1}.card .more{font-size:8.4pt;line-height:1.33;color:#405b68}

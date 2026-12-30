@@ -14,7 +14,7 @@
    Evanston, on the day they were read. The consent sentence comes from the function, so
    the page, the function and the stored record cannot differ. */
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { answer, onPage, readTwice, toHtml, words, join, TOWNS, RULE, SHELTERED, LIMITS, NOT_TOTAL } from "../netlify/functions/help-answer.mjs";
+import { answer, onPage, readTwice, toHtml, words, join, TOWNS, RULE, SHELTERED, LIMITS, NOT_TOTAL, OFFER_FORM } from "../netlify/functions/help-answer.mjs";
 import { CONSENT_STATEMENT, KEEP_DAYS } from "../netlify/functions/find-help.mjs";
 
 const PLACES = JSON.parse(readFileSync("data/help-places.json", "utf8"));
@@ -87,6 +87,7 @@ ${nav}
       <li>Free. No name and no phone number.</li>
       <li>No calls. Your request is passed to no community.</li>
       <li>Every place that fits, in alphabetical order. Nothing is ranked.</li>
+      <li>${OFFER_FORM}</li>
     </ul>
     <p class="hub__key"><strong>Disclosure:</strong> the author of this guide works at Westminster Place. <a href="/sourcing/#disclosure">Full disclosure</a></p>
 
