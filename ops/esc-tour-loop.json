@@ -836,19 +836,22 @@
    }
   },
   {
-   "id": "ACQ-2045",
-   "task": "Verify the lines commit 7805bbe on claude/llms-town-pages-20261230 (PR #602) adds to llms.txt: each against the live town page's title and description, and that no listed page names Westminster Place",
-   "workstream": "search",
-   "lane": "search",
+   "id": "ACQ-2047",
+   "task": "Re-read Arbor Terrace Glenview's license on the IDPH facility lookup (the live town page shows a probationary license ending 29 Dec 2026, a date now past) and, if the State's record changed, correct its record and town entry by a small review pull request with its reader check",
+   "workstream": "technical",
+   "lane": "technical",
    "source": "followup",
-   "key": "verify-live:llms-town-pages:7805bbe",
-   "priority": 1,
-   "evidence": "PR #602, commit 7805bbe",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "key": "audit:arbor-terrace-glenview-license-20261230",
+   "priority": 2,
+   "evidence": "Reader check of PR #602, 30 Dec 2026 (ops/reviews/llms-town-pages-acq2044.md): /senior-living-glenview/ shows a probationary license ending 29 Dec 2026; the lookup is script-driven (plain fetch 301), so a browser read is needed",
+   "expected_tour_acquisition_value": "a Glenview family reading the page live since 30 Dec sees the State's current license status, the fact the page exists to give",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed line re-read against its source; packet line added in ops/reviews/llms-town-pages-acq2044.md",
+   "done_when": "the lookup read in a browser on or after 30 Dec 2026 with its date; either 'record unchanged' with the reason the page still holds, or a review PR correcting the entry and its reader check",
    "status": "ready",
-   "found_utc": "2026-12-30T01:46Z"
+   "found_utc": "2026-12-30T01:53Z"
   }
  ],
  "completed": [
@@ -52700,6 +52703,55 @@
     "ref": "PR #602"
    },
    "done_utc": "2026-12-30T01:49Z"
+  },
+  {
+   "id": "ACQ-2045",
+   "task": "Verify the lines commit 7805bbe on claude/llms-town-pages-20261230 (PR #602) adds to llms.txt: each against the live town page's title and description, and that no listed page names Westminster Place",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:llms-town-pages:7805bbe",
+   "priority": 1,
+   "evidence": "PR #602, commit 7805bbe",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed line re-read against its source; packet line added in ops/reviews/llms-town-pages-acq2044.md",
+   "status": "done",
+   "found_utc": "2026-12-30T01:46Z",
+   "result": "Reader check of commit 7805bbe (agent in this session): links, titles and the Westminster guard hold; 2 scope defects across 10 lines (the copied town-page description said 'every licensed assisted living and memory care place' where nursing homes are not listed, and promised a price and report steps the two sheltered-care entries in Glenview and Northbrook do not carry). Counts: Quotations checked 0, claims scope-checked 48, scope defects 10, corrections required 10. Verdict: publish-ready after corrections. Corrections applied in c2c806a (tools/build_towns.py description; 8 town pages and llms.txt rebuilt; tests 862/862 and 14740/14740) and verified under ACQ-2046.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/llms-town-pages-acq2044.md"
+   },
+   "done_utc": "2026-12-30T01:53Z"
+  },
+  {
+   "id": "ACQ-2046",
+   "task": "Verify the corrections commit c2c806a on claude/llms-town-pages-20261230 (PR #602) made after the reader check of ACQ-2045: the town-page description and the llms.txt lines built from it",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:llms-town-pages:c2c806a",
+   "priority": 1,
+   "evidence": "PR #602, commit c2c806a; ops/reviews/llms-town-pages-acq2044.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-30T01:50Z",
+   "result": "Second independent reader (agent in this session) re-read every sentence commit c2c806a changed: the 8 town lines now match each page's own first paragraph (assisted living or sheltered care alone, nursing homes not listed) and 'the starting price where the place prints one' holds for all 16 record pages (9 print a price, 7 say none) and both sheltered-care entries. Corrections verified. PR #602 is ready for the daily cut.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/llms-town-pages-acq2044.md"
+   },
+   "done_utc": "2026-12-30T01:53Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -52710,7 +52762,7 @@
   "picked": "ACQ-2035 done, ACQ-2036 done, ACQ-2037 done, ACQ-2038 done (reopened), ACQ-2039 done, ACQ-2040 done, ACQ-2041 done, ACQ-2042 done, ACQ-2043 done",
   "why": "Worked: PR #601 corrects two live guides, every commit verified; first help request found and owner alerted; stopped: no-worthwhile-work; resume: the 30 Dec package cut or the request's arrival read"
  },
- "last_verified_action": "ACQ-2044 done 2026-12-30T01:49Z: PR #602 (claude/llms-town-pages-20261230, commit 7805bbe): tools/build_llms.py now adds a section 'Licensed places by town, near Evanston' to /llms.txt, one li…",
+ "last_verified_action": "ACQ-2046 done 2026-12-30T01:53Z: Second independent reader (agent in this session) re-read every sentence commit c2c806a changed: the 8 town lines now match each page's own first paragraph (as…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53825,21 +53877,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJkGWoqiQW7mWGJNM",
-   "utc": "2026-12-30T01:49Z",
+   "utc": "2026-12-30T01:53Z",
    "since_utc": "2026-12-30T01:42Z",
    "stock_ready_start": 68,
-   "productive_min": 2,
+   "productive_min": 4,
    "time_s": {
     "lab: nothing found": 153,
-    "tasks": 299
+    "tasks": 500,
+    "planning": 14
    },
-   "mark_utc": "2026-12-30T01:49:32Z",
-   "current": {
-    "what": "ACQ-2045",
-    "since_utc": "2026-12-30T01:47Z"
-   },
+   "mark_utc": "2026-12-30T01:53:07Z",
    "deliverables": [
-    "pr:PR #602"
+    "pr:PR #602",
+    "review_packet:ops/reviews/llms-town-pages-acq2044.md",
+    "verification:ops/reviews/llms-town-pages-acq2044.md"
    ]
   },
   "monitor": {
@@ -66065,9 +66116,9 @@
     ],
     "owner_open": 10,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T00:02Z",
-    "last_plan_result": "Search Console read of 23 Dec (period 23 Nov-20 Dec, the payload of this run) re-read: the local-intent cluster (assisted living / memory care / nursing homes + Evanston, 4-47 showings at 53-90) is the target of the Evanston directory and record pages live since 28 Dec and of #591, whose effect onl…",
-    "last_plan_run": "cse_014eaiSc5HN43CHvbjz2NHj6"
+    "last_planned_utc": "2026-12-30T01:49Z",
+    "last_plan_result": "30 Dec 01:4xZ: crawl of the live sitemap (224 URLs, all 200, canonical and h1 correct; long titles are front-loaded and not a defect); the 8 town pages live since 01:32Z (#591) were absent from /llms.txt: ACQ-2044 added and worked (PR #602). Payload Search Console read is the 23 Dec one, already on…",
+    "last_plan_run": "cse_014eaiSdJkGWoqiQW7mWGJNM"
    },
    {
     "id": "technical",
@@ -66597,6 +66648,7 @@
    }
   ],
   "log": [
+   "2026-12-30T01:49Z search +1: 30 Dec 01:4xZ: crawl of the live sitemap (224 URLs, all 200, canonical and h1 correct; long titles are front-loaded and not a defect); the 8 town pages live si…",
    "2026-12-30T00:02Z distribution +0: Distribution: posts stocked day by day to 5 Jan (FB-LINK-POSTS), 37 em-help follow-ups for 30 Dec and 4 Jan, PR #597 waiting for the cut; the funnel read (veri…",
    "2026-12-30T00:02Z search +0: Search Console read of 23 Dec (period 23 Nov-20 Dec, the payload of this run) re-read: the local-intent cluster (assisted living / memory care / nursing homes …",
    "2026-12-29T22:53Z build +0: 29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 2…",
@@ -66635,8 +66687,7 @@
    "2026-12-28T20:54Z search +0: Looked at the Search Console cluster of the 28 Dec payload. The largest choosing searches either already have a task or will be served by pages waiting to go l…",
    "2026-12-28T18:16Z conversion +0: 5 tour-form views and 4 assessment starts in 28 days (constraint numbers); the owner's reviews come at 25, 50 and 100 genuine tour-form views and no defect was…",
    "2026-12-28T18:16Z demand +0: DEMAND.md Open holds 2 worker topics, both already answered on main (asset-gaps sweep this session). The payload's queries with impressions (advance directive …",
-   "2026-12-28T18:16Z technical +0: Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, exc…",
-   "2026-12-28T18:16Z publish +0: Drafts pages not on main: 1 (licensed-assisted-living-near-evanston-idph-list, publish-ready, corrections verified); it is in batch #384, which stands in contr…"
+   "2026-12-28T18:16Z technical +0: Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, exc…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -92155,7 +92206,7 @@
    ]
   },
   "evidence": {
-   "fp": "780847b541d1",
+   "fp": "92653be91a66",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -92164,7 +92215,7 @@
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
     "growth.json": "7d49e8bcbb25",
-    "live.json": "1ad1f2810e26",
+    "live.json": "c0a3fda2526c",
     "loopctl.py": "d54ede3108f3",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
@@ -92176,14 +92227,14 @@
     "procedure": "1e3d363561f4",
     "proposals": "cc0e4ff04032",
     "research": "41ed74983fe1",
-    "reviews": "86a8f99c3af0",
+    "reviews": "f603f1ecd93e",
     "strategy": "c35e056d6faa",
     "tools": "fb64309a7bea",
     "loop:activation": "a8cea986c3b2",
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "e8c15640ab73",
+    "loop:completed": "0a7dcc05c06c",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/migrated_from": "a8c11ef3116b",
     "loop:controller/package": "6102e94ea245",
@@ -92193,7 +92244,7 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "b3ad6e4be719",
+    "loop:last_verified_action": "54d92da70419",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "603ef725f905",
@@ -92219,7 +92270,7 @@
     "loop:planner/idle_wake_floor_minutes": "b6589fc6ab0d",
     "loop:planner/improve": "518fcad33d7c",
     "loop:planner/investigation": "93dbabc0757d",
-    "loop:planner/lanes": "678a7c1d2554",
+    "loop:planner/lanes": "aafb9ab77325",
     "loop:planner/learn_hours_per_day": "1574bddb75c7",
     "loop:planner/low_water": "77de68daecd8",
     "loop:planner/make_ops_about": "f10abcfe62a3",
@@ -92237,7 +92288,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "e90a01310ce4",
+    "loop:queue": "4d856716ab66",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -92246,54 +92297,18 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-30T01:11Z",
+   "since_utc": "2026-12-30T01:49Z",
    "moved": [
-    "cloud.json",
+    "live.json",
     "loop:completed",
-    "loop:controller/package",
     "loop:last_verified_action",
     "loop:planner/lanes",
     "loop:queue",
     "reviews"
    ],
    "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSbgjnvFqZ9CFxf4eA8",
-    "utc": "2026-12-30T01:11Z",
-    "day": "2026-12-29",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "Every play the worker can execute has its next step dated: Search Console reads after 27 Dec and 4 Jan, the answer-engine read on or after 12 Jan, the IDPH flyer on or after 1 Jan; none is due tonight."
-     },
-     "operator stock": {
-      "basis": "needs-evidence",
-      "why": "41 items are ready for 30 Dec and the classes left are used up; what to add next should follow the 30 Dec round's openings and the first request's arrival note, both readable from tomorrow."
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "The lab look of this session (first-request-24h) found the first request; the next move is the operator's copy to that family, not a build. The seller lens can wait for the next session with fresh reads."
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "build, publish, demand and search were planned from the same Search Console read of 24 Dec with +0; a new read (period ending after 27 Dec) is needed before a new pass adds anything."
-     },
-     "sweep angles": {
-      "basis": "needs-evidence",
-      "why": "asset-gaps rests on the same Search Console and demand evidence already swept; nothing new arrived since the last sweep that would change its answer."
-     },
-     "backlog discovery": {
-      "basis": "low-value",
-      "why": "The lab look replaced the fallback avenues this session; a further backlog pass would rework records already read today without new evidence."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the requests means ten times the choosing families reaching /help/: more arrivals like fb-esn-1229 (the only tagged arrival that preceded a request), the em-help rounds of 30 Dec and 4 Jan, and the paid local search test held for the owner (private row recCjyzHmoYmdSYqa).",
-     "next_best": "Read the first request's arrival note and the 30 Dec round's openings by tag; if the Facebook post brought it, the next posts and groups are the play to scale, by the operator.",
-     "worthwhile_when": "The supervising session has read the request and the 30 Dec round, or a Search Console read with a period ending after 27 Dec arrives."
-    }
-   },
-   "epoch": 8
+   "stop": null,
+   "epoch": 9
   }
  },
  "owner_decisions": [
