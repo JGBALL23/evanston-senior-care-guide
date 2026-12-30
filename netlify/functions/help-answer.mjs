@@ -504,6 +504,11 @@ export function pageHtml(places, req, made) {
     out.push(`<p class="ha__count">${esc(cap(num(n)))} ${n === 1 ? "community" : "communities"} in ${esc(num(pt.length))} ${pt.length === 1 ? "town" : "towns"}${n > 1 ? ", listed by town and then by name" : ""}. Tap a phone number to call.</p>`);
     const { head, sup } = finding(cells, req, n);
     out.push(`<div class="ha__finding"><strong>${esc(head)}</strong><span>${esc(sup)}</span></div>`);
+    /* Shown, not folded (release check, 30 Dec 2026): the towns with none, the places left out, and Medicaid when it is the
+       only way of paying chosen (the generator puts that before the list). */
+    const shown = secs.filter((s) => !s.places && !s.h && s !== secs[0] && !/reply DELETE/.test(s.lines[0])).flatMap((s) => s.lines);
+    const medicaidOnly = secs.indexOf(secs.find((s) => s.h === "Paying")) === 1 ? secs[1].lines : [];
+    if (shown.length || medicaidOnly.length) out.push(`<div class="ha__note">${shown.concat(medicaidOnly).map((t) => `<p>${link(t)}</p>`).join("")}</div>`);
     const head3 = req.care === "unsure" ? "Starting price posted" : cap(kind) + " cost";
     const row = (c) => `<tr><th scope="row"><span class="ha__nm">${esc(c.name)}</span><span class="ha__tw">${esc(c.town)}</span></th>`
       + `<td><span class="ha__pm${c.posted ? " ha__pm--y" : ""}">${c.main.map(esc).join("<br>")}</span>${c.tag ? `<span class="ha__tag">${esc(c.tag)}</span>` : ""}${c.note.length ? `<span class="ha__pn">${esc(c.note.join(" "))}</span>` : ""}</td>`
@@ -523,13 +528,18 @@ export function pageHtml(places, req, made) {
     const none = (secs[0].lines[0].match(/The State's record shows no .+? there\./) || [secs[0].lines[0]])[0].replace(/ there\.$/, ` in ${all ? "the 17 towns this guide covers" : join(towns)}.`);
     out.push(`<div class="ha__finding"><strong>${esc(none)}</strong>${others.length ? `<span>Towns where the record does show them, in alphabetical order among the 17 this guide covers: ${esc(join(others))}.</span>` : ""}</div>`);
   }
-  /* Good to know: every other line of the answer, word for word, under its own heading. */
-  const gk = [];
+  /* Good to know: every other line of the answer, word for word, under its own heading. Lines without a heading of
+     their own (the towns with none, the places left out) go under "About this list", wherever the generator put them. */
+  const sister = (secs.flatMap((s) => s.lines || []).find((t) => / and Westminster Place have the same operator\.$/.test(t)));
+  const p_ = (t) => `<p>${link(t)}</p>`, h4 = (h) => `<h4 class="ha__gh">${esc(h)}</h4>`;
+  const loose = secs.filter((s) => !s.places && !s.h && s !== secs[0] && !/reply DELETE/.test(s.lines[0]));
+  const gk = [h4("About this list") + [secs[0], ...loose].flatMap((s) => s.lines).map(p_).join("")];
   for (const s of secs) {
-    if (s.places || s.h === "Ask each one first") continue;
-    const h = s.h || (s === secs[0] ? "About this list" : /reply DELETE/.test(s.lines[0]) ? "Changes and deleting" : "");
-    gk.push((h ? `<h4 class="ha__gh">${esc(h)}</h4>` : "") + s.lines.map((t) => `<p>${link(t)}</p>`).join(""));
+    if (s.places || s.h === "Ask each one first" || !s.h) continue;
+    gk.push(h4(s.h) + s.lines.filter((t) => !(n && t === sister)).map(p_).join(""));
   }
-  out.push(`<details class="ha__more"${n ? "" : " open"}><summary>Good to know: timing, paying, what this list cannot tell you</summary><div class="ha__body">${gk.join("")}</div></details>`);
+  for (const s of secs.filter((s) => !s.h && s.lines && /reply DELETE/.test(s.lines[0]))) gk.push(h4("Changes and deleting") + s.lines.map(p_).join(""));
+  /* With no place listed there is nothing above it, so it stands open. */
+  out.push(`<details class="ha__more"${n ? "" : " open"}><summary>Good to know: timing, paying, what this list cannot tell you, changes and deleting</summary><div class="ha__body">${gk.join("")}</div></details>`);
   return `<div class="ha">${out.join("\n")}</div>`;
 }
