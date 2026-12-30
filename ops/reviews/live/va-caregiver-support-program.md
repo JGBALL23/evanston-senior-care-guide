@@ -83,3 +83,14 @@ Commit 94088dd on claude/va-stipend-locality-table, read in /tmp/reader2-va-care
 - Sourcing page: "...the U.S. Office of Personnel Management for its own federal pay tables, ..." Same: the guide uses OPM only for its own GS tables.
 Corrections verified
 Reader: agent in cse_014eaiSdSHx3sWUe2zRDcw1N
+
+## Reader check 2026-12-30
+
+Reader: independent reader agent, session cse_014eaiSafKSWXNQAaEdqHVF9.
+
+Commit 894370f on claude/va-caregiver-title-20261230, read in /tmp/reader-va-caregiver-support-program. The commit changes only the search title (build-guides.py "title", and the matching _dist <title>, og:title and JSON-LD headline). No body sentence, quotation, figure, source or link changed. The old title is gone from the whole repository, and the branch differs from main only in these two files. Quotecheck: 37 quotations, 37 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 9 cited pages, 0 unreadable. I fetched VA.gov's PCAFC page myself today (HTTP 200, "Last updated: November 10, 2026").
+
+- "VA Comprehensive Assistance for Family Caregivers (PCAFC) Stipend" (title, og:title, headline). Source: VA.gov PCAFC page, H1 "The Program of Comprehensive Assistance for Family Caregivers" and intro "...how to apply for the Program of Comprehensive Assistance for Family Caregivers (PCAFC)". Under "What benefits can eligible primary and secondary caregivers receive?" it says: "Eligible primary family caregivers may also receive these benefits: A monthly stipend (payment)." Same scope. The title names the federal VA program and its stipend, and says nothing about who gets paid. The page's H1 and description tell the reader that the stipend has requirements and that support is open to everyone else. Not a quotation, so rule (a) does not apply. A note, not a defect: the title drops VA's "Program of", so the words in front of "(PCAFC)" do not fully spell out the acronym. The build comment's "The acronym is written out, as VA names it" overstates this. VA's own <title> is "VA Family Caregiver Assistance Program". An optional exact form is "VA Program of Comprehensive Assistance for Family Caregivers (PCAFC) Stipend".
+Corrections verified
+Reader: agent in cse_014eaiSafKSWXNQAaEdqHVF9
+Comment-only follow-up 61a2eded (per the reader note); PR #618.
