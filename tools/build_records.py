@@ -184,13 +184,15 @@ def price_section(name, help_places, printed):
                    " Its page does not say &ldquo;a month&rdquo;." if month else "", NOT_TOTAL, links)
 
 
-def build_one(p, c, d, others, nav, price=""):
+def build_one(p, c, d, others, nav, price="", title=None, desc_more=""):
     read = d["read"]
     name = c["name"]
     slug = "%s/%s" % (hub.SLUG, p["slug"])
-    title = "%s: State License and Inspection Record" % name
+    # title and desc_more are given only by build() below, for the Evanston pages. tools/build_towns.py (draft #591)
+    # calls build_one without them and rewrites the default title itself, so the default stays as it was.
+    title = title or "%s: State License and Inspection Record" % name
     desc = ("What Illinois&rsquo;s public record shows for %s in Evanston: its license, its licensed units, the "
-            "State&rsquo;s inspection dates and how to open each report." % name)
+            "State&rsquo;s inspection dates and how to open each report%s." % (name, desc_more))
     last = last_annual(p)
 
     rows = [("License", "%s, %s to %s" % (p["license"], p["from"], p["to"])),
@@ -448,6 +450,20 @@ PAGE = """<!DOCTYPE html>
 """
 
 
+def prints_care_price(name, help_places):
+    """True when the place's card on /senior-living-prices/ prints an assisted living or memory care price."""
+    pr = next(x for x in help_places if x["name"] == name).get("price") or {}
+    return bool(pr.get("assisted") or pr.get("memory"))
+
+
+def record_title(name, priced):
+    """29 Dec 2026 (work order P1, part 4, as on the town pages of #591): the title carries the place's name, the
+    town and the words a family types. "Starting Price" only where the page prints a care price."""
+    town = "" if "Evanston" in name else ", Evanston"
+    return "%s%s: Assisted Living License, Inspections and Starting Price" % (name, town) if priced else \
+        "%s%s: Assisted Living License and Inspections" % (name, town)
+
+
 def build():
     d = json.load(io.open(DATA, encoding="utf-8"))
     comms = {c["slug"]: c for c in json.load(io.open(PLACES, encoding="utf-8"))["communities"]}
@@ -462,8 +478,24 @@ def build():
         others = [(s, comms[s]["name"]) for s in order if s != p["slug"]]
         out = os.path.join(hub.SLUG, p["slug"], "index.html")
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        io.open(out, "w", encoding="utf-8", newline="\n").write(build_one(p, comms[p["slug"]], d, others, nav,
-                                                                            price_section(comms[p["slug"]]["name"], help_places, printed)))
+        name = comms[p["slug"]]["name"]
+        c = dict(comms[p["slug"]])
+        # 29 Dec 2026, reader check of #599: the record page's button is the place's own information request. The Evanston
+        # list may cite another page of the place's site for its own line (data/evanston-communities.json, 6fd4fb3); where
+        # that cited page is the bare home page and the request for help holds a contact page, the record page keeps that one.
+        hc = next((x.get("contact") for x in help_places if x["name"] == name), None)
+        own = (c.get("contact") or {}).get("url") or ""
+        if hc and hc != own and re.sub(r"^https?://[^/]+", "", own) in ("", "/"):
+            c["contact"] = {"url": hc, "label": "Its own information request page"}
+        extra = {}
+        # Westminster Place's page keeps its title and description: how it is presented is not changed here.
+        if name != "Westminster Place":
+            priced = prints_care_price(name, help_places)
+            extra = {"title": record_title(name, priced),
+                     "desc_more": ", and the starting price its own site prints" if priced else ""}
+        io.open(out, "w", encoding="utf-8", newline="\n").write(build_one(p, c, d, others, nav,
+                                                                            price_section(name, help_places, printed),
+                                                                            **extra))
         print("wrote", out)
 
 

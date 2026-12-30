@@ -137,7 +137,12 @@ def facts(kind, c, read, rec):
         return (k["fact"], "Its own site, read %s" % read["own_sites"])
     if kind == "affordable":
         src = "HUD&rsquo;s record" if k.get("source") == "hud" else "The Housing Authority of Cook County&rsquo;s page"
-        return (k["fact"], "%s, read %s" % (src, read["hud"]))
+        line = "%s, read %s" % (src, read["hud"])
+        # 29 Dec 2026 (ESCG worker ACQ-1978): a second source read on its own
+        # day (the Housing Authority's page beside HUD's record).
+        if k.get("also"):
+            line += "; the Housing Authority of Cook County&rsquo;s page, read %s" % k["also"]["read"]
+        return (k["fact"], line)
     raise SystemExit("unknown kind " + kind)
 
 
