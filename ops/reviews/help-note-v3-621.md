@@ -168,3 +168,81 @@ Suites' final lines at e26afe05:
 | `node check-guides.js` | `14740 passed, 0 failed   (14740 checks)` |
 
 Verdict: release
+
+## Reader check 30 Dec 2026 (head 01f7d3e)
+
+I am an independent reader. I made a fresh clone of `claude/help-note-v3-20261230` at /tmp/reader-621, at head 01f7d3e3. I changed no file in the repository, committed nothing, pushed nothing and contacted no one. The tree is clean.
+
+**What I read.** `git diff e26afe0 01f7d3e` touches two files: netlify/functions/help-answer.mjs and tools/test_find_help.mjs. I checked it against ops/proposals/help-note-v3-2026-12-30.md, which is the question table with its 22:0xZ change, the rule on the top range and the six examples. I also checked it against the reference builder, help-note-v3-reference-2026-12-30.js.txt. The code changes are:
+- `costCell`: no range mark when the range is `o10`.
+- `finding`: `band` is false for `o10`, so the finding gives the plain count.
+- `note`: `band` is false for `o10`, so the note gives count and span. The choices now are: location always, affordability not with `o10`, the level of care for assisted living only. Unless the move is as soon as possible, `NOTE_THIRD` (insurance first, then VA) takes the third place.
+- Two smaller changes:
+  - Kind of care not known: "(neither stated as monthly)" is said once, and the verb is "doesn't" when the count is one.
+  - "It's" or "They're" marked now follows the number of places marked, those below the range included.
+
+Both smaller changes match the reference builder line for line. The first one is needed for example D to come out word for word.
+
+**Changed assertions.** I read every changed assertion in the test diff.
+- The row range-mark check skips `o10`. The "mark without a range" check now also fails on `o10`.
+- noteV3's `band` excludes `o10`. A new check says the `o10` note says nothing of range, within, inside, below or under.
+- The expected choices follow the new table.
+- `asks about location with all 17 towns` is removed, because the specification now always offers location. A new check, `affordability with the top range`, is added.
+- The "They're after One of the" check is narrowed to `...range\. They're`. This had to change, because "One of the 10 ... and four below it. They're marked" is now correct. A new check, "It's with more than one place marked", is added in its place.
+- `shouldName` excludes `o10`.
+- The six examples are updated to the specification's text.
+- Two new checks are added: the top range, and the way of paying in third place.
+
+No assertion is loosened beyond what the specification change requires.
+
+**Final lines of the four suites at 01f7d3e:**
+
+| Test | Final line |
+| --- | --- |
+| `node tools/test_find_help.mjs` | `128 passed, 0 failed` |
+| `node tools/test_help_compare.mjs` | `9 passed, 0 failed` |
+| `node test.js` | `862/862 passed` |
+| `node check-guides.js` | `14740 passed, 0 failed   (14740 checks)` |
+
+**My sweep.** I wrote my own script outside the repository and ran 31,680 requests through note(). Each request is one combination of:
+- 3 price variants: the live records; Westminster Place and Lake Forest Place given test prices inside the ranges; and the same two given test prices of $11,000 and $12,500, with Lake Forest Place also at $4,500.
+- 22 sets of towns: all 17; each of 11 single towns, including no-place towns such as Kenilworth; and 10 mixed sets, including all but Evanston.
+- 3 kinds of care, 4 dates and 5 ranges.
+- 8 sets of ways of paying: own, ltci, va, medicaid, ltci+va, own+medicaid, unsure, va+medicaid.
+
+The question in each note was compared with my own reading of the table: the first row that applies, with the choices in the specification's order and the third place as the specification sets it.
+
+For every `o10` request (6,336), I also built `D.html(D.build(...))` and `pageHtml` and checked:
+- No row or table cell carries a range mark.
+- The finding on the list's first page and on the page is the same as with no range given, which is the plain count.
+- With two or more places, the note gives the count and the span. Its finding paragraph equals the paragraph for no range, up to the tap clause and the unit.
+- The note has none of "range", "within", "inside", "below", "under" or "over $10,000".
+
+For one in three of the other requests, the page and the list were compared byte for byte with e26afe0's code.
+
+Every note was compared with e26afe0's note. Each of the 5,409 that differ was classified by which part changed.
+
+**Results.** There are 0 defects.
+- Word counts before "Warmly" run from 66 to 89, mean 76.8. 264 notes are over 80, and every one is the shortest form. My count matched `leadWords` every time.
+- Every note had "Hi there,", "Warmly," and the signature, with one question at the end.
+- Every question is the table's row: 4,350 every other request, 1,450 as soon as possible, 2,360 nothing in range, 1,540 one place, 1,100 no price, 5,700 kind of care not known, 9,900 Medicaid and 5,280 no place.
+- The question offers location in every every-other-request and as-soon-as-possible case. It never offers affordability with `o10`.
+- With `o10` every check above held.
+- No note names Westminster Place or Lake Forest Place before "Warmly", in any variant, and neither does the summary.
+- The six examples come out word for word, with 80, 80, 76, 78, 77 and 78 words. I took the text straight from the specification file.
+
+**Differences from e26afe0.**
+- Most are the new choices: 1,995, plus 54 where the acknowledgment also changed.
+- 2,160 are the top range.
+- 880 are the kind of care not known.
+- 320 are the "They're marked" agreement, for example care assisted, towns Evanston, Glenview, Highland Park and Lake Bluff, as soon as possible, $7,500 to $10,000. That note now reads "One of the 10 ... within your range, and four below it. They're marked".
+- Nothing else changed. Pages and lists outside `o10` are byte for byte unchanged.
+
+**Control run.** I ran the same sweep on e26afe0's code. It flagged the old choices, all the top-range checks and examples A, D and E, so the checks can fail.
+
+**Observations, not defects:**
+1. The "They're" agreement and the "doesn't" agreement are outside the four items the task names. They follow the reference builder and the specification's text, and they correct grammar.
+2. A note from before this PR: with `o10`, the page's section "Starting prices, as each place prints them" from `answer()` still says "Assisted living starts below your range: ...". For example: assisted living, all 17 towns, 1 to 3 months, over $10,000. That text is not changed by this PR and is not among the items. The note, the rows and both findings are as the specification sets them.
+
+Verdict: release
+Reader: agent in cse_014eaiSeF1p4orGeHpHfbmcf

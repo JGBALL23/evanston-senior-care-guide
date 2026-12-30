@@ -788,42 +788,6 @@
    "not_before_utc": "2026-12-31T16:00Z",
    "waiting_for": "#621 merged into main",
    "found_utc": "2026-12-30T20:58Z"
-  },
-  {
-   "id": "ACQ-2081",
-   "task": "ON THE BRANCH OF PULL REQUEST #621 (the note, version 3). ops/proposals/help-note-v3-2026-12-30.md and its reference file were refreshed on 30 Dec 2026 at the evening block, after the first request answered in this form; the pull request is brought to them. (1) THE CHOICES of the last two rows of the question table: location always; affordability not with the top range; the level of care for assisted living; then State inspection results and the size of the community; as soon as possible keeps 'how soon a move could happen' as the third; otherwise, where long-term care insurance or VA benefits were named as a way of paying, the third is 'how your long-term care insurance fits in' or 'how VA benefits might help'. (2) THE TOP RANGE (over $10,000 a month) has no upper end: the note gives the count of places that publish a price and the span of those prices and says nothing of inside or below; no range mark on a row of the list or of the page's table; the first page of the list and the page's finding give the plain count. (3) The file's six examples word for word (A and E changed with the choices). (4) tools/test_find_help.mjs follows; nothing else in the pull request changes. The release check by a session that built none of it reads the diff since e26afe0 and reruns the suites and its sweep. The supervising session then checks #617 to #621 in one run.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "help-note-v3-refine-20261230",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "ops/proposals/help-note-v3-2026-12-30.md (the paragraph marked 'Changed on 30 Dec 2026' and the four rules added under 'Rules that hold in every note'); the first copy in this form went out on 30 Dec at 22:07Z from the operator's builder",
-   "expected_tour_acquisition_value": "The site's generator and the operator's builder give the same note again, so the operator's step can send the site's own text.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "Pull request #621 at a new head whose note() gives the refreshed file's six examples word for word, with the top range handled as (2) on the note, the list and the page; tools/test_find_help.mjs green; the release check's last line is a verdict.",
-   "found_utc": "2026-12-30T22:15Z"
-  },
-  {
-   "id": "ACQ-2082",
-   "task": "Release check of pull request #621 at head 01f7d3e (ACQ-2081, the refreshed proposal of 30 Dec 2026): read the diff since e26afe0 against ops/proposals/help-note-v3-2026-12-30.md, rerun the suites and a sweep, by a reader that built none of it.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:help-note-v3-621:01f7d3e",
-   "priority": 1,
-   "evidence": "commit 01f7d3e on claude/help-note-v3-20261230 (ACQ-2081)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "a reviewer agent with a fresh context, started in this session",
-   "done_when": "ops/reviews/help-note-v3-621.md carries a 'Reader check' section for 01f7d3e whose last line is a verdict.",
-   "status": "ready",
-   "found_utc": "2026-12-30T22:46Z"
   }
  ],
  "completed": [
@@ -53711,6 +53675,62 @@
    ],
    "lesson": "A one-place request is where the note's sentences break (no price, price above range, kind of care unknown): sweep each town alone, not only the 960 combinations.",
    "done_utc": "2026-12-30T20:58Z"
+  },
+  {
+   "id": "ACQ-2081",
+   "task": "ON THE BRANCH OF PULL REQUEST #621 (the note, version 3). ops/proposals/help-note-v3-2026-12-30.md and its reference file were refreshed on 30 Dec 2026 at the evening block, after the first request answered in this form; the pull request is brought to them. (1) THE CHOICES of the last two rows of the question table: location always; affordability not with the top range; the level of care for assisted living; then State inspection results and the size of the community; as soon as possible keeps 'how soon a move could happen' as the third; otherwise, where long-term care insurance or VA benefits were named as a way of paying, the third is 'how your long-term care insurance fits in' or 'how VA benefits might help'. (2) THE TOP RANGE (over $10,000 a month) has no upper end: the note gives the count of places that publish a price and the span of those prices and says nothing of inside or below; no range mark on a row of the list or of the page's table; the first page of the list and the page's finding give the plain count. (3) The file's six examples word for word (A and E changed with the choices). (4) tools/test_find_help.mjs follows; nothing else in the pull request changes. The release check by a session that built none of it reads the diff since e26afe0 and reruns the suites and its sweep. The supervising session then checks #617 to #621 in one run.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-note-v3-refine-20261230",
+   "priority": 1,
+   "status": "done",
+   "evidence": "ops/proposals/help-note-v3-2026-12-30.md (the paragraph marked 'Changed on 30 Dec 2026' and the four rules added under 'Rules that hold in every note'); the first copy in this form went out on 30 Dec at 22:07Z from the operator's builder",
+   "expected_tour_acquisition_value": "The site's generator and the operator's builder give the same note again, so the operator's step can send the site's own text.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "Pull request #621 at a new head whose note() gives the refreshed file's six examples word for word, with the top range handled as (2) on the note, the list and the page; tools/test_find_help.mjs green; the release check's last line is a verdict.",
+   "found_utc": "2026-12-30T22:15Z",
+   "result": "PR #621 at head 01f7d3e on claude/help-note-v3-20261230 follows the refreshed proposal. (1) The question's choices: location always; affordability not with the top range; the level of care for assisted living; as soon as possible keeps the move timing third; otherwise LTCI or VA takes the third place (NOTE_THIRD). (2) The top range: the note gives count and span, nothing of inside or below; costCell sets no range mark; finding() gives the plain count (page and list). (3) The six examples come out word for word (80, 80, 76, 78, 77, 78 words). (4) tools/test_find_help.mjs follows, with new checks; 8 checks fail against e26afe0. Suites: test_find_help 128/0, test_help_compare 9/0, test.js 862/862, check-guides 14740/0. Release check (ACQ-2082, independent agent): Verdict: release. PR description updated with the change list and the tests changed.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#621 @ 01f7d3e"
+   },
+   "sources": [
+    "ops/proposals/help-note-v3-2026-12-30.md",
+    "ops/proposals/help-note-v3-reference-2026-12-30.js.txt"
+   ],
+   "lesson": "Work from the proposal's refreshed rule list and examples, then compare against the reference builder. 'They're' after 'One of the N ... and K below it' is correct, so a grammar check must count every place marked.",
+   "done_utc": "2026-12-30T22:52Z"
+  },
+  {
+   "id": "ACQ-2082",
+   "task": "Release check of pull request #621 at head 01f7d3e (ACQ-2081, the refreshed proposal of 30 Dec 2026): read the diff since e26afe0 against ops/proposals/help-note-v3-2026-12-30.md, rerun the suites and a sweep, by a reader that built none of it.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:help-note-v3-621:01f7d3e",
+   "priority": 1,
+   "evidence": "commit 01f7d3e on claude/help-note-v3-20261230 (ACQ-2081)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "a reviewer agent with a fresh context, started in this session",
+   "done_when": "ops/reviews/help-note-v3-621.md carries a 'Reader check' section for 01f7d3e whose last line is a verdict.",
+   "status": "done",
+   "found_utc": "2026-12-30T22:46Z",
+   "result": "Release check of #621 at 01f7d3e by a reviewer agent with a fresh context (built none of it). It read the diff since e26afe0 against the proposal and the reference builder, read every changed assertion (none loosened beyond the specification) and reran the four suites (128/0, 9/0, 862/862, 14740/0). Its sweep covered 31,680 requests: three price-data versions, 22 town sets, every care, date, range and 8 ways of paying. Result: 0 defects; examples word for word; WP and LFP never named; 66 to 89 words, and every note over 80 is the shortest form. The control run on e26afe0 fails. Verdict: release. One older point for a follow-up: with o10, answer()'s price section still says 'starts below your range'.",
+   "verdicts": [
+    "release"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/help-note-v3-621.md"
+   },
+   "done_utc": "2026-12-30T22:52Z"
   }
  ],
  "blocked": [],
@@ -53721,7 +53741,7 @@
   "picked": "none ready",
   "why": "Worked: open-field look at the 30 Dec Search Console read (clicks only at position under 35; responsible-party cluster already Open in DEMAND.md); stopped: no-worthwhile-work; resume: read ending after 27 Dec or 31 Dec cut"
  },
- "last_verified_action": "ACQ-2076 done 2026-12-30T20:58Z: PR #621 (claude/help-note-v3-20261230, head e26afe0). note() in help-answer.mjs follows the form and rules of ops/proposals/help-note-v3-2026-12-30.md, and the…",
+ "last_verified_action": "ACQ-2082 done 2026-12-30T22:52Z: Release check of #621 at 01f7d3e by a reviewer agent with a fresh context (built none of it). It read the diff since e26afe0 against the proposal and the refer…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54837,15 +54857,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeF1p4orGeHpHfbmcf",
-   "utc": "2026-12-30T22:50Z",
+   "utc": "2026-12-30T22:52Z",
    "since_utc": "2026-12-30T22:42Z",
    "stock_ready_start": 102,
    "time_s": {
     "planning": 336,
-    "lab: nothing found": 163
+    "lab: nothing found": 163,
+    "tasks": 144
    },
-   "mark_utc": "2026-12-30T22:50:19Z",
-   "productive_min": 1
+   "mark_utc": "2026-12-30T22:52:43Z",
+   "productive_min": 1,
+   "deliverables": [
+    "pr:#621 @ 01f7d3e",
+    "verification:ops/reviews/help-note-v3-621.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
