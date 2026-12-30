@@ -447,6 +447,8 @@ export function note(places, req, today, made = answer(places, req, today)) {
       const kind = what0.replace(/^places/, "place").replace(/^licensed places/, "licensed place");
       s.push(`The State's record shows no ${kind} in ${where}.`);
       s.push(others.length ? `It does show ${others.length === 1 ? "one" : "them"} in ${num(others.length)} of the other towns this guide covers, and the attached page names ${others.length === 1 ? "that town" : "those towns"}.` : "The attached page says what the record does show.");
+      /* The offer of another town's list stays, as a statement (release check of ACQ-2070): the invitation is the one question. */
+      if (form.again !== 0) s.push(others.length ? `Reply with ${others.length === 1 ? "a yes" : "one of them"} and I'll send that list.` : "Reply with a town outside these and I'll say what the record shows there.");
       s.push(OFFER_MAIL);
       return s;
     }
@@ -474,7 +476,7 @@ export function note(places, req, today, made = answer(places, req, today)) {
   };
   /* The fullest form that stays inside the limit. */
   let sent = null, used = null;
-  for (const form of [{ ack: 1, towns: 1, names: 1 }, { ack: 1, towns: 0, names: 1 }, { ack: 1, towns: 1, names: 0 }, { ack: 1, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 1 }, { ack: 0, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 0, tap: 0 }]) {
+  for (const form of [{ ack: 1, towns: 1, names: 1 }, { ack: 1, towns: 0, names: 1 }, { ack: 1, towns: 1, names: 0 }, { ack: 1, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 1 }, { ack: 0, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 0, tap: 0 }, { ack: 1, towns: 0, names: 0, tap: 0, again: 0 }, { ack: 0, towns: 0, names: 0, tap: 0, again: 0 }]) {
     const b = body(form);
     if (wordCount("Hello, " + b.join(" ")) <= NOTE_WORDS.max) { sent = b; used = form; break; }
   }
@@ -486,7 +488,7 @@ export function note(places, req, today, made = answer(places, req, today)) {
   /* The summary the page shows first: the note's own sentences of fact, without the greeting, the first sentence (it
      speaks as a letter) and the question (the page has no one to reply to). With no place in the towns chosen, the
      page's list names no other town, so the summary names them itself (release check of 30 Dec 2026). */
-  const summary = sent.slice(1, -1).map((t) => t.replace(/^The attached (list|page)/, "The list below")
+  const summary = sent.slice(1, -1).filter((t) => !/^Reply with /.test(t)).map((t) => t.replace(/^The attached (list|page)/, "The list below")
     .replace(/, and the attached page names (that town|those towns)\.$/, `: ${join(others)}.`));
   return { subject, lead, text, leadWords: wordCount(lead), words: wordCount(text), used, file: listFile(today, req.care), day: today, groups, summary, codes: codes(req),
     sign, fine, reply, trust: TRUST, listed, placeTowns: [...new Set(listed.map((p) => p.town))] };
