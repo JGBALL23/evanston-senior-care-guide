@@ -820,7 +820,7 @@
    "source": "followup",
    "key": "yes-list-first-note-20270104",
    "priority": 2,
-   "status": "ready",
+   "status": "blocked",
    "evidence": "ops/state.json actions E-nfa-0102, P-nfa-0102, A-nfa-0102 (29 Dec: the note of 15:55Z was answered within the hour); the ledger entry NOTE-FOR-ADVISERS; five notes on 29 Dec brought two answers the same day (one yes, one decline). An answer is not a result: what counts is the page of changes and the request page opened with this note's tag.",
    "expected_tour_acquisition_value": "The program trains the people who talk with nursing home residents and their families across the State. A one-page handout that its trainers pass on puts the guide in front of families at the moment they ask where to go next: distribution that can be shown by tagged openings.",
    "impact": 3,
@@ -828,7 +828,12 @@
    "effort": 2,
    "executor": "worker (the text, the printable, the checks); the operator sends on 4 Jan",
    "done_when": "a ready item for 4 Jan in ops/growth.json with its file block and body_sha256_16; the printable live or in a pull request with every figure read that day on its official page; the measure named on the item: openings of the page of changes, of the printable and of the request page with the note's tag within 7 days",
-   "found_utc": "2026-12-29T23:48Z"
+   "found_utc": "2026-12-29T23:48Z",
+   "blocked_reason": "The printable is built, tested and verified on branch claude/new-year-sheet-20261230 at 01ec96e (cut from main baabf6b; check-guides 14740/0, test.js 862/862, every tools test incl. the new test_new_year_changes_pdf.py; reader check reopened 3 points, all corrected and verified: ops/reviews/new-year-sheet.md). Opening its review pull request against main was refused by the platform's permission check in session cse_014eaiSdG1KaxE4Bo2qRC5gE; not retried. The pull request needs to be opened by the supervising session (title 'Printable: what changes on 1 January 2027 for residents and their families (for organisations)'); it must be live before 4 Jan. The note is ready in ops/growth.json (tag nfa-0104, file ops/proposals/nfa-first-note-2027-01-04.md, disclosure_check PASS, 113 words), held until the PDF answers 200 live.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/nfa-first-note-2027-01-04.md; branch claude/new-year-sheet-20261230 01ec96e"
+   }
   },
   {
    "id": "ACQ-2035",
@@ -53594,9 +53599,9 @@
    "productive_min": 3,
    "time_s": {
     "planning": 592,
-    "tasks": 279
+    "tasks": 293
    },
-   "mark_utc": "2026-12-30T00:41:31Z",
+   "mark_utc": "2026-12-30T00:41:45Z",
    "deliverables": [
     "verification:ops/reviews/lake-forest-release.md",
     "audit:ops/reviews/live/call-medicare-for-parent-authorization.md",

@@ -50,3 +50,4 @@ Read in a fresh clone (/tmp/reader-nysheet2, branch claude/new-year-sheet-202612
 
 Nothing on the changed sentences goes beyond the guide page. Not corrections, as before: invisible whitespace differences inside two quotations (U+00A0, U+202F).
 Corrections verified
+Reader: agent in cse_014eaiSdG1KaxE4Bo2qRC5gE
