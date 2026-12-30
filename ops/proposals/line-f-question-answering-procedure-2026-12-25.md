@@ -118,6 +118,17 @@ A question that arrives another way (a reply to a post, a different subject) is 
     Joseph Gonzales
     Evanston Senior Care Guide
 
+## The form of an answer (added 30 Dec 2026, task ACQ-2051)
+
+The same form as the short note that answers a request for help (netlify/functions/help-answer.mjs, `note`, on the branch claude/family-note-20261230): 60 to 100 words before the required closing paragraph of point 12, in this order:
+
+1. ACKNOWLEDGE: one sentence that takes up the question in general words, without repeating personal details and without assuming who the care is for.
+2. ANSWER: what the rule or program says, in the guide page's own terms, with nothing it does not say.
+3. THE OFFICE TO CALL: the office that decides or helps, its name and its number or page as its own page gives it today.
+4. ONE QUESTION that invites a reply and promises only what the guide's pages can give (for example: which part to look at next), never an introduction, a placement or a decision.
+
+Then the closing paragraph of point 12, the default line and the signature, as in the shape above. Count the words before the closing paragraph; a longer answer goes into the linked page or an attachment, not into the email's body. No word that ranks or promises (best, top, recommend, guarantee, ideal, should choose, must, urgent).
+
 ## Measure
 
 For 60 days from the day the line is live: the numbers of point 15, read at 30 and 60 days next to the
