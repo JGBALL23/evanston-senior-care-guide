@@ -30310,6 +30310,22 @@ GUIDES = [
                 '<a href="/guides/licensed-assisted-living-evanston-idph-list/">The '
                 "establishments IDPH lists in Evanston</a> are on this site with "
                 "the same facts from the state&rsquo;s record for each.</p>",
+                # 29 Dec 2026 (ESCG worker ACQ-1959, part 3): the request for
+                # help, live since package #596, in the request page's words.
+                # Reader check of de7ece1 (ops/reviews/help-links-597.md on the
+                # loop branch): its scope, the email address, "where it prints
+                # one".
+                "<p><strong>This guide&rsquo;s request for help.</strong> On "
+                '<a href="/help/">the request for help</a> you say which towns '
+                "near Evanston, whether assisted living or memory care, and what "
+                "monthly range, and see every place there that the State "
+                "licenses for assisted living, shared housing or sheltered care, "
+                "with what the State&rsquo;s record shows and the starting price "
+                "each one prints, where it prints one; nursing homes and "
+                "supportive living (Medicaid&rsquo;s program) are not on it. It "
+                "is free, asks for no name and no phone number, only an email "
+                "address the site deletes after 30 days, and your request is "
+                "passed to no community.</p>",
                 "<p>Evanston Senior Care Guide is an independent educational "
                 "resource and currently receives no referral fees or "
                 "commissions.</p>",
@@ -39339,8 +39355,15 @@ FIND_BY_CATEGORY = {
     "Medicare": ("Need a nursing home or rehab in Evanston?",
                  "Where Medicare lists the eight in town, and what to check",
                  "#nursing-homes"),
-    "Costs": ("Pricing a place in Evanston?",
-              "Start with the kind of care, then ask each place for its own price sheet", ""),
+    # 29 Dec 2026 (ESCG worker ACQ-1959, part 5): /senior-living-prices/ is
+    # live (package #596) and prints the starting price each place near
+    # Evanston shows on its own site, with the day it was read. For a reader
+    # pricing a place it answers the next question better than the list of
+    # kinds of care, so the cost guides' next step goes there (an anchor that
+    # starts with "/" is a whole address; see find_line).
+    "Costs": ("Pricing assisted living or memory care near Evanston?",
+              "See the starting price each place prints, with the day it was read",
+              "/senior-living-prices/"),
     "Staying at home": ("If home stops being enough:",
                         "senior living in Evanston, by kind of care", ""),
     "Checking a community": ("Checking a place in Evanston?",
@@ -39363,8 +39386,9 @@ STRAP = ('<aside class="strap" aria-label="What this site is for">'
 
 def find_line(g):
     lead, text, anchor = FIND_BY_CATEGORY.get(CARDS[g["slug"]][0], FIND_DEFAULT)
-    return ('<p class="bridge__go bridge__go--find">%s <a href="%s%s">%s</a>.</p>'
-            % (lead, HUB_HREF, anchor, text))
+    href = anchor if anchor.startswith("/") else HUB_HREF + anchor
+    return ('<p class="bridge__go bridge__go--find">%s <a href="%s">%s</a>.</p>'
+            % (lead, href, text))
 
 
 def closing_find_block(g):
@@ -41349,6 +41373,19 @@ def build_for_orgs():
                 "evanstonseniorcareguide.com. To send people straight to the "
                 "local phone numbers, use "
                 "https://evanstonseniorcareguide.com/guides/evanston-who-to-call/.</p>")
+    # 29 Dec 2026 (ESCG worker ACQ-1959, part 3): the request for help is
+    # live (package #596); the words are the request page's own.
+    # Reader check of de7ece1 (ops/reviews/help-links-597.md): the scope of
+    # the request page.
+    copy.append("<p>For a family that is choosing assisted living or memory "
+                "care in Evanston or a nearby North Shore town, use "
+                "https://evanstonseniorcareguide.com/help/: they say which towns, "
+                "what kind of care and what monthly range, and see every place "
+                "there that the State licenses for assisted living, shared "
+                "housing or sheltered care, with what the State&rsquo;s record "
+                "shows and the starting price each one prints, where it prints "
+                "one. Nursing homes and supportive living (Medicaid&rsquo;s "
+                "program) are not on it. Free, no name, no calls.</p>")
     sec.append(("Words ready to copy", copy))
 
     items = []
