@@ -788,6 +788,24 @@
    "not_before_utc": "2026-12-31T16:00Z",
    "waiting_for": "#621 merged into main",
    "found_utc": "2026-12-30T20:58Z"
+  },
+  {
+   "id": "ACQ-2081",
+   "task": "ON THE BRANCH OF PULL REQUEST #621 (the note, version 3). ops/proposals/help-note-v3-2026-12-30.md and its reference file were refreshed on 30 Dec 2026 at the evening block, after the first request answered in this form; the pull request is brought to them. (1) THE CHOICES of the last two rows of the question table: location always; affordability not with the top range; the level of care for assisted living; then State inspection results and the size of the community; as soon as possible keeps 'how soon a move could happen' as the third; otherwise, where long-term care insurance or VA benefits were named as a way of paying, the third is 'how your long-term care insurance fits in' or 'how VA benefits might help'. (2) THE TOP RANGE (over $10,000 a month) has no upper end: the note gives the count of places that publish a price and the span of those prices and says nothing of inside or below; no range mark on a row of the list or of the page's table; the first page of the list and the page's finding give the plain count. (3) The file's six examples word for word (A and E changed with the choices). (4) tools/test_find_help.mjs follows; nothing else in the pull request changes. The release check by a session that built none of it reads the diff since e26afe0 and reruns the suites and its sweep. The supervising session then checks #617 to #621 in one run.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-note-v3-refine-20261230",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "ops/proposals/help-note-v3-2026-12-30.md (the paragraph marked 'Changed on 30 Dec 2026' and the four rules added under 'Rules that hold in every note'); the first copy in this form went out on 30 Dec at 22:07Z from the operator's builder",
+   "expected_tour_acquisition_value": "The site's generator and the operator's builder give the same note again, so the operator's step can send the site's own text.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "Pull request #621 at a new head whose note() gives the refreshed file's six examples word for word, with the top range handled as (2) on the note, the list and the page; tools/test_find_help.mjs green; the release check's last line is a verdict.",
+   "found_utc": "2026-12-30T22:15Z"
   }
  ],
  "completed": [

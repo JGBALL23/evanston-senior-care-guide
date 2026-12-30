@@ -23,7 +23,7 @@
   };
   const money = (d) => (d.month ? d.amt + " a month" : d.amt + " (not stated as monthly)");
   const bullet = (d, form) => { const nm = shortName(d.name);
-    return `- ${nm}${nm.includes(d.town) ? "" : ", " + d.town} — ${d.month ? d.amt + "/month" : "from " + d.amt}${form.units && d.unit ? ` (${d.unit})` : ""}${d.month ? "" : " (not stated as monthly)"}${d.fee ? `, plus a ${d.fee.amt} ${d.fee.label}` : ""}`; };
+    return `- ${nm}${nm.includes(d.town) ? "" : ", " + d.town} — ${d.month ? d.amt + "/month" : "from " + d.amt}${((x) => (x.length ? ` (${x.join(", ")})` : ""))([form.units && d.unit ? d.unit : "", d.month ? "" : "not stated as monthly"].filter(Boolean))}${d.fee ? `, plus a ${d.fee.amt} ${d.fee.label}` : ""}`; };
   const others = TOWNS.filter((t) => !towns.includes(t) && PLACES.some((p) => p.town === t && A.fits(p, req.care)));
   const where = all ? "the 17 towns this guide covers" : towns.length <= 3 ? join(towns) : `the ${num(towns.length)} towns you chose`;
   const medicaid = n > 0 && pays.includes("medicaid") && secs.some((s) => s.h === "Paying" && (s.lines || []).some((l) => /^Medicaid\. In Illinois it does not pay in a licensed assisted living place\./.test(l)));
@@ -43,10 +43,12 @@
       const p = listed[0], hidden = own(p.name), g1 = pick(["below", "inside", "above", "printed"]);
       const what1 = req.care === "memory" ? "State-licensed community with a memory care program" : req.care === "assisted" ? `community licensed for assisted living${sheltered ? " or sheltered care" : ""}` : `community licensed for assisted living${sheltered ? ", sheltered care" : ""} or memory care`;
       find = `The one ${what1} in ${where} ${hidden ? "is on the attached page" : "is " + shortName(p.name)}.`;
-      if (g1.length) { const d = detail(g1.slice().sort((a, b) => amt(a.from) - amt(b.from))[0]); priced = true;
-        find += req.care === "unsure" ? ` Its published starting prices begin at ${money(d)}.` : ` It publishes a starting price of ${money(d)}${band && g1[0].where !== "printed" ? `, ${g1[0].where === "inside" ? "within" : g1[0].where} your range` : ""}.`; }
+      if (g1.length && req.care !== "unsure" && band && req.budget !== "o10" && g1.every((x) => x.where === "above")) { const d = detail(g1.slice().sort((a, b) => amt(a.from) - amt(b.from))[0]); priced = true; limited = true;
+        find = `The one ${what1} in ${where} doesn't publish a starting price ${BANDTXT[req.budget]}; its published starting price is ${money(d)}.`; }
+      else if (g1.length) { const d = detail(g1.slice().sort((a, b) => amt(a.from) - amt(b.from))[0]); priced = true;
+        find += req.care === "unsure" ? ` Its published starting prices begin at ${money(d)}.` : ` It publishes a starting price of ${money(d)}${band && req.budget !== "o10" && g1[0].where !== "printed" ? `, ${g1[0].where === "inside" ? "within" : g1[0].where} your range` : ""}.`; }
       else { noPrices = true; find += " It doesn't publish a price online, so that's the first thing to ask."; }
-    } else if (req.care !== "unsure" && band) {
+    } else if (req.care !== "unsure" && band && req.budget !== "o10") {
       const inside = pick(["inside"]), below = pick(["below"]), above = pick(["above"]), aff = inside.concat(below);
       if (aff.length && aff.length <= 3 && !medicaid && !aff.some((x) => own(x.name))) {
         const ds = aff.slice().sort((a, b) => a.name.localeCompare(b.name)).map(detail), monthly = ds.every((d) => d.month);
@@ -54,7 +56,7 @@
         find = `${cap(num(aff.length))} ${kindWord} ${com(aff.length)} ${aff.length === 1 ? "publishes a starting price" : "publish starting prices"} ${range}:`; bl = ds.map((d) => bullet(d, form)); priced = true;
       } else if (aff.length) {
         const k = inside.length || below.length; priced = true;
-        find = `${cap(num(k))} of the ${n} ${k === 1 ? `publishes ${an(kindWord)} ${kindWord} starting price` : `publish ${kindWord} starting prices`} ${inside.length ? "within your range" + (below.length ? `, and ${num(below.length)} below it` : "") : "below your range"}. They're marked on the attached list.`;
+        find = `${cap(num(k))} of the ${n} ${k === 1 ? `publishes ${an(kindWord)} ${kindWord} starting price` : `publish ${kindWord} starting prices`} ${inside.length ? "within your range" + (below.length ? `, and ${num(below.length)} below it` : "") : "below your range"}. ${aff.length === 1 ? "It's" : "They're"} marked on the attached list.`;
       } else if (above.length) {
         limited = true; priced = true;
         const low = detail(above.slice().sort((a, b) => amt(a.from) - amt(b.from) || a.name.localeCompare(b.name))[0]), quiet = n - new Set(above.map((x) => x.name)).size;
@@ -65,7 +67,8 @@
       if (!pr.length) { noPrices = true; find = `None of the ${n} publishes ${req.care === "unsure" ? "a" : an(kindWord) + " " + kindWord} price, so price is the first thing to ask each one.`; }
       else if (req.care === "unsure") {
         const low = (kind) => { const xs = pr.filter((x) => x.kind === kind).sort((a, b) => amt(a.from) - amt(b.from)); return xs.length ? detail(xs[0]) : null; }, al = low("assisted living"), mc = low("memory care");
-        find = `Published starting prices begin at ${[al ? money(al) + " for assisted living" : "", mc ? money(mc) + " for memory care" : ""].filter(Boolean).join(" and ")}` + (names.size < n ? `; ${num(n - names.size)} of the ${n} don't publish one` : "") + "."; priced = true;
+        const both = al && mc && !al.month && !mc.month, say = (d) => (both ? d.amt : money(d));
+        find = `Published starting prices begin at ${[al ? say(al) + " for assisted living" : "", mc ? say(mc) + " for memory care" : ""].filter(Boolean).join(" and ")}${both ? " (neither stated as monthly)" : ""}` + (names.size < n ? `; ${num(n - names.size)} of the ${n} ${n - names.size === 1 ? "doesn't" : "don't"} publish one` : "") + "."; priced = true;
       } else {
         const ds = pr.map(detail).sort((a, b) => amt(a.amt) - amt(b.amt)), k = ds.length, monthly = ds.every((d) => d.month); priced = true;
         find = k === 1 ? `One of the ${n} publishes ${an(kindWord)} ${kindWord} starting price: ${money(ds[0])}. The others you'll need to ask.`
@@ -87,11 +90,15 @@
       ask = all ? `Would it help more to see what those prices include, or to look ${how}?` : `Would it help to look at nearby towns, or ${how}?`; }
     else if (n === 1 && !all) { q = "one"; ask = `Would you like to see nearby towns too, or is staying in ${towns.length === 1 ? towns[0] : "these towns"} the priority?`; }
     else { const urgent = req.when === "now";
-      const base = [all ? "" : "location", "affordability", req.care === "assisted" ? "the level of care" : "", "State inspection results", "the size of the community"].filter(Boolean);
-      const c = urgent ? base.slice(0, 2).concat(["how soon a move could happen"]) : base.slice(0, 3);
+      /* The choices: location always (ticking every town does not say where they would rather be); affordability unless they gave the top range;
+         the level of care for assisted living; then what the records can show. The last choice is the one their own answers point to. */
+      const base = ["location", req.budget === "o10" ? "" : "affordability", req.care === "assisted" ? "the level of care" : "", "State inspection results", "the size of the community"].filter(Boolean);
+      const third = urgent ? "how soon a move could happen" : pays.includes("ltci") ? "how your long-term care insurance fits in" : pays.includes("va") ? "how VA benefits might help" : "";
+      const c = third ? base.slice(0, 2).concat([third]) : base.slice(0, 3);
       q = urgent ? "urgent" : "default"; ask = `${urgent ? "What matters most right now" : "What's most important to your family right now"} — ${c[0]}, ${c[1]}, or ${c[2]}?`; }
     const mid = bl.length ? find + "\n" + bl.join("\n") + (tail.length ? "\n" + tail.join(" ") : "") : [find].concat(tail).join(" ");
-    if (medic) return { paras: [ack, medic, n >= 2 ? `I've attached ${n === 2 ? "both" : "all " + n} options with their published starting prices.` : "I've attached the one licensed community there, with its published price and State record.", ask], q, limited, noPrices, bullets: 0 };
+    const anyPrice = pick(["below", "inside", "above", "printed"]).length > 0;
+    if (medic) return { paras: [ack, medic, n >= 2 ? `I've attached ${n === 2 ? "both" : "all " + n} options with their ${anyPrice ? "published starting prices" : "State records"}.` : `I've attached the one licensed community there, with its ${anyPrice ? "published price and " : ""}State record.`, ask], q, limited, noPrices, bullets: 0 };
     return { paras: [ack, mid, ask], q, limited, noPrices, bullets: bl.length };
   };
   /* The fullest form inside the limit: first the line on tapping goes, then the units, then the acknowledgment shortens.
