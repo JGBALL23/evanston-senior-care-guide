@@ -54050,22 +54050,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdgTk1eUmHKMGfXJRK",
-   "utc": "2026-12-30T13:32Z",
+   "utc": "2026-12-30T13:33Z",
    "since_utc": "2026-12-30T13:10Z",
    "stock_ready_start": 68,
    "time_s": {
-    "planning": 1222,
+    "planning": 1291,
     "tasks": 111
    },
-   "mark_utc": "2026-12-30T13:32:13Z",
-   "productive_min": 10,
+   "mark_utc": "2026-12-30T13:33:22Z",
+   "productive_min": 11,
    "deliverables": [
     "verification:ops/reviews/notes-sorted-2026-12.md"
-   ],
-   "current": {
-    "what": "plan:technical",
-    "since_utc": "2026-12-30T13:32Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -67278,13 +67274,14 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-29T14:28Z",
-    "next_check_utc": "2026-12-30T10:28Z",
+    "last_checked_utc": "2026-12-30T13:33Z",
+    "next_check_utc": "2026-12-31T09:33Z",
     "last_added": 0,
-    "last_result": "Read state.json post statuses (27 Dec checks) and NEXT.md 29-30 Dec plan: today's post P-MC-EV-LAUNCH has no group open with nothing pending under its own rule (Winnetka fb-wnk-1213 still pending); recommended Rogers Park 30 Dec swap to the supervising session; fu-1229fh landings 200; price-sheet s…"
+    "last_result": "30 Dec 13:3xZ: re-read growth.json (49 items ready and dated on or before today) and state.json posts; every linked page answers 200, /help/ and the price-sheet PDF included (both 404 at yesterday's pass). Wrote UPDATE 30 Dec into ops/operator/NEXT.md: today's post slot (Rogers Park from 16:23Z, ho…"
    }
   ],
   "sweep_log": [
+   "2026-12-30T13:33Z operator-next +0: 30 Dec 13:3xZ: re-read growth.json (49 items ready and dated on or before today) and state.json posts; every linked page answers 200, /help/ and the price-shee…",
    "2026-12-30T13:31Z live-accuracy +0: 30 Dec 13:3xZ: quotecheck --all on main d29902f: 188 guides, 3,441 quotations, 3,391 FOUND, 2 NEAR MATCH, 48 NOT FOUND in 22 guides. Every NOT FOUND traced to …",
    "2026-12-30T13:16Z draft-review +0: 30 Dec 13:1xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the checks of 29 and 30 Dec; no new draft and no new packet. Nothing …",
    "2026-12-30T13:16Z publish-ready +0: 30 Dec 13:1xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the checks of 29 and 30 Dec; no new draft and no new packet. Nothing …",
@@ -67343,8 +67340,7 @@
    "2026-12-25T16:31Z live-accuracy +0: 25 Dec: the two live pages with the most impressions after the Medicare page checked against their sources today. illinois-benefit-access-program: age, disabil…",
    "2026-12-25T16:30Z publish-ready +0: 25 Dec: of the 2 drafts-only pages, the hearing timetable page is in publish batch PR #543 (cut today) and licensed-assisted-living-near-evanston-idph-list (pa…",
    "2026-12-25T16:30Z draft-review +0: 25 Dec: drafts has 85 slugs, main 150; 2 drafts-only pages (illinois-nursing-home-discharge-hearing-timeline, licensed-assisted-living-near-evanston-idph-list)…",
-   "2026-12-25T16:30Z seasonal +0: 25 Dec: moments to 8 Feb checked on their official pages today. Tax season: irs.gov p502 and p501 still 'For use in preparing 2025 Returns' (ACQ-887 stays date…",
-   "2026-12-25T15:57Z asset-gaps +0: New evidence since the 24 Dec 13:1xZ pass: the Chrome Search Console read of 24 Dec 23:36Z (16-22 Dec, 165 searches, ops/research/gsc-2026-12-24-chrome.md). Ea…"
+   "2026-12-25T16:30Z seasonal +0: 25 Dec: moments to 8 Feb checked on their official pages today. Tax season: irs.gov p502 and p501 still 'For use in preparing 2025 Returns' (ACQ-887 stays date…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
