@@ -54516,9 +54516,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeKt1nUHtH2U3LegsS",
-   "utc": "2026-12-30T17:52Z",
+   "utc": "2026-12-30T17:54Z",
    "since_utc": "2026-12-30T17:52Z",
-   "stock_ready_start": 69
+   "stock_ready_start": 69,
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-30T17:53Z"
+   },
+   "time_s": {
+    "planning": 142
+   },
+   "mark_utc": "2026-12-30T17:54:22Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -67397,9 +67405,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T15:13Z",
-    "last_plan_result": "30 Dec 15:3xZ: this run's payload Search Console read (23 Dec, period 23 Nov-20 Dec) queries held against the 109 slugs on drafts, main's _dist/guides and DEMAND.md Open (2 open): every query with 3+ impressions maps to an existing guide or the open contract topic (care home terms, responsible part…",
-    "last_plan_run": "cse_014eaiScJe3pzCXA4mDWpdPC"
+    "last_planned_utc": "2026-12-30T17:54Z",
+    "last_plan_result": "Read the stored Search Console list (119 rows, 25 Nov-22 Dec) against 120+ guide slugs on drafts, the live sitemap and DEMAND.md (2 Open): Medicare-and-assisted-living, Evanston memory care, respite and caregiver searches are each covered by a live guide (does-medicare-pay-for-senior-care, memory-c…",
+    "last_plan_run": "cse_014eaiSeKt1nUHtH2U3LegsS"
    },
    {
     "id": "search",
@@ -67443,9 +67451,9 @@
     ],
     "owner_open": 2,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T13:32Z",
-    "last_plan_result": "30 Dec 13:3xZ on main d29902f (first technical pass since #591's 24 pages): test.js 862/862, check-guides.js 14,740/14,740; check-citations.sh 828 citations, 15 flagged are 403 refusals of this reader (acl.gov, dol.gov, medicaid.gov, nssc.org, two townships, one community), no 404; live crawl 224 s…",
-    "last_plan_run": "cse_014eaiSdgTk1eUmHKMGfXJRK"
+    "last_planned_utc": "2026-12-30T17:53Z",
+    "last_plan_result": "Live crawl 30 Dec 17:58Z: 224 sitemap URLs all 200, 256 internal link and asset targets all 200, robots.txt and llms.txt 200; no defect on a visitor page, so no PR.",
+    "last_plan_run": "cse_014eaiSeKt1nUHtH2U3LegsS"
    },
    {
     "id": "conversion",
@@ -67963,6 +67971,8 @@
    }
   ],
   "log": [
+   "2026-12-30T17:54Z demand +0: Read the stored Search Console list (119 rows, 25 Nov-22 Dec) against 120+ guide slugs on drafts, the live sitemap and DEMAND.md (2 Open): Medicare-and-assiste…",
+   "2026-12-30T17:53Z technical +0: Live crawl 30 Dec 17:58Z: 224 sitemap URLs all 200, 256 internal link and asset targets all 200, robots.txt and llms.txt 200; no defect on a visitor page, so n…",
    "2026-12-30T17:50Z conversion +0: 30 Dec 17:5xZ: the only read of /help/ is the supervising session's of 29 Dec 15:30-16:00Z (four openings: the marked test and three platform loads; no family)…",
    "2026-12-30T17:50Z search +0: 30 Dec 17:5xZ: crawled 15 live pages that show for choosing searches (home, /assisted-living-evanston/, memory-care-evanston, licensed list, cost, pay for memo…",
    "2026-12-30T17:06Z build +0: 30 Dec 17:2xZ: ranked by the private row's test (brings a choosing family to /help/ this month). Candidates: build order 4 pages (dupe: ACQ-1926, resumes 19:00…",
@@ -68000,9 +68010,7 @@
    "2026-12-29T12:43Z conversion +0: Read the 28-day counts (5 tour-form views, 4 assessment starts, 0 inquiries) and the queue. /help/ (#581) is not live yet (GET 404 at 12:5xZ); its known defect…",
    "2026-12-29T12:43Z search +0: Read Search Console rows on file (25 Nov-22 Dec; the fire payload's read of 23 Dec is older) and the queue. Candidates: (1) Medicare+assisted-living cluster (~…",
    "2026-12-29T03:12Z search +0: Read the Search Console figures in this session's launch payload (read 23 Dec, period 23 Nov to 20 Dec): older than the read already recorded (24 Dec, to 22 De…",
-   "2026-12-29T02:43Z partnerships +0: Read ANSWER-TO-PLACEMENT and EMAIL-VERIFY-LINE (operator sends ans-0101..0115 and em-1228lh from 28 Dec; reads pending), P3 of the 28 Dec orders (the price-she…",
-   "2026-12-29T02:43Z distribution +0: Read the ledger (FB-LINK-POSTS exhausted-market, posts stocked to 5 Jan; the seven-town group's admin asked 22 Dec) and the 28 Dec work orders: what brings fam…",
-   "2026-12-29T02:13Z conversion +0: The request page /help/ answers 404 at 02:20Z and #581 is open (not merged); its scoreboard and texts wait on it (ACQ-1958, ACQ-1959); the tour form stays unch…"
+   "2026-12-29T02:43Z partnerships +0: Read ANSWER-TO-PLACEMENT and EMAIL-VERIFY-LINE (operator sends ans-0101..0115 and em-1228lh from 28 Dec; reads pending), P3 of the 28 Dec orders (the price-she…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -93645,7 +93653,9 @@
    ],
    "lanes_empty": {
     "search": "2026-12-30T17:50Z",
-    "conversion": "2026-12-30T17:50Z"
+    "conversion": "2026-12-30T17:50Z",
+    "technical": "2026-12-30T17:53Z",
+    "demand": "2026-12-30T17:54Z"
    },
    "stop": null,
    "epoch": 27
