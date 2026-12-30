@@ -762,7 +762,7 @@
    "source": "audit",
    "priority": "2",
    "key": "notes-sorted-2026-12",
-   "status": "waiting_on_data",
+   "status": "ready",
    "waiting_for": "the day after the launch of the request page, so that no block of 29 Dec reads notes that are being moved",
    "not_before_utc": "2026-12-30T12:00Z",
    "evidence": "Audit session, 29 Dec 2026: the file's largest parts are 44,717 (the gates of 20 Dec), 20,294 (section 1), 18,740 (point 9), 10,340 (section 5), 9,936 (holiday follow-ups) and 8,007 characters (stale texts sorted 24 Dec).",
@@ -773,7 +773,8 @@
     "type": "verification",
     "ref": "ops/reviews/notes-sorted-2026-12.md"
    },
-   "found_utc": "2026-12-29T01:52Z"
+   "found_utc": "2026-12-29T01:52Z",
+   "note_recheck": "30 Dec 2026: the day after the launch of the request page has come; ready."
   },
   {
    "id": "ACQ-2006",
@@ -864,22 +865,22 @@
    ]
   },
   {
-   "id": "ACQ-2052",
-   "task": "THREE SURVEY ROWS THE COMPARISON TOOL FLAGGED (ops/reviews/survey-compare-20261230.md, run of 30 Dec 2026 on main d29902fc): (1) Lincolnwood Place 29 Aug 2026 and (2) Northbrook Inn Memory Care 1 May 2026: the data says only a plan of correction is posted, the State's list shows 'View 2567/POC'; (3) Arbor Terrace Highland Park 18 Feb 2026: the data has two rows with that date, the tool read one on the State's list. Read each on the State's lookup by hand (open the document behind the link for 1 and 2; both entries of the name for 3). Where the data is wrong: correct data/town-records.json, rebuild, and open one small review pull request from main with the reading in its body and a check by an independent reader. Where the tool is wrong: correct ops/tools/survey_compare.js and run it again on the 21 records.",
+   "id": "ACQ-2053",
+   "task": "THE RECORD PAGES' SENTENCE ON 'View 2567/POC'. The steps on every record page say \"'View 2567/POC' is the place's plan of correction\". On 30 Dec 2026 the document behind that link was the place's plan alone for Lincolnwood Place (29 Aug 2026) and the State's statement of deficiencies with the plan filled in for Northbrook Inn Memory Care (1 May 2026) (ops/reviews/survey-compare-20261230.md). Change the sentence in the template (tools/build_records.py) to what holds for both, for example that the link opens the place's plan of correction, sometimes together with the State's report; rebuild every record page; one small review pull request from main with a check by an independent reader; change no other sentence.",
    "workstream": "acquisition",
    "lane": "build",
    "source": "followup",
-   "key": "survey-compare-diffs-20261230",
+   "key": "poc-link-sentence-20261230",
    "priority": 2,
    "status": "ready",
-   "evidence": "ops/reviews/survey-compare-20261230.md (tool run of 30 Dec 2026: 18 of 21 agree).",
-   "expected_tour_acquisition_value": "Record pages are read by families choosing a named place; a wrong 'what is posted' line or an extra visit on a named place is the kind of error these pages must not carry.",
-   "impact": 2,
-   "confidence": 2,
+   "evidence": "Reader check of PR #605, 30 Dec 2026; the two documents read that day.",
+   "expected_tour_acquisition_value": "Families opening a named place's record follow these steps; a step that says what a link opens must be true for every place.",
+   "impact": 1,
+   "confidence": 3,
    "effort": 1,
    "executor": "worker",
-   "done_when": "each of the three rows read by hand, with data or tool corrected and the tool run again showing 21 of 21, or the reason a difference stands on file",
-   "found_utc": "2026-12-30T12:52Z"
+   "done_when": "a pull request whose rebuilt record pages carry the corrected sentence, with its reader check",
+   "found_utc": "2026-12-30T13:01Z"
   }
  ],
  "completed": [
@@ -52887,6 +52888,32 @@
    },
    "lesson": "The State's option list shows each name twice and an earlier holder's entry can share the Facility ID; read every entry of the exact name and join surveys by Survey ID.",
    "done_utc": "2026-12-30T12:52Z"
+  },
+  {
+   "id": "ACQ-2052",
+   "task": "THREE SURVEY ROWS THE COMPARISON TOOL FLAGGED (ops/reviews/survey-compare-20261230.md, run of 30 Dec 2026 on main d29902fc): (1) Lincolnwood Place 29 Aug 2026 and (2) Northbrook Inn Memory Care 1 May 2026: the data says only a plan of correction is posted, the State's list shows 'View 2567/POC'; (3) Arbor Terrace Highland Park 18 Feb 2026: the data has two rows with that date, the tool read one on the State's list. Read each on the State's lookup by hand (open the document behind the link for 1 and 2; both entries of the name for 3). Where the data is wrong: correct data/town-records.json, rebuild, and open one small review pull request from main with the reading in its body and a check by an independent reader. Where the tool is wrong: correct ops/tools/survey_compare.js and run it again on the 21 records.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "survey-compare-diffs-20261230",
+   "priority": 2,
+   "status": "done",
+   "evidence": "ops/reviews/survey-compare-20261230.md (tool run of 30 Dec 2026: 18 of 21 agree).",
+   "expected_tour_acquisition_value": "Record pages are read by families choosing a named place; a wrong 'what is posted' line or an extra visit on a named place is the kind of error these pages must not carry.",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "each of the three rows read by hand, with data or tool corrected and the tool run again showing 21 of 21, or the reason a difference stands on file",
+   "found_utc": "2026-12-30T12:52Z",
+   "result": "Three rows read by hand on the State's lookup, 30 Dec 2026. Lincolnwood Place 29 Aug 2026: the 'View 2567/POC' document is the plan alone; data holds. Northbrook Inn 1 May 2026: the document is the State's statement with the plan filled in; data said plan alone: corrected by PR #605 (reader check: Corrections verified). Arbor Terrace Highland Park 18 Feb 2026: the State's list prints survey D9I611 twice (one row without a type); data reproduces both; holds. Tool corrected (keeps two different rows under one ID; prints a plan-alone row behind 2567/POC as CHECK) and run again on the three: 2 SAME, 1 CHECK read by hand. Found by the reader, left for its own change: the record pages' sentence \"'View 2567/POC' is the place's plan of correction\" is true for some documents only.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#605; ops/reviews/survey-compare-20261230.md"
+   },
+   "lesson": "The name of the State's link does not say what document it opens: 2567/POC can be the plan alone or the State's statement with the plan.",
+   "done_utc": "2026-12-30T13:01Z",
+   "minutes": 9
   }
  ],
  "blocked": [],
@@ -52897,7 +52924,7 @@
   "picked": "none",
   "why": "Worked: night-watch monitor (site 4/4 ok, 0 tour requests, 0 new replies, no new merges); stopped: no-worthwhile-work (operating window closed); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-2050 done 2026-12-30T12:52Z: (1) #600's branch takes main in (merge 69860906, Lincolnwood Place's added visit included) and rebuilds clean apart from The Mather's page, which is part 4 (le…",
+ "last_verified_action": "ACQ-2052 done 2026-12-30T13:01Z: Three rows read by hand on the State's lookup, 30 Dec 2026. Lincolnwood Place 29 Aug 2026: the 'View 2567/POC' document is the plan alone; data holds. Northbro…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54012,18 +54039,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf2diLGgBgXDpjHeg7",
-   "utc": "2026-12-30T12:52Z",
+   "utc": "2026-12-30T13:01Z",
    "since_utc": "2026-12-30T12:12Z",
    "stock_ready_start": 68,
    "time_s": {
-    "tasks": 2458
+    "tasks": 2973
    },
-   "mark_utc": "2026-12-30T12:52:58Z",
-   "productive_min": 11,
+   "mark_utc": "2026-12-30T13:01:33Z",
+   "productive_min": 20,
    "deliverables": [
     "post_text:ops/proposals/help-posts-other-groups-2026-12-30.md",
     "pr:#604",
-    "pr:#603; ops/tools/survey_compare.js; ops/reviews/survey-compare-20261230.md"
+    "pr:#603; ops/tools/survey_compare.js; ops/reviews/survey-compare-20261230.md",
+    "pr:#605; ops/reviews/survey-compare-20261230.md"
    ]
   },
   "monitor": {
@@ -66356,9 +66384,10 @@
      598,
      600,
      603,
-     604
+     604,
+     605
     ],
-    "owner_open": 16,
+    "owner_open": 17,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-29T22:53Z",
     "last_plan_result": "29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 28 Dec and no Search Console period ending after 27 Dec exists yet; unshipped #518, #560, #598 already have tasks. Any further page now would…",

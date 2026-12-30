@@ -15,13 +15,14 @@ elements sit in open shadow roots, which Playwright's selectors pierce). For eac
      and an earlier license holder's entry. Every entry with that exact name is opened; only those whose Facility Type
      is "Assisted Living/Shared Housing Establishment" are read. An earlier holder's surveys belong to the place's page
      too (its page lists the visits made before the current license), so the rows of all such entries are joined,
-     each survey once (by its Survey ID).
+     a row that is the same in two entries counts once; two different rows under one Survey ID both count.
   3. the Surveys tab lists per survey: Survey ID #, Survey Exit Date, Survey Type (a survey with two types lists both,
      one per line, e.g. "Annual Lic. Only = ..." and "7D FRI = ..."), and a link "View 2567" (the State's report) or
      "View 2567/POC" (report and the place's plan of correction), or no link.
 COMPARED with each data visit {ended, why[], posted[]}: the exit date; the types (annual: "Annual"; complaint: "COI" or
 "Complaint"; incident: "FRI" or "Facility Reported"; special: "Special"; desk: "Desk"; anything else is printed as
-unknown); posted (report for 2567, report and plan for 2567/POC).
+unknown); posted (report for 2567; for 2567/POC report and plan, or the plan alone: the link's name does not
+say which, so a data row with the plan alone is printed as CHECK, to be opened by hand).
 
 USE. node -e is not needed; from any directory:
    node ops/tools/survey_compare.js SITE_DIR [--only SLUG,SLUG] [--json OUT]
@@ -109,7 +110,7 @@ async function openEntry(b, name, idx) {
         const e = await openEntry(b, name, idx); n = e.n; idx++;
         const sig = e.id + '|' + e.type + '|' + JSON.stringify(e.rows || []); if (!e.type || seen.has(sig)) continue; seen.add(sig);
         r.entries.push({ facility_id: e.id, type: e.type, surveys: e.rows.length });
-        for (const x of e.rows) rows.set(x.id + '|' + x.exit, x);
+        for (const [i, x] of e.rows.entries()) rows.set([x.id, x.exit, x.why.join('+'), x.posted.join('+'), e.rows.slice(0, i).filter((y) => JSON.stringify(y) === JSON.stringify(x)).length].join('|'), x);  /* the list can print one Survey ID twice, once without a type (Arbor Terrace Highland Park, 18 Feb 2026): both rows count, as the page shows both; identical entries of one name count once */
       }
       if (!r.entries.some(e => e.type === AL)) throw new Error('no entry of type ' + AL + ' under ' + name);
       const since = toIso(pl.since || '1 January 2025');
@@ -124,7 +125,13 @@ async function openEntry(b, name, idx) {
         if (k < 0) { r.problems.push(`State row missing in data: ${s.exit} ${s.why.join('+')} posted ${s.posted.join('+') || 'none'} (${s.id})`); continue; }
         used.add(k); const d = data[k];
         if (JSON.stringify(d.why) !== JSON.stringify(s.why)) r.problems.push(`${s.exit}: type State ${s.why.join('+') || 'blank'}, data ${d.why.join('+') || 'blank'}`);
-        if (JSON.stringify(d.posted) !== JSON.stringify(s.posted)) r.problems.push(`${s.exit}: posted State ${s.posted.join('+') || 'none'}, data ${d.posted.join('+') || 'none'}`);
+        if (JSON.stringify(d.posted) !== JSON.stringify(s.posted)) {
+          /* "View 2567/POC" can open the place's plan alone (Lincolnwood Place, 29 Aug 2026: a 2-page plan, read 30 Dec 2026) or
+             the State's statement with the plan filled in (Northbrook Inn, 1 May 2026): the link's name does not say which. */
+          const open = JSON.stringify(s.posted) === '["plan","report"]' && JSON.stringify(d.posted) === '["plan"]';
+          r.problems.push(open ? `${s.exit}: CHECK the document behind "View 2567/POC": data says the plan alone; open it to see whether the State's report is in it`
+            : `${s.exit}: posted State ${s.posted.join('+') || 'none'}, data ${d.posted.join('+') || 'none'}`);
+        }
       }
       data.forEach((d, k) => { if (!used.has(k)) r.problems.push(`data row not on the State's list: ${d.exit} ${d.why.join('+')}`); });
       if (r.problems.length) diff = true;
