@@ -871,7 +871,7 @@
    "source": "followup",
    "key": "help-offer-visible-20261230",
    "priority": 1,
-   "status": "ready",
+   "status": "waiting_on_owner",
    "evidence": "private table row recTNcOuH2qwSq9k1; the merged build of #608 to #611 and pull request #613",
    "expected_tour_acquisition_value": "A person who has the list in hand sees in one glance that they can ask for help comparing, and how; a reply is a conversation, which the day's record counts.",
    "impact": 3,
@@ -879,7 +879,13 @@
    "effort": 3,
    "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
    "done_when": "one pull request with its release check: the sentences stand once in each of the five places, the note and the later message keep one question and stay inside NOTE_WORDS for the 960 choices, nothing else moved, the privacy notice untouched, suites green",
-   "found_utc": "2026-12-30T17:24Z"
+   "found_utc": "2026-12-30T17:24Z",
+   "waiting_for": "The supervising session's choice (a), (b) or (c) in ops/reviews/help-offer-visible-20261230.md for PR #614: the invitation makes 468 of the 960 notes take a shorter form (112 lose the names of the places inside the range, which the list and the page still show). (a) as built [recommended]; (b) a higher NOTE_WORDS max for the note; (c) a shorter form in the note alone. The release check otherwise holds on points 1 to 6.",
+   "result": "PR #614 (draft, review only; branch claude/help-offer-visible-20261230, head b4200e72): the owner's invitation once on the note (its one question), the list's first page (a box of its own), the /help/ answer (after the table, mailto with subject 'Help comparing'), the later message (79 words, one question, four assurances) and a fourth tick before the form. Privacy notice already covers messages to the public address; form, consent and privacy text unchanged. test_find_help 116/0, test.js 862/862, check-guides 14740/0, simple_first 387/387. Release check by a fresh reader: fails on 'nothing shown less' (spec conflict with the 80-word limit); no-place town offer partly restored (b4200e72). Pictures in ops/reviews/shots/help-offer-20261230/.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #614"
+   }
   },
   {
    "id": "ACQ-2071",
@@ -54496,7 +54502,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbJZJJTZMdX13JoJqg",
-   "utc": "2026-12-30T17:40Z",
+   "utc": "2026-12-30T17:45Z",
    "since_utc": "2026-12-30T17:27Z",
    "stock_ready_start": 69,
    "current": {
@@ -54507,9 +54513,9 @@
     "verification:ops/reviews/lake-forest-release.md; PR #600 3a6b1bd1"
    ],
    "time_s": {
-    "tasks": 796
+    "tasks": 1097
    },
-   "mark_utc": "2026-12-30T17:40:16Z"
+   "mark_utc": "2026-12-30T17:45:17Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -67366,9 +67372,10 @@
     "open_prs": [
      610,
      611,
-     613
+     613,
+     614
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T16:56Z",
     "last_plan_result": "Read Netlify for the 24 h to 30 Dec 16:5xZ: the fb-esn-1229 arrivals walk through /help/ (view 3, started 2, email 2, tried 2, saved 2 beacons), which is the request already on record. The elements a conversion change would touch (the finding, the first paragraph, the later message, the email hint)…",
