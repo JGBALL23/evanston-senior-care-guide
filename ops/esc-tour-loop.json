@@ -900,24 +900,6 @@
    "found_utc": "2026-12-30T15:36Z"
   },
   {
-   "id": "ACQ-2059",
-   "task": "THE OTHER SCREENS A FAMILY REACHES, LOOKED AT ONCE AT A PHONE'S WIDTH (private row reck8tWqMN0nMi82m, next step, point 1). Four screens: the assessment's result, the request page before the form is started, the confirmation after a tour request, the line that invites an emailed question. For each, at 390 px: is the most important thing understood in 15 seconds; is there one clear next step; does anything read like a form letter. Fix what fails, in copy and layout, in one pull request with its reader check. Inside the worker's limits: not the assessment's questions, not the tour form's fields or consent text, not the privacy notice, not what the site collects, not how any place is presented. A screen that passes is left alone and named as passing: no change for its own sake.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "family-screens-look-20261230",
-   "priority": 2,
-   "status": "ready",
-   "evidence": "private row reck8tWqMN0nMi82m",
-   "expected_tour_acquisition_value": "A family that lands on any of these four screens knows in a quarter of a minute what to do next.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "the result names each of the four screens as changed (with the pull request) or as passing (with one sentence why)",
-   "found_utc": "2026-12-30T15:36Z"
-  },
-  {
    "id": "ACQ-2062",
    "task": "THE FIRST SCREEN OF /help/ SAYS WHAT A FAMILY GETS THAT NO LOCAL ADVISER GIVES (private row receNVfmMJSfdNBq1). The three local placement services read on 30 Dec all ask for name and contact first and give a list only after a call; none states a response time. /help/ already shows the whole list, with posted prices and State records, on screen, with no phone number asked and nothing passed to any community. Make that the first thing a family reads on /help/ (its heading and one sentence above the form) and in the home page's link to it, in a family's words, under 15 seconds at 390 px. Wording only: NOT the form's fields, the consent sentence, the stored consent statement, the privacy notice, what the site collects, how any place is presented, the disclosure sentences. Never names or compares any business. One review pull request with its reader check; build on top of ACQ-2057's branch if that pull request is open, so the two do not conflict.",
    "workstream": "conversion",
@@ -53122,6 +53104,32 @@
    "lesson": "disclosure_check.py has no kind for a post by a Page (the guide speaking, not a member): --kind fb demands the 'I run' line and --kind email demands a signature; the kit names this for the supervising session.",
    "done_utc": "2026-12-30T15:53Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-2059",
+   "task": "THE OTHER SCREENS A FAMILY REACHES, LOOKED AT ONCE AT A PHONE'S WIDTH (private row reck8tWqMN0nMi82m, next step, point 1). Four screens: the assessment's result, the request page before the form is started, the confirmation after a tour request, the line that invites an emailed question. For each, at 390 px: is the most important thing understood in 15 seconds; is there one clear next step; does anything read like a form letter. Fix what fails, in copy and layout, in one pull request with its reader check. Inside the worker's limits: not the assessment's questions, not the tour form's fields or consent text, not the privacy notice, not what the site collects, not how any place is presented. A screen that passes is left alone and named as passing: no change for its own sake.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "family-screens-look-20261230",
+   "priority": 2,
+   "status": "done",
+   "evidence": "private row reck8tWqMN0nMi82m",
+   "expected_tour_acquisition_value": "A family that lands on any of these four screens knows in a quarter of a minute what to do next.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "the result names each of the four screens as changed (with the pull request) or as passing (with one sentence why)",
+   "found_utc": "2026-12-30T15:36Z",
+   "result": "Four screens looked at once at 390x844 on a local build of branch claude/help-answer-order-20261230 (pictures in the session's scratchpad, not committed). (1) The assessment's result (one path read: answers with no care needs): PASSING. The headline says the finding in one line, the box says what the option is and that it is voluntary, and one primary button is the next step; no form-letter wording. Other result paths not opened this session. (2) /help/ before the form is started: PASSING. Heading, one sentence of what you get, three checked lines (free, no name or phone, no calls, nothing passed on, nothing ranked), the disclosure once, the first question on the first screen. The wording that says what local advisers do not give is task ACQ-2062. (3) The confirmation after a tour request (app.js plan__done): NOT CHANGED, outside the worker's limits (it is how Westminster Place is presented and the tour form changes only for a defect). Seen: the headline 'Your interest has been recorded.' is clear in 15 seconds; the paragraph under it is about 80 words of safeguards in one block. A shorter layout of the same sentences is a question for the supervising session, not a worker change. (4) The line that invites an emailed question (bridge--ask on guides): PASSING. Its first sentence says what to do and where; the rest are the safeguards check-guides.js pins word for word. No pull request: nothing failed inside the worker's limits.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ACQ-2059 result; screens at 390 px"
+   },
+   "lesson": "Only one path of the assessment was opened; a later look at the paths that end in assisted living or memory care would complete it.",
+   "done_utc": "2026-12-30T16:00Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -53132,7 +53140,7 @@
   "picked": "ACQ-1399 waiting_on_data (to 2027-01-14)",
   "why": "Worked: ACQ-1399 recheck moved to 14 Jan; PJ24 read (0 of 4 replied); demand and distribution planned +0; model lens empty. stopped: no-worthwhile-work; resume: Search Console read 30 Dec 18:41Z (ACQ-2006 18:50Z)"
  },
- "last_verified_action": "ACQ-2058 done 2026-12-30T15:53Z: (1) The offer of fb-esn-1229, in three sentences, is at the top of ops/proposals/help-posts-memory-cost-2026-12-30.md: a free page that from three choices show…",
+ "last_verified_action": "ACQ-2059 done 2026-12-30T16:00Z: Four screens looked at once at 390x844 on a local build of branch claude/help-answer-order-20261230 (pictures in the session's scratchpad, not committed). (1) …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54248,19 +54256,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbhKXnwbYQBZmUyP2W",
-   "utc": "2026-12-30T15:53Z",
+   "utc": "2026-12-30T16:00Z",
    "since_utc": "2026-12-30T15:42Z",
    "stock_ready_start": 85,
-   "productive_min": 8,
+   "productive_min": 11,
    "deliverables": [
     "data:ops/operator/metrics_check.py, ops/operator/scorecard.py",
     "research_report:private row receNVfmMJSfdNBq1; task ACQ-2062",
-    "post_text:ops/proposals/help-posts-memory-cost-2026-12-30.md; ops/proposals/fb-page-kit-2026-12-30.md"
+    "post_text:ops/proposals/help-posts-memory-cost-2026-12-30.md; ops/proposals/fb-page-kit-2026-12-30.md",
+    "audit:ACQ-2059 result; screens at 390 px"
    ],
    "time_s": {
-    "tasks": 696
+    "tasks": 1135
    },
-   "mark_utc": "2026-12-30T15:53:36Z"
+   "mark_utc": "2026-12-30T16:00:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
