@@ -77,7 +77,7 @@ export function recordsDate(b) { const d = b.listed.map((p) => rec(p.name).read)
 /* The typefaces of the guide's sample (Playfair Display, DM Sans), from the npm packages @fontsource/playfair-display
    and @fontsource/dm-sans where they are installed (npm i --no-save @fontsource/playfair-display @fontsource/dm-sans,
    or on NODE_PATH), embedded in the document. Without them the system's copy of each font, or the fallback, is used. */
-function fonts() {
+export function fonts() {
   const req = createRequire(import.meta.url), out = [];
   for (const [pkg, fam, file, weight] of [["playfair-display", "Playfair Display", "playfair-display-latin-400-normal.woff2", 400], ["dm-sans", "DM Sans", "dm-sans-latin-400-normal.woff2", 400], ["dm-sans", "DM Sans", "dm-sans-latin-700-normal.woff2", 700]]) {
     let f = null; try { f = req.resolve(`@fontsource/${pkg}/files/${file}`); } catch (e) { f = null; }
@@ -182,7 +182,9 @@ td.ph{vertical-align:middle;white-space:nowrap;font-size:11.5pt}a{color:#00675f;
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(b.subject)}</title><meta name="author" content="Evanston Senior Care Guide"><style>${opt.nofonts ? "" : fonts()}${css}</style></head><body>${P.join("\n")}</body></html>`;
 }
 
-export async function pdf(b, out) {
+/* doc: the HTML to print (the list by default; tools/help_compare_pdf.mjs passes its sheet, and prepare, which fits it
+   to one page before it is printed). */
+export async function pdf(b, out, doc = html(b), prepare = null) {
   const { chromium } = createRequire(import.meta.url)("playwright");
   /* The site's own mark (favicon-180.png), drawn at 22 px in the header. */
   const mark = "data:image/png;base64," + fs.readFileSync(path.join(ROOT, "favicon-180.png")).toString("base64");
@@ -192,7 +194,8 @@ export async function pdf(b, out) {
 <div style="display:flex;justify-content:space-between;align-items:center;margin:0 0.62in;padding-top:13px"><span style="color:#00675f;display:flex;align-items:center;gap:8px"><img src="${mark}" style="width:22px;height:22px;border-radius:5px">EVANSTON SENIOR CARE GUIDE</span><span style="color:#405b68">${recordsDate(b) ? "RECORDS &nbsp;/&nbsp; " + recordsDate(b).toUpperCase() : ""}</span></div></div>`;
   const footer = `${face}<div style="width:100%;${font}"><div style="margin:0 0.62in;border-top:1px solid #cfd8dc;padding-top:7px;display:flex;justify-content:space-between"><span style="color:#00675f">Evanston Senior Care Guide</span><span style="color:#405b68"><span class="pageNumber"></span> / <span class="totalPages"></span></span></div></div>`;
   const browser = await chromium.launch(); const page = await browser.newPage();
-  await page.setContent(html(b), { waitUntil: "load" }); await page.evaluate(() => document.fonts.ready);
+  await page.setContent(doc, { waitUntil: "load" }); await page.evaluate(() => document.fonts.ready);
+  if (prepare) await prepare(page);
   await page.pdf({ path: out, format: "Letter", printBackground: true, preferCSSPageSize: true, tagged: true, displayHeaderFooter: true, headerTemplate: header, footerTemplate: footer });
   await browser.close();
 }
