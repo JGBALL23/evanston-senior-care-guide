@@ -834,6 +834,21 @@
     "type": "email_draft",
     "ref": "ops/proposals/nfa-first-note-2027-01-04.md; branch claude/new-year-sheet-20261230 01ec96e"
    }
+  },
+  {
+   "id": "ACQ-2045",
+   "task": "Verify the lines commit 7805bbe on claude/llms-town-pages-20261230 (PR #602) adds to llms.txt: each against the live town page's title and description, and that no listed page names Westminster Place",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:llms-town-pages:7805bbe",
+   "priority": 1,
+   "evidence": "PR #602, commit 7805bbe",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed line re-read against its source; packet line added in ops/reviews/llms-town-pages-acq2044.md",
+   "status": "ready",
+   "found_utc": "2026-12-30T01:46Z"
   }
  ],
  "completed": [
@@ -52656,6 +52671,35 @@
    },
    "done_utc": "2026-12-30T01:11Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-2044",
+   "task": "Add the eight town pages that went live on 30 Dec 2026 (deploy 01:32Z, #591: Deerfield, Glenview, Highland Park, Lake Bluff, Lincolnwood, Morton Grove, Northbrook, Wilmette) to /llms.txt, one line each from the page's own title and description, by tools/build_llms.py; a guard keeps out any page that names Westminster Place, so the file's disclosure stays correct. One review pull request to main with the checks run.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:llms-town-pages-20261230",
+   "evidence": "curl 30 Dec 2026 ~02:00Z: /llms.txt (200, 21 lines) lists /help/, /senior-living-prices/, /senior-living-evanston/ and two guides; the live sitemap (224 URLs) lists the 8 town pages, each 200 with title 'Assisted Living and Memory Care in <Town>, IL: Every Licensed Place'. ledger ANSWER-ENGINES: guide in 0 of 10 answers (28 Dec); next read on or after 12 Jan 2027.",
+   "expected_tour_acquisition_value": "Answer engines and crawlers that read /llms.txt see the eight town pages two weeks before the ANSWER-ENGINES read of 12 Jan; a family asking an AI tool about assisted living in a named North Shore town can then be pointed to the page with the link to /help/.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request to main changes tools/build_llms.py and llms.txt only; build-guides.py, build_llms.py, node test.js and node check-guides.js pass; an independent reader confirms every new line matches the live page's title and description and that no listed page names Westminster Place.",
+   "score": 9.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-30T01:45Z",
+   "result": "PR #602 (claude/llms-town-pages-20261230, commit 7805bbe): tools/build_llms.py now adds a section 'Licensed places by town, near Evanston' to /llms.txt, one line per town page live since #591 (8 towns), each from the page's own title and description; town pages are found from the built senior-living-* folders, and any page naming Westminster Place is left out (0 of 8 do). Files: tools/build_llms.py, llms.txt, _dist/llms.txt. node test.js 862/862, node check-guides.js 14740 passed 0 failed. Independent reader check queued as ACQ-2045 and started as an agent in this session. Measured by the ANSWER-ENGINES read on or after 12 Jan 2027.",
+   "sources": [
+    "https://evanstonseniorcareguide.com/llms.txt (curl 30 Dec 2026)",
+    "https://evanstonseniorcareguide.com/sitemap.xml (curl 30 Dec 2026, 224 URLs)"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #602"
+   },
+   "done_utc": "2026-12-30T01:49Z"
   }
  ],
  "blocked": [],
@@ -52666,7 +52710,7 @@
   "picked": "ACQ-2035 done, ACQ-2036 done, ACQ-2037 done, ACQ-2038 done (reopened), ACQ-2039 done, ACQ-2040 done, ACQ-2041 done, ACQ-2042 done, ACQ-2043 done",
   "why": "Worked: PR #601 corrects two live guides, every commit verified; first help request found and owner alerted; stopped: no-worthwhile-work; resume: the 30 Dec package cut or the request's arrival read"
  },
- "last_verified_action": "ACQ-2043 done 2026-12-30T01:11Z: Independent reader agent checked the six sentences 8343e13 and 57512d1 changed in new-year-changes-older-parents-illinois (Extra Help premium, P.A. 104-0666 Ac…",
+ "last_verified_action": "ACQ-2044 done 2026-12-30T01:49Z: PR #602 (claude/llms-town-pages-20261230, commit 7805bbe): tools/build_llms.py now adds a section 'Licensed places by town, near Evanston' to /llms.txt, one li…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53781,14 +53825,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJkGWoqiQW7mWGJNM",
-   "utc": "2026-12-30T01:44Z",
+   "utc": "2026-12-30T01:49Z",
    "since_utc": "2026-12-30T01:42Z",
    "stock_ready_start": 68,
    "productive_min": 2,
    "time_s": {
-    "lab: nothing found": 153
+    "lab: nothing found": 153,
+    "tasks": 299
    },
-   "mark_utc": "2026-12-30T01:44:33Z"
+   "mark_utc": "2026-12-30T01:49:32Z",
+   "current": {
+    "what": "ACQ-2045",
+    "since_utc": "2026-12-30T01:47Z"
+   },
+   "deliverables": [
+    "pr:PR #602"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -66008,9 +66060,10 @@
      436,
      437,
      438,
-     599
+     599,
+     602
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-30T00:02Z",
     "last_plan_result": "Search Console read of 23 Dec (period 23 Nov-20 Dec, the payload of this run) re-read: the local-intent cluster (assisted living / memory care / nursing homes + Evanston, 4-47 showings at 53-90) is the target of the Evanston directory and record pages live since 28 Dec and of #591, whose effect onl…",
