@@ -65,8 +65,14 @@ const usDate = (d) => { const m = String(d).match(/^(\d{1,2}) ([A-Z][a-z]+) (\d{
 export function recordOf(p) {
   const u = (p.lines.find((l) => l.k === "Inspection reports") || {}).u || "";
   const m = u.match(/^https:\/\/evanstonseniorcareguide\.com\/senior-living-[a-z-]+\/([a-z0-9-]+)\/$/);
-  if (!m) return null;
-  for (const d of RECORDS) { const r = d.places.find((x) => x.slug === m[1]); if (r) return { r, from: d.visits_from, url: u }; }
+  if (m) for (const d of RECORDS) { const r = d.places.find((x) => x.slug === m[1]); if (r) return { r, from: d.visits_from, url: u }; }
+  /* Outside Evanston the answer links the State's lookup; the guide's record page is the one data/town-records.json
+     builds, used only where that page exists in this repository (release check of ACQ-2071). */
+  const town = RECORDS[1].places.find((x) => x.name === p.name && p.town === x.town);
+  if (town) {
+    const dir = `senior-living-${town.town.toLowerCase().replace(/ /g, "-")}/${town.slug}`;
+    if (fs.existsSync(path.join(ROOT, dir, "index.html"))) return { r: town, from: RECORDS[1].visits_from, url: `https://evanstonseniorcareguide.com/${dir}/` };
+  }
   return null;
 }
 
@@ -84,8 +90,9 @@ export function cell(point, p, b) {
     return [`${kind[0].toUpperCase() + kind.slice(1)} license`, entry.program === "Yes" ? "Alzheimer's Special Care Program: yes" : entry.program === "No" ? "Alzheimer's Special Care Program: no" : ""].filter(Boolean);
   }
   if (point === "status") {
-    const m = val(p, "License").match(/^(?:assisted living|sheltered care), ([a-z]+), (.+? to [A-Z][a-z]+ \d{1,2}, \d{4})/);
-    return m ? [m[1][0].toUpperCase() + m[1].slice(1), m[2]] : null;
+    const m = val(p, "License").match(/^(?:assisted living|sheltered care), ([a-z]+), (.+? to [A-Z][a-z]+ \d{1,2}, \d{4})(?:\. (.+))?$/);
+    /* The answer's own explanation stays with the status (for example what "probationary" means here). */
+    return m ? [m[1][0].toUpperCase() + m[1].slice(1), m[2], ...(m[3] ? [m[3].replace(/\.?$/, ".")] : [])] : null;
   }
   if (point === "inspection") {
     const [last, ...more] = val(p, "Last yearly State inspection").split(". ");

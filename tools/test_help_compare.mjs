@@ -51,13 +51,17 @@ for (const [x, y] of pairs) for (const care of ["unsure", "assisted"]) {
       const lines = p.lines.map((l) => l.v).join(" | ");
       if (r.k === "contact" && c.some((t) => !lines.includes(t))) bad.push("contact not the answer's " + id);
       if (r.k === "size" && c[0] !== p.lines.find((l) => l.k === "Licensed for").v) bad.push("size not the answer's " + id);
-      if (r.k === "status" && !lines.includes(c[1])) bad.push("license period not the answer's " + id);
+      if (r.k === "status" && (!lines.includes(c[1]) || (/Probationary here means/.test(lines) !== c.some((t) => /^Probationary here means/.test(t))))) bad.push("license period or its explanation not the answer's " + id);
+      if (r.k === "license") { const e = T.find((q) => q.name === p.name); if (!c[0].toLowerCase().startsWith(p.lines.find((l) => l.k === "License").v.split(",")[0]) || !c.includes(`Alzheimer's Special Care Program: ${e.program === "Yes" ? "yes" : "no"}`)) bad.push("license or program not the data's " + id); }
       if (r.k === "price") { const cc = A.costCell(p, req, s.b.groups); if (JSON.stringify(c) !== JSON.stringify([...cc.main, ...(cc.tag ? [cc.tag] : []), ...cc.note])) bad.push("price not the answer's " + id); }
       if (r.k === "inspection") {
-        if (!lines.includes(c[0])) bad.push("inspection date not the answer's " + id);
+        const dated = p.lines.find((l) => l.k === "Last yearly State inspection").v.split(". ")[0];
+        if (/\d{4}/.test(dated) ? c[0] !== dated : /\d{4}/.test(c[0]) && !/since/.test(c[0])) bad.push("inspection date not the answer's " + id);
         const rec = C.recordOf(p);
         if (rec && !c.some((t) => t.startsWith(`${rec.r.visits.length} State visit`))) bad.push("visits not the record page's " + id);
         if (rec && !c.some((t) => /plan of correction/i.test(t))) bad.push("plans of correction missing " + id);
+        if (rec) { const plans = rec.r.visits.filter((v) => v.posted.includes("plan")).length; const line = c.find((t) => /plan of correction/i.test(t)) || "";
+          if (plans ? (line.match(/\d{4}/g) || []).length !== plans : line !== "No plan of correction posted") bad.push("plan dates not the record's " + id); }
       }
     });
     const text = un(h);
@@ -70,6 +74,8 @@ for (const [x, y] of pairs) for (const care of ["unsure", "assisted"]) {
   }
 }
 check(`every pair of places (${pairs.length}) and every set of one to four points (${sets.length}): columns, rows, values`, n > 0 && bad.length === 0, `${n} sheets; ` + bad.slice(0, 4).join(" | "));
+{ const paged = T.filter((p) => { const a = A.answer(T, { care: "unsure", towns: [p.town], when: "soon", budget: "unsure", pay: ["own"] }, day); const q = a.secs.filter((s) => s.places).flatMap((s) => s.places).find((x) => x.name === p.name); return q && C.recordOf({ town: p.town, ...q }); });
+  check("every place with a record page in this repository is found with its visits (Evanston and the other towns)", paged.length >= 20 && paged.some((p) => p.town !== "Evanston") && paged.some((p) => p.name === "Emerald Place"), paged.length + " found"); }
 check("the fixed list of points has six, each with its question", KEYS.length === 6 && KEYS.every((k) => C.ASK[k] && /^Ask /.test(C.ASK[k])));
 
 /* the refusals */
