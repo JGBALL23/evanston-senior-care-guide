@@ -54654,7 +54654,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSafKSWXNQAaEdqHVF9",
-   "utc": "2026-12-30T19:24Z",
+   "utc": "2026-12-30T19:26Z",
    "since_utc": "2026-12-30T19:12Z",
    "stock_ready_start": 68,
    "productive_min": 3,
@@ -54666,9 +54666,11 @@
    ],
    "time_s": {
     "projects": 142,
-    "tasks": 622
+    "tasks": 622,
+    "planning": 43,
+    "lab: nothing found": 42
    },
-   "mark_utc": "2026-12-30T19:24:44Z"
+   "mark_utc": "2026-12-30T19:26:09Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -67779,9 +67781,9 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T17:50Z",
-    "last_plan_result": "30 Dec 17:5xZ: crawled 15 live pages that show for choosing searches (home, /assisted-living-evanston/, memory-care-evanston, licensed list, cost, pay for memory care, /senior-living-evanston/, /senior-living-prices/, Medicare, home care or AL, IL memory care, calculator, who qualifies, independent…",
-    "last_plan_run": "cse_014eaiSbJZJJTZMdX13JoJqg"
+    "last_planned_utc": "2026-12-30T19:25Z",
+    "last_plan_result": "30 Dec Make read (30 Nov-27 Dec) checked for candidates: 'pending hfs' 26 impr. at 5.7 with 0 clicks (illinois-medicaid-pending-nursing-home), 'idph complaint lookup/hotline' 36 at 12-18 (care-facility complaint, title locked to 2 Jan by the 28-day rule), 'parent wants to leave assisted living' 27 …",
+    "last_plan_run": "cse_014eaiSafKSWXNQAaEdqHVF9"
    },
    {
     "id": "technical",
@@ -68318,6 +68320,7 @@
    }
   ],
   "log": [
+   "2026-12-30T19:25Z search +0: 30 Dec Make read (30 Nov-27 Dec) checked for candidates: 'pending hfs' 26 impr. at 5.7 with 0 clicks (illinois-medicaid-pending-nursing-home), 'idph complaint …",
    "2026-12-30T17:54Z demand +0: Read the stored Search Console list (119 rows, 25 Nov-22 Dec) against 120+ guide slugs on drafts, the live sitemap and DEMAND.md (2 Open): Medicare-and-assiste…",
    "2026-12-30T17:53Z technical +0: Live crawl 30 Dec 17:58Z: 224 sitemap URLs all 200, 256 internal link and asset targets all 200, robots.txt and llms.txt 200; no defect on a visitor page, so n…",
    "2026-12-30T17:50Z conversion +0: 30 Dec 17:5xZ: the only read of /help/ is the supervising session's of 29 Dec 15:30-16:00Z (four openings: the marked test and three platform loads; no family)…",
@@ -68356,8 +68359,7 @@
    "2026-12-29T13:28Z search +0: Crawled all 198 sitemap URLs at 13:3xZ: every page 200 with one h1, a title, a description (privacy.html none, site-wide file) and a self canonical; no broken …",
    "2026-12-29T12:43Z conversion +0: Read the 28-day counts (5 tour-form views, 4 assessment starts, 0 inquiries) and the queue. /help/ (#581) is not live yet (GET 404 at 12:5xZ); its known defect…",
    "2026-12-29T12:43Z search +0: Read Search Console rows on file (25 Nov-22 Dec; the fire payload's read of 23 Dec is older) and the queue. Candidates: (1) Medicare+assisted-living cluster (~…",
-   "2026-12-29T03:12Z search +0: Read the Search Console figures in this session's launch payload (read 23 Dec, period 23 Nov to 20 Dec): older than the read already recorded (24 Dec, to 22 De…",
-   "2026-12-29T02:43Z partnerships +0: Read ANSWER-TO-PLACEMENT and EMAIL-VERIFY-LINE (operator sends ans-0101..0115 and em-1228lh from 28 Dec; reads pending), P3 of the 28 Dec orders (the price-she…"
+   "2026-12-29T03:12Z search +0: Read the Search Console figures in this session's launch payload (read 23 Dec, period 23 Nov to 20 Dec): older than the read already recorded (24 Dec, to 22 De…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -89385,10 +89387,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-29T19:13Z",
-     "run": "cse_014eaiSeRQtymSRZ28sd7Fqr",
+     "last_utc": "2026-12-30T19:26Z",
+     "run": "cse_014eaiSafKSWXNQAaEdqHVF9",
      "project": null,
-     "result": "Operations lens, 29 Dec 2026. Judged the last change under test: none was applied since the proposal of 28 Dec (do-due-within-grace) and the proposals of 19 and 21 Dec; nothing to keep or undo. Today's numbers (efficiency, 28 Dec 19:12Z to 29 Dec 19:12Z): 27 sessions, 26 closed no-worthwhile-work, median 4 minutes, 24 under 30 minutes, about 193,000 characters of procedure and helper output read per session, 82 helper refusals (of them 28 close refusals for operator stock). The largest waste is still a start with no new input: this session started 24 minutes after the last close, with plan.du…",
+     "result": "LENS operations, 30 Dec 2026, cse_014eaiSafKSWXNQAaEdqHVF9. Read: python3 ops/loopctl.py efficiency (24 h: 28 starts, median 11 min, 22 no-worthwhile-work closes, 22 empty sprints, 14 refusals by the public-repository check); stop-template (eight plays listed as executable now); each play's next_step against the 30 Dec read's period (ends 27 Dec); this session's own push refusal (ops/research/gsc-2026-12-30-make.md). Candidates: (a) fix within my limits: none, because the helper is the supervising session's file and I may not change gates; (b) a proposal file: written, ops/improve/proposals/2…",
      "marker": null
     },
     "model": {
@@ -89414,6 +89416,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-30T19:26Z",
+     "run": "cse_014eaiSafKSWXNQAaEdqHVF9",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS operations, 30 Dec 2026, cse_014eaiSafKSWXNQAaEdqHVF9. Read: python3 ops/loopctl.py efficiency (24 h: 28 starts, median 11 min, 22 no-worthwhile-work closes, 22 empty sprints, 14 refusals by the public-repository check); stop-template (eight plays listed as executable now); each play's next_step against the 30 Dec read's period (ends 27 Dec); this session's own push refusal (ops/research/gsc-2026-12-30-make.md). Candidates: (a) fix within my limits: none, because the helper is the supervising session's file and I may not change gates; (b) a proposal file: written, ops/improve/proposals/2026-12-30-plays-waiting-on-a-read-start-sessions.md (give plays a machine-readable not_before/needs_read_after so they stop counting as work now and stop setting short wakes; name a place for Make's counts-only search rows). (c) Stopping Make starts myself: not mine (Make is the owner's). Verdict: the largest waste is starts that find only plays waiting on a later read; the proposal goes to the supervising session."
+    },
     {
      "utc": "2026-12-30T18:52Z",
      "run": "cse_014eaiSbsh7Pkb8An3aPpUA6",
@@ -90140,18 +90154,6 @@
      "minutes": 0,
      "quick": true,
      "result": "LENS conversion, 27 Dec 2026 (fact unless marked). Walked the live site today in Playwright on an iPhone 13 profile and a 1366x800 laptop from the three commonest landings in the Search Console rows on file (/guides/illinois-benefit-access-program/, /guides/illinois-nursing-home-preadmission-screening/, /): all 200, no horizontal overflow, no page errors on the home page. On both guides the visible asks are the six-question assessment (header button plus in-body links at about 1,300 and 2,400-3,300 px on a phone, and again near the end); the \"Tour questions\" link sits in the closed menu. Home: assessment at about 1,100 px, tour checklist section at about 7,300 px, the tour form only at /?tour=form#plan-visit, which lands with its heading 73-81 px from the top on both screens; 7 fields, submit \"Request a tour\". No defect found to fix. Which number moves if one source doubles: search is the source that brings readers to these pages, and its largest pages answer statewide benefit questions (not choosing families), so doubling it moves qualified visitors and assessment starts, not tour-form views; the choosing searches (Evanston + care type) stay at positions 54-90 (decision-search map gaps 1-4, owner lines and ACQ-1840/1842). Enough views to judge the ask: 25 genuine tour-form views (ops/cloud.json metrics.conversion_reviews) (5 in the last 28 days: at that rate about five months). No project: the path works; the constraint is reach at the decision stage, not the ask."
-    },
-    {
-     "utc": "2026-12-27T15:30Z",
-     "run": "cse_014eaiSatG4JT69td9RhtXGP",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "LAB LOOK, lens channels, 27 Dec 2026 (cse_014eaiSatG4JT69td9RhtXGP). Sources read today (curl, grep for the guide's domain): cityofevanston.org aging-well and levy-senior-center paths (both 404 now: the city's senior pages moved); epl.org home (200, guide not named); skokielibrary.info home (200, not named); wilmette.gov/326 (200, now a storm-water page, not a senior page); nilestownshipgov.com/senior-services (200, 1 KB shell); villageofskokie.org (no answer); mortongroveil.org (403). Records read: ledger (37 entries), opportunity_map and research notes by keyword for 22 avenues (Ascension Saint Francis, township offices, New Trier, Northwestern Medicine, Alzheimer's Association, Aging Life Care, pharmacies, audiologists, hospice, dialysis, PACE, Medicare Advantage, SHIP, senior centers, YouTube, Quora, Patch, RoundTable, Wikipedia, Yelp, Google Business Profile, Bing Places). Candidates weighed: (1) a keeper page near Evanston not naming the guide: every host above is already on file with a verdict (libraries, township and village senior pages read 17 Dec; Endeavor/discharge in DISCHARGE; keeper accuracy notes in KEEPER-ACCURACY-NOTE, audit pending), so no new keeper page today. (2) untried channel: only Bing Places and OpenStreetMap have no record. OpenStreetMap maps physical places; the guide is a website, so a listing would misrepresent it: dropped. Bing Places needs an account the owner holds and a service location: same class as Google Business Profile, already on file, so not a new channel. Verdict: empty sprint. Nothing built. Reopen when the Evanston city senior pages reappear at a new address (a new keeper page to read), or when a Search Console read whose period ends after 27 Dec arrives (TOWN-PAGES, EASIER-LOCAL-SEARCHES)."
     }
    ],
    "lenses": [
@@ -90322,9 +90324,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 19,
+    "empty_streak": 20,
     "empty_minutes": 7,
-    "last_utc": "2026-12-30T18:52Z",
+    "last_utc": "2026-12-30T19:26Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -93901,12 +93903,12 @@
    ]
   },
   "evidence": {
-   "fp": "1ca64f29c3fb",
+   "fp": "02b1c470e7e0",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "a5c16b8cf31a",
+    "cloud.json": "bf13cf748d38",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
     "growth.json": "02be50c675e1",
@@ -93918,18 +93920,18 @@
     "tag_ledger.json": "436305b209f9",
     "certs": "945a536720c1",
     "improve": "e0f77e75be27",
-    "operator": "c1b98494d7dd",
+    "operator": "cc62cb8bf75c",
     "procedure": "1e3d363561f4",
     "proposals": "8f569637f7bd",
     "research": "41ed74983fe1",
-    "reviews": "437113f6b6dd",
+    "reviews": "c7cddf7a4d54",
     "strategy": "2d8f0892f927",
     "tools": "d987e81ca689",
     "loop:activation": "a8cea986c3b2",
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "374d6a65e9af",
+    "loop:completed": "df68fb83ff02",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/migrated_from": "a8c11ef3116b",
     "loop:controller/package": "815fd93961c3",
@@ -93939,7 +93941,7 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "6e5d52c804d8",
+    "loop:last_verified_action": "b67a261136c2",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "603ef725f905",
@@ -93965,7 +93967,7 @@
     "loop:planner/idle_wake_floor_minutes": "b6589fc6ab0d",
     "loop:planner/improve": "518fcad33d7c",
     "loop:planner/investigation": "93dbabc0757d",
-    "loop:planner/lanes": "507f339e4d6a",
+    "loop:planner/lanes": "7eda73b3542d",
     "loop:planner/learn_hours_per_day": "1574bddb75c7",
     "loop:planner/low_water": "77de68daecd8",
     "loop:planner/make_ops_about": "f10abcfe62a3",
@@ -93975,7 +93977,7 @@
     "loop:planner/outcomes": "6f27fed677d2",
     "loop:planner/package": "b4783a5f316c",
     "loop:planner/project_discovery": "54ee72e28a45",
-    "loop:planner/projects": "ec94ac63cb61",
+    "loop:planner/projects": "3f9fd477e54d",
     "loop:planner/projects_about": "52075977543d",
     "loop:planner/retry_minutes": "22d200f8670d",
     "loop:planner/revenue": "a42261aac448",
@@ -93983,7 +93985,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "bfd48d92def6",
+    "loop:queue": "d91882a7e195",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -93992,56 +93994,22 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-30T18:53Z",
+   "since_utc": "2026-12-30T19:25Z",
    "moved": [
-    "growth.json",
-    "live.json",
+    "cloud.json",
     "loop:completed",
-    "loop:controller/package",
     "loop:last_verified_action",
-    "loop:owner_review_needed",
     "loop:planner/lanes",
+    "loop:planner/projects",
     "loop:queue",
     "operator",
-    "proposals",
-    "reviews",
-    "state.json",
-    "strategy"
+    "reviews"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSbsh7Pkb8An3aPpUA6",
-    "utc": "2026-12-30T18:53Z",
-    "day": "2026-12-30",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE and PAYER-PAGES wait for a Search Console read newer than 24 Dec; the weekly read of 30 Dec did not arrive. HOME-CARE-STATE-LIST waits for 1 Jan. REQUEST…"
-     },
-     "operator stock": {
-      "basis": "needs-evidence",
-      "why": "The email classes that would fill it gave nothing (19 classes used up); the posts are held by the post pace until 2 Jan, and five post texts were added today. More emails of the same classes would be the repeats the led…"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "One look of lens objectives this session (lab result recorded): no new project; the candidates found need the owner's account or are tried."
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "Search, conversion, technical and demand were planned today with +0; build, publish and the others need the next search read or the reads of the new posts to rank anything new."
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "The demand sweep found no new public question today; new rows need the next Search Console read or the post reads from 4 Jan."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the requests needs ten times the residents'-group posts that work: one a day across the 17 towns from 2 Jan, each read at +48 hours. The pace and the posting are the operator's; the texts and the reads are the worker's and are ready.",
-     "next_best": "Patch neighbour posts per town (the owner's account, beside LOCAL-PRESS and NEXTDOOR), raised only if the residents'-group posts bring requests at the first two's rate.",
-     "worthwhile_when": "A new Search Console read arrives, the 2 Jan posts have their +48 hour reads, or a reply or request comes in."
-    }
+   "lanes_empty": {
+    "search": "2026-12-30T19:25Z"
    },
-   "epoch": 28
+   "stop": null,
+   "epoch": 29
   }
  },
  "owner_decisions": [
