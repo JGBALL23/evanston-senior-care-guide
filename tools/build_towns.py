@@ -68,9 +68,8 @@ def record_page(p, d, others, nav, price, help_places):
                   ("%s, %s: Assisted Living License, Inspections and Starting Price" if priced else
                    "%s, %s: Assisted Living License and Inspections") % (p["name"], town))
     # The disclosure policy: the one-sentence disclosure stands on the pages that list Westminster Place; these do not,
-    # except the page of a place with the same operator as the author's workplace (owner, 29 Dec 2026, private table
-    # row recDIYXWnI6J6A7ty: "using the existing standard disclosure only where relevant"), where it stands once, in
-    # the wording the page of printed prices carries for that place.
+    # except the page of a place that data/help-places.json marks same_operator (private table row recDIYXWnI6J6A7ty),
+    # where it stands once, in the wording the page of printed prices carries for that place.
     h = h.replace('\n    <p class="hub__key">%s</p>' % br.disclosure(),
                   '\n    <p class="hub__key">%s</p>' % same_operator(p["name"]) if same(p["name"], help_places) else "")
     if not others:
