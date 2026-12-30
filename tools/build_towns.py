@@ -34,7 +34,8 @@ def same(name, help_places):
 
 
 def same_operator(name):
-    """The one standard sentence, with the operator clause the page of printed prices carries."""
+    """The one standard sentence, with the operator clause in the per-place form that /senior-living-evanston/ carries
+    for another place ("<name> has the same operator."), settled in the private table on 30 Dec 2026."""
     return "%s %s has the same operator. %s" % (hub.SAID, br.esc(name), hub.FULL)
 
 
@@ -69,7 +70,7 @@ def record_page(p, d, others, nav, price, help_places):
                    "%s, %s: Assisted Living License and Inspections") % (p["name"], town))
     # The disclosure policy: the one-sentence disclosure stands on the pages that list Westminster Place; these do not,
     # except the page of a place that data/help-places.json marks same_operator (private table row recDIYXWnI6J6A7ty),
-    # where it stands once, in the wording the page of printed prices carries for that place.
+    # where it stands once, with the operator clause in the per-place form of /senior-living-evanston/.
     h = h.replace('\n    <p class="hub__key">%s</p>' % br.disclosure(),
                   '\n    <p class="hub__key">%s</p>' % same_operator(p["name"]) if same(p["name"], help_places) else "")
     if not others:
