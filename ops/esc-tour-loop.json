@@ -53473,7 +53473,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc5HN43CHvbjz2NHj6",
-   "utc": "2026-12-30T00:01Z",
+   "utc": "2026-12-30T00:02Z",
    "since_utc": "2026-12-29T23:42Z",
    "stock_ready_start": 68,
    "productive_min": 2,
@@ -53483,9 +53483,10 @@
     "verification:ops/reviews/town-record-pages-591-release.md"
    ],
    "time_s": {
-    "tasks": 1179
+    "tasks": 1179,
+    "planning": 36
    },
-   "mark_utc": "2026-12-30T00:01:39Z"
+   "mark_utc": "2026-12-30T00:02:15Z"
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -65519,9 +65520,9 @@
     ],
     "owner_open": 9,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T21:30Z",
-    "last_plan_result": "29 Dec 21:3xZ: payload Search Console read is the 23 Dec one (period to 20 Dec), older than on file; local pages (memory-care-evanston, nursing-homes-evanston) exist and link /help/; #597 adds /help/ and price-page links to cost pages. Live check of the four Evanston record pages: titles lack town,…",
-    "last_plan_run": "cse_014eaiSeBykdN59KstADzh39"
+    "last_planned_utc": "2026-12-30T00:02Z",
+    "last_plan_result": "Search Console read of 23 Dec (period 23 Nov-20 Dec, the payload of this run) re-read: the local-intent cluster (assisted living / memory care / nursing homes + Evanston, 4-47 showings at 53-90) is the target of the Evanston directory and record pages live since 28 Dec and of #591, whose effect onl…",
+    "last_plan_run": "cse_014eaiSc5HN43CHvbjz2NHj6"
    },
    {
     "id": "technical",
@@ -65570,9 +65571,9 @@
     ],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-29T21:30Z",
-    "last_plan_result": "29 Dec 21:3xZ: new since 18:16Z only the 20:59Z monitor (1 org reply, answered by nfa-0102 draft) and #596 live; P3 sentence and em-help follow-ups already stocked; more first emails of used-up classes are low-value by the 28 Dec reassessment. Nothing passed.",
-    "last_plan_run": "cse_014eaiSeBykdN59KstADzh39"
+    "last_planned_utc": "2026-12-30T00:02Z",
+    "last_plan_result": "Distribution: posts stocked day by day to 5 Jan (FB-LINK-POSTS), 37 em-help follow-ups for 30 Dec and 4 Jan, PR #597 waiting for the cut; the funnel read (verify_funnel WHAT REACHED FAMILIES, 30 Dec) shows 0 request-page openings on email tags so far, so a new distribution task before the 6 Jan rea…",
+    "last_plan_run": "cse_014eaiSc5HN43CHvbjz2NHj6"
    },
    {
     "id": "partnerships",
@@ -66049,6 +66050,8 @@
    }
   ],
   "log": [
+   "2026-12-30T00:02Z distribution +0: Distribution: posts stocked day by day to 5 Jan (FB-LINK-POSTS), 37 em-help follow-ups for 30 Dec and 4 Jan, PR #597 waiting for the cut; the funnel read (veri…",
+   "2026-12-30T00:02Z search +0: Search Console read of 23 Dec (period 23 Nov-20 Dec, the payload of this run) re-read: the local-intent cluster (assisted living / memory care / nursing homes …",
    "2026-12-29T22:53Z build +0: 29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 2…",
    "2026-12-29T22:53Z demand +0: 29 Dec 22:5xZ: Search Console payload (period 23 Nov to 20 Dec, read 23 Dec) holds no query newer than the read on file; its uncovered statewide queries (benef…",
    "2026-12-29T21:30Z distribution +0: 29 Dec 21:3xZ: new since 18:16Z only the 20:59Z monitor (1 org reply, answered by nfa-0102 draft) and #596 live; P3 sentence and em-help follow-ups already sto…",
@@ -66086,9 +66089,7 @@
    "2026-12-28T18:16Z conversion +0: 5 tour-form views and 4 assessment starts in 28 days (constraint numbers); the owner's reviews come at 25, 50 and 100 genuine tour-form views and no defect was…",
    "2026-12-28T18:16Z demand +0: DEMAND.md Open holds 2 worker topics, both already answered on main (asset-gaps sweep this session). The payload's queries with impressions (advance directive …",
    "2026-12-28T18:16Z technical +0: Crawled the live sitemap (198 URLs) after package #584: all answer 200; every page has a title, a description, one h1 and a canonical equal to its own URL, exc…",
-   "2026-12-28T18:16Z publish +0: Drafts pages not on main: 1 (licensed-assisted-living-near-evanston-idph-list, publish-ready, corrections verified); it is in batch #384, which stands in contr…",
-   "2026-12-28T18:15Z build +0: Build evidence this session: the asset-gaps sweep (both DEMAND.md Open worker topics already answered on main), the Search Console read already used, and the c…",
-   "2026-12-28T18:15Z partnerships +0: opportunity_map has no open item with verdict ACT (status open_items 0); the referral-class emails run through the operator stock and the ledger plays (EMAIL-V…"
+   "2026-12-28T18:16Z publish +0: Drafts pages not on main: 1 (licensed-assisted-living-near-evanston-idph-list, publish-ready, corrections verified); it is in batch #384, which stands in contr…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -91573,7 +91574,7 @@
    ]
   },
   "evidence": {
-   "fp": "e665c50403ce",
+   "fp": "26384acc4821",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -91581,7 +91582,7 @@
     "cloud.json": "de262221f7ae",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
-    "growth.json": "664ce17a176c",
+    "growth.json": "a63010f6d80e",
     "live.json": "1ad1f2810e26",
     "loopctl.py": "1eab02898785",
     "public.json": "d4c92c99432a",
@@ -91590,32 +91591,32 @@
     "tag_ledger.json": "436305b209f9",
     "certs": "945a536720c1",
     "improve": "e0f77e75be27",
-    "operator": "ae31cc146316",
+    "operator": "7a0c9093decb",
     "procedure": "1e3d363561f4",
     "proposals": "2aaa116c4010",
     "research": "41ed74983fe1",
-    "reviews": "0bb72c4ffd22",
-    "strategy": "f743259d369d",
-    "tools": "2eb3c90a883f",
+    "reviews": "878d90f89959",
+    "strategy": "c35e056d6faa",
+    "tools": "fb64309a7bea",
     "loop:activation": "a8cea986c3b2",
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "f0c2c2d6fed4",
+    "loop:completed": "8d9d547f398f",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/migrated_from": "a8c11ef3116b",
-    "loop:controller/package": "c50126e731dd",
+    "loop:controller/package": "52c76e8ebb66",
     "loop:controller/procedure": "082f5fd95d8b",
     "loop:controller/procedure_core": "16a6ba62c6ac",
     "loop:controller/since_utc": "8f7d73371191",
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "5e16c762f2cf",
+    "loop:last_verified_action": "6c80cc9d0a8e",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "603ef725f905",
-    "loop:owner_decisions": "1c3343e298d0",
+    "loop:owner_decisions": "38db39a74842",
     "loop:owner_review_needed": "27c8e6b4d721",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
@@ -91637,7 +91638,7 @@
     "loop:planner/idle_wake_floor_minutes": "b6589fc6ab0d",
     "loop:planner/improve": "518fcad33d7c",
     "loop:planner/investigation": "93dbabc0757d",
-    "loop:planner/lanes": "64ad8cfa3875",
+    "loop:planner/lanes": "04b72417e47d",
     "loop:planner/learn_hours_per_day": "1574bddb75c7",
     "loop:planner/low_water": "77de68daecd8",
     "loop:planner/make_ops_about": "f10abcfe62a3",
@@ -91655,7 +91656,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "dec133fe4e40",
+    "loop:queue": "2228cb92805c",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -91664,56 +91665,26 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-29T22:53Z",
+   "since_utc": "2026-12-30T00:02Z",
    "moved": [
-    "cloud.json",
     "growth.json",
     "loop:completed",
+    "loop:controller/package",
     "loop:last_verified_action",
     "loop:owner_decisions",
-    "loopctl.py",
+    "loop:planner/lanes",
+    "loop:queue",
     "operator",
-    "proposals",
-    "state.json",
-    "strategy"
+    "reviews",
+    "strategy",
+    "tools"
    ],
    "lanes_empty": {
-    "demand": "2026-12-29T22:53Z",
-    "build": "2026-12-29T22:53Z"
+    "search": "2026-12-30T00:02Z",
+    "distribution": "2026-12-30T00:02Z"
    },
-   "stop": {
-    "run": "cse_014eaiSbiH5PkCNfMbSyatCh",
-    "utc": "2026-12-29T22:55Z",
-    "day": "2026-12-29",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "TOWN-PAGES needs a Search Console read whose period ends after 27 Dec (the payload's read ends 20 Dec); ANSWER-ENGINES is read on or after 12 Jan 2027 once crawlers have had two weeks with /llms.txt; REQUEST-FOR-HELP re…"
-     },
-     "operator stock": {
-      "basis": "needs-evidence",
-      "why": "68 items are ready through 4 Jan; which form to write more of (short-question or as-written) is decided by the read of 6 Jan 2027 of the 30 Dec batch. Writing 300 more texts of a form before that read is the volume-befo…"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "The markets lens was looked at today (Medicaid-only families: watch until the P5 read of 26 Jan); the remaining lens, local-seo, has no Search Console data newer than 20 Dec, so a look now would repeat the read on file."
-     },
-     "planning": {
-      "basis": "external-event",
-      "why": "Demand and build planned +0 this session and the other six lanes +0 or +1 earlier today with no record moved since; build's main item #591 waits on private row recczAAau8nywkepd; new evidence arrives with the 30 Dec sen…"
-     },
-     "backlog discovery": {
-      "basis": "low-value",
-      "why": "The frontier is not due (991 questions explored) and the fallback avenues are replaced by the lab look made this session; nothing in the backlog bears on bringing a choosing family to /help/ this month that is not alrea…"
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times today's reach of choosing families means about 600 to 1,500 openings of /help/ a month: place and town pages on the first results page (16 place and 8 town pages wait in #591), bought searches (P4, held, private row recCjyzHmoYmdSYqa), or desks that hand the page on weekly; what holds each ceiling is in priv…",
-     "next_best": "Next best when the reads arrive: write more of whichever email form wins on 6 Jan; read TOWN-PAGES and the Evanston directory at the first Search Console period ending after 27 Dec; read answer engines on 12 Jan.",
-     "worthwhile_when": "A Search Console read with a period ending after 27 Dec, the first answers to the 30 Dec sends, a genuine request on /help/, or an answer in private row recczAAau8nywkepd on #591 or P4."
-    }
-   },
-   "epoch": 5
+   "stop": null,
+   "epoch": 6
   }
  },
  "owner_decisions": [
