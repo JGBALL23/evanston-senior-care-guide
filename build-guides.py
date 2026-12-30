@@ -17361,7 +17361,8 @@ GUIDES = [
         "bridge": ("Finding out who pays for the supplies is a separate question "
                    "from whether the help your parent has at home is still "
                    "enough."),
-        "reviewed": "2026-12-03",
+        "reviewed": "2026-12-30",
+        "listed": "2026-12-03",
         "title": "Does Medicare or Illinois Medicaid Pay for Incontinence Supplies?",
         "h1": "Does Medicare or Illinois Medicaid pay for your parent&rsquo;s incontinence supplies?",
         "desc": ("Original Medicare does not pay for adult briefs or pads. What "
@@ -17422,15 +17423,19 @@ GUIDES = [
                 "(HFS) lists the services its Medical Programs pay for in its "
                 "brochure HFS 591. The list includes &ldquo;Medical equipment &amp; "
                 "supplies&rdquo;. HFS&rsquo;s handbook for providers of medical "
-                "equipment and supplies (Chapter M-200, issued September 2015) "
-                "says: &ldquo;Providers who dispense equipment or supplies, such as "
+                "equipment and supplies (Chapter M-200, issued September 2015), "
+                "which sets the rules for supplies billed to HFS under traditional "
+                "(fee-for-service) Medicaid, not a managed care plan, says: "
+                "&ldquo;Providers who dispense equipment or supplies, such as "
                 "incontinence supplies, on a monthly basis must confirm orders each "
                 "month prior to dispensing.&rdquo; It says confirmation by a live "
                 "caller is not required, and: &ldquo;Orders not confirmed should not "
                 "be dispensed. Confirmations must be made no more than 14 calendar "
                 "days prior to the scheduled shipment day of the equipment or supply "
-                "items.&rdquo; So expect the supplier to confirm each month&rsquo;s "
-                "order before it ships.</p>",
+                "items.&rdquo; So if your parent&rsquo;s Medicaid is billed to HFS "
+                "directly, expect the supplier to confirm each month&rsquo;s order "
+                "before it ships; the handbook does not say what a Medicaid managed "
+                "care plan requires, so a parent in one should ask the plan.</p>",
                 "<p>For a parent in traditional (fee-for-service) Illinois Medicaid, "
                 "not a managed care plan, the same handbook sets the ground rules a "
                 "supplier works to. "
@@ -17468,6 +17473,25 @@ GUIDES = [
                 "Medicaid eligibility works for an older parent is in "
                 '<a href="/guides/illinois-medicaid-long-term-care/">how Illinois '
                 "Medicaid pays for long-term care</a>.</p>",
+                "<p>Two more cases from the same handbook, for traditional "
+                "(fee-for-service) Medicaid. If your parent is 21 or older and "
+                "enrolled in HFS&rsquo;s hospice program, it says: &ldquo;medical "
+                "equipment and supplies are no longer covered for non-hospice "
+                "providers serving adult patients enrolled in the department&rsquo;s "
+                "hospice program&rdquo;, so ask the hospice about supplies rather "
+                "than a medical supplier. If your parent is coming home from the "
+                "hospital, it says supplies &ldquo;dispensed in the hospital for "
+                "continued use after hospital discharge must be included on the "
+                "hospital inpatient claim and cannot be separately billed "
+                "fee-for-service by a DME provider.&rdquo;</p>",
+                "<p>If your parent is applying for Illinois Medicaid now, HFS 591 "
+                "says: &ldquo;However, you may qualify for medical benefits to cover "
+                "up to three months before the month you apply.&rdquo; It also "
+                "says: &ldquo;If possible, you should not pay your medical bills "
+                "until you learn whether you qualify for medical benefits. Tell your "
+                "medical providers that you have applied for HFS medical "
+                "benefits.&rdquo; It does not say whether supplies already bought "
+                "at a store are paid back.</p>",
             ]),
             ("If your parent lives in a nursing home or Supportive Living", [
                 "<p>For nursing home residents whose Illinois Medicaid is billed to "
