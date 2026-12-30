@@ -54801,18 +54801,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdfJnMgAjRaD9id5wH",
-   "utc": "2026-12-30T21:04Z",
+   "utc": "2026-12-30T21:06Z",
    "since_utc": "2026-12-30T20:59Z",
    "stock_ready_start": 68,
-   "stock_ready_last": 82,
+   "stock_ready_last": 95,
    "productive_min": 2,
    "deliverables": [
-    "stock:home care follow-up +14 (ready 82 of 384)"
+    "stock:home care follow-up +14 (ready 82 of 384)",
+    "stock:home health follow-up +13 (ready 95 of 384)"
    ],
    "time_s": {
-    "stock": 330
+    "stock": 442
    },
-   "mark_utc": "2026-12-30T21:04:30Z"
+   "mark_utc": "2026-12-30T21:06:22Z",
+   "current": {
+    "what": "stock:adult day and care manager follow-up",
+    "since_utc": "2026-12-30T21:06Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
@@ -90645,14 +90650,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-13T19:55Z",
-     "run": "cse_014eaiSey9cE5Wpbe8hiC9Gy",
-     "class": "elected office",
-     "added": 4,
-     "ready": 243,
-     "note": "4 elected-office emails (Chicago 39th Ward, Cook County 10th and 9th District offices for Mon 14 Dec; Park Ridge police social worker for Tue 15 Dec), all to the who-to-call sheet; 11 other offices screened out (already written via a department, wrong address, CAPTCHA, bot wall, outside area)"
-    },
-    {
      "utc": "2026-12-13T19:57Z",
      "run": "cse_014eaiSey9cE5Wpbe8hiC9Gy",
      "class": "caregiver group",
@@ -91321,6 +91318,14 @@
      "added": 14,
      "ready": 82,
      "note": "14 follow-ups for Thu 31 Dec (may roll to Mon 4 Jan) in the threads of unanswered first emails of 7-18 Dec to home care agencies in the 17 towns of /help/; each points to /help/ with its own tag; disclosure 14 PASS, similarity 0 held"
+    },
+    {
+     "utc": "2026-12-30T21:06Z",
+     "run": "cse_014eaiSdfJnMgAjRaD9id5wH",
+     "class": "home health follow-up",
+     "added": 13,
+     "ready": 95,
+     "note": "9 follow-ups for Thu 31 Dec in the threads of unanswered first emails of 7-11 Dec to home health and home nursing agencies in the 17 towns; each points to /help/ with its own tag; disclosure PASS, similarity 0 held after one rewrite"
     }
    ],
    "rest_max_hours": 3,
