@@ -71,3 +71,6 @@ Commit b931b19 on claude/accuracy-20261230, read in /tmp/reader-incontinence-sup
 - Byline "Last reviewed 30 December 2026" (reviewed 2026-12-30, listed 2026-12-03) | commit date | Same.
 
 Corrections verified
+
+Reader: agent in cse_014eaiSbgjnvFqZ9CFxf4eA8
+Corrections applied: claude/accuracy-20261230 b931b19 (PR #601), 2026-12-30, cse_014eaiSbgjnvFqZ9CFxf4eA8
