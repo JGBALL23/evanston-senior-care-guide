@@ -862,24 +862,6 @@
    "not_before_utc": "2026-12-31T15:00Z",
    "waiting_for": "#603 merged into main (both #603 and #606 are open; #606 is mergeable with main as it stands, its only collision is with #603's change to the same Lincolnwood Place page). A cut from today's main would carry the same collision, so the re-cut is made from main once #603 is in it.",
    "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
-  },
-  {
-   "id": "ACQ-2057",
-   "task": "THE REQUEST PAGE'S ANSWER IN THE SAME ORDER AS THE LIST (private row reck8tWqMN0nMi82m). Today /help/ shows the whole answer as one long text. Rebuild what the page shows after a request, from the same generator and with the same facts: (1) the finding first, in one tinted box: what the posted starting prices say, against the range where one was given, and that a starting price is not the full cost; (2) a short table: community and town, posted cost for the kind asked about, a phone number that dials (tel: link); nothing ranked, the order stays town, then name; (3) the three questions; (4) behind each name, closed until tapped (details and summary, readable without script): address, license, last yearly State inspection, the links, the rest of its record; (5) 'Good to know', closed until tapped: timing, paying, what the list cannot tell, changes and deleting; (6) the sentence on the emailed copy and the line on writing back with a question stay. Readable without zoom at 390 px; nothing wider than the screen; every link and number at least 44 px high. TEST THE WHOLE PATH on a local build at 390 by 844 and at 1280 by 800: the page, each step of the form, the answer for three requests (7 places, 23 places, none), the pictures named in the release check. No request is sent to the live site: its one marked test is spent. NOT TO BE CHANGED: the form's fields, the consent sentence, the stored consent statement and its version, the privacy notice, what the site collects, how any place is presented, the disclosure sentences, the required lines after the signature. One pull request with its own release check.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "help-answer-page-v2-20261230",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "the first request of 29 Dec 2026 was followed a minute later by a second, wider one from the same sender: the page's long answer did not settle the first",
-   "expected_tour_acquisition_value": "The answer on the page is what a family sees first, before any email: a finding, numbers to call and three questions make the next step plain.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
-   "done_when": "the pull request is open; the release check names the six pictures (two widths, three requests) and gives its verdict; the suites and the browser gate pass",
-   "found_utc": "2026-12-30T15:36Z"
   }
  ],
  "completed": [
@@ -53145,6 +53127,31 @@
    "lesson": "A sentence written to stand against competitors overclaimed; the reader held it to what the function does on its worst day.",
    "done_utc": "2026-12-30T16:07Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-2057",
+   "task": "THE REQUEST PAGE'S ANSWER IN THE SAME ORDER AS THE LIST (private row reck8tWqMN0nMi82m). Today /help/ shows the whole answer as one long text. Rebuild what the page shows after a request, from the same generator and with the same facts: (1) the finding first, in one tinted box: what the posted starting prices say, against the range where one was given, and that a starting price is not the full cost; (2) a short table: community and town, posted cost for the kind asked about, a phone number that dials (tel: link); nothing ranked, the order stays town, then name; (3) the three questions; (4) behind each name, closed until tapped (details and summary, readable without script): address, license, last yearly State inspection, the links, the rest of its record; (5) 'Good to know', closed until tapped: timing, paying, what the list cannot tell, changes and deleting; (6) the sentence on the emailed copy and the line on writing back with a question stay. Readable without zoom at 390 px; nothing wider than the screen; every link and number at least 44 px high. TEST THE WHOLE PATH on a local build at 390 by 844 and at 1280 by 800: the page, each step of the form, the answer for three requests (7 places, 23 places, none), the pictures named in the release check. No request is sent to the live site: its one marked test is spent. NOT TO BE CHANGED: the form's fields, the consent sentence, the stored consent statement and its version, the privacy notice, what the site collects, how any place is presented, the disclosure sentences, the required lines after the signature. One pull request with its own release check.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-answer-page-v2-20261230",
+   "priority": 1,
+   "status": "done",
+   "evidence": "the first request of 29 Dec 2026 was followed a minute later by a second, wider one from the same sender: the page's long answer did not settle the first",
+   "expected_tour_acquisition_value": "The answer on the page is what a family sees first, before any email: a finding, numbers to call and three questions make the next step plain.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "the pull request is open; the release check names the six pictures (two widths, three requests) and gives its verdict; the suites and the browser gate pass",
+   "found_utc": "2026-12-30T15:36Z",
+   "result": "PR #609 (branch claude/help-answer-order-20261230, on top of #608 and #604). What /help/ shows after a request is now in the order of the emailed list. It opens with the count and the finding in a tinted box, then a note with the towns that have none, the places left out and Medicaid when it is the only way of paying, then a table of community and town, posted cost with its range mark, and a tel: number. Then come the three questions, each place's full record behind its name, and 'Good to know' folded. The page and the emailed document share the same rows and finding (parsePrice, costCell and finding moved into help-answer.mjs; the document's text is byte-identical). Release check by independent readers: df9c75c release-ready after two corrections; 95be751 Corrections verified (8,160 answers: 0 throws, 0 facts only in the fold, 0 lines under the wrong heading; 390 px: nothing wider, nothing under 44 px). The six pictures (7, 23 and none, at 390x844 and 1280x800) are named in the check. Suites: test_find_help 108/0, test.js 862/862, check-guides 14740/0. No request was sent to the live site.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#609"
+   },
+   "lesson": "Folding the answer hid lines the generator had deliberately put first (Medicaid alone). Before folding, ask which lines the generator orders on purpose.",
+   "done_utc": "2026-12-30T16:09Z"
   }
  ],
  "blocked": [],
@@ -53155,7 +53162,7 @@
   "picked": "ACQ-1399 waiting_on_data (to 2027-01-14)",
   "why": "Worked: ACQ-1399 recheck moved to 14 Jan; PJ24 read (0 of 4 replied); demand and distribution planned +0; model lens empty. stopped: no-worthwhile-work; resume: Search Console read 30 Dec 18:41Z (ACQ-2006 18:50Z)"
  },
- "last_verified_action": "ACQ-2062 done 2026-12-30T16:07Z: PR #610 (branch claude/help-first-screen-20261230, on top of #609). The first sentence of /help/ now says what a family does and gets, and when: five short que…",
+ "last_verified_action": "ACQ-2057 done 2026-12-30T16:09Z: PR #609 (branch claude/help-answer-order-20261230, on top of #608 and #604). What /help/ shows after a request is now in the order of the emailed list. It open…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54271,7 +54278,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbhKXnwbYQBZmUyP2W",
-   "utc": "2026-12-30T16:07Z",
+   "utc": "2026-12-30T16:09Z",
    "since_utc": "2026-12-30T15:42Z",
    "stock_ready_start": 85,
    "productive_min": 17,
@@ -54281,12 +54288,13 @@
     "post_text:ops/proposals/help-posts-memory-cost-2026-12-30.md; ops/proposals/fb-page-kit-2026-12-30.md",
     "audit:ACQ-2059 result; screens at 390 px",
     "pr:#608",
-    "pr:#610"
+    "pr:#610",
+    "pr:#609"
    ],
    "time_s": {
-    "tasks": 1522
+    "tasks": 1627
    },
-   "mark_utc": "2026-12-30T16:07:22Z"
+   "mark_utc": "2026-12-30T16:09:07Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
