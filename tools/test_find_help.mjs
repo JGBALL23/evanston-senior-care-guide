@@ -250,9 +250,10 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     }
     for (const g of b.groups) for (const x of g.items) { const r = R.find((r) => r.name === x.name); if (!r) { bad("a priced place has no row", x.name); continue; }
       if (x.from && !r.main.join(" ").includes(x.from)) bad("a row does not show the posted amount", x.name + " " + x.from);
-      if (req.care !== "unsure" && A.BUDGET[req.budget] && ["below", "inside", "above"].includes(g.where) && r.tag !== (g.where === "inside" ? "In" : g.where[0].toUpperCase() + g.where.slice(1)) + " range") bad("a row's range mark is not the answer's own", x.name);
+      /* 30 Dec 2026 (ACQ-2081): the top range has no upper end, so no row is marked against it. Before: every range. */
+      if (req.care !== "unsure" && A.BUDGET[req.budget] && req.budget !== "o10" && ["below", "inside", "above"].includes(g.where) && r.tag !== (g.where === "inside" ? "In" : g.where[0].toUpperCase() + g.where.slice(1)) + " range") bad("a row's range mark is not the answer's own", x.name);
       if (req.care !== "unsure" && g.where === "silent" && r.posted) bad("a row shows a price the answer says is not posted", x.name); }
-    if (R.some((r) => r.tag && (req.care === "unsure" || !A.BUDGET[req.budget]))) bad("a range mark without a range");
+    if (R.some((r) => r.tag && (req.care === "unsure" || !A.BUDGET[req.budget] || req.budget === "o10"))) bad("a range mark without a range (or with the top range)");
     for (const t of b.fine) for (const part of t.replace(/ Full disclosure: https:\S+$/, "").split(/https:\/\/\S+/)) if (part.trim().length > 3 && !text.includes(part.replace(/\s+/g, " ").trim())) bad("a required line missing from the document");
     if (b.listed.length && !/Three questions for your first call/.test(text)) bad("no questions block");
     /* 30 Dec 2026 (ACQ-2070): the owner's own invitation (A.OFFER) now stands once on the list's first page; outside it,
@@ -325,7 +326,9 @@ check("due by the end of the next working day, weekends and holidays skipped", F
   const v3 = { named: 0, over: 0, q: {}, seen: { noPrice: 0, limited: 0, now: 0, unsure: 0 } };
   function noteV3(b, made, req, id, bad) {
     const no = (k, d) => bad.push(k + " " + id + (d ? ": " + d : ""));
-    const n = made.count, all = req.towns.length === A.TOWNS.length, band = !!A.BUDGET[req.budget], paras = b.lead.split("\n\n");
+    /* 30 Dec 2026 (ACQ-2081): the top range (over $10,000 a month) is no band the note measures against. */
+    const n = made.count, all = req.towns.length === A.TOWNS.length, band = !!A.BUDGET[req.budget] && req.budget !== "o10", paras = b.lead.split("\n\n");
+    if (req.budget === "o10" && /\b(your range|within|inside|below|under) |over \$10,000/.test(b.lead)) no("the top range: the note says nothing of inside or below", b.lead);
     /* the frame */
     if (paras[0] !== "Hi there,") no("the greeting");
     if (!b.text.startsWith(b.lead + "\n\nWarmly,\n" + b.sign.join("\n") + "\n\n" + b.reply + "\n\n" + A.TRUST + "\n\n")) no("the frame");
@@ -343,13 +346,20 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     const at = (w) => b.groups.filter((g) => g.where === w && kinds.includes(g.kind)).flatMap((g) => g.items);
     const noPrice = n > 0 && !priced.length, limited = req.care !== "unsure" && band && n > 0 && !at("inside").length && !at("below").length && at("above").length > 0;
     const medicaid = n > 0 && (req.pay || []).includes("medicaid");
-    const left = CHOICES.filter((c) => !(c === "location" && all) && !(c === "the level of care" && req.care !== "assisted"));
+    /* 30 Dec 2026 (ACQ-2081, the proposal refreshed after the first request answered in this form): location always;
+       affordability not with the top range; the way of paying named (insurance, then VA) takes the third place unless the
+       move is as soon as possible. Before: location left out with all 17 towns, and nothing for the way of paying. */
+    const base3 = CHOICES.filter((c) => !(c === "affordability" && req.budget === "o10") && !(c === "the level of care" && req.care !== "assisted"));
+    const pays3 = req.pay || [], third3 = req.when === "now" ? "" : pays3.includes("ltci") ? "how your long-term care insurance fits in" : pays3.includes("va") ? "how VA benefits might help" : "";
+    const left = third3 ? base3.slice(0, 2).concat([third3]) : base3.slice(0, 3);
     const key = !n ? "town" : medicaid ? "medicaid" : req.care === "unsure" ? "care" : noPrice ? "price-unknown" : limited ? "limited" : n === 1 && !all ? "one" : req.when === "now" ? "urgent" : "default";
     const want = { limited: () => QS.limited(all, req.pay || []), one: () => QS.one((b.listed[0] || {}).town), urgent: () => QS.urgent(left), default: () => QS.default(left) }[key];
     if (!(want ? want() : QS[key]).includes(q)) no("the question is not the table's row " + key, q);
     v3.q[key] = (v3.q[key] || 0) + 1;
     if (ASKED.test(q) || HEALTH.test(q) || OFFERS.test(q)) no("the question asks what the form asked, about health, or offers what the guide does not do", q);
-    if (all && /\blocation\b/.test(q)) no("asks about location with all 17 towns chosen");
+    /* 30 Dec 2026 (ACQ-2081): location is offered with all 17 towns too (ticking every town does not say where the person
+       would rather be); affordability is never offered with the top range. Before: location never with all 17 towns. */
+    if (req.budget === "o10" && /\baffordability\b/.test(q)) no("asks about affordability with the top range");
     if (req.care !== "assisted" && /the level of care,/.test(q)) no("offers the level of care where it is not asked about");
     if (req.when !== "now" && /how soon a move/.test(q)) no("asks how soon where the move is not as soon as possible");
     /* the four situations */
@@ -364,7 +374,9 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       for (const m of b.lead.matchAll(/\$[\d,]+( a month| \(not stated as monthly\))?/g)) if (!/^ for (assisted living|memory care)/.test(b.lead.slice(m.index + m[0].length)) && !medicaid) no("the kind of care not known: a price without its kind of care", m[0]); }
     /* Release check of #621: a published price is claimed only where one is published; the verb agrees with "One of". */
     if (/published (starting )?prices?\b/.test(b.lead.replace(/doesn't publish[^.;]*|None of the \d+ publishes[^.;]*|its published starting price is|the lowest published is/g, "")) && !priced.length) no("claims a published price where none is published");
-    if (/One of the \d+ publishes[^.]*\. They're/.test(b.lead)) no("'They're' after 'One of the'");
+    /* 30 Dec 2026 (ACQ-2081): "It's" or "They're" by the number of places marked, those below the range included. */
+    if (/One of the \d+ publishes[^.]*range\. They're/.test(b.lead)) no("'They're' after 'One of the' with one place marked");
+    if (/below it\. It's marked/.test(b.lead)) no("'It's' with more than one place marked");
     if (/\) \(/.test(b.lead)) no("two brackets in a row");
     /* what their own choices found: at most three places named, alphabetical, each against its own line */
     const lines = b.lead.split("\n").filter((l) => /^- /.test(l));
@@ -451,13 +463,29 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     check("each town alone, live and with a test price (1,020): the checks of the proposal, one place above the range included", sn === 1020 && sBad.length === 0 && (v3.seen.limitedOne || 0) > before, `${sn} built; ` + sBad.slice(0, 3).join(" | "));
   }
   {
+    /* 30 Dec 2026 (ACQ-2081): the proposal refreshed after the first request answered in this form. The top range has no
+       upper end: count and span in the note, no row marked, the plain count on the page; the way of paying named takes
+       the third place of the question; affordability is not offered with the top range. */
+    const o = { care: "assisted", towns: A.TOWNS, when: "soon", budget: "o10", pay: ["own"], followUp: false }, bo = A.note(T, o, day);
+    const ho = A.pageHtml(T, o, A.answer(T, o, day));
+    check("the top range: count and span in the note, nothing of inside or below, no row marked, the plain count on the page",
+      bo.lead.includes("Eight of the 19 publish assisted living starting prices, from $4,800 to $7,875; the others you'll need to ask.") && !/your range|within|below|over \$10,000/.test(bo.lead)
+      && bo.question === "What's most important to your family right now — location, the level of care, or State inspection results?"
+      && !/<span class="ha__tag">/.test(ho) && /<div class="ha__finding"><strong>We found assisted living starting prices on eight of the 19 sites\./.test(ho));
+    const bl = A.note(T, { care: "memory", towns: ["Evanston"], when: "later", budget: "o10", pay: ["ltci"], followUp: false }, day);
+    const bv = A.note(T, { care: "assisted", towns: A.TOWNS, when: "soon", budget: "5to7", pay: ["va"], followUp: false }, day);
+    check("the way of paying named takes the third place (insurance; VA), location always offered",
+      bl.question === "What's most important to your family right now — location, State inspection results, or how your long-term care insurance fits in?"
+      && bv.question === "What's most important to your family right now — location, affordability, or how VA benefits might help?");
+  }
+  {
     /* The six examples of the proposal (made on 30 Dec 2026 from the live records), word for word, with their word counts. */
     const EX = {
-    A: [79, "Subject: Your assisted living list: 19 communities in Evanston and the North Shore\n\nHi there,\n\nI know finding the right community for someone you love can feel overwhelming. I'm happy to help make that search easier.\n\nTwo assisted living communities publish starting prices under $5,000 a month:\n- Montclair, Morton Grove — $4,800/month, plus a $5,500 community fee\n- Sunrise of Highland Park — $4,900/month\nAdditional fees and care costs may apply. I've attached all 19 options for comparison.\n\nWhat matters most right now — affordability, the level of care, or how soon a move could happen?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
+    A: [80, "Subject: Your assisted living list: 19 communities in Evanston and the North Shore\n\nHi there,\n\nI know finding the right assisted living community for someone you love can feel overwhelming. I'm happy to help make that search easier.\n\nTwo assisted living communities publish starting prices under $5,000 a month:\n- Montclair, Morton Grove — $4,800/month (studio), plus a $5,500 community fee\n- Sunrise of Highland Park — $4,900/month (studio)\nAdditional fees and care costs may apply. I've attached all 19 options for comparison.\n\nWhat matters most right now — location, affordability, or how soon a move could happen?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
     B: [80, "Subject: Your assisted living list: 3 communities in Northbrook\n\nHi there,\n\nI know finding the right assisted living community for someone you love can feel overwhelming. I'm happy to help make that search easier.\n\nNone of the 3 publishes an assisted living price, so price is the first thing to ask each one. I've attached all 3 options for comparison, with phone numbers you can tap.\n\nWould it help to have the questions to ask about price on a first call, or is location the bigger concern right now?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
     C: [76, "Subject: Your memory care list: 19 communities in Evanston and the North Shore\n\nHi there,\n\nI know this search can feel overwhelming, and I'm happy to help make it easier.\n\nNone of the 19 publishes a memory care starting price under $5,000 a month; the lowest published is $6,999 a month, and ten don't publish one. Additional fees and care costs may apply. I've attached all 19 options for comparison.\n\nWould it help more to see what those prices include, or to look at ways families pay for care?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
-    D: [76, "Subject: Your assisted living or memory care list: 5 communities in Evanston, Skokie and Wilmette\n\nHi there,\n\nI know this search can feel overwhelming, and I'm happy to help make it easier.\n\nPublished starting prices begin at $7,575 (not stated as monthly) for assisted living and $10,995 (not stated as monthly) for memory care; three of the 5 don't publish one. Additional fees and care costs may apply. I've attached all 5 options for comparison.\n\nWould it help to walk through which level of care fits, or to compare costs first?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
-    E: [79, "Subject: Your assisted living list: 19 communities in Evanston and the North Shore\n\nHi there,\n\nLooking into assisted living ahead of time gives you room to compare, and I'm happy to help make that search easier.\n\nEight of the 19 publish assisted living starting prices, from $4,800 to $7,875; the others you'll need to ask. Additional fees and care costs may apply. I've attached all 19 options for comparison, with phone numbers you can tap.\n\nWhat's most important to your family right now — affordability, the level of care, or State inspection results?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
+    D: [78, "Subject: Your assisted living or memory care list: 5 communities in Evanston, Skokie and Wilmette\n\nHi there,\n\nI know it's hard to search before you know which kind of care fits. I'm happy to help make that easier.\n\nPublished starting prices begin at $7,575 for assisted living and $10,995 for memory care (neither stated as monthly); three of the 5 don't publish one. Additional fees and care costs may apply. I've attached all 5 options for comparison.\n\nWould it help to walk through which level of care fits, or to compare costs first?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
+    E: [77, "Subject: Your assisted living list: 19 communities in Evanston and the North Shore\n\nHi there,\n\nLooking into assisted living ahead of time gives you room to compare, and I'm happy to help make that search easier.\n\nEight of the 19 publish assisted living starting prices, from $4,800 to $7,875; the others you'll need to ask. Additional fees and care costs may apply. I've attached all 19 options for comparison, with phone numbers you can tap.\n\nWhat's most important to your family right now — location, affordability, or the level of care?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
     F: [78, "Subject: Your assisted living list: 4 communities in Evanston, Skokie and Wilmette\n\nHi there,\n\nI know finding the right assisted living community for someone you love can feel overwhelming. I'm happy to help make that search easier.\n\nOne thing to know first: Illinois Medicaid doesn't pay in licensed assisted living. Its route is the Supportive Living Program, in other buildings (details attached).\n\nI've attached all 4 options with their published starting prices.\n\nWould it help to see how the Supportive Living Program works, or are you comparing private-pay options too?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
     };
     const REQ = { A: { care: "assisted", towns: A.TOWNS, when: "now", budget: "u5", pay: ["own"] }, B: { care: "assisted", towns: ["Northbrook"], when: "soon", budget: "5to7", pay: ["own"] },
@@ -503,7 +531,8 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       fn++;
       if (!made.count) continue;
       const inside = b.groups.filter((g) => g.where === "inside").flatMap((g) => g.items);
-      const shouldName = care !== "unsure" && !!A.BUDGET[budget] && made.count > 1 && inside.length >= 1 && inside.length <= 2 && !inside.some((x) => own(x.name));
+      /* 30 Dec 2026 (ACQ-2081): with the top range the finding gives the plain count. */
+      const shouldName = care !== "unsure" && !!A.BUDGET[budget] && budget !== "o10" && made.count > 1 && inside.length >= 1 && inside.length <= 2 && !inside.some((x) => own(x.name));
       const page = headOf(A.pageHtml(T, req, made), /<div class="ha__finding"><strong>([^<]*)<\/strong>/);
       const list = headOf(D.html(D.build(req, day, T)), /<div class="call"><b>([^<]*)<\/b>/);
       for (const [where, h] of [["page", page], ["list", list]]) {
