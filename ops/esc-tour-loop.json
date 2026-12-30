@@ -53891,26 +53891,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJkGWoqiQW7mWGJNM",
-   "utc": "2026-12-30T01:57Z",
+   "utc": "2026-12-30T01:58Z",
    "since_utc": "2026-12-30T01:42Z",
    "stock_ready_start": 68,
-   "productive_min": 8,
+   "productive_min": 9,
    "time_s": {
     "lab: nothing found": 153,
     "tasks": 776,
-    "planning": 26
+    "planning": 39
    },
-   "mark_utc": "2026-12-30T01:57:55Z",
+   "mark_utc": "2026-12-30T01:58:08Z",
    "deliverables": [
     "pr:PR #602",
     "review_packet:ops/reviews/llms-town-pages-acq2044.md",
     "verification:ops/reviews/llms-town-pages-acq2044.md",
     "verification:data/help-places.json Arbor Terrace Glenview"
-   ],
-   "current": {
-    "what": "angle:asset-gaps",
-    "since_utc": "2026-12-30T01:57Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-29T20:59Z"
@@ -66721,9 +66717,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-29T13:29Z",
-    "next_check_utc": "2026-12-30T01:29Z",
-    "last_result": "29 Dec, from the Search Console rows in this session's launch data (23 Nov-20 Dec, read 23 Dec): the local choosing clusters are memory/dementia/Alzheimer's care Evanston (about 135 showings, place 68-91), nursing homes Evanston (31, 80-85), assisted living cost Evanston (47, 73), CCRC/life care Ev…",
+    "last_checked_utc": "2026-12-30T01:58Z",
+    "next_check_utc": "2026-12-30T13:58Z",
+    "last_result": "30 Dec 02:0xZ: payload Search Console read is the 23 Dec one (period 23 Nov-20 Dec), on file; its local choosing clusters each have a live page (memory-care-evanston, nursing-homes-evanston, /senior-living-prices/ for cost, illinois-life-plan-contracts for CCRC) and the 8 town pages plus 16 record …",
     "last_added": 0
    },
    {
@@ -66925,6 +66921,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-30T01:58Z asset-gaps +0: 30 Dec 02:0xZ: payload Search Console read is the 23 Dec one (period 23 Nov-20 Dec), on file; its local choosing clusters each have a live page (memory-care-ev…",
    "2026-12-30T00:36Z publish-ready +0: 30 Dec 00:4xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the 29 Dec checks; no new draft and no new packet since. Nothing qual…",
    "2026-12-30T00:36Z draft-review +0: 30 Dec 00:4xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the 29 Dec checks; no new draft and no new packet since. Nothing qual…",
    "2026-12-30T00:36Z live-accuracy +2: 30 Dec: 188 slugs in main's build-guides.py, 126 packets in ops/reviews/live/, 90 live guides without one. Queued audits for the two unaudited guides with Sear…",
@@ -66983,8 +66980,7 @@
    "2026-12-25T15:57Z asset-gaps +0: New evidence since the 24 Dec 13:1xZ pass: the Chrome Search Console read of 24 Dec 23:36Z (16-22 Dec, 165 searches, ops/research/gsc-2026-12-24-chrome.md). Ea…",
    "2026-12-25T15:56Z page-ladder +0: Fifth ladder pass on Make's read of 23 Dec (23 Nov-20 Dec, 120 pages) with the 7-day page table of the 24 Dec Chrome read: strategy/ladder/pages rewritten (122…",
    "2026-12-24T17:58Z search-console +0: Payload read 2026-12-23T18:56Z (23 Nov-20 Dec) is the newest on file and was already used today by ACQ-1072, ACQ-1588, ACQ-1603, ACQ-1608. Rechecked the remain…",
-   "2026-12-24T14:28Z publish-ready +0: Qualifying pages: idph-list (open batch #384, held for owner line D) and parent-on-dialysis (open batch #479, ported from drafts 83be571 = current drafts HEAD;…",
-   "2026-12-24T14:28Z draft-review +0: drafts vs main _dist/guides slug diff on 24 Dec: 2 pages not on main (licensed-assisted-living-near-evanston-idph-list, parent-on-dialysis-assisted-living-or-n…"
+   "2026-12-24T14:28Z publish-ready +0: Qualifying pages: idph-list (open batch #384, held for owner line D) and parent-on-dialysis (open batch #479, ported from drafts 83be571 = current drafts HEAD;…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
