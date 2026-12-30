@@ -108,7 +108,7 @@ ${q("pay", "How will it be paid?", "Choose all that apply.",
     boxes("pay", [["own", "Own funds"], ["ltci", "Long-term care insurance"], ["va", "A veterans&rsquo; benefit"], ["medicaid", "Medicaid"], ["unsure", "Not sure"]]))}
       <div class="help__q" id="q-email">
         <label class="help__label" for="help-email">Your email address</label>
-        <p class="help__hint" id="hint-email">The answer shows on this page at once, unless its records are being read again. Either way, a short note with the full list attached comes to this address by the end of the next working day.</p>
+        <p class="help__hint" id="hint-email">The answer shows on this page at once, and a short note with the full list attached comes to this address by the end of the next working day. While its records are being read again, the answer comes by email by then instead.</p>
         <input id="help-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" aria-describedby="hint-email err-email" />
         <p class="help__err" id="err-email" hidden></p>
       </div>
