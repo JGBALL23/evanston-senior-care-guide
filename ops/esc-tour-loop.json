@@ -880,6 +880,21 @@
    "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
    "done_when": "one pull request with its release check: finding() names at most two places inside the range and never one of the two excluded kinds (tested over the 960 choices, on the page and in the list); the first paragraph of /help/ in sentences of at most 25 words, each true of the function; the later message inside NOTE_WORDS with one question and its four assurances; suites green",
    "found_utc": "2026-12-30T16:31Z"
+  },
+  {
+   "id": "ACQ-2068",
+   "task": "Release check of commit 007e10b on claude/help-texts-second-pass-20261230 (ACQ-2066) by a reader that built none of it",
+   "workstream": "acquisition",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "release:help-texts-second-pass-20261230:007e10b",
+   "priority": 1,
+   "evidence": "commit 007e10b (ACQ-2066)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "independent reader agent inside the session",
+   "done_when": "release check at ops/reviews/help-texts-second-pass-20261230.md with its last line",
+   "status": "ready",
+   "found_utc": "2026-12-30T16:54Z"
   }
  ],
  "completed": [
@@ -54403,21 +54418,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSedG2iFLReezb4pdbQ",
-   "utc": "2026-12-30T16:52Z",
+   "utc": "2026-12-30T16:55Z",
    "since_utc": "2026-12-30T16:42Z",
    "stock_ready_start": 59,
-   "current": {
-    "what": "ACQ-2066",
-    "since_utc": "2026-12-30T16:49Z"
-   },
    "deliverables": [
     "verification:ops/reviews/live/incontinence-supplies-medicare-medicaid-illinois.md",
-    "pr:612"
+    "pr:612",
+    "project:PJ03 execute"
    ],
    "time_s": {
-    "tasks": 616
+    "tasks": 616,
+    "projects": 196
    },
-   "mark_utc": "2026-12-30T16:52:16Z"
+   "mark_utc": "2026-12-30T16:55:32Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -86660,7 +86674,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "hol-rp-1223 +7 day read 30 Dec ~16:30Z from Netlify (URL filter /?ref=hol-rp-1223 and its landing, browser class); the decision on posts after 18 Dec stays with the supervising session (ACQ-848)",
+    "next_step": "Worker: read each request-for-help post (fb-rp-MMDD, fb-ee-MMDD, growth.json P-HELP-RP and P-HELP-EE2) at +24 h from Netlify once the operator records it as posted. The Rogers Park slot opens Thu 7 Jan 2027 after 16:30Z (growth.json use_when). The decision on posts after 18 Dec stays with the supervising session (ACQ-848).",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -86816,10 +86830,16 @@
       "run": "cse_014eaiSchQWg7Rh5JbBBJzjF",
       "result": "hol-wil-1221 +7 day read, 28 Dec 2026 (Netlify keeps 24 h): 0 requests for /?ref=hol-wil-1221 in 27 Dec 17:00Z to 28 Dec 16:50Z (URL filter checked against a known tag, ?ref=cal-jan: 6 browser loads in the same window, so the filter works). Days 3 to 6 (24 to 27 Dec) were not read and are lost. Total on record stays up to 4 Facebook arrivals, all on day one, no tour-path step. Next: hol-rp-1223 +7 day read on 30 Dec about 16:30Z.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-30T16:55Z",
+      "run": "cse_014eaiSedG2iFLReezb4pdbQ",
+      "result": "hol-rp-1223 +7 day read, 30 Dec 2026 (cse_014eaiSedG2iFLReezb4pdbQ). Netlify observability, site e25a95a5, window 29 Dec 16:5xZ to 30 Dec 16:5xZ (the host keeps 24 h, so days 3 to 6 are lost). FACT: exact-URL counts for /?ref=hol-rp-1223, /guides/tour-assisted-living-holiday-week-evanston/?ref=hol-rp-1223 and /t/landed.txt?s=hol-rp-1223, any user-agent class: 0. The filter was checked in the same window against /senior-living-evanston/?ref=ans-0112, which shows browser 5, so it works. Total on record: 1 browser landing on day one (fbclid, 23 Dec), 0 in hours 24 to 48 and 0 on day 7; no tour-path step by this tag. Beside it in the same window, the post fb-esn-1229 (29 Dec) still brings walks through the request page: /help/?ref=fb-esn-1229 with fbclid 2, then help-view 3, started 2, email 2, tried 2 and saved 2 beacons (browser). The family request of 29 Dec is already on record, so these are counts, not a new request. Hypothesis: posts that offer the request page bring more than holiday-week guide posts.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-30T16:30Z",
-    "updated_utc": "2026-12-28T16:39Z"
+    "not_before_utc": "2026-12-31T16:30Z",
+    "updated_utc": "2026-12-30T16:55Z"
    },
    {
     "id": "PJ04",
