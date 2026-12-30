@@ -862,6 +862,25 @@
    "not_before_utc": "2026-12-31T15:00Z",
    "waiting_for": "#603 merged into main (both #603 and #606 are open; #606 is mergeable with main as it stands, its only collision is with #603's change to the same Lincolnwood Place page). A cut from today's main would carry the same collision, so the re-cut is made from main once #603 is in it.",
    "note": "30 Dec 2026, cse_014eaiSbMzB7hsGdb8YoEXYz: read #606 and #603 on GitHub (14:5xZ): #606 mergeable=true against main; #603 open, not merged. No re-cut made: re-cutting on current main would not resolve a collision with an unmerged pull request. Reopens at the event: #603 merged (or excluded from the package, in which case #606 ships as it stands)."
+  },
+  {
+   "id": "ACQ-2064",
+   "task": "THE REST OF THE FAMILY'S JOURNEY, LOOKED AT ONCE ON A PHONE AND ON A DESKTOP, FOR DEFECTS (private row reck8tWqMN0nMi82m point 1; follows ACQ-2059, which opened one assessment path at 390 px only). On a local build of main: (1) every result path of the assessment that ACQ-2059 did not open (the paths that end in assisted living, memory care, independent living and the mixed or unsure answers), each at 390x844 and 1280x800; (2) /help/ at 1280x800 from the first choice to the answer, for a memory-care choice and an assisted-living choice with a cost range; (3) the home page's first screen at both sizes. For each screen: the most important thing understood in 15 seconds, one clear next step, nothing cut off, overlapping, unreadable or broken, links and phone links that work. A DEFECT (broken layout, wrong or dead link, text that contradicts the page's own data, a step a family cannot complete) is repaired at once in one review pull request against main with its reader check. Wording or layout that works is named as passing and left alone: the hold of task ACQ-515 on the assessment and the tour form stands, and nothing outside the worker's limits is touched.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:journey-look-all-paths-desktop-20261230",
+   "evidence": "private row reck8tWqMN0nMi82m (30 Dec 2026); ACQ-2059 result and lesson (30 Dec 2026): one assessment path opened, 390 px only; host totals 29-30 Dec: the request page opened 11 times with two submissions",
+   "expected_tour_acquisition_value": "A family that reaches any result or the request page on either device can complete the next step; a defect found there costs requests from the one channel that has brought one.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the result names every screen and size looked at as passing or as a defect with its pull request; screenshots are not committed",
+   "score": 4.5,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-30T16:17Z"
   }
  ],
  "completed": [
@@ -54303,9 +54322,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScrbuQ8aQ4C8k1Pfex",
-   "utc": "2026-12-30T16:16Z",
+   "utc": "2026-12-30T16:17Z",
    "since_utc": "2026-12-30T16:16Z",
-   "stock_ready_start": 85
+   "stock_ready_start": 85,
+   "time_s": {
+    "planning": 100
+   },
+   "mark_utc": "2026-12-30T16:17:40Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T08:43Z"
@@ -67017,9 +67040,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T01:53Z",
-    "last_plan_result": "30 Dec 01:5xZ: /help/ served from main's build (d29902f) in a headless browser, iPhone SE and desktop, /api and /t requests stubbed or blocked so no count moved: 38 inputs, 17 towns, link prefill (town, care) checks the right boxes, no horizontal scroll at 320px, 0 console errors. No defect; the fo…",
-    "last_plan_run": "cse_014eaiSdJkGWoqiQW7mWGJNM",
+    "last_planned_utc": "2026-12-30T16:17Z",
+    "last_plan_result": "30 Dec 16:3xZ: read private row reck8tWqMN0nMi82m and ACQ-2059's lesson (one assessment path, 390 px only); passed: the remaining assessment paths, /help/ and home at 390 and 1280 for defects (ACQ-2064). Not added: copy changes to the assessment or tour form (held by ACQ-515's rule).",
+    "last_plan_run": "cse_014eaiScrbuQ8aQ4C8k1Pfex",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -67515,6 +67538,7 @@
    }
   ],
   "log": [
+   "2026-12-30T16:17Z conversion +1: 30 Dec 16:3xZ: read private row reck8tWqMN0nMi82m and ACQ-2059's lesson (one assessment path, 390 px only); passed: the remaining assessment paths, /help/ and …",
    "2026-12-30T15:14Z distribution +0: 30 Dec 15:5xZ: read the lane's 20 map items and channel_yield, and ledger FB-LINK-POSTS (exhausted-market; posts already stocked day by day to 5 Jan), D13 (pos…",
    "2026-12-30T15:13Z demand +0: 30 Dec 15:3xZ: this run's payload Search Console read (23 Dec, period 23 Nov-20 Dec) queries held against the 109 slugs on drafts, main's _dist/guides and DEMA…",
    "2026-12-30T14:44Z search +0: 30 Dec 15:0xZ: main still d29902f (ls-remote), the same build the 13:21Z pass crawled; the routine-fire payload of this run carries the Search Console read of …",
@@ -67553,8 +67577,7 @@
    "2026-12-28T23:45Z demand +0: Read the Search Console rows of 23 Nov to 20 Dec (fire payload) against live slugs. Local choosing searches already have pages (memory care, nursing homes, ass…",
    "2026-12-28T23:45Z demand +0: x",
    "2026-12-28T23:44Z conversion +0: Walked #581's head on a phone-sized screen from five landings to /help/ (lab, this session). One gap: /assisted-living-evanston/ has no body ask; folded into A…",
-   "2026-12-28T23:14Z build +0: Ranked by private row recXxQMpOxxrjavnN. Candidates from the 23 Dec Search Console payload: the statewide topics with impressions (advance directive, power of …",
-   "2026-12-28T23:14Z technical +0: Crawled the live sitemap at 23:3xZ 28 Dec: 198 URLs and 228 internal links/assets found on them all answer 200; robots.txt 200. No defect on a page genuine vis…"
+   "2026-12-28T23:14Z build +0: Ranked by private row recXxQMpOxxrjavnN. Candidates from the 23 Dec Search Console payload: the statewide topics with impressions (advance directive, power of …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -93087,7 +93110,7 @@
    ]
   },
   "evidence": {
-   "fp": "9c270527b6a8",
+   "fp": "3409714b0275",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -93169,7 +93192,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "4efa9d07ccd1",
+    "loop:queue": "c639ac456f5c",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -93178,23 +93201,13 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-30T16:15Z",
+   "since_utc": "2026-12-30T16:17Z",
    "moved": [
-    "cloud.json",
-    "growth.json",
-    "loop:completed",
-    "loop:last_verified_action",
-    "loop:owner_decisions",
-    "loop:planner/lanes",
-    "loop:planner/projects",
-    "operator",
-    "proposals",
-    "reviews",
-    "state.json"
+    "loop:queue"
    ],
    "lanes_empty": {},
    "stop": null,
-   "epoch": 22
+   "epoch": 23
   }
  },
  "owner_decisions": [
