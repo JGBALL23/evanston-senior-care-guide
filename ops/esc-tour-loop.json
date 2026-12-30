@@ -835,6 +835,78 @@
     "type": "email_draft",
     "ref": "ops/proposals/nfa-first-note-2027-01-04.md; branch claude/new-year-sheet-20261230 01ec96e"
    }
+  },
+  {
+   "id": "ACQ-2048",
+   "task": "THE POST THAT BROUGHT THE FIRST REQUEST FOR HELP. Both submissions of 29 Dec (22:35Z and 22:36Z, one sender) arrived with the note fb-esn-1229: the post of 15:59Z in the Evanston/Skokie group that links the request page. Read first what that post said (ops/state.json, posts, fb-esn-1229, and its text file) and what the openings with its note did (ops/cloud.json, the row of 29 Dec). Then prepare the same offer for every other group on the operator's list whose turn has come or comes this week: each in its own words (no text repeated between groups), each with its own tag on the request page's address, each checked with ops/operator/disclosure_check.py (kind fb) and against the group's rules as read that day; say for each group the first day it may go out. Keep what that post did and say what you kept. The operator posts, one group at a time.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "help-post-form-other-groups-20261230",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "Host totals read 30 Dec 01:40Z for 29 Dec 15:30Z to 30 Dec 01:40Z: openings of the request page with the note fb-esn-1229: 4; form starts, address steps, sends and saved requests with that note: 2 each; with every other note: 0 (the marked test apart).",
+   "expected_tour_acquisition_value": "The only request so far came from one group post within seven hours. The other groups on the list are the cheapest test of whether this is a channel that repeats.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (texts and checks); the operator posts",
+   "done_when": "a ready post for each such group with its first possible day, tag and checks on the item; the measure named on each: openings, form starts and saved requests with its tag within 48 hours",
+   "found_utc": "2026-12-30T01:43Z"
+  },
+  {
+   "id": "ACQ-2049",
+   "task": "TWO LICENSES ON THE RECORD ENDED ON 29 DEC 2026: Arbor Terrace Glenview and Arbor Terrace Highland Park (probationary, 1 September to 29 December 2026). Their record pages went live on 30 Dec 01:32Z and say so, with the sentence 'Check which kind follows this one'. The State's lookup listed no following license at 00:16Z and 00:27Z on 30 Dec. Read both records once each working day (the License Information tab lists the rows, newest first). When a following license is listed: bring data/town-records.json and data/help-places.json in line (license, dates, the note that fits the new kind), read the survey rows again too, rebuild, and open a pull request the same day. While none is listed, set this task to wait until the next working day and do not change the pages. The same read for The Carrington at Lincolnwood from 27 January 2027 (its probationary license ends 26 January).",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "probationary-reread-20261230",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "Supervising session, own read of the State's lookup on 30 Dec 2026, 00:16Z to 00:30Z (review comment on pull request #591).",
+   "expected_tour_acquisition_value": "A family reading one of these pages from 30 Dec sees a license period that has ended. The page is right about the record only until the State lists the next license, and a wrong status on a named place is the costliest error these pages can carry.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "both pages show the license the State lists after 29 Dec 2026, by a pull request with its reader check; until then one read each working day on record",
+   "found_utc": "2026-12-30T01:43Z"
+  },
+  {
+   "id": "ACQ-2050",
+   "task": "FOLLOW-UPS OF THE MERGE OF #591 (main d29902fc, live 30 Dec 01:32Z). (1) Pull request #600 takes main in and is rebuilt before its next release check: main holds one more visit on Lincolnwood Place's record (29 August 2026). (2) BEFORE ANY RELEASE CHECK OF RECORD PAGES a script compares every survey row since 1 January 2025 between the data file and the State's lookup, by count and row by row (exit date, type, posted documents), for every place. The release check of 29 Dec passed while Lincolnwood Place was one row short (exit 29 August 2026, a facility-reported incident, 'View 2567/POC'). Write the tool under ops/tools, say in its head how the lookup is read (the Facility Name box, the list of options, the tabs License Information and Surveys, elements in open shadow roots, a survey with two types lists both), and run it on the 4 Evanston records, the 16 of the other towns and Lake Forest Place. (3) Lincolnwood Place's steps for opening its record: the lookup lists two entries with this name, the nursing home's first and the assisted living's second; the page should say which to choose, as the pages of places with an earlier holder's entry do. (4) main does not reproduce The Mather's page: a rebuild changes its contact address from /contact-us/ to the site's root. Read the place's site and bring data and page in line by a pull request.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "merge-591-follow-ups-20261230",
+   "priority": 2,
+   "status": "ready",
+   "evidence": "The review comment on pull request #591 (30 Dec 00:30Z); ops/reviews/town-record-pages-591-release.md, whose last section names the page that does not reproduce.",
+   "expected_tour_acquisition_value": "Record pages are read by families who are choosing a named place. One missing row was found only by a third reading; a script makes the comparison complete and cheap for every later release.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker",
+   "done_when": "#600 holds main and rebuilds clean; the comparison tool exists and its run on all 21 records is on file; Lincolnwood Place's steps name the entry to choose; The Mather's page reproduces",
+   "found_utc": "2026-12-30T01:43Z"
+  },
+  {
+   "id": "ACQ-2051",
+   "task": "MESSAGES TO FAMILIES: THE SHORT FORM (private table row rectFuIn9aW16E54b). The emailed copy of an answer to a request for help becomes a short note with the complete answer attached as one document. THE RULES. (a) 60 to 100 words before the signature: one sentence that acknowledges the situation without assuming who the care is for; how many State-licensed places and where, in the generator's own description; with a range given, what the printed starting prices say against it (names with prices only when at most three are inside the range and none of them is a place of the disclosure sentence or marked same_operator; otherwise counts); what is attached; ONE question that invites a reply and promises only what the guide's pages can give. (b) After the signature, word for word: the reply and DELETE line, one line with three safeguards (no recommendation, no place pays to be listed, the request was passed to no community), the sentence on how the answer was made, the disclosure sentence with its link, the default line. (c) The document: every section of the answer, an at-a-glance table first, a tagged PDF with real text, Letter; it holds the choices made on the form and nothing else of the person who asked. THE PROTOTYPE with its tests is in ops/proposals/family-note-prototype (note.mjs, test.mjs: 960 combinations of choices, 0 failures, leads of 64 to 100 words, three rendered documents). BUILD, as one pull request with its own release check: (1) netlify/functions/help-answer.mjs makes the note from the sections (take the prototype's rules; change a wording only where a reader finds it truer or plainer, and say why); the notification carries the note under 'the answer' in place of the long text, and the choices as codes so that the document can be made from them. (2) tools/help_list_pdf.mjs makes the document from those codes with the generator and Chromium, as the price sheet is made, and refuses where the generator refuses. (3) The page /help/: the answer on the screen starts with the same short summary and keeps the whole list below it; its sentence about the emailed copy says what is sent (a short note with the full list attached); nothing else on the page changes. (4) The later message in the same form: 'Hello, two weeks ago you asked Evanston Senior Care Guide for a list of senior living places and allowed one later message. This is it. Did the list help? One word is enough: VISITED, CHOSE, LOOKING or STOPPED. If something was missing or wrong, a line about it helps the next family. Nothing else is sent unless you reply, and your reply goes to no community.', then the default line and the signature. (5) ops/proposals/line-f-question-answering-procedure-2026-12-25.md gets a section on the form of an answer: 60 to 100 words before its required closing paragraph, in the order acknowledge, answer, the office to call, one question. (6) Tests: the prototype's matrix inside tools/test_find_help.mjs, a test that fails on a word that ranks or promises, and a rendered-document test like the other sheets'. NOT TO BE CHANGED: the form's fields, the consent sentence, the stored consent statement and its version, the privacy notice, what the site collects, how Westminster Place is presented. If the page's sentence about the copy cannot be made true without touching the privacy notice, stop there and say so on the pull request.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "family-note-short-form-20261230",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "The two emailed copies of 29 Dec carried the page's whole answer as their text: 1,338 and 3,218 words. The prototype gives the same two kinds of request 237 and 238 words (97 and 98 before the signature) with a document of 6 and 14 pages; its test run of 30 Dec 04:05Z is in the prototype's folder (README.md).",
+   "expected_tour_acquisition_value": "The email is the first thing a family that asked for help hears back. A note it can read in half a minute, with one question, is what turns a request into a conversation; a list of thousands of words in the body of an email does the opposite.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (build and tests); the release check by a session and a reader that built none of it; the operator uses the prototype for any request that arrives before the merge",
+   "done_when": "a pull request with (1) to (6) whose release check passed; the notification of a request carries the note and the codes; the operator's kit makes the document with tools/help_list_pdf.mjs",
+   "found_utc": "2026-12-30T04:09Z"
   }
  ],
  "completed": [
@@ -93690,6 +93762,16 @@
    "note": "Not written in this repository: the private table 'Strategy (private)', row recyeFiVPRhKsbmYT. Recorded here 2026-12-29T23:48Z.",
    "applied": {
     "supervising session": "2026-12-29T23:48Z: the row written; two lenses added to the worker's lab (first-request-24h, seller); one task queued (key yes-list-first-note-20270104); the weekly group search no longer a routine (ops/state.json leads/method); controller/procedure_core says in words how the pin is read; helper 5.3.3."
+   }
+  },
+  {
+   "utc": "2026-12-30T03:55Z",
+   "source": "the supervising chat (Tue 29 Dec 2026, 21:55 Chicago)",
+   "for": "worker, supervising session and audit session",
+   "recorded_by": "Claude, the supervising session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row rectFuIn9aW16E54b. Recorded here 2026-12-30T04:09Z.",
+   "applied": {
+    "supervising session": "2026-12-30T04:09Z: the row written; a prototype with its tests in ops/proposals/family-note-prototype; one task queued (key family-note-short-form-20261230); the operator uses the prototype for any request that arrives before the site change is merged."
    }
   }
  ],
