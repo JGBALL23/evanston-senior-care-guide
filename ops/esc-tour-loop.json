@@ -850,23 +850,22 @@
    "found_utc": "2026-12-30T00:35Z"
   },
   {
-   "id": "ACQ-2034",
-   "task": "Accuracy audit of the live guide call-medicare-for-parent-authorization under the review rules (quotation checker, wording, scope, figures, links, advice), packet at ops/reviews/live/call-medicare-for-parent-authorization.md.",
+   "id": "ACQ-2035",
+   "task": "Improve the live guide new-year-changes-older-parents-illinois: its skilled nursing line (days 21 to 100, $217/$222) gives the amount without the conditions Medicare.gov puts on SNF coverage (short-term, after a qualifying inpatient hospital stay, daily skilled care), so a family of a long-stay nursing home resident could read it as covering an ongoing stay. One sentence with the source's own words, as a small review pull request against main, then the independent reader.",
    "workstream": "technical",
    "lane": "technical",
-   "source": "plan",
-   "key": "audit:call-medicare-for-parent-authorization",
+   "source": "followup",
+   "key": "improve:new-year-changes-snf-scope",
    "priority": 2,
-   "evidence": "Sweep live-accuracy 30 Dec 2026: 90 of 188 live guides have no packet in ops/reviews/live/; this one had Search Console impressions in 23 Nov to 20 Dec 2026 and states Medicare/Medicaid rules a family acts on.",
-   "expected_tour_acquisition_value": "a wrong rule on a page that search sends families to costs trust; a holding verdict or a correction keeps the page safe to rank",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only); the reading by a reviewer agent with a fresh context",
-   "done_when": "packet at ops/reviews/live/call-medicare-for-parent-authorization.md ends 'Verdict: holds' or lists each correction with the source sentence behind it",
-   "score": 4.5,
+   "evidence": "Reader check of the 1 January printable, 30 Dec 2026 (ops/reviews/new-year-sheet.md): scope defect on the sheet; the guide carries the same sentence without the conditions. Medicare.gov skilled-nursing-facility-snf-care read 30 Dec 2026.",
+   "expected_tour_acquisition_value": "a page that families and an ombudsman training program are pointed to states the SNF cost rule for the right reader",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only); the check by a reviewer agent with a fresh context",
+   "done_when": "a review pull request against main with the one sentence and its source, and a reader line 'Corrections verified' in ops/reviews/live/new-year-changes-older-parents-illinois.md",
    "status": "ready",
-   "found_utc": "2026-12-30T00:35Z"
+   "found_utc": "2026-12-30T00:40Z"
   }
  ],
  "completed": [
@@ -52409,6 +52408,34 @@
     "pr600": "NOT READY"
    },
    "done_utc": "2026-12-30T00:38Z"
+  },
+  {
+   "id": "ACQ-2034",
+   "task": "Accuracy audit of the live guide call-medicare-for-parent-authorization under the review rules (quotation checker, wording, scope, figures, links, advice), packet at ops/reviews/live/call-medicare-for-parent-authorization.md.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:call-medicare-for-parent-authorization",
+   "priority": 2,
+   "evidence": "Sweep live-accuracy 30 Dec 2026: 90 of 188 live guides have no packet in ops/reviews/live/; this one had Search Console impressions in 23 Nov to 20 Dec 2026 and states Medicare/Medicaid rules a family acts on.",
+   "expected_tour_acquisition_value": "a wrong rule on a page that search sends families to costs trust; a holding verdict or a correction keeps the page safe to rank",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only); the reading by a reviewer agent with a fresh context",
+   "done_when": "packet at ops/reviews/live/call-medicare-for-parent-authorization.md ends 'Verdict: holds' or lists each correction with the source sentence behind it",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-30T00:35Z",
+   "result": "Accuracy audit by an independent reader agent at main baabf6b (built page identical at main d29902f): 6 quotations all FOUND, 29 claims scope-checked, 0 scope defects, 0 corrections. Phone and TTY numbers, mailing address, wait for a mailed form, two-person limit, durations, cancelling, use after death, SHIP counseling all match CMS Product 11441 (04/2025), CMS-10106 (03/2026) and Medicare.gov 'Talk to someone'. Verdict: holds. Two recommended additions recorded (where to get the paper form; what the parent agrees to by signing), not defects.",
+   "verdicts": {
+    "call-medicare-for-parent-authorization": "holds"
+   },
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/call-medicare-for-parent-authorization.md"
+   },
+   "done_utc": "2026-12-30T00:39Z"
   }
  ],
  "blocked": [],
@@ -52419,7 +52446,7 @@
   "picked": "ACQ-2027 done; ACQ-2028 waiting_on_owner; ACQ-2029 done; ACQ-2030 done; ACQ-2031 added (not_run this session)",
   "why": "Worked: #591 release check PASS at a61773fb after build fixes (off held list, out of draft); Lake Forest PR #600 drafted with two readings; funnel counts what reaches families; 3 new reach ways in the ledger; stopped: no-worthwhile-work; resume: ACQ-2031 in a new session"
  },
- "last_verified_action": "ACQ-2031 done 2026-12-30T00:38Z: Release check of #600 by an independent reader agent (built none of it) at head 703062ded3293d0742cc8b817df6454cc1134fd4 (3 commits after a84cdd7e, no page cha…",
+ "last_verified_action": "ACQ-2034 done 2026-12-30T00:39Z: Accuracy audit by an independent reader agent at main baabf6b (built page identical at main d29902f): 6 quotations all FOUND, 29 claims scope-checked, 0 scope …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -53534,17 +53561,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdG1KaxE4Bo2qRC5gE",
-   "utc": "2026-12-30T00:38Z",
+   "utc": "2026-12-30T00:40Z",
    "since_utc": "2026-12-30T00:27Z",
    "stock_ready_start": 68,
    "productive_min": 3,
    "time_s": {
     "planning": 592,
-    "tasks": 80
+    "tasks": 179
    },
-   "mark_utc": "2026-12-30T00:38:12Z",
+   "mark_utc": "2026-12-30T00:39:51Z",
    "deliverables": [
-    "verification:ops/reviews/lake-forest-release.md"
+    "verification:ops/reviews/lake-forest-release.md",
+    "audit:ops/reviews/live/call-medicare-for-parent-authorization.md"
    ]
   },
   "monitor": {
