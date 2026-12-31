@@ -29,6 +29,8 @@ Section 2 below was carried out as "the employment sentence stands wherever a te
 
 10. **A verification request about a line on one of the pages in point 4** links that page, so it is not sent before the page itself has been cleared for it. On 27 Dec one such message (to a housing authority, about its line on the independent living guide) went on hold for this reason. The community check of point 6 waits for its own release. A request about a line on any other page goes as before.
 
+11. **An ordinary message does not lead a reader to the disclosure either** (31 Dec 2026; private table, row rec76LKXQXW06PF8q). Outreach, a follow-up, a post, a form message or a reply has no link to /sourcing/ or to `#disclosure` and no phrase that announces "the guide's disclosure". The guide is presented as what it is, a business of its own. WHAT STAYS: the short sentence on the pages in point 4; the disclosure in every list sent to a family; the tour request; and point 5: a person who asks who runs the guide, whether it is tied to a community, or which community to choose is told plainly and at once (`--material`). A person who asks how the guides are made gets the methodology link (`--asked`). The tie is never denied, and it is not left out where it bears on a recommendation or a commercial relationship.
+
 What was sent or posted before 27 Dec 01:56 UTC stays as it is: an email cannot be taken back. For posts already up or pending, the private table row recPJ1yI1dDCIwwXf (27 Dec 2026) replaces the sentence that stood here; a post is never withdrawn, deleted or resubmitted by a session. The default line (section 1) is unchanged.
 
 ### What changed on 27 Dec (the audit session)

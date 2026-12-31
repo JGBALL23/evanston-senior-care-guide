@@ -184,5 +184,14 @@ expect('page: a signature fails', any('signature' in p for p in D.check(pg + "\n
 expect('page: a P.S. opt-out fails', any('opt-out' in p for p in D.check(pg + "\n\n" + PS, 'page')))
 expect('page: the credibility line fails', any('first-contact emails only' in p for p in D.check(pg + "\n" + D.CRED, 'page')))
 expect('page: the same caption as a group post still asks for the first-person form', any('default line missing' in p for p in D.check(pg, 'fb')))
+# POINT 11 (31 Dec 2026): an ordinary text does not lead to the disclosure
+S = "https://evanstonseniorcareguide.com/sourcing/?ref=an-x"
+def reply(body): return "Hello,\n\n" + body + "\n\n" + D.DEFAULT + "\n\nJoseph Gonzales\nEvanston Senior Care Guide"
+expect('11: reply linking the sourcing page fails', any('links the sourcing page' in x for x in D.check(reply(S), 'reply')))
+expect('11: a #disclosure link fails', any('links the sourcing page' in x for x in D.check(reply("https://evanstonseniorcareguide.com/help/#disclosure"), 'reply')))
+expect('11: announcing the disclosure fails', any('points to the disclosure' in x for x in D.check(reply("How it is checked, with the guide's disclosure."), 'reply')))
+expect('11: asked how the guides are made, the link passes', D.check(reply(S), 'reply', asked=True) == [])
+expect('11: asked who runs the guide, the plain sentence and the link pass', D.check(reply(D.EMPLOY + "\n\n" + S), 'reply', material=True) == [])
+expect('11: an ordinary reply passes', D.check(reply("https://evanstonseniorcareguide.com/guides/?ref=an-x"), 'reply') == [])
 print('FAILS:', fails)
 sys.exit(1 if fails else 0)

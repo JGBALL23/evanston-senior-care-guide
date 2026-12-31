@@ -22,7 +22,7 @@ line, read: in a material text.
         opt-out line)
 
 Command line:
-  python3 ops/operator/disclosure_check.py check [--kind email|form|reply|fb|page] [--material] [--line-on /guides/NAME/] FILE     (FILE '-' reads the text from standard input)
+  python3 ops/operator/disclosure_check.py check [--kind email|form|reply|fb|page] [--material] [--asked] [--line-on /guides/NAME/] FILE     (FILE '-' reads the text from standard input)
   python3 ops/operator/disclosure_check.py fix   [--kind email|form|reply|fb|page] [--material] FILE     (prints the corrected text)
   python3 ops/operator/disclosure_check.py items ITEMS.json [--fix OUT.json]     (a list of objects with "tag" and "body"; one line each;
                                                                                  an item may say "credibility": true or false, see below)
@@ -100,6 +100,11 @@ TOUR_PATH = re.compile(
     SITE + r"(?:/assisted-living-evanston/"
     r"|/guides/independent-living-evanston/"
     r"|/guides/licensed-assisted-living-evanston-idph-list/)")
+# 31 Dec 2026 (private table, row rec76LKXQXW06PF8q): an ordinary text does not lead a reader to the disclosure either: no link to
+# the sourcing page or to #disclosure, no phrase that announces it. The pages carry it where it is needed, and a person
+# who asks is told at once (material=True). asked=True: the person asked how the guides are made (policy, section 8).
+POINTS_LINK = re.compile(SITE + r"(?:/sourcing\b|[^\s\"')<>`]*#disclosure\b)", re.I)
+POINTS_WORDS = re.compile(r"\b(?:guide['\u2019]s|author['\u2019]s|our|my|full|employment|conflict[- ]of[- ]interest)\s+disclosures?\b|^[ \t]*disclosure:", re.I | re.M)
 # wording that would suggest Westminster Place stands behind the guide
 IMPLIES = re.compile(
     r"(?:official(?:ly)?|endors\w+|sponsor\w+|partner\w*|approved|on behalf of|represent\w*|affiliat\w+)"
@@ -207,7 +212,7 @@ def check_credibility(t, kind, cred):
     return problems
 
 
-def check(text, kind="email", cred=None, material=False, line_on=None):
+def check(text, kind="email", cred=None, material=False, line_on=None, asked=False):
     """material=False (every prepared text, unless the sender says otherwise): a general text.
     material=True: a reply to someone who asks who runs the guide, which community to choose, or about the
     community named on the tour card; it carries the policy's employment sentence.
@@ -237,6 +242,10 @@ def check(text, kind="email", cred=None, material=False, line_on=None):
             problems.append("employment sentence in a general text: it goes (owner, 26 Dec 2026: 'Stop unnecessarily publicizing where I work.')")
         if re.search(r"#employed\b", t):
             problems.append("#employed in a general text: where a group's rule asks for a tag, a link to his own guide takes #affiliated")
+        if POINTS_LINK.search(t) and not asked:
+            problems.append("a general text links the sourcing page or the disclosure: leave the link out (policy, section 0, point 11)")
+        if POINTS_WORDS.search(t):
+            problems.append("a general text points to the disclosure: leave the phrase out (policy, section 0, point 11)")
         if lone_not_wp(t):
             problems.append("names Westminster Place only to say the guide is not its website: remove that sentence "
                             "(a general text does not name Westminster Place)")
@@ -347,6 +356,7 @@ def _main(argv):
     if "--kind" in argv:
         kind = argv[argv.index("--kind") + 1]
     material = "--material" in argv
+    asked = "--asked" in argv
     line_on = argv[argv.index("--line-on") + 1] if "--line-on" in argv else None
     if argv[1] == "items":
         items = json.load(open(argv[2], encoding="utf-8"))
@@ -377,7 +387,7 @@ def _main(argv):
     path = argv[-1]
     text = sys.stdin.read() if path == "-" else open(path, encoding="utf-8").read()
     if argv[1] == "check":
-        pr = check(text, kind, None, material, line_on)
+        pr = check(text, kind, None, material, line_on, asked)
         print("PASS" if not pr else "FAIL\n- " + "\n- ".join(pr))
         return 1 if pr else 0
     new, ch = fix(text, kind, material)
