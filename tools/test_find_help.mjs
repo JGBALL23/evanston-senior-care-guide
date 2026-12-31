@@ -446,6 +446,7 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       const req = { care, towns, when, budget, pay, followUp: false }, id = `${pay.join("+")}/${care}/${towns.length}/${when}/${budget}`;
       let made, b; try { made = A.answer(T, req, day); b = A.note(T, req, day, made); } catch (e) { pBad.push("build " + id + " " + e.message); continue; }
       pn++; noteV3(b, made, req, id, pBad);
+      if (b.used.mixedOver && b.used.mixedOver.length === 2) steps.fallback++;
       /* 31 Dec 2026 (ACQ-2091): Medicaid with own funds and a range keeps the ordinary finding, then the one sentence on
          Medicaid, then the Medicaid question, with the short acknowledgment, within 92 words; where that would be over 92
          (or with Medicaid alone, or no range) the fact stands first as before. */
@@ -470,7 +471,30 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     /* 31 Dec 2026 (ACQ-2094), one check for each step of the mixed form. */
     check("mixed form (b): the shorter Medicaid sentence, 14 words, nothing else reworded", A.MEDICAID_TOO === "One thing to know: Illinois Medicaid doesn't pay in licensed assisted living (details attached)." && A.wordCount(A.MEDICAID_TOO) === 14);
     check("mixed form (a): its limit is 100 words before Warmly, for this form only (the other limits unchanged)", A.NOTE_WORDS.mixed === 100 && A.NOTE_WORDS.flex === 92 && A.NOTE_WORDS.max === 80 && steps.named > 0, JSON.stringify(steps));
-    check("mixed form (a2): a note over 100 with names takes the count form, which names no place", pBad.every((x) => !/count form/.test(x)), JSON.stringify(steps));
+    /* (a2) and (c) on fixed cases (reader check of 0310681, 31 Dec 2026: the grid above holds no count-form note). The case
+       the reader named takes the count form at 100; with the limit lowered for the test only, the same request shows
+       each step: named form over the limit -> count form; count form over it too -> the Medicaid-first form. */
+    const ACASE = { care: "assisted", towns: ["Deerfield", "Lake Bluff", "Lincolnwood"], when: "soon", budget: "7to10", pay: ["medicaid", "own"], followUp: false };
+    const COUNTED = /^Hi there,\n\nI know this search can feel overwhelming, and I'm happy to help make it easier\.\n\n(One community publishes a starting price (within|below|within or below) your range; it is|(Two|Three) communities publish a starting price (within|below|within or below) your range; they are) marked in the attached list\. /;
+    const named = (b) => T.some((p) => b.lead.includes(p.short || p.name)) || /\$/.test(b.lead) || b.bullets > 0;
+    const c1 = A.note(T, ACASE, day);
+    const ok1 = !!c1.used.count && COUNTED.test(c1.lead) && !named(c1) && c1.leadWords <= A.NOTE_WORDS.mixed && c1.lead.split("\n\n")[3] === A.MEDICAID_TOO && c1.used.mixedOver && c1.used.mixedOver[0] > A.NOTE_WORDS.mixed;
+    check("mixed form (a2), fixed case: a note over 100 with names takes the count form, which names no place and states no amount", ok1, c1.leadWords + " words; " + JSON.stringify(c1.used) + " " + JSON.stringify(c1.lead.split("\n\n")[2]));
+    const keep = A.NOTE_WORDS.mixed; let ok2 = false, ok3 = false, info = "";
+    try {
+      /* a limit between the count form and the named form: the case that named a place now counts */
+      const g = { ...ACASE, towns: ["Evanston", "Morton Grove"], budget: "u5" }, full = A.note(T, g, day);
+      /* lower the limit word by word until the named form (its unit dropped first) no longer fits */
+      let c2 = full; for (let w = full.leadWords - 1; w > 40 && !c2.used.count; w--) { A.NOTE_WORDS.mixed = w; c2 = A.note(T, g, day); if (!c2.used.count && !/\n\nOne thing to know: /.test(c2.lead)) break; }
+      ok2 = !full.used.count && full.bullets > 0 && !!c2.used.count && COUNTED.test(c2.lead) && !named(c2);
+      /* (c) a limit below the count form: the Medicaid-first form, and only then */
+      A.NOTE_WORDS.mixed = c2.leadWords - 1; const c3 = A.note(T, g, day);
+      ok3 = /^Hi there,\n\n[^\n]+\n\nOne thing to know first: Illinois Medicaid doesn't pay in licensed assisted living\./.test(c3.lead) && !/\n\nOne thing to know: /.test(c3.lead) && c3.used.mixedOver && c3.used.mixedOver.length === 2 && c3.used.mixedOver.every((w) => w > A.NOTE_WORDS.mixed) && !/\$/.test(c3.lead);
+      info = [full.leadWords, c2.leadWords, JSON.stringify(c3.used.mixedOver)].join(" / ");
+    } finally { A.NOTE_WORDS.mixed = keep; }
+    check("mixed form (a2), by the limit: the named form over the limit gives way to the count form", ok2, info);
+    check("mixed form (c), by the limit: only a note whose count form is over the limit too takes the Medicaid-first form", ok3 && A.NOTE_WORDS.mixed === 100, info);
+    check("mixed form: the grid's own counts (named, count, fallback, over 92)", steps.named > 0 && steps.fallback === 0, JSON.stringify(steps));
     check("the note (version 3) with each way of paying (2,400 more): Medicaid's fact first and no place named; VA or insurance in the question", pn === 2400 && pBad.length === 0, `${pn} built; ` + pBad.slice(0, 3).join(" | "));
   }
   {
