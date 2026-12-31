@@ -55462,14 +55462,12 @@
    "utc": "2026-12-31T19:54Z",
    "since_utc": "2026-12-31T19:52Z",
    "stock_ready_start": 136,
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-31T19:54Z"
-   },
    "time_s": {
-    "planning": 125
+    "planning": 125,
+    "lab: nothing found": 49
    },
-   "mark_utc": "2026-12-31T19:54:05Z"
+   "mark_utc": "2026-12-31T19:54:54Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -91690,10 +91688,10 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-30T19:26Z",
-     "run": "cse_014eaiSafKSWXNQAaEdqHVF9",
+     "last_utc": "2026-12-31T19:54Z",
+     "run": "cse_014eaiSdNVFaCqx5LoreSAEj",
      "project": null,
-     "result": "LENS operations, 30 Dec 2026, cse_014eaiSafKSWXNQAaEdqHVF9. Read: python3 ops/loopctl.py efficiency (24 h: 28 starts, median 11 min, 22 no-worthwhile-work closes, 22 empty sprints, 14 refusals by the public-repository check); stop-template (eight plays listed as executable now); each play's next_step against the 30 Dec read's period (ends 27 Dec); this session's own push refusal (ops/research/gsc-2026-12-30-make.md). Candidates: (a) fix within my limits: none, because the helper is the supervising session's file and I may not change gates; (b) a proposal file: written, ops/improve/proposals/2…",
+     "result": "LENS operations, 31 Dec 2026, cse_014eaiSdNVFaCqx5LoreSAEj. Judged yesterday's change: the proposal of 30 Dec was not applied (helper unchanged since then), so there is nothing to keep or undo. Today's numbers from efficiency (24 h to 19:54Z): 27 starts, median 3 min, 21 no-worthwhile-work closes, 21 empty sprints, 16 refused closes; about 3.3M characters read by empty starts. The costliest habit is still that sessions start for plays that each wait on a date or a read (9 of 9 listed as executable now). The fix lies in the helper or controller, so no worker-side fix: today's numbers were adde…",
      "marker": null
     },
     "model": {
@@ -91719,6 +91717,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-31T19:54Z",
+     "run": "cse_014eaiSdNVFaCqx5LoreSAEj",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS operations, 31 Dec 2026, cse_014eaiSdNVFaCqx5LoreSAEj. Judged yesterday's change: the proposal of 30 Dec was not applied (helper unchanged since then), so there is nothing to keep or undo. Today's numbers from efficiency (24 h to 19:54Z): 27 starts, median 3 min, 21 no-worthwhile-work closes, 21 empty sprints, 16 refused closes; about 3.3M characters read by empty starts. The costliest habit is still that sessions start for plays that each wait on a date or a read (9 of 9 listed as executable now). The fix lies in the helper or controller, so no worker-side fix: today's numbers were added to ops/improve/proposals/2026-12-30-plays-waiting-on-a-read-start-sessions.md, now the third proposal on this cause, with the smallest step for the supervising session. Nothing built."
+    },
     {
      "utc": "2026-12-31T18:50Z",
      "run": "cse_014eaiSasgLKpxVkWfnpYqQb",
@@ -92433,20 +92443,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lens local-seo, 29 Dec 2026. Read first: ops/research/high-intent-local-searches-2026-12-21.md, decision-search-map.md, ledger LOCAL-INTENT, COMMUNITY-NAME, ANSWER-ENGINES, WHO-HELPS-CHOOSE, PAYER-PAGES. Looked today (one web index, not Google): first page for \"nursing homes evanston il\" and \"assisted living cost evanston il\". FACT: unchanged since 3 and 21 Dec: lead-generation directories (caring.com, aplaceformom.com, seniorliving.org, seniorly.com, care.com) and data aggregators (ProPublica, nursinghomedata.org) hold page one; directory estimates for assisted living run 3,930 to 5,917 a month and disagree; none prints dated starting prices from each place's own page. The guide's answers for both searches already exist: the price page (in #581, goes out in the 29 Dec cut), the four record pages (live 28 Dec), #434 nursing homes from CMS records and #591 (other towns), both held for the owner. Launch-data Search Console rows (23 Nov to 20 Dec) show the same local queries at positions 53 to 92 with 0 clicks, already behind ACQ-1840 and ACQ-1842. CANDIDATES: (1) change the price page's title toward \"assisted living cost evanston\": rejected, the element is pending in the package (no second change before measuring); (2) a nursing-home cost page: rejected, #434 covers it and waits on the owner's line D; (3) none new. HYPOTHESIS: the price page is the first page that answers the cost search better than page one; its read is the first Search Console read after it has been live 28 days. Nothing built."
-    },
-    {
-     "utc": "2026-12-29T02:15Z",
-     "run": "cse_014eaiSbdijanSxZWE1ncNtw",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-2007"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "LENS markets: families nobody near here serves well. QUESTION taken: a family paying with Medicaid that is choosing a place near Evanston: what does the guide put in its hands, and where does it end? SOURCES READ TODAY (29 Dec 2026): hfs.illinois.gov/medicalprograms/slf.html (program home, links to Locate a SLF and the County Table); hfs.illinois.gov/medicalprograms/slf/locate.html and /slf/table.html (the provider list loads by script: county names only in the HTML, no site list readable by curl); evanstonseniorcareguide.com/guides/illinois-supportive-living-program/ (live: says HFS's Cook County list of 17 Nov 2026 shows no SLP site in Evanston, Skokie, Wilmette, Niles, Morton Grove, Lincolnwood, Glenview or Park Ridge; nearest dementia-care site Des Plaines); PR #581 at head 8803717 via api.github.com and raw.githubusercontent.com: help/index.html, help.js, netlify/functions/find-help.mjs. CANDIDATES WEIGHED: (1) a list of SLP sites on Chicago's North Side and in Des Plaines for Evanston families: DROP for now: pages naming places in other towns are held (row recXxQMpOxxrjavnN), and the HFS list was not readable today. (2) A Medicaid answer on the request page: FACT: /help/ asks how care will be paid with Medicaid as a choice, but the answer is the same private-pay licensed list for every payer and says only that supportive living is not on it, with no link. ACT: task ACQ-2007 (one sentence and two links for a Medicaid-only chooser, after #581 merges, cut from main). (3) A new page on Medicaid assisted living near Evanston: DROP: the live SLP guide and does-medicaid-pay-for-assisted-living-illinois already answer it; search demand small (SLP guide 44 showings, 1 click; 'memory care facilities that accept medicaid in illinois' 9 showings, 23 Nov-20 Dec). Verdict: one small conversion fix queued behind #581 (ACQ-2007); size of the group is an estimate (unknown share of requests will choose Medicaid; read it from help_requests once live)."
     }
    ],
    "lenses": [
@@ -92617,9 +92613,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 12,
+    "empty_streak": 13,
     "empty_minutes": 5,
-    "last_utc": "2026-12-31T18:50Z",
+    "last_utc": "2026-12-31T19:54Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

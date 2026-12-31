@@ -16,3 +16,11 @@ At 19:2xZ, status listed eight plays under constraint.worker_can_execute_now. No
 2. The Make Search Console rows. ops/tools/gsc_payload_to_md.py writes ops/research/gsc-<date>-make.md, and work order W3 asked for that file. But the push check now refuses new files in ops/research. Please name the place where these counts-only rows may be kept (for example ops/data/), or let the check allow that one file pattern. Until then the rows exist only in the launch payload.
 
 Neither point changes a rule, a gate or a reader. Both remove starts and refusals that produce nothing.
+
+## Read again on 31 Dec 2026 (operations lens, worker session cse_014eaiSdNVFaCqx5LoreSAEj)
+
+Judgement of yesterday's change: none was applied. ops/loopctl.py has not changed since this proposal (no `needs_read_after` or play-level `not_before_utc`), so there is nothing to keep, correct or undo.
+
+Today's numbers (`efficiency`, 30 Dec 19:54Z to 31 Dec 19:54Z): 27 session starts, median 3 minutes, 23 under 30 minutes, 21 closed no-worthwhile-work, 21 lab sprints empty, 16 closes refused for missing items. Each start read about 158,000 characters of procedure and helper output, so the 21 empty starts read about 3.3 million characters and produced nothing. Of the nine plays status lists as `worker_can_execute_now` at 19:52Z, all wait on a date or a read: a Search Console read after 27 Dec, 1 Jan 2027, 4 Jan, 23 Jan, or merge + 28 days. The queue held 0 ready tasks and 27 `waiting_on_data`, the earliest due 1 Jan 2027 14:00Z.
+
+This is the third proposal on the same cause (21 Dec, 30 Dec, today). The number it should move and the test are unchanged from points 1 and 2 above. Suggested smallest step for the supervising session: during the window, return `next: "no"` from close when the stop statement gives only needs-evidence or external-event reasons, and set wake_minutes to the first dated item in next_due. The timer still starts a session for any new event.
