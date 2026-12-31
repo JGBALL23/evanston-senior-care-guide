@@ -53971,10 +53971,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-31T03:28Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Search Console read 2026-12-30T18:41Z)",
+  "utc": "2026-12-31T04:14Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: lab look (channels) found local holiday-decline searches met by a competitor's Patch posts; stopped: no-worthwhile-work; resume: window 12:00Z or newer GSC read"
+  "why": "Worked: night-watch monitoring pass (site 4/4 200, 0 tour requests, +1 help request alerted, 2 org replies, #607 live); stopped: time (operating window closed until 12:00Z); resume: window opens 2026-12-31T12:00Z"
  },
  "last_verified_action": "ACQ-2089 done 2026-12-31T01:24Z: ops/proposals/fb-page-batch2-2026-12-31/: a 15 s video reel.mp4 (1080x1920, 30 fps, no audio, text only; batch 1's Reel cards 2-5 with fades and the numerals c…",
  "last_stop": {
@@ -55097,19 +55097,141 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb5gf3GB64JSvJV1EY",
-   "utc": "2026-12-31T04:14Z",
-   "since_utc": "2026-12-31T04:12Z",
-   "stock_ready_start": 112,
-   "time_s": {
-    "monitor": 134
-   },
-   "mark_utc": "2026-12-31T04:14:14Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-31T04:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb5gf3GB64JSvJV1EY",
+    "start_utc": "2026-12-31T04:12Z",
+    "end_utc": "2026-12-31T04:14Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 7,
+     "chars": 56655,
+     "status_calls": 1,
+     "status_chars": 44755,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "monitor"
+     ],
+     "annex_chars": 9811
+    },
+    "outcome": "Worked: night-watch monitoring pass (site 4/4 200, 0 tour requests, +1 help request alerted, 2 org replies, #607 live); stopped: time (operating window closed until 12:00Z); resume: window opens 2026-12-31T12:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 270,
+    "next_due_utc": "2026-12-31T09:14Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.1,
+    "budget_used_hours_7d": 19.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "time",
+    "class": "monitor-only",
+    "stop": null,
+    "lean": {
+     "first_status": true,
+     "first_status_chars": 44755,
+     "parts": [
+      "constraint",
+      "fallback",
+      "lessons",
+      "methods",
+      "rules",
+      "strategy"
+     ],
+     "records_moved": [
+      "research"
+     ],
+     "stop_by_reference": false,
+     "by_cmd": {
+      "status": [
+       1,
+       44755
+      ],
+      "annex monitor": [
+       1,
+       9869
+      ],
+      "stop-template": [
+       1,
+       1486
+      ],
+      "lock": [
+       2,
+       339
+      ],
+      "validate": [
+       1,
+       162
+      ],
+      "monitor-done": [
+       1,
+       44
+      ]
+     }
+    },
+    "considered": "monitor pass done (site, Netlify, both mailboxes, PRs, live.json, GSC read already recorded); ready tasks none, sweeps none due, plan not due, package window 14:00Z, frontier not due; all other work outside the operating window, which opens 12:00Z",
+    "resume_when": "operating window opens 2026-12-31T12:00Z (package cut 14:00Z); next monitor 08:30Z",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 112,
+     "ready_end": 112,
+     "target": 384,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSbC96Z4qe1dkuYgasX",
     "start_utc": "2026-12-31T03:27Z",
@@ -68530,108 +68652,15 @@
     },
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiScqg65bFJkmvb9jqMB",
-    "start_utc": "2026-12-28T03:57Z",
-    "end_utc": "2026-12-28T04:01Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 2,
-     "close": 2
-    },
-    "helper": {
-     "calls": 12,
-     "chars": 66143,
-     "status_calls": 3,
-     "status_chars": 54192,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "show: not found refresh pr 307": 1,
-     "close: TIME IS NOT UP this session has": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "monitor"
-     ],
-     "annex_chars": 9811
-    },
-    "outcome": "Worked: night monitor (site ok, 0 tour requests, #574/#575 live, refresh task for #307); stopped: time (operating window closed 04:00Z); resume: window opens 2026-12-28T12:00Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-1953 ready (refresh-pr:307)",
-    "next": "no",
-    "wake_minutes": 267,
-    "next_due_utc": "2026-12-28T08:27Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 10.2,
-    "budget_used_hours_7d": 33.0,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "time",
-    "class": "monitor-only",
-    "stop": null,
-    "considered": "monitor a-h done (g not due: before 05:00 Chicago); no ready tasks at start; plays TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, HOME-CARE-STATE-LIST all wait on a later Search Console read or a date (1 Jan, 4 Jan); plan, sweep, frontier, package not due; window closed 04:00Z, only night watch eligible",
-    "resume_when": "operating window opens 2026-12-28T12:00Z (ACQ-1953 ready); package cut 14:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 68,
-     "ready_end": 68,
-     "target": 207,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-31T03:28Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-31T04:14Z",
+   "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-31T04:00Z",
+     "utc": "2026-12-31T09:14Z",
      "what": "night watch: monitoring pass"
-    },
-    {
-     "utc": "2026-12-31T08:30Z",
-     "what": "monitor"
     },
     {
      "utc": "2026-12-31T09:33Z",
@@ -68648,6 +68677,10 @@
     {
      "utc": "2026-12-31T12:47Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-31T12:47Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -95142,12 +95175,12 @@
    ]
   },
   "evidence": {
-   "fp": "a5ca28b4a451",
+   "fp": "05dcc78ea7d5",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "1acbefae67f1",
+    "cloud.json": "a35911a416a0",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
     "growth.json": "a4aaf2444a5d",
@@ -95162,7 +95195,7 @@
     "operator": "953e35f7e907",
     "procedure": "1e3d363561f4",
     "proposals": "b08f0e7a117f",
-    "research": "3cc0281e81f6",
+    "research": "68144cb1f0a2",
     "reviews": "24f2566db051",
     "strategy": "5fdd32c96ff8",
     "tools": "07f5de8377c9",
@@ -95234,44 +95267,14 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-31T03:28Z",
+   "since_utc": "2026-12-31T04:14Z",
    "moved": [
+    "cloud.json",
     "research"
    ],
    "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSbC96Z4qe1dkuYgasX",
-    "utc": "2026-12-31T03:28Z",
-    "day": "2026-12-30",
-    "open": {
-     "play": {
-      "basis": "needs-evidence",
-      "why": "TOWN-PAGES, LOCAL-INTENT and EASIER-LOCAL-SEARCHES wait for a Search Console read whose period ends after 27 Dec; HOME-CARE-STATE-LIST waits for 1 Jan 2027; the rest have later read dates."
-     },
-     "operator stock": {
-      "basis": "resource-limit",
-      "why": "Thirty minutes remain in the operating window; a stock batch needs the outreach annex, reading each target's page today and the disclosure check, more than the time left."
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "The channels look tonight found one route, reader posts on Patch, that needs the owner's account (LOCAL-PRESS); nothing worker-shippable followed from it."
-     },
-     "planning": {
-      "basis": "resource-limit",
-      "why": "A planning pass and the work it adds cannot finish before the window closes at 04:00Z; the 12:00Z session plans with a full window."
-     },
-     "backlog discovery": {
-      "basis": "resource-limit",
-      "why": "The fallback avenues need more than the minutes left before 04:00Z; the next session at 12:00Z has the full window for them."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the qualified visits would take local care searches moving from position 60 to 85 onto page one, which waits on crawl of the town and record pages live since 28 to 30 Dec, plus reader-post and press routes that need the owner's account and byline.",
-     "next_best": "At 12:00Z: ACQ-2049, the sweeps, and the first Search Console read ending after 27 Dec to judge the town and record pages.",
-     "worthwhile_when": "The operating window opens at 12:00Z, a newer Search Console read arrives, or the owner opens a reader-post route on a local news site."
-    }
-   },
-   "epoch": 42
+   "stop": null,
+   "epoch": 43
   }
  },
  "owner_decisions": [
@@ -98342,5 +98345,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Night watch monitoring at 04:00Z; the window opens 12:00Z with ACQ-2049 and the sweeps; plays wait for a Search Console read ending after 27 Dec. Reader posts on local news sites (LOCAL-PRESS) wait on the owner."
+ "next_discovery": "Next: monitor 08:30Z; operating window opens 12:00Z, package cut 14:00Z. Two help-request copies due end of 31 Dec Chicago (alerted); 2 org replies wait for the supervising session."
 }
