@@ -846,7 +846,7 @@
    "source": "followup",
    "key": "help-delete-sentence-true-20261231",
    "priority": 1,
-   "status": "ready",
+   "status": "waiting_on_owner",
    "evidence": "staged/privacy.html, the section on the request for help; help-answer.mjs line 247",
    "expected_tour_acquisition_value": "What a family is told about its data is exactly what is done.",
    "impact": 3,
@@ -854,7 +854,9 @@
    "effort": 3,
    "executor": "worker",
    "done_when": "the sentence stands in that pull request; its suites are green",
-   "found_utc": "2026-12-31T18:55Z"
+   "found_utc": "2026-12-31T18:55Z",
+   "owner_decision": "Not cut by the worker (cse_014eaiSd2NHSqkJHmxrAjHxF, 31 Dec 2026). (1) Its done_when names the pull request of ACQ-2100 (help-follow-up-three-days-20261231), and that pull request does not exist: ACQ-2100 is waiting_on_owner because it changes consent, the privacy page and when the site writes to a family. (2) This sentence is itself a promise to a family about how its data is deleted (netlify/functions/help-answer.mjs line 247, mirrored in help/index.html line 197 and pinned by tools/test_find_help.mjs line 305 via 'reply DELETE'). A worker session does not change what the site tells families about their data (ROLE AND LIMITS: privacy notice and site-wide netlify/ files). Joseph or the supervising session: make it together with ACQ-2100 by hand. Found on main today: the old words stand in both files; the new words in the task are ready to paste.",
+   "result": "Checked on main 31 Dec 2026: the sentence 'To have it all deleted, reply DELETE.' stands in netlify/functions/help-answer.mjs:247 and help/index.html:197; tests in tools/test_find_help.mjs match on 'reply DELETE' only, so the new words would keep them passing. Not changed: the target pull request (ACQ-2100) does not exist and the change is privacy wording for families, outside worker limits."
   },
   {
    "id": "ACQ-2102",
@@ -55398,9 +55400,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd2NHSqkJHmxrAjHxF",
-   "utc": "2026-12-31T19:32Z",
+   "utc": "2026-12-31T19:33Z",
    "since_utc": "2026-12-31T19:32Z",
-   "stock_ready_start": 123
+   "stock_ready_start": 123,
+   "current": {
+    "what": "ACQ-2101",
+    "since_utc": "2026-12-31T19:33Z"
+   },
+   "time_s": {
+    "tasks": 68
+   },
+   "mark_utc": "2026-12-31T19:33:08Z"
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
