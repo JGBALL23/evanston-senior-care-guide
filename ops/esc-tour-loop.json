@@ -857,6 +857,34 @@
    "found_utc": "2026-12-31T18:55Z",
    "owner_decision": "Not cut by the worker (cse_014eaiSd2NHSqkJHmxrAjHxF, 31 Dec 2026). (1) Its done_when names the pull request of ACQ-2100 (help-follow-up-three-days-20261231), and that pull request does not exist: ACQ-2100 is waiting_on_owner because it changes consent, the privacy page and when the site writes to a family. (2) This sentence is itself a promise to a family about how its data is deleted (netlify/functions/help-answer.mjs line 247, mirrored in help/index.html line 197 and pinned by tools/test_find_help.mjs line 305 via 'reply DELETE'). A worker session does not change what the site tells families about their data (ROLE AND LIMITS: privacy notice and site-wide netlify/ files). Joseph or the supervising session: make it together with ACQ-2100 by hand. Found on main today: the old words stand in both files; the new words in the task are ready to paste.",
    "result": "Checked on main 31 Dec 2026: the sentence 'To have it all deleted, reply DELETE.' stands in netlify/functions/help-answer.mjs:247 and help/index.html:197; tests in tools/test_find_help.mjs match on 'reply DELETE' only, so the new words would keep them passing. Not changed: the target pull request (ACQ-2100) does not exist and the change is privacy wording for families, outside worker limits."
+  },
+  {
+   "id": "ACQ-2103",
+   "task": "EVENT FOLLOW-UP ITEMS, ROUND 2: the three senior-service calendars that could not be read on 31 Dec (North Shore Senior Center: page did not parse; New Trier Township: 403; Niles Township: unreachable). Read each host's own events page by another route (its calendar feed, a PDF newsletter or program guide on its own site) for public events 6 Jan to 28 Feb 2027 on dementia, caregiving, aging parents, Medicare or paying for care, hosted by the township or senior center itself (not by a senior living operator, hospital, rehab or placement adviser). For each event with a work address printed on the host's own site: one first email that names the event and its date and offers a ready item of about 60 words for the follow-up email or handout table, as em-ev-010401 to 010403 (ops/proposals/yes-sayers-and-events-2027-01-04.md), arrival note em-ev-0104<nn> from 04; the outreach annex and its checks. No talk, table or visit offered. A host with no qualifying event is a complete verdict.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:event-followup-round2-20261231",
+   "evidence": "ACQ-2102 (31 Dec 2026): 11 qualifying events found on library calendars; the three senior-service calendars unchecked; the nonprofit yes of P-hol-fu-ncjw-cns (31 Dec) to carry the guide in an event follow-up email",
+   "expected_tour_acquisition_value": "Families at a caregiving or Medicare event get the request page in the host's own follow-up email, the format that already won a yes on 31 Dec.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a verdict for each of the three hosts; each qualifying event a ready email_draft in ops/growth.json passing disclosure_check, similarity_guard, stock_check and outgoing_check",
+   "experiment": {
+    "hypothesis": "Event hosts say yes to a ready follow-up item at a higher rate than cold first emails",
+    "evidence": "one yes of one ask on 31 Dec (P-hol-fu-ncjw-cns)",
+    "test": "the em-ev items of rounds 1 and 2",
+    "metric": "yes replies per email sent; /help/ requests with an em-ev arrival note",
+    "read_when": "2027-02-28",
+    "stop_rule": "no yes from 6 sent emails",
+    "scale_rule": "2 or more yeses from 6: one round a month for the next two months' events; the volume is held by the operator's send capacity"
+   },
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-31T19:49Z"
   }
  ],
  "completed": [
@@ -55415,17 +55443,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd2NHSqkJHmxrAjHxF",
-   "utc": "2026-12-31T19:48Z",
+   "utc": "2026-12-31T19:49Z",
    "since_utc": "2026-12-31T19:32Z",
    "stock_ready_start": 123,
    "time_s": {
-    "tasks": 998
+    "tasks": 998,
+    "planning": 44
    },
-   "mark_utc": "2026-12-31T19:48:38Z",
+   "mark_utc": "2026-12-31T19:49:22Z",
    "productive_min": 16,
    "deliverables": [
     "email_draft:ops/proposals/yes-sayers-and-events-2027-01-04.md"
-   ]
+   ],
+   "current": {
+    "what": "plan:partnerships",
+    "since_utc": "2026-12-31T19:48Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -70080,9 +70113,9 @@
     "open_prs": [],
     "owner_open": 36,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T14:44Z",
-    "last_plan_result": "30 Dec 15:0xZ: read opportunity_map items of the lane: 4 ACT (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) each already has its handoff shipped or ready and waits on replies (D-weak-ties kill date 8 Jan); referral_partnerships 3 waiting, 9 drop. No ACT target without a h…",
-    "last_plan_run": "cse_014eaiSbMzB7hsGdb8YoEXYz"
+    "last_planned_utc": "2026-12-31T19:49Z",
+    "last_plan_result": "Looked at today's event research (ACQ-2102) and the nonprofit yes of 31 Dec: one task for the three senior-service calendars that could not be read; other events left out for host or presenter reasons recorded in the proposal file.",
+    "last_plan_run": "cse_014eaiSd2NHSqkJHmxrAjHxF"
    }
   ],
   "outcomes": [
@@ -70543,6 +70576,7 @@
    }
   ],
   "log": [
+   "2026-12-31T19:49Z partnerships +1: Looked at today's event research (ACQ-2102) and the nonprofit yes of 31 Dec: one task for the three senior-service calendars that could not be read; other even…",
    "2026-12-31T18:49Z technical +0: 31 Dec crawl of the live site: all 226 sitemap URLs answer 200; all 247 distinct internal links found on those pages answer 200. No broken page or link, so no …",
    "2026-12-31T18:49Z demand +0: Same evidence as the demand-questions sweep of 31 Dec: 40 Search Console queries all have a guide or DEMAND entry; one public search gave no family question; 2…",
    "2026-12-31T16:17Z conversion +0: Read scoreboard.help_by_source and steps_read: no measured defect at a step; the request note's mixed form was just changed (package #623); the tour form waits…",
@@ -70581,8 +70615,7 @@
    "2026-12-30T00:02Z search +0: Search Console read of 23 Dec (period 23 Nov-20 Dec, the payload of this run) re-read: the local-intent cluster (assisted living / memory care / nursing homes …",
    "2026-12-29T22:53Z build +0: 29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 2…",
    "2026-12-29T22:53Z demand +0: 29 Dec 22:5xZ: Search Console payload (period 23 Nov to 20 Dec, read 23 Dec) holds no query newer than the read on file; its uncovered statewide queries (benef…",
-   "2026-12-29T21:30Z distribution +0: 29 Dec 21:3xZ: new since 18:16Z only the 20:59Z monitor (1 org reply, answered by nfa-0102 draft) and #596 live; P3 sentence and em-help follow-ups already sto…",
-   "2026-12-29T21:30Z search +1: 29 Dec 21:3xZ: payload Search Console read is the 23 Dec one (period to 20 Dec), older than on file; local pages (memory-care-evanston, nursing-homes-evanston)…"
+   "2026-12-29T21:30Z distribution +0: 29 Dec 21:3xZ: new since 18:16Z only the 20:59Z monitor (1 org reply, answered by nfa-0102 draft) and #596 live; P3 sentence and em-help follow-ups already sto…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -96278,26 +96311,26 @@
    ]
   },
   "evidence": {
-   "fp": "71529a410502",
+   "fp": "069756062bef",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "bf6f49c7ded2",
+    "cloud.json": "71251de2b8b4",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
-    "growth.json": "a0c4f9a6d2b5",
+    "growth.json": "c66852f700cb",
     "live.json": "fa0bc509577c",
     "loopctl.py": "10de7d5c4bad",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "8bade5c2a33a",
+    "state.json": "cb7884d684ed",
     "tag_ledger.json": "39431974972e",
     "certs": "945a536720c1",
     "improve": "1f2d6c46cf01",
-    "operator": "9615e957399b",
+    "operator": "f89617f71f58",
     "procedure": "1e3d363561f4",
-    "proposals": "e27a9fbd4d8f",
+    "proposals": "f63b047a0046",
     "research": "707c13693810",
     "reviews": "aa315ce1b947",
     "strategy": "6f7554d22117",
@@ -96306,7 +96339,7 @@
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "7faa388069ac",
+    "loop:completed": "a24573fb54a0",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/idle_after_nothing_min": "e6c3dd630428",
     "loop:controller/migrated_from": "a8c11ef3116b",
@@ -96317,11 +96350,11 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "caaaeb3f9199",
+    "loop:last_verified_action": "40dc6b7071d3",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "33a667255753",
-    "loop:owner_decisions": "10561263637f",
+    "loop:owner_decisions": "9fa7ed2b25de",
     "loop:owner_review_needed": "5ec9090a86db",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
@@ -96361,7 +96394,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "ba8eaf76e994",
+    "loop:queue": "2ba78e606d62",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -96370,50 +96403,21 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-31T18:49Z",
+   "since_utc": "2026-12-31T19:49Z",
    "moved": [
     "cloud.json",
+    "growth.json",
+    "loop:completed",
+    "loop:last_verified_action",
     "loop:owner_decisions",
     "loop:queue",
+    "operator",
+    "proposals",
     "state.json"
    ],
-   "lanes_empty": {
-    "demand": "2026-12-31T18:49Z",
-    "technical": "2026-12-31T18:49Z"
-   },
-   "stop": {
-    "run": "cse_014eaiSasgLKpxVkWfnpYqQb",
-    "utc": "2026-12-31T18:50Z",
-    "day": "2026-12-31",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, TITLES-QUERY-WORDS and PAYER-PAGES wait on a Search Console read whose period ends after 27 Dec; HOME-CARE-STATE-LIST is dated on or after 1 Jan 2027."
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "The stock's first day to fill is 4 Jan 2027 and the owner's rule forbids adding to an outlet before it is needed; more items now would only sit."
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "The assumptions sprint this session found no new play; the remaining lens (assets) has no new evidence since its last look, and today's sessions have already run the lab."
-     },
-     "planning": {
-      "basis": "low-value",
-      "why": "Demand and technical planned with 0 this session on real evidence; build, publish, search and conversion were planned earlier today and hold unshipped PRs waiting for the next daily cut."
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "New backlog items would rest on the same Search Console read of 30 Dec that every lane has already used; the next read is the new evidence."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the local result needs the Evanston pages to rank on page one for the 16 Evanston queries (444 impressions a month at position 72 today); that is crawl time for pages live since 28 Dec, not more work from the worker today.",
-     "next_best": "At the next Search Console read: compare the new town, directory and record pages and ask for query-page pairs for the Evanston memory care queries.",
-     "worthwhile_when": "A Search Console read whose period ends after 27 Dec, 1 Jan 2027 for the IDPH home services page, or Joseph's decision on ACQ-2100."
-    }
-   },
-   "epoch": 53
+   "lanes_empty": {},
+   "stop": null,
+   "epoch": 54
   }
  },
  "owner_decisions": [
