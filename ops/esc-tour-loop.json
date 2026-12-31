@@ -788,6 +788,25 @@
    "not_before_utc": "2026-12-31T16:00Z",
    "waiting_for": "#621 merged into main",
    "found_utc": "2026-12-30T20:58Z"
+  },
+  {
+   "id": "ACQ-2086",
+   "task": "RESIDENTS' GROUPS FOR THE TOWNS WITHOUT ONE ON FILE. state.json venues (34) holds no residents' group of one town for Lincolnwood, Lake Bluff, Kenilworth, Bannockburn or Northfield, and none for Highwood alone. From public search results and each group's public About page only (no join, no request, no message, no account): for each of those towns, the Facebook groups of residents of that town in Illinois (not a namesake elsewhere), with the group id or address, members as shown, whether it is public or private, whether it asks membership questions where the page shows it, and its posted rules on promotion or links. Verdict per group: candidate (residents of one town, no rule against a link to a free local resource), skip with the reason. Record the candidates in growth.json fb_group_candidates (names of groups and ids only, never a member's name) for the supervising session, which joins and posts.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:residents-groups-missing-towns-20261231",
+   "evidence": "ops/state.json venues read 31 Dec 2026 (34 venues; none for the five towns named); private row recB70qRSswQruYj6 point 2 (more residents' groups to be looked for; residents' groups of one town first); state.json due.post_next of 30 Dec (next posts limited by open groups: 2 Jan, 4 Jan).",
+   "expected_tour_acquisition_value": "Group posts are the channel that produced the first family requests; the pace of two a day is limited by open groups, so each new candidate group adds posting days that reach choosing families in a town the guide covers.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each of the five towns and Highwood has candidate groups or a stated none-found with the searches made; candidates are in growth.json fb_group_candidates",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-31T00:48Z"
   }
  ],
  "completed": [
@@ -54938,7 +54957,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenf5A9pne1Z16T9ws",
-   "utc": "2026-12-31T00:47Z",
+   "utc": "2026-12-31T00:48Z",
    "since_utc": "2026-12-31T00:42Z",
    "stock_ready_start": 102,
    "deliverables": [
@@ -54948,10 +54967,14 @@
    ],
    "time_s": {
     "tasks": 279,
-    "planning": 62
+    "planning": 136
    },
-   "mark_utc": "2026-12-31T00:47:41Z",
-   "productive_min": 1
+   "mark_utc": "2026-12-31T00:48:55Z",
+   "productive_min": 1,
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-31T00:48Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
@@ -68620,9 +68643,9 @@
     "open_prs": [],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T15:14Z",
-    "last_plan_result": "30 Dec 15:5xZ: read the lane's 20 map items and channel_yield, and ledger FB-LINK-POSTS (exhausted-market; posts already stocked day by day to 5 Jan), D13 (post-holiday inquiry peak, already ready for the operator; the 14:53Z calendar lens of today found the dated moments to 31 Jan covered). D2/D8/…",
-    "last_plan_run": "cse_014eaiScJe3pzCXA4mDWpdPC"
+    "last_planned_utc": "2026-12-31T00:48Z",
+    "last_plan_result": "31 Dec 00:5xZ: read state.json venues (34), due.post_next (pace of two group posts a day from 30 Dec, next posts limited by open groups) and growth.json post stock (25 ready, mostly in January). Passed: residents' groups for the five towns with none on file (ACQ-2086). Not added: more post texts (t…",
+    "last_plan_run": "cse_014eaiSenf5A9pne1Z16T9ws"
    },
    {
     "id": "partnerships",
@@ -69099,6 +69122,7 @@
    }
   ],
   "log": [
+   "2026-12-31T00:48Z distribution +1: 31 Dec 00:5xZ: read state.json venues (34), due.post_next (pace of two group posts a day from 30 Dec, next posts limited by open groups) and growth.json post s…",
    "2026-12-30T22:47Z conversion +0: 30 Dec 22:47Z: new evidence since the 17:50Z plan (cloud.json, the supervising session's one read of 30 Dec, 06:00Z-22:10Z): 16 openings of /help/, 3 forms started, 2 saved (1 family, 1 professional). Both were answered; the one change they showed (the note's question choices and the top range) is task ACQ-2081, worked this session on #621. Two saves from one day's openings is too few to judge any step of the page; nothing else passes the gate.",
    "2026-12-30T22:47Z search +0: 30 Dec 22:47Z: the only Search Console read is the same one planned at 19:25Z and 20:39Z (period 30 Nov-27 Dec, read 18:41Z). Rechecked its choosing searches: …",
    "2026-12-30T20:39Z search +1: Search Console read of 30 Dec (period 30 Nov-27 Dec). Passed: 'pending hfs' (26 showings, position 5.7, 0 clicks) on a page whose title leaves out HFS (ACQ-207…",
@@ -69137,8 +69161,7 @@
    "2026-12-29T16:16Z demand +0: 29 Dec: the choosing searches in the Search Console payload (23 Nov-20 Dec: assisted living cost, memory care, nursing homes, CCRC/life care in Evanston; memor…",
    "2026-12-29T16:16Z publish +0: 29 Dec: 21 review packets marked publish-ready whose slug is not in main's build-guides.py: all are pages that name communities (held for owner line D, ACQ-143…",
    "2026-12-29T15:41Z conversion +0: Looked at the lane's evidence on 29 Dec 15:4xZ: scoreboard 28 days to 29 Dec (5 tour-form views, 4 assessment starts, 0 inquiries) and the first read of the re…",
-   "2026-12-29T13:28Z distribution +0: Lane evidence: the six groups used up (ledger FB-LINK-POSTS), stock stocked to 5 Jan, and every new text for the request page is ACQ-1959 and ACQ-1990, both wa…",
-   "2026-12-29T13:28Z search +0: Crawled all 198 sitemap URLs at 13:3xZ: every page 200 with one h1, a title, a description (privacy.html none, site-wide file) and a self canonical; no broken …"
+   "2026-12-29T13:28Z distribution +0: Lane evidence: the six groups used up (ledger FB-LINK-POSTS), stock stocked to 5 Jan, and every new text for the request page is ACQ-1959 and ACQ-1990, both wa…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -94681,7 +94704,7 @@
    ]
   },
   "evidence": {
-   "fp": "9ba4742a38d4",
+   "fp": "9fc833914397",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -94694,11 +94717,11 @@
     "loopctl.py": "d54ede3108f3",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "e03df1beee72",
+    "state.json": "a4a756cd17b5",
     "tag_ledger.json": "436305b209f9",
     "certs": "945a536720c1",
     "improve": "1f2d6c46cf01",
-    "operator": "049af6a92130",
+    "operator": "2fcc72164f6e",
     "procedure": "1e3d363561f4",
     "proposals": "0ca0e2075db3",
     "research": "41ed74983fe1",
@@ -94709,7 +94732,7 @@
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "7d9fd285b17c",
+    "loop:completed": "086f15d8f363",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/migrated_from": "a8c11ef3116b",
     "loop:controller/package": "09b4e864c037",
@@ -94719,12 +94742,12 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "aa541d02b27e",
+    "loop:last_verified_action": "bd0333a21b1b",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "603ef725f905",
-    "loop:owner_decisions": "53cb565672fc",
-    "loop:owner_review_needed": "d9c790dc63a5",
+    "loop:owner_decisions": "b5303ff58144",
+    "loop:owner_review_needed": "07915ca92a78",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
     "loop:planner/budget_hours_per_day": "1574bddb75c7",
@@ -94763,7 +94786,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "37f5069b07aa",
+    "loop:queue": "fd3a71738280",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -94772,47 +94795,19 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-30T22:53Z",
+   "since_utc": "2026-12-31T00:48Z",
    "moved": [
     "loop:completed",
     "loop:last_verified_action",
+    "loop:owner_decisions",
+    "loop:owner_review_needed",
     "loop:queue",
-    "reviews"
+    "operator",
+    "state.json"
    ],
    "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSeF1p4orGeHpHfbmcf",
-    "utc": "2026-12-30T22:53Z",
-    "day": "2026-12-30",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "All nine executable plays name a dated trigger: a Search Console read whose period ends after 27 Dec (TOWN-PAGES, EASIER-LOCAL-SEARCHES), 4, 12, 22, 23 or 27 Jan, IDPH on or after 1 Jan, or 28 days after a merge. Today'…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "Its first day to fill is 31 Dec. The reassessment (row recxb0BJvVoGohsCK, point 8) names more first emails of the kinds sent as work that does not raise the odds (592 sends for 11 visits), so writing them tonight brings…"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "This session's sprint on the lens assumptions was a real look at CareScout and A Place for Mom for Evanston. The belief holds and nothing was worth building. The next lens (assets) has no new evidence since its last loo…"
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "Search and conversion were planned here with 0 added. Build, publish, demand and technical were planned 17:06Z to 17:54Z today on the same records, and no read, merge or reply has arrived since that could change their c…"
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "The 13 areas of the owner's list are all investigated, the frontier is not due, and the sweep holds no angle. A new backlog needs a new read (Search Console after 27 Dec, or the next /help/ counts)."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the requests means about 160 openings of /help/ a day instead of 16. Only the channels in private row recczAAau8nywkepd (part P4) or the place and town pages reaching the first results page (a read after 27 Jan) could give that. Neither moves through worker work tonight.",
-     "next_best": "The next best is to read the first Search Console period after 27 Dec for the 28-30 Dec pages, and the next day's /help/ counts. Both arrive with the next Make read and the supervising session's day block.",
-     "worthwhile_when": "Work is worthwhile again when a Search Console read with a period ending after 27 Dec arrives, a reply or request comes in, a decision in private row recxb0BJvVoGohsCK is recorded, or 31 Dec 12:00Z opens the stock day."
-    }
-   },
-   "epoch": 36
+   "stop": null,
+   "epoch": 37
   }
  },
  "owner_decisions": [
