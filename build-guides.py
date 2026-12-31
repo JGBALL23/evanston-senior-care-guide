@@ -9163,7 +9163,13 @@ GUIDES = [
         # of 25 Nov shows this page for "va caregiver program", "va comprehensive
         # assistance for family caregivers" and "va family caregiver program"
         # (84 impressions, position 51, 0 clicks); the title named no program.
-        "title": "VA Caregiver Programs: PCAFC Stipend and Caregiver Support",
+        # Search title, second change (ESCG worker ACQ-492, 30 Dec 2026): Make's
+        # Search Console read of 30 Dec (30 Nov-27 Dec) shows the page 392 times
+        # at position 55.2 with 0 clicks after the first change; searches use the
+        # program's words ("va comprehensive assistance for family caregivers" 13
+        # impressions, position 41.0). The program's words now stand before the
+        # acronym; VA's full name adds "Program of", which the 70-character cap leaves out.
+        "title": "VA Comprehensive Assistance for Family Caregivers (PCAFC) Stipend",
         "h1": "Can a family caregiver get paid by the VA to care for a veteran at home?",
         "desc": ("Who qualifies for the stipend of VA's Program of Comprehensive "
                  "Assistance for Family Caregivers (PCAFC), and the VA caregiver "
