@@ -54022,10 +54022,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-31T08:58Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read=2026-12-30T18:41Z)",
-  "picked": "none (outside the operating window only the monitoring pass runs)",
-  "why": "Worked: night-watch monitoring pass (site 4/4 200, 0 tour or help requests, 0 new org replies, no merges); stopped: time (operating window closed until 12:00Z); resume: window opens 2026-12-31T12:00Z"
+  "utc": "2026-12-31T12:42Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (with a Search Console read of 30 Dec, period 30 Nov-27 Dec)",
+  "picked": "ACQ-2049 waiting_on_data (re-read 4 Jan); ACQ-2091 blocked (reader reopened); ACQ-2092 done",
+  "why": "Worked: ported help-note example G to #621 (reader reopened: 92-word cap, decision needed), 4 adviser first emails, form test read (long 2/8, short 0/18); addendum of 28 Nov 21:36Z ignored where it says deploy/publish; stopped: no-worthwhile-work; resume: package cut 14:00Z"
  },
  "last_verified_action": "ACQ-2092 done 2026-12-31T12:38Z: (1) NUMBERS (growth.json items, both mailboxes searched 31 Dec, counts only; verified unless marked): practices of this kind written to since 8 Dec: about 36 (…",
  "last_stop": {
@@ -55149,28 +55149,230 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbtUzJaXNYz5dLyRPX",
-   "utc": "2026-12-31T12:41Z",
-   "since_utc": "2026-12-31T12:11Z",
-   "stock_ready_start": 112,
-   "time_s": {
-    "tasks": 275,
-    "stock": 1383,
-    "planning": 136,
-    "lab: nothing found": 52
-   },
-   "mark_utc": "2026-12-31T12:41:46Z",
-   "stock_ready_last": 116,
-   "deliverables": [
-    "stock:financial and tax +4 (ready 116 of 384)",
-    "email_draft:ops/proposals/help-first-advisers-2026-12-31.md"
-   ],
-   "productive_min": 3
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbtUzJaXNYz5dLyRPX",
+    "start_utc": "2026-12-31T12:11Z",
+    "end_utc": "2026-12-31T12:42Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (with a Search Console read of 30 Dec, period 30 Nov-27 Dec)",
+    "time_by_kind": {
+     "tasks": 5,
+     "stock": 23,
+     "planning": 2,
+     "lab: nothing found": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 73,
+     "chars": 173921,
+     "status_calls": 2,
+     "status_chars": 45616,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 3
+    },
+    "refused_by": {
+     "start (annex not read)": 2,
+     "close: THIS CLOSE STILL NEEDS WHAT IS LISTED": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 29702
+    },
+    "outcome": "Worked: ported help-note example G to #621 (reader reopened: 92-word cap, decision needed), 4 adviser first emails, form test read (long 2/8, short 0/18); addendum of 28 Nov 21:36Z ignored where it says deploy/publish; stopped: no-worthwhile-work; resume: package cut 14:00Z",
+    "done": 2,
+    "changed": 8,
+    "tasks": "ACQ-2049 waiting_on_data (re-read 4 Jan); ACQ-2091 blocked (reader reopened); ACQ-2092 done",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-31T13:38Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 0.5,
+    "budget_used_hours_7d": 19.5,
+    "productive_min": 3,
+    "deliverables": [
+     "stock:financial and tax +4 (ready 116 of 384)",
+     "email_draft:ops/proposals/help-first-advisers-2026-12-31.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "Demand is the constraint: 303 qualified visitors in 28 days, 5 tour-form views, 0 tour inquiries; since 29 Dec the request page brought 3 families (all from group posts) and 1 professional's request. This session weighed more first emails to advisers (the pool near Evanston gave 4 practices in 44 domains), new pages from the 30 Dec Search Console read (every query with impressions is covered or waits for a later read), more links to /help/ (already 3-4 on each top guide) and the form test (read: long form 2 of 8, short 0 of 18), and chose to record the read and set the email order rather than build more of the same.",
+     "open": {
+      "play": {
+       "basis": "external-event",
+       "why": "Every play the worker can execute waits for a dated read: TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES need a Search Console read whose period ends after 27 Dec; WHO-HELPS-CHOOSE after 4 Jan; HOME-CARE-STATE-LIST on …"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "31 Dec holds about 90 ready items and the classes left have answered least (home care, home health 0 in 14+); the advisers' pool gave 4 in 44 domains today. More of the same text adds sends, not answers; the next lever …"
+      },
+      "project discovery": {
+       "basis": "needs-evidence",
+       "why": "The experiments lens was read today (form test); its next read is 11 Jan when the 30 Dec to 8 Jan sends have had time to answer. The competitors lens is next and is left for a session with fresh context."
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "Search and conversion were planned today with the 30 Dec Search Console rows: every candidate was already covered, queued or waiting for a later read; build, technical and conversion were planned 11 hours ago with 4 liv…"
+      },
+      "backlog discovery": {
+       "basis": "external-event",
+       "why": "Draft-review and publish-ready found nothing new (the one drafts page is in #384, excluded); the daily package cut opens at 14:00Z and the merges of #602, #618-#621 are the supervising session's at its 15:10Z block."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the family requests would take ten times the readers of the request page where families already are: group posts in more of the 17 towns' residents' groups (the operator's pace and the admins' approvals hold that), and pages that rank for local choosing searches (positions 70-85 today; only time and recrawls…",
+      "next_best": "Professionals whose clients pay for care: send the long-form follow-ups first and read which classes act, so that the next first emails go only where the form works.",
+      "worthwhile_when": "A Search Console read with a period ending after 27 Dec, the 11 Jan read of the form test, an answer from a professional, or the supervising session's decision on ACQ-2091."
+     }
+    },
+    "lean": {
+     "first_status": true,
+     "first_status_chars": 40829,
+     "parts": [
+      "constraint",
+      "fallback",
+      "lab",
+      "lessons",
+      "methods",
+      "rules",
+      "stock",
+      "strategy"
+     ],
+     "records_moved": [
+      "cloud.json",
+      "loop:owner_review_needed",
+      "loop:queue",
+      "operator",
+      "state.json"
+     ],
+     "stop_by_reference": false,
+     "by_cmd": {
+      "status": [
+       2,
+       45616
+      ],
+      "constraint": [
+       1,
+       28749
+      ],
+      "show": [
+       8,
+       19977
+      ],
+      "part stock": [
+       1,
+       13633
+      ],
+      "annex build": [
+       1,
+       12790
+      ],
+      "part lab": [
+       1,
+       10663
+      ],
+      "pool-check": [
+       6,
+       7631
+      ],
+      "annex review": [
+       1,
+       7486
+      ],
+      "annex keep": [
+       1,
+       5912
+      ],
+      "close": [
+       1,
+       4626
+      ]
+     }
+    },
+    "considered": "recheck ACQ-2049 (no following license); ACQ-2091 built and read by an independent agent (reopened); ACQ-2092 (44 domains screened, 4 pass); sweeps operator-next +0, draft-review +0, publish-ready +0; plan search +0, conversion +0; lab experiments (form test read); plays all wait on dated reads; stock classes left answered least",
+    "resume_when": "the daily package cut at 14:00Z, a Search Console read with a period ending after 27 Dec, an answer from a professional, or the supervising session's decision on ACQ-2091",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-31T12:42Z",
+      "run": "cse_014eaiSbtUzJaXNYz5dLyRPX",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "experiments",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "competitors"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 112,
+     "ready_end": 116,
+     "target": 384,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 4,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: LOCAL-INTENT, next step: Worker: #591 is live (merged 30 Dec 2026 00:30Z, deployed 01:32Z: 8 town pages and 16 record pages, all answering 200 in the sitemap crawl of 30 Dec). At the first Searc…",
+     "play: ANSWER-ENGINES, next step: Worker: #592 is live (/llms.txt answered 200 on 29 Dec 2026). PR #602 (30 Dec, reader-verified) adds the eight town pages live since #591 to /llms.txt and corrects their…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: TITLES-QUERY-WORDS, next step: Worker: at the first Make Search Console read whose period ends on or after 22 Jan 2027, read the twelve pages' clicks and positions against the baselines in 'tried'. Un…",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: new rows need a new source: choosing results pages, or the Search Console read on or after 23 Jan 2027 (the read that judges the rows of 24 to 26 Dec). Done befo…",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "operator stock: short by 269 (first day to fill: 2026-12-31)",
+     "project discovery: lens competitors",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdeqWDiVVxCDRkJ1GF",
     "start_utc": "2026-12-31T08:57Z",
@@ -68642,148 +68844,35 @@
      "sweep angles: asset-gaps, draft-review, live-accuracy, operator-next, publish-ready"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdMR1d39zc8BJDZtYD",
-    "start_utc": "2026-12-28T12:12Z",
-    "end_utc": "2026-12-28T12:48Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read=2026-12-23T18:56Z)",
-    "time_by_kind": {
-     "tasks": 36,
-     "close": 1
-    },
-    "helper": {
-     "calls": 27,
-     "chars": 107055,
-     "status_calls": 1,
-     "status_chars": 61195,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "update: This repository can be read by anyone": 1,
-     "close: CONTEXT FULL AFTER 36 MINUTES Say in": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 26019
-    },
-    "outcome": "Worked: #580 release check PASS at 661b1314e24b (taken out of the package exclusions); second readings for #581 entered (48c4692, faf8b6e), gate red on 3 entries for the audit session; stopped: context-full; resume: next session",
-    "done": 2,
-    "changed": 3,
-    "tasks": "ACQ-1951 done; ACQ-1950 done; ACQ-1955 part A done, part B ready; ACQ-515 recheck postponed to 2027-01-04",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-28T14:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 0.6,
-    "budget_used_hours_7d": 33.0,
-    "productive_min": 35,
-    "deliverables": [
-     "verification:ops/reviews/evanston-directory-580.md",
-     "verification:48c4692"
-    ],
-    "stop_reason": "context-full",
-    "class": "continuing",
-    "stop": null,
-    "considered": "filled by: the 60,000-character first status print read whole; the fire payload's Search Console rows (about 20,000 characters); the full procedure row and two private form rows; four sub-agent reports (about 4,500 characters each) and two private result rows sent in full (about 13,000 characters each, echoed back by the tool); many raw State lookup page dumps and the full data file of #581 printed. ACQ-1951 (done, PASS); ACQ-1950 and ACQ-1955 part A (done, entered on the branch of #581); ACQ-1957 not taken: this session made both second readings, so it needs a reader that made neither, and its gate still fails on 3 entries (Covenant own site, Montclair, Belmont) that the audit session must…",
-    "resume_when": "now: the next session takes the daily package cut at 14:00Z (with #580 now included) and the ready tasks; ACQ-1957 once the audit session settles the 3 unmarked entries of #581",
-    "sweep_due_left": [
-     "asset-gaps",
-     "draft-review",
-     "live-accuracy",
-     "operator-next",
-     "publish-ready"
-    ],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "open-field"
-     ],
-     "waiting_for": "a project step is due: develop what exists before looking for more"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 65,
-     "ready_end": 65,
-     "target": 207,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
-     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
-     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: (1) the readers' new recommended addition on dementia-behavior-assisted-living-illinois (405 ILCS 5/3-601(b)3: litigation with the respondent; why another petiti…",
-     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
-     "ready tasks: ACQ-1955, ACQ-1957, ACQ-1926, ACQ-1949, ACQ-1952, ACQ-1956",
-     "operator stock: short by 146 (first day to fill: 2026-12-28)",
-     "project steps: PJ05",
-     "sweep angles: asset-gaps, draft-review, live-accuracy, operator-next, publish-ready"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-31T08:58Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-31T12:42Z",
+   "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-31T09:33Z",
-     "what": "sweep angle operator-next"
-    },
-    {
-     "utc": "2026-12-31T12:00Z",
-     "what": "ACQ-2049"
-    },
-    {
-     "utc": "2026-12-31T12:00Z",
-     "what": "operating window opens"
-    },
-    {
-     "utc": "2026-12-31T12:47Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-31T12:47Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-12-31T13:38Z",
      "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-31T13:39Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-31T14:00Z",
+     "what": "ACQ-1969"
+    },
+    {
+     "utc": "2026-12-31T14:00Z",
+     "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-31T15:00Z",
+     "what": "ACQ-810"
+    },
+    {
+     "utc": "2026-12-31T15:00Z",
+     "what": "ACQ-1819"
     }
    ]
   },
@@ -95534,7 +95623,38 @@
     "search": "2026-12-31T12:40Z",
     "conversion": "2026-12-31T12:40Z"
    },
-   "stop": null,
+   "stop": {
+    "run": "cse_014eaiSbtUzJaXNYz5dLyRPX",
+    "utc": "2026-12-31T12:42Z",
+    "day": "2026-12-31",
+    "open": {
+     "play": {
+      "basis": "external-event",
+      "why": "Every play the worker can execute waits for a dated read: TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES need a Search Console read whose period ends after 27 Dec; WHO-HELPS-CHOOSE after 4 Jan; HOME-CARE-STATE-LIST on …"
+     },
+     "operator stock": {
+      "basis": "low-value",
+      "why": "31 Dec holds about 90 ready items and the classes left have answered least (home care, home health 0 in 14+); the advisers' pool gave 4 in 44 domains today. More of the same text adds sends, not answers; the next lever …"
+     },
+     "project discovery": {
+      "basis": "needs-evidence",
+      "why": "The experiments lens was read today (form test); its next read is 11 Jan when the 30 Dec to 8 Jan sends have had time to answer. The competitors lens is next and is left for a session with fresh context."
+     },
+     "planning": {
+      "basis": "low-value",
+      "why": "Search and conversion were planned today with the 30 Dec Search Console rows: every candidate was already covered, queued or waiting for a later read; build, technical and conversion were planned 11 hours ago with 4 liv…"
+     },
+     "backlog discovery": {
+      "basis": "external-event",
+      "why": "Draft-review and publish-ready found nothing new (the one drafts page is in #384, excluded); the daily package cut opens at 14:00Z and the merges of #602, #618-#621 are the supervising session's at its 15:10Z block."
+     }
+    },
+    "constraint": {
+     "ten_times": "Ten times the family requests would take ten times the readers of the request page where families already are: group posts in more of the 17 towns' residents' groups (the operator's pace and the admins' approvals hold that), and pages that rank for local choosing searches (positions 70-85 today; only time and recrawls…",
+     "next_best": "Professionals whose clients pay for care: send the long-form follow-ups first and read which classes act, so that the next first emails go only where the form works.",
+     "worthwhile_when": "A Search Console read with a period ending after 27 Dec, the 11 Jan read of the form test, an answer from a professional, or the supervising session's decision on ACQ-2091."
+    }
+   },
    "epoch": 45
   }
  },
@@ -98606,5 +98726,5 @@
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
   "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
  },
- "next_discovery": "Next: monitor 08:30Z; operating window opens 12:00Z, package cut 14:00Z. Two help-request copies due end of 31 Dec Chicago (alerted); 2 org replies wait for the supervising session."
+ "next_discovery": "Next due: the daily package cut at 14:00Z (#621 with ACQ-2091 commit 3e4cbf1, blocked on the 92-word decision), ACQ-2049 re-read 4 Jan, the form-test read 11 Jan. Waits on Joseph: the meeting invitation from the financial firm of em-help-123009 (his time), and the lettered lines already on his board."
 }
