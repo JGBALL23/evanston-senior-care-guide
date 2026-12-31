@@ -55459,9 +55459,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdNVFaCqx5LoreSAEj",
-   "utc": "2026-12-31T19:52Z",
+   "utc": "2026-12-31T19:54Z",
    "since_utc": "2026-12-31T19:52Z",
-   "stock_ready_start": 136
+   "stock_ready_start": 136,
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-31T19:54Z"
+   },
+   "time_s": {
+    "planning": 125
+   },
+   "mark_utc": "2026-12-31T19:54:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -70004,10 +70012,10 @@
     ],
     "owner_open": 21,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T01:46Z",
-    "last_plan_result": "31 Dec 02:3xZ: evidence = the asset-gaps sweep of this session (Search Console read of 30 Dec matched to live pages; the Medicare and assisted living cluster served by a title-tuned live page read 22 Jan; responsible party served by a live section), the seekers look (no dated local need without a p…",
+    "last_planned_utc": "2026-12-31T19:54Z",
+    "last_plan_result": "31 Dec 20:0xZ: records unchanged since 19:51Z; build lane last planned 01:46Z with 4 live tasks and 4 unshipped PRs (518,560,617,621). Publish-ready review packets checked against a fresh clone of main: the not-on-main ones are PR packets already in the package or held (e.g. #546 front door), no ne…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSf11E7XnRa6mR5ATwY"
+    "last_plan_run": "cse_014eaiSdNVFaCqx5LoreSAEj"
    },
    {
     "id": "publish",
@@ -70024,11 +70032,11 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T17:06Z",
-    "last_plan_result": "30 Dec 17:2xZ: compared drafts _dist/guides (190 slugs) with main (189): the one drafts-only page is licensed-assisted-living-near-evanston-idph-list (packet publish-ready 17 Dec), already in open PR #384 held for owner line D, and its 17 Dec facts are now overtaken by the town and record pages liv…",
+    "last_planned_utc": "2026-12-31T19:54Z",
+    "last_plan_result": "31 Dec 20:0xZ: publish lane has #623 in today's package (owner_wip 1); no publish-ready guide packet that is neither on main nor in an open PR; a second stacked publish PR would duplicate #623. Nothing passes.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSexccQhyHZkE3bXGvq"
+    "last_plan_run": "cse_014eaiSdNVFaCqx5LoreSAEj"
    },
    {
     "id": "demand",
@@ -70600,6 +70608,8 @@
    }
   ],
   "log": [
+   "2026-12-31T19:54Z publish +0: 31 Dec 20:0xZ: publish lane has #623 in today's package (owner_wip 1); no publish-ready guide packet that is neither on main nor in an open PR; a second stacke…",
+   "2026-12-31T19:54Z build +0: 31 Dec 20:0xZ: records unchanged since 19:51Z; build lane last planned 01:46Z with 4 live tasks and 4 unshipped PRs (518,560,617,621). Publish-ready review pac…",
    "2026-12-31T19:49Z partnerships +1: Looked at today's event research (ACQ-2102) and the nonprofit yes of 31 Dec: one task for the three senior-service calendars that could not be read; other even…",
    "2026-12-31T18:49Z technical +0: 31 Dec crawl of the live site: all 226 sitemap URLs answer 200; all 247 distinct internal links found on those pages answer 200. No broken page or link, so no …",
    "2026-12-31T18:49Z demand +0: Same evidence as the demand-questions sweep of 31 Dec: 40 Search Console queries all have a guide or DEMAND entry; one public search gave no family question; 2…",
@@ -70637,9 +70647,7 @@
    "2026-12-30T01:49Z search +1: 30 Dec 01:4xZ: crawl of the live sitemap (224 URLs, all 200, canonical and h1 correct; long titles are front-loaded and not a defect); the 8 town pages live si…",
    "2026-12-30T00:02Z distribution +0: Distribution: posts stocked day by day to 5 Jan (FB-LINK-POSTS), 37 em-help follow-ups for 30 Dec and 4 Jan, PR #597 waiting for the cut; the funnel read (veri…",
    "2026-12-30T00:02Z search +0: Search Console read of 23 Dec (period 23 Nov-20 Dec, the payload of this run) re-read: the local-intent cluster (assisted living / memory care / nursing homes …",
-   "2026-12-29T22:53Z build +0: 29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 2…",
-   "2026-12-29T22:53Z demand +0: 29 Dec 22:5xZ: Search Console payload (period 23 Nov to 20 Dec, read 23 Dec) holds no query newer than the read on file; its uncovered statewide queries (benef…",
-   "2026-12-29T21:30Z distribution +0: 29 Dec 21:3xZ: new since 18:16Z only the 20:59Z monitor (1 org reply, answered by nfa-0102 draft) and #596 live; P3 sentence and em-help follow-ups already sto…"
+   "2026-12-29T22:53Z build +0: 29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 2…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -96436,7 +96444,10 @@
     "operator",
     "proposals"
    ],
-   "lanes_empty": {},
+   "lanes_empty": {
+    "build": "2026-12-31T19:54Z",
+    "publish": "2026-12-31T19:54Z"
+   },
    "stop": null,
    "epoch": 55
   }
