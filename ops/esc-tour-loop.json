@@ -788,6 +788,42 @@
    "not_before_utc": "2026-12-31T16:00Z",
    "waiting_for": "#621 merged into main",
    "found_utc": "2026-12-30T20:58Z"
+  },
+  {
+   "id": "ACQ-2088",
+   "task": "THREE OPENINGS OF THE SAME OFFER, EACH WITH ITS OWN ARRIVAL NOTE, so that requests can be counted by opening. The offer does not change: the request page, free, an email address only, passed to no community. OPENING A is the form in use (H5-RES: 'For <TOWN> families ... every State-licensed place that fits'). OPENING B starts from what places print as a price: the price page's own summary read on the day (how many of the places print a starting price for assisted living and for memory care, and the span), then the request page. OPENING C starts from the State's record (a visit count is not a score; the report is 'View 2567'), then the request page. For each opening: a text for a town's residents' group (the town in the first words, 110 words at most, the default line in the group form, the link last) and a caption for the guide's Page (the standard default line). Arrival notes: fb-res-<town3>-<a|b|c>-MMDD for a group, fb-page-<a|b|c>-MMDD for the Page. Every text passes disclosure_check; every figure is copied from the live page on the day and named with its read date; no community is named. Nothing is said about a rate before ten families have come through one opening (ops/cloud.json, scoreboard.help_by_source holds the counts).",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-offer-openings-20261231",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "ops/proposals/help-posts-that-worked-2026-12-30.md; ops/cloud.json scoreboard.help_by_source",
+   "expected_tour_acquisition_value": "Which opening brings a family to send a request, measured instead of assumed.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "ops/proposals/help-offer-openings-2026-12-31.md holds openings A, B and C for five towns and for the Page, each passing the checker, each figure with its read date",
+   "found_utc": "2026-12-31T01:10Z"
+  },
+  {
+   "id": "ACQ-2089",
+   "task": "BATCH 2 FOR THE GUIDE'S FACEBOOK PAGE, in the look of ops/proposals/fb-page-system-2026-12-31/ (read its README first; run gen.py and render.cjs as they are before changing anything). WANTED: (1) THE SHORT VIDEO of the storyboard (the five Reel cards; about 15 seconds, 1080x1920, text on screen only, no voice, no face, no music): an mp4 made from the same frames with plain moves (a number counts up, a line rises), or the frames and the command that makes it. (2) ONE CAROUSEL of five to seven slides from one of the guide's own sourced pages; first choice: what the State licenses as assisted living, shared housing and sheltered care, and what is not on that list (the price page's paragraph 'On the list', the Evanston directory). (3) TWO STORY CARDS, each with a caption: a situation many families meet, told in the second person; never an invented person, quote, review or result presented as real, never a real family's details; each ends in one useful step and the page of the guide that holds it. The README's rules hold for every card. OUTPUT under ops/proposals/fb-page-batch2-2026-12-31/: the cards as PNG at exact size, a caption file for each post, the mp4 or the frames with the command. The operator posts; no session posts on the Page.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "fb-page-batch2-20261231",
+   "priority": 2,
+   "status": "ready",
+   "evidence": "ops/proposals/fb-page-system-2026-12-31/README.md",
+   "expected_tour_acquisition_value": "Cards and a short video for the Page that are ready to post, each fact checked against the live page.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "the folder holds the video (or frames and command), the carousel's slides, two story cards and a caption for each; a reader that made none of it has compared every figure and sentence of fact with the live page and says so in the result",
+   "found_utc": "2026-12-31T01:10Z"
   }
  ],
  "completed": [
@@ -53913,9 +53949,7 @@
   "H. MESSAGES TO OTHER SENIOR LIVING COMMUNITIES: none is sent until the exact words of a message have been released (private table, rows recPtNEVHQBZsCpJb and recSNqshsxI8U5qo6; ops/operator/disclosure-policy.md, section 0, point 6). Prepared and on hold: cc-1228r, cc-1228m, cc-1228t.",
   "I. THE SENTENCE THAT INVITES TO THE SIX QUESTIONS (24 Dec). On every guide it says what is not collected and never what the reader gets. Proposed: 'Which care fits? 6 questions — in two minutes you see which level fits, the answers that produced it, what is published about its cost and what to ask on a visit. No name, email or phone asked. Educational guidance, not a diagnosis.' Fact: 5 starts against 85 qualified visits in 28 days. It is yours because it is the assessment's own invitation and the reason is how few start (your word of 16 Dec). Cost: one string. Recommendation: yes. (What a guide ends with, by the reader's stage, is not held by that word and is in work.)",
   "J. ONE PREPARED PROPOSAL WAITS FOR YOUR YES (25 Dec; your words of 24 Dec: 'Prepare everything necessary to validate whether prospective customers are willing to pay.'). It is written out in the private table (rows of 25 Dec), with what only you can do before it could start; your reading of your employer's rules comes first. Nothing in it has been offered or sent to anyone, and nothing is until you say so.",
-  "K. A FACEBOOK GROUP'S PAID POSTING PLAN. The admin of a seven-town group answered the first email of 22 Dec (the answer sat in Spam until 30 Dec): a post with a link is allowed there only through the group's own paid plan. Held for the owner: what it is and the recommendation are in the private table (row rec81gcu8G3dEtPfH). No session agrees to anything, gives an address or pays.",
-  "ONLY YOU: what waits for the owner is on the board in the private table (row recsr89bUNCtV2g4X), most valuable first; the open point about the publish task is row rec63yKcyUK1Pxcz3. LIVE: package #596 since 2026-12-29T15:32Z (the request for help at /help/, the price page and its one-page sheet, the starting price on the four record pages, /llms.txt), and package #584 of 28 Dec. || FOR THE OPERATOR. EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). TOUR PATH: the marked end-to-end test of 9 Dec, 02:04Z to 02:06Z (arrival tag test-do-not-count; one submission named TEST-DO-NOT-CONTACT E2E-TEST, reference e8a32a23, stored and verified by the server, notification delivered at 02:06:15Z) is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. A marked test of that kind runs only when it is asked for (private table, the board). The parts of this line that were about the mail domain's set-up and about older open points are on the board since 2026-12-27T22:58Z.",
-  "L. THE GUIDE'S FACEBOOK PAGE. A first batch of posts is drawn (31 Dec 2026): a pinned introduction, two single posts, two carousels and a storyboard for a short video; each figure was read on the guide's own pages on 30 Dec. Nothing of it is posted. Needs owner approval; private table, row recB70qRSswQruYj6."
+  "ONLY YOU: what waits for the owner is on the board in the private table (row recsr89bUNCtV2g4X), most valuable first; the open point about the publish task is row rec63yKcyUK1Pxcz3. LIVE: package #596 since 2026-12-29T15:32Z (the request for help at /help/, the price page and its one-page sheet, the starting price on the four record pages, /llms.txt), and package #584 of 28 Dec. || FOR THE OPERATOR. EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). TOUR PATH: the marked end-to-end test of 9 Dec, 02:04Z to 02:06Z (arrival tag test-do-not-count; one submission named TEST-DO-NOT-CONTACT E2E-TEST, reference e8a32a23, stored and verified by the server, notification delivered at 02:06:15Z) is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. A marked test of that kind runs only when it is asked for (private table, the board). The parts of this line that were about the mail domain's set-up and about older open points are on the board since 2026-12-27T22:58Z."
  ],
  "hourly_backlog_policy": {
   "enabled": true,
@@ -96171,6 +96205,16 @@
    "note": "Not written in this repository: the private table 'Strategy (private)', row recB70qRSswQruYj6. Recorded here 2026-12-31T00:23Z.",
    "applied": {
     "supervising session": "2026-12-31T00:23Z: the row was written at 00:02Z on 31 Dec and read back equal to the message. Every session reads the row and its 'Next step' before a run. Since then: one more group post the same evening (fb-res-hpk-1230, with that group's admins); a first batch of posts for the guide's Facebook Page drawn and held (owner_review_needed, line L); three tasks for the worker (keys public-pages-study-request-journey-20261231, private-row-point5-research-20261231, disclosure-check-kind-page-20261231). No message went to anyone who asked for help before."
+   }
+  },
+  {
+   "utc": "2026-12-31T00:55Z",
+   "source": "the supervising chat (Wed 30 Dec 2026, 18:55 Chicago)",
+   "for": "worker, supervising session and audit session",
+   "recorded_by": "Claude, the supervising session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recHibG83to3rdEgD. Recorded here 2026-12-31T01:10Z.",
+   "applied": {
+    "supervising session": "2026-12-31T01:10Z: the row was written at 00:58Z and read back equal to the message. Every session reads the row and its 'Next step' before a run. Done since: the pinned introduction is on the guide's Facebook Page (posted about 01:03Z as the Page and pinned; nothing paid; the boost switch off). owner_review_needed lines L and K are closed by this entry. Counts by arrival note: ops/cloud.json, scoreboard.help_by_source. The Page's generator: ops/proposals/fb-page-system-2026-12-31/. Two tasks for the worker (keys help-offer-openings-20261231, fb-page-batch2-20261231). No message went to anyone who asked for help before."
    }
   }
  ],
