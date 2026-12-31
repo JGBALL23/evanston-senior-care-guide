@@ -788,6 +788,60 @@
    "not_before_utc": "2026-12-31T16:00Z",
    "waiting_for": "#621 merged into main",
    "found_utc": "2026-12-30T20:58Z"
+  },
+  {
+   "id": "ACQ-2083",
+   "task": "THE THREE SERVICES NAMED IN PRIVATE ROW recB70qRSswQruYj6 ('Next step', point 4), FROM THEIR PUBLIC PAGES AND PUBLIC REVIEWS ONLY. Start from the row that the task placement-agencies-public-study-20261230 wrote, if it is done, and add what is missing. For each service: what a family sees on the first screen and in the first answer, what it asks for and how fast it says it answers, and what families complain about in public reviews (the kinds of complaint and how often each recurs; no person named). Then, for each point, whether the guide's request page, its note and its list already do it better, as well, or worse. NO CONTACT with any of them: no form filled, no call, no message, no account. OUTPUT: (1) the findings in ONE row of the private table, never in the repository; (2) for each finding that a page of the guide can answer, a pull request or a task that holds the change itself (wording on /help/, the first screen of the home page, the first page of the list, the offer in posts), stated in technical terms without the comparison. A finding with no change that follows is one line in the row, not a document.",
+   "workstream": "acquisition",
+   "lane": "research",
+   "source": "followup",
+   "key": "public-pages-study-request-journey-20261231",
+   "priority": 2,
+   "status": "ready",
+   "evidence": "private row recB70qRSswQruYj6",
+   "expected_tour_acquisition_value": "What families are offered elsewhere and dislike there, turned into wording and pages of the guide.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "the private row's id is in the result; each change that follows is a pull request or a task named in the result",
+   "found_utc": "2026-12-31T00:23Z"
+  },
+  {
+   "id": "ACQ-2084",
+   "task": "RESEARCH FOR THE PRIVATE TABLE ONLY. The questions are listed in private row recB70qRSswQruYj6 ('Next step', point 5). Sources: public pages, published surveys, and State law and rules read at their own source; each answer is marked as read at the source, estimated, or not found. NOTHING of it is written in the repository or in a pull request: the task's result gives the id of the private row and nothing of its content. NO CONTACT with any provider or adviser; every hold stands.",
+   "workstream": "acquisition",
+   "lane": "research",
+   "source": "followup",
+   "key": "private-row-point5-research-20261231",
+   "priority": 2,
+   "status": "ready",
+   "evidence": "private row recB70qRSswQruYj6",
+   "expected_tour_acquisition_value": "Answers in the private table to the questions of the row named.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "one new private row holds the answers with their sources and marks; its id is in the result",
+   "found_utc": "2026-12-31T00:23Z"
+  },
+  {
+   "id": "ACQ-2085",
+   "task": "ops/operator/disclosure_check.py: A KIND 'page' FOR POSTS OF THE GUIDE'S OWN FACEBOOK PAGE. Today a caption written for the Page passes no kind: 'fb' asks for the first-person form of the default line (a member's post in a group), and 'form' and 'email' ask for a signature and an opt-out line. Kind 'page': the default line in its standard form, exactly once; every general-text check as it stands; no signature, no P.S., no opt-out line. Tests beside the existing ones. Nothing else changes.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "disclosure-check-kind-page-20261231",
+   "priority": 3,
+   "status": "ready",
+   "evidence": "ops/operator/disclosure_check.py, DEFAULT and DEFAULT_FB",
+   "expected_tour_acquisition_value": "Captions for the Page can be checked by the same tool as every other text.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "check --kind page passes a caption that ends with the standard default line; it fails one without the line, one that links the tour request, and one that carries the first-person form; the existing tests still pass",
+   "found_utc": "2026-12-31T00:23Z"
   }
  ],
  "completed": [
@@ -53782,7 +53836,8 @@
   "I. THE SENTENCE THAT INVITES TO THE SIX QUESTIONS (24 Dec). On every guide it says what is not collected and never what the reader gets. Proposed: 'Which care fits? 6 questions — in two minutes you see which level fits, the answers that produced it, what is published about its cost and what to ask on a visit. No name, email or phone asked. Educational guidance, not a diagnosis.' Fact: 5 starts against 85 qualified visits in 28 days. It is yours because it is the assessment's own invitation and the reason is how few start (your word of 16 Dec). Cost: one string. Recommendation: yes. (What a guide ends with, by the reader's stage, is not held by that word and is in work.)",
   "J. ONE PREPARED PROPOSAL WAITS FOR YOUR YES (25 Dec; your words of 24 Dec: 'Prepare everything necessary to validate whether prospective customers are willing to pay.'). It is written out in the private table (rows of 25 Dec), with what only you can do before it could start; your reading of your employer's rules comes first. Nothing in it has been offered or sent to anyone, and nothing is until you say so.",
   "K. A FACEBOOK GROUP'S PAID POSTING PLAN. The admin of a seven-town group answered the first email of 22 Dec (the answer sat in Spam until 30 Dec): a post with a link is allowed there only through the group's own paid plan. Held for the owner: what it is and the recommendation are in the private table (row rec81gcu8G3dEtPfH). No session agrees to anything, gives an address or pays.",
-  "ONLY YOU: what waits for the owner is on the board in the private table (row recsr89bUNCtV2g4X), most valuable first; the open point about the publish task is row rec63yKcyUK1Pxcz3. LIVE: package #596 since 2026-12-29T15:32Z (the request for help at /help/, the price page and its one-page sheet, the starting price on the four record pages, /llms.txt), and package #584 of 28 Dec. || FOR THE OPERATOR. EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). TOUR PATH: the marked end-to-end test of 9 Dec, 02:04Z to 02:06Z (arrival tag test-do-not-count; one submission named TEST-DO-NOT-CONTACT E2E-TEST, reference e8a32a23, stored and verified by the server, notification delivered at 02:06:15Z) is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. A marked test of that kind runs only when it is asked for (private table, the board). The parts of this line that were about the mail domain's set-up and about older open points are on the board since 2026-12-27T22:58Z."
+  "ONLY YOU: what waits for the owner is on the board in the private table (row recsr89bUNCtV2g4X), most valuable first; the open point about the publish task is row rec63yKcyUK1Pxcz3. LIVE: package #596 since 2026-12-29T15:32Z (the request for help at /help/, the price page and its one-page sheet, the starting price on the four record pages, /llms.txt), and package #584 of 28 Dec. || FOR THE OPERATOR. EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). TOUR PATH: the marked end-to-end test of 9 Dec, 02:04Z to 02:06Z (arrival tag test-do-not-count; one submission named TEST-DO-NOT-CONTACT E2E-TEST, reference e8a32a23, stored and verified by the server, notification delivered at 02:06:15Z) is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. A marked test of that kind runs only when it is asked for (private table, the board). The parts of this line that were about the mail domain's set-up and about older open points are on the board since 2026-12-27T22:58Z.",
+  "L. THE GUIDE'S FACEBOOK PAGE. A first batch of posts is drawn (31 Dec 2026): a pinned introduction, two single posts, two carousels and a storyboard for a short video; each figure was read on the guide's own pages on 30 Dec. Nothing of it is posted. Needs owner approval; private table, row recB70qRSswQruYj6."
  ],
  "hourly_backlog_policy": {
   "enabled": true,
@@ -95958,6 +96013,16 @@
    "note": "Not written in this repository: the private table 'Strategy (private)', row rec7sjNav8XuIhhCL. Recorded here 2026-12-30T20:00Z.",
    "applied": {
     "supervising session": "2026-12-30T20:00Z: the row was written at 19:57Z and read back equal to the message. The operator's note to a person who asked for help follows it since about 20:00Z: ops/proposals/help-note-v3-2026-12-30.md (the form, the rules, six examples, what was tested). The task with the key help-note-v3-20261230 carries the same form to the site's generator. No message went to anyone who asked before."
+   }
+  },
+  {
+   "utc": "2026-12-30T23:48Z",
+   "source": "the supervising chat (Wed 30 Dec 2026, 17:48 Chicago)",
+   "for": "worker, supervising session and audit session",
+   "recorded_by": "Claude, the supervising session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recB70qRSswQruYj6. Recorded here 2026-12-31T00:23Z.",
+   "applied": {
+    "supervising session": "2026-12-31T00:23Z: the row was written at 00:02Z on 31 Dec and read back equal to the message. Every session reads the row and its 'Next step' before a run. Since then: one more group post the same evening (fb-res-hpk-1230, with that group's admins); a first batch of posts for the guide's Facebook Page drawn and held (owner_review_needed, line L); three tasks for the worker (keys public-pages-study-request-journey-20261231, private-row-point5-research-20261231, disclosure-check-kind-page-20261231). No message went to anyone who asked for help before."
    }
   }
  ],
