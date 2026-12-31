@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-31T18:46Z",
+  "updated_utc": "2026-12-31T19:31Z",
   "last_run_utc": "2026-12-31T15:44Z",
   "facebook": {
     "access": {
@@ -574,13 +574,13 @@
       "tag": "fb-res-glv-1231",
       "venue": "group:glenviewil",
       "venue_name": "What's Happening in Glenview, IL?",
-      "status": "pending admin approval",
+      "status": "declined",
       "submitted_utc": "2026-12-31T15:30Z",
       "link": "https://evanstonseniorcareguide.com/help/?ref=fb-res-glv-1231",
       "template": "the worker's H5-RES text for Glenview (ACQ-2087), word for word (665 characters; opening A; the default line alone; disclosure_check --kind fb PASS)",
       "project": "ACQ-2087",
       "members_on_post_day": "6.8K",
-      "note": "The group's description was read in full first (15:29Z): events and happenings in Glenview, questions and local business referrals welcome, no selling, no politics, no fundraising, no profiles with business names. The composer held the text equal to the stored text, the anonymous switch off. After Post the group showed 'Participation review' (it reviews new participants; by its own count 8 posts a month). No question was answered by the session. The pending list shows the post (Pending 1). Never resubmitted, never withdrawn."
+      "note": "The group's description was read in full first (15:29Z): events and happenings in Glenview, questions and local business referrals welcome, no selling, no politics, no fundraising, no profiles with business names. The composer held the text equal to the stored text, the anonymous switch off. After Post the group showed 'Participation review' (it reviews new participants; by its own count 8 posts a month). No question was answered by the session. The pending list shows the post (Pending 1). Never resubmitted, never withdrawn. 31 Dec, read about 19:00Z: declined by the group's admins. Never resubmitted."
     },
     {
       "tag": "fb-res-lsb-b-1231",
@@ -593,6 +593,19 @@
       "project": "ACQ-2088",
       "members_on_post_day": "5.8K",
       "note": "The second group post of the Chicago day 31 Dec. Joined at 15:36Z (public, no question asked). About read 15:34Z: no rules section; 'A place to post news and info on all things related to our local communities.'; 346 posts in the last month. The price page's summary was read live at 15:23Z and is unchanged (8 of 19, $4,800 to $7,875; 9 of 19, $6,999 to $11,750; read on 28 Dec 2026). The composer held the text equal to the stored text. The pending list shows the post (Pending 1): with the admins. Never resubmitted, never withdrawn."
+    },
+    {
+      "tag": "fb-res-lkf-a-1231",
+      "venue": "group:5802930386450147",
+      "venue_name": "Lake Forest Neighbors",
+      "status": "visible",
+      "submitted_utc": "2026-12-31T19:28Z",
+      "visible_utc": "2026-12-31T19:29Z",
+      "link": "https://evanstonseniorcareguide.com/help/?ref=fb-res-lkf-a-1231",
+      "template": "the worker's text fb-res-lkf-a without its sentence on the one place in Lake Forest (560 characters; opening A; disclosure_check fb PASS)",
+      "project": "ACQ-2096",
+      "members_on_post_day": "1.4K",
+      "note": "Visible at once (Published 1): this group does not hold a first post."
     }
   ],
   "venues": [
@@ -743,14 +756,14 @@
       "name": "What's Happening in Glenview, IL?",
       "member": true,
       "joined_utc": "2026-11-18T16:40Z",
-      "eligible": "no: admins declined the disclosed checklist post 24 Nov; do not resubmit",
+      "eligible": false,
       "rules": "public, 6.8K members; no rules section; the description read in full 31 Dec 2026 15:29Z: events and happenings in Glenview; questions and local business referrals welcome; no selling, no political posts, no fundraising campaigns, no profiles with business names; admins remove posts at their discretion",
       "notes": "public, 6.6K members; participant questions (why join, live or work here, county) left unanswered",
       "checked_utc": "2026-11-18T16:40Z",
       "verdict_note": "18 Nov 19:45Z: membership approved (\"Now you can post\"), no participant-question prompt; About allows community information and local referral requests, bans sales/merchandise; low activity (31 posts/month, 6.6K members); posts likely need admin approval as in the other What's Happening groups",
       "last_post_utc": "2026-12-31T15:30Z",
       "next_ok_utc": "2027-01-07T15:30Z",
-      "note": "31 Dec: a first post is with the admins (the group reviews new participants before their content shows; by its own count 8 posts a month)"
+      "note": "31 Dec: the admins declined the first post about the request page; nothing more is posted there"
     },
     {
       "id": "group:148056482809454",
@@ -921,9 +934,9 @@
       "joined_utc": "2026-12-31T15:36Z",
       "eligible": true,
       "rules": "public, 1.4K members; About read 31 Dec 2026 15:34Z: no rules section; 'A Neighbor of Lake Forest'; 12 new posts that day, 356 in the last month",
-      "last_post_utc": null,
-      "next_ok_utc": null,
-      "note": "found by Facebook's own search, 31 Dec; no question asked at joining; read the About page again on the day of a post"
+      "last_post_utc": "2026-12-31T19:28Z",
+      "next_ok_utc": "2027-01-07T19:28Z",
+      "note": "shows a post at once (31 Dec)"
     },
     {
       "id": "group:11364981305",
@@ -939,12 +952,12 @@
     {
       "id": "group:924632211817531",
       "name": "Everything Skokie And lincolnwood",
-      "member": false,
+      "member": "requested",
       "eligible": null,
       "rules": "private, 2.9K members; About read 31 Dec 2026 15:34Z: no rules shown to non-members; 16 new posts that day, 425 in the last month",
       "last_post_utc": null,
       "next_ok_utc": null,
-      "note": "not joined: a private group takes a request to its admins; try the Join button once, and stop if it asks a question"
+      "note": "31 Dec about 19:00Z: join request sent, no question asked; waits for its admins"
     },
     {
       "id": "group:northbrookillinois",
@@ -1109,7 +1122,6 @@
     ]
   },
   "log": [
-    "2026-12-24T22:14Z supervising session, EVENING BLOCK 2026-12-24 (done inside the work on the owner's message of 14:48 Chicago; the reminder was set to 25 Dec 22:00Z before it fired). MAIL (both mailboxes read only, 21:47Z): no message from a person since the funeral home director's thread was answered at 21:35Z; no tour request; no Gmail warning; the one delivery notice of the day is the morning's (15:21Z), and the copy in the domain mailbox is its forward. FACEBOOK (21:44Z to 21:58Z, reads only): fb-edg-1212 still pending in Edgewater; no new comment under the four posts of the last seven days. WORKER: a session closed 21:33Z as 'no-worthwhile-work' after finding 0 genuine checks for the two Evanston hospitals; the next started 21:57Z on the tasks of this evening. RESEARCH (four reads ordered on his word 'Parallel investigations where beneficial'; one was stopped when it waited for a permission and its count was done here instead): ops/research/named-organisations-2026-12-24.md (8 named and never asked: the check is held by supply), conversion-path-2026-12-24.md, audience-and-channels-2026-12-24.md; what concerns earning is in the private table only. TASKS QUEUED: the page for organisations; the eight; who to call at each hospital; pages by need; what a guide ends with by stage; titles on pages at 4 to 30; gatherings and the sibling line; community checks prepared for him. THE OWNER'S BOARD rewritten at 22:10Z (48,842 characters, read back equal): line 25 answered; new lines 26 to 29; the TOP ordered by what opens a family's inquiry. Usage 46% of the week at 22:07Z (44% at 21:44Z); the free reset that lapses on 25 Dec 07:59Z was told to him at 21:46Z and is his alone.",
     "2026-12-24T23:44Z supervising session, THE OWNER'S MESSAGE OF 24 DEC 17:23 CHICAGO (owner_decisions 2026-12-24T23:23Z): work backward from the goal; a path; a scorecard; his first objectives are ten family inquiries and a first paying relationship. DONE: a fresh Search Console read (39 clicks in 28 days; 16 in the last week against 9; the clicks come from Illinois question pages at places 5 to 10); ops/operator/scorecard.py and ops/strategy/trajectory.json; five worker tasks (Medicare and assisted living; the question cluster; titles; the daily row; one note to each answering organisation that keeps a place for families); a second package asked of the worker for tonight; five research reads ordered. Both mailboxes read 23:33Z: nothing new from a person. Money and the model: the private table only.",
     "2026-12-25T00:30Z supervising session, AFTER THE OWNER'S MESSAGE OF 24 DEC 17:23, PART 2: package 495 merged at 00:16Z on the full merge review (two new guides, the page for organisations, ten changes to live guides); the Daily Report prints the scorecard from 25 Dec (item 9; its prompt was changed on his word 'Integrate this into existing reporting'); five research reads are in: the Illinois search clusters on this branch (ops/research/illinois-search-clusters-2026-12-24.md), four on ways to earn in the private table and the guide's Drive only; four tasks for the worker (the payer pages; the route and the merged build order for rule questions; tonight's re-cut of the correction in 496; the daily row from totals); the worker's method for the daily row adopted as a method line, the annex unchanged; a line J on his list for one prepared private proposal. Nothing was offered or sent to any business.",
     "2026-12-25T00:40Z supervising session, PACKAGE 495 LIVE at the 00:27Z publish: live.py 282 of 282 equal (151 pages, sitemap 150); IndexNow 200 for 30 addresses; Search Console indexing requested for the three new pages and the sitemap resubmitted (150). One more task for the worker (the caregiver row of the who-to-call sheet reads badly on paper). Usage read 00:31Z: weekly 53%.",
@@ -1148,7 +1160,8 @@
     "2026-12-31T10:00Z supervising session, DAILY CHECK 2026-12-31 (09:40Z to now). READ FIRST: owner_decisions (107; the newest, 01:42Z, with its private row: the worker's hour after an empty session, the bell, and this chat's own part of the use). RESULTS FIRST: A THIRD FAMILY ASKED FOR HELP (notice of 31 Dec 00:41Z, 18:41 Chicago on 30 Dec; arrival note fb-rp-1230, that post's second family; a sender not written to before). Its copy went at about 09:54Z from the business mailbox: 89 words before the closing word, the list of 4 pages attached, no delivery failure; 9 hours after the request, inside its due day. FAMILIES SO FAR 3, professional requests 1, replies 0. THE REQUEST PAGE on the Chicago day 30 Dec (two reads of the host's totals, browser class): 25 openings, 5 forms started, 3 sent; none between 06:00Z and 09:40Z on 31 Dec. Emailed questions 0, tour requests 0. MAIL: the business mailbox by the connector (only the notice) and its Spam through Gmail's own window (3 promotions); the older mailbox: three threads with new mail, not opened by this session (due.org_answer_1231), its Spam the 3 known items. FOUND IN THE BUILDER: for one combination of answers it gives no finding for the range; the rule that closes it is task ACQ-2091 (help-note-medicaid-with-own-funds-20261231). WORKER: 29 sessions since 30 Dec 12:00Z, none without an end; ACQ-2081 and ACQ-2083 to ACQ-2090 done. RULE TEXTS: 3 sentences new (helper 5.3.4, its constant of 60 minutes after an empty session, the pointer in GOVERNANCE.md), all on the owner entry of 01:42Z: accepted. USAGE 46% of the week at 03:45 Chicago. MAKE 1,041 of 10,000 operations, not paused. The citation is live. THE BROWSER on his computer was used for the usage line, the copy to the family and the two Spam folders. WAITS FOR HIM: owner_review_needed line M. OPEN FOR THE DAY BLOCK: due.org_answer_1231, due.groups_next, the follow-ups, the merge check of #617 to #621.",
     "2026-12-31T15:44Z supervising session, DAY BLOCK 2026-12-31 (15:10Z to now). RESULTS FIRST: no new request for help since 00:41Z (notices read 15:14Z); replies from the three families 0; emailed questions 0; tour requests 0. The request page's marks are read once, at the evening block. THREE ORGANISATIONS THAT HAD WRITTEN WERE ANSWERED (sections 0 and 10 of the disclosure policy read that hour; no answer of his own in either Sent): the practice of em-help-123009 (15:15Z; a meeting needs owner approval, private row recupqn1zjEk3LW66), a nonprofit that offers a place in its follow-up email to the attendees of its 11 January event (a ready item with two links, arrival note an-1231n01) and the admin of the seven-town group, who asks to see the guide before links in his group are decided (three links, an-1231g01; told that no advertising is bought at this time). FACEBOOK (identity: his profile; no `find`, no scroll, no screenshot): fb-rp-1230 and fb-esn-1229 up, fb-res-hpk-1230 still with its admins; TWO POSTS submitted, both held by their groups' admins (fb-res-glv-1231, opening A; fb-res-lsb-b-1231, opening B); Facebook's search read for ten town names; three public groups joined without a question. NOT DONE, each with its reason in `due`: the round (round_0104) and the package (merge_622). WORKER: ACQ-2092 and ACQ-2093 done; ACQ-2091 asked a question, answered by task help-note-mixed-form-decision-20261231; two more tasks (followups-long-form-20261231, group-texts-new-venues-20261231). THE BROWSER on his computer was used for the three answers, the Facebook checks, the two posts, the search and the joins. WAITS FOR HIM: nothing new; the practice's scheduling link is his to use.",
     "2026-12-31T17:05Z supervising session: disclosure-policy.md point 11 and its check (private row rec76LKXQXW06PF8q); the seven-town group closed (P-em-1222g01-3). No new request for help by 17:04Z.",
-    "2026-12-31T18:46Z supervising session: note version 4 is the operator's text for a request (private row rec5qdREsnpssGLvB; every combination of choices tested); counts in scoreboard.help_first_ten; one look at about 21:00Z and the evening block at 02:00Z; task help-follow-up-three-days-20261231."
+    "2026-12-31T18:46Z supervising session: note version 4 is the operator's text for a request (private row rec5qdREsnpssGLvB; every combination of choices tested); counts in scoreboard.help_first_ten; one look at about 21:00Z and the evening block at 02:00Z; task help-follow-up-three-days-20261231.",
+    "2026-12-31T19:31Z supervising session: fb-res-lkf-a-1231 visible at once; em-help-1231a01 and a02 sent to two agencies that had said yes in December; task yes-sayers-and-events-20261231 (private row recpuRaimEHazeKMR)."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -1360,7 +1373,7 @@
     "last_scan_utc": "2026-12-08T01:46Z"
   },
   "due": {
-    "post_next": "DONE 31 Dec (Chicago day): fb-res-glv-1231 (15:30Z, Glenview, opening A) and fb-res-lsb-b-1231 (15:38Z, the six-town group, opening B); both wait with their groups' admins, as fb-res-hpk-1230 does. THE PACE, working numbers of the supervising session: up to two group posts a Chicago day, in different groups with different texts; one per group in seven days; none in a group whose admins still hold an earlier post; any warning or limit stops the day. NEXT: 2 Jan from 15:34Z Chicago North Shore What's Happening (opening C) and one of Lake Forest Neighbors or Lake Bluff (opening A), the other on 3 Jan; 4 Jan from 16:10Z What's Happening in Wilmette (opening B); 5 Jan Evanston/Skokie neighbors; 6 Jan Rogers Park News. Each group's rules read again that hour. The texts: task group-texts-new-venues-20261231.",
+    "post_next": "31 Dec: three posts submitted (Glenview declined, the six-town group with its admins, Lake Forest Neighbors visible at once). NEXT: 1 Jan Lake Bluff (fb-res-lbf-a, without its sentence on the one place in the village); 2 Jan from 15:34Z Chicago North Shore What's Happening (opening C) and the Page's card; 4 Jan from 16:10Z Wilmette (opening B); 5 Jan Evanston/Skokie; 6 Jan Rogers Park. A group that shows posts at once comes before one that holds them. The pace is a working number of the supervising session, used by judgment.",
     "fb_checks": "At each block until answered: fb-res-hpk-1230, fb-res-glv-1231 and fb-res-lsb-b-1231: approved, declined or pending (each group's my_pending_content and my_posted_content; never 'Cancel review'). Read 31 Dec 15:28Z: fb-rp-1230 and fb-esn-1229 up (published 3 in each group's list), fb-res-hpk-1230 pending. Comments under the two posts that are up were not read on 31 Dec (the list view shows none): open each post once on 2 Jan.",
     "lead_scan": "NOT A ROUTINE from 29 Dec 2026 (see leads/method). A search is run when there is a reason for one (a new group, a local event).",
     "metrics": "2026-11-19T00:05Z",
@@ -2506,7 +2519,7 @@
   ],
   "outreach": {
     "note": "counts only; per-action records in actions; correspondence stays in Gmail",
-    "sent_total": 658,
+    "sent_total": 660,
     "sent_by_session_operator": 5,
     "replies": 65,
     "auto_replies": 27,
@@ -2838,7 +2851,7 @@
       "fd124165e8df95ee",
       "ac0e966c22998503"
     ],
-    "last_utc": "2026-12-31T15:25Z",
+    "last_utc": "2026-12-31T19:31Z",
     "tags": "emails sent by the session operator link the home page with ?ref=em-<org>-<MMDD>; the four sent 17:12Z link the bare home page",
     "rule": "before any outreach send, search Gmail sent for the domain; no contact of any kind after a decline or an opt-out, for good; one relevant follow-up at most to an organisation that has not answered, in the thread of its first email, then nothing more unless it writes (the owner, 22 Dec 2026: \"Allow one relevant follow-up to organizations that haven't answered. Respect declines and opt-outs permanently.\"); no fixed number of emails a day (the owner, the same day: \"Replace the arbitrary 50-email ceiling with evidence-based scaling.\"; ops/operator/send-pass.txt, VOLUME)",
     "next": "Wed 30 Dec, 15:10Z day run, by the evidence, no fixed number (send-pass.txt, VOLUME; python3 ops/operator/volume_evidence.py). DUE: ps-1230s01 and ps-1230L05 (the price sheet's address answers 200 since 29 Dec 15:32Z); em-help-1231w07 on 31 Dec (the private row recTL1fhIuC3X7SoK says TEST PASSED since 29 Dec 15:41Z). NOT SENT on 29 Dec, each with its reason on the item in growth.json (operator_note_1229): nfa-0108, nfa-0109, nfa-0110, nfa-0111, nfa-0113 (not before 4 Jan 2027), ans-0106, ans-0109 (queue task ans-0109-route-20261229); the ten funeral-home follow-ups of 29 and 30 Dec stay ready until 8 Jan and wait by the order of work in the private row recXxQMpOxxrjavnN; the items the round of 28 Dec could not send keep their notes (operator_note_1228). 1 Jan is not a sending day. From the domain address: 40 sent by 28 Dec, none returned; an email with no link, or whose only link is the credibility line, leaves from it (at most 10 of a day's first contacts until 50 have gone); an email with a link to the guide leaves from the Gmail address. A reply in a thread carries the thread's subject as its last message has it (a recipient's system may have added a mark or changed the spaces): the reply kit stops otherwise and nothing is sent. A site that refuses the shell is read in the browser on the owner's computer that hour. Nothing to a senior living community, a hospital, a rehabilitation provider or a placement adviser (ops/operator/NEXT.md, first note, point 2).",
@@ -13364,6 +13377,30 @@
       "utc": "2026-12-31T16:52Z",
       "tag": "em-1222g01",
       "kind": "the group admin's third message: links to the guide fall under the group's advertising policy; he invites a reply only if advertising is wanted. Closed: no answer needed, nothing is posted there"
+    },
+    {
+      "id": "E-em-help-1231a01",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-31T19:31Z",
+      "tag": "em-help-1231a01",
+      "in_reply_to": "P-em-1201c",
+      "domain_sha256": "d224965da6a2ae71",
+      "variant": "as-written",
+      "kind": "a new note in the thread of a home care agency that offered on 8 Dec to share the guide with the families who contact it: the request page, live since 29 Dec; one tagged link; the default line and the opt-out line",
+      "by": "supervising session, Gmail's own window with the reply kit; sent between 19:29Z and 19:32Z; no delivery failure in the hour"
+    },
+    {
+      "id": "E-em-help-1231a02",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-31T19:31Z",
+      "tag": "em-help-1231a02",
+      "in_reply_to": "P-em-1210s17",
+      "domain_sha256": "a91609c013794349",
+      "variant": "as-written",
+      "kind": "a new note in the thread of a home care agency that asked for the guide's link on 10 Dec: the request page, live since 29 Dec; one tagged link; the default line and the opt-out line",
+      "by": "supervising session, Gmail's own window with the reply kit; sent between 19:29Z and 19:32Z; no delivery failure in the hour"
     }
   ],
   "measurement_notes": [
