@@ -857,24 +857,6 @@
    "found_utc": "2026-12-31T18:55Z",
    "owner_decision": "Not cut by the worker (cse_014eaiSd2NHSqkJHmxrAjHxF, 31 Dec 2026). (1) Its done_when names the pull request of ACQ-2100 (help-follow-up-three-days-20261231), and that pull request does not exist: ACQ-2100 is waiting_on_owner because it changes consent, the privacy page and when the site writes to a family. (2) This sentence is itself a promise to a family about how its data is deleted (netlify/functions/help-answer.mjs line 247, mirrored in help/index.html line 197 and pinned by tools/test_find_help.mjs line 305 via 'reply DELETE'). A worker session does not change what the site tells families about their data (ROLE AND LIMITS: privacy notice and site-wide netlify/ files). Joseph or the supervising session: make it together with ACQ-2100 by hand. Found on main today: the old words stand in both files; the new words in the task are ready to paste.",
    "result": "Checked on main 31 Dec 2026: the sentence 'To have it all deleted, reply DELETE.' stands in netlify/functions/help-answer.mjs:247 and help/index.html:197; tests in tools/test_find_help.mjs match on 'reply DELETE' only, so the new words would keep them passing. Not changed: the target pull request (ACQ-2100) does not exist and the change is privacy wording for families, outside worker limits."
-  },
-  {
-   "id": "ACQ-2102",
-   "task": "TWO SHORT LISTS FOR THE ROUND OF MON 4 JAN (private table, row recpuRaimEHazeKMR). (A) PEOPLE WHO ALREADY SAID YES. Every organisation whose person answered in Nov or Dec that it shares, keeps, prints or passes on the guide (actions P- in ops/state.json) and that has not been sent the request page /help/, which is live since 29 Dec. One note each, in its own thread, that names what the person offered and gives /help/ with its own arrival note em-help-0104y<nn>; under 100 words before the default line; kind email with the P.S. Leave out: a decline or opt-out, a message of ours in the last 7 days (then its first allowed day), the held kinds, em-help-1231a01 and em-help-1231a02 (sent today), and the items ready already (ps-1230s01, ps-1230L05, em-help-1231w07: they go first on Monday). (B) EVENTS. On 31 Dec a nonprofit agreed to carry the guide in the follow-up email to the people who attend its January event (P-hol-fu-ncjw-cns). Find up to 15 public events from 6 Jan to 28 Feb in the 17 towns, Rogers Park or online for this area, on dementia, caregiving, aging parents, Medicare or paying for care, each hosted by a library, congregation, civic group, senior center or nonprofit, with a work email printed on its own site. One first email each that names the event and its date and offers a ready item of about 60 words for the follow-up email or the handout table; arrival note em-ev-0104<nn>; the outreach annex and its checks. Not to a senior living community, a hospital, a rehabilitation provider or a placement adviser, nor to an event one of them hosts. No talk, table or visit is offered.",
-   "workstream": "acquisition",
-   "lane": "acquisition",
-   "source": "followup",
-   "key": "yes-sayers-and-events-20261231",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "ops/state.json actions P-em-1201c, P-em-1217c04, P-em-1222d01, P-hol-fu-ncjw-cns; scoreboard.help_by_source",
-   "expected_tour_acquisition_value": "People who offered to help hand a family the one page that has brought requests.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker",
-   "done_when": "both lists stand as ready items in ops/growth.json, each passing disclosure_check, similarity_guard and stock_check, with the page the event or the answer was read on; the order for Monday is in NEXT.md",
-   "found_utc": "2026-12-31T19:31Z"
   }
  ],
  "completed": [
@@ -54267,6 +54249,39 @@
    },
    "done_utc": "2026-12-31T16:27Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-2102",
+   "task": "TWO SHORT LISTS FOR THE ROUND OF MON 4 JAN (private table, row recpuRaimEHazeKMR). (A) PEOPLE WHO ALREADY SAID YES. Every organisation whose person answered in Nov or Dec that it shares, keeps, prints or passes on the guide (actions P- in ops/state.json) and that has not been sent the request page /help/, which is live since 29 Dec. One note each, in its own thread, that names what the person offered and gives /help/ with its own arrival note em-help-0104y<nn>; under 100 words before the default line; kind email with the P.S. Leave out: a decline or opt-out, a message of ours in the last 7 days (then its first allowed day), the held kinds, em-help-1231a01 and em-help-1231a02 (sent today), and the items ready already (ps-1230s01, ps-1230L05, em-help-1231w07: they go first on Monday). (B) EVENTS. On 31 Dec a nonprofit agreed to carry the guide in the follow-up email to the people who attend its January event (P-hol-fu-ncjw-cns). Find up to 15 public events from 6 Jan to 28 Feb in the 17 towns, Rogers Park or online for this area, on dementia, caregiving, aging parents, Medicare or paying for care, each hosted by a library, congregation, civic group, senior center or nonprofit, with a work email printed on its own site. One first email each that names the event and its date and offers a ready item of about 60 words for the follow-up email or the handout table; arrival note em-ev-0104<nn>; the outreach annex and its checks. Not to a senior living community, a hospital, a rehabilitation provider or a placement adviser, nor to an event one of them hosts. No talk, table or visit is offered.",
+   "workstream": "acquisition",
+   "lane": "acquisition",
+   "source": "followup",
+   "key": "yes-sayers-and-events-20261231",
+   "priority": 1,
+   "status": "done",
+   "evidence": "ops/state.json actions P-em-1201c, P-em-1217c04, P-em-1222d01, P-hol-fu-ncjw-cns; scoreboard.help_by_source",
+   "expected_tour_acquisition_value": "People who offered to help hand a family the one page that has brought requests.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "both lists stand as ready items in ops/growth.json, each passing disclosure_check, similarity_guard and stock_check, with the page the event or the answer was read on; the order for Monday is in NEXT.md",
+   "found_utc": "2026-12-31T19:31Z",
+   "result": "Two lists for the round of Mon 4 Jan stand as ready items in ops/growth.json, file ops/proposals/yes-sayers-and-events-2027-01-04.md, order in NEXT.md. (A) 9 notes em-help-0104y01..y09, each in the thread of an organisation that said in Nov or Dec it shares, keeps or posts the guide (state.json P- replies), none of which had /help/; dated to the first day 7 days after our last message. (B) 11 public events found (6 Jan to 28 Feb, 17 towns and online); 3 first emails, one per host: Glenview library Medicare 101 (8 Jan), Wilmette library caregiver finances talk by the Alzheimer's Association (20 Jan), Evanston's Virtual Memory Cafe (weekly). Hosts left out: one that asked us to wait until mid-year, programs run with senior living operators, one with an uncertain presenter. Checks 31 Dec: disclosure_check 12 PASS, similarity_guard none held (3 first drafts rewritten), stock_check 0 problems, outgoing_check 12 ok. /help/ read 200 and the API open on 31 Dec.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/yes-sayers-and-events-2027-01-04.md"
+   },
+   "sources": [
+    "https://evanstonseniorcareguide.com/help/",
+    "https://glenviewpl.bibliocommons.com/events/6a2c560c154fb14b0021a47c",
+    "https://wilmette.libnet.info/event/17821536",
+    "https://evanstonlibrary.bibliocommons.com/events/6a4d284d9aae2bdc2800a59e",
+    "https://www.medicare.gov/coverage/long-term-care"
+   ],
+   "lesson": "A quoted paste-in item must end before its link: outgoing_check reads a closing quote as part of the URL.",
+   "done_utc": "2026-12-31T19:48Z",
+   "minutes": 16
   }
  ],
  "blocked": [],
@@ -54277,7 +54292,7 @@
   "picked": "ACQ-2100 waiting_on_owner",
   "why": "Worked: ACQ-2100 parked for Joseph (changes privacy and consent wording); demand sweep and two plans +0; live site 226 pages all 200; stopped: no-worthwhile-work; resume: next Search Console read"
  },
- "last_verified_action": "ACQ-2099 done 2026-12-31T16:27Z: Counted from the State's facility lookup (llcs.dph.illinois.gov, Assisted Living/Shared Housing, 625 of 658 records read 31 Dec in a headless browser): 24 Chic…",
+ "last_verified_action": "ACQ-2102 done 2026-12-31T19:48Z: Two lists for the round of Mon 4 Jan stand as ready items in ops/growth.json, file ops/proposals/yes-sayers-and-events-2027-01-04.md, order in NEXT.md. (A) 9 n…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55400,17 +55415,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd2NHSqkJHmxrAjHxF",
-   "utc": "2026-12-31T19:33Z",
+   "utc": "2026-12-31T19:48Z",
    "since_utc": "2026-12-31T19:32Z",
    "stock_ready_start": 123,
-   "current": {
-    "what": "ACQ-2101",
-    "since_utc": "2026-12-31T19:33Z"
-   },
    "time_s": {
-    "tasks": 68
+    "tasks": 998
    },
-   "mark_utc": "2026-12-31T19:33:08Z"
+   "mark_utc": "2026-12-31T19:48:38Z",
+   "productive_min": 16,
+   "deliverables": [
+    "email_draft:ops/proposals/yes-sayers-and-events-2027-01-04.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
