@@ -54938,7 +54938,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenf5A9pne1Z16T9ws",
-   "utc": "2026-12-31T00:46Z",
+   "utc": "2026-12-31T00:47Z",
    "since_utc": "2026-12-31T00:42Z",
    "stock_ready_start": 102,
    "deliverables": [
@@ -54947,9 +54947,11 @@
     "pr:ops/operator/disclosure_check.py on ops/operator-state"
    ],
    "time_s": {
-    "tasks": 279
+    "tasks": 279,
+    "planning": 62
    },
-   "mark_utc": "2026-12-31T00:46:39Z"
+   "mark_utc": "2026-12-31T00:47:41Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
@@ -69166,9 +69168,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-30T13:16Z",
-    "next_check_utc": "2026-12-31T01:16Z",
-    "last_result": "30 Dec 13:1xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the checks of 29 and 30 Dec; no new draft and no new packet. Nothing qualifies.",
+    "last_checked_utc": "2026-12-31T00:47Z",
+    "next_check_utc": "2026-12-31T12:47Z",
+    "last_result": "31 Dec 00:5xZ: drafts head 360d458 (30 Dec 19:20Z, a research report only, no page changed). The one page on drafts not on main (licensed-assisted-living-near-evanston-idph-list) is publish-ready and already in open PR #384, unchanged on drafts since it was ported. Nothing qualifies.",
     "last_added": 0
    },
    {
@@ -69181,9 +69183,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-30T13:16Z",
-    "next_check_utc": "2026-12-31T01:16Z",
-    "last_result": "30 Dec 13:1xZ: drafts head 522b3efc (git ls-remote), unchanged since the 27 Dec sweep and the checks of 29 and 30 Dec; no new draft and no new packet. Nothing qualifies.",
+    "last_checked_utc": "2026-12-31T00:47Z",
+    "next_check_utc": "2026-12-31T12:47Z",
+    "last_result": "31 Dec 00:5xZ: drafts head 360d458b; one slug on drafts is not on main (licensed-assisted-living-near-evanston-idph-list) and it already has a packet in ops/reviews; no draft without a packet. Nothing qualifies.",
     "last_added": 0
    },
    {
@@ -69355,6 +69357,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-31T00:47Z publish-ready +0: 31 Dec 00:5xZ: drafts head 360d458 (30 Dec 19:20Z, a research report only, no page changed). The one page on drafts not on main (licensed-assisted-living-near-…",
+   "2026-12-31T00:47Z draft-review +0: 31 Dec 00:5xZ: drafts head 360d458b; one slug on drafts is not on main (licensed-assisted-living-near-evanston-idph-list) and it already has a packet in ops/re…",
    "2026-12-30T18:50Z demand-questions +0: 30 Dec: two public searches (Illinois assisted living or memory care deposit, community fee, waitlist questions; a family forum search) returned statutes, bill…",
    "2026-12-30T17:48Z search-console +0: 30 Dec 17:4xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is still the 24 Dec read (period t…",
    "2026-12-30T13:34Z asset-gaps +0: 30 Dec 13:4xZ: no Search Console read newer than the 23-24 Dec one, which the 02:0xZ pass already matched to live pages. Fresh check of the towns /help/ serves…",
@@ -69412,9 +69416,7 @@
    "2026-12-26T12:29Z draft-review +0: 26 Dec 12:4xZ: drafts (depth-2 clone) vs main build-guides.py: 6 guide slugs not on main; all 6 have a packet in ops/reviews/. Nothing to review.",
    "2026-12-25T22:30Z channel-yield +0: 25 Dec 22:4xZ: outcomes 19-25 Dec: 8 qualified visitors where separated (fb 0, referral 0, search 2, other 6), 0 tour-form views, 0 assessment starts, 0 inquir…",
    "2026-12-25T17:58Z search-console +0: 25 Dec 18:0xZ: this launch's payload carries the Search Console read of 23 Dec (period 23 Nov-20 Dec); the newest read on file is 24 Dec 23:36Z and the 17:28Z …",
-   "2026-12-25T17:31Z operator-next +0: 25 Dec 17:3xZ: NEXT.md UPDATE written. 24 Dec block shipped (8 sends, 1 bounce; cg01/cg02 rolled to 28 Dec). Defect found and fixed: 7 post rows sat minutes in…",
-   "2026-12-25T17:29Z demand-questions +0: 25 Dec 17:5xZ: three public-question searches in family wording (an Illinois mother's first steps toward assisted living after the holidays; memory care waitli…",
-   "2026-12-25T16:31Z live-accuracy +0: 25 Dec: the two live pages with the most impressions after the Medicare page checked against their sources today. illinois-benefit-access-program: age, disabil…"
+   "2026-12-25T17:31Z operator-next +0: 25 Dec 17:3xZ: NEXT.md UPDATE written. 24 Dec block shipped (8 sends, 1 bounce; cg01/cg02 rolled to 28 Dec). Defect found and fixed: 7 post rows sat minutes in…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
