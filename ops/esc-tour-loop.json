@@ -53914,6 +53914,44 @@
    "lesson": "Figures for opening B are the price page's own summary (read 28 Dec); they must be re-read on the day of use.",
    "done_utc": "2026-12-31T01:14Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-2090",
+   "task": "Scout SC3 (Our own numbers): what do the site's own records point to that is not on the map? Read the Make Search Console read of 30 Dec (30 Nov to 27 Dec), the scoreboard and help_by_source, and put every candidate through the gate.",
+   "workstream": "acquisition",
+   "scout": "SC3",
+   "map_item": null,
+   "lane": "search",
+   "source": "scout",
+   "key": "scout:SC3:20261231",
+   "priority": 2,
+   "evidence": "routine payload of 31 Dec 01:11Z (Search Console read 2026-12-30T18:41Z, period 2026-11-30..2026-12-27); ops/cloud.json scoreboard",
+   "expected_tour_acquisition_value": "Finds a query, page or source off the map that could bring Evanston and North Shore families.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "every candidate has a gate verdict; the scout's dates, last_result and the discovery log are updated",
+   "status": "done",
+   "found_utc": "2026-12-31T01:20Z",
+   "result": "31 Dec: read the Make Search Console read of 30 Dec (30 Nov-27 Dec, already in scoreboard.search_console: 6,916 impressions, 45 clicks, position 29.7; last week 2,528 impressions and 15 clicks vs 1,444 and 16 the week before), help_by_source (2 families, both opening A posts) and the payload's query and page rows. Candidates: (1) 'responsible party assisted living' queries, 36 impressions at position 31-36: served by a section of /guides/illinois-nursing-home-responsible-party/ ('If the contract is for assisted living'); a title change belongs to TITLES-QUERY-WORDS, read on or after 22 Jan: watch. (2) 'pending hfs' 26 impressions at position 5.7, page 91 impressions 0 clicks: on the map (TITLES-QUERY-WORDS, PAYER-PAGES): watch. (3) local queries (assisted living cost evanston il 56 at 72.4; /assisted-living-evanston/ 425 at 72.4): LOCAL-INTENT and TOWN-PAGES plays; the 8 town pages went live 30 Dec, after this period. 0 off the map. Interval doubled to 7 (second run in a row with none).",
+   "verdicts": [
+    "responsible-party AL queries: watch",
+    "pending hfs: watch",
+    "local queries: on the map"
+   ],
+   "sources": [
+    "routine payload Search Console read 2026-12-30T18:41Z",
+    "ops/cloud.json scoreboard",
+    "https://evanstonseniorcareguide.com/guides/illinois-nursing-home-responsible-party/",
+    "https://evanstonseniorcareguide.com/sitemap.xml"
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "opportunity_map/discovery/scouts[id=SC3]"
+   },
+   "done_utc": "2026-12-31T01:20Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -53924,7 +53962,7 @@
   "picked": "ACQ-2083 done, ACQ-2084 done, ACQ-2085 done, ACQ-2086 done, ACQ-2087 done",
   "why": "Worked: 6 tasks (two private-table research rows, disclosure check for Page posts, five residents' group texts, group search, search read stored); stopped: no-worthwhile-work; resume: new Search Console read or new request"
  },
- "last_verified_action": "ACQ-2088 done 2026-12-31T01:14Z: ops/proposals/help-offer-openings-2026-12-31.md: openings A (the form in use), B (printed prices: price page summary, 8 of 19 places print an assisted living s…",
+ "last_verified_action": "ACQ-2090 done 2026-12-31T01:20Z: 31 Dec: read the Make Search Console read of 30 Dec (30 Nov-27 Dec, already in scoreboard.search_console: 6,916 impressions, 45 clicks, position 29.7; last wee…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54747,10 +54785,10 @@
      "name": "Our own numbers",
      "question": "What do the site's own records point to that is not on the map?",
      "evidence": "The scoreboard in ops/cloud.json, per-tag results, referring sites not seen before, the weekly Search Console read once the session operator records it, replies and auto-replies.",
-     "interval_days": 3.5,
-     "last_run_utc": "2026-12-27T13:17Z",
-     "next_due_utc": "2026-12-31T01:17Z",
-     "last_result": "27 Dec: read cloud.json daily rows 24-27 Dec (8, 17, 27, 0 so far: external referrers google and one tagged Facebook post only; 0 tour-form views, 0 tour requests, 0 org replies), outside_links (2 live placements, both read 26 Dec, unchanged) and the Search Console rows of the routine payload (read 23 Dec, the read the last run used; the 24 and 26 Dec reads are worked in ACQ-1840/1842). No referring site, tag or query off the map: 0 candidates. Interval kept at 3.5 (the last run added one)."
+     "interval_days": 7,
+     "last_run_utc": "2026-12-31T01:20Z",
+     "next_due_utc": "2027-01-07T01:20Z",
+     "last_result": "31 Dec: read the Make Search Console read of 30 Dec (30 Nov-27 Dec, already in scoreboard.search_console: 6,916 impressions, 45 clicks, position 29.7; last week 2,528 impressions and 15 clicks vs 1,444 and 16 the week before), help_by_source (2 families, both opening A posts) and the payload's query and page rows. Candidates: (1) 'responsible party assisted living' queries, 36 impressions at position 31-36: served by a section of /guides/illinois-nursing-home-responsible-party/ ('If the contract is for assisted living'); a title change belongs to TITLES-QUERY-WORDS, read on or after 22 Jan: watch. (2) 'pending hfs' 26 impressions at position 5.7, page 91 impressions 0 clicks: on the map (TITLES-QUERY-WORDS, PAYER-PAGES): watch. (3) local queries (assisted living cost evanston il 56 at 72.4; /assisted-living-evanston/ 425 at 72.4): LOCAL-INTENT and TOWN-PAGES plays; the 8 town pages went live 30 Dec, after this period. 0 off the map. Interval doubled to 7 (second run in a row with none)."
     },
     {
      "id": "SC4",
@@ -54969,6 +55007,13 @@
      "scout": "SC7",
      "added": 0,
      "result": "27 Dec 2026: none found. CMS SNF change-of-ownership file (to 1 Sep 2026, modified 19 Oct 2026): 0 rows near Evanston since 13 Dec. Two news searches (north suburbs and North Side, closures and forced moves): only older items (a Lake View community, CBS 20 Aug 2025; Woodstock 2025; downstate). Verdict watch."
+    },
+    {
+     "utc": "2026-12-31T01:20Z",
+     "run": "cse_014eaiSdq4R73u4TE7JhcJZg",
+     "scout": "SC3",
+     "added": 0,
+     "result": "31 Dec: read the Make Search Console read of 30 Dec (30 Nov-27 Dec, already in scoreboard.search_console: 6,916 impressions, 45 clicks, position 29.7; last week 2,528 impressions and 15 clicks vs 1,444 and 16 the week before), help_by_source (2 families, both opening A posts) and the payload's query and page rows. Candidates: (1) 'responsible party assisted living' queries, 36 impressions at position 31-36: served by a section of /guides/illinois-nursing-home-responsible-party/ ('If the contract is for assisted living'); a title change belongs to TITLES-QUERY-WORDS, read on or after 22 Jan: wa"
     }
    ]
   }
@@ -55039,21 +55084,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdq4R73u4TE7JhcJZg",
-   "utc": "2026-12-31T01:17Z",
+   "utc": "2026-12-31T01:20Z",
    "since_utc": "2026-12-31T01:12Z",
    "stock_ready_start": 102,
    "productive_min": 0,
    "deliverables": [
-    "post_text:ops/proposals/help-offer-openings-2026-12-31.md"
+    "post_text:ops/proposals/help-offer-openings-2026-12-31.md",
+    "verdict:opportunity_map/discovery/scouts[id=SC3]"
    ],
    "time_s": {
-    "tasks": 129
+    "tasks": 502
    },
-   "mark_utc": "2026-12-31T01:14:09Z",
-   "current": {
-    "what": "ACQ-2089",
-    "since_utc": "2026-12-31T01:17Z"
-   }
+   "mark_utc": "2026-12-31T01:20:22Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
