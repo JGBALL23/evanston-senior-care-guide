@@ -55459,13 +55459,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf92SGvdtT6FXs8ucT",
-   "utc": "2026-12-31T20:59Z",
+   "utc": "2026-12-31T21:00Z",
    "since_utc": "2026-12-31T20:57Z",
    "stock_ready_start": 136,
    "time_s": {
-    "monitor": 121
+    "monitor": 121,
+    "planning": 54
    },
-   "mark_utc": "2026-12-31T20:59:01Z"
+   "mark_utc": "2026-12-31T20:59:55Z",
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-31T20:59Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-31T20:59Z"
@@ -70101,9 +70106,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T18:49Z",
-    "last_plan_result": "Same evidence as the demand-questions sweep of 31 Dec: 40 Search Console queries all have a guide or DEMAND entry; one public search gave no family question; 2 of 3 Open slots used, nothing qualified.",
-    "last_plan_run": "cse_014eaiSasgLKpxVkWfnpYqQb"
+    "last_planned_utc": "2026-12-31T20:59Z",
+    "last_plan_result": "Same read: Evanston queries (assisted living cost evanston il 56, dementia care evanston il 43, memory care evanston il 38, memory care facility evanston il 30; positions 65-85) are answered by live pages (/assisted-living-evanston/, memory-care-evanston, the Evanston directory live since 28 Dec); …",
+    "last_plan_run": "cse_014eaiSf92SGvdtT6FXs8ucT"
    },
    {
     "id": "search",
@@ -70127,9 +70132,9 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T14:59Z",
-    "last_plan_result": "31 Dec 14:5xZ: the only new evidence is still the 30 Dec read (period to 27 Dec), already planned at 19:25Z, 20:39Z (+1, pending hfs title, ACQ-207x), 22:47Z, 01:27Z and 12:40Z; main unchanged since the 01:40Z crawl as far as this pass shows; titles changed on 24-30 Dec are being measured, not chan…",
-    "last_plan_run": "cse_014eaiSeadXX1V4EdmyJY8Gk"
+    "last_planned_utc": "2026-12-31T20:59Z",
+    "last_plan_result": "Read the Make Search Console read of 30 Dec (30 Nov-27 Dec) queries and pages against the queue and completed tasks: 'pending hfs' (26 impressions, pos 5.7, 0 clicks) has a description change under its 28-day test since 25 Dec (ACQ-1650/ACQ-2079), so a second change would make neither measurable; i…",
+    "last_plan_run": "cse_014eaiSf92SGvdtT6FXs8ucT"
    },
    {
     "id": "technical",
@@ -70658,6 +70663,8 @@
    }
   ],
   "log": [
+   "2026-12-31T20:59Z demand +0: Same read: Evanston queries (assisted living cost evanston il 56, dementia care evanston il 43, memory care evanston il 38, memory care facility evanston il 30…",
+   "2026-12-31T20:59Z search +0: Read the Make Search Console read of 30 Dec (30 Nov-27 Dec) queries and pages against the queue and completed tasks: 'pending hfs' (26 impressions, pos 5.7, 0 …",
    "2026-12-31T19:54Z publish +0: 31 Dec 20:0xZ: publish lane has #623 in today's package (owner_wip 1); no publish-ready guide packet that is neither on main nor in an open PR; a second stacke…",
    "2026-12-31T19:54Z build +0: 31 Dec 20:0xZ: records unchanged since 19:51Z; build lane last planned 01:46Z with 4 live tasks and 4 unshipped PRs (518,560,617,621). Publish-ready review pac…",
    "2026-12-31T19:49Z partnerships +1: Looked at today's event research (ACQ-2102) and the nonprofit yes of 31 Dec: one task for the three senior-service calendars that could not be read; other even…",
@@ -70695,9 +70702,7 @@
    "2026-12-30T13:21Z search +0: 30 Dec 13:2xZ: main still d29902f, the build crawled by the 01:4xZ pass; live crawl again: 224 sitemap URLs all 200, 245 internal link targets all 200. No Sear…",
    "2026-12-30T01:53Z conversion +0: 30 Dec 01:5xZ: /help/ served from main's build (d29902f) in a headless browser, iPhone SE and desktop, /api and /t requests stubbed or blocked so no count move…",
    "2026-12-30T01:49Z search +1: 30 Dec 01:4xZ: crawl of the live sitemap (224 URLs, all 200, canonical and h1 correct; long titles are front-loaded and not a defect); the 8 town pages live si…",
-   "2026-12-30T00:02Z distribution +0: Distribution: posts stocked day by day to 5 Jan (FB-LINK-POSTS), 37 em-help follow-ups for 30 Dec and 4 Jan, PR #597 waiting for the cut; the funnel read (veri…",
-   "2026-12-30T00:02Z search +0: Search Console read of 23 Dec (period 23 Nov-20 Dec, the payload of this run) re-read: the local-intent cluster (assisted living / memory care / nursing homes …",
-   "2026-12-29T22:53Z build +0: 29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 2…"
+   "2026-12-30T00:02Z distribution +0: Distribution: posts stocked day by day to 5 Jan (FB-LINK-POSTS), 37 em-help follow-ups for 30 Dec and 4 Jan, PR #597 waiting for the cut; the funnel read (veri…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -96391,12 +96396,12 @@
    ]
   },
   "evidence": {
-   "fp": "6eb7a32d8064",
+   "fp": "5d91dd3e420a",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "71251de2b8b4",
+    "cloud.json": "046e268110bc",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
     "growth.json": "2eb42c625d4f",
@@ -96463,7 +96468,7 @@
     "loop:planner/make_ops_per_day": "2be88ca4242c",
     "loop:planner/min_score": "70142f66475a",
     "loop:planner/operating_window": "ad3eea556fd2",
-    "loop:planner/outcomes": "6dab117ebd98",
+    "loop:planner/outcomes": "13460a68fba1",
     "loop:planner/package": "b4783a5f316c",
     "loop:planner/project_discovery": "54ee72e28a45",
     "loop:planner/projects": "5f64de9f5594",
@@ -96483,44 +96488,17 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-31T19:55Z",
+   "since_utc": "2026-12-31T20:59Z",
    "moved": [
-    "improve"
+    "cloud.json",
+    "loop:planner/outcomes"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSdNVFaCqx5LoreSAEj",
-    "utc": "2026-12-31T19:55Z",
-    "day": "2026-12-31",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "All nine plays listed as executable now wait on a date or a read: Search Console read with period after 27 Dec, 1 Jan 2027 (HOME-CARE-STATE-LIST, ACQ-927, ACQ-1401), 4 Jan, 22-23 Jan, or merge + 28 days."
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "ops/state.json shows 47, 9, 33 and 9 sends on 28-31 Dec, while growth.json holds about 100 ready items dated before 4 Jan plus 128 for 4 Jan; more items for 5 Jan would be surplus the operator cannot ship this week."
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "Operations lens taken today: the cause of waste (sessions started for plays that wait on a read) lies in the helper; today's numbers added to the 30 Dec proposal. Assets lens skipped: build and publish planning found no…"
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "Build and publish planned this session with +0; demand, search, technical and conversion were planned earlier today on the same records (unchanged since 19:51Z) with +0; new evidence is the next Search Console read."
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "The 27 waiting tasks fall due from 1 Jan 2027 14:00Z (ACQ-1969, ACQ-810, ACQ-1401, ACQ-1839); nothing in the backlog can be finished before its source changes."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the attempts that bring families means more group posts with the /help/ opening (the only source with family requests) and more placements on keeper pages; posts are capped by the operator's pace and the owner's group account, sends by the operator's daily throughput, not by worker preparation.",
-     "next_best": "On 1 Jan 2027: the new laws in force (ACQ-927 closing guide, ACQ-1401 home care state list, ACQ-456 advance directive registry) and the 2027 OPM tables for ACQ-810.",
-     "worthwhile_when": "1 Jan 2027 14:00Z when the first waiting tasks fall due, or the next Search Console read with period after 27 Dec arrives."
-    }
+   "lanes_empty": {
+    "search": "2026-12-31T20:59Z",
+    "demand": "2026-12-31T20:59Z"
    },
-   "epoch": 56
+   "stop": null,
+   "epoch": 57
   }
  },
  "owner_decisions": [
