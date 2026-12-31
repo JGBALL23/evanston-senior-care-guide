@@ -53838,6 +53838,31 @@
    "lesson": "Facebook groups are not discoverable through web search; group discovery belongs in the operator's session.",
    "done_utc": "2026-12-31T00:49Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2087",
+   "task": "FIVE H5-RES TEXTS AHEAD (supervising session, ops/operator/NEXT.md of 31 Dec 00:23Z, point 3): one text in the form H5-RES of ops/proposals/help-posts-that-worked-2026-12-30.md for each of five residents' groups on file whose rules allow it, each with its town in the first words, each different, the live /help/ facts re-read today, every text through disclosure_check.py (kind fb) and similarity_guard.py; ready items in growth.json for the operator. Nothing posted by the worker.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "distribution:h5-res-five-ahead-20261231",
+   "evidence": "ops/operator/NEXT.md 31 Dec 00:23Z point 3; ops/proposals/help-posts-that-worked-2026-12-30.md (the two posts in residents' groups that brought requests); ops/state.json venues rules",
+   "expected_tour_acquisition_value": "Keeps the operator's two-a-day pace in residents' groups supplied with distinct texts, the form that brought the first family requests.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "five texts in growth.json ready with status ready, each passing both checks",
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-31T00:52Z",
+   "result": "Five H5-RES texts ready for the operator in growth.json and ops/proposals/h5-res-five-2026-12-31.md: Deerfield Neighborhood (from 2 Jan), What's Happening in Glenview (2 Jan), Glenview - Northbrook Neighbors (3 Jan), What's Happening in Glencoe (4 Jan, with #affiliated for that network's rule 6), Highland Park neighborhood community page (6 Jan, a different text from fb-res-hpk-1230). Each has its town in the first words; three carry a fact from the guide's own town pages (Glenview 4, Northbrook 5, Highland Park 2 licensed places, read 28 Dec), to be re-read on the day. The live /help/ facts were re-read today (api open: true). All five pass disclosure_check --kind fb, and the five together pass similarity_guard at 0.72. Nothing posted.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/proposals/h5-res-five-2026-12-31.md"
+   },
+   "done_utc": "2026-12-31T00:52Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -53848,7 +53873,7 @@
   "picked": "none",
   "why": "Worked: calendar lens look (1 Jan 2027 page current, 2027 figures cited; empty sprint); stopped: no-worthwhile-work; resume: SC read ending after 27 Dec or 1 Jan IDPH re-read"
  },
- "last_verified_action": "ACQ-2086 done 2026-12-31T00:49Z: Six public web searches on 31 Dec (each of Lincolnwood, Lake Bluff, Northfield, then Kenilworth, Bannockburn and Highwood together, then a site:facebook.com se…",
+ "last_verified_action": "ACQ-2087 done 2026-12-31T00:52Z: Five H5-RES texts ready for the operator in growth.json and ops/proposals/h5-res-five-2026-12-31.md: Deerfield Neighborhood (from 2 Jan), What's Happening in G…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54965,22 +54990,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenf5A9pne1Z16T9ws",
-   "utc": "2026-12-31T00:50Z",
+   "utc": "2026-12-31T00:52Z",
    "since_utc": "2026-12-31T00:42Z",
    "stock_ready_start": 102,
    "deliverables": [
     "research_report:private row receNVfmMJSfdNBq1",
     "research_report:private row recZKVt2TzwfraaYN",
     "pr:ops/operator/disclosure_check.py on ops/operator-state",
-    "verdict:ops/growth.json fb_group_candidates"
+    "verdict:ops/growth.json fb_group_candidates",
+    "post_text:ops/proposals/h5-res-five-2026-12-31.md"
    ],
    "time_s": {
-    "tasks": 322,
+    "tasks": 459,
     "planning": 136,
     "lab: nothing found": 42
    },
-   "mark_utc": "2026-12-31T00:50:20Z",
-   "productive_min": 3
+   "mark_utc": "2026-12-31T00:52:37Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
