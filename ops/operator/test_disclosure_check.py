@@ -171,5 +171,18 @@ expect('reply: the credibility line is flagged', any('first-contact emails only'
 expect('reply: the signature rule still holds', any('signature' in p for p in D.check(rg[:-len("\nEvanston Senior Care Guide")], 'reply')))
 fx, _ = D.fix(rg[:-len("\nEvanston Senior Care Guide")], 'reply')
 expect('reply: fix adds the guide name under the signature', D.check(fx, 'reply') == [])
+# kind 'page' (31 Dec 2026): a post or caption of the guide's own Facebook Page
+pg = "What a month of assisted living costs in Evanston, from the prices each place prints.\n\nhttps://evanstonseniorcareguide.com/senior-living-evanston/?ref=pg-1231\n\n" + D.DEFAULT
+expect('page: a caption ending with the standard default line passes', D.check(pg, 'page') == [])
+expect('page: without the line it fails', any('default line missing' in p for p in D.check(pg.replace(D.DEFAULT, ''), 'page')))
+expect('page: the line twice fails', any('twice' in p for p in D.check(pg + "\n\n" + D.DEFAULT, 'page')))
+pt = pg.replace("/senior-living-evanston/?ref=pg-1231", "/?ref=pg-1231#tour")
+expect('page: a link to the tour request fails', any('links its tour request' in p for p in D.check(pt, 'page')))
+pf = pg.replace(D.DEFAULT, D.DEFAULT_FB)
+expect('page: the first-person form fails', any('first-person' in p for p in D.check(pf, 'page')))
+expect('page: a signature fails', any('signature' in p for p in D.check(pg + "\n\nJoseph Gonzales", 'page')))
+expect('page: a P.S. opt-out fails', any('opt-out' in p for p in D.check(pg + "\n\n" + PS, 'page')))
+expect('page: the credibility line fails', any('first-contact emails only' in p for p in D.check(pg + "\n" + D.CRED, 'page')))
+expect('page: the same caption as a group post still asks for the first-person form', any('default line missing' in p for p in D.check(pg, 'fb')))
 print('FAILS:', fails)
 sys.exit(1 if fails else 0)

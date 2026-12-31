@@ -17,11 +17,13 @@ line, read: in a material text.
                        from under, the signature (policy, section 9)
   kind: 'email', 'form' (a contact-form message: it closes like an email), 'reply' (our answer in the thread of an
         organisation that wrote to us: every email rule, but no P.S. opt-out line and no credibility line, policy
-        section 10) or 'fb' (a Facebook post or public reply)
+        section 10), 'fb' (a Facebook post or public reply by a member in a group) or 'page' (a post or caption of
+        the guide's own Facebook Page: the default line in its standard form, once; no signature, no P.S., no
+        opt-out line)
 
 Command line:
-  python3 ops/operator/disclosure_check.py check [--kind email|form|reply|fb] [--material] [--line-on /guides/NAME/] FILE     (FILE '-' reads the text from standard input)
-  python3 ops/operator/disclosure_check.py fix   [--kind email|form|reply|fb] [--material] FILE     (prints the corrected text)
+  python3 ops/operator/disclosure_check.py check [--kind email|form|reply|fb|page] [--material] [--line-on /guides/NAME/] FILE     (FILE '-' reads the text from standard input)
+  python3 ops/operator/disclosure_check.py fix   [--kind email|form|reply|fb|page] [--material] FILE     (prints the corrected text)
   python3 ops/operator/disclosure_check.py items ITEMS.json [--fix OUT.json]     (a list of objects with "tag" and "body"; one line each;
                                                                                  an item may say "credibility": true or false, see below)
 
@@ -181,7 +183,7 @@ def check_credibility(t, kind, cred):
     named = len(CRED_NAME.findall(t))
     if kind != "email":
         if named:
-            what = {"fb": "post", "reply": "reply"}.get(kind, "form message")
+            what = {"fb": "post", "page": "Page post", "reply": "reply"}.get(kind, "form message")
             problems.append("credibility line or the office's name in a %s: it belongs to first-contact emails only" % what)
         return problems
     if cred is True and CRED not in t:
@@ -246,6 +248,13 @@ def check(text, kind="email", cred=None, material=False, line_on=None):
         problems.append("wording that could suggest Westminster Place stands behind the guide: " + m.group(0)[:80])
     if kind == "reply" and (re.search(r"^P\.S\.", t, re.M) or t.rstrip().endswith(OPT_OUT_END)):
         problems.append("a reply carries no P.S. or opt-out line (policy, section 10)")
+    if kind == "page":
+        if DEFAULT_FB in t:
+            problems.append("the first-person form of the default line in a Page post: the Page speaks as the guide, so the standard form")
+        if re.search(r"^P\.S\.", t, re.M) or t.rstrip().endswith(OPT_OUT_END):
+            problems.append("a Page post carries no P.S. or opt-out line")
+        if re.search(r"^" + SIGN + r"[ \t]*$", t, re.M):
+            problems.append("a Page post carries no signature")
     if kind in ("email", "form", "reply"):
         if kind != "reply" and not t.rstrip().endswith(OPT_OUT_END):
             problems.append("opt-out line is not last")
