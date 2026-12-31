@@ -788,6 +788,42 @@
    "not_before_utc": "2026-12-31T16:00Z",
    "waiting_for": "#621 merged into main",
    "found_utc": "2026-12-30T20:58Z"
+  },
+  {
+   "id": "ACQ-2091",
+   "task": "THE NOTE, VERSION 3: WHEN MEDICAID IS NAMED TOGETHER WITH OWN FUNDS OR LONG-TERM CARE INSURANCE. Today the Medicaid form states the fact and gives no finding for the range. For a request that also pays from own funds and gives a range, that leaves out the one thing the range asks for. RULE: when the ways of paying include Medicaid AND own funds or long-term care insurance, and a range is given, the note keeps the ordinary finding for the range (the places inside or below it by name where the ordinary rules allow a name, each with its fee; otherwise the count form), then ONE sentence on Medicaid, then the Medicaid question as it stands; the short acknowledgment is used so that the note stays within 92 words. When Medicaid is the only way of paying named, nothing changes. EXAMPLE G for ops/proposals/help-note-v3-2026-12-30.md (89 words; the place and the amounts are placeholders): 'Hi there, / I know this search can feel overwhelming, and I'm happy to help make it easier. / One community publishes a starting price within your range: / - <Place>, <Town> — $<amount>/month (studio), plus a $<amount> community fee / Additional fees and care costs may apply. I've attached all <N> options. / One thing to know: Illinois Medicaid doesn't pay in licensed assisted living; its route is the Supportive Living Program (details attached). / Would it help to see how the Supportive Living Program works, or are you comparing private-pay options too?' WHERE: the proposal file and its reference file, and the generator on the branch of pull request #621 with its tests and its sweep. If #621 is already merged when this is taken: a new pull request on main.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-note-medicaid-with-own-funds-20261231",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "ops/proposals/help-note-v3-2026-12-30.md, the rule 'Medicaid named'",
+   "expected_tour_acquisition_value": "A family that pays from its own funds and names Medicaid sees the places in its range first.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "the proposal holds example G; the generator gives it word for word for such a request and is unchanged for a request with Medicaid alone; tools/test_find_help.mjs and the sweep pass; a reader that built none of it says so in the result",
+   "found_utc": "2026-12-31T10:00Z"
+  },
+  {
+   "id": "ACQ-2092",
+   "task": "PROFESSIONALS WHO ADVISE ON PAYING FOR CARE. EVIDENCE (ops/cloud.json scoreboard.help_by_source; ops/operator/NEXT.md, the worker's mailbox read of 31 Dec): of the follow-ups of 30 Dec that carried the request page, two practices of this kind acted within a day: one sent a request through the page, one opened the page twice and wrote back. WANTED: (1) as numbers: how many practices of this kind received anything so far, and what each kind of email brought (answers, openings of the request page, requests); (2) twenty more in the 17 towns, each with a work email printed on its own site: financial planners, tax preparers, elder-law attorneys, daily money managers. No placement adviser, no provider of care, no hospital and no rehabilitation provider: those holds stand; (3) for each a first email under the outreach annex that brings the practice something of its own (the price page's summary for its town, the request page for its clients), with its own arrival note em-help-<day><nn>; (4) nothing is promised and no meeting or call is offered.",
+   "workstream": "acquisition",
+   "lane": "acquisition",
+   "source": "followup",
+   "key": "professionals-who-advise-on-paying-20261231",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "ops/cloud.json scoreboard.help_by_source",
+   "expected_tour_acquisition_value": "A second source of requests beside the group posts, measured by arrival note.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "twenty items ready for the operator, each passing the checker and naming the public page its address was read on; the numbers of (1) in the result",
+   "found_utc": "2026-12-31T10:00Z"
   }
  ],
  "completed": [
@@ -54016,7 +54052,8 @@
   "H. MESSAGES TO OTHER SENIOR LIVING COMMUNITIES: none is sent until the exact words of a message have been released (private table, rows recPtNEVHQBZsCpJb and recSNqshsxI8U5qo6; ops/operator/disclosure-policy.md, section 0, point 6). Prepared and on hold: cc-1228r, cc-1228m, cc-1228t.",
   "I. THE SENTENCE THAT INVITES TO THE SIX QUESTIONS (24 Dec). On every guide it says what is not collected and never what the reader gets. Proposed: 'Which care fits? 6 questions — in two minutes you see which level fits, the answers that produced it, what is published about its cost and what to ask on a visit. No name, email or phone asked. Educational guidance, not a diagnosis.' Fact: 5 starts against 85 qualified visits in 28 days. It is yours because it is the assessment's own invitation and the reason is how few start (your word of 16 Dec). Cost: one string. Recommendation: yes. (What a guide ends with, by the reader's stage, is not held by that word and is in work.)",
   "J. ONE PREPARED PROPOSAL WAITS FOR YOUR YES (25 Dec; your words of 24 Dec: 'Prepare everything necessary to validate whether prospective customers are willing to pay.'). It is written out in the private table (rows of 25 Dec), with what only you can do before it could start; your reading of your employer's rules comes first. Nothing in it has been offered or sent to anyone, and nothing is until you say so.",
-  "ONLY YOU: what waits for the owner is on the board in the private table (row recsr89bUNCtV2g4X), most valuable first; the open point about the publish task is row rec63yKcyUK1Pxcz3. LIVE: package #596 since 2026-12-29T15:32Z (the request for help at /help/, the price page and its one-page sheet, the starting price on the four record pages, /llms.txt), and package #584 of 28 Dec. || FOR THE OPERATOR. EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). TOUR PATH: the marked end-to-end test of 9 Dec, 02:04Z to 02:06Z (arrival tag test-do-not-count; one submission named TEST-DO-NOT-CONTACT E2E-TEST, reference e8a32a23, stored and verified by the server, notification delivered at 02:06:15Z) is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. A marked test of that kind runs only when it is asked for (private table, the board). The parts of this line that were about the mail domain's set-up and about older open points are on the board since 2026-12-27T22:58Z."
+  "ONLY YOU: what waits for the owner is on the board in the private table (row recsr89bUNCtV2g4X), most valuable first; the open point about the publish task is row rec63yKcyUK1Pxcz3. LIVE: package #596 since 2026-12-29T15:32Z (the request for help at /help/, the price page and its one-page sheet, the starting price on the four record pages, /llms.txt), and package #584 of 28 Dec. || FOR THE OPERATOR. EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). TOUR PATH: the marked end-to-end test of 9 Dec, 02:04Z to 02:06Z (arrival tag test-do-not-count; one submission named TEST-DO-NOT-CONTACT E2E-TEST, reference e8a32a23, stored and verified by the server, notification delivered at 02:06:15Z) is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. A marked test of that kind runs only when it is asked for (private table, the board). The parts of this line that were about the mail domain's set-up and about older open points are on the board since 2026-12-27T22:58Z.",
+  "M. A PRACTICE THAT RECEIVED THE GUIDE'S FOLLOW-UP PROPOSES A MEETING (its reply of 31 Dec 00:06Z, thread em-1217f12 / em-help-123009). The operator's answer of the day says only thanks and that he will come back about a time. Needs owner approval; private table, row recsr89bUNCtV2g4X (the board, line 1)."
  ],
  "hourly_backlog_policy": {
   "enabled": true,

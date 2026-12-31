@@ -2019,11 +2019,11 @@
     "help_tried": 2,
     "help_saved": 3,
     "help_requests": 2,
-    "help_submissions": 2,
-    "help_families": 1,
+    "help_submissions": 3,
+    "help_families": 2,
     "help_professional_requests": 1,
     "help_tests": 0,
-    "help_copies_in_time": 2,
+    "help_copies_in_time": 3,
     "help_later_sent": 0,
     "help_replies": 0,
     "help_conversations": 0,
@@ -2032,18 +2032,22 @@
     "help_outcomes": 0,
     "help_note_versions": {
      "v2": 1,
-     "v3": 1
+     "v3": 2
     },
     "help_views_by_arrival": {
-     "direct": 6,
-     "fb-rp-1230": 3,
+     "direct": 9,
+     "fb-rp-1230": 5,
      "em-help-123001": 2,
      "em-help-123028": 2,
+     "em-help-123009": 2,
      "sheet-prices": 2,
-     "fm-1222e01": 1
+     "fm-1222e01": 1,
+     "fb-res-hpk-1230": 1,
+     "fb-page-pin": 1
     },
-    "help_note": "Fields from help_submissions on: the supervising session, 30 Dec evening. ONE READ of the host's totals for the Chicago day from 06:00Z to 22:10Z (browser class, own checks none): 16 openings of the request page, 3 forms started (arrival notes fb-rp-1230, em-help-123028, em-help-123001), 2 email steps, 2 tried, 2 saved (fb-rp-1230 and em-help-123001), 0 links followed out. The step counts higher up in this row are the worker's running sums by its own windows and are not changed here. Two notices (17:32Z, 21:16Z): they agree with the 2 saved. Kind of care: assisted living 1, memory care 1; towns chosen: 17 and 17. One later message was asked for (the first of the two). help_families 1 is the family of 17:32Z; help_professional_requests 1 is the request of 21:16Z (state.json measurement_notes). help_note_versions: the copy of 17:45Z carried v2, the copy of 22:07Z v3. Replies from any sender so far: 0.",
-    "help_out": 1
+    "help_note": "Fields from help_submissions on: the supervising session. TWO READS of the host's totals for the Chicago day (06:00Z to 22:10Z, and 22:10Z to 06:00Z read on 31 Dec; browser class): 25 openings of the request page, 5 forms started (fb-rp-1230 three, em-help-123028, em-help-123001), 3 email steps, 3 tried, 3 saved (fb-rp-1230 two, em-help-123001 one), 1 link followed out. The step counts higher up in this row are the worker's running sums by its own windows and are not changed here. Three notices (17:32Z, 21:16Z, 00:41Z on 31 Dec): they agree with the 3 saved. Kind of care: assisted living 2, memory care 1; towns chosen: 17, 17 and 3. One later message was asked for (the first). help_families 2: the senders of 17:32Z and 00:41Z, neither written to before; help_professional_requests 1: the request of 21:16Z. help_qualified 2 (a working definition of the supervising session: a family's own request that names a kind of care and at least one of the 17 towns). help_note_versions: 17:45Z v2; 22:07Z and 09:54Z (31 Dec) v3. Replies from any sender so far: 0.",
+    "help_out": 1,
+    "help_qualified": 2
    },
    {
     "date_chicago": "2026-12-31",
@@ -2790,7 +2794,7 @@
   },
   "help_by_source": {
    "since": "2026-12-29",
-   "updated_utc": "2026-12-31T01:10Z",
+   "updated_utc": "2026-12-31T10:00Z",
    "note": "One line per arrival note of the request page. Each family is counted once, at the arrival note of its first request; a request whose sender is on record as an organisation is a professional's request and never a family; the marked test of 29 Dec is not counted. A conversation is a reply that names a priority or asks something. Amounts of money are not written here. Filled by the supervising session at each evening count from the notices and the host's totals. No rate is stated for a source before ten families have come through it.",
    "sources": {
     "fb-esn-1229": {
@@ -2805,7 +2809,7 @@
      "kind": "group post (Evanston/Skokie neighbours), opening A"
     },
     "fb-rp-1230": {
-     "families": 1,
+     "families": 2,
      "professional_requests": 0,
      "replies": 0,
      "conversations": 0,
@@ -2813,7 +2817,7 @@
      "intro_requests": 0,
      "tours": 0,
      "move_ins": 0,
-     "kind": "group post (Rogers Park), opening A"
+     "kind": "group post (Rogers Park), opening A; two families (30 Dec 17:32Z, 31 Dec 00:41Z)"
     },
     "em-help-123001": {
      "families": 0,
@@ -2848,7 +2852,9 @@
      "move_ins": 0,
      "kind": "the guide's Facebook Page, pinned introduction, up since 31 Dec 01:03Z"
     }
-   }
+   },
+   "families_total": 3,
+   "professional_requests_total": 1
   }
  }
 }
