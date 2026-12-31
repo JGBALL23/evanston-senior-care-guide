@@ -419,6 +419,7 @@ export const PLACES = [
  },
  {
   "name": "Montclair Senior Living and Memory Care",
+  "short": "Montclair",
   "town": "Morton Grove",
   "address": "5520 Lincoln Ave",
   "phone": "(847) 917-1068",

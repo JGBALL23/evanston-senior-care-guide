@@ -250,9 +250,10 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     }
     for (const g of b.groups) for (const x of g.items) { const r = R.find((r) => r.name === x.name); if (!r) { bad("a priced place has no row", x.name); continue; }
       if (x.from && !r.main.join(" ").includes(x.from)) bad("a row does not show the posted amount", x.name + " " + x.from);
-      if (req.care !== "unsure" && A.BUDGET[req.budget] && ["below", "inside", "above"].includes(g.where) && r.tag !== (g.where === "inside" ? "In" : g.where[0].toUpperCase() + g.where.slice(1)) + " range") bad("a row's range mark is not the answer's own", x.name);
+      /* 30 Dec 2026 (ACQ-2081): the top range has no upper end, so no row is marked against it. Before: every range. */
+      if (req.care !== "unsure" && A.BUDGET[req.budget] && req.budget !== "o10" && ["below", "inside", "above"].includes(g.where) && r.tag !== (g.where === "inside" ? "In" : g.where[0].toUpperCase() + g.where.slice(1)) + " range") bad("a row's range mark is not the answer's own", x.name);
       if (req.care !== "unsure" && g.where === "silent" && r.posted) bad("a row shows a price the answer says is not posted", x.name); }
-    if (R.some((r) => r.tag && (req.care === "unsure" || !A.BUDGET[req.budget]))) bad("a range mark without a range");
+    if (R.some((r) => r.tag && (req.care === "unsure" || !A.BUDGET[req.budget] || req.budget === "o10"))) bad("a range mark without a range (or with the top range)");
     for (const t of b.fine) for (const part of t.replace(/ Full disclosure: https:\S+$/, "").split(/https:\/\/\S+/)) if (part.trim().length > 3 && !text.includes(part.replace(/\s+/g, " ").trim())) bad("a required line missing from the document");
     if (b.listed.length && !/Three questions for your first call/.test(text)) bad("no questions block");
     /* 30 Dec 2026 (ACQ-2070): the owner's own invitation (A.OFFER) now stands once on the list's first page; outside it,
@@ -290,25 +291,229 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       if (pay >= 0 && early.some((line) => { const i = gk.indexOf(e40(line)); return i > pay && (next < 0 || i < next) && !(secs[1] && secs[1].h === "Paying" && secs[1].lines.includes(line)); })) pageBad.push(id + ": a line under the wrong heading"); }
     if (/\b(best|top|recommend(ed|s)?|perfect|ideal)\b/i.test(un(h).replace(/Nothing here is (a recommendation|ranked or recommended)/g, ""))) pageBad.push(id + ": a ranking word");
   }
+  /* ---- 3c. THE NOTE, VERSION 3 (30 Dec 2026, ACQ-2076, key help-note-v3-20261230): the checks of
+     ops/proposals/help-note-v3-2026-12-30.md, for each of the 960 choices. The tables below are the proposal's own words,
+     written out here so that the note is held against them and not against itself. ---- */
+  const HI = { u5: 5000, "5to7": 7500, "7to10": 10000, o10: 1e9 };
+  const KEY = { "assisted living": "assisted", "memory care": "memory" };
+  const CHOICES = ["location", "affordability", "the level of care", "State inspection results", "the size of the community"];
+  const QS = {
+    /* Release check of #621: only the table's own question for this row. Before: two more ("Would that town work ...",
+       "Is there a town outside these ..."), which are not in the proposal's table. */
+    town: ["Would one of those towns work for you? Reply with its name and I'll send that list."],
+    medicaid: ["Would it help to see how the Supportive Living Program works, or are you comparing private-pay options too?"],
+    care: ["Would it help to walk through which level of care fits, or to compare costs first?"],
+    "price-unknown": ["Would it help to have the questions to ask about price on a first call, or is location the bigger concern right now?"],
+    limited: (all, pay) => { const how = pay.includes("va") ? "at how VA benefits might help with the cost" : pay.includes("ltci") ? "at what to ask your long-term care insurer" : "at ways families pay for care";
+      return [all ? `Would it help more to see what those prices include, or to look ${how}?` : `Would it help to look at nearby towns, or ${how}?`]; },
+    /* Release check of #621: the town's name, the town of the one place. Before: "these towns" where several were chosen. */
+    one: (town) => [`Would you like to see nearby towns too, or is staying in ${town} the priority?`],
+    urgent: (c) => [`What matters most right now — ${c[0]}, ${c[1]}, or how soon a move could happen?`],
+    default: (c) => [`What's most important to your family right now — ${c[0]}, ${c[1]}, or ${c[2]}?`]
+  };
+  const ACKS = { 0: () => "I know this search can feel overwhelming, and I'm happy to help make it easier.",
+    1: () => "I know finding the right community for someone you love can feel overwhelming. I'm happy to help make that search easier.",
+    2: (req) => req.care === "unsure" ? "I know it's hard to search before you know which kind of care fits. I'm happy to help make that easier."
+      : ["later", "learning"].includes(req.when) ? `Looking into ${A.CARE[req.care]} ahead of time gives you room to compare, and I'm happy to help make that search easier.`
+      : `I know finding the right ${req.care === "memory" ? "memory care" : "assisted living community"} for someone you love can feel overwhelming. I'm happy to help make that search easier.` };
+  const SUITS = /\b(suitable|suits?|good|better|best|recommend\w*|ideal|perfect|top|ranked|first choice|right for)\b/i;
+  const ASKED = /\b(budget|which towns?|what towns?|move date|when (?:do|would|will) you|how (?:will|would|do) you pay|which kind of care|what kind of care)\b/i;
+  const HEALTH = /\b(health|diagnos\w*|medical|medication|conditions?|dementia|alzheimer\w*|memory loss|falls?|mobility|symptoms?)\b/i;
+  const OFFERS = /\b(introduc\w*|tours?|call from|have (?:them|a place|the place) call|pass(?:ing)? on|your details|contact (?:you|them)|put you in touch|arrange\w*)\b/i;
+  /* One bracket after the amount: "(studio)", "(not stated as monthly)" or "(studio, not stated as monthly)" (release check of #621). */
+  const BULLET = /^- (.+?)(?:, ([A-Z][A-Za-z ]+))? — (from )?(\$[\d,]+)(\/month)?(?: \((?:(?!not stated)([a-z ]+?)(?:, |(?=\))))?(not stated as monthly)?\))?(?:, plus a (\$[\d,]+) (community (?:service )?fee))?$/;
+  const own3 = (name) => name === "Westminster Place" || !!(T.find((p) => p.name === name) || {}).same_operator;
+  const v3 = { named: 0, over: 0, q: {}, seen: { noPrice: 0, limited: 0, now: 0, unsure: 0 } };
+  function noteV3(b, made, req, id, bad) {
+    const no = (k, d) => bad.push(k + " " + id + (d ? ": " + d : ""));
+    /* 30 Dec 2026 (ACQ-2081): the top range (over $10,000 a month) is no band the note measures against. */
+    const n = made.count, all = req.towns.length === A.TOWNS.length, band = !!A.BUDGET[req.budget] && req.budget !== "o10", paras = b.lead.split("\n\n");
+    if (req.budget === "o10" && /\b(your range|within|inside|below|under) |over \$10,000/.test(b.lead)) no("the top range: the note says nothing of inside or below", b.lead);
+    /* the frame */
+    if (paras[0] !== "Hi there,") no("the greeting");
+    if (!b.text.startsWith(b.lead + "\n\nWarmly,\n" + b.sign.join("\n") + "\n\n" + b.reply + "\n\n" + A.TRUST + "\n\n")) no("the frame");
+    if (b.text.includes(A.OFFER)) no("the invitation in the note (the tailored question replaces it)");
+    /* the acknowledgment: one of the three, the fullest only by what they told us */
+    if (paras[1] !== ACKS[b.used.ack](req)) no("the acknowledgment", paras[1]);
+    /* the words: 50 to 80 before Warmly; over 80 only in the shortest form, where a fee or a third place is stated */
+    if (b.leadWords !== A.wordCount(b.lead) || b.leadWords < A.NOTE_WORDS.min || b.leadWords > A.NOTE_WORDS.flex) no("words " + b.leadWords);
+    if (b.leadWords > A.NOTE_WORDS.max) { v3.over++; if (!b.used.flex || b.used.ack !== 0 || b.used.units || !(b.bullets === 3 || /, plus a \$/.test(b.lead))) no("over 80 words without a fee or a third place to state", b.leadWords); }
+    /* exactly one question, the last paragraph, and the first row of the table that applies */
+    const q = paras[paras.length - 1];
+    if ((b.lead.match(/\?/g) || []).length !== 1 || !q.includes("?") || q !== b.question) no("not one question at the end");
+    const kinds = req.care === "unsure" ? ["assisted living", "memory care"] : [A.CARE[req.care]];
+    const priced = b.groups.filter((g) => ["below", "inside", "above", "printed"].includes(g.where) && kinds.includes(g.kind)).flatMap((g) => g.items);
+    const at = (w) => b.groups.filter((g) => g.where === w && kinds.includes(g.kind)).flatMap((g) => g.items);
+    const noPrice = n > 0 && !priced.length, limited = req.care !== "unsure" && band && n > 0 && !at("inside").length && !at("below").length && at("above").length > 0;
+    const medicaid = n > 0 && (req.pay || []).includes("medicaid");
+    /* 30 Dec 2026 (ACQ-2081, the proposal refreshed after the first request answered in this form): location always;
+       affordability not with the top range; the way of paying named (insurance, then VA) takes the third place unless the
+       move is as soon as possible. Before: location left out with all 17 towns, and nothing for the way of paying. */
+    const base3 = CHOICES.filter((c) => !(c === "affordability" && req.budget === "o10") && !(c === "the level of care" && req.care !== "assisted"));
+    const pays3 = req.pay || [], third3 = req.when === "now" ? "" : pays3.includes("ltci") ? "how your long-term care insurance fits in" : pays3.includes("va") ? "how VA benefits might help" : "";
+    const left = third3 ? base3.slice(0, 2).concat([third3]) : base3.slice(0, 3);
+    const key = !n ? "town" : medicaid ? "medicaid" : req.care === "unsure" ? "care" : noPrice ? "price-unknown" : limited ? "limited" : n === 1 && !all ? "one" : req.when === "now" ? "urgent" : "default";
+    const want = { limited: () => QS.limited(all, req.pay || []), one: () => QS.one((b.listed[0] || {}).town), urgent: () => QS.urgent(left), default: () => QS.default(left) }[key];
+    if (!(want ? want() : QS[key]).includes(q)) no("the question is not the table's row " + key, q);
+    v3.q[key] = (v3.q[key] || 0) + 1;
+    if (ASKED.test(q) || HEALTH.test(q) || OFFERS.test(q)) no("the question asks what the form asked, about health, or offers what the guide does not do", q);
+    /* 30 Dec 2026 (ACQ-2081): location is offered with all 17 towns too (ticking every town does not say where the person
+       would rather be); affordability is never offered with the top range. Before: location never with all 17 towns. */
+    if (req.budget === "o10" && /\baffordability\b/.test(q)) no("asks about affordability with the top range");
+    if (req.care !== "assisted" && /the level of care,/.test(q)) no("offers the level of care where it is not asked about");
+    if (req.when !== "now" && /how soon a move/.test(q)) no("asks how soon where the move is not as soon as possible");
+    /* the four situations */
+    if (noPrice && !medicaid) { v3.seen.noPrice++; if (!/first thing to ask/.test(b.lead) || /\$/.test(b.lead)) no("no price published: not said plainly"); }
+    /* Release check of #621: held for one place too. Before: only n > 1 (a single place above the range was named with its amount). */
+    if (limited && !medicaid) { v3.seen.limited++; if (n === 1) v3.seen.limitedOne = (v3.seen.limitedOne || 0) + 1; const low = at("above").map((x) => x.from).sort((x, y) => +x.replace(/\D/g, "") - +y.replace(/\D/g, ""))[0];
+      if (!new RegExp(`(the lowest published is|its published starting price is) \\${low}( a month| \\(not stated as monthly\\))`).test(b.lead) || b.bullets
+        || at("above").some((x) => b.lead.includes(x.name) || (T.find((p) => p.name === x.name).short && b.lead.includes(T.find((p) => p.name === x.name).short)))) no("nothing inside the range: the lowest amount, without a name"); }
+    if (req.when === "now" && n) v3.seen.now++;
+    if (req.care === "unsure" && n) { v3.seen.unsure++; if (/(assisted living|memory care) (communities|community) publish/.test(b.lead)) no("the kind of care not known: a kind of care is assumed");
+      /* Release check of #621: each starting price stands with its kind of care. */
+      for (const m of b.lead.matchAll(/\$[\d,]+( a month| \(not stated as monthly\))?/g)) if (!/^ for (assisted living|memory care)/.test(b.lead.slice(m.index + m[0].length)) && !medicaid) no("the kind of care not known: a price without its kind of care", m[0]); }
+    /* Release check of #621: a published price is claimed only where one is published; the verb agrees with "One of". */
+    if (/published (starting )?prices?\b/.test(b.lead.replace(/doesn't publish[^.;]*|None of the \d+ publishes[^.;]*|its published starting price is|the lowest published is/g, "")) && !priced.length) no("claims a published price where none is published");
+    /* 30 Dec 2026 (ACQ-2081): "It's" or "They're" by the number of places marked, those below the range included. */
+    if (/One of the \d+ publishes[^.]*range\. They're/.test(b.lead)) no("'They're' after 'One of the' with one place marked");
+    if (/below it\. It's marked/.test(b.lead)) no("'It's' with more than one place marked");
+    if (/\) \(/.test(b.lead)) no("two brackets in a row");
+    /* what their own choices found: at most three places named, alphabetical, each against its own line */
+    const lines = b.lead.split("\n").filter((l) => /^- /.test(l));
+    if (lines.length !== b.bullets || lines.length > 3) no("more than three places named");
+    const named = [];
+    for (const l of lines) {
+      const m = l.match(BULLET); if (!m) { no("a place's line has another form", l); continue; }
+      const p = T.find((x) => (x.short || x.name) === m[1]); if (!p) { no("a named place is not a record", m[1]); continue; }
+      named.push(p.name);
+      if (!b.listed.some((x) => x.name === p.name && x.town === p.town) || (m[2] ? m[2] !== p.town : !m[1].includes(p.town))) no("a place's town", l);
+      const k = kinds.map((x) => KEY[x]).find((x) => p.price && p.price[x] && "$" + p.price[x][0].toLocaleString("en-US") === m[4]);
+      if (!k) { no("a place's price is not its own", l); continue; }
+      const [amt, note, period] = p.price[k], month = period !== "";
+      if (!!m[5] !== month || !!m[3] !== !month || !!m[7] !== !month) no("/month where the place's line does not say a month, or not where it does", l);
+      if (m[6] && m[6] !== String(note || "").split("; ")[0]) no("a unit that is not the place's own", l);
+      const fee = (String(note || "").match(/a community fee of (\$[\d,]+)/) || [])[1] || (p.price.fee ? "$" + p.price.fee.toLocaleString("en-US") : "");
+      if ((m[8] || "") !== fee) no("a fee its own line states is not named, or one it does not state is", l);
+      if (!band || amt > HI[req.budget]) no("a named place's price is not inside or below the range", l);
+    }
+    if (named.length) v3.named++;
+    if (JSON.stringify(named) !== JSON.stringify([...named].sort((x, y) => x.localeCompare(y)))) no("the places are not in alphabetical order");
+    const aff = at("inside").concat(at("below"));
+    if (named.length && (aff.length > 3 || aff.some((x) => own3(x.name)) || named.length !== aff.length)) no("names places where the counts are due");
+    /* Westminster Place and a place marked same_operator: never named */
+    if (/Westminster Place/.test(b.lead) || T.filter((p) => p.same_operator).some((p) => b.lead.includes(p.name) || (p.short && b.lead.includes(p.short)))) no("names a place of the disclosure sentence");
+    /* every figure is the answer's own; fees and care costs wherever a price is stated; the whole list attached */
+    for (const a of b.lead.match(/\$[\d,]+/g) || []) if (!made.text.includes(a)) no("an amount not in the answer", a);
+    if (/\$/.test(b.lead) && !b.lead.includes("Additional fees and care costs may apply.")) no("a price without 'Additional fees and care costs may apply.'");
+    if (!(n >= 2 ? new RegExp(`I've attached ${n === 2 ? "both" : "all " + n} options`) : n === 1 ? /I've attached (its details|the one licensed community there)/ : /the attached page/).test(b.lead)) no("does not say the whole list is attached");
+    if (RANKS.test(b.lead) || SUITS.test(b.lead) || b.summary.some((t) => RANKS.test(t) || SUITS.test(t))) no("a word that ranks, promises or calls a place suitable", (b.lead + " " + b.summary.join(" ")).match(RANKS) || (b.lead + " " + b.summary.join(" ")).match(SUITS));
+    /* the page's summary: the note's sentences of fact, as sentences, with every named place and figure */
+    const sum = b.summary.join(" ");
+    if (!b.summary.length || b.summary.some((t) => /\n|^- |\?|attach|Hi there|Warmly/.test(t) || !/[.]$/.test(t))) no("the summary does not read as sentences of fact", sum);
+    for (const l of lines) { const m = l.match(BULLET); if (m) for (const x of [m[1], m[4], m[8]].filter(Boolean)) if (!sum.includes(x)) no("the summary leaves out a named place's fact", x); }
+    const back = (t) => t.replace(/^The list below has /, "I've attached ").replace("(details below)", "(details attached)").replace("is in the list below.", "is on the attached page.")
+      .replace("marked in the list below.", "marked on the attached list.").replace("The list below says", "The attached page says");
+    for (const t of b.summary) if (!/other towns this guide covers: /.test(t) && !(lines.length && /: .*\)\.$/.test(t)) && !b.lead.includes(back(t))) no("a summary sentence that is not the note's", t);
+    if (b.followUp !== A.followUpText(req, n)) no("the later message is not built from the request");
+  }
   let n = 0, bad = [], minW = 999, maxW = 0;
   for (const care of Object.keys(A.CARE)) for (const towns of townSets) for (const when of Object.keys(A.WHEN)) for (const budget of Object.keys(A.BUDGET)) for (const followUp of [false, true]) {
     const req = { care, towns, when, budget, pay: ["unsure"], followUp }, id = `${care}/${towns.length}/${when}/${budget}/${followUp}`;
     let made, b; try { made = A.answer(T, req, day); b = A.note(T, req, day, made); } catch (e) { bad.push("build " + id + " " + e.message); continue; }
     n++; minW = Math.min(minW, b.leadWords); maxW = Math.max(maxW, b.leadWords);
-    if (b.leadWords < A.NOTE_WORDS.min || b.leadWords > A.NOTE_WORDS.max) bad.push("words " + b.leadWords + " " + id);
-    if ((b.lead.match(/\?/g) || []).length !== 1) bad.push("questions " + id);
-    if (RANKS.test(b.lead) || b.summary.some((t) => RANKS.test(t))) bad.push("a word that ranks or promises " + id + ": " + (b.lead.match(RANKS) || b.summary.join(" ").match(RANKS))[0]);
-    for (const m of b.lead.matchAll(/([A-Z][^.:;]*?) \(from (\$[\d,]+)\)/g)) { const pair = `${m[1].replace(/^.*: /, "").replace(/^and /, "")} (from ${m[2]})`.replace(/^.*(?:, | and )(?=[A-Z])/, ""); if (!made.text.includes(pair)) bad.push("pair not in the answer " + id + " " + pair); }
-    if (/Westminster Place/.test(b.lead) || T.filter((p) => p.same_operator).some((p) => b.lead.includes(p.name))) bad.push("names a place of the disclosure sentence " + id);
-    if (made.count && !new RegExp(made.count === 2 ? "has both " : `(has all ${made.count} |has the one )`).test(b.lead)) bad.push("count " + id);
-    if (/\ball 2\b/.test(b.lead) || (made.count === 1 && /posts no .*price/.test(b.lead) && /posted price/.test(b.lead))) bad.push("a count or a price said two ways " + id);
+    noteV3(b, made, req, id, bad);
     for (const t of [A.DEFAULT_LINE, A.SAID + " Full disclosure: " + A.SITE + "/sourcing/#disclosure", "read with AI tools", "reply DELETE", A.TRUST, followUp ? "one more message comes in about two weeks" : "Nothing more is sent unless you reply."]) if (!b.text.includes(t)) bad.push("missing " + t.slice(0, 30) + " " + id);
     if (!b.text.trim().endsWith(A.DEFAULT_LINE)) bad.push("last line " + id);
     if (JSON.stringify(JSON.parse(b.codes)) !== JSON.stringify({ care, towns: [...towns].sort(), when, budget, pay: ["unsure"], followUp })) bad.push("codes " + id);
     docCheck(D.build(req, day, T), req, id);
     pageCheck(req, made, id);
   }
-  check("the note: 960 choices built, 50 to 80 words before the signature, one question, the required lines", n === 960 && bad.length === 0 && A.NOTE_WORDS.min === 50 && A.NOTE_WORDS.max === 80, `${n} built, words ${minW}-${maxW}; ` + bad.slice(0, 4).join(" | "));
+  check("the note (version 3): 960 choices built, 50 to 80 words before Warmly (to 92 only for a fee or a third place), the checks of the proposal", n === 960 && bad.length === 0 && A.NOTE_WORDS.min === 50 && A.NOTE_WORDS.max === 80 && A.NOTE_WORDS.flex === 92, `${n} built, words ${minW}-${maxW}; ` + bad.slice(0, 4).join(" | "));
+  check("the note (version 3): the four situations are among the 960 and each gets its own words and question (no price published; nothing inside the range; as soon as possible; kind of care not known)",
+    Object.values(v3.seen).every((x) => x > 0) && v3.q["price-unknown"] > 0 && v3.q.limited > 0 && v3.q.urgent > 0 && v3.q.care > 0 && v3.named > 0, JSON.stringify(v3));
+  {
+    /* The ways of paying the 960 do not vary (they ask "not sure"): the same checks with each other way, where Medicaid
+       and VA benefits or long-term care insurance change the question or the facts that stand first. */
+    let pn = 0; const pBad = [];
+    for (const pay of [["own"], ["va"], ["ltci"], ["medicaid"], ["medicaid", "own"]]) for (const care of Object.keys(A.CARE)) for (const towns of townSets) for (const when of Object.keys(A.WHEN)) for (const budget of Object.keys(A.BUDGET)) {
+      const req = { care, towns, when, budget, pay, followUp: false }, id = `${pay.join("+")}/${care}/${towns.length}/${when}/${budget}`;
+      let made, b; try { made = A.answer(T, req, day); b = A.note(T, req, day, made); } catch (e) { pBad.push("build " + id + " " + e.message); continue; }
+      pn++; noteV3(b, made, req, id, pBad);
+      if (made.count && pay.includes("medicaid") && (b.bullets || !/^Hi there,\n\n[^\n]+\n\nOne thing to know first: Illinois Medicaid doesn't pay in licensed assisted living\./.test(b.lead) || /\$/.test(b.lead))) pBad.push("Medicaid: its fact first, no place named, no price summed up " + id);
+    }
+    check("the note (version 3) with each way of paying (2,400 more): Medicaid's fact first and no place named; VA or insurance in the question", pn === 2400 && pBad.length === 0, `${pn} built; ` + pBad.slice(0, 3).join(" | "));
+  }
+  {
+    /* Release check of #621 (30 Dec 2026): each town alone, each kind of care, range and way of paying, and the same with
+       Westminster Place given a test price inside the $5,000 to $7,500 range, so that the rules on one place, on Medicaid
+       with one place, on "One of the ..." and on a place of the disclosure sentence are reached. */
+    let sn = 0; const sBad = [], before = v3.seen.limitedOne || 0;
+    const T2 = T.map((p) => (p.name === "Westminster Place" ? { ...p, price: { ...p.price, assisted: [6000, ""] } } : p));
+    for (const [places, tag] of [[T, "live"], [T2, "test price"]]) for (const town of A.TOWNS) for (const care of Object.keys(A.CARE)) for (const budget of Object.keys(A.BUDGET)) for (const pay of [["own"], ["medicaid"]]) {
+      const req = { care, towns: [town], when: "soon", budget, pay, followUp: false }, id = `${tag}/${town}/${care}/${budget}/${pay}`;
+      let made, b; try { made = A.answer(places, req, day); b = A.note(places, req, day, made); } catch (e) { sBad.push("build " + id + " " + e.message); continue; }
+      sn++; noteV3(b, made, req, id, sBad);
+    }
+    const lf = A.note(T, { care: "assisted", towns: ["Lake Forest"], when: "soon", budget: "5to7", pay: ["medicaid"], followUp: false }, day);
+    const df = A.note(T, { care: "assisted", towns: ["Deerfield"], when: "soon", budget: "u5", pay: ["own"], followUp: false }, day);
+    const wp = A.note(T2, { care: "assisted", towns: ["Evanston"], when: "soon", budget: "5to7", pay: ["own"], followUp: false }, day);
+    check("one place, Medicaid, no price published: no price is claimed (assisted living, Lake Forest), in the note and the page's summary", !/published price/.test(lf.lead + lf.summary.join(" ")) && lf.lead.includes("I've attached the one licensed community there, with its State record."));
+    check("one place whose only price is above the range: the amount without the name (assisted living, Deerfield, under $5,000)", !/Weinberg/.test(df.lead + df.summary.join(" ")) && /its published starting price is \$7,875 \(not stated as monthly\)/.test(df.lead) && df.question === "Would it help to look at nearby towns, or at ways families pay for care?");
+    check("'One of the 4 ...' is followed by 'It's marked', and the place of the disclosure sentence is not named", /One of the 4 publishes an assisted living starting price within your range\. It's marked on the attached list\./.test(wp.lead) && !/Westminster/.test(wp.lead));
+    check("each town alone, live and with a test price (1,020): the checks of the proposal, one place above the range included", sn === 1020 && sBad.length === 0 && (v3.seen.limitedOne || 0) > before, `${sn} built; ` + sBad.slice(0, 3).join(" | "));
+  }
+  {
+    /* 30 Dec 2026 (ACQ-2081): the proposal refreshed after the first request answered in this form. The top range has no
+       upper end: count and span in the note, no row marked, the plain count on the page; the way of paying named takes
+       the third place of the question; affordability is not offered with the top range. */
+    const o = { care: "assisted", towns: A.TOWNS, when: "soon", budget: "o10", pay: ["own"], followUp: false }, bo = A.note(T, o, day);
+    const ho = A.pageHtml(T, o, A.answer(T, o, day));
+    check("the top range: count and span in the note, nothing of inside or below, no row marked, the plain count on the page",
+      bo.lead.includes("Eight of the 19 publish assisted living starting prices, from $4,800 to $7,875; the others you'll need to ask.") && !/your range|within|below|over \$10,000/.test(bo.lead)
+      && bo.question === "What's most important to your family right now — location, the level of care, or State inspection results?"
+      && !/<span class="ha__tag">/.test(ho) && /<div class="ha__finding"><strong>We found assisted living starting prices on eight of the 19 sites\./.test(ho));
+    const bl = A.note(T, { care: "memory", towns: ["Evanston"], when: "later", budget: "o10", pay: ["ltci"], followUp: false }, day);
+    const bv = A.note(T, { care: "assisted", towns: A.TOWNS, when: "soon", budget: "5to7", pay: ["va"], followUp: false }, day);
+    check("the way of paying named takes the third place (insurance; VA), location always offered",
+      bl.question === "What's most important to your family right now — location, State inspection results, or how your long-term care insurance fits in?"
+      && bv.question === "What's most important to your family right now — location, affordability, or how VA benefits might help?");
+  }
+  {
+    /* The six examples of the proposal (made on 30 Dec 2026 from the live records), word for word, with their word counts. */
+    const EX = {
+    A: [80, "Subject: Your assisted living list: 19 communities in Evanston and the North Shore\n\nHi there,\n\nI know finding the right assisted living community for someone you love can feel overwhelming. I'm happy to help make that search easier.\n\nTwo assisted living communities publish starting prices under $5,000 a month:\n- Montclair, Morton Grove — $4,800/month (studio), plus a $5,500 community fee\n- Sunrise of Highland Park — $4,900/month (studio)\nAdditional fees and care costs may apply. I've attached all 19 options for comparison.\n\nWhat matters most right now — location, affordability, or how soon a move could happen?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
+    B: [80, "Subject: Your assisted living list: 3 communities in Northbrook\n\nHi there,\n\nI know finding the right assisted living community for someone you love can feel overwhelming. I'm happy to help make that search easier.\n\nNone of the 3 publishes an assisted living price, so price is the first thing to ask each one. I've attached all 3 options for comparison, with phone numbers you can tap.\n\nWould it help to have the questions to ask about price on a first call, or is location the bigger concern right now?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
+    C: [76, "Subject: Your memory care list: 19 communities in Evanston and the North Shore\n\nHi there,\n\nI know this search can feel overwhelming, and I'm happy to help make it easier.\n\nNone of the 19 publishes a memory care starting price under $5,000 a month; the lowest published is $6,999 a month, and ten don't publish one. Additional fees and care costs may apply. I've attached all 19 options for comparison.\n\nWould it help more to see what those prices include, or to look at ways families pay for care?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
+    D: [78, "Subject: Your assisted living or memory care list: 5 communities in Evanston, Skokie and Wilmette\n\nHi there,\n\nI know it's hard to search before you know which kind of care fits. I'm happy to help make that easier.\n\nPublished starting prices begin at $7,575 for assisted living and $10,995 for memory care (neither stated as monthly); three of the 5 don't publish one. Additional fees and care costs may apply. I've attached all 5 options for comparison.\n\nWould it help to walk through which level of care fits, or to compare costs first?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
+    E: [77, "Subject: Your assisted living list: 19 communities in Evanston and the North Shore\n\nHi there,\n\nLooking into assisted living ahead of time gives you room to compare, and I'm happy to help make that search easier.\n\nEight of the 19 publish assisted living starting prices, from $4,800 to $7,875; the others you'll need to ask. Additional fees and care costs may apply. I've attached all 19 options for comparison, with phone numbers you can tap.\n\nWhat's most important to your family right now — location, affordability, or the level of care?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
+    F: [78, "Subject: Your assisted living list: 4 communities in Evanston, Skokie and Wilmette\n\nHi there,\n\nI know finding the right assisted living community for someone you love can feel overwhelming. I'm happy to help make that search easier.\n\nOne thing to know first: Illinois Medicaid doesn't pay in licensed assisted living. Its route is the Supportive Living Program, in other buildings (details attached).\n\nI've attached all 4 options with their published starting prices.\n\nWould it help to see how the Supportive Living Program works, or are you comparing private-pay options too?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
+    };
+    const REQ = { A: { care: "assisted", towns: A.TOWNS, when: "now", budget: "u5", pay: ["own"] }, B: { care: "assisted", towns: ["Northbrook"], when: "soon", budget: "5to7", pay: ["own"] },
+      C: { care: "memory", towns: A.TOWNS, when: "soon", budget: "u5", pay: ["own"] }, D: { care: "unsure", towns: ["Evanston", "Skokie", "Wilmette"], when: "soon", budget: "unsure", pay: ["own"] },
+      E: { care: "assisted", towns: A.TOWNS, when: "learning", budget: "unsure", pay: ["own"] }, F: { care: "assisted", towns: ["Evanston", "Skokie", "Wilmette"], when: "soon", budget: "5to7", pay: ["medicaid"] } };
+    const off = [];
+    for (const [k, [w, want]] of Object.entries(EX)) {
+      const b = A.note(T, { ...REQ[k], followUp: false }, day), got = "Subject: " + b.subject + "\n\n" + b.lead + "\n\nWarmly,\n" + b.sign.join("\n");
+      if (got !== want || b.leadWords !== w) off.push(k + " (" + b.leadWords + " words): " + (got.split("\n").find((l, i) => l !== want.split("\n")[i]) || ""));
+    }
+    check("the note (version 3): the six examples of the proposal come out word for word, with their word counts", off.length === 0, off.join(" | "));
+  }
+  {
+    /* The later message (version 3, the proposal's draft): built from the request, one question, never a second message. */
+    const fBad = [];
+    for (const care of Object.keys(A.CARE)) for (const k of [0, 1, 2, 3, 19, null]) {
+      const req = { care, towns: ["Evanston"], when: "soon", budget: "unsure", pay: ["own"] }, lead = k === null ? A.FOLLOW_UP : A.followUpLead(req, k), text = k === null ? A.followUpText() : A.followUpText(req, k), w = A.wordCount(lead), id = care + "/" + k;
+      if (w < A.NOTE_WORDS.min || w > A.NOTE_WORDS.max) fBad.push("words " + w + " " + id);
+      if (!lead.startsWith("Hi there,\n\nTwo weeks ago I sent you ") || !/, and you said I could write once\. I hope the search is going well\.\n\n/.test(lead)) fBad.push("the opening " + id);
+      if ((lead.match(/\?/g) || []).length !== 1 || !/^Where do things stand now — /m.test(lead)) fBad.push("not one question " + id);
+      if (k !== null && !lead.includes(k === 0 ? `for ${A.CARE[care]} in the towns you chose` : k === 1 ? `the one ${A.CARE[care]} community` : `the list of ${k} ${A.CARE[care]} communities`)) fBad.push("not built from the request " + id);
+      if (text !== lead + "\n\nWarmly,\n" + A.SIGN.join("\n") + "\n\nNothing else is sent unless you reply, and your reply goes to no community.\n\n" + A.DEFAULT_LINE + "\n") fBad.push("the frame and the required lines " + id);
+      if (text.includes(A.OFFER) || HEALTH.test(lead) || OFFERS.test(lead) || ASKED.test(lead) || RANKS.test(lead) || SUITS.test(lead) || /\b(again|another message|next message|second message)\b/i.test(text)) fBad.push("a word it may not hold " + id);
+    }
+    check("the later message (version 3): built from the request, 50 to 80 words before Warmly, one question, the one message agreed to, no community, the default line", fBad.length === 0, fBad.slice(0, 3).join(" | "));
+    check("the later message is the proposal's draft word for word", A.followUpLead({ care: "assisted" }, 19) === "Hi there,\n\nTwo weeks ago I sent you the list of 19 assisted living communities, and you said I could write once. I hope the search is going well.\n\nWhere do things stand now — still comparing, visited a place, or made a choice? If it would help, tell me which two or three you're weighing and I'll put them side by side on one page.");
+    check("a dash or a bullet mark standing alone is not a word", A.wordCount("- Montclair, Morton Grove — $4,800/month • a") === 5);
+  }
   check("the page's answer for each of the 960: every line, fact, link and number of the answer, no ranking word", pageBad.length === 0, pageBad.length + ": " + pageBad.slice(0, 3).join(" | "));
   check("the list of each of the 960: every fact and link of the answer, the range marks the answer's own, the disclosure, no ranking word", docBad.length === 0, docBad.length + ": " + docBad.slice(0, 3).join(" | "));
   {
@@ -326,7 +531,8 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       fn++;
       if (!made.count) continue;
       const inside = b.groups.filter((g) => g.where === "inside").flatMap((g) => g.items);
-      const shouldName = care !== "unsure" && !!A.BUDGET[budget] && made.count > 1 && inside.length >= 1 && inside.length <= 2 && !inside.some((x) => own(x.name));
+      /* 30 Dec 2026 (ACQ-2081): with the top range the finding gives the plain count. */
+      const shouldName = care !== "unsure" && !!A.BUDGET[budget] && budget !== "o10" && made.count > 1 && inside.length >= 1 && inside.length <= 2 && !inside.some((x) => own(x.name));
       const page = headOf(A.pageHtml(T, req, made), /<div class="ha__finding"><strong>([^<]*)<\/strong>/);
       const list = headOf(D.html(D.build(req, day, T)), /<div class="call"><b>([^<]*)<\/b>/);
       for (const [where, h] of [["page", page], ["list", list]]) {
@@ -346,10 +552,13 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       A.finding([cell("A Place", false), cell("B Place", false), { ...cell("C Place", false), tag: "", from: "" }], fr, 3).head === "Two of the three post a starting price inside your range: A Place (from $5,000) and B Place (from $5,000)."
       && A.finding([cell("A Place", false), cell("Westminster Place", true), { ...cell("C Place", false), tag: "", from: "" }], fr, 3).head === "Two of the three post a starting price inside your range."
       && A.finding([cell("A Place", false), cell("B Place", false), cell("C Place", false)], fr, 4).head === "Three of the four post a starting price inside your range.");
-    const fu = A.FOLLOW_UP, fw = A.wordCount(fu);
+    /* 30 Dec 2026 (ACQ-2076): the later message is version 3 (the proposal's draft, built from the request); its words,
+       its one question and its required lines are held by "the later message (version 3)" above. Before: "said I could
+       write to you once, so this is that one message", the default line between the message and the signature. */
+    const fu = A.followUpText({ care: "memory" }, 7), fw = A.wordCount(A.followUpLead({ care: "memory" }, 7));
     check("the later message: inside NOTE_WORDS, one question, the one message agreed to, nothing else unless they reply, no community, the default line",
-      fw >= A.NOTE_WORDS.min && fw <= A.NOTE_WORDS.max && (fu.match(/\?/g) || []).length === 1 && /said I could write to you once, so this is that one message/.test(fu)
-      && fu.includes("Nothing else is sent unless you reply") && fu.includes("your reply goes to no community") && A.followUpText().includes("\n\n" + A.DEFAULT_LINE + "\n\n") && !/This is it\./.test(fu), fw + " words");
+      fw >= A.NOTE_WORDS.min && fw <= A.NOTE_WORDS.max && (fu.match(/\?/g) || []).length === 1 && /you said I could write once/.test(fu)
+      && fu.includes("Nothing else is sent unless you reply") && fu.includes("your reply goes to no community") && fu.endsWith("\n\n" + A.DEFAULT_LINE + "\n") && !/This is it\./.test(fu), fw + " words");
     const dek = (readFileSync(join(ROOT, "help/index.html"), "utf8").match(/<p class="hub__dek">([^<]*)<\/p>/) || [])[1] || "";
     const sentences = dek.replace(/&rsquo;/g, "'").split(/(?<=\.) /);
     check("the first paragraph of /help/: short sentences (at most 25 words), what to do, what shows, and when", sentences.length >= 3 && sentences.every((x) => A.wordCount(x) <= 25)
@@ -362,9 +571,12 @@ check("due by the end of the next working day, weekends and holidays skipped", F
      check after it holds the limits, the one question and the four assurances.
      30 Dec 2026 (ACQ-2070): its one question is now the owner's invitation (A.OFFER), in place of "Did the list help? One
      word is enough: ..."; "a list of senior living places" became "a list of places" to stay inside NOTE_WORDS. The
-     assertion pins the new opening word for word; the four assurances are held by the check above, unchanged. */
-  check("the later message is word for word, with the default line and the signature", A.followUpText().startsWith("Hello, two weeks ago you asked Evanston Senior Care Guide for a list of places and said I could write to you once, so this is that one message. " + A.OFFER + " Just reply to this email, or send one word: VISITED, CHOSE, LOOKING or STOPPED.")
-    && A.followUpText().includes("your reply goes to no community.\n\n" + A.DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide"));
+     assertion pins the new opening word for word; the four assurances are held by the check above, unchanged.
+     30 Dec 2026 (ACQ-2076): version 3, the proposal's draft: "Hi there," / two weeks ago, the list, write once / one
+     question / "Warmly," and the signature / the required lines. Before: the opening "Hello, two weeks ago you asked ...",
+     the invitation and the one-word replies, the default line before the signature. */
+  check("the later message is word for word, with the signature and the default line", A.followUpText({ care: "assisted" }, 19) === A.followUpLead({ care: "assisted" }, 19) + "\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide\n\nNothing else is sent unless you reply, and your reply goes to no community.\n\n" + A.DEFAULT_LINE + "\n"
+    && A.followUpText().startsWith("Hi there,\n\nTwo weeks ago I sent you the list you asked for, and you said I could write once."));
   /* ---- ACQ-2070 (30 Dec 2026): the invitation to ask for help comparing, once on each of the five things a family sees ---- */
   {
     const D = await import(join(ROOT, "tools/help_list_pdf.mjs"));
@@ -375,8 +587,10 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       const req = { care, towns, when, budget, pay: ["unsure"], followUp }, id = `${care}/${towns.length}/${when}/${budget}/${followUp}`;
       let made, b, doc, page; try { made = A.answer(T, req, day); b = A.note(T, req, day, made); doc = D.html(D.build(req, day, T)); page = A.pageHtml(T, req, made); } catch (e) { bad.push("build " + id + " " + e.message); continue; }
       n++;
-      if (times(b.text, A.OFFER) !== 1 || !b.lead.endsWith(A.OFFER_MAIL) || (b.lead.match(/\?/g) || []).length !== 1) bad.push("note " + id);
-      if (b.leadWords < A.NOTE_WORDS.min || b.leadWords > A.NOTE_WORDS.max) bad.push("note words " + b.leadWords + " " + id);
+      /* 30 Dec 2026 (ACQ-2076): in the note (version 3) the tailored question replaces the invitation. Before: the note
+         held A.OFFER once and ended with A.OFFER_MAIL, inside NOTE_WORDS.max. */
+      if (times(b.text, A.OFFER) !== 0 || b.lead.endsWith(b.question) !== true || (b.lead.match(/\?/g) || []).length !== 1) bad.push("note " + id);
+      if (b.leadWords < A.NOTE_WORDS.min || b.leadWords > A.NOTE_WORDS.flex) bad.push("note words " + b.leadWords + " " + id);
       if (b.summary.some((x) => x.includes(A.OFFER))) bad.push("the page summary repeats the note's question " + id);
       const first = doc.split('class="pb"')[0];
       if (times(doc, A.OFFER) !== 1 || times(first, A.OFFER) !== 1 || !first.includes(`<div class="offer"><b>${A.OFFER}</b><span>${A.OFFER_LIST}</span></div>`) || /Questions\? Reply/.test(doc)) bad.push("list " + id);
@@ -387,8 +601,9 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       if (/<(form|button|input)\b/.test(page)) bad.push("the answer holds a control " + id);
       if (RANKS.test(strip(page).replace(/Nothing here is (a recommendation|ranked or recommended)/g, ""))) bad.push("ranking word on the page " + id);
     }
-    check("the invitation over the 960: once in the note as its one question, once on the list's first page, once in the page's answer after the table", n === 960 && bad.length === 0, `${n} built; ` + bad.slice(0, 4).join(" | "));
-    check("the invitation in the later message: once, its one question, inside NOTE_WORDS", times(A.FOLLOW_UP, A.OFFER) === 1 && (A.FOLLOW_UP.match(/\?/g) || []).length === 1 && A.wordCount(A.FOLLOW_UP) <= A.NOTE_WORDS.max && A.wordCount(A.FOLLOW_UP) >= A.NOTE_WORDS.min, A.wordCount(A.FOLLOW_UP) + " words");
+    check("the invitation over the 960: not in the note (its own question instead), once on the list's first page, once in the page's answer after the table", n === 960 && bad.length === 0, `${n} built; ` + bad.slice(0, 4).join(" | "));
+    /* 30 Dec 2026 (ACQ-2076): the later message (version 3) asks the draft's own question. Before: it held A.OFFER once. */
+    check("the invitation in the later message: not there (its own one question), inside NOTE_WORDS", times(A.followUpText(), A.OFFER) === 0 && (A.FOLLOW_UP.match(/\?/g) || []).length === 1 && A.wordCount(A.FOLLOW_UP) <= A.NOTE_WORDS.max && A.wordCount(A.FOLLOW_UP) >= A.NOTE_WORDS.min, A.wordCount(A.FOLLOW_UP) + " words");
     const hp = readFileSync(join(ROOT, "help/index.html"), "utf8"), facts = (hp.match(/<ul class="help__facts">([\s\S]*?)<\/ul>/) || ["", ""])[1];
     check("one line before the form, with the three ticks: help comparing can be asked for, nothing depends on it", times(hp, A.OFFER_FORM) === 1 && facts.includes(`<li>${A.OFFER_FORM}</li>`) && (facts.match(/<li>/g) || []).length === 4 && hp.indexOf(A.OFFER_FORM) < hp.indexOf('<form id="help-form"'));
     check("the invitation's words promise nothing more and rank nothing", ![A.OFFER, A.OFFER_MAIL, A.OFFER_LIST, A.OFFER_FORM].some((x) => RANKS.test(x) || /\b(today|now|soon|only|hurry|last|few|deadline|spots?|openings?)\b/i.test(x)));
@@ -400,8 +615,14 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     check("the mailbox gets the note under 'the answer', the file to attach and the choices as codes", t.includes("----- the answer -----") && t.includes("Attach: " + nt.file) && /^Your-(memory-care|assisted-living|senior-living)-list-\d{4}-\d\d-\d\d\.pdf$/.test(nt.file) && /CODES: \{"care":/.test(t) && t.includes(nt.lead) && !t.includes("ASK EACH ONE FIRST") && t.includes("node tools/help_list_pdf.mjs '"));
     check("the document is made for the Chicago day of the note and its file", t.includes("node tools/help_list_pdf.mjs '" + nt.codes + "' " + F.chicagoDay(Date.now()) + " (it writes " + nt.file + ")") && nt.day === F.chicagoDay(Date.now()));
     check("the codes hold the choices and nothing of the person", !/family@|reference|[0-9A-F]{6}"/.test(t.match(/CODES: (.*)/)[1]));
-    check("asked for, the later message is in the mail with its day", t.includes("----- the later message, on or after ") && t.includes(A.FOLLOW_UP));
-    check("the page gets the same summary first", Array.isArray(r.answer.summary) && r.answer.summary.length >= 2 && r.answer.summary.every((x) => nt.lead.includes(x.replace("The list below", "The attached list").replace("the list below names", "the attached page names"))));
+    /* 30 Dec 2026 (ACQ-2076): the mailbox now carries the later message built from the request (kind of care, number of
+       places), the same text note() returns as followUp. Before: the generic A.FOLLOW_UP. */
+    check("asked for, the later message is in the mail with its day", t.includes("----- the later message, on or after ") && t.includes(nt.followUp) && nt.followUp !== A.followUpText());
+    /* 30 Dec 2026 (ACQ-2076): the summary is the note's sentences of fact (version 3); where the note has one line per
+       place, the summary names them in its sentence. Before: every summary sentence, with "The list below" read as "The
+       attached list", stood in the note as it is. */
+    check("the page gets the same summary first", Array.isArray(r.answer.summary) && r.answer.summary.length >= 2 && JSON.stringify(r.answer.summary) === JSON.stringify(nt.summary)
+      && r.answer.summary.every((x) => /[.]$/.test(x) && !/\n|\?|attach/.test(x) && (nt.lead.includes(x.replace(/^The list below has /, "I've attached ")) || /: .*\)\.$/.test(x))));
   } else check("records too old today: the note is not tested through the function", true);
 }
 
