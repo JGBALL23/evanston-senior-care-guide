@@ -16,3 +16,4 @@ node check-guides.js: 14740 passed, 0 failed
 node tools/test_help_compare.mjs: 9 passed, 0 failed
 
 Reopened: in 25,064 of 50,208 notes (49.9%) with Medicaid plus own funds or long-term care insurance and a range, the commit falls back to the old Medicaid-first form instead of the task's rule (the rule's form would be 93 to 114 words). The task allows no such exception, so it needs a decision on what gives way when the ordinary finding plus the Medicaid sentence does not fit in 92 words.
+Reader: agent in cse_014eaiSbtUzJaXNYz5dLyRPX
