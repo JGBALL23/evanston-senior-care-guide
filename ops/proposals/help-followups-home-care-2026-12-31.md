@@ -10,6 +10,8 @@ On the send day: skip if the agency has written, declined, opted out or bounced 
 
 ## em-help-123101: Best In-Home Service, Northbrook (thread of em-1210r14)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210r14 (first email shipped; no answer recorded)
 - Subject: Re: One question about a page for families
 - Answer used for: Which of the request page's choices (kind of care, timing, monthly range) families near Northbrook weigh first.
@@ -17,10 +19,11 @@ On the send day: skip if the agency has written, declined, opted out or bounced 
 ```
 Hello,
 
-When a family you care for in Northbrook decides a move would be safer, what do they ask about first: medication help, memory care or the monthly cost?
+A short follow-up to my note of 7 December about a page for families. When a Northbrook family you care for decides a move would be safer, they need to see the options quickly. For that moment there is now a free page that lists each State-licensed place near Northbrook fitting the care they choose, with the starting price it prints. It needs only an email address and shares nothing with any community.
 
-For that moment there is now a free page that lists each State-licensed place near Northbrook fitting the care they choose, with the starting price it prints.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123101
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -32,6 +35,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123102: BRC Access Care, Lincolnwood (thread of em-1210r15)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210r15 (first email shipped; no answer recorded)
 - Subject: Re: A free page you are welcome to share
 - Answer used for: How often an in-home assessment ends with a family looking at a move, which bears on the page's timing choice.
@@ -39,10 +44,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-After your free in-home assessment, how often does a Lincolnwood family conclude that home is no longer enough?
+Following up on my note of 7 December. When an in-home assessment shows that home is no longer enough, a Lincolnwood family's next question is usually where to look. For those families, a free page now asks five short questions and shows every licensed assisted living or memory care place nearby that fits, nothing ranked, no calls. An email address is all it asks, and no community sees the request.
 
-For those families, a free page now asks five short questions and shows every licensed assisted living or memory care place nearby that fits, nothing ranked, no calls.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123102
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -54,6 +60,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123103: Carelink Plus, Glenview (thread of em-1210r16)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210r16 (first email shipped; no answer recorded)
 - Subject: Re: A free page for the families you see
 - Answer used for: Whether families leaving live-in care start from memory care or assisted living, which decides the page's default choice.
@@ -61,10 +69,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When round-the-clock care at home stops being workable, do Glenview families usually look at memory care first or at assisted living?
+One follow-up to my note of 7 December. When round-the-clock care at home stops being workable, Glenview families have to compare memory care and assisted living, often in a hurry. Either way, a free page now shows each licensed place in Glenview and the towns around it that fits the care picked, with dated starting prices and State records. Nothing is passed to any community; the page asks only for an email address.
 
-Either way, a free page now shows each licensed place in Glenview and the towns around it that fits the care picked, with dated starting prices and State records.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123103
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -76,6 +85,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123104: CarePath Home Care, Northbrook (thread of em-1210r17)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210r17 (first email shipped; no answer recorded)
 - Subject: Re: One question about a page for families
 - Answer used for: Who starts the conversation about a move after repeated falls, which tells where the page is best put in front of families.
@@ -83,10 +94,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When falls keep happening despite care at home, who usually raises a move first: the family, the doctor or your caregivers?
+A brief follow-up to my note of 14 December. When falls keep happening despite care at home, someone in the family usually raises a move, and then they need a list of places. For when it comes up, a free page lists every licensed assisted living and memory care place in Northbrook and 16 nearby towns that fits, alphabetically, with State records. The request stays with the guide: an email address is the one thing asked, and no community receives it.
 
-For when it comes up, a free page lists every licensed assisted living and memory care place in Northbrook and 16 nearby towns that fits, alphabetically, with State records.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123104
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -98,6 +110,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123105: Genesis Caregiving, Glenview (thread of em-1210r19)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210r19 (first email shipped; no answer recorded)
 - Subject: Re: A free page for the families you see
 - Answer used for: What share of respite families go on to compare places, a measure of how many families the page could serve.
@@ -105,10 +119,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-After a stretch of respite, what share of the Glenview families you help end up comparing places to move to?
+A short follow-up to my note of 14 December about the families you see. After a stretch of respite some Glenview families decide to compare places to move to. For them, there is now a free page: pick the towns, the care and a monthly range, and it lists each licensed place that fits with the starting price it posts. It asks for an email address only and passes nothing to any community.
 
-For them, there is now a free page: pick the towns, the care and a monthly range, and it lists each licensed place that fits with the starting price it posts.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123105
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -120,6 +135,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123106: Living Spring Services, Glenview (thread of em-1210r20)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210r20 (first email shipped; no answer recorded)
 - Subject: Re: One question about a page for families
 - Answer used for: Whether cost pressure leads families toward a move or toward help at home, which shapes the page's paying section.
@@ -127,10 +144,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When live-in care runs long and costs mount, do families you serve ask more about a move or about public help to stay home?
+Following up on my note of 14 December. When live-in care runs long and costs mount, some families start to consider a move and want to know what a place would cost. For the ones considering a move, a free page shows each licensed place nearby that fits a chosen monthly range, with its printed starting price dated. Only an email address is asked, and no request goes to any community.
 
-For the ones considering a move, a free page shows each licensed place nearby that fits a chosen monthly range, with its printed starting price dated.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123106
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -142,6 +160,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123107: One Compassionate Home Care, Glenview (thread of em-1210r21)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210r21 (first email shipped; no answer recorded)
 - Subject: Re: A free page you are welcome to share
 - Answer used for: Whether keeping a private caregiver is a common question for families moving to assisted living, for the page's first-call questions.
@@ -149,10 +169,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When a family that chose its own caregiver through you later looks at assisted living, do they hope to keep that caregiver on?
+One follow-up to my note of 14 December. Some families who found their own caregiver through you later look at assisted living, and the search starts with what is nearby. For that search, a free page now lists every State-licensed place around Glenview that fits the care chosen, without asking for a name or a phone number. It needs only an email address and shares nothing with any community.
 
-For that search, a free page now lists every State-licensed place around Glenview that fits the care chosen, without asking for a name or a phone number.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123107
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -164,6 +185,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123108: Pavely Home Care, Lincolnwood (thread of em-1210r22)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210r22 (first email shipped; no answer recorded)
 - Subject: Re: A free page for the families you see
 - Answer used for: Whether language should be among the questions the page suggests asking a community first.
@@ -171,10 +194,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-For families who speak Spanish or Assyrian at home, is language the first thing they ask about a community when a move comes up?
+A brief follow-up to my note of 14 December about the families you see. When a move comes up for a Lincolnwood family, the first step is knowing which places are near them. For that step, a free page lists every licensed place in Lincolnwood and 16 nearby towns that fits the care chosen, with State records and posted starting prices. An email address is all it asks, and no community sees the request.
 
-For that step, a free page lists every licensed place in Lincolnwood and 16 nearby towns that fits the care chosen, with State records and posted starting prices.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123108
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -186,6 +210,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123109: Providence Senior Care, Skokie (thread of em-1210r23)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210r23 (first email shipped; no answer recorded)
 - Subject: Re: One question about a page for families
 - Answer used for: How quickly families move from more help at home to looking at places, for the page's timing choice.
@@ -193,10 +219,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When a Skokie parent living alone starts needing more than housekeeping and personal care, how soon do families begin looking at a move?
+A short follow-up to my note of 14 December. When a Skokie parent living alone needs more than housekeeping and personal care, families begin to look at a move. When they do, a free page shows right away each State-licensed place nearby that fits the care they pick, in alphabetical order, nothing ranked. Nothing is passed to any community; the page asks only for an email address.
 
-When they do, a free page shows right away each State-licensed place nearby that fits the care they pick, in alphabetical order, nothing ranked.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123109
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -208,6 +235,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123110: Top Tier Homecare Services, Lincolnwood (thread of em-1210r24)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210r24 (first email shipped; no answer recorded)
 - Subject: Re: A free page you are welcome to share
 - Answer used for: What most often decides between home care and assisted living, which the page's three questions should reflect.
@@ -215,10 +244,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-Of the families who weigh care at home against assisted living with you, what tips the choice most often: cost, safety or memory?
+Following up on my note of 14 December. Families who weigh care at home against assisted living with you need, at some point, to see what a move would mean near Lincolnwood. For those who lean toward a move, a free page now lists each licensed place near Lincolnwood that fits, with dated starting prices beside their monthly range. The request stays with the guide: an email address is the one thing asked, and no community receives it.
 
-For those who lean toward a move, a free page now lists each licensed place near Lincolnwood that fits, with dated starting prices beside their monthly range.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123110
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -230,6 +260,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123111: Full Bloom Memory Care, North Shore (thread of em-1210s21)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210s21 (first email shipped; no answer recorded)
 - Subject: Re: A free page for the families you see
 - Answer used for: How urgent families leaving in-home memory care are, which decides the page's default timing choice.
@@ -237,10 +269,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When in-home memory care is no longer enough, do North Shore families you serve usually need a place within weeks or months?
+One follow-up to my note of 10 December about the families you see. When in-home memory care is no longer enough, North Shore families often need a place within weeks. For that point, a free page lists every licensed memory care and assisted living place in 17 towns from Evanston to Lake Bluff that fits, with the State's record for each. It asks for an email address only and passes nothing to any community.
 
-For that point, a free page lists every licensed memory care and assisted living place in 17 towns from Evanston to Lake Bluff that fits, with the State's record for each.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123111
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -252,6 +285,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123112: Noragis Homecare Agency, Skokie (thread of em-1210s23)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210s23 (first email shipped; no answer recorded)
 - Subject: Re: One question about a page for families
 - Answer used for: Where families turn when home care ends, which says where the page should be found.
@@ -259,10 +294,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When an Evanston or Lincolnwood family you serve decides home care is not enough, where do they turn to find a place?
+A brief follow-up to my note of 10 December. When an Evanston or Lincolnwood family you serve decides home care is not enough, they need somewhere to start looking. There is now a free page for exactly that: five short questions, then each licensed place in those towns that fits, with its starting price and inspection record link. Only an email address is asked, and no request goes to any community.
 
-There is now a free page for exactly that: five short questions, then each licensed place in those towns that fits, with its starting price and inspection record link.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123112
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -274,6 +310,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123113: The Blessed Home Care, Skokie (thread of em-1210s25)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1210s25 (first email shipped; no answer recorded)
 - Subject: Re: A free page for the families you see
 - Answer used for: Whether families ask how to check a community's license, which the page's record lines answer.
@@ -281,10 +319,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When a family checks a home care agency's license with you, do they also ask how to check an assisted living community's?
+A short follow-up to my note of 11 December. Families who check a home care agency's license often want to check an assisted living community's too. For that, a free page now shows each State-licensed place near Skokie that fits the care chosen, with its license and where its State inspection reports are. It needs only an email address and shares nothing with any community.
 
-For that, a free page now shows each State-licensed place near Skokie that fits the care chosen, with its license and where its State inspection reports are.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123113
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -296,6 +335,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123114: North Shore Compassionate Care, Highland Park office (thread of em-1218hc1)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1218hc1 (first email shipped; no answer recorded)
 - Subject: Re: When a client moves to assisted living
 - Answer used for: Which places families miss when they start looking, a test of whether the page's complete list adds something.
@@ -303,10 +344,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-Since you also help clients after they move to assisted living: when a Highland Park family starts looking, which places do they usually not know about?
+Following up on my note of 18 December about clients who move to assisted living. When a Highland Park family begins its search, it helps to see the whole field at once: the guide's free page takes the towns, the kind of care and a monthly range, and returns each State-licensed place that fits, A to Z, with the starting price it prints and the day that price was read. An email address is all it asks, and no community sees the request.
 
-A free page now lists every State-licensed place in Highland Park and 16 nearby towns that fits the care chosen, in alphabetical order, with dated starting prices.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123114
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

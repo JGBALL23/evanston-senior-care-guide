@@ -10,6 +10,8 @@ On the send day: skip if the organisation has written, declined, opted out or bo
 
 ## em-help-123033: Dundee Pharmacy, Northbrook (independent; medication packaging and free delivery to assisted living residents) (thread of em-1216x01)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1216x01 (first email shipped; no answer recorded)
 - Subject: Re: A question about families and medications
 - Answer used for: Whether the request page's answer adds a line on keeping one's pharmacy.
@@ -17,10 +19,11 @@ On the send day: skip if the organisation has written, declined, opted out or bo
 ```
 Hello,
 
-When a family moves a parent into assisted living, do they usually keep their pharmacy, or switch to the one the community uses?
+A short follow-up to my note of 17 December about families and medications. The pharmacy question usually comes once a parent's move is under way, and the step before it is choosing the place. Before that step, a family can now use a free page that lists every State-licensed place fitting their towns, care and budget, with dated starting prices, so the medication question can be asked early. An email address is all it asks, and no community sees the request.
 
-Before that step, a family can now use a free page that lists every State-licensed place fitting their towns, care and budget, with dated starting prices, so the medication question can be asked early.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123033
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

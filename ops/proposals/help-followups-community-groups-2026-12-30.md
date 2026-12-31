@@ -10,6 +10,8 @@ On the send day: skip if the organisation has written, declined, opted out or bo
 
 ## em-help-123018: Central Street Neighbors Association, Evanston (thread of em-1218n01)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1218n01 (first email shipped; no answer recorded)
 - Subject: Re: A question about Central Street's older neighbours
 - Answer used for: Which of the two the request page's answer explains first for Evanston families.
@@ -17,10 +19,11 @@ On the send day: skip if the organisation has written, declined, opted out or bo
 ```
 Hello,
 
-When a Central Street household starts weighing senior living, is the first worry usually leaving the neighborhood, or the monthly cost?
+A short follow-up to my note of 18 December about Central Street's older neighbours. When a household there starts weighing senior living, the first questions tend to be where and at what cost. Since my note, the guide has a free page where a family picks towns, care and a monthly range and sees every State-licensed place that fits, each with the starting price it prints and the date read. The request stays with the guide: an email address is the one thing asked, and no community receives it.
 
-Since my note, the guide has a free page where a family picks towns, care and a monthly range and sees every State-licensed place that fits, each with the starting price it prints and the date read:
 https://evanstonseniorcareguide.com/help/?ref=em-help-123018
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

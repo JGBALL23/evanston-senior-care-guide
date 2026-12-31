@@ -10,6 +10,8 @@ On the send day: skip if the organisation has written, declined, opted out or bo
 
 ## em-help-123041: Evanston Audiology (hearwellevanston.com), Evanston (thread of em-1218h01)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1218h01 (first email shipped; no answer recorded)
 - Subject: Re: A question from a guide for Evanston families
 - Answer used for: Whether the request page's three questions for a first call should include one about hearing care.
@@ -17,10 +19,11 @@ On the send day: skip if the organisation has written, declined, opted out or bo
 ```
 Hello,
 
-When an older patient moves to assisted living, do families usually keep the same audiologist, or does the community arrange hearing care?
+Following up on my note of 18 December. When an older patient's family begins looking at assisted living, they often start without knowing which places exist in Evanston and nearby. For the step before that, a free page now lists every State-licensed place in Evanston and nearby towns that fits the care chosen, with posted starting prices and State records. Nothing is passed to any community; the page asks only for an email address.
 
-For the step before that, a free page now lists every State-licensed place in Evanston and nearby towns that fits the care chosen, with posted starting prices and State records.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123041
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -54,6 +57,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123043: Dedication Health (concierge internal medicine with geriatrics), Winnetka (thread of em-1218h03)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1218h03 (first email shipped; no answer recorded)
 - Subject: Re: A question for a practice with geriatrics on staff
 - Answer used for: How urgent families are at that point, which decides the request page's default timing choice.
@@ -61,10 +66,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When a patient's family starts weighing assisted living or memory care, how far along are they usually: just learning, or needing a place within weeks?
+A short follow-up to my note of 18 December for a practice with geriatrics on staff. Families weighing assisted living or memory care arrive at very different stages, some just learning and some needing a place soon. For either case, a free page now shows every State-licensed place in Winnetka and the towns around it that fits the care chosen, with the starting price each one posts. The request stays with the guide: an email address is the one thing asked, and no community receives it.
 
-For either case, a free page now shows every State-licensed place in Winnetka and the towns around it that fits the care chosen, with the starting price each one posts.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123043
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -76,6 +82,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123044: Thomson Memory & Attention, Evanston (Church Street) (thread of em-1216k02)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1216k02 (first email shipped; no answer recorded)
 - Subject: Re: After an evaluation: what families ask next
 - Answer used for: Whether the request page should open on memory care or on help at home for families after an evaluation.
@@ -83,10 +91,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-After a memory evaluation, do families more often ask about memory care right away, or about support at home first?
+One follow-up to my note of 17 December about what families ask after a memory evaluation. Some go on to look at memory care, and the first thing they need is to know what is near them. For those who look at memory care, a free page now lists every State-licensed memory care place in the towns they pick, with its posted starting price and its State record. It asks for an email address only and passes nothing to any community.
 
-For those who look at memory care, a free page now lists every State-licensed memory care place in the towns they pick, with its posted starting price and its State record.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123044
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -98,6 +107,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123045: Skokie School District 68, Human Resources Department, Skokie (thread of em-1216w04)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1216w04 (first email shipped; no answer recorded)
 - Subject: Re: District 68 staff and aging parents
 - Answer used for: Whether District 68's benefits office has a resource list that could carry the request page, and who keeps it.
@@ -105,10 +116,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-Does the benefits office keep a resource list for staff caring for a parent, and if so, who looks after it?
+A brief follow-up to my note of 21 December about District 68 staff with aging parents. Staff in that position often have little time to research care options during the school day. For staff in that position, a free page now takes five short questions and shows every licensed senior living place nearby that fits, with phone numbers to tap. Only an email address is asked, and no request goes to any community.
 
-For staff in that position, a free page now takes five short questions and shows every licensed senior living place nearby that fits, with phone numbers to tap.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123045
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

@@ -32,6 +32,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123030: Advantage Management (community association management), Skokie (thread of em-1215d02)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1215d02 (first email shipped; no answer recorded)
 - Subject: Re: One question about owners who need more help
 - Answer used for: Whom the request page's first line addresses for Skokie families.
@@ -39,10 +41,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When an owner starts needing more help, is it usually the board or a relative who first asks your managers about it?
+A brief follow-up to my note of 21 December about owners who start needing more help. When a board member or a relative asks your managers what the options are, there is now something concrete to point to. For whoever asks, a new free page could help: choose the towns, the care and a budget, and it lists the licensed places nearby that fit, each with the starting price it prints. It asks for an email address only and passes nothing to any community.
 
-For whoever asks, a new free page could help: choose the towns, the care and a budget, and it lists the licensed places nearby that fit, each with the starting price it prints.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123030
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -54,6 +57,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123031: Sync Properties (property and association management), Winnetka (thread of em-1215d03)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1215d03 (first email shipped; no answer recorded)
 - Subject: Re: A North Shore question about owners who are getting older
 - Answer used for: Which towns the request page offers first for Winnetka families.
@@ -61,10 +66,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When a Winnetka owner's family starts thinking about a move, do they usually look on the North Shore, or nearer where the children live?
+Following up on my note of 21 December about North Shore owners who are getting older. When a Winnetka owner's family begins to think about a move, the first step is usually finding out what exists nearby. Since my note, a free page does that step: tick the towns, the kind of care and a monthly range, and it shows the State-licensed places that fit, prices dated and sourced. Only an email address is asked, and no request goes to any community.
 
-Since my note, a free page does that step: tick the towns, the kind of care and a monthly range, and it shows the State-licensed places that fit, prices dated and sourced.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123031
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -76,6 +82,8 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123032: Altus Property Partners (HOA, condo and rental management; Evanston service page), Chicago (thread of em-1215d04)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1215d04 (first email shipped; no answer recorded)
 - Subject: Re: A question about Evanston's lakefront condo owners
 - Answer used for: Which of the two the request page's answer covers first for Evanston families.
@@ -83,10 +91,11 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-When a lakefront owner can no longer live alone, does the family usually decide about the unit first, or about the place to move?
+One follow-up to my note of 21 December about Evanston's lakefront condo owners. When an owner can no longer live alone, the family has two decisions to make: the unit, and the place to move. For the second part, a new free page lists every State-licensed assisted living and memory care place that fits a family's towns and budget, with the starting price each prints and the date read. It needs only an email address and shares nothing with any community.
 
-For the second part, a new free page lists every State-licensed assisted living and memory care place that fits a family's towns and budget, with the starting price each prints and the date read.
 https://evanstonseniorcareguide.com/help/?ref=em-help-123032
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

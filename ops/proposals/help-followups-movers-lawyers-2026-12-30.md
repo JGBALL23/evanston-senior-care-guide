@@ -116,16 +116,19 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-help-123016: The David Frank Law Group, Northbrook (Dundee Road) (thread of em-1217e01)
 
+- 31 Dec 2026 (ACQ-2095): the text below is the long form (variant as-written); the short-question text it replaces is kept in ops/growth.json as text_short.
+
 - Send to: reply in the thread of em-1217e01 (first email shipped 2026-12-17T16:06Z; no answer recorded)
 - Subject: Re: A question about long-term care planning
 
 ```
 Hello,
 
-When a family comes to you for long-term care planning, do they usually know yet whether a parent needs assisted living or a nursing home?
+Following up on my note of 17 December about the son or daughter who arrives with the papers half done and no idea yet which care a parent needs. The guide's new free page can help with the next part: they choose towns, assisted living or memory care, and a budget, and see each State-licensed place near Northbrook that fits, with its State record and printed starting price, read on a stated date. Only an email address is required; nothing is passed to any community.
 
-New on the guide: a free page that lists every licensed place near Northbrook fitting a family's towns, care and budget, with dated prices:
 https://evanstonseniorcareguide.com/help/?ref=em-help-123016
+
+Nothing is needed back.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
