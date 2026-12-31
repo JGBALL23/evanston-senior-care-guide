@@ -1589,7 +1589,7 @@
     "now": "12 pages live: #492 (5) merged 25 Dec 00:16Z, #497 (7) merged 25 Dec 15:33Z (gh api, read 30 Dec).",
     "result": "None yet.",
     "ceiling": {
-     "what": "Both passes are live. More attempts need pages at 4 to 30 whose titles lack the search words; the read of 30 Dec adds one: 'pending hfs' (26 showings, position 5.7, 0 clicks) on medicaid-pending, which is already in this test (ACQ-2079: no second change before the read).",
+     "what": "Both passes are live (12 pages). The read of 30 Dec (30 Nov-27 Dec) shows about ten more live pages at position 4-10 with 0-1 clicks in neither pass (unsafe-driving 61/0/5.7, camera 62/1/8.3, staffing-night 58/1/6.9, selling-house 58/1/7.0, parent-smokes 51/1/7.1, supportive-living 43/0/9.1, hoarding 31/0/6.5, pets 29/0/8.2, bed-hold 28/0/6.5, incontinence 27/0/8.7, keeps-falling 27/0/5.7; cse_014eaiSf92SGvdtT6FXs8ucT, 31 Dec). Their query words are not in the Make read (queries and pages come separately), so they are the next pass only once a read gives the words, and after the 22 Jan read judges the first twelve. 'pending hfs' on medicaid-pending is already in this test (ACQ-2079).",
      "held_by": "worker"
     },
     "ten_times": "Ten times needs Search Console query-by-page data for each page (the Make read gives queries and pages separately).",
@@ -1598,7 +1598,7 @@
     "next_step": "Worker: at the first Make Search Console read whose period ends on or after 22 Jan 2027, read the twelve pages' clicks and positions against the baselines in 'tried'. Undo: git revert a309600; git revert c323503 698764c.",
     "who": "worker",
     "blocked_by": null,
-    "updated_utc": "2026-12-30T20:40Z",
+    "updated_utc": "2026-12-31T21:00Z",
     "changes": [
      {
       "utc": "2026-12-24T22:54Z",
@@ -1641,11 +1641,18 @@
        "next_step",
        "now"
       ]
+     },
+     {
+      "utc": "2026-12-31T21:00Z",
+      "by": "cse_014eaiSf92SGvdtT6FXs8ucT",
+      "keys": [
+       "ceiling"
+      ]
      }
     ]
    },
-   "updated_utc": "2026-12-30T20:40Z",
-   "updated_by": "cse_014eaiSb5Zib7nmJxGGtqpYF",
+   "updated_utc": "2026-12-31T21:00Z",
+   "updated_by": "cse_014eaiSf92SGvdtT6FXs8ucT",
    "first_utc": "2026-12-24T22:54Z",
    "running_since_utc": "2026-12-24T22:54Z"
   },
