@@ -55175,17 +55175,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeadXX1V4EdmyJY8Gk",
-   "utc": "2026-12-31T14:58Z",
+   "utc": "2026-12-31T14:59Z",
    "since_utc": "2026-12-31T14:57Z",
    "stock_ready_start": 123,
    "current": {
-    "what": "ACQ-1819",
-    "since_utc": "2026-12-31T14:58Z"
+    "what": "plan:search",
+    "since_utc": "2026-12-31T14:59Z"
    },
    "time_s": {
-    "tasks": 62
+    "tasks": 62,
+    "planning": 98
    },
-   "mark_utc": "2026-12-31T14:58:02Z"
+   "mark_utc": "2026-12-31T14:59:40Z"
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -69387,9 +69388,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T17:54Z",
-    "last_plan_result": "Read the stored Search Console list (119 rows, 25 Nov-22 Dec) against 120+ guide slugs on drafts, the live sitemap and DEMAND.md (2 Open): Medicare-and-assisted-living, Evanston memory care, respite and caregiver searches are each covered by a live guide (does-medicare-pay-for-senior-care, memory-c…",
-    "last_plan_run": "cse_014eaiSeKt1nUHtH2U3LegsS"
+    "last_planned_utc": "2026-12-31T14:59Z",
+    "last_plan_result": "31 Dec 15:1xZ: first demand pass on the 30 Dec Search Console read (30 Nov-27 Dec, 230 query rows) against drafts build-guides.py slugs, main's _dist/guides and DEMAND.md (2 Open, room for 1). Every query cluster with impressions has a page or an Open topic: Medicare and assisted living (does-medic…",
+    "last_plan_run": "cse_014eaiSeadXX1V4EdmyJY8Gk"
    },
    {
     "id": "search",
@@ -69413,9 +69414,9 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T12:40Z",
-    "last_plan_result": "31 Dec: Search Console rows of the 30 Dec read (period 30 Nov-27 Dec, routine payload) against coverage: responsible-party queries (36 impressions, pos ~34) already a DEMAND Open topic on drafts; local memory/dementia care queries (pos 77-85) are plays LOCAL-INTENT/COMMUNITY-NAME (#599 pending); re…",
-    "last_plan_run": "cse_014eaiSbtUzJaXNYz5dLyRPX"
+    "last_planned_utc": "2026-12-31T14:59Z",
+    "last_plan_result": "31 Dec 15:1xZ: the only new evidence is still the 30 Dec read (period to 27 Dec), already planned at 19:25Z, 20:39Z (+1, pending hfs title, ACQ-207x), 22:47Z, 01:27Z and 12:40Z; main unchanged since the 01:40Z crawl as far as this pass shows; titles changed on 24-30 Dec are being measured, not chan…",
+    "last_plan_run": "cse_014eaiSeadXX1V4EdmyJY8Gk"
    },
    {
     "id": "technical",
@@ -69944,6 +69945,8 @@
    }
   ],
   "log": [
+   "2026-12-31T14:59Z search +0: 31 Dec 15:1xZ: the only new evidence is still the 30 Dec read (period to 27 Dec), already planned at 19:25Z, 20:39Z (+1, pending hfs title, ACQ-207x), 22:47Z, …",
+   "2026-12-31T14:59Z demand +0: 31 Dec 15:1xZ: first demand pass on the 30 Dec Search Console read (30 Nov-27 Dec, 230 query rows) against drafts build-guides.py slugs, main's _dist/guides an…",
    "2026-12-31T12:40Z conversion +0: 31 Dec: the request page (/help/) is the step that brought family requests (3 families, 1 professional since 29 Dec, scoreboard.help_by_source); the ten guides…",
    "2026-12-31T12:40Z search +0: 31 Dec: Search Console rows of the 30 Dec read (period 30 Nov-27 Dec, routine payload) against coverage: responsible-party queries (36 impressions, pos ~34) al…",
    "2026-12-31T01:46Z build +0: 31 Dec 02:3xZ: evidence = the asset-gaps sweep of this session (Search Console read of 30 Dec matched to live pages; the Medicare and assisted living cluster s…",
@@ -69981,9 +69984,7 @@
    "2026-12-29T18:46Z publish +0: Every ops/reviews packet with a publish-ready verdict checked against the live site: those not under /guides/ are packets of site pull requests already in the …",
    "2026-12-29T18:46Z conversion +0: Read the live /help/ page and help.js today: the closed notice is hidden by default and /api/find-help answers open:true; links resolve to the directory, price…",
    "2026-12-29T18:16Z distribution +0: 29 Dec 18:2xZ: new since 13:28Z: #581 and #593 merged, /help/ and the price PDF answer 200, ACQ-1959 and ACQ-1990 done (texts for the request page prepared). T…",
-   "2026-12-29T18:16Z search +0: 29 Dec 18:2xZ: the evidence is the same as the 17:13Z pass (the payload's Search Console read of 23 Dec, period to 20 Dec; newest on file 24 Dec). Strongest un…",
-   "2026-12-29T17:14Z partnerships +0: 29 Dec 17:2xZ: what this lane could take on is held (communities, placement advisers, hospital and rehab desks: row recXxQMpOxxrjavnN). DIRECTORIES reads on 5 …",
-   "2026-12-29T17:13Z search +0: 29 Dec 17:2xZ, ranked by the 28 Dec rule. Evidence: the fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; same read earlier sessions used) and li…"
+   "2026-12-29T18:16Z search +0: 29 Dec 18:2xZ: the evidence is the same as the 17:13Z pass (the payload's Search Console read of 23 Dec, period to 20 Dec; newest on file 24 Dec). Strongest un…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -95665,7 +95666,7 @@
    ]
   },
   "evidence": {
-   "fp": "32f8321bf831",
+   "fp": "4c18c004473d",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
@@ -95685,7 +95686,7 @@
     "operator": "19892afaaf30",
     "procedure": "1e3d363561f4",
     "proposals": "93789e3473aa",
-    "research": "68144cb1f0a2",
+    "research": "707c13693810",
     "reviews": "0e4370bc5e9c",
     "strategy": "5fdd32c96ff8",
     "tools": "07f5de8377c9",
@@ -95748,7 +95749,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "53d73b978623",
+    "loop:queue": "75e487665b32",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -95757,59 +95758,17 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-31T14:32Z",
+   "since_utc": "2026-12-31T14:59Z",
    "moved": [
-    "cloud.json",
-    "growth.json",
-    "loop:completed",
-    "loop:controller/package",
-    "loop:last_verified_action",
-    "loop:owner_decisions",
-    "loop:owner_review_needed",
-    "loop:planner/lanes",
     "loop:queue",
-    "operator",
-    "proposals",
-    "tag_ledger.json"
+    "research"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiScZaxpArUsdtkN1BRw",
-    "utc": "2026-12-31T14:32Z",
-    "day": "2026-12-31",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "Every worker play's next step waits for a dated read: the Search Console read ending after 27 Dec (next Make read), HOME-CARE-STATE-LIST on 1 Jan, ANSWER-ENGINES on 12 Jan, TITLES-QUERY-WORDS on 22 Jan, LOCAL-INTENT on …"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "This session added the 7 remaining eligible follow-ups in unheld classes; the rest of the follow-up pool is in held classes (therapy, care managers, hospice) or outside the 17 towns, and new first contacts in the used-u…"
-     },
-     "rechecks": {
-      "basis": "external-event",
-      "why": "ACQ-810 waits for OPM's 2027 locality tables (not published on 31 Dec); ACQ-1839's remaining lines need the monitoring pass's own-checks rows and the next read; ACQ-1819 waits for answers from organisations to messages …"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "The lab look of this session (lens objectives) found no build to make: /help/ links already exist on the top pages; the one move found is a posting-calendar change that belongs to the supervising session and is recorded…"
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "Search, conversion, build and technical were planned today on the only Search Console read (30 Dec) with +0; a new pass needs a new read or new request counts, expected with the next Make read and the evening count."
-     },
-     "backlog discovery": {
-      "basis": "low-value",
-      "why": "The lab look replaces the fallback avenues this session; the frontier is not due (991 questions explored) and the 13 investigation areas are all done."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the family requests means about ten openings of /help/ a week in groups and newsletters where choosing families read, plus professionals who pass the page on; the posting pace and which groups take a post are held by the operator and the supervising session, and paid local search is held for the owner (priva…",
-     "next_best": "Route the next Rogers Park and Evanston/Skokie group slots to a /help/ opening (texts ready in ops/proposals/help-offer-openings-2026-12-31.md) and read requests per tag.",
-     "worthwhile_when": "A new Search Console read, a new request or reply, the 1 Jan IDPH re-read, or the supervising session opening new post slots or releasing a held class."
-    }
+   "lanes_empty": {
+    "demand": "2026-12-31T14:59Z",
+    "search": "2026-12-31T14:59Z"
    },
-   "epoch": 46
+   "stop": null,
+   "epoch": 47
   }
  },
  "owner_decisions": [
