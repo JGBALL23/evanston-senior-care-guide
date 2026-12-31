@@ -857,34 +857,6 @@
    "found_utc": "2026-12-31T18:55Z",
    "owner_decision": "Not cut by the worker (cse_014eaiSd2NHSqkJHmxrAjHxF, 31 Dec 2026). (1) Its done_when names the pull request of ACQ-2100 (help-follow-up-three-days-20261231), and that pull request does not exist: ACQ-2100 is waiting_on_owner because it changes consent, the privacy page and when the site writes to a family. (2) This sentence is itself a promise to a family about how its data is deleted (netlify/functions/help-answer.mjs line 247, mirrored in help/index.html line 197 and pinned by tools/test_find_help.mjs line 305 via 'reply DELETE'). A worker session does not change what the site tells families about their data (ROLE AND LIMITS: privacy notice and site-wide netlify/ files). Joseph or the supervising session: make it together with ACQ-2100 by hand. Found on main today: the old words stand in both files; the new words in the task are ready to paste.",
    "result": "Checked on main 31 Dec 2026: the sentence 'To have it all deleted, reply DELETE.' stands in netlify/functions/help-answer.mjs:247 and help/index.html:197; tests in tools/test_find_help.mjs match on 'reply DELETE' only, so the new words would keep them passing. Not changed: the target pull request (ACQ-2100) does not exist and the change is privacy wording for families, outside worker limits."
-  },
-  {
-   "id": "ACQ-2103",
-   "task": "EVENT FOLLOW-UP ITEMS, ROUND 2: the three senior-service calendars that could not be read on 31 Dec (North Shore Senior Center: page did not parse; New Trier Township: 403; Niles Township: unreachable). Read each host's own events page by another route (its calendar feed, a PDF newsletter or program guide on its own site) for public events 6 Jan to 28 Feb 2027 on dementia, caregiving, aging parents, Medicare or paying for care, hosted by the township or senior center itself (not by a senior living operator, hospital, rehab or placement adviser). For each event with a work address printed on the host's own site: one first email that names the event and its date and offers a ready item of about 60 words for the follow-up email or handout table, as em-ev-010401 to 010403 (ops/proposals/yes-sayers-and-events-2027-01-04.md), arrival note em-ev-0104<nn> from 04; the outreach annex and its checks. No talk, table or visit offered. A host with no qualifying event is a complete verdict.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "partnerships:event-followup-round2-20261231",
-   "evidence": "ACQ-2102 (31 Dec 2026): 11 qualifying events found on library calendars; the three senior-service calendars unchecked; the nonprofit yes of P-hol-fu-ncjw-cns (31 Dec) to carry the guide in an event follow-up email",
-   "expected_tour_acquisition_value": "Families at a caregiving or Medicare event get the request page in the host's own follow-up email, the format that already won a yes on 31 Dec.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a verdict for each of the three hosts; each qualifying event a ready email_draft in ops/growth.json passing disclosure_check, similarity_guard, stock_check and outgoing_check",
-   "experiment": {
-    "hypothesis": "Event hosts say yes to a ready follow-up item at a higher rate than cold first emails",
-    "evidence": "one yes of one ask on 31 Dec (P-hol-fu-ncjw-cns)",
-    "test": "the em-ev items of rounds 1 and 2",
-    "metric": "yes replies per email sent; /help/ requests with an em-ev arrival note",
-    "read_when": "2027-02-28",
-    "stop_rule": "no yes from 6 sent emails",
-    "scale_rule": "2 or more yeses from 6: one round a month for the next two months' events; the volume is held by the operator's send capacity"
-   },
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-31T19:49Z"
   }
  ],
  "completed": [
@@ -54310,6 +54282,50 @@
    "lesson": "A quoted paste-in item must end before its link: outgoing_check reads a closing quote as part of the URL.",
    "done_utc": "2026-12-31T19:48Z",
    "minutes": 16
+  },
+  {
+   "id": "ACQ-2103",
+   "task": "EVENT FOLLOW-UP ITEMS, ROUND 2: the three senior-service calendars that could not be read on 31 Dec (North Shore Senior Center: page did not parse; New Trier Township: 403; Niles Township: unreachable). Read each host's own events page by another route (its calendar feed, a PDF newsletter or program guide on its own site) for public events 6 Jan to 28 Feb 2027 on dementia, caregiving, aging parents, Medicare or paying for care, hosted by the township or senior center itself (not by a senior living operator, hospital, rehab or placement adviser). For each event with a work address printed on the host's own site: one first email that names the event and its date and offers a ready item of about 60 words for the follow-up email or handout table, as em-ev-010401 to 010403 (ops/proposals/yes-sayers-and-events-2027-01-04.md), arrival note em-ev-0104<nn> from 04; the outreach annex and its checks. No talk, table or visit offered. A host with no qualifying event is a complete verdict.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:event-followup-round2-20261231",
+   "evidence": "ACQ-2102 (31 Dec 2026): 11 qualifying events found on library calendars; the three senior-service calendars unchecked; the nonprofit yes of P-hol-fu-ncjw-cns (31 Dec) to carry the guide in an event follow-up email",
+   "expected_tour_acquisition_value": "Families at a caregiving or Medicare event get the request page in the host's own follow-up email, the format that already won a yes on 31 Dec.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a verdict for each of the three hosts; each qualifying event a ready email_draft in ops/growth.json passing disclosure_check, similarity_guard, stock_check and outgoing_check",
+   "experiment": {
+    "hypothesis": "Event hosts say yes to a ready follow-up item at a higher rate than cold first emails",
+    "evidence": "one yes of one ask on 31 Dec (P-hol-fu-ncjw-cns)",
+    "test": "the em-ev items of rounds 1 and 2",
+    "metric": "yes replies per email sent; /help/ requests with an em-ev arrival note",
+    "read_when": "2027-02-28",
+    "stop_rule": "no yes from 6 sent emails",
+    "scale_rule": "2 or more yeses from 6: one round a month for the next two months' events; the volume is held by the operator's send capacity"
+   },
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-31T19:49Z",
+   "result": "Verdicts for the three hosts: North Shore Senior Center ACT: one event (Savvy Caregiver Training, Tuesdays 12 Jan to 16 Feb 2027, Glenview, dementia caregiving, run by the Caregiver Resource Center that answered us on 15 Dec); item em-ev-010404 ready in that thread for 4 Jan after 16:30Z. New Trier Township DROP for this round: site 403, and a first email plus its one follow-up already went with no answer. Niles Township DROP for this round: no readable events, and a first email plus one follow-up went in Dec with no answer. Checks 31 Dec: disclosure_check PASS, similarity_guard none held, outgoing_check ok, stock_check 0 problems.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/yes-sayers-and-events-2027-01-04.md"
+   },
+   "verdicts": {
+    "North Shore Senior Center": "act",
+    "New Trier Township": "drop",
+    "Niles Township": "drop"
+   },
+   "sources": [
+    "https://www.nssc.org/nssc-events/savvy-caregiver-training-for-family-caregivers/",
+    "https://nilestownshipgov.com/senior-services/"
+   ],
+   "done_utc": "2026-12-31T19:51Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -54320,7 +54336,7 @@
   "picked": "ACQ-2100 waiting_on_owner",
   "why": "Worked: ACQ-2100 parked for Joseph (changes privacy and consent wording); demand sweep and two plans +0; live site 226 pages all 200; stopped: no-worthwhile-work; resume: next Search Console read"
  },
- "last_verified_action": "ACQ-2102 done 2026-12-31T19:48Z: Two lists for the round of Mon 4 Jan stand as ready items in ops/growth.json, file ops/proposals/yes-sayers-and-events-2027-01-04.md, order in NEXT.md. (A) 9 n…",
+ "last_verified_action": "ACQ-2103 done 2026-12-31T19:51Z: Verdicts for the three hosts: North Shore Senior Center ACT: one event (Savvy Caregiver Training, Tuesdays 12 Jan to 16 Feb 2027, Glenview, dementia caregiving…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55443,22 +55459,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd2NHSqkJHmxrAjHxF",
-   "utc": "2026-12-31T19:49Z",
+   "utc": "2026-12-31T19:51Z",
    "since_utc": "2026-12-31T19:32Z",
    "stock_ready_start": 123,
    "time_s": {
-    "tasks": 998,
+    "tasks": 1136,
     "planning": 44
    },
-   "mark_utc": "2026-12-31T19:49:22Z",
-   "productive_min": 16,
+   "mark_utc": "2026-12-31T19:51:40Z",
+   "productive_min": 19,
    "deliverables": [
+    "email_draft:ops/proposals/yes-sayers-and-events-2027-01-04.md",
     "email_draft:ops/proposals/yes-sayers-and-events-2027-01-04.md"
-   ],
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-31T19:48Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"

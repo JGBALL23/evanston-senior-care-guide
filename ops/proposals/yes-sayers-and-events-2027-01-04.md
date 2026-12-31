@@ -308,10 +308,41 @@ Evanston Senior Care Guide
 P.S. If you would rather I not write again, reply no.
 ```
 
+## Round 2 (ACQ-2103, same session): the three senior-service calendars
+
+- North Shore Senior Center: events page read through WebFetch (curl gets 403). One qualifying event: Savvy Caregiver Training (dementia caregiving), run by its Caregiver Resource Center, the office that answered us on 15 Dec. Item em-ev-010404, in that thread, from Mon 4 Jan after 16:30Z.
+- New Trier Township: site answers 403 to both routes. Verdict DROP for this round anyway: its General Assistance office has had a first email (17 Dec) and its one follow-up (28 Dec) with no answer from a person; a third message is not sent.
+- Niles Township: its senior services page lists no events readable without a script. Verdict DROP for this round: a first email (3 Dec) and one follow-up (7 Dec), no answer from a person.
+
+## em-ev-010404: North Shore Senior Center, Caregiver Resource Center (Savvy Caregiver Training, Tuesdays 12 Jan to 16 Feb 2027, Glenview)
+
+- Event page: https://www.nssc.org/nssc-events/savvy-caregiver-training-for-family-caregivers/
+- Send to: reply in the thread of em-1207vb (the Caregiver Resource Center staff who answered on 15 Dec); not before 2027-01-04T16:30Z
+- Read: Event page read 31 Dec 2026 (WebFetch): Savvy Caregiver Training for Family Caregivers, Tuesdays January 12 to February 16, 1:30-3:30 p.m., Glenview Park District, free, register with the program's mailbox; the page shows no year, but 12 Jan and 16 Feb fall on Tuesdays in 2027. The centre answered in this thread on 15 Dec (a correction, now live).
+
+```
+Hello,
+
+I saw that the Caregiver Resource Center is running Savvy Caregiver Training on Tuesdays from 12 January to 16 February at the Glenview Park District. Families in that course often reach the question of where a parent with dementia could live next. If a handout or a follow-up email to participants has room, here is a ready item of about 60 words, free to use or change:
+
+"When memory care becomes the question, a free page lists every State-licensed memory care and assisted living place in 17 North Shore towns, Glenview included, that fits a family's budget, with each one's published starting price and State inspection record, alphabetical and unranked. Only an email address is asked."
+
+https://evanstonseniorcareguide.com/help/?ref=em-ev-010404
+
+Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
 ## Order for Mon 4 Jan and after
 
 1. First, the items already ready: ps-1230s01, ps-1230L05, em-help-1231w07.
 2. Mon 4 Jan from 14:30Z: em-help-0104y03, y05 (unless an-1228w49 went within 7 days), y08, y09; em-ev-010401 (event on Fri 8 Jan).
-3. Mon 4 Jan after 16:30Z: em-help-0104y02, y04; after 16:45Z: y06.
+3. Mon 4 Jan after 16:30Z: em-help-0104y02, y04, em-ev-010404; after 16:45Z: y06.
 4. Tue 5 Jan after 16:00Z: em-help-0104y01, y07.
 5. Mon 11 Jan from 14:30Z, each 7 days after the same host's earlier message: em-ev-010402 (after ps-1230L05), em-ev-010403 (after an-0104dfei).
