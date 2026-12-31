@@ -811,24 +811,6 @@
    "executor": "worker",
    "done_when": "the proposal holds example G; the generator gives it word for word for such a request and is unchanged for a request with Medicaid alone; tools/test_find_help.mjs and the sweep pass; a reader that built none of it says so in the result",
    "found_utc": "2026-12-31T10:00Z"
-  },
-  {
-   "id": "ACQ-2092",
-   "task": "PROFESSIONALS WHO ADVISE ON PAYING FOR CARE. EVIDENCE (ops/cloud.json scoreboard.help_by_source; ops/operator/NEXT.md, the worker's mailbox read of 31 Dec): of the follow-ups of 30 Dec that carried the request page, two practices of this kind acted within a day: one sent a request through the page, one opened the page twice and wrote back. WANTED: (1) as numbers: how many practices of this kind received anything so far, and what each kind of email brought (answers, openings of the request page, requests); (2) twenty more in the 17 towns, each with a work email printed on its own site: financial planners, tax preparers, elder-law attorneys, daily money managers. No placement adviser, no provider of care, no hospital and no rehabilitation provider: those holds stand; (3) for each a first email under the outreach annex that brings the practice something of its own (the price page's summary for its town, the request page for its clients), with its own arrival note em-help-<day><nn>; (4) nothing is promised and no meeting or call is offered.",
-   "workstream": "acquisition",
-   "lane": "acquisition",
-   "source": "followup",
-   "key": "professionals-who-advise-on-paying-20261231",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "ops/cloud.json scoreboard.help_by_source",
-   "expected_tour_acquisition_value": "A second source of requests beside the group posts, measured by arrival note.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker",
-   "done_when": "twenty items ready for the operator, each passing the checker and naming the public page its address was read on; the numbers of (1) in the result",
-   "found_utc": "2026-12-31T10:00Z"
   }
  ],
  "completed": [
@@ -54007,6 +53989,32 @@
    },
    "lesson": "A count on a card needs what it counts beside it: '19 places' was the count of places with an assisted living line, not of the list.",
    "done_utc": "2026-12-31T01:24Z"
+  },
+  {
+   "id": "ACQ-2092",
+   "task": "PROFESSIONALS WHO ADVISE ON PAYING FOR CARE. EVIDENCE (ops/cloud.json scoreboard.help_by_source; ops/operator/NEXT.md, the worker's mailbox read of 31 Dec): of the follow-ups of 30 Dec that carried the request page, two practices of this kind acted within a day: one sent a request through the page, one opened the page twice and wrote back. WANTED: (1) as numbers: how many practices of this kind received anything so far, and what each kind of email brought (answers, openings of the request page, requests); (2) twenty more in the 17 towns, each with a work email printed on its own site: financial planners, tax preparers, elder-law attorneys, daily money managers. No placement adviser, no provider of care, no hospital and no rehabilitation provider: those holds stand; (3) for each a first email under the outreach annex that brings the practice something of its own (the price page's summary for its town, the request page for its clients), with its own arrival note em-help-<day><nn>; (4) nothing is promised and no meeting or call is offered.",
+   "workstream": "acquisition",
+   "lane": "acquisition",
+   "source": "followup",
+   "key": "professionals-who-advise-on-paying-20261231",
+   "priority": 1,
+   "status": "done",
+   "evidence": "ops/cloud.json scoreboard.help_by_source",
+   "expected_tour_acquisition_value": "A second source of requests beside the group posts, measured by arrival note.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "twenty items ready for the operator, each passing the checker and naming the public page its address was read on; the numbers of (1) in the result",
+   "found_utc": "2026-12-31T10:00Z",
+   "result": "(1) NUMBERS (growth.json items, both mailboxes searched 31 Dec, counts only; verified unless marked): practices of this kind written to since 8 Dec: about 36 (financial and tax 17 first emails + 1 form, elder law 12 + 2 forms, others skipped). First emails (one question, no link): 0 answers from a person (one automatic receipt). Follow-ups of 30 Dec carrying /help/ (10 sent, half in the long form, half in the short-question form): 1 request through the page (em-help-123001, long form) and 1 reply from a person after opening the page (em-help-123009, long form; it invites a meeting: owner's time, recorded in NEXT.md 31 Dec); the short-question form 0 of 5. Fact: 2 of 5 long-form vs 0 of 5 short; too few for a rate. 7 planner/mover follow-ups and 2 elder-law follow-ups are still unsent. (2)-(3) 44 new domains screened in about 40 minutes (pool-check first): 4 pass (tax practices with retirement work in Northbrook x3 and Park Ridge), 39 rejected and recorded with pool-add (13 print no address, 12 walled, 6 out of area, 7 already written, 1 fit fact not on its page). 4 first emails in the long form that acted, em-help-123145..123148, for 31 Dec 14:30Z, each with one fact read on its own page, the tagged /help/ link, nothing needed back, no meeting or call offered; disclosure_check 4 PASS, similarity_guard 0 held, stock_check 0 problems. 4 of the 20 wanted: the pool of practices that print an address is near its end in the 17 towns; elder-law firms mostly print no address.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/help-first-advisers-2026-12-31.md"
+   },
+   "lesson": "In this class the follow-up that brings the request page in the long form is what acted; first emails with one question and no link brought nothing in 33. The remaining pool is small: the next lever is the unsent follow-ups, not more first emails.",
+   "done_utc": "2026-12-31T12:38Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -54017,7 +54025,7 @@
   "picked": "none (outside the operating window only the monitoring pass runs)",
   "why": "Worked: night-watch monitoring pass (site 4/4 200, 0 tour or help requests, 0 new org replies, no merges); stopped: time (operating window closed until 12:00Z); resume: window opens 2026-12-31T12:00Z"
  },
- "last_verified_action": "ACQ-2089 done 2026-12-31T01:24Z: ops/proposals/fb-page-batch2-2026-12-31/: a 15 s video reel.mp4 (1080x1920, 30 fps, no audio, text only; batch 1's Reel cards 2-5 with fades and the numerals c…",
+ "last_verified_action": "ACQ-2092 done 2026-12-31T12:38Z: (1) NUMBERS (growth.json items, both mailboxes searched 31 Dec, counts only; verified unless marked): practices of this kind written to since 8 Dec: about 36 (…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55140,17 +55148,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtUzJaXNYz5dLyRPX",
-   "utc": "2026-12-31T12:20Z",
+   "utc": "2026-12-31T12:38Z",
    "since_utc": "2026-12-31T12:11Z",
    "stock_ready_start": 112,
-   "current": {
-    "what": "ACQ-2049",
-    "since_utc": "2026-12-31T12:14Z"
-   },
    "time_s": {
-    "tasks": 239
+    "tasks": 255,
+    "stock": 1383
    },
-   "mark_utc": "2026-12-31T12:14:59Z"
+   "mark_utc": "2026-12-31T12:38:18Z",
+   "stock_ready_last": 116,
+   "deliverables": [
+    "stock:financial and tax +4 (ready 116 of 384)",
+    "email_draft:ops/proposals/help-first-advisers-2026-12-31.md"
+   ],
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -91713,14 +91724,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-13T20:02Z",
-     "run": "cse_014eaiSey9cE5Wpbe8hiC9Gy",
-     "class": "retiree and older adults' club",
-     "added": 1,
-     "ready": 245,
-     "note": "1 email for Tue 15 Dec (LUCRA, one question, no link); NEO already in stock; school-district, IRTA, NEIU and local senior clubs had no own-site route"
-    },
-    {
      "utc": "2026-12-13T20:20Z",
      "run": "cse_014eaiSfBq6w1XY1zH3ei7LU",
      "class": "retiree and older adults' club",
@@ -92388,6 +92391,14 @@
      "added": 10,
      "ready": 112,
      "note": "10 follow-ups for Thu 31 Dec (may roll to 4 Jan), in the threads of unanswered first emails of 5-23 Dec to offices in the 8 towns whose pages went live 30 Dec (#591); each points to /help/ and names its town page(s) where it fits."
+    },
+    {
+     "utc": "2026-12-31T12:38Z",
+     "run": "cse_014eaiSbtUzJaXNYz5dLyRPX",
+     "class": "financial and tax",
+     "added": 4,
+     "ready": 116,
+     "note": "4 first emails (em-help-123145..123148) for 31 Dec 14:30Z, pointing to /help/; 44 domains screened in ~40 min (39 rejected: no printed address 13, walled 12, out of area 6, already written 7, no fit 1)"
     }
    ],
    "rest_max_hours": 3,
@@ -93171,7 +93182,7 @@
     "bc34cc8547709ec4": {
      "v": "out of area",
      "c": "financial and tax",
-     "utc": "2026-12-14"
+     "utc": "2026-12-31"
     },
     "2f9541f703fb4d1b": {
      "v": "no fit",
@@ -93902,6 +93913,166 @@
      "v": "no fit",
      "c": "township assessor (property-tax pages o…",
      "utc": "2026-12-28"
+    },
+    "e77d82db9ae51b34": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "d9ce01fb810c5e4f": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "439d96e413b7e109": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "c4a8986f0236efb2": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "e1dbd3ff1b4b6cb5": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "be2b2479888a5304": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "953af586e6fb97f7": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "449735bf3ca69971": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "aab13e464ac8ca49": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "8121c4cdee674986": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "9b105651b27b3d37": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "955c2e1f2cd193d7": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "0c62f8480a1c47d8": {
+     "v": "no route",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "107a580121d510e6": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "777eb3f0d578f90e": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "0ed9c1c3ded40fc9": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "c945f6bef6066510": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "ab483474a7030c9c": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "b079c8473eb75ea7": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "fb609336b624a456": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "29805337a12a98fa": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "7b6e80c0809888f3": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "7e3aa302a369dc5b": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "8559275058c5309d": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "02ff3032486226ee": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "a4f37b5094b829b7": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "1322edbaf64623a4": {
+     "v": "out of area",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "1ea69f298018f60a": {
+     "v": "out of area",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "537c92c79c8c32cf": {
+     "v": "out of area",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "eae09aab5f38ddf4": {
+     "v": "out of area",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "c683de39a0a1a8fe": {
+     "v": "out of area",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
+    },
+    "a0193ffe3b123a91": {
+     "v": "no fit",
+     "c": "financial and tax",
+     "utc": "2026-12-31"
     }
    },
    "classes": {
@@ -94117,18 +94288,6 @@
      "choosing_fit": {
       "tier": "rarely, or after the decision",
       "order": 8,
-      "utc": "2026-12-27T23:2xZ",
-      "by": "cse_014eaiSbCEZCXtdGonSz9XaM (ACQ-1927 step 1)"
-     }
-    },
-    "financial-and-tax": {
-     "class": "financial and tax",
-     "used_up_utc": "2026-12-14T23:42Z",
-     "tries": 1,
-     "note": "14 Dec, about 00:00Z. One sub-agent pass found small independent planners and tax firms. One Evanston office fits: a retirement planner whose only printed contact is a named person's mailbox, too few for a batch. Three are out of area (Par…",
-     "choosing_fit": {
-      "tier": "meets families while they decide",
-      "order": 5,
       "utc": "2026-12-27T23:2xZ",
       "by": "cse_014eaiSbCEZCXtdGonSz9XaM (ACQ-1927 step 1)"
      }
