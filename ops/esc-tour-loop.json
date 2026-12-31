@@ -870,6 +870,24 @@
    "executor": "worker",
    "done_when": "four texts ready for the operator in ops/growth.json, each with its checks and its not_before time",
    "found_utc": "2026-12-31T15:44Z"
+  },
+  {
+   "id": "ACQ-2097",
+   "task": "Verify the mixed form of the help note (ACQ-2094) at commit 0310681 on branch claude/help-note-v3-20261230: the generator against the task's steps (b), (a), (a2), (c), the reader's count over the request grid, example G word for word, and the suites.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:help-note-v3:0310681",
+   "priority": 1,
+   "evidence": "commit 0310681 on claude/help-note-v3-20261230; queue ACQ-2094",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (independent reader agent)",
+   "done_when": "a 'Reader check' section in ops/reviews/help-note-medicaid-with-own-funds.md with the counts and 'Corrections verified' or 'Reopened: ...'",
+   "status": "ready",
+   "found_utc": "2026-12-31T15:50Z"
   }
  ],
  "completed": [
@@ -55228,9 +55246,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc91rKUrbDuG2UzHVd",
-   "utc": "2026-12-31T15:45Z",
+   "utc": "2026-12-31T15:50Z",
    "since_utc": "2026-12-31T15:45Z",
-   "stock_ready_start": 123
+   "stock_ready_start": 123,
+   "current": {
+    "what": "ACQ-2097",
+    "since_utc": "2026-12-31T15:50Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"

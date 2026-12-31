@@ -1,7 +1,8 @@
 // REFERENCE for the task help-note-v3-20261230: the part of the operator's builder that makes the note (version 3), as it ran on 30 Dec 2026.
 // Changed on 31 Dec 2026 (ACQ-2091): Medicaid named together with own funds or long-term care insurance (MEDICAID_TOO, mixed).
+// Changed on 31 Dec 2026 (ACQ-2094): the mixed form's shorter Medicaid sentence, its own limit LIMITS.mixed = 100, the count form, then the fallback.
 // It stands inside a function that already holds: made = answer(...), secs, n = made.count, towns, all, sign, reply, fine, listed (the places of the answer with their town),
-// sheltered, what0, groups (the price lines read back), band, and the helpers num, cap, an, join, count, own, val, parsePrice, CARE, TOWNS, PLACES, LIMITS = {min: 50, max: 80, flex: 92},
+// sheltered, what0, groups (the price lines read back), band, and the helpers num, cap, an, join, count, own, val, parsePrice, CARE, TOWNS, PLACES, LIMITS = {min: 50, max: 80, flex: 92, mixed: 100},
 // SHORT = {"Montclair Senior Living and Memory Care": "Montclair"}, shortName, UNITS = ["studio", "one bedroom", "shared suite", "shared room", "shared studio"].
 // count() counts only tokens that hold a letter or a digit.
 
@@ -30,10 +31,12 @@
   const medicaid = n > 0 && pays.includes("medicaid") && secs.some((s) => s.h === "Paying" && (s.lines || []).some((l) => /^Medicaid\. In Illinois it does not pay in a licensed assisted living place\./.test(l)));
   /* 31 Dec 2026 (ACQ-2091): Medicaid named together with own funds or long-term care insurance, with a range: the ordinary
      finding, then ONE sentence on Medicaid, then the Medicaid question, in the short acknowledgment, within LIMITS.flex.
-     Medicaid alone, no range, or a note that would be over LIMITS.flex even so: the fact stands first, as before. */
-  const MEDICAID_TOO = "One thing to know: Illinois Medicaid doesn't pay in licensed assisted living; its route is the Supportive Living Program (details attached).";
+     Medicaid alone, no range, or a note that would be over LIMITS.flex even so: the fact stands first, as before.
+     ACQ-2094 (31 Dec 2026): (b) the shorter sentence; (a) this form's limit is LIMITS.mixed; (a2) a note still over it names
+     no place (the count form); (c) only a note over LIMITS.mixed even in the count form takes the Medicaid-first form. */
+  const MEDICAID_TOO = "One thing to know: Illinois Medicaid doesn't pay in licensed assisted living (details attached).";
   let mixed = medicaid && (pays.includes("own") || pays.includes("ltci")) && !!BANDTXT[req.budget], medFirst = medicaid && !mixed;
-  const body = (form) => {
+  const body = (form, countOnly = false) => {
     const late = req.when === "later" || req.when === "learning";
     const ack = form.ack === 0 ? "I know this search can feel overwhelming, and I'm happy to help make it easier."
       : form.ack === 1 ? "I know finding the right community for someone you love can feel overwhelming. I'm happy to help make that search easier."
@@ -56,7 +59,10 @@
       else { noPrices = true; find += " It doesn't publish a price online, so that's the first thing to ask."; }
     } else if (req.care !== "unsure" && band && req.budget !== "o10") {
       const inside = pick(["inside"]), below = pick(["below"]), above = pick(["above"]), aff = inside.concat(below);
-      if (aff.length && aff.length <= 3 && !medFirst && !aff.some((x) => own(x.name))) {
+      if (aff.length && aff.length <= 3 && !medFirst && !aff.some((x) => own(x.name)) && countOnly) {
+        const range = below.length && inside.length ? "within or below your range" : below.length ? "below your range" : "within your range";
+        find = `${cap(num(aff.length))} ${com(aff.length)} ${aff.length === 1 ? "publishes a starting price" : "publish a starting price"} ${range}; ${aff.length === 1 ? "it is" : "they are"} marked in the attached list.`; priced = true;
+      } else if (aff.length && aff.length <= 3 && !medFirst && !aff.some((x) => own(x.name))) {
         const ds = aff.slice().sort((a, b) => a.name.localeCompare(b.name)).map(detail), monthly = ds.every((d) => d.month);
         const range = below.length && inside.length ? "within or below your range" : below.length ? "below your range" : monthly && !mixed ? BANDTXT[req.budget] : "within your range";
         find = `${cap(num(aff.length))} ${mixed ? "" : kindWord + " "}${com(aff.length)} ${aff.length === 1 ? "publishes a starting price" : "publish starting prices"} ${range}:`; bl = ds.map((d) => bullet(d, form)); priced = true;
@@ -112,7 +118,7 @@
      Where even the shortest form is over the limit (a fee to state, three places to name), it is sent up to LIMITS.flex. */
   let sent = null, used = null;
   const FORMS = [{ ack: 2, tap: 1, units: 1 }, { ack: 2, tap: 0, units: 1 }, { ack: 2, tap: 0, units: 0 }, { ack: 1, tap: 0, units: 1 }, { ack: 1, tap: 0, units: 0 }, { ack: 0, tap: 0, units: 1 }, { ack: 0, tap: 0, units: 0 }];
-  if (mixed) for (const form of FORMS.filter((f) => f.ack === 0)) { const b = body(form), w = count("Hi there,\n\n" + b.paras.join("\n\n")); if (w <= LIMITS.flex) { sent = b; used = { ...form, q: b.q, ...(w > LIMITS.max ? { flex: w } : {}) }; break; } }
+  if (mixed) for (const countOnly of [false, true]) { for (const form of FORMS.filter((f) => f.ack === 0)) { const b = body(form, countOnly), w = count("Hi there,\n\n" + b.paras.join("\n\n")); if (w <= LIMITS.mixed) { sent = b; used = { ...form, q: b.q, ...(countOnly ? { count: 1 } : {}), ...(w > LIMITS.max ? { flex: w } : {}) }; break; } } if (sent) break; }
   if (mixed && !sent) { mixed = false; medFirst = true; }
   if (!sent) for (const form of FORMS) { const b = body(form); if (count("Hi there,\n\n" + b.paras.join("\n\n")) <= LIMITS.max) { sent = b; used = { ...form, q: b.q }; break; } }
   if (!sent) { const form = FORMS[FORMS.length - 1], b = body(form), w = count("Hi there,\n\n" + b.paras.join("\n\n")); if (w > LIMITS.flex) throw new Error("no form of the note stays inside " + LIMITS.flex + " words: " + w); sent = b; used = { ...form, q: b.q, flex: w }; }
