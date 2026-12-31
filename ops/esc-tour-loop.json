@@ -55342,9 +55342,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbcUKZtX2b2brYq4J2",
-   "utc": "2026-12-31T16:29Z",
+   "utc": "2026-12-31T16:30Z",
    "since_utc": "2026-12-31T16:29Z",
-   "stock_ready_start": 123
+   "stock_ready_start": 123,
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ03 execute"
+   ],
+   "time_s": {
+    "projects": 115
+   },
+   "mark_utc": "2026-12-31T16:30:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -89176,7 +89184,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "Worker: read each request-for-help post (fb-rp-MMDD, fb-ee-MMDD, growth.json P-HELP-RP and P-HELP-EE2) at +24 h from Netlify once the operator records it as posted. The Rogers Park slot opens Thu 7 Jan 2027 after 16:30Z (growth.json use_when). The decision on posts after 18 Dec stays with the supervising session (ACQ-848).",
+    "next_step": "Worker: read fb-res-lsb-b-1231, fb-res-hpk-1230 and any request-for-help post the operator records as posted at +24 h from Netlify (marks help-view/started/saved by note). The Rogers Park slot opens Thu 7 Jan 2027 after 16:30Z (growth.json use_when). Decision on further posts stays with the supervising session (ACQ-848).",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -89338,10 +89346,16 @@
       "run": "cse_014eaiSedG2iFLReezb4pdbQ",
       "result": "hol-rp-1223 +7 day read, 30 Dec 2026 (cse_014eaiSedG2iFLReezb4pdbQ). Netlify observability, site e25a95a5, window 29 Dec 16:5xZ to 30 Dec 16:5xZ (the host keeps 24 h, so days 3 to 6 are lost). FACT: exact-URL counts for /?ref=hol-rp-1223, /guides/tour-assisted-living-holiday-week-evanston/?ref=hol-rp-1223 and /t/landed.txt?s=hol-rp-1223, any user-agent class: 0. The filter was checked in the same window against /senior-living-evanston/?ref=ans-0112, which shows browser 5, so it works. Total on record: 1 browser landing on day one (fbclid, 23 Dec), 0 in hours 24 to 48 and 0 on day 7; no tour-path step by this tag. Beside it in the same window, the post fb-esn-1229 (29 Dec) still brings walks through the request page: /help/?ref=fb-esn-1229 with fbclid 2, then help-view 3, started 2, email 2, tried 2 and saved 2 beacons (browser). The family request of 29 Dec is already on record, so these are counts, not a new request. Hypothesis: posts that offer the request page bring more than holiday-week guide posts.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-31T16:30Z",
+      "run": "cse_014eaiSbcUKZtX2b2brYq4J2",
+      "result": "fb-rp-1230 +24 h read, 31 Dec 2026 16:3xZ (cse_014eaiSbcUKZtX2b2brYq4J2). Netlify observability, site e25a95a5-..., window 30 Dec 16:30Z to 31 Dec 16:30Z, browser class, urls_with_query, pages 1-2 (120 rows). FACT, marks by arrival note fb-rp-1230: help-view 4, help-started 3, help-email 2, help-saved 2, help-out 1. The records (ops/state.json, supervising session 30 Dec) hold ONE family request with this note (17:32Z); the 2 saved marks are not two families (the page may mark a save twice; unknown which). Landing loads /help/?ref=fb-rp-1230 are not in the 120 rows read (the page view marks stand for them). Other group/page tags in the same window: fb-res-lsb-b-1231 1 landing, fb-res-hpk-1230 1 landing, fb-page-pin 1 landing, none with a start or save mark in the rows read. Request page /help/ untagged: 8 loads, help-view direct 6. Result: fb-rp-1230 is the post with a family request (1 of 1 families from posts since 30 Dec); the other two posts of 30-31 Dec show one arrival each and no step. Hypothesis, not fact: a request-for-help post in a large neighbourhood group yields about one start per post; the sample is one post.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-31T16:30Z",
-    "updated_utc": "2026-12-30T16:55Z"
+    "not_before_utc": "2027-01-01T16:30Z",
+    "updated_utc": "2026-12-31T16:30Z"
    },
    {
     "id": "PJ04",
