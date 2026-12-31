@@ -55173,16 +55173,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZaxpArUsdtkN1BRw",
-   "utc": "2026-12-31T14:24Z",
+   "utc": "2026-12-31T14:28Z",
    "since_utc": "2026-12-31T14:12Z",
    "stock_ready_start": 116,
    "deliverables": [
-    "publish_pr:622"
+    "publish_pr:622",
+    "stock:home modification follow-up +7 (ready 123 of 384)"
    ],
    "time_s": {
-    "tasks": 722
+    "tasks": 722,
+    "stock": 241
    },
-   "mark_utc": "2026-12-31T14:24:02Z"
+   "mark_utc": "2026-12-31T14:28:03Z",
+   "stock_ready_last": 123,
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -91931,14 +91935,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-13T20:20Z",
-     "run": "cse_014eaiSfBq6w1XY1zH3ei7LU",
-     "class": "retiree and older adults' club",
-     "added": 2,
-     "ready": 247,
-     "note": "2 emails for Tue 15 Dec (SAM Group IL, Evanston; Grandparents for Social Action, Deerfield), pages named: home-care-or-assisted-living, family-meeting; 22 clubs screened, 2 passed: pool nearly used up"
-    },
-    {
      "utc": "2026-12-13T20:35Z",
      "run": "cse_014eaiSfBq6w1XY1zH3ei7LU",
      "class": "physician, audiology or therapy practice",
@@ -92606,6 +92602,14 @@
      "added": 4,
      "ready": 116,
      "note": "4 first emails (em-help-123145..123148) for 31 Dec 14:30Z, pointing to /help/; 44 domains screened in ~40 min (39 rejected: no printed address 13, walled 12, out of area 6, already written 7, no fit 1)"
+    },
+    {
+     "utc": "2026-12-31T14:28Z",
+     "run": "cse_014eaiScZaxpArUsdtkN1BRw",
+     "class": "home modification follow-up",
+     "added": 7,
+     "ready": 123,
+     "note": "7 follow-ups in the thread of each first email (5 remodelers and an equipment showroom, 1 organiser, 1 pharmacy; Lake Forest, Evanston, Wilmette, Morton Grove), each offering /help/ with its tag em-help-1231m01..07; from followup_pool --min-days 7 in the 17 towns; 7 PASS disclosure_check, none held…"
     }
    ],
    "rest_max_hours": 3,
