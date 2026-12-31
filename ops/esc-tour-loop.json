@@ -53971,10 +53971,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-31T01:28Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make, with the Search Console read of 30 Dec)",
-  "picked": "ACQ-2088 done, ACQ-2089 done, ACQ-2090 done",
-  "why": "Worked: help-offer openings A/B/C for 5 towns and the Page; Page batch 2 (video, carousel, 2 story cards) reader-checked; scout SC3; outgoing items repaired; stopped: context-full; resume: next session"
+  "utc": "2026-12-31T01:47Z",
+  "event": "Make controller: completion of cse_014eaiSdq4R73u4TE7JhcJZg",
+  "picked": "none ready; sweeps live-accuracy +0, asset-gaps +0; plans technical +0, build +0; stock town-page follow-up +10; lab seekers empty",
+  "why": "Worked: accuracy and crawl of main clean, 10 town-page follow-ups stocked; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec or 12:00Z window"
  },
  "last_verified_action": "ACQ-2089 done 2026-12-31T01:24Z: ops/proposals/fb-page-batch2-2026-12-31/: a 15 s video reel.mp4 (1080x1920, 30 fps, no audio, text only; batch 1's Reel cards 2-5 with fades and the numerals c…",
  "last_stop": {
@@ -55097,26 +55097,224 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf11E7XnRa6mR5ATwY",
-   "utc": "2026-12-31T01:45Z",
-   "since_utc": "2026-12-31T01:29Z",
-   "stock_ready_start": 102,
-   "productive_min": 14,
-   "time_s": {
-    "planning": 668,
-    "lab: nothing found": 92,
-    "stock": 234
-   },
-   "mark_utc": "2026-12-31T01:45:34Z",
-   "stock_ready_last": 112,
-   "deliverables": [
-    "stock:town-page follow-up +10 (ready 112 of 384)"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf11E7XnRa6mR5ATwY",
+    "start_utc": "2026-12-31T01:29Z",
+    "end_utc": "2026-12-31T01:47Z",
+    "launch": "completion of cse_014eaiSdq4R73u4TE7JhcJZg",
+    "time_by_kind": {
+     "planning": 12,
+     "lab: nothing found": 2,
+     "stock": 4,
+     "discovery: nothing found": 0,
+     "close": 1
+    },
+    "helper": {
+     "calls": 44,
+     "chars": 166037,
+     "status_calls": 2,
+     "status_chars": 51300,
+     "status_file_calls": 1,
+     "status_file_chars": 24944,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: THIS CLOSE STILL NEEDS WHAT IS LISTED": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 18857
+    },
+    "outcome": "Worked: accuracy and crawl of main clean, 10 town-page follow-ups stocked; stopped: no-worthwhile-work; resume: Search Console read after 27 Dec or 12:00Z window",
+    "done": 0,
+    "changed": 6,
+    "tasks": "none ready; sweeps live-accuracy +0, asset-gaps +0; plans technical +0, build +0; stock town-page follow-up +10; lab seekers empty",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-31T04:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 6.0,
+    "budget_used_hours_7d": 20.1,
+    "productive_min": 14,
+    "deliverables": [
+     "stock:town-page follow-up +10 (ready 112 of 384)"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "What holds the business back (fact, loopctl outcomes, 28 days to 30 Dec): 238 qualified visitors, 5 tour-form views, 0 tour inquiries; 2 genuine requests for help on 29 and 30 Dec, both from a residents' group post naming the town first. Weighed tonight: quotecheck and crawl of main 7c2256a (no defect; CIB quotes verified on the PDF), the 30 Dec Search Console read against live pages (every decision query has a live page, all waiting on reads dated 22 Jan and 27 Jan), the seekers lens (no dated local trigger without a page; the best move, more residents'-group posts of the help offer, is stocked for the operator from 2 Jan), plans of the technical and build lanes (0), and a stock batch of 1…",
+     "open": {
+      "play": {
+       "basis": "needs-evidence",
+       "why": "TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, TITLES-QUERY-WORDS, PAYER-PAGES and ILLINOIS-RULE-QUESTIONS name a Search Console read after 27 Dec, 4 Jan, 22 Jan or 27 Jan as their next step; HOME-CA…"
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "Three sending days are stocked (31 Dec 86, 4 Jan 23, 5 Jan 2 after this session's 10); the stock's own text says more than three sending days is surplus nobody ships, and 19 classes gave nothing when last screened."
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "Seekers look taken and recorded tonight (empty: its best move is already prepared for the operator). The next lens, partners, points at referral partners whose contact classes are held for the owner (no hospital, commun…"
+      },
+      "planning": {
+       "basis": "needs-evidence",
+       "why": "Technical and build planned this session with 0 (clean crawl; every query with a live page); search and conversion planned at 01:27Z with 0 on the same records; publish has no packet newer than its pass of 30 Dec 17:06Z…"
+      },
+      "backlog discovery": {
+       "basis": "low-value",
+       "why": "Fallback avenues taken tonight with fresh evidence: quality (main 7c2256a: quotecheck, crawl, guide checks, all clean) and search (30 Dec Search Console read: every decision query has a live page waiting on its read); n…"
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the requests means ten times the openings of /help/ from residents' groups of the 17 towns: about one post a day now, set by the operator's post pace and the owner's account, not by the worker; recommendation stands in the private table.",
+      "next_best": "Reading the +48 h results of each H5 post from 2 Jan by tag, and the Search Console read whose period ends after 27 Dec for the 30 Dec town pages.",
+      "worthwhile_when": "A Search Console read with a period ending after 27 Dec; the first H5 posts from 2 Jan (+48 h); IDPH's home care flyer after 1 Jan; an answer from the owner on any held row; the 31 Dec 12:00Z re-read of the Arbor Terrace licenses."
+     }
+    },
+    "lean": {
+     "first_status": true,
+     "first_status_chars": 50100,
+     "parts": [
+      "constraint",
+      "fallback",
+      "lab",
+      "lessons",
+      "methods",
+      "rules",
+      "stock",
+      "strategy"
+     ],
+     "records_moved": [],
+     "stop_by_reference": false,
+     "by_cmd": {
+      "status": [
+       2,
+       75044
+      ],
+      "ledger": [
+       6,
+       44318
+      ],
+      "part stock": [
+       1,
+       13649
+      ],
+      "part lab": [
+       1,
+       11040
+      ],
+      "annex fallback": [
+       1,
+       9376
+      ],
+      "close": [
+       2,
+       9098
+      ],
+      "annex keep": [
+       1,
+       5912
+      ],
+      "show": [
+       2,
+       5226
+      ],
+      "plan": [
+       1,
+       4729
+      ],
+      "annex outreach": [
+       1,
+       3742
+      ]
+     }
+    },
+    "considered": "live-accuracy sweep (quotecheck main 7c2256a, 51 NOT FOUND all unreadable sources or checker misses, CMS CIB PDF verified); asset-gaps sweep (30 Dec GSC read, all covered); plan technical (226 sitemap URLs and 305 links 200, 14,740 checks pass) +0; plan build +0; lab seekers (4 searches; CBS, Skokie Parks, Community Resource Finder pages read) empty; stock town-page follow-up +10 for 31 Dec; explore quality and search recorded. Skipped: monitor not due (last 20:30Z); package not due (14:00Z); search and conversion planned at 01:27Z by the previous session; lens partners (contact classes held); demand (statewide topic, not the ranking rule); Arbor Terrace license re-read is ACQ-2049 at 12:00…",
+    "resume_when": "the operating window 2026-12-31T12:00Z (ACQ-2049, package cut 14:00Z), or a Search Console read whose period ends after 27 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 2,
+     "avenue_classes": [
+      "quality",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-31T01:47Z",
+      "run": "cse_014eaiSf11E7XnRa6mR5ATwY",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "partners"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 102,
+     "ready_end": 112,
+     "target": 384,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 1,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: LOCAL-INTENT, next step: Worker: #591 is live (merged 30 Dec 2026 00:30Z, deployed 01:32Z: 8 town pages and 16 record pages, all answering 200 in the sitemap crawl of 30 Dec). At the first Searc…",
+     "play: ANSWER-ENGINES, next step: Worker: #592 is live (/llms.txt answered 200 on 29 Dec 2026). PR #602 (30 Dec, reader-verified) adds the eight town pages live since #591 to /llms.txt and corrects their…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
+     "play: TITLES-QUERY-WORDS, next step: Worker: at the first Make Search Console read whose period ends on or after 22 Jan 2027, read the twelve pages' clicks and positions against the baselines in 'tried'. Un…",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: new rows need a new source: choosing results pages, or the Search Console read on or after 23 Jan 2027 (the read that judges the rows of 24 to 26 Dec). Done befo…",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "operator stock: short by 273 (first day to fill: 2026-12-31)",
+     "project discovery: lens partners",
+     "planning: publish, demand, search, conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdq4R73u4TE7JhcJZg",
     "start_utc": "2026-12-31T01:12Z",
@@ -68340,119 +68538,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaw5yg8H9kmLBedtgd",
-    "start_utc": "2026-12-28T02:02Z",
-    "end_utc": "2026-12-28T02:28Z",
-    "launch": "completion of cse_014eaiSdDn7vSUmWHKuPBXpv",
-    "time_by_kind": {
-     "tasks": 27,
-     "close": 0
-    },
-    "helper": {
-     "calls": 34,
-     "chars": 149239,
-     "status_calls": 1,
-     "status_chars": 61887,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 1
-    },
-    "refused_by": {
-     "start (annex not read)": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 26019
-    },
-    "outcome": "Worked: built and verified a guide on arbitration agreements in Illinois assisted living contracts (build order 4 row 6), now in the publish batch; stopped: context-full; resume: next session continues ACQ-1926",
-    "done": 3,
-    "changed": 4,
-    "tasks": "ACQ-1939 done, ACQ-1940 done, ACQ-1941 done, ACQ-1926 ready (progress noted), ACQ-1869 not started",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-28T04:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 9.6,
-    "budget_used_hours_7d": 32.7,
-    "productive_min": 17,
-    "deliverables": [
-     "review_packet:ops/reviews/assisted-living-arbitration-agreement-illinois.md",
-     "verification:ops/reviews/assisted-living-arbitration-agreement-illinois.md",
-     "verification:ops/reviews/assisted-living-arbitration-agreement-illinois.md"
-    ],
-    "stop_reason": "context-full",
-    "class": "continuing",
-    "stop": null,
-    "considered": "ACQ-1926: 7 choosing results pages read, 6 covered live, 1 new row built and verified by three reader agents, ported to the batch. ACQ-1869 not started (its open rows were checked by the previous session). plan not due after the reader task was added. monitor not due (last 21:37Z). package not due (next 14:00Z). Filled by: three reader-agent handbacks, two build-guides runs, status output, the procedure text.",
-    "resume_when": "now: ready tasks ACQ-1926 and ACQ-1869 remain inside the working window (closes 04:00Z)",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 68,
-     "ready_end": 68,
-     "target": 207,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 4,
-     "empty_minutes": 1,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
-     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
-     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: row 31 (405 ILCS 5/1-129, 3-401, 3-600: psychiatric admission of a parent with dementia; read the amended 1-129 after P.A. 104-698) as an addition to dementia-be…",
-     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
-     "ready tasks: ACQ-1926, ACQ-1869",
-     "operator stock: short by 143 (first day to fill: 2026-12-28)",
-     "project discovery: lens retrospective",
-     "planning: build, publish, demand, search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-31T01:28Z",
-   "eligible_now": 6,
+   "written_utc": "2026-12-31T01:47Z",
+   "eligible_now": 4,
    "next_due": [
     {
      "utc": "2026-12-31T04:00Z",
@@ -68587,7 +68677,7 @@
    "merged_utc": "2026-12-30T15:45Z",
    "live_check": "2026-12-30T20:5xZ (cse_014eaiSb5Zib7nmJxGGtqpYF, ACQ-2077): #607 and the later merges of 30 Dec (600, 608-616) live as main 7c2256a; 8 changed pages and /llms.txt read on the site equal main _dist except Netlify pretty-URL rewriting"
   },
-  "next_discovery": "Next: the open sweeps asset-gaps and live-accuracy and lens seekers (now, in the window); the 31 Dec 14:00Z package cut; HOME-CARE-STATE-LIST from 1 Jan; the Search Console read ending after 27 Dec for TOWN-PAGES and EASIER-LOCAL-SEARCHES. For the supervising session: em-help-1231w07 and em-0104a01 are held by outgoing_check (notes on the items); batch 1 Page cards Reel-1, reel caption and Prices-1 carry '19 places in 17 towns'. Waiting on the owner: the held rows of the private table.",
+  "next_discovery": "Next: the 31 Dec 12:00Z window opens with ACQ-2049 (Arbor Terrace Glenview and Highland Park licenses re-read, both ended 29 Dec) and the 14:00Z package cut; HOME-CARE-STATE-LIST from 1 Jan; the H5 residents-group posts from 2 Jan (+48 h reads by tag); the Search Console read ending after 27 Dec for TOWN-PAGES, LOCAL-INTENT and EASIER-LOCAL-SEARCHES. For the supervising session: the Control row flags procedure length 37,034 against a verified core of 36,807. Waiting on the owner: the held rows of the private table.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -68802,10 +68892,10 @@
     ],
     "owner_open": 21,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T17:06Z",
-    "last_plan_result": "30 Dec 17:2xZ: ranked by the private row's test (brings a choosing family to /help/ this month). Candidates: build order 4 pages (dupe: ACQ-1926, resumes 19:00Z at the new Search Console read); Lake Forest town and record page (owner: ACQ-2028); the other towns' pages (live since #591); statewide r…",
+    "last_planned_utc": "2026-12-31T01:46Z",
+    "last_plan_result": "31 Dec 02:3xZ: evidence = the asset-gaps sweep of this session (Search Console read of 30 Dec matched to live pages; the Medicare and assisted living cluster served by a title-tuned live page read 22 Jan; responsible party served by a live section), the seekers look (no dated local need without a p…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSexccQhyHZkE3bXGvq"
+    "last_plan_run": "cse_014eaiSf11E7XnRa6mR5ATwY"
    },
    {
     "id": "publish",
@@ -69396,6 +69486,7 @@
    }
   ],
   "log": [
+   "2026-12-31T01:46Z build +0: 31 Dec 02:3xZ: evidence = the asset-gaps sweep of this session (Search Console read of 30 Dec matched to live pages; the Medicare and assisted living cluster s…",
    "2026-12-31T01:40Z technical +0: 31 Dec 02:0xZ on main 7c2256a (after #616, Lake Forest pages included): sitemap 226 URLs all 200; 305 internal links from those pages, 79 beyond the sitemap, a…",
    "2026-12-31T01:27Z conversion +0: 31 Dec 01:2xZ: no new count since the 22:47Z plan (scoreboard.daily 30 Dec unchanged: 2 saved requests, 1 family). Two saves are too few to judge a step of /he…",
    "2026-12-31T01:27Z search +0: 31 Dec 01:2xZ: the only Search Console read is still the one of 30 Dec (30 Nov-27 Dec), planned at 19:25Z, 20:39Z and 22:47Z; reread for scout SC3 (ACQ-2090): …",
@@ -69434,8 +69525,7 @@
    "2026-12-29T17:14Z partnerships +0: 29 Dec 17:2xZ: what this lane could take on is held (communities, placement advisers, hospital and rehab desks: row recXxQMpOxxrjavnN). DIRECTORIES reads on 5 …",
    "2026-12-29T17:13Z search +0: 29 Dec 17:2xZ, ranked by the 28 Dec rule. Evidence: the fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; same read earlier sessions used) and li…",
    "2026-12-29T16:45Z build +0: Ranked against the 28 Dec rule (brings a choosing family to /help/ this month or raises the chance they send it): a new statewide guide does neither this month…",
-   "2026-12-29T16:45Z technical +0: 29 Dec 16:5xZ crawl of the live site: 200 sitemap URLs all 200, 232 internal link targets all 200, no redirects; robots.txt and /llms.txt 200; Playwright at 39…",
-   "2026-12-29T16:16Z demand +0: 29 Dec: the choosing searches in the Search Console payload (23 Nov-20 Dec: assisted living cost, memory care, nursing homes, CCRC/life care in Evanston; memor…"
+   "2026-12-29T16:45Z technical +0: 29 Dec 16:5xZ crawl of the live site: 200 sitemap URLs all 200, 232 internal link targets all 200, no redirects; robots.txt and /llms.txt 200; Playwright at 39…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -69727,6 +69817,27 @@
    "exhausted_until_utc": "",
    "empty_streak": 7,
    "log": [
+    {
+     "utc": "2026-12-31T01:46Z",
+     "run": "cse_014eaiSf11E7XnRa6mR5ATwY",
+     "key": "search-gsc-1230-decision-queries",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "31 Dec 2026: Make Search Console read of 30 Dec (30 Nov-27 Dec; private row recfMSY3gMHIV4p2M), queries with 10+ showings against main 7c2256a: Medicare and assisted living cluster (about 250 showings, positions 44-81) served by a title-tuned live page measured 22 Jan; responsible party in assisted living (36) served …"
+    },
+    {
+     "utc": "2026-12-31T01:46Z",
+     "run": "cse_014eaiSf11E7XnRa6mR5ATwY",
+     "key": "quality-main-7c2256a-quotes-and-crawl",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "31 Dec 2026 on main 7c2256a (after #616): quotecheck --all 3,477 quotations, 51 NOT FOUND all in unreadable sources or checker misses (CMS CIB 24 Nov 2026 PDF fetched today: the 3 new lines are in it); sitemap 226 URLs 200; 305 internal links 200; check-guides.js 14,740 pass; mobile nav passes. Candidates: the CIB quo…",
+     "new_evidence": "main moved from d29902f to 7c2256a (#616, Lake Forest pages and 23 guides changed)"
+    },
     {
      "utc": "2026-12-31T00:55Z",
      "run": "cse_014eaiSenf5A9pne1Z16T9ws",
@@ -71240,28 +71351,6 @@
      "added": 0,
      "result": "4 Dec 2026: Rhetoric (Roberts trans., classics.mit.edu) I.2 and II.1: character must be shown in the words; good sense, character, goodwill. Applied: em-1214b (APDA Illinois, ops/proposals/apda-illinois-chapter-care-partners.md) gains one checked sentence showing how the two pages are sourced and dated. Note ops/strat…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T22:05Z",
-     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
-     "key": "frontier-f912",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 5,
-     "added": 0,
-     "result": "4 Dec 2026: HFS HealthChoice plan list (search results); bcbsil.com BCCHP care-coordination page (coordinators help with supportive living and refer to community programs) and community-support page (own programs only). countycare.com, mhplan.com 403. No plan publishes a route for outside resources to reach coordinato…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T22:03Z",
-     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
-     "key": "frontier-f911",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "4 Dec 2026: quora.com 403 (watch until readable). Read Kiplinger, Morningstar, 247wallst (Sept/Oct 2026) and a HumbleDollar forum thread on entrance-fee refunds and running out of money; illinois-life-plan-contracts already answers refund timing (resale), the 2025 refund notice and money running out. 0 added. Note ops…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -94974,7 +95063,7 @@
    ]
   },
   "evidence": {
-   "fp": "324383419f98",
+   "fp": "612e2bffc50e",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
@@ -94982,7 +95071,7 @@
     "cloud.json": "1acbefae67f1",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
-    "growth.json": "0f67c57d521e",
+    "growth.json": "a4aaf2444a5d",
     "live.json": "fa0bc509577c",
     "loopctl.py": "d54ede3108f3",
     "public.json": "d4c92c99432a",
@@ -94991,9 +95080,9 @@
     "tag_ledger.json": "436305b209f9",
     "certs": "945a536720c1",
     "improve": "1f2d6c46cf01",
-    "operator": "f007a96e96fd",
+    "operator": "a61b88b0d7f8",
     "procedure": "1e3d363561f4",
-    "proposals": "520953a5c82d",
+    "proposals": "b08f0e7a117f",
     "research": "41ed74983fe1",
     "reviews": "24f2566db051",
     "strategy": "5fdd32c96ff8",
@@ -95065,26 +95154,48 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-31T01:27Z",
+   "since_utc": "2026-12-31T01:46Z",
    "moved": [
-    "cloud.json",
     "growth.json",
-    "loop:completed",
-    "loop:last_verified_action",
-    "loop:opportunity_map",
-    "loop:owner_decisions",
-    "loop:owner_review_needed",
     "operator",
-    "proposals",
-    "state.json"
+    "proposals"
    ],
    "lanes_empty": {
-    "search": "2026-12-31T01:27Z",
-    "conversion": "2026-12-31T01:27Z",
-    "technical": "2026-12-31T01:40Z"
+    "build": "2026-12-31T01:46Z"
    },
-   "stop": null,
-   "epoch": 39
+   "stop": {
+    "run": "cse_014eaiSf11E7XnRa6mR5ATwY",
+    "utc": "2026-12-31T01:47Z",
+    "day": "2026-12-30",
+    "open": {
+     "play": {
+      "basis": "needs-evidence",
+      "why": "TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, TITLES-QUERY-WORDS, PAYER-PAGES and ILLINOIS-RULE-QUESTIONS name a Search Console read after 27 Dec, 4 Jan, 22 Jan or 27 Jan as their next step; HOME-CA…"
+     },
+     "operator stock": {
+      "basis": "low-value",
+      "why": "Three sending days are stocked (31 Dec 86, 4 Jan 23, 5 Jan 2 after this session's 10); the stock's own text says more than three sending days is surplus nobody ships, and 19 classes gave nothing when last screened."
+     },
+     "project discovery": {
+      "basis": "low-value",
+      "why": "Seekers look taken and recorded tonight (empty: its best move is already prepared for the operator). The next lens, partners, points at referral partners whose contact classes are held for the owner (no hospital, commun…"
+     },
+     "planning": {
+      "basis": "needs-evidence",
+      "why": "Technical and build planned this session with 0 (clean crawl; every query with a live page); search and conversion planned at 01:27Z with 0 on the same records; publish has no packet newer than its pass of 30 Dec 17:06Z…"
+     },
+     "backlog discovery": {
+      "basis": "low-value",
+      "why": "Fallback avenues taken tonight with fresh evidence: quality (main 7c2256a: quotecheck, crawl, guide checks, all clean) and search (30 Dec Search Console read: every decision query has a live page waiting on its read); n…"
+     }
+    },
+    "constraint": {
+     "ten_times": "Ten times the requests means ten times the openings of /help/ from residents' groups of the 17 towns: about one post a day now, set by the operator's post pace and the owner's account, not by the worker; recommendation stands in the private table.",
+     "next_best": "Reading the +48 h results of each H5 post from 2 Jan by tag, and the Search Console read whose period ends after 27 Dec for the 30 Dec town pages.",
+     "worthwhile_when": "A Search Console read with a period ending after 27 Dec; the first H5 posts from 2 Jan (+48 h); IDPH's home care flyer after 1 Jan; an answer from the owner on any held row; the 31 Dec 12:00Z re-read of the Arbor Terrace licenses."
+    }
+   },
+   "epoch": 40
   }
  },
  "owner_decisions": [
