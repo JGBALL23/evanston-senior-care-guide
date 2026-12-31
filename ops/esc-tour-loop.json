@@ -55150,21 +55150,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtUzJaXNYz5dLyRPX",
-   "utc": "2026-12-31T12:39Z",
+   "utc": "2026-12-31T12:40Z",
    "since_utc": "2026-12-31T12:11Z",
    "stock_ready_start": 112,
    "time_s": {
     "tasks": 275,
     "stock": 1383,
-    "planning": 57
+    "planning": 93
    },
-   "mark_utc": "2026-12-31T12:39:35Z",
+   "mark_utc": "2026-12-31T12:40:11Z",
    "stock_ready_last": 116,
    "deliverables": [
     "stock:financial and tax +4 (ready 116 of 384)",
     "email_draft:ops/proposals/help-first-advisers-2026-12-31.md"
    ],
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -69771,9 +69771,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-31T00:47Z",
-    "next_check_utc": "2026-12-31T12:47Z",
-    "last_result": "31 Dec 00:5xZ: drafts head 360d458 (30 Dec 19:20Z, a research report only, no page changed). The one page on drafts not on main (licensed-assisted-living-near-evanston-idph-list) is publish-ready and already in open PR #384, unchanged on drafts since it was ported. Nothing qualifies.",
+    "last_checked_utc": "2026-12-31T12:40Z",
+    "next_check_utc": "2027-01-01T00:40Z",
+    "last_result": "31 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list, publish-ready) is in publish batch #384, which controller/package/excluded holds out of the package; no other qualifying page.",
     "last_added": 0
    },
    {
@@ -69786,9 +69786,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-31T00:47Z",
-    "next_check_utc": "2026-12-31T12:47Z",
-    "last_result": "31 Dec 00:5xZ: drafts head 360d458b; one slug on drafts is not on main (licensed-assisted-living-near-evanston-idph-list) and it already has a packet in ops/reviews; no draft without a packet. Nothing qualifies.",
+    "last_checked_utc": "2026-12-31T12:40Z",
+    "next_check_utc": "2027-01-01T00:40Z",
+    "last_result": "31 Dec: drafts has 1 guide not on main (licensed-assisted-living-near-evanston-idph-list); it has a packet (Verdict: publish-ready). No draft without a packet.",
     "last_added": 0
    },
    {
@@ -69960,6 +69960,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-31T12:40Z publish-ready +0: 31 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list, publish-ready) is in publish batch #384, which controller/package/ex…",
+   "2026-12-31T12:40Z draft-review +0: 31 Dec: drafts has 1 guide not on main (licensed-assisted-living-near-evanston-idph-list); it has a packet (Verdict: publish-ready). No draft without a packet.",
    "2026-12-31T12:39Z operator-next +0: 31 Dec 12:4xZ: 100 ready items dated to today re-read; 14 linked pages 200, /api/find-help open; today's Edgewater post conditional on fb-edg-1212 (still pendi…",
    "2026-12-31T01:39Z asset-gaps +0: 31 Dec 01:5xZ: evidence = the Make Search Console read of 30 Dec (30 Nov-27 Dec; query and page rows in private row recfMSY3gMHIV4p2M), already gated by scout …",
    "2026-12-31T01:38Z live-accuracy +0: 31 Dec 01:4xZ: quotecheck --all on main 7c2256a (after #616): 3,477 quotations, 2 NEAR MATCH (as before), 51 NOT FOUND in 19 guides. Same unreadable sources as…",
@@ -70017,9 +70019,7 @@
    "2026-12-26T13:14Z search-presence +0: 26 Dec 13:2xZ: research index re-read for one choosing-stage search and the domain: 0 of 2, directories own the results, the domain still absent (ACQ-1013 hold…",
    "2026-12-26T13:14Z site-health +0: 26 Dec 13:2xZ: live sitemap 157 URLs (145 on 23 Dec; the 25 Dec merges #541-#545 added pages) all 200 with title and canonical; 170 internal link targets all r…",
    "2026-12-26T12:30Z asset-gaps +0: 26 Dec 12:5xZ: from the payload's Search Console read (23 Nov-20 Dec), the local decision queries with impressions (assisted living cost evanston 47, memory ca…",
-   "2026-12-26T12:29Z live-accuracy +0: 26 Dec 12:5xZ: the ten live guides with the most impressions in the payload's Search Console read (23 Nov-20 Dec) each have an audit packet in ops/reviews/live…",
-   "2026-12-26T12:29Z publish-ready +0: 26 Dec 12:4xZ: drafts unchanged since fcb04ab (00:44Z), already planned at 01:58Z; all 6 drafts not on main have packets; 5 are in open batch #549 with their l…",
-   "2026-12-26T12:29Z draft-review +0: 26 Dec 12:4xZ: drafts (depth-2 clone) vs main build-guides.py: 6 guide slugs not on main; all 6 have a packet in ops/reviews/. Nothing to review."
+   "2026-12-26T12:29Z live-accuracy +0: 26 Dec 12:5xZ: the ten live guides with the most impressions in the payload's Search Console read (23 Nov-20 Dec) each have an audit packet in ops/reviews/live…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
