@@ -788,25 +788,6 @@
    "not_before_utc": "2026-12-31T16:00Z",
    "waiting_for": "#621 merged into main",
    "found_utc": "2026-12-30T20:58Z"
-  },
-  {
-   "id": "ACQ-2086",
-   "task": "RESIDENTS' GROUPS FOR THE TOWNS WITHOUT ONE ON FILE. state.json venues (34) holds no residents' group of one town for Lincolnwood, Lake Bluff, Kenilworth, Bannockburn or Northfield, and none for Highwood alone. From public search results and each group's public About page only (no join, no request, no message, no account): for each of those towns, the Facebook groups of residents of that town in Illinois (not a namesake elsewhere), with the group id or address, members as shown, whether it is public or private, whether it asks membership questions where the page shows it, and its posted rules on promotion or links. Verdict per group: candidate (residents of one town, no rule against a link to a free local resource), skip with the reason. Record the candidates in growth.json fb_group_candidates (names of groups and ids only, never a member's name) for the supervising session, which joins and posts.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "plan",
-   "key": "distribution:residents-groups-missing-towns-20261231",
-   "evidence": "ops/state.json venues read 31 Dec 2026 (34 venues; none for the five towns named); private row recB70qRSswQruYj6 point 2 (more residents' groups to be looked for; residents' groups of one town first); state.json due.post_next of 30 Dec (next posts limited by open groups: 2 Jan, 4 Jan).",
-   "expected_tour_acquisition_value": "Group posts are the channel that produced the first family requests; the pace of two a day is limited by open groups, so each new candidate group adds posting days that reach choosing families in a town the guide covers.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each of the five towns and Highwood has candidate groups or a stated none-found with the searches made; candidates are in growth.json fb_group_candidates",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-31T00:48Z"
   }
  ],
  "completed": [
@@ -53830,6 +53811,33 @@
     "ref": "ops/operator/disclosure_check.py on ops/operator-state"
    },
    "done_utc": "2026-12-31T00:46Z"
+  },
+  {
+   "id": "ACQ-2086",
+   "task": "RESIDENTS' GROUPS FOR THE TOWNS WITHOUT ONE ON FILE. state.json venues (34) holds no residents' group of one town for Lincolnwood, Lake Bluff, Kenilworth, Bannockburn or Northfield, and none for Highwood alone. From public search results and each group's public About page only (no join, no request, no message, no account): for each of those towns, the Facebook groups of residents of that town in Illinois (not a namesake elsewhere), with the group id or address, members as shown, whether it is public or private, whether it asks membership questions where the page shows it, and its posted rules on promotion or links. Verdict per group: candidate (residents of one town, no rule against a link to a free local resource), skip with the reason. Record the candidates in growth.json fb_group_candidates (names of groups and ids only, never a member's name) for the supervising session, which joins and posts.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:residents-groups-missing-towns-20261231",
+   "evidence": "ops/state.json venues read 31 Dec 2026 (34 venues; none for the five towns named); private row recB70qRSswQruYj6 point 2 (more residents' groups to be looked for; residents' groups of one town first); state.json due.post_next of 30 Dec (next posts limited by open groups: 2 Jan, 4 Jan).",
+   "expected_tour_acquisition_value": "Group posts are the channel that produced the first family requests; the pace of two a day is limited by open groups, so each new candidate group adds posting days that reach choosing families in a town the guide covers.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each of the five towns and Highwood has candidate groups or a stated none-found with the searches made; candidates are in growth.json fb_group_candidates",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-31T00:48Z",
+   "result": "Six public web searches on 31 Dec (each of Lincolnwood, Lake Bluff, Northfield, then Kenilworth, Bannockburn and Highwood together, then a site:facebook.com search over four of them) found no residents' Facebook group for any of the six towns: search engines do not index Facebook groups, and the results were village pages, Patch, Meetup and news. One unverified lead: the Lake Forest-Lake Bluff Chamber's 'Chamber Community Chat' group (named on the chamber's page, updated June 2020; businesses and residents, not one town's residents), recorded in growth.json fb_group_candidates with that verdict. Other finds: Lincolnwood's village page links Nextdoor and its own Facebook page (a village page, not a group). Verdict: the web gives no candidates here; the only remaining route is Facebook's own group search in the operator's logged-in session, noted in growth.json log for the supervising session. No join, request or message was made.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ops/growth.json fb_group_candidates"
+   },
+   "lesson": "Facebook groups are not discoverable through web search; group discovery belongs in the operator's session.",
+   "done_utc": "2026-12-31T00:49Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -53840,7 +53848,7 @@
   "picked": "none",
   "why": "Worked: calendar lens look (1 Jan 2027 page current, 2027 figures cited; empty sprint); stopped: no-worthwhile-work; resume: SC read ending after 27 Dec or 1 Jan IDPH re-read"
  },
- "last_verified_action": "ACQ-2085 done 2026-12-31T00:46Z: ops/operator/disclosure_check.py has kind 'page' for posts and captions of the guide's own Facebook Page: the default line in its standard form, exactly once; …",
+ "last_verified_action": "ACQ-2086 done 2026-12-31T00:49Z: Six public web searches on 31 Dec (each of Lincolnwood, Lake Bluff, Northfield, then Kenilworth, Bannockburn and Highwood together, then a site:facebook.com se…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54957,24 +54965,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenf5A9pne1Z16T9ws",
-   "utc": "2026-12-31T00:48Z",
+   "utc": "2026-12-31T00:49Z",
    "since_utc": "2026-12-31T00:42Z",
    "stock_ready_start": 102,
    "deliverables": [
     "research_report:private row receNVfmMJSfdNBq1",
     "research_report:private row recZKVt2TzwfraaYN",
-    "pr:ops/operator/disclosure_check.py on ops/operator-state"
+    "pr:ops/operator/disclosure_check.py on ops/operator-state",
+    "verdict:ops/growth.json fb_group_candidates"
    ],
    "time_s": {
-    "tasks": 279,
+    "tasks": 322,
     "planning": 136
    },
-   "mark_utc": "2026-12-31T00:48:55Z",
-   "productive_min": 1,
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-31T00:48Z"
-   }
+   "mark_utc": "2026-12-31T00:49:38Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
