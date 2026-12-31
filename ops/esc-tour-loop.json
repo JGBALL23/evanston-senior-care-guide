@@ -55173,7 +55173,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZaxpArUsdtkN1BRw",
-   "utc": "2026-12-31T14:28Z",
+   "utc": "2026-12-31T14:29Z",
    "since_utc": "2026-12-31T14:12Z",
    "stock_ready_start": 116,
    "deliverables": [
@@ -55182,9 +55182,10 @@
    ],
    "time_s": {
     "tasks": 722,
-    "stock": 241
+    "stock": 241,
+    "lab: nothing found": 82
    },
-   "mark_utc": "2026-12-31T14:28:03Z",
+   "mark_utc": "2026-12-31T14:29:25Z",
    "stock_ready_last": 123,
    "productive_min": 1
   },
@@ -90843,10 +90844,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-30T18:52Z",
-     "run": "cse_014eaiSbsh7Pkb8An3aPpUA6",
+     "last_utc": "2026-12-31T14:29Z",
+     "run": "cse_014eaiScZaxpArUsdtkN1BRw",
      "project": null,
-     "result": "LAB LOOK, lens objectives, 30 Dec 2026, worker cse_014eaiSbsh7Pkb8An3aPpUA6. Question: with the first two family requests for help in hand (each from one neighbourhood-group post), which other places reach North Shore families at the choosing stage and could carry the /help/ offer? Sources read today: evanstonseniorcareguide.com/help/ (live page and /api/find-help); Netlify host totals for the six /t/help-*.txt marks (24 h); web search results pages on Patch Evanston (patch.com calendar and neighbor posts), Daily Herald submitted content for Evanston (dailyherald.com), Evanston RoundTable (mu…",
+     "result": "Lab look, 31 Dec 2026 (cse_014eaiScZaxpArUsdtkN1BRw), lens objectives. Question: which objective has not moved, and what is the cheapest test that would move genuine family requests this month? FACTS read today: tour-form inquiries 0 in 28 days (outcomes --days 28); requests through /help/ since 29 Dec: 3 families, all from Facebook group posts in opening A (fb-esn-1229 1, fb-rp-1230 2) and 1 professional request from a follow-up email (scoreboard.help_by_source, updated 10:00Z). Hypothesis 1 tested and FALSE: the pages with the most search impressions in the 30 Dec read (does-medicare-pay-fo…",
      "marker": null
     },
     "intermediaries": {
@@ -91005,6 +91006,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-31T14:29Z",
+     "run": "cse_014eaiScZaxpArUsdtkN1BRw",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lab look, 31 Dec 2026 (cse_014eaiScZaxpArUsdtkN1BRw), lens objectives. Question: which objective has not moved, and what is the cheapest test that would move genuine family requests this month? FACTS read today: tour-form inquiries 0 in 28 days (outcomes --days 28); requests through /help/ since 29 Dec: 3 families, all from Facebook group posts in opening A (fb-esn-1229 1, fb-rp-1230 2) and 1 professional request from a follow-up email (scoreboard.help_by_source, updated 10:00Z). Hypothesis 1 tested and FALSE: the pages with the most search impressions in the 30 Dec read (does-medicare-pay-for-senior-care 643, benefit-access 568, /assisted-living-evanston/ 425, care-facility complaint 416, VA caregiver 392, FIDE-SNP 318, preadmission 253, home page) already link /help/ 3 to 5 times each on main 7c2256a (grep of _dist), so no link fix is open. Finding 2 (fact): in ops/operator/NEXT.md section 1, the calendared posts from 2 to 27 Jan land on guides, the checklist, /senior-living-evanston/ or the payment tool; none is an opening of /help/, although the openings A/B/C texts of ACQ-2088 (ops/proposals/help-offer-openings-2026-12-31.md) are ready. Recommendation for the supervising session (its calendar): put an opening of /help/ into the next free slot of the two groups that produced families (Rogers Park News, Evanston/Skokie neighbours) and read requests per opening tag; no rate before ten families (help_by_source rule). No project added: the posting calendar is the operator's and the supervising session's, and the texts exist. Nothing reopens hypothesis 1 unless a new high-impression page appears without a /help/ link. OUTSIDE LOOK (web search 'assisted living near Rogers Park Chicago cost', 31 Dec): the first page is national aggregators and lead pages (aplaceformom, caring.com, seniorly, seniorliving.org, a pages.dev lead site) giving area averages ($4,794 to $7,040 a month, differing by source and year) and phone numbers for advisers; none lists the printed starting price of each licensed place with the State's record. That is what /help/ gives for Evanston, the town next door, and it fits why two Rogers Park families used it the day after one post. Candidate: Rogers Park and Edgewater group slots carry a /help/ opening (B, printed prices) before guide posts; family it reaches: North Side households choosing in or near Evanston; read: requests by tag at +7 days; stop: no request from two openings in a group."
+    },
     {
      "utc": "2026-12-31T13:21Z",
      "run": "cse_014eaiSeRCVZUyzf16cqV38e",
@@ -91725,18 +91738,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lab look, 28 Dec 2026 (cse_014eaiSb4dQfhKYxJrKPaXox), lens partners, own question for the day before /help/ goes live: where does a family that is choosing a place near Evanston look outside search directories (peer threads, a library or city list) that could carry a link to the request for help, and who keeps it? Sources opened today: web results for \"reddit Evanston assisted living memory care recommendations parent\" (16 results: aplaceformom.com, seniorly.com, caring.com and seniorliving.org pages only; no Reddit thread or other peer discussion came up) and \"Evanston senior living options help choosing families free resource list city of Evanston\" (caring.com, agingcare.com, care.com, mapquest, seniorly.com, aplaceformom.com, and one non-commercial result: epl.org/community-organizations-directory/wpbdp_category/housing). curl of that epl.org URL today: 404, the same as the senior, nursing-care and memory-care categories in the records (lab-partners-2026-12-22.md, pj23-directory-map-2026-12-11.md). The index still lists it. Records read: choosing-families-where-they-look-2026-12-26.md, lab-partners-2026-12-23.md, the ledger. Candidates weighed: (1) Peer threads (Reddit and the like): none surfaced for an Evanston care choice. A post or reply there needs an account, which is the owner's, and FB-FAMILY-QUESTIONS (failed-hypothesis) found families rarely ask in public groups. Out: no evidence of demand, and the route is his. (2) The Evanston Public Library's community organisations directory, housing category: the page answers 404, so there is no keeper process to follow. Watch only. (3) Commercial directories and advisers: competitors with paid placement. Out. Verdict: empty sprint. Every non-commercial place a choosing family meets in these results is already asked, stocked, screened or dead. The routes to /help/ that are ready all wait on the 29 Dec cut (#581, #593): the channel texts of ACQ-1959, the price-sheet sentence of ACQ-1990, and the three next steps of ACQ-2001. What would reopen this: the EPL directory answers 200 again; a peer thread about an Evanston care choice shows up in results; or after go-live, an arrival on /help/ from a source we did not seed."
-    },
-    {
-     "utc": "2026-12-28T19:53Z",
-     "run": "cse_014eaiSamfgpevNy1Pqqxhyq",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens seekers, read 28 Dec 19:5xZ (three web searches). (1) 'help finding assisted living for my mother Evanston IL': results page one is listing sites only (seniorliving.org, Caring.com, A Place for Mom, Seniorly, Care.com), each offering a free adviser. (2) 'North Shore ... placement help free': franchise placement services (an Assisted Living Locators office opened for the North Shore in Jan 2026; a home-care franchise offers free placement), both paid by communities. (3) Caregiver events this week and next: CJE's Care Collective at the Evanston main library on 26 Jan 2027. It is already named on the guide (5 mentions) and already in the operator's stock (fu-1228c01). Finding (fact): a family choosing near Evanston this week finds commission-paid advisers first. The guide's only distinct answer, an unpaid request for help with a public-record list, is built and verified (#581, release check PASS) and waits for the merge. Its channel texts are prepared and held (ACQ-1959). The first move for the best answer therefore already exists and is held by the merge. Nothing new can be built inside seven days at no cost. Empty sprint, said plainly. Hypothesis for after launch (not tested): the help page's title and first screen should say 'unpaid' and 'no referral fee' beside 'free', because every competitor on page one says 'free'."
     }
    ],
    "lenses": [
@@ -91907,9 +91908,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 5,
+    "empty_streak": 6,
     "empty_minutes": 3,
-    "last_utc": "2026-12-31T13:21Z",
+    "last_utc": "2026-12-31T14:29Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
