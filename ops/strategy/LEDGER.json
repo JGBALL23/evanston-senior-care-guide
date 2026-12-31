@@ -2116,6 +2116,52 @@
    "updated_utc": "2026-12-30T21:10Z",
    "updated_by": "cse_014eaiSdfJnMgAjRaD9id5wH",
    "first_utc": "2026-12-29T23:59Z"
+  },
+  {
+   "id": "CHICAGO-FAR-NORTH-HELP-AREA",
+   "approach": "An area of its own on /help/ for Rogers Park, West Ridge and Edgewater",
+   "status": "failed-hypothesis",
+   "hypothesis": "Families reached through Chicago far-north-side groups are under-served by a request page limited to 17 suburbs.",
+   "tried": "31 Dec 2026 (cse_014eaiSc91rKUrbDuG2UzHVd, task ACQ-2099): the State's facility lookup (llcs.dph.illinois.gov, type Assisted Living/Shared Housing Establishment, read in a headless browser: 625 of the 658 records it reported) filtered to Chicago addresses: 24. In Rogers Park and West Ridge: 0. In Edgewater: 1 (5520 N Paulina), 2 counting one on Foster Avenue at the Uptown edge. The City's listing page refused automated reading (403).",
+   "result": "Below the experiment's stop rule (fewer than 3 licensed places): drop. A Rogers Park family's nearest licensed places are in Evanston, which /help/ already covers; 2 of the 3 families counted by 31 Dec came through the Rogers Park group post.",
+   "why": "Those neighbourhoods hold almost no licensed assisted living, so an 18th area would list one or two places.",
+   "unknown": "Which towns those families chose (not read: inquiry details stay private).",
+   "reopen_when": "The State's lookup shows 3 or more licensed places in ZIPs 60626, 60645, 60659, 60660 or 60640, or Chicago-group families ask for a neighbourhood /help/ does not cover.",
+   "volume": {
+    "attempt": "one count of licensed places per area",
+    "now": "done 31 Dec",
+    "result": "0 in Rogers Park and West Ridge, 1 to 2 in Edgewater",
+    "next_step": "none; the Rogers Park post's text can say that the nearest licensed places are in Evanston and the North Shore (the supervising session's call on the next Chicago-group text)",
+    "who": "worker",
+    "ten_times": "not applicable: the count is a fact of the State's record; more attempts would only repeat it",
+    "scale_when": "3 or more licensed places in those ZIPs on a later read",
+    "stop_when": "done: fewer than 3 on 31 Dec 2026",
+    "ceiling": {
+     "what": "the number of licensed places in those neighbourhoods",
+     "held_by": "market"
+    },
+    "updated_utc": "2026-12-31T16:27Z",
+    "changes": [
+     {
+      "utc": "2026-12-31T16:27Z",
+      "by": "cse_014eaiSc91rKUrbDuG2UzHVd",
+      "keys": [
+       "attempt",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   },
+   "updated_utc": "2026-12-31T16:27Z",
+   "updated_by": "cse_014eaiSc91rKUrbDuG2UzHVd",
+   "first_utc": "2026-12-31T16:27Z"
   }
  ]
 }
