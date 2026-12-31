@@ -55110,9 +55110,14 @@
    ],
    "time_s": {
     "tasks": 752,
-    "lab": 178
+    "lab": 178,
+    "planning": 18
    },
-   "mark_utc": "2026-12-31T01:27:30Z"
+   "mark_utc": "2026-12-31T01:27:48Z",
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-31T01:27Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
@@ -68797,9 +68802,9 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T22:47Z",
-    "last_plan_result": "30 Dec 22:47Z: the only Search Console read is the same one planned at 19:25Z and 20:39Z (period 30 Nov-27 Dec, read 18:41Z). Rechecked its choosing searches: /assisted-living-evanston/ 425 showings at 72.4, 'assisted living cost evanston il' 56 at 72.4, 'memory care evanston il' 38 at 77.2, all 0 …",
-    "last_plan_run": "cse_014eaiSeF1p4orGeHpHfbmcf"
+    "last_planned_utc": "2026-12-31T01:27Z",
+    "last_plan_result": "31 Dec 01:2xZ: the only Search Console read is still the one of 30 Dec (30 Nov-27 Dec), planned at 19:25Z, 20:39Z and 22:47Z; reread for scout SC3 (ACQ-2090): 'responsible party assisted living' (36 showings, position 31-36) is served by a section of the responsible-party page and belongs to TITLES…",
+    "last_plan_run": "cse_014eaiSdq4R73u4TE7JhcJZg"
    },
    {
     "id": "technical",
@@ -68832,9 +68837,9 @@
     "open_prs": [],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-30T22:47Z",
-    "last_plan_result": "30 Dec 22:47Z: new evidence since the 17:50Z plan (cloud.json, the supervising session's one read of 30 Dec, 06:00Z-22:10Z): 16 openings of /help/, 3 forms started, 2 saved (1 family, 1 professional). Both were answered; the one change they showed (the note's question choices and the top range) is task ACQ-2081, worked this session on #621. Two saves from one day's openings is too few to judge any step of the page; nothing else passes the gate.",
-    "last_plan_run": "cse_014eaiSeF1p4orGeHpHfbmcf",
+    "last_planned_utc": "2026-12-31T01:27Z",
+    "last_plan_result": "31 Dec 01:2xZ: no new count since the 22:47Z plan (scoreboard.daily 30 Dec unchanged: 2 saved requests, 1 family). Two saves are too few to judge a step of /help/; nothing passes.",
+    "last_plan_run": "cse_014eaiSdq4R73u4TE7JhcJZg",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -69328,6 +69333,8 @@
    }
   ],
   "log": [
+   "2026-12-31T01:27Z conversion +0: 31 Dec 01:2xZ: no new count since the 22:47Z plan (scoreboard.daily 30 Dec unchanged: 2 saved requests, 1 family). Two saves are too few to judge a step of /he…",
+   "2026-12-31T01:27Z search +0: 31 Dec 01:2xZ: the only Search Console read is still the one of 30 Dec (30 Nov-27 Dec), planned at 19:25Z, 20:39Z and 22:47Z; reread for scout SC3 (ACQ-2090): …",
    "2026-12-31T00:48Z distribution +1: 31 Dec 00:5xZ: read state.json venues (34), due.post_next (pace of two group posts a day from 30 Dec, next posts limited by open groups) and growth.json post s…",
    "2026-12-30T22:47Z conversion +0: 30 Dec 22:47Z: new evidence since the 17:50Z plan (cloud.json, the supervising session's one read of 30 Dec, 06:00Z-22:10Z): 16 openings of /help/, 3 forms started, 2 saved (1 family, 1 professional). Both were answered; the one change they showed (the note's question choices and the top range) is task ACQ-2081, worked this session on #621. Two saves from one day's openings is too few to judge any step of the page; nothing else passes the gate.",
    "2026-12-30T22:47Z search +0: 30 Dec 22:47Z: the only Search Console read is the same one planned at 19:25Z and 20:39Z (period 30 Nov-27 Dec, read 18:41Z). Rechecked its choosing searches: …",
@@ -69365,9 +69372,7 @@
    "2026-12-29T16:45Z build +0: Ranked against the 28 Dec rule (brings a choosing family to /help/ this month or raises the chance they send it): a new statewide guide does neither this month…",
    "2026-12-29T16:45Z technical +0: 29 Dec 16:5xZ crawl of the live site: 200 sitemap URLs all 200, 232 internal link targets all 200, no redirects; robots.txt and /llms.txt 200; Playwright at 39…",
    "2026-12-29T16:16Z demand +0: 29 Dec: the choosing searches in the Search Console payload (23 Nov-20 Dec: assisted living cost, memory care, nursing homes, CCRC/life care in Evanston; memor…",
-   "2026-12-29T16:16Z publish +0: 29 Dec: 21 review packets marked publish-ready whose slug is not in main's build-guides.py: all are pages that name communities (held for owner line D, ACQ-143…",
-   "2026-12-29T15:41Z conversion +0: Looked at the lane's evidence on 29 Dec 15:4xZ: scoreboard 28 days to 29 Dec (5 tour-form views, 4 assessment starts, 0 inquiries) and the first read of the re…",
-   "2026-12-29T13:28Z distribution +0: Lane evidence: the six groups used up (ledger FB-LINK-POSTS), stock stocked to 5 Jan, and every new text for the request page is ACQ-1959 and ACQ-1990, both wa…"
+   "2026-12-29T16:16Z publish +0: 29 Dec: 21 review packets marked publish-ready whose slug is not in main's build-guides.py: all are pages that name communities (held for owner line D, ACQ-143…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -94906,26 +94911,26 @@
    ]
   },
   "evidence": {
-   "fp": "3507144a4a70",
+   "fp": "324383419f98",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "4666b3a4c984",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "054007b64314",
+    "cloud.json": "1acbefae67f1",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
-    "growth.json": "427d0654ebfd",
+    "growth.json": "0f67c57d521e",
     "live.json": "fa0bc509577c",
     "loopctl.py": "d54ede3108f3",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "a4a756cd17b5",
+    "state.json": "3a5dacabd20f",
     "tag_ledger.json": "436305b209f9",
     "certs": "945a536720c1",
     "improve": "1f2d6c46cf01",
-    "operator": "2fcc72164f6e",
+    "operator": "f007a96e96fd",
     "procedure": "1e3d363561f4",
-    "proposals": "1c54c6e1ec12",
+    "proposals": "520953a5c82d",
     "research": "41ed74983fe1",
     "reviews": "24f2566db051",
     "strategy": "5fdd32c96ff8",
@@ -94934,7 +94939,7 @@
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "9adec2869cf1",
+    "loop:completed": "fb97d47c7b63",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/migrated_from": "a8c11ef3116b",
     "loop:controller/package": "09b4e864c037",
@@ -94944,12 +94949,12 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "491dfa2884b9",
+    "loop:last_verified_action": "aeb1e39ff736",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
-    "loop:opportunity_map": "603ef725f905",
-    "loop:owner_decisions": "b5303ff58144",
-    "loop:owner_review_needed": "07915ca92a78",
+    "loop:opportunity_map": "33a667255753",
+    "loop:owner_decisions": "3b75bca22537",
+    "loop:owner_review_needed": "27c8e6b4d721",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
     "loop:planner/budget_hours_per_day": "1574bddb75c7",
@@ -94997,53 +95002,25 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-31T00:55Z",
+   "since_utc": "2026-12-31T01:27Z",
    "moved": [
     "cloud.json",
     "growth.json",
     "loop:completed",
     "loop:last_verified_action",
-    "loop:queue",
-    "proposals"
+    "loop:opportunity_map",
+    "loop:owner_decisions",
+    "loop:owner_review_needed",
+    "operator",
+    "proposals",
+    "state.json"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSenf5A9pne1Z16T9ws",
-    "utc": "2026-12-31T00:55Z",
-    "day": "2026-12-30",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "Every worker play waits on a Search Console read whose period ends after 27 Dec (TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES), the merge of #602, or a date (HOME-CARE-STATE-LIST on 1 Jan, WHO-HELPS-CHOOSE after 4 Ja…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "The stock that is short is first emails of classes that gave nothing (19 classes used up); 627 emails brought 11 visits in 28 days, so more of the same does not move requests; the group texts that do were written this s…"
-     },
-     "scouts": {
-      "basis": "external-event",
-      "why": "SC3 (our own numbers) comes due at 01:17Z; its evidence (the daily rows to 30 Dec and the 30 Dec read) was read this session and shows no referring site or tag off the map; the next pass after the monitor's next rows."
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "The model lens was looked at for real this session (sources read today, result in the private table); the seekers lens was weighed through the group work and the Patch and calendar records, all already tried or held (pr…"
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "build, publish, demand and search were planned on 30 Dec on the same Search Console read (three times for search); a new plan needs a new read, a new draft or a new request through /help/, none of which exists yet."
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "Three avenues explored this session (channels, needs, quality) with nothing new to add; search and technical were explored on 30 Dec without new evidence since."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the family requests takes about ten times the choosing families reaching /help/: two residents' group posts a day in many more one-town groups (venues held by the operator's account and group admins), the town pages ranking for Evanston and North Shore care searches (held by crawl time and links), or a held …",
-     "next_best": "The operator posting the five H5-RES texts from 2 Jan and reading their requests per post; then the Search Console read after 27 Dec for the town pages.",
-     "worthwhile_when": "A new Search Console read whose period ends after 27 Dec, a new family request or reply, the merge of #602, a change in private row recsr89bUNCtV2g4X, or 1 Jan for HOME-CARE-STATE-LIST."
-    }
+   "lanes_empty": {
+    "search": "2026-12-31T01:27Z",
+    "conversion": "2026-12-31T01:27Z"
    },
-   "epoch": 38
+   "stop": null,
+   "epoch": 39
   }
  },
  "owner_decisions": [
