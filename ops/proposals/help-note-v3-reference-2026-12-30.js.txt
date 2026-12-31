@@ -1,4 +1,5 @@
 // REFERENCE for the task help-note-v3-20261230: the part of the operator's builder that makes the note (version 3), as it ran on 30 Dec 2026.
+// Changed on 31 Dec 2026 (ACQ-2091): Medicaid named together with own funds or long-term care insurance (MEDICAID_TOO, mixed).
 // It stands inside a function that already holds: made = answer(...), secs, n = made.count, towns, all, sign, reply, fine, listed (the places of the answer with their town),
 // sheltered, what0, groups (the price lines read back), band, and the helpers num, cap, an, join, count, own, val, parsePrice, CARE, TOWNS, PLACES, LIMITS = {min: 50, max: 80, flex: 92},
 // SHORT = {"Montclair Senior Living and Memory Care": "Montclair"}, shortName, UNITS = ["studio", "one bedroom", "shared suite", "shared room", "shared studio"].
@@ -27,6 +28,11 @@
   const others = TOWNS.filter((t) => !towns.includes(t) && PLACES.some((p) => p.town === t && A.fits(p, req.care)));
   const where = all ? "the 17 towns this guide covers" : towns.length <= 3 ? join(towns) : `the ${num(towns.length)} towns you chose`;
   const medicaid = n > 0 && pays.includes("medicaid") && secs.some((s) => s.h === "Paying" && (s.lines || []).some((l) => /^Medicaid\. In Illinois it does not pay in a licensed assisted living place\./.test(l)));
+  /* 31 Dec 2026 (ACQ-2091): Medicaid named together with own funds or long-term care insurance, with a range: the ordinary
+     finding, then ONE sentence on Medicaid, then the Medicaid question, in the short acknowledgment, within LIMITS.flex.
+     Medicaid alone, no range, or a note that would be over LIMITS.flex even so: the fact stands first, as before. */
+  const MEDICAID_TOO = "One thing to know: Illinois Medicaid doesn't pay in licensed assisted living; its route is the Supportive Living Program (details attached).";
+  let mixed = medicaid && (pays.includes("own") || pays.includes("ltci")) && !!BANDTXT[req.budget], medFirst = medicaid && !mixed;
   const body = (form) => {
     const late = req.when === "later" || req.when === "learning";
     const ack = form.ack === 0 ? "I know this search can feel overwhelming, and I'm happy to help make it easier."
@@ -50,10 +56,10 @@
       else { noPrices = true; find += " It doesn't publish a price online, so that's the first thing to ask."; }
     } else if (req.care !== "unsure" && band && req.budget !== "o10") {
       const inside = pick(["inside"]), below = pick(["below"]), above = pick(["above"]), aff = inside.concat(below);
-      if (aff.length && aff.length <= 3 && !medicaid && !aff.some((x) => own(x.name))) {
+      if (aff.length && aff.length <= 3 && !medFirst && !aff.some((x) => own(x.name))) {
         const ds = aff.slice().sort((a, b) => a.name.localeCompare(b.name)).map(detail), monthly = ds.every((d) => d.month);
-        const range = below.length && inside.length ? "within or below your range" : below.length ? "below your range" : monthly ? BANDTXT[req.budget] : "within your range";
-        find = `${cap(num(aff.length))} ${kindWord} ${com(aff.length)} ${aff.length === 1 ? "publishes a starting price" : "publish starting prices"} ${range}:`; bl = ds.map((d) => bullet(d, form)); priced = true;
+        const range = below.length && inside.length ? "within or below your range" : below.length ? "below your range" : monthly && !mixed ? BANDTXT[req.budget] : "within your range";
+        find = `${cap(num(aff.length))} ${mixed ? "" : kindWord + " "}${com(aff.length)} ${aff.length === 1 ? "publishes a starting price" : "publish starting prices"} ${range}:`; bl = ds.map((d) => bullet(d, form)); priced = true;
       } else if (aff.length) {
         const k = inside.length || below.length; priced = true;
         find = `${cap(num(k))} of the ${n} ${k === 1 ? `publishes ${an(kindWord)} ${kindWord} starting price` : `publish ${kindWord} starting prices`} ${inside.length ? "within your range" + (below.length ? `, and ${num(below.length)} below it` : "") : "below your range"}. ${aff.length === 1 ? "It's" : "They're"} marked on the attached list.`;
@@ -77,9 +83,9 @@
     }
     const tail = [];
     if (priced) tail.push("Additional fees and care costs may apply.");
-    if (n >= 2) tail.push(`I've attached ${n === 2 ? "both" : "all " + n} options for comparison${form.tap ? ", with phone numbers you can tap" : ""}.`);
+    if (n >= 2) tail.push(`I've attached ${n === 2 ? "both" : "all " + n} options${mixed ? "" : " for comparison"}${form.tap ? ", with phone numbers you can tap" : ""}.`);
     else if (n === 1) tail.push("I've attached its details.");
-    const medic = medicaid ? "One thing to know first: Illinois Medicaid doesn't pay in licensed assisted living. Its route is the Supportive Living Program, in other buildings (details attached)." : "";
+    const medic = medFirst ? "One thing to know first: Illinois Medicaid doesn't pay in licensed assisted living. Its route is the Supportive Living Program, in other buildings (details attached)." : "";
     /* THE ONE QUESTION, by what they told us; never one they have already answered. */
     let ask, q;
     if (!n) { q = "town"; ask = others.length ? `Would ${others.length === 1 ? "that town" : "one of those towns"} work for you? Reply with ${others.length === 1 ? "a yes" : "its name"} and I'll send that list.` : "Is there a town outside these that would work for you? Reply with its name and I'll check what the record shows there."; }
@@ -99,13 +105,16 @@
     const mid = bl.length ? find + "\n" + bl.join("\n") + (tail.length ? "\n" + tail.join(" ") : "") : [find].concat(tail).join(" ");
     const anyPrice = pick(["below", "inside", "above", "printed"]).length > 0;
     if (medic) return { paras: [ack, medic, n >= 2 ? `I've attached ${n === 2 ? "both" : "all " + n} options with their ${anyPrice ? "published starting prices" : "State records"}.` : `I've attached the one licensed community there, with its ${anyPrice ? "published price and " : ""}State record.`, ask], q, limited, noPrices, bullets: 0 };
+    if (mixed) return { paras: [ack, mid, MEDICAID_TOO, ask], q, limited, noPrices, bullets: bl.length };
     return { paras: [ack, mid, ask], q, limited, noPrices, bullets: bl.length };
   };
   /* The fullest form inside the limit: first the line on tapping goes, then the units, then the acknowledgment shortens.
      Where even the shortest form is over the limit (a fee to state, three places to name), it is sent up to LIMITS.flex. */
   let sent = null, used = null;
   const FORMS = [{ ack: 2, tap: 1, units: 1 }, { ack: 2, tap: 0, units: 1 }, { ack: 2, tap: 0, units: 0 }, { ack: 1, tap: 0, units: 1 }, { ack: 1, tap: 0, units: 0 }, { ack: 0, tap: 0, units: 1 }, { ack: 0, tap: 0, units: 0 }];
-  for (const form of FORMS) { const b = body(form); if (count("Hi there,\n\n" + b.paras.join("\n\n")) <= LIMITS.max) { sent = b; used = { ...form, q: b.q }; break; } }
+  if (mixed) for (const form of FORMS.filter((f) => f.ack === 0)) { const b = body(form), w = count("Hi there,\n\n" + b.paras.join("\n\n")); if (w <= LIMITS.flex) { sent = b; used = { ...form, q: b.q, ...(w > LIMITS.max ? { flex: w } : {}) }; break; } }
+  if (mixed && !sent) { mixed = false; medFirst = true; }
+  if (!sent) for (const form of FORMS) { const b = body(form); if (count("Hi there,\n\n" + b.paras.join("\n\n")) <= LIMITS.max) { sent = b; used = { ...form, q: b.q }; break; } }
   if (!sent) { const form = FORMS[FORMS.length - 1], b = body(form), w = count("Hi there,\n\n" + b.paras.join("\n\n")); if (w > LIMITS.flex) throw new Error("no form of the note stays inside " + LIMITS.flex + " words: " + w); sent = b; used = { ...form, q: b.q, flex: w }; }
   const lead = "Hi there,\n\n" + sent.paras.join("\n\n");
   const placeTowns = [...new Set(listed.map((p) => p.town))];
