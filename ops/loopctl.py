@@ -139,6 +139,12 @@ WORKSTREAM_LANE = {"build": "build", "assets": "build", "content": "build", "pub
 # nothing to do, and nothing rests it either. Every wait and its source: ops/GOVERNANCE.md.
 WAKE_MIN, WAKE_MAX, WAKE_DEFAULT, WAKE_RETRY = 30, 2880, 720, 120
 NEXT_CHECK_MIN = 15
+# 31 Dec 2026 (private row recXSWTIkwqit66kC): a session that ended with NOTHING (no task,
+# no deliverable, nothing stocked or added) is followed by the next look in an hour, not at the next check. One that
+# produced something keeps NEXT_CHECK_MIN; work that is left still chains at once. It never waits past a dated task, the
+# monitoring pass or the package window, and `bell` starts the worker at once for work queued by someone else.
+# UNDO: python3 ops/loopctl.py set controller/idle_after_nothing_min 15.
+IDLE_AFTER_NOTHING_MIN = 60
 NO_REST_PATHS = ("planner/stock/rest_until_utc", "planner/fallback/exhausted_until_utc",
                  "planner/project_discovery/lab/rest_until_utc")
 # IDLE_WAKE_FLOOR (supervising session, 5 Dec 2026): after a session that ends with next "no", the next start is
@@ -258,7 +264,7 @@ IDLE_WAKE_FLOOR = 120
 # beside a text-priority one would have stopped every command that computes the status (seen in a rehearsal, not in
 # a session). The sort now reads a priority as a number whatever its type (text that is no number counts as 99, as a
 # missing priority did); the same for sweep angles. Order is unchanged wherever priorities are numbers.
-HELPER_VERSION = "5.3.3 (29 Dec 2026)"
+HELPER_VERSION = "5.3.4 (31 Dec 2026)"
 # v4.12.4: STATUS CHARACTERS ARE COUNTED WHERE THEY ARE READ (worker's proposal of 16 Dec 2026, lens operations). The digest
 # script (ops/tools/status_digest.py) runs status with ESCG_STATUS_TO_FILE=1, keeps the full JSON in a file and prints about
 # 1,200 characters. Such a call now adds STATUS_DIGEST_CHARS to status_chars and to chars, and its full length to
@@ -3304,6 +3310,34 @@ def efficiency_view(d, now, days, a, target):
     return view
 
 
+def idle_wake(d, st, now):
+    """Minutes to the next look after a session that produced nothing: an hour, sooner for something with a date."""
+    v = (d.get("controller") or {}).get("idle_after_nothing_min")
+    wait = v if isinstance(v, int) and not isinstance(v, bool) and v >= NEXT_CHECK_MIN else IDLE_AFTER_NOTHING_MIN
+    for e in st.get("next_due") or []:
+        t = parse_ts(e.get("utc")) if isinstance(e, dict) else None
+        if t and t > now and not str(e.get("what", "")).startswith("sweep angle"):
+            wait = min(wait, max(NEXT_CHECK_MIN, math.ceil((t - now).total_seconds() / 60)))
+    return wait
+
+
+def bell_view(d, st, now, a):
+    """For whoever queued work from outside a worker session: start the worker now, or why there is no need."""
+    lock, win = st.get("lock") or {}, st.get("window") or {}
+    ready = [r.get("id") for r in (st.get("ready") or [])] + [r.get("id") for r in (st.get("recheck_due") or [])]
+    if not ready:
+        return {"ring": False, "why": "no task is ready: nothing for a session to take"}
+    if win.get("active") and not win.get("open"):
+        return {"ring": False, "why": "outside the working day; the first session of the day takes it at %s" % win.get("next_opens_utc")}
+    if lock.get("holder") and lock.get("live"):
+        return {"ring": False, "why": "session %s is running and takes ready work before it ends" % lock["holder"]}
+    return {"ring": True, "ready": ready[:12],
+            "report_to_make": {"tool": "the Make connector's scenario run, once, after the push", "scenarioId": 7147057,
+                               "data": {"run_id": "queued-" + now.strftime("%Y%m%dT%H%MZ"), "next": "yes", "done": "0",
+                                        "outcome": outcome_for_make("New work queued from outside a session: %s" % ", ".join(str(r) for r in ready[:6]), a)},
+                               "rule": "Pass data exactly as printed. Only after the push, so that the session finds the task."}}
+
+
 def wake_minutes(next_due_utc, now):
     t = parse_ts(next_due_utc)
     if t is None:
@@ -4056,7 +4090,8 @@ def main():
                     fail("a live task already exists for %s %s" % (key, ref))
             queue.append(ordered)
             save(target, d)
-            out({"added": ordered["id"]})
+            out({"added": ordered["id"], **({"bell": "after the push: python3 ops/loopctl.py bell (starts the worker now if none is running)"}
+                                       if ordered.get("status") == READY and not (controller(d).get("lock") or {}).get("holder") else {})})
         hits = [n for n, t in enumerate(queue) if str(t.get("id")) == args[0]]
         if len(hits) != 1:
             fail("%d queue tasks with id %s" % (len(hits), args[0]))
@@ -4074,7 +4109,9 @@ def main():
                 note_ = ("this task waits for a merge, and merges are not the owner's: the supervising session merges the daily "
                          "package at about 15:10Z. Park it as waiting_on_data with not_before_utc after that merge, so the event "
                          "check wakes it; waiting_on_owner is for a lettered line on his board.")
-            out({"updated": task["id"], "status": task.get("status"), **({"note": note_} if note_ else {})})
+            out({"updated": task["id"], "status": task.get("status"), **({"note": note_} if note_ else {}),
+                 **({"bell": "after the push: python3 ops/loopctl.py bell (starts the worker now if none is running)"}
+                                       if task.get("status") == READY and not (controller(d).get("lock") or {}).get("holder") else {})})
         task["status"] = a.status
         task["done_utc"] = fmt(now)
         deliv = task.get("deliverable")
@@ -5317,7 +5354,10 @@ def main():
         elif ops_wait:
             wake = WAKE_RETRY
         elif nothing_now and st["eligible"] > 0:
-            wake = NEXT_CHECK_MIN
+            # produced = what session_class counts (a task done or a deliverable) or stock added; `changed` alone is not:
+            # sessions that found nothing report changed 1
+            produced_ = a.done > 0 or stock_grew or bool(c["lock"].get("deliverables") if c["lock"].get("holder") == run else None)
+            wake = NEXT_CHECK_MIN if produced_ else idle_wake(d, st, now)
         elif st["eligible"] > 0:
             # work is eligible and this session moved nothing: a fault, not a lack of work. Retry at the next check
             # but one; v5.0: the wait no longer doubles while sessions move nothing (owner, 17 Dec 2026).
@@ -5474,6 +5514,9 @@ def main():
              "make_ops_today_estimate": ops_today, "make_ops_per_day": mops, "make_ops_why": ops_why,
              "backlog_discovery": fb_note,
              "warning": None if (nxt == "yes" or a.stop_reason) else "stopping without --stop-reason, --considered and --resume-when"})
+
+    if cmd == "bell":
+        out(bell_view(d, compute(d, now, a.monitor_hours, None), now, a))
 
     fail("unknown command: " + cmd)
 

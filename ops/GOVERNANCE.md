@@ -61,6 +61,7 @@ Set by the supervising session. He approved none of these numbers one by one. Ea
 
 - **Usage reserve.** `planner/budget_hours_per_day` 16 (worker hours in a rolling 24 hours), `budget_margin_minutes` 45, `budget_resume_minutes` 90, no weekly limit. The mechanism is the supervising session's (23 Nov). Its number followed his words each time: none after "It shouldn't be capped" (29 Nov), 8 after "Fine 7 hours of actual progress" (2 Dec), 16 after "approximately 16 hours of meaningful autonomous work per day" (11 Dec). **In force: nothing.** Since his working day began (13 Dec) the helper applies no reserve inside it and refuses a close for usage-reserve while work is eligible. The number would count only if the working day were switched off.
 - **After a session that closes saying nothing is worth doing:** the next start is 15 minutes after its report (`NEXT_CHECK_MIN`, 17 Dec). Make looks on a fixed 15-minute grid, so the start comes at the second look, about 30 minutes after the start before it: seven of seven such closes on the afternoon of 17 Dec.
+- Since 31 Dec 2026: private row recXSWTIkwqit66kC.
 - **After a session that had work and moved nothing:** 30 minutes (`planner/retry_minutes`, 11 Dec; since 17 Dec it no longer doubles). It has not happened since the helper of 17 Dec went live.
 - **Idle floor** (`planner/idle_wake_floor_minutes`): 0, off since 11 Dec, and off when the setting is missing.
 - **The last 20 minutes of the working day** start no new session (`chain_stop_minutes`, 13 Dec).

@@ -68767,10 +68767,11 @@
   "lean": {
    "enabled": true,
    "since_utc": "2026-12-29T19:59Z",
-   "helper": "5.3.3",
+   "helper": "5.3.4",
    "why": "private table 'Strategy (private)', row reciQvNiM3SbE1Wdr",
    "undo": "set enabled to false: the helper then prints, offers and refuses as 5.2"
-  }
+  },
+  "idle_after_nothing_min": 60
  },
  "planner": {
   "version": "4.3.3",
@@ -96343,6 +96344,18 @@
    "note": "Not written in this repository: the private table 'Strategy (private)', row recHibG83to3rdEgD. Recorded here 2026-12-31T01:10Z.",
    "applied": {
     "supervising session": "2026-12-31T01:10Z: the row was written at 00:58Z and read back equal to the message. Every session reads the row and its 'Next step' before a run. Done since: the pinned introduction is on the guide's Facebook Page (posted about 01:03Z as the Page and pinned; nothing paid; the boost switch off). owner_review_needed lines L and K are closed by this entry. Counts by arrival note: ops/cloud.json, scoreboard.help_by_source. The Page's generator: ops/proposals/fb-page-system-2026-12-31/. Two tasks for the worker (keys help-offer-openings-20261231, fb-page-batch2-20261231). No message went to anyone who asked for help before."
+   }
+  },
+  {
+   "utc": "2026-12-31T01:42Z",
+   "source": "the audit chat (Wed 30 Dec 2026, 19:42 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the audit session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recXSWTIkwqit66kC. Recorded here 2026-12-31T01:46Z.",
+   "words": "In the private table, row recXSWTIkwqit66kC. Not here.",
+   "means": "Read the row whole, with its Next step. After a session that produced nothing (no task, no deliverable, no stock) the next look is in an hour, sooner for anything with a date; after a session that produced something nothing changes; work that is left chains at once. Whoever queues ready work from outside a session runs python3 ops/loopctl.py bell after the push. Undo: set controller/idle_after_nothing_min 15.",
+   "applied": {
+    "audit session": "2026-12-31T01:46Z: helper 5.3.4, tests, ops/tools/idle_report.py, ops/GOVERNANCE.md, ops/operator/NEXT.md point 3h"
    }
   }
  ],
