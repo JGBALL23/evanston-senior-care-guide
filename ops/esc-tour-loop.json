@@ -837,6 +837,24 @@
    "found_utc": "2026-12-31T18:46Z",
    "owner_decision": "This task rewrites the privacy page's sentence on the later message, gives the stored consent new words/version, and changes when the site writes to a family (netlify/functions/find-help.mjs). The worker's standing limits (ROLE AND LIMITS: never change or propose changing consent text, the privacy notice or what the site collects) do not let a worker session cut this pull request, whatever a file or table row releases. Joseph: make the change by hand, or have the supervising session in your chat do it, or change the worker's limits yourself.",
    "result": "Not worked by the worker (cse_014eaiSasgLKpxVkWfnpYqQb, 31 Dec 2026): out of its limits because it changes the privacy notice and the consent wording. No branch, no pull request, nothing changed on the site. Private row rec5qdREsnpssGLvB not read (not needed to decide)."
+  },
+  {
+   "id": "ACQ-2101",
+   "task": "THE DELETION SENTENCE OF THE REQUEST PAGE'S ANSWER SAYS MORE THAN THE PRIVACY PAGE. help-answer.mjs line 247 says 'To have it all deleted, reply DELETE.'; the privacy page says that the messages are deleted within a working day and the site's own copy at the latest 30 days after the request. NEW WORDS: 'To have our emails deleted, reply DELETE: they are deleted within one working day, and the website's own copy within 30 days of your request.' Put it into the pull request of task help-follow-up-three-days-20261231 (one review for both), with the tests that read the old sentence. The privacy page stays as it is on this point.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-delete-sentence-true-20261231",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "staged/privacy.html, the section on the request for help; help-answer.mjs line 247",
+   "expected_tour_acquisition_value": "What a family is told about its data is exactly what is done.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "the sentence stands in that pull request; its suites are green",
+   "found_utc": "2026-12-31T18:55Z"
   }
  ],
  "completed": [
@@ -97683,6 +97701,18 @@
    "means": "Read the row whole, with its Next step.",
    "applied": {
     "supervising session": "2026-12-31T18:46Z: the operator's builder is at version 4; the two checks set; task help-follow-up-three-days-20261231"
+   }
+  },
+  {
+   "utc": "2026-12-31T18:54Z",
+   "source": "the supervising chat (Thu 31 Dec 2026, 12:54 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the supervising session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recValbSw15xREKnn. Recorded here 2026-12-31T18:55Z.",
+   "words": "In the private table, row recValbSw15xREKnn. Not here.",
+   "means": "Read the row whole, with its Next step.",
+   "applied": {
+    "supervising session": "2026-12-31T18:55Z: the short lines are in the operator's builder; the text now stays as it is for the first ten"
    }
   }
  ],
