@@ -77,7 +77,7 @@ Kept here as answers come in: kind of organisation, what it hands a family today
 
 | Day | Kind of organisation | Hands a family today | Lacks | Would stop it |
 |---|---|---|---|---|
-| | | | | |
+| 30 Dec 2026 | housing authority, senior services desk (asked the desk question, ans-0115) | not said | not said | not said; answered "thanks, will be shared" (the question itself not answered) |
 
 ## Why the report said zero (26 Dec 2026, on the owner's question)
 
