@@ -6,12 +6,12 @@ Prepared by the ESCG worker, session cse_014eaiSdq4R73u4TE7JhcJZg, task ACQ-2089
 
 | post | files | caption | source pages (read 31 Dec 2026) |
 |---|---|---|---|
-| Short video, 15 s, 1080x1920, 30 fps, H.264, no audio track, text on screen only | reel.mp4; frames in video-frames/ | captions/reel.txt (batch 1's reel caption, unchanged) | /senior-living-prices/ (summary, prices read 28 Dec 2026) |
+| Short video, 15 s, 1080x1920, 30 fps, H.264, no audio track, text on screen only | reel.mp4; frames in video-frames/ | captions/reel.txt (batch 1's reel caption, its first sentence corrected) | /senior-living-prices/ (summary, prices read 28 Dec 2026) |
 | Carousel, 6 slides, 1080x1350: what the State licenses, and what is not on that list | png/List-1.png to List-6.png | captions/list.txt | /senior-living-prices/ ("Which places are on this page"), /senior-living-evanston/, /guides/illinois-assisted-living-rate-increase/ ("Who these rules cover"), /help/ |
 | Story card: a new care level and a higher rate | png/Story-rate.png | captions/story-rate.txt | /guides/illinois-assisted-living-rate-increase/ |
 | Story card: the hospital says your parent is ready, home isn't safe | png/Story-discharge.png | captions/story-discharge.txt | /guides/hospital-discharge-not-safe-to-go-home/ |
 
-The video is batch 1's five Reel cards, 3 s each, with plain moves: each card fades in and out, and the numeral on cards 2 and 3 counts up (1 to 8, 1 to 9, 0.12 s a step) before it holds.
+The video is batch 1's Reel cards 2 to 5 and a corrected card 1 (see below), 3 s each, with plain moves: each card fades in and out, and the numeral on cards 2 and 3 counts up (1 to 8, 1 to 9, 0.12 s a step) before it holds.
 
 Every caption passes `python3 ops/operator/disclosure_check.py check --kind page`. No community is named; no tour link; nothing is ranked. The story cards tell a situation in the second person; no person, quote or result is invented.
 
@@ -31,3 +31,7 @@ gen2.py is batch 1's gen.py with the batch 2 cards added after its cards (batch 
 ## For the operator, on the day of posting
 
 Read the price page's summary again (the video's figures) and the two guides behind the story cards. If a figure has changed, do not post that card; the next session makes it again with the new figure.
+
+## A correction that also concerns batch 1
+
+The independent reader (31 Dec 2026) found that "19 places. 17 towns." (batch 1's Reel-1 and its reel caption "19 websites, 17 towns") does not match the live pages: 19 is the number of places with an assisted living line on the price page, and separately of those with a memory care line; /help/ says the list today is 23 places in 10 of the 17 towns. Batch 2's video frame 1 and its caption say "23 places, 10 towns". Batch 1's Reel-1, its reel caption and the footer of Prices-1 ("19 places in 17 towns") carry the old figure: do not post those three as they stand; use this batch's frame and caption instead.
