@@ -55367,10 +55367,14 @@
    "stock_ready_start": 123,
    "time_s": {
     "tasks": 76,
-    "planning": 54
+    "planning": 96
    },
-   "mark_utc": "2026-12-31T18:49:10Z",
-   "productive_min": 0
+   "mark_utc": "2026-12-31T18:49:52Z",
+   "productive_min": 0,
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2026-12-31T18:49Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -69849,9 +69853,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T14:59Z",
-    "last_plan_result": "31 Dec 14:5xZ: first demand pass on the 30 Dec Search Console read (30 Nov-27 Dec, 230 query rows) against drafts build-guides.py slugs, main's _dist/guides and DEMAND.md (2 Open, room for 1). Every query cluster with impressions has a page or an Open topic: Medicare and assisted living (does-medic…",
-    "last_plan_run": "cse_014eaiSeadXX1V4EdmyJY8Gk"
+    "last_planned_utc": "2026-12-31T18:49Z",
+    "last_plan_result": "Same evidence as the demand-questions sweep of 31 Dec: 40 Search Console queries all have a guide or DEMAND entry; one public search gave no family question; 2 of 3 Open slots used, nothing qualified.",
+    "last_plan_run": "cse_014eaiSasgLKpxVkWfnpYqQb"
    },
    {
     "id": "search",
@@ -69894,9 +69898,9 @@
     ],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T01:40Z",
-    "last_plan_result": "31 Dec 02:0xZ on main 7c2256a (after #616, Lake Forest pages included): sitemap 226 URLs all 200; 305 internal links from those pages, 79 beyond the sitemap, all 200; check-guides.js 14,740 passed 0 failed; check-mobile-nav.py passes. Quotecheck as in live-accuracy (no defect). No real defect on a …",
-    "last_plan_run": "cse_014eaiSf11E7XnRa6mR5ATwY"
+    "last_planned_utc": "2026-12-31T18:49Z",
+    "last_plan_result": "31 Dec crawl of the live site: all 226 sitemap URLs answer 200; all 247 distinct internal links found on those pages answer 200. No broken page or link, so no fix to plan.",
+    "last_plan_run": "cse_014eaiSasgLKpxVkWfnpYqQb"
    },
    {
     "id": "conversion",
@@ -70406,6 +70410,8 @@
    }
   ],
   "log": [
+   "2026-12-31T18:49Z technical +0: 31 Dec crawl of the live site: all 226 sitemap URLs answer 200; all 247 distinct internal links found on those pages answer 200. No broken page or link, so no …",
+   "2026-12-31T18:49Z demand +0: Same evidence as the demand-questions sweep of 31 Dec: 40 Search Console queries all have a guide or DEMAND entry; one public search gave no family question; 2…",
    "2026-12-31T16:17Z conversion +0: Read scoreboard.help_by_source and steps_read: no measured defect at a step; the request note's mixed form was just changed (package #623); the tour form waits…",
    "2026-12-31T16:17Z distribution +1: Read help_by_source (31 Dec: group posts the only source with families) and ops/state.json venues: 13 of 14 eligible groups have a ready text; the six-town gro…",
    "2026-12-31T14:59Z search +0: 31 Dec 14:5xZ: the only new evidence is still the 30 Dec read (period to 27 Dec), already planned at 19:25Z, 20:39Z (+1, pending hfs title, ACQ-207x), 22:47Z, …",
@@ -70443,9 +70449,7 @@
    "2026-12-29T22:53Z build +0: 29 Dec: the build that bears on choosing families (draft #591) waits on a decision held for the owner; the Evanston directory and four record pages went live 2…",
    "2026-12-29T22:53Z demand +0: 29 Dec 22:5xZ: Search Console payload (period 23 Nov to 20 Dec, read 23 Dec) holds no query newer than the read on file; its uncovered statewide queries (benef…",
    "2026-12-29T21:30Z distribution +0: 29 Dec 21:3xZ: new since 18:16Z only the 20:59Z monitor (1 org reply, answered by nfa-0102 draft) and #596 live; P3 sentence and em-help follow-ups already sto…",
-   "2026-12-29T21:30Z search +1: 29 Dec 21:3xZ: payload Search Console read is the 23 Dec one (period to 20 Dec), older than on file; local pages (memory-care-evanston, nursing-homes-evanston)…",
-   "2026-12-29T18:46Z publish +0: Every ops/reviews packet with a publish-ready verdict checked against the live site: those not under /guides/ are packets of site pull requests already in the …",
-   "2026-12-29T18:46Z conversion +0: Read the live /help/ page and help.js today: the closed notice is hidden by default and /api/find-help answers open:true; links resolve to the directory, price…"
+   "2026-12-29T21:30Z search +1: 29 Dec 21:3xZ: payload Search Console read is the 23 Dec one (period to 20 Dec), older than on file; local pages (memory-care-evanston, nursing-homes-evanston)…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -96143,12 +96147,12 @@
    ]
   },
   "evidence": {
-   "fp": "abd963dd9a00",
+   "fp": "71529a410502",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "9d21a349922b",
+    "cloud.json": "bf6f49c7ded2",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
     "growth.json": "a0c4f9a6d2b5",
@@ -96156,7 +96160,7 @@
     "loopctl.py": "10de7d5c4bad",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "0c5d6df9127e",
+    "state.json": "8bade5c2a33a",
     "tag_ledger.json": "39431974972e",
     "certs": "945a536720c1",
     "improve": "1f2d6c46cf01",
@@ -96186,7 +96190,7 @@
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "33a667255753",
-    "loop:owner_decisions": "95111e35c152",
+    "loop:owner_decisions": "10561263637f",
     "loop:owner_review_needed": "5ec9090a86db",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
@@ -96226,7 +96230,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "cae4a3c3c893",
+    "loop:queue": "ba8eaf76e994",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -96235,46 +96239,19 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-31T18:14Z",
+   "since_utc": "2026-12-31T18:49Z",
    "moved": [
+    "cloud.json",
     "loop:owner_decisions",
-    "operator",
+    "loop:queue",
     "state.json"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiScYqKvHt6uaWtrretm",
-    "utc": "2026-12-31T18:14Z",
-    "day": "2026-12-31",
-    "open": {
-     "play": {
-      "basis": "needs-evidence",
-      "why": "TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, TITLES-QUERY-WORDS, PAYER-PAGES and ILLINOIS-RULE-QUESTIONS need a Search Console read whose period ends after 27 Dec (about 6 Jan) or later; HOME-CARE-…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "123 items are ready, about 120 due 4 Jan, against an actual ship pace of 14 to 44 items a sending day on 28-30 Dec and none on 31 Dec; that is about three sending days, and 15 classes are used up, so more first emails w…"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "this session's open-field look was empty and the lab's empty streak is 10; the assumptions lens was looked at within the last days on the same evidence, and no new evidence has arrived since."
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "build, publish, demand and search were planned with 0 added by several sessions on 30-31 Dec from this same read; a new pass needs a newer read, a reply or a merge to rank anything differently."
-     },
-     "backlog discovery": {
-      "basis": "low-value",
-      "why": "the backlog was searched by sessions throughout 31 Dec with nothing found, and nothing in the records has moved since 17:05Z except the disclosure policy point 11, which adds no work for the worker."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the families who reach /help/ from local choosing searches needs positions on page one, where paid directories and the communities' own sites hold the first results; that takes links and age the worker cannot buy, plus the plays the owner holds (Nextdoor page, the local press essay, the way of earning, a pai…",
-     "next_best": "The weekly Search Console read due about 6 Jan, to judge the eight town pages live since 30 Dec, and the IDPH home services re-read on 1 Jan for HOME-CARE-STATE-LIST.",
-     "worthwhile_when": "1 Jan 12:00Z window open for the IDPH re-read; a Search Console read past 27 Dec; a reply, a tour request or an owner decision."
-    }
+   "lanes_empty": {
+    "demand": "2026-12-31T18:49Z",
+    "technical": "2026-12-31T18:49Z"
    },
-   "epoch": 52
+   "stop": null,
+   "epoch": 53
   }
  },
  "owner_decisions": [
