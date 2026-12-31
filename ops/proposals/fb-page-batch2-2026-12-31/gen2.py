@@ -1,0 +1,103 @@
+import json, os, re, subprocess
+MARK='MARKSRC'
+PAPER,WARM,INK,SOFT,NAVY,GOLD,GREEN,LINE,OND='#fcfaf7','#f5f0e8','#121a1d','#46565b','#0b2a52','#dbaf5d','#02534a','#e6e0d5','#dfe6ee'
+SERIF="font-family: 'Playfair Display', Georgia, serif"; SANS="font-family: 'DM Sans', system-ui, sans-serif"
+def mark(dark,size=64):
+    if dark: return f'<span style="display: block; flex-shrink: 0; background: {PAPER}; border-radius: 16px; padding: 6px"><img src="{MARK}" alt="" style="display: block; width: {size-12}px; height: {size-12}px"></span>'
+    return f'<img src="{MARK}" alt="" style="display: block; flex-shrink: 0; width: {size}px; height: {size}px">'
+def hdr(tab,right='',dark=False):
+    r=f'<span style="font-size: 26px; font-weight: 500; color: {OND if dark else SOFT}">{right}</span>' if right else ''
+    return f'<div style="flex-shrink: 0; display: flex; justify-content: space-between; align-items: center"><div style="display: flex; align-items: center; gap: 16px"><span style="display: block; width: 16px; height: 16px; background: {GOLD}"></span><span style="font-size: 26px; font-weight: 700; letter-spacing: 0.16em; color: {PAPER if dark else NAVY}">{tab}</span></div>{r}</div>'
+def ftr(right,dark=False):
+    bt='rgba(255,255,255,0.24)' if dark else LINE
+    return f'<div style="flex-shrink: 0; margin-top: auto; border-top: 2px solid {bt}; padding-top: 26px; display: flex; justify-content: space-between; align-items: center; gap: 30px"><div style="display: flex; align-items: center; gap: 18px; flex-shrink: 0">{mark(dark)}<span style="font-size: 28px; font-weight: 700; color: {PAPER if dark else INK}">Evanston Senior Care Guide</span></div><span style="font-size: 22px; font-weight: 500; line-height: 1.35; color: {OND if dark else SOFT}; text-align: right; text-wrap: balance; max-width: 400px">{right}</span></div>'
+def brand(dark):
+    return f'<div style="flex-shrink: 0; display: flex; align-items: center; gap: 18px">{mark(dark,72)}<span style="font-size: 32px; font-weight: 700; color: {PAPER if dark else INK}">Evanston Senior Care Guide</span></div>'
+def root(bg,inner,w=1080,h=1350,pad='72px 80px 64px',gap=40,fg=INK):
+    return f'<div style="width: {w}px; height: {h}px; box-sizing: border-box; background: {bg}; color: {fg}; {SANS}; font-variant-numeric: lining-nums; padding: {pad}; display: flex; flex-direction: column; gap: {gap}px; overflow: hidden">{inner}</div>'
+def h1(t,size,color,lh=1.1,weight=600,style=''):
+    return f'<h1 style="margin: 0; {SERIF}; font-weight: {weight}; font-size: {size}px; line-height: {lh}; color: {color}; text-wrap: balance{style}">{t}</h1>'
+def p(t,size,color,lh=1.42,weight=400,style=''):
+    return f'<p style="margin: 0; font-size: {size}px; font-weight: {weight}; line-height: {lh}; color: {color}; text-wrap: pretty{style}">{t}</p>'
+def gi(t): return f'<span style="font-style: italic; font-weight: 500; color: {GOLD}">{t}</span>'
+def mid(inner,gap=34,align='flex-start'):
+    return f'<div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; align-items: {align}; gap: {gap}px">{inner}</div>'
+def door(inner,h,pad='120px 60px 56px',gap=16):
+    return f'<div style="flex-shrink: 0; height: {h}px; box-sizing: border-box; background: {NAVY}; border-radius: 260px 260px 24px 24px; padding: {pad}; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: {gap}px">{inner}</div>'
+def plate(t,size=30,bg=WARM,fg=NAVY):
+    return f'<span style="display: block; align-self: flex-start; background: {bg}; color: {fg}; font-size: {size}px; font-weight: 700; padding: 18px 28px; border-radius: 14px">{t}</span>'
+def chip(n,w=84,h=100,fs=52):
+    return f'<span style="display: flex; flex-shrink: 0; width: {w}px; height: {h}px; box-sizing: border-box; padding-top: {h//8}px; background: {NAVY}; border-radius: {w//2}px {w//2}px 10px 10px; justify-content: center; align-items: center; {SERIF}; font-weight: 700; font-size: {fs}px; color: {GOLD}">{n}</span>'
+def row(n,title,sub=''):
+    s=p(sub,30,SOFT,1.38) if sub else ''
+    al,pt=('flex-start','8px') if sub else ('center','0')
+    return f'<div style="display: flex; align-items: {al}; gap: 30px">{chip(n)}<div style="display: flex; flex-direction: column; gap: 8px; padding-top: {pt}">{p(title,38,INK,1.25,700)}{s}</div></div>'
+def rows(*r): return '<div style="display: flex; flex-direction: column; gap: 28px">'+''.join(r)+'</div>'
+SWIPE=f'<div style="display: flex; align-items: center; gap: 18px"><span style="font-size: 26px; font-weight: 700; letter-spacing: 0.16em; color: {GOLD}">SWIPE</span><svg aria-hidden="true" width="64" height="24" viewBox="0 0 64 24" fill="none" stroke="{GOLD}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h58M50 3l10 9-10 9"></path></svg></div>'
+SRC="Source: each place’s own website, read Dec 28, 2026"
+def doorstat(label,n,of,what,h=620,big=250):
+    return door(f'<span style="font-size: 24px; font-weight: 700; letter-spacing: 0.18em; color: {GOLD}">{label}</span><div style="display: flex; align-items: baseline; gap: 22px"><span style="{SERIF}; font-weight: 700; font-size: {big}px; line-height: 0.95; color: {GOLD}">{n}</span><span style="{SERIF}; font-weight: 500; font-size: {big//3}px; color: {PAPER}">of {of}</span></div><span style="font-size: 36px; font-weight: 500; color: {OND}">{what}</span>',h,'110px 60px 56px',14)
+def stat(bg,label,n,rng,note,idx):
+    body=hdr('POSTED PRICES',f'{idx} / 6')+doorstat(label,n,19,'print a starting price')+f'<div style="flex-shrink: 0; display: flex; flex-direction: column; gap: 10px">{h1(rng,92,NAVY,1.05)}{p("a month, as a starting price",34,SOFT,1.3,500)}</div>'+p(note,28,SOFT,1.4)+ftr(SRC)
+    return root(bg,body)
+B={}
+B['Invite']=('Invitation',1080,1350,root(PAPER,hdr('ASK US','North Shore, Illinois')+door(h1('Would you like help<br>narrowing down<br>your options?',68,PAPER,1.12)+f'<p style="margin: 0; max-width: 660px; {SERIF}; font-style: italic; font-weight: 500; font-size: 36px; line-height: 1.34; color: {GOLD}">Tell us what matters most to your family, and we’ll help you compare them.</p>',640,'150px 70px 64px',26)+'<div style="flex-shrink: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">'+''.join(f'<div style="display: flex; flex-direction: column; gap: 6px; border-top: 4px solid {GOLD}; padding-top: 16px">{p(a,34,NAVY,1.2,700)}{p(b,25,SOFT,1.35)}</div>' for a,b in (('Free','nothing to pay'),('Email only','no name, no phone, no calls'),('Private','passed to no community')))+'</div>'+plate('evanstonseniorcareguide.com/help')+ftr('Assisted living and memory care in 17 towns')))
+B['Visit']=('After the holidays',1080,1350,root(WARM,hdr('FOR FAMILIES','After the holidays')+mid(h1('Home for the holidays,<br>and something<br>had changed?',76,NAVY,1.1)+p('Three first steps:',34,SOFT,1.3,600)+rows(row(1,'Write down what you saw.'),row(2,'Book the doctor.','Medicare’s yearly Wellness visit includes a memory check.'),row(3,'Make one call.','The Illinois Senior HelpLine.')))+ftr('Sources: Medicare.gov; Illinois Department on Aging')))
+B['Prices-1']=('Prices 1 of 6',1080,1350,root(NAVY,hdr('POSTED PRICES','1 / 6',True)+mid(h1('What does<br>assisted living cost<br>'+gi('on the North Shore?'),84,PAPER,1.1)+p('We read the website of every State-licensed place in 17 towns. Here is what each one prints.',36,OND)+SWIPE)+ftr('19 places in 17 towns',True),fg=PAPER))
+B['Prices-2']=('Prices 2 of 6',1080,1350,stat(PAPER,'ASSISTED LIVING',8,'$4,800 to $7,875','For comparison, the Illinois median for assisted living is $6,219 a month (CareScout survey, 2025).',2))
+B['Prices-3']=('Prices 3 of 6',1080,1350,stat(WARM,'MEMORY CARE',9,'$6,999 to $11,750','Three of the nine print the price of a shared room.',3))
+B['Prices-4']=('Prices 4 of 6',1080,1350,root(NAVY,hdr('POSTED PRICES','4 / 6',True)+mid(h1('A starting price<br>is not<br>'+gi('the total cost.'),100,PAPER,1.08)+p('It is the lowest price a place prints, usually for its smallest apartment and often before care.',38,OND))+ftr('evanstonseniorcareguide.com',True),fg=PAPER))
+B['Prices-5']=('Prices 5 of 6',1080,1350,root(PAPER,hdr('POSTED PRICES','5 / 6')+mid(h1('Ask every place<br>three things',80,NAVY)+rows(row(1,'Care','The price with the help needed now, and what the next level costs.'),row(2,'One-time fees','What is due before moving in, and what comes back.'),row(3,'The next increase','When the price last went up, and by how much.'))+p('Then ask for the total in writing.',34,NAVY,1.3,700),40)+ftr('From the guide’s price page')))
+B['Prices-6']=('Prices 6 of 6',1080,1350,root(GREEN,hdr('POSTED PRICES','6 / 6',True)+mid(h1('Every price,<br>with the day<br>it was read.',96,PAPER,1.08)+p('The full list for 17 towns, and the page each price stands on.',36,OND)+plate('evanstonseniorcareguide.com/senior-living-prices',30,PAPER,NAVY)+p('Or tell us your towns and monthly range, and we’ll send the places that fit.',32,OND))+ftr('Link in the caption',True),fg=PAPER))
+B['Record-1']=('State record 1 of 5',1080,1350,root(NAVY,hdr('THE STATE RECORD','1 / 5',True)+mid(h1('Illinois keeps a<br>public record on every<br>assisted living place<br>'+gi('it licenses.'),76,PAPER,1.12)+p('Most families never see it. Here is how to read one in a minute.',36,OND)+SWIPE)+ftr('Illinois Department of Public Health',True),fg=PAPER))
+B['Record-2']=('State record 2 of 5',1080,1350,root(PAPER,hdr('THE STATE RECORD','2 / 5')+mid(chip(1,120,144,76)+h1('Find the place',84,NAVY)+p('The Illinois Department of Public Health keeps a facility lookup. Search the name, then open the Surveys tab.',36,SOFT)+plate('llcs.dph.illinois.gov/s/facility-lookup'))+ftr('Source: Illinois Department of Public Health')))
+B['Record-3']=('State record 3 of 5',1080,1350,root(WARM,hdr('THE STATE RECORD','3 / 5')+mid(chip(2,120,144,76)+h1('The number of visits<br>is not a score',80,NAVY)+p('The State makes an unannounced visit to every place each year. A serious incident must be reported within 24 hours, and a report or a complaint can bring another visit.',36,SOFT))+ftr('Source: Illinois rules, as cited on the guide’s record pages')))
+B['Record-4']=('State record 4 of 5',1080,1350,root(PAPER,hdr('THE STATE RECORD','4 / 5')+mid(chip(3,120,144,76)+h1('Open the report',84,NAVY)+f'<div style="display: flex; flex-direction: column; gap: 14px">{plate("View 2567",34)}{p("The State’s report: what inspectors found.",36,SOFT)}</div><div style="display: flex; flex-direction: column; gap: 14px">{plate("View 2567/POC",34)}{p("The place’s plan of correction.",36,SOFT)}</div>')+ftr('Source: IDPH facility lookup, Surveys tab')))
+B['Record-5']=('State record 5 of 5',1080,1350,root(GREEN,hdr('THE STATE RECORD','5 / 5',True)+mid(chip(4,120,144,76)+p('Then ask on the tour:',36,OND,1.3,600)+h1('“May we read your latest State report and your plan of correction?”',64,PAPER,1.2,500,'; font-style: italic')+p('We put the State record next to every place we list.',34,OND)+plate('evanstonseniorcareguide.com',30,PAPER,NAVY))+ftr('Link in the caption',True),fg=PAPER))
+RP='250px 90px 400px'
+def rstat(bg,label,n,rng):
+    return root(bg,brand(False)+doorstat(label,n,19,'print a starting price',700,280)+f'<div style="flex-shrink: 0; display: flex; flex-direction: column; gap: 10px">{h1(rng,96,NAVY,1.05)}{p("a month, as a starting price",38,SOFT,1.3,500)}</div>'+p(SRC,26,SOFT,1.4),1080,1920,RP,44)
+B['Reel-1']=('Reel frame 1: 0 to 3 s',1080,1920,root(NAVY,brand(True)+mid(h1('19 places.<br>17 towns.',130,PAPER,1.05)+f'<p style="margin: 0; {SERIF}; font-style: italic; font-weight: 500; font-size: 68px; line-height: 1.15; color: {GOLD}">We read every website.</p>'+p('Assisted living and memory care on the North Shore',36,OND),40),1080,1920,RP,44,PAPER))
+B['Reel-2']=('Reel frame 2: 3 to 6 s',1080,1920,rstat(PAPER,'ASSISTED LIVING',8,'$4,800 to $7,875'))
+B['Reel-3']=('Reel frame 3: 6 to 9 s',1080,1920,rstat(WARM,'MEMORY CARE',9,'$6,999 to $11,750'))
+B['Reel-4']=('Reel frame 4: 9 to 12 s',1080,1920,root(NAVY,brand(True)+mid(h1('A starting price<br>is not the<br>'+gi('total cost.'),112,PAPER,1.06)+p('Ask about care fees, one-time fees and the next increase.',40,OND),40),1080,1920,RP,44,PAPER))
+B['Reel-5']=('Reel frame 5: 12 to 15 s',1080,1920,root(GREEN,brand(True)+mid(h1('The full list,<br>with the day each<br>price was read.',92,PAPER,1.08)+plate('evanstonseniorcareguide.com',36,PAPER,NAVY)+p('Free. Link in the caption.',38,OND),44),1080,1920,RP,44,PAPER))
+
+
+# ---------------------------------------------------------------- BATCH 2 (31 Dec 2026, task ACQ-2089)
+import copy
+B1=dict(B)   # batch 1, unchanged, used only for the video frames
+B={}
+# (1) video frames: batch 1's five Reel cards, plus count-up steps of the two numerals
+for k in ('Reel-1','Reel-4','Reel-5'): B['V-'+k]=B1[k]
+for i in range(1,9): B[f'V-Reel-2-{i}']=('count',1080,1920,rstat(PAPER,'ASSISTED LIVING',i,'$4,800 to $7,875'))
+for i in range(1,10): B[f'V-Reel-3-{i}']=('count',1080,1920,rstat(WARM,'MEMORY CARE',i,'$6,999 to $11,750'))
+# (2) carousel: what the State licenses, and what is not on that list
+LS='Source: the guide’s price page, read Dec 31, 2026'
+def kind(n,title,body,note=''):
+    x=f'<div style="display: flex; align-items: flex-start; gap: 30px">{chip(n)}<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 8px">{p(title,40,INK,1.22,700)}{p(body,31,SOFT,1.4)}{p(note,28,GREEN,1.35,600) if note else ""}</div></div>'
+    return x
+B['List-1']=('State list 1 of 6',1080,1350,root(NAVY,hdr('THE STATE RECORD','1 / 6',True)+mid(h1('Which places does<br>Illinois license<br>'+gi('for personal care?'),84,PAPER,1.1)+p('Three kinds of license put a place on the State’s list. Some kinds of senior living are not on it.',36,OND)+SWIPE)+ftr('Illinois Department of Public Health',True),fg=PAPER))
+B['List-2']=('State list 2 of 6',1080,1350,root(PAPER,hdr('THE STATE RECORD','2 / 6')+mid(plate('ON THE LIST',28,GREEN,PAPER)+h1('Assisted living and<br>shared housing',80,NAVY)+p('Licensed by the Illinois Department of Public Health under the Assisted Living and Shared Housing Act. In Evanston, the State’s list shows 4 licensed establishments (read Dec 28, 2026).',36,SOFT))+ftr('Sources: the guide’s Evanston directory and rate-increase guide')))
+B['List-3']=('State list 3 of 6',1080,1350,root(WARM,hdr('THE STATE RECORD','3 / 6')+mid(plate('ALSO ON THE LIST',28,GREEN,PAPER)+h1('Sheltered care',88,NAVY)+p('The State’s other license for personal care. Its rules are not those of assisted living, so ask each such place what its license covers.',36,SOFT))+ftr(LS)))
+B['List-4']=('State list 4 of 6',1080,1350,root(PAPER,hdr('THE STATE RECORD','4 / 6')+mid(plate('NOT ON THIS LIST',28,NAVY,PAPER)+rows(kind(1,'Nursing homes','Licensed under other rules. Medicare’s list shows 8 with an Evanston address (read Dec 28, 2026).'),kind(2,'Supportive living','Medicaid’s program, with rules of its own.'),kind(3,'Independent living without care','It needs no State license.')),40)+ftr(LS)))
+B['List-5']=('State list 5 of 6',1080,1350,root(NAVY,hdr('THE STATE RECORD','5 / 6',True)+mid(h1('Independent living<br>needs no license,<br>'+gi('so no public list exists.'),80,PAPER,1.1)+p('For Evanston, the guide keeps its own list.',38,OND))+ftr(LS,True),fg=PAPER))
+B['List-6']=('State list 6 of 6',1080,1350,root(GREEN,hdr('THE STATE RECORD','6 / 6',True)+mid(p('On a visit, ask:',36,OND,1.3,600)+h1('“Which license covers the room you are showing us?”',70,PAPER,1.2,500,'; font-style: italic')+p('Every licensed place in Evanston, with its State record, A to Z.',34,OND)+plate('evanstonseniorcareguide.com/senior-living-evanston',28,PAPER,NAVY))+ftr('Link in the caption',True),fg=PAPER))
+# (3) two story cards: a situation many families meet, second person, one step, the guide page
+B['Story-rate']=('Story: a higher rate',1080,1350,root(WARM,hdr('FOR FAMILIES','Assisted living')+mid(h1('A new care level,<br>and a higher<br>monthly rate?',84,NAVY,1.1)+p('In Illinois, a change in care needs is set by an assessment and a written service plan.',34,SOFT,1.4)+rows(row(1,'Ask for both in writing.','You can ask for the latest assessment and the service plan.')),40)+ftr('Source: the guide’s page on rate increases in Illinois')))
+B['Story-discharge']=('Story: not safe to go home',1080,1350,root(PAPER,hdr('FOR FAMILIES','Leaving the hospital')+mid(h1('The hospital says<br>your parent is ready.<br>'+gi('Home isn’t safe.'),80,NAVY,1.1)+p('Medicare’s discharge checklist calls the family caregiver part of the planning team.',34,SOFT,1.4)+rows(row(1,'Say so before the discharge date.','Tell the staff what help is, and is not, there at home.')),40)+ftr('Source: Medicare’s discharge planning checklist')))
+# ---------------------------------------------------------------- output: one plain HTML page per card; render.cjs makes the PNG at exact size
+MAIN_BODY = '<div style="width: 1080px; height: 1350px; box-sizing: border-box; background: #fcfaf7; color: #121a1d; font-family: \'DM Sans\', system-ui, sans-serif; padding: 72px 80px 64px; display: flex; flex-direction: column; gap: 40px; overflow: hidden">\n<div style="display: flex; justify-content: space-between; align-items: center">\n<div style="display: flex; align-items: center; gap: 16px">\n<span style="display: block; width: 16px; height: 16px; background: #dbaf5d"></span>\n<span style="font-size: 26px; font-weight: 700; letter-spacing: 0.16em; color: #0b2a52">START HERE</span>\n</div>\n<span style="font-size: 26px; font-weight: 500; color: #46565b">North Shore, Illinois</span>\n</div>\n<div style="height: 790px; box-sizing: border-box; background: #0b2a52; border-radius: 300px 300px 24px 24px; padding: 150px 70px 70px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 30px">\n<h1 style="margin: 0; font-family: \'Playfair Display\', Georgia, serif; font-weight: 600; font-size: 66px; line-height: 1.12; color: #fcfaf7">Choosing senior living<br>on the North Shore?<br><span style="font-style: italic; font-weight: 500; color: #dbaf5d">Start with the record.</span></h1>\n<p style="margin: 0; max-width: 700px; font-size: 34px; line-height: 1.42; color: #dfe6ee">State inspection records, the prices each place prints, and the questions to ask first.</p>\n</div>\n<p style="margin: 0; font-size: 23px; font-weight: 600; letter-spacing: 0.1em; line-height: 1.6; color: #46565b; text-align: center">BANNOCKBURN · DEERFIELD · EVANSTON · GLENCOE · GLENVIEW · HIGHLAND PARK · HIGHWOOD · KENILWORTH · LAKE BLUFF · LAKE FOREST · LINCOLNWOOD · MORTON GROVE · NORTHBROOK · NORTHFIELD · SKOKIE · WILMETTE · WINNETKA</p>\n<div style="margin-top: auto; border-top: 2px solid #e6e0d5; padding-top: 26px; display: flex; justify-content: space-between; align-items: center">\n<div style="display: flex; align-items: center; gap: 18px">\n<img src="MARKSRC" alt="" style="display: block; width: 64px; height: 64px">\n<span style="font-size: 28px; font-weight: 700; color: #121a1d">Evanston Senior Care Guide</span>\n</div>\n<span style="font-size: 24px; font-weight: 500; color: #46565b">evanstonseniorcareguide.com</span>\n</div>\n</div>'
+OUT = os.path.abspath(os.environ.get('FBPAGE_OUT', 'out'))
+FONTS = os.path.abspath(os.environ.get('FBPAGE_FONTS', 'node_modules/@fontsource'))
+MARKFILE = os.path.abspath(os.environ.get('FBPAGE_MARK', 'favicon-512.png'))
+for d in ('html', 'png'): os.makedirs(os.path.join(OUT, d), exist_ok=True)
+faces = ''.join("@font-face{font-family:'DM Sans';font-weight:%d;font-style:normal;src:url('file://%s/dm-sans/files/dm-sans-latin-%d-normal.woff2') format('woff2')}" % (w, FONTS, w) for w in (400, 500, 600, 700))
+faces += ''.join("@font-face{font-family:'Playfair Display';font-weight:%d;font-style:%s;src:url('file://%s/playfair-display/files/playfair-display-latin-%d-%s.woff2') format('woff2')}" % (w, s, FONTS, w, s) for w, s in ((500, 'normal'), (600, 'normal'), (700, 'normal'), (500, 'italic'), (600, 'italic')))
+jobs = []
+for k, (title, w, h, body) in B.items():
+    page = '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>' + title + '</title><style>' + faces + ' body{margin:0}</style></head><body>' + body.replace('MARKSRC', 'file://' + MARKFILE) + '</body></html>'
+    open(os.path.join(OUT, 'html', k + '.html'), 'w', encoding='utf-8').write(page)
+    jobs.append({'name': k, 'w': w, 'h': h, 'html': os.path.join(OUT, 'html', k + '.html'), 'png': os.path.join(OUT, 'png', k + '.png')})
+json.dump(jobs, open(os.path.join(OUT, 'jobs.json'), 'w'))
+print('cards', len(jobs), 'in', OUT)
