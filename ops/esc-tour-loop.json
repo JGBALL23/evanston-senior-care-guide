@@ -836,24 +836,6 @@
    "found_utc": "2026-12-31T15:44Z"
   },
   {
-   "id": "ACQ-2096",
-   "task": "GROUP TEXTS FOR THE VENUES OF 31 DEC (ops/state.json, venues and posts). WANTED: (1) for group:5802930386450147 (Lake Forest Neighbors) and group:11364981305 (Lake Bluff, Illinois) one text each in opening A with the town in the first words, not before 2 Jan 15:30Z; (2) for Chicago North Shore What's Happening (next 2 Jan 15:34Z) one text in opening C; (3) for What's Happening in Wilmette (next 4 Jan 16:10Z) one in opening B. Each with its own arrival note fb-res-<venue>-<opening>-MMDD, disclosure_check --kind fb and similarity_guard against every text posted since 28 Dec (today's two are in posts: fb-res-glv-1231, opening A; fb-res-lsb-b-1231, opening B). Figures from the town's page and the price page, re-read on the day. NOT NEEDED: a web search for groups. Facebook's own search was read by the operator on 31 Dec for ten town names; what was found, and why each group is or is not used, is in venues.",
-   "workstream": "acquisition",
-   "lane": "acquisition",
-   "source": "followup",
-   "key": "group-texts-new-venues-20261231",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "ops/state.json venues (entries of 31 Dec) and due.post_next",
-   "expected_tour_acquisition_value": "A post is ready for each day a group allows one.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker",
-   "done_when": "four texts ready for the operator in ops/growth.json, each with its checks and its not_before time",
-   "found_utc": "2026-12-31T15:44Z"
-  },
-  {
    "id": "ACQ-2097",
    "task": "Verify the mixed form of the help note (ACQ-2094) at commit 0310681 on branch claude/help-note-v3-20261230: the generator against the task's steps (b), (a), (a2), (c), the reader's count over the request grid, example G word for word, and the suites.",
    "workstream": "acquisition",
@@ -54120,6 +54102,31 @@
    },
    "lesson": "Of the 60, 49 never had a long form: 'restore' meant writing one.",
    "done_utc": "2026-12-31T15:57Z"
+  },
+  {
+   "id": "ACQ-2096",
+   "task": "GROUP TEXTS FOR THE VENUES OF 31 DEC (ops/state.json, venues and posts). WANTED: (1) for group:5802930386450147 (Lake Forest Neighbors) and group:11364981305 (Lake Bluff, Illinois) one text each in opening A with the town in the first words, not before 2 Jan 15:30Z; (2) for Chicago North Shore What's Happening (next 2 Jan 15:34Z) one text in opening C; (3) for What's Happening in Wilmette (next 4 Jan 16:10Z) one in opening B. Each with its own arrival note fb-res-<venue>-<opening>-MMDD, disclosure_check --kind fb and similarity_guard against every text posted since 28 Dec (today's two are in posts: fb-res-glv-1231, opening A; fb-res-lsb-b-1231, opening B). Figures from the town's page and the price page, re-read on the day. NOT NEEDED: a web search for groups. Facebook's own search was read by the operator on 31 Dec for ten town names; what was found, and why each group is or is not used, is in venues.",
+   "workstream": "acquisition",
+   "lane": "acquisition",
+   "source": "followup",
+   "key": "group-texts-new-venues-20261231",
+   "priority": 1,
+   "status": "done",
+   "evidence": "ops/state.json venues (entries of 31 Dec) and due.post_next",
+   "expected_tour_acquisition_value": "A post is ready for each day a group allows one.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "four texts ready for the operator in ops/growth.json, each with its checks and its not_before time",
+   "found_utc": "2026-12-31T15:44Z",
+   "result": "Four group texts ready for the operator in ops/growth.json and ops/proposals/group-texts-new-venues-2026-12-31.md: fb-res-lkf-a-MMDD (Lake Forest Neighbors, opening A, not before 2 Jan 15:30Z), fb-res-lbf-a-MMDD (Lake Bluff, Illinois, opening A, 2 Jan 15:30Z), fb-res-cns-c-MMDD (Chicago North Shore What's Happening!, opening C, 2 Jan 15:34Z), fb-res-wil-b-MMDD (What's Happening in Wilmette, opening B with #affiliated for its rule 6, 4 Jan 16:10Z). Each with the town or area in the first words, 98 to 111 words. Figures re-read live 31 Dec: town pages of Lake Forest and Lake Bluff (one licensed place each, read 28 Dec), the price page summary (8 of 19, $4,800-$7,875; 9 of 19, $6,999-$11,750, read 28 Dec), /help/ and the inspection-records guide ('View 2567'). disclosure_check --kind fb 4 PASS; similarity_guard 0 held against 91 post texts and the proposal blocks of 28-31 Dec, the two posted 31 Dec included. Each text says what to re-read on the day.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/proposals/group-texts-new-venues-2026-12-31.md"
+   },
+   "done_utc": "2026-12-31T16:00Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -54130,7 +54137,7 @@
   "picked": "none (ACQ-2080 waits on #621 merge, open at 15:27Z)",
   "why": "Worked: search-demand lab look on the 30 Dec read, nothing uncovered; #621 still open so ACQ-2080 cannot start; stopped: no-worthwhile-work; resume: #621 merge, 1 Jan 14:00Z or a newer Search Console read"
  },
- "last_verified_action": "ACQ-2095 done 2026-12-31T15:57Z: 60 ready em-help follow-ups moved from short-question to the long form that acted (variant as-written, short text kept in text_short): 11 restored word for wor…",
+ "last_verified_action": "ACQ-2096 done 2026-12-31T16:00Z: Four group texts ready for the operator in ops/growth.json and ops/proposals/group-texts-new-venues-2026-12-31.md: fb-res-lkf-a-MMDD (Lake Forest Neighbors, op…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55253,20 +55260,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc91rKUrbDuG2UzHVd",
-   "utc": "2026-12-31T15:57Z",
+   "utc": "2026-12-31T16:00Z",
    "since_utc": "2026-12-31T15:45Z",
    "stock_ready_start": 123,
-   "current": {
-    "what": "ACQ-2097",
-    "since_utc": "2026-12-31T15:50Z"
-   },
    "deliverables": [
-    "email_draft:ops/growth.json; ops/operator/NEXT.md"
+    "email_draft:ops/growth.json; ops/operator/NEXT.md",
+    "post_text:ops/proposals/group-texts-new-venues-2026-12-31.md"
    ],
    "time_s": {
-    "tasks": 734
+    "tasks": 930
    },
-   "mark_utc": "2026-12-31T15:57:14Z"
+   "mark_utc": "2026-12-31T16:00:30Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
