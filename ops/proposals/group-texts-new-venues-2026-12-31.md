@@ -57,3 +57,17 @@ An email address is all it needs; no calls; nothing goes to a community.
 
 https://evanstonseniorcareguide.com/help/?ref=fb-res-wil-b-MMDD
 ```
+
+### fb-res-lsb-c-MMDD: Deerfield, Northbook, Glenview, Highland Park, Bannockburn, Lincolnshire (opening C; not before 2027-01-07T15:38Z; 109 words, link included; check fb: PASS; task ACQ-2098)
+
+7 days after fb-res-lsb-b-1231, and not while its admins still hold that post; re-read /help/ on the day.
+
+```
+Deerfield, Northbrook, Glenview, Highland Park, Bannockburn and Lincolnshire: when a parent's move is on the table, the brochures all look alike. The State's inspection reports don't. Each licensed assisted living place is meant to be inspected every year, and the reports are public. I built a free page that shows, for the towns and care you pick, every licensed place with the date of its last yearly inspection and the steps to open each report. Alphabetical; nothing rated.
+
+Just an email address; no calls; your request goes to no community.
+
+I run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions.
+
+https://evanstonseniorcareguide.com/help/?ref=fb-res-lsb-c-MMDD
+```

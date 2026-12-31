@@ -793,9 +793,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "A review PR from main after #621 merges with the verb agreeing, the test, suites green, reader PASS.",
    "status": "waiting_on_data",
-   "not_before_utc": "2026-12-31T16:00Z",
+   "not_before_utc": "2027-01-01T16:30Z",
    "waiting_for": "#621 merged into main",
-   "found_utc": "2026-12-30T20:58Z"
+   "found_utc": "2026-12-30T20:58Z",
+   "note": "31 Dec 16:2xZ: #621 not merged yet (now inside package #623); checked again after 24 hours."
   },
   {
    "id": "ACQ-2091",
@@ -54140,6 +54141,32 @@
    },
    "lesson": "A test grid that never reaches a branch passes when the branch is broken: test each step on a fixed case and by moving the limit.",
    "done_utc": "2026-12-31T16:16Z"
+  },
+  {
+   "id": "ACQ-2098",
+   "task": "One group text, opening C (the State's record), for the six-town group (group:deerfield, Deerfield, Northbrook, Glenview, Highland Park, Bannockburn, Lincolnshire), not before 7 Jan 2027 15:38Z (7 days after fb-res-lsb-b-1231), with its own arrival note fb-res-lsb-c-MMDD, disclosure_check --kind fb and similarity_guard against every text since 28 Dec.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:lsb-opening-c-20270107",
+   "evidence": "ops/cloud.json scoreboard.help_by_source (31 Dec): group posts are the only source with families (fb-esn-1229 1, fb-rp-1230 2); ops/state.json venues: every eligible group but this one already has a ready text; its next slot is 7 Jan 15:38Z.",
+   "expected_tour_acquisition_value": "A ready text for the next permitted post in a 5.8K-member group across six towns; group posts are the source that has brought families to the request page.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one post_text ready in ops/growth.json with its checks and not_before time",
+   "score": 9.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-31T16:17Z",
+   "result": "fb-res-lsb-c-MMDD ready for the six-town group (opening C, not before 7 Jan 15:38Z), 109 words; disclosure_check fb PASS; similarity_guard 0 held against 96 texts (a first wording was held at 0.77 against fb-res-cns-c and rewritten).",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/proposals/group-texts-new-venues-2026-12-31.md"
+   },
+   "done_utc": "2026-12-31T16:19Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -54150,7 +54177,7 @@
   "picked": "none (ACQ-2080 waits on #621 merge, open at 15:27Z)",
   "why": "Worked: search-demand lab look on the 30 Dec read, nothing uncovered; #621 still open so ACQ-2080 cannot start; stopped: no-worthwhile-work; resume: #621 merge, 1 Jan 14:00Z or a newer Search Console read"
  },
- "last_verified_action": "ACQ-2094 done 2026-12-31T16:16Z: On the branch of #621: (b) MEDICAID_TOO shortened to 14 words; (a) NOTE_WORDS.mixed = 100 for the mixed form only; (a2) count form when the named form is over …",
+ "last_verified_action": "ACQ-2098 done 2026-12-31T16:19Z: fb-res-lsb-c-MMDD ready for the six-town group (opening C, not before 7 Jan 15:38Z), 109 words; disclosure_check fb PASS; similarity_guard 0 held against 96 te…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55273,20 +55300,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc91rKUrbDuG2UzHVd",
-   "utc": "2026-12-31T16:16Z",
+   "utc": "2026-12-31T16:19Z",
    "since_utc": "2026-12-31T15:45Z",
    "stock_ready_start": 123,
    "deliverables": [
     "email_draft:ops/growth.json; ops/operator/NEXT.md",
     "post_text:ops/proposals/group-texts-new-venues-2026-12-31.md",
     "verification:ops/reviews/help-note-medicaid-with-own-funds.md",
-    "publish_pr:PR #623"
+    "publish_pr:PR #623",
+    "post_text:ops/proposals/group-texts-new-venues-2026-12-31.md"
    ],
    "time_s": {
-    "tasks": 1876
+    "tasks": 2042,
+    "planning": 45
    },
-   "mark_utc": "2026-12-31T16:16:16Z",
-   "productive_min": 4
+   "mark_utc": "2026-12-31T16:19:47Z",
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -69628,9 +69657,9 @@
     "open_prs": [],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T12:40Z",
-    "last_plan_result": "31 Dec: the request page (/help/) is the step that brought family requests (3 families, 1 professional since 29 Dec, scoreboard.help_by_source); the ten guides with most impressions in the 30 Dec read already link /help/ 3-4 times each (main, built pages). Tour form and assessment not redesigned (o…",
-    "last_plan_run": "cse_014eaiSbtUzJaXNYz5dLyRPX",
+    "last_planned_utc": "2026-12-31T16:17Z",
+    "last_plan_result": "Read scoreboard.help_by_source and steps_read: no measured defect at a step; the request note's mixed form was just changed (package #623); the tour form waits for the owner's 25-view review (2 on record). Nothing passes the gate before the package is live and read.",
+    "last_plan_run": "cse_014eaiSc91rKUrbDuG2UzHVd",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -69645,9 +69674,9 @@
     "open_prs": [],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T00:48Z",
-    "last_plan_result": "31 Dec 00:5xZ: read state.json venues (34), due.post_next (pace of two group posts a day from 30 Dec, next posts limited by open groups) and growth.json post stock (25 ready, mostly in January). Passed: residents' groups for the five towns with none on file (ACQ-2086). Not added: more post texts (t…",
-    "last_plan_run": "cse_014eaiSenf5A9pne1Z16T9ws"
+    "last_planned_utc": "2026-12-31T16:17Z",
+    "last_plan_result": "Read help_by_source (31 Dec: group posts the only source with families) and ops/state.json venues: 13 of 14 eligible groups have a ready text; the six-town group (next slot 7 Jan 15:38Z) had none: +1 (opening C). New groups are found by the operator's own Facebook search (31 Dec), not by the worker.",
+    "last_plan_run": "cse_014eaiSc91rKUrbDuG2UzHVd"
    },
    {
     "id": "partnerships",
@@ -70124,6 +70153,8 @@
    }
   ],
   "log": [
+   "2026-12-31T16:17Z conversion +0: Read scoreboard.help_by_source and steps_read: no measured defect at a step; the request note's mixed form was just changed (package #623); the tour form waits…",
+   "2026-12-31T16:17Z distribution +1: Read help_by_source (31 Dec: group posts the only source with families) and ops/state.json venues: 13 of 14 eligible groups have a ready text; the six-town gro…",
    "2026-12-31T14:59Z search +0: 31 Dec 14:5xZ: the only new evidence is still the 30 Dec read (period to 27 Dec), already planned at 19:25Z, 20:39Z (+1, pending hfs title, ACQ-207x), 22:47Z, …",
    "2026-12-31T14:59Z demand +0: 31 Dec 14:5xZ: first demand pass on the 30 Dec Search Console read (30 Nov-27 Dec, 230 query rows) against drafts build-guides.py slugs, main's _dist/guides an…",
    "2026-12-31T12:40Z conversion +0: 31 Dec: the request page (/help/) is the step that brought family requests (3 families, 1 professional since 29 Dec, scoreboard.help_by_source); the ten guides…",
@@ -70161,9 +70192,7 @@
    "2026-12-29T21:30Z distribution +0: 29 Dec 21:3xZ: new since 18:16Z only the 20:59Z monitor (1 org reply, answered by nfa-0102 draft) and #596 live; P3 sentence and em-help follow-ups already sto…",
    "2026-12-29T21:30Z search +1: 29 Dec 21:3xZ: payload Search Console read is the 23 Dec one (period to 20 Dec), older than on file; local pages (memory-care-evanston, nursing-homes-evanston)…",
    "2026-12-29T18:46Z publish +0: Every ops/reviews packet with a publish-ready verdict checked against the live site: those not under /guides/ are packets of site pull requests already in the …",
-   "2026-12-29T18:46Z conversion +0: Read the live /help/ page and help.js today: the closed notice is hidden by default and /api/find-help answers open:true; links resolve to the directory, price…",
-   "2026-12-29T18:16Z distribution +0: 29 Dec 18:2xZ: new since 13:28Z: #581 and #593 merged, /help/ and the price PDF answer 200, ACQ-1959 and ACQ-1990 done (texts for the request page prepared). T…",
-   "2026-12-29T18:16Z search +0: 29 Dec 18:2xZ: the evidence is the same as the 17:13Z pass (the payload's Search Console read of 23 Dec, period to 20 Dec; newest on file 24 Dec). Strongest un…"
+   "2026-12-29T18:46Z conversion +0: Read the live /help/ page and help.js today: the closed notice is hidden by default and /api/find-help answers open:true; links resolve to the directory, price…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -95857,51 +95886,51 @@
    ]
   },
   "evidence": {
-   "fp": "9a21b0e30b6d",
+   "fp": "da05a849bb71",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "9cee7754e0d3",
+    "cloud.json": "9d21a349922b",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
-    "growth.json": "67436baeba5f",
+    "growth.json": "0869435775d4",
     "live.json": "fa0bc509577c",
     "loopctl.py": "10de7d5c4bad",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "88a5a53bbe78",
+    "state.json": "8c2d44d6eaaf",
     "tag_ledger.json": "39431974972e",
     "certs": "945a536720c1",
     "improve": "1f2d6c46cf01",
-    "operator": "19892afaaf30",
+    "operator": "6c7b37eb736c",
     "procedure": "1e3d363561f4",
-    "proposals": "93789e3473aa",
+    "proposals": "c38b704a8b63",
     "research": "707c13693810",
-    "reviews": "0e4370bc5e9c",
+    "reviews": "aa315ce1b947",
     "strategy": "5fdd32c96ff8",
     "tools": "07f5de8377c9",
     "loop:activation": "a8cea986c3b2",
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "f441a21da4c8",
+    "loop:completed": "cf3882b71f5d",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/idle_after_nothing_min": "e6c3dd630428",
     "loop:controller/migrated_from": "a8c11ef3116b",
-    "loop:controller/package": "aaffd98ff1d0",
+    "loop:controller/package": "070355791734",
     "loop:controller/procedure": "082f5fd95d8b",
     "loop:controller/procedure_core": "81c78c6a03bf",
     "loop:controller/since_utc": "8f7d73371191",
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "c6ae4f701a83",
+    "loop:last_verified_action": "b5418e0e9a77",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "33a667255753",
-    "loop:owner_decisions": "96ec562c9ced",
-    "loop:owner_review_needed": "6b3fe31ee072",
+    "loop:owner_decisions": "ccfef52ef4ff",
+    "loop:owner_review_needed": "5ec9090a86db",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
     "loop:planner/budget_hours_per_day": "1574bddb75c7",
@@ -95922,7 +95951,7 @@
     "loop:planner/idle_wake_floor_minutes": "b6589fc6ab0d",
     "loop:planner/improve": "518fcad33d7c",
     "loop:planner/investigation": "93dbabc0757d",
-    "loop:planner/lanes": "5550e4c3f89a",
+    "loop:planner/lanes": "56e4661a9343",
     "loop:planner/learn_hours_per_day": "1574bddb75c7",
     "loop:planner/low_water": "77de68daecd8",
     "loop:planner/make_ops_about": "f10abcfe62a3",
@@ -95940,7 +95969,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "ee1aaff136d0",
+    "loop:queue": "22cbac273a9b",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -95949,45 +95978,27 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-31T15:04Z",
+   "since_utc": "2026-12-31T16:17Z",
    "moved": [
-    "loop:planner/projects",
-    "loop:queue"
+    "cloud.json",
+    "growth.json",
+    "loop:completed",
+    "loop:controller/package",
+    "loop:last_verified_action",
+    "loop:owner_decisions",
+    "loop:owner_review_needed",
+    "loop:planner/lanes",
+    "loop:queue",
+    "operator",
+    "proposals",
+    "reviews",
+    "state.json"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSeadXX1V4EdmyJY8Gk",
-    "utc": "2026-12-31T15:04Z",
-    "day": "2026-12-31",
-    "open": {
-     "play": {
-      "basis": "needs-evidence",
-      "why": "Every worker play's next step waits for a Search Console read whose period ends after 27 Dec (TOWN-PAGES, EASIER-LOCAL-SEARCHES) or on dated reads in January (TITLES-QUERY-WORDS 22 Jan, LOCAL-INTENT 27 Jan, ANSWER-ENGIN…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "123 items are ready and 97 are dated today; the classes that remain are follow-ups whose first messages are still unanswered, and 18 classes are used up with nothing returned. More stock of the same kind adds sends, not…"
-     },
-     "project discovery": {
-      "basis": "needs-evidence",
-      "why": "The lab's next lens, search-demand, reads the same Search Console rows that demand planned against this session (30 Dec read, period to 27 Dec) and found fully covered; it gains new evidence with the next read."
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "build, publish, technical and conversion were planned between 30 Dec 17:06Z and 31 Dec 12:40Z on the same records (main unchanged since the 01:40Z crawl as far as these records show, no new count of /help/ since the 30 …"
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "All thirteen areas of the owner's list are done and the lab look of this session found nothing new; the fallback avenues were recorded 38 times recently. New evidence comes with the next Search Console read and the repl…"
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the family requests would need ten times the choosing families reaching /help/: page-one positions for local choosing searches (now 30 to 85), which wait on the town and record pages being crawled, and the direct routes in STATUS.constraint.held, each with its age.",
-     "next_best": "The next best worker step is the Search Console read whose period ends after 27 Dec: it judges TOWN-PAGES, EASIER-LOCAL-SEARCHES and the titles, and tells which local page pattern to repeat.",
-     "worthwhile_when": "A Search Console read with a period ending after 27 Dec, a reply from an organisation, a new count on /help/, a merge of the open package, or 1 Jan for HOME-CARE-STATE-LIST and the license re-read ACQ-1969."
-    }
+   "lanes_empty": {
+    "conversion": "2026-12-31T16:17Z"
    },
-   "epoch": 48
+   "stop": null,
+   "epoch": 49
   }
  },
  "owner_decisions": [
