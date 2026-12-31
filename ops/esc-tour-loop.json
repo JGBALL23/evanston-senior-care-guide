@@ -55150,9 +55150,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeRCVZUyzf16cqV38e",
-   "utc": "2026-12-31T13:12Z",
+   "utc": "2026-12-31T13:20Z",
    "since_utc": "2026-12-31T13:12Z",
-   "stock_ready_start": 116
+   "stock_ready_start": 116,
+   "productive_min": 8,
+   "time_s": {
+    "planning": 488
+   },
+   "mark_utc": "2026-12-31T13:20:08Z"
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -69848,9 +69853,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-31T01:39Z",
-    "next_check_utc": "2026-12-31T13:39Z",
-    "last_result": "31 Dec 01:5xZ: evidence = the Make Search Console read of 30 Dec (30 Nov-27 Dec; query and page rows in private row recfMSY3gMHIV4p2M), already gated by scout SC3 at 01:20Z (ACQ-2090, 0 off the map), checked again against main 7c2256a: the largest query cluster, Medicare and assisted living (medica…",
+    "last_checked_utc": "2026-12-31T13:20Z",
+    "next_check_utc": "2027-01-01T01:20Z",
+    "last_result": "31 Dec 13:3xZ: evidence unchanged since 01:5xZ: the payload carries the same Make Search Console read of 30 Dec (30 Nov-27 Dec), already gated by SC3 and this angle; main still 7c2256a. Checked the payload's larger clusters against main: Medicare and assisted living, advance directives, POA for pro…",
     "last_added": 0
    },
    {
@@ -69893,9 +69898,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-31T01:38Z",
-    "next_check_utc": "2026-12-31T13:38Z",
-    "last_result": "31 Dec 01:4xZ: quotecheck --all on main 7c2256a (after #616): 3,477 quotations, 2 NEAR MATCH (as before), 51 NOT FOUND in 19 guides. Same unreadable sources as 30 Dec (Niles Township FAQ, CVLS, Moraine Township, ABE, DOL) plus 3 lines on new-year-changes, medicare-savings-program, medicaid-long-ter…",
+    "last_checked_utc": "2026-12-31T13:20Z",
+    "next_check_utc": "2027-01-01T01:20Z",
+    "last_result": "31 Dec 13:2xZ: quotecheck --all on main 7c2256a (unchanged since the 01:4xZ check): 44 NOT FOUND in 18 guides (51 in 19 at 01:4xZ: fewer pages unreadable this time), 2 NEAR MATCH (OIG AO-14-01, Pace ADA guide; as before). Every NOT FOUND line has an unreadable cited source of the kinds already on r…",
     "last_added": 0
    },
    {
@@ -70052,6 +70057,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-31T13:20Z asset-gaps +0: 31 Dec 13:3xZ: evidence unchanged since 01:5xZ: the payload carries the same Make Search Console read of 30 Dec (30 Nov-27 Dec), already gated by SC3 and this …",
+   "2026-12-31T13:20Z live-accuracy +0: 31 Dec 13:2xZ: quotecheck --all on main 7c2256a (unchanged since the 01:4xZ check): 44 NOT FOUND in 18 guides (51 in 19 at 01:4xZ: fewer pages unreadable this …",
    "2026-12-31T12:40Z publish-ready +0: 31 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list, publish-ready) is in publish batch #384, which controller/package/ex…",
    "2026-12-31T12:40Z draft-review +0: 31 Dec: drafts has 1 guide not on main (licensed-assisted-living-near-evanston-idph-list); it has a packet (Verdict: publish-ready). No draft without a packet.",
    "2026-12-31T12:39Z operator-next +0: 31 Dec 12:4xZ: 100 ready items dated to today re-read; 14 linked pages 200, /api/find-help open; today's Edgewater post conditional on fb-edg-1212 (still pendi…",
@@ -70109,9 +70116,7 @@
    "2026-12-26T17:13Z demand-questions +0: 26 Dec 17:1xZ: checked the Search Console queries in this launch's payload (read 23 Dec, period 23 Nov-20 Dec) and two new public-question searches (SLP reside…",
    "2026-12-26T13:15Z operator-next +0: 26 Dec 13:2xZ: NEXT.md UPDATE written for 26-28 Dec. Post links of hol-fm-1226, fb-lf-1227, fb-wil-1228 answer 200. Mon 28 Dec order set: verify-our-line check…",
    "2026-12-26T13:14Z search-presence +0: 26 Dec 13:2xZ: research index re-read for one choosing-stage search and the domain: 0 of 2, directories own the results, the domain still absent (ACQ-1013 hold…",
-   "2026-12-26T13:14Z site-health +0: 26 Dec 13:2xZ: live sitemap 157 URLs (145 on 23 Dec; the 25 Dec merges #541-#545 added pages) all 200 with title and canonical; 170 internal link targets all r…",
-   "2026-12-26T12:30Z asset-gaps +0: 26 Dec 12:5xZ: from the payload's Search Console read (23 Nov-20 Dec), the local decision queries with impressions (assisted living cost evanston 47, memory ca…",
-   "2026-12-26T12:29Z live-accuracy +0: 26 Dec 12:5xZ: the ten live guides with the most impressions in the payload's Search Console read (23 Nov-20 Dec) each have an audit packet in ops/reviews/live…"
+   "2026-12-26T13:14Z site-health +0: 26 Dec 13:2xZ: live sitemap 157 URLs (145 on 23 Dec; the 25 Dec merges #541-#545 added pages) all 200 with title and canonical; 170 internal link targets all r…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
