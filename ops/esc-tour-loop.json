@@ -788,24 +788,6 @@
    "not_before_utc": "2026-12-31T16:00Z",
    "waiting_for": "#621 merged into main",
    "found_utc": "2026-12-30T20:58Z"
-  },
-  {
-   "id": "ACQ-2089",
-   "task": "BATCH 2 FOR THE GUIDE'S FACEBOOK PAGE, in the look of ops/proposals/fb-page-system-2026-12-31/ (read its README first; run gen.py and render.cjs as they are before changing anything). WANTED: (1) THE SHORT VIDEO of the storyboard (the five Reel cards; about 15 seconds, 1080x1920, text on screen only, no voice, no face, no music): an mp4 made from the same frames with plain moves (a number counts up, a line rises), or the frames and the command that makes it. (2) ONE CAROUSEL of five to seven slides from one of the guide's own sourced pages; first choice: what the State licenses as assisted living, shared housing and sheltered care, and what is not on that list (the price page's paragraph 'On the list', the Evanston directory). (3) TWO STORY CARDS, each with a caption: a situation many families meet, told in the second person; never an invented person, quote, review or result presented as real, never a real family's details; each ends in one useful step and the page of the guide that holds it. The README's rules hold for every card. OUTPUT under ops/proposals/fb-page-batch2-2026-12-31/: the cards as PNG at exact size, a caption file for each post, the mp4 or the frames with the command. The operator posts; no session posts on the Page.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "fb-page-batch2-20261231",
-   "priority": 2,
-   "status": "ready",
-   "evidence": "ops/proposals/fb-page-system-2026-12-31/README.md",
-   "expected_tour_acquisition_value": "Cards and a short video for the Page that are ready to post, each fact checked against the live page.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker",
-   "done_when": "the folder holds the video (or frames and command), the carousel's slides, two story cards and a caption for each; a reader that made none of it has compared every figure and sentence of fact with the live page and says so in the result",
-   "found_utc": "2026-12-31T01:10Z"
   }
  ],
  "completed": [
@@ -53952,6 +53934,38 @@
    },
    "done_utc": "2026-12-31T01:20Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-2089",
+   "task": "BATCH 2 FOR THE GUIDE'S FACEBOOK PAGE, in the look of ops/proposals/fb-page-system-2026-12-31/ (read its README first; run gen.py and render.cjs as they are before changing anything). WANTED: (1) THE SHORT VIDEO of the storyboard (the five Reel cards; about 15 seconds, 1080x1920, text on screen only, no voice, no face, no music): an mp4 made from the same frames with plain moves (a number counts up, a line rises), or the frames and the command that makes it. (2) ONE CAROUSEL of five to seven slides from one of the guide's own sourced pages; first choice: what the State licenses as assisted living, shared housing and sheltered care, and what is not on that list (the price page's paragraph 'On the list', the Evanston directory). (3) TWO STORY CARDS, each with a caption: a situation many families meet, told in the second person; never an invented person, quote, review or result presented as real, never a real family's details; each ends in one useful step and the page of the guide that holds it. The README's rules hold for every card. OUTPUT under ops/proposals/fb-page-batch2-2026-12-31/: the cards as PNG at exact size, a caption file for each post, the mp4 or the frames with the command. The operator posts; no session posts on the Page.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "fb-page-batch2-20261231",
+   "priority": 2,
+   "status": "done",
+   "evidence": "ops/proposals/fb-page-system-2026-12-31/README.md",
+   "expected_tour_acquisition_value": "Cards and a short video for the Page that are ready to post, each fact checked against the live page.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "the folder holds the video (or frames and command), the carousel's slides, two story cards and a caption for each; a reader that made none of it has compared every figure and sentence of fact with the live page and says so in the result",
+   "found_utc": "2026-12-31T01:10Z",
+   "result": "ops/proposals/fb-page-batch2-2026-12-31/: a 15 s video reel.mp4 (1080x1920, 30 fps, no audio, text only; batch 1's Reel cards 2-5 with fades and the numerals counting up, and a corrected frame 1), its frames and commands; a 6-slide carousel on what the guide's list of licensed places holds (assisted living or shared housing, sheltered care) and what is not on it (nursing homes, supportive living, independent living without care); two story cards (a higher rate after a new care level; a hospital discharge when home is not safe), each with one step and its guide page; four captions, all passing disclosure_check --kind page. Three independent readers (agents in this session): the first found six faults, the second two more, the third 'Corrections verified' (READER.md). Found on the way: batch 1's '19 places in 17 towns' (Reel-1, reel caption, Prices-1 footer) does not match the live pages (23 licensed places in 10 of the 17 towns): the README tells the operator not to post those three as they stand.",
+   "sources": [
+    "https://evanstonseniorcareguide.com/senior-living-prices/",
+    "https://evanstonseniorcareguide.com/senior-living-evanston/",
+    "https://evanstonseniorcareguide.com/help/",
+    "https://evanstonseniorcareguide.com/guides/illinois-assisted-living-rate-increase/",
+    "https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/"
+   ],
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/proposals/fb-page-batch2-2026-12-31/"
+   },
+   "lesson": "A count on a card needs what it counts beside it: '19 places' was the count of places with an assisted living line, not of the list.",
+   "done_utc": "2026-12-31T01:24Z"
   }
  ],
  "blocked": [],
@@ -53962,7 +53976,7 @@
   "picked": "ACQ-2083 done, ACQ-2084 done, ACQ-2085 done, ACQ-2086 done, ACQ-2087 done",
   "why": "Worked: 6 tasks (two private-table research rows, disclosure check for Page posts, five residents' group texts, group search, search read stored); stopped: no-worthwhile-work; resume: new Search Console read or new request"
  },
- "last_verified_action": "ACQ-2090 done 2026-12-31T01:20Z: 31 Dec: read the Make Search Console read of 30 Dec (30 Nov-27 Dec, already in scoreboard.search_console: 6,916 impressions, 45 clicks, position 29.7; last wee…",
+ "last_verified_action": "ACQ-2089 done 2026-12-31T01:24Z: ops/proposals/fb-page-batch2-2026-12-31/: a 15 s video reel.mp4 (1080x1920, 30 fps, no audio, text only; batch 1's Reel cards 2-5 with fades and the numerals c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55084,18 +55098,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdq4R73u4TE7JhcJZg",
-   "utc": "2026-12-31T01:23Z",
+   "utc": "2026-12-31T01:24Z",
    "since_utc": "2026-12-31T01:12Z",
    "stock_ready_start": 102,
    "productive_min": 0,
    "deliverables": [
     "post_text:ops/proposals/help-offer-openings-2026-12-31.md",
-    "verdict:opportunity_map/discovery/scouts[id=SC3]"
+    "verdict:opportunity_map/discovery/scouts[id=SC3]",
+    "post_text:ops/proposals/fb-page-batch2-2026-12-31/"
    ],
    "time_s": {
-    "tasks": 502
+    "tasks": 752
    },
-   "mark_utc": "2026-12-31T01:20:22Z"
+   "mark_utc": "2026-12-31T01:24:32Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
