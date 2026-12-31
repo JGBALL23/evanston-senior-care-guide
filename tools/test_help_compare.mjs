@@ -71,11 +71,18 @@ for (const [x, y] of pairs) for (const care of ["unsure", "assisted"]) {
     const sister = /and Westminster Place have the same operator\./.test(text);
     if (sister !== s.cols.some((p) => own(p.name))) bad.push("shared-operator sentence " + id);
     if (/@|\bref(erence)?\b|mailto:/i.test(text)) bad.push("something of the person " + id);
+    /* ACQ-2073: with the contact point, each place's phone is one tel: link; without it, there is none. */
+    const tels = (h.match(/href="tel:\+1\d{10}"/g) || []).length;
+    const phones = s.cols.filter((p) => /\d/.test((p.lines.find((l) => l.k === "Phone") || {}).v || ""));
+    if (pts.includes("contact") ? tels !== phones.length || phones.some((p) => !h.includes(`href="tel:+1${p.lines.find((l) => l.k === "Phone").v.replace(/\D/g, "")}"`)) : tels !== 0) bad.push("tel: links " + id);
   }
 }
 check(`every pair of places (${pairs.length}) and every set of one to four points (${sets.length}): columns, rows, values`, n > 0 && bad.length === 0, `${n} sheets; ` + bad.slice(0, 4).join(" | "));
 { const paged = T.filter((p) => { const a = A.answer(T, { care: "unsure", towns: [p.town], when: "soon", budget: "unsure", pay: ["own"] }, day); const q = a.secs.filter((s) => s.places).flatMap((s) => s.places).find((x) => x.name === p.name); return q && C.recordOf({ town: p.town, ...q }); });
   check("every place with a record page in this repository is found with its visits (Evanston and the other towns)", paged.length >= 20 && paged.some((p) => p.town !== "Evanston") && paged.some((p) => p.name === "Emerald Place"), paged.length + " found"); }
+{ const s = C.sheet({ care: "assisted", towns: ["Evanston"], when: "soon", budget: "5to7", pay: ["own"], followUp: false }, T.filter((p) => p.town === "Evanston" && A.fits(p, "assisted")).slice(0, 2).map((p) => p.name), ["contact"], day, T), h = C.html(s, { nofonts: true });
+  const css = (h.match(/<style>([\s\S]*?)<\/style>/) || [])[1] || "";
+  check("the header's first cell is light on the dark header, and links have the list's style (ACQ-2073)", /thead th\.pt\{color:#fff\}/.test(css) && /(^|\})a\{color:#00675f;font-weight:700;text-decoration:underline/.test(css) && /<a href="https:\/\/evanstonseniorcareguide\.com\/sourcing\/#disclosure">Full disclosure<\/a>/.test(h)); }
 check("the fixed list of points has six, each with its question", KEYS.length === 6 && KEYS.every((k) => C.ASK[k] && /^Ask /.test(C.ASK[k])));
 
 /* the refusals */

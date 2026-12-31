@@ -136,7 +136,7 @@ export function notification(row, made, short = null) {
     "after " + KEEP_DAYS + " days; this message is deleted when the family asks, and at the latest 180 days after the last message.",
     ...(made && short ? ["", "----- the answer -----", "", "Subject: " + short.subject, "Attach: " + short.file, "CODES: " + short.codes, "", short.text]
       : made ? ["", "----- the answer -----", "", "Subject: " + made.subject, "", made.text] : []),
-    ...(r.followUp ? ["", "----- the later message, on or after " + words(row.followUpFrom) + " -----", "", followUpText()] : [])
+    ...(r.followUp ? ["", "----- the later message, on or after " + words(row.followUpFrom) + " -----", "", (short && short.followUp) || followUpText(r, made ? made.count : null)] : [])
   ].join("\n");
 }
 
