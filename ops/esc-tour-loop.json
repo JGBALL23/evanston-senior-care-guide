@@ -790,24 +790,6 @@
    "found_utc": "2026-12-30T20:58Z"
   },
   {
-   "id": "ACQ-2088",
-   "task": "THREE OPENINGS OF THE SAME OFFER, EACH WITH ITS OWN ARRIVAL NOTE, so that requests can be counted by opening. The offer does not change: the request page, free, an email address only, passed to no community. OPENING A is the form in use (H5-RES: 'For <TOWN> families ... every State-licensed place that fits'). OPENING B starts from what places print as a price: the price page's own summary read on the day (how many of the places print a starting price for assisted living and for memory care, and the span), then the request page. OPENING C starts from the State's record (a visit count is not a score; the report is 'View 2567'), then the request page. For each opening: a text for a town's residents' group (the town in the first words, 110 words at most, the default line in the group form, the link last) and a caption for the guide's Page (the standard default line). Arrival notes: fb-res-<town3>-<a|b|c>-MMDD for a group, fb-page-<a|b|c>-MMDD for the Page. Every text passes disclosure_check; every figure is copied from the live page on the day and named with its read date; no community is named. Nothing is said about a rate before ten families have come through one opening (ops/cloud.json, scoreboard.help_by_source holds the counts).",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "help-offer-openings-20261231",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "ops/proposals/help-posts-that-worked-2026-12-30.md; ops/cloud.json scoreboard.help_by_source",
-   "expected_tour_acquisition_value": "Which opening brings a family to send a request, measured instead of assumed.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker",
-   "done_when": "ops/proposals/help-offer-openings-2026-12-31.md holds openings A, B and C for five towns and for the Page, each passing the checker, each figure with its read date",
-   "found_utc": "2026-12-31T01:10Z"
-  },
-  {
    "id": "ACQ-2089",
    "task": "BATCH 2 FOR THE GUIDE'S FACEBOOK PAGE, in the look of ops/proposals/fb-page-system-2026-12-31/ (read its README first; run gen.py and render.cjs as they are before changing anything). WANTED: (1) THE SHORT VIDEO of the storyboard (the five Reel cards; about 15 seconds, 1080x1920, text on screen only, no voice, no face, no music): an mp4 made from the same frames with plain moves (a number counts up, a line rises), or the frames and the command that makes it. (2) ONE CAROUSEL of five to seven slides from one of the guide's own sourced pages; first choice: what the State licenses as assisted living, shared housing and sheltered care, and what is not on that list (the price page's paragraph 'On the list', the Evanston directory). (3) TWO STORY CARDS, each with a caption: a situation many families meet, told in the second person; never an invented person, quote, review or result presented as real, never a real family's details; each ends in one useful step and the page of the guide that holds it. The README's rules hold for every card. OUTPUT under ops/proposals/fb-page-batch2-2026-12-31/: the cards as PNG at exact size, a caption file for each post, the mp4 or the frames with the command. The operator posts; no session posts on the Page.",
    "workstream": "acquisition",
@@ -53899,6 +53881,39 @@
    },
    "done_utc": "2026-12-31T00:52Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-2088",
+   "task": "THREE OPENINGS OF THE SAME OFFER, EACH WITH ITS OWN ARRIVAL NOTE, so that requests can be counted by opening. The offer does not change: the request page, free, an email address only, passed to no community. OPENING A is the form in use (H5-RES: 'For <TOWN> families ... every State-licensed place that fits'). OPENING B starts from what places print as a price: the price page's own summary read on the day (how many of the places print a starting price for assisted living and for memory care, and the span), then the request page. OPENING C starts from the State's record (a visit count is not a score; the report is 'View 2567'), then the request page. For each opening: a text for a town's residents' group (the town in the first words, 110 words at most, the default line in the group form, the link last) and a caption for the guide's Page (the standard default line). Arrival notes: fb-res-<town3>-<a|b|c>-MMDD for a group, fb-page-<a|b|c>-MMDD for the Page. Every text passes disclosure_check; every figure is copied from the live page on the day and named with its read date; no community is named. Nothing is said about a rate before ten families have come through one opening (ops/cloud.json, scoreboard.help_by_source holds the counts).",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-offer-openings-20261231",
+   "priority": 1,
+   "status": "done",
+   "evidence": "ops/proposals/help-posts-that-worked-2026-12-30.md; ops/cloud.json scoreboard.help_by_source",
+   "expected_tour_acquisition_value": "Which opening brings a family to send a request, measured instead of assumed.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "ops/proposals/help-offer-openings-2026-12-31.md holds openings A, B and C for five towns and for the Page, each passing the checker, each figure with its read date",
+   "found_utc": "2026-12-31T01:10Z",
+   "result": "ops/proposals/help-offer-openings-2026-12-31.md: openings A (the form in use), B (printed prices: price page summary, 8 of 19 places print an assisted living starting price, $4,800 to $7,875 a month; 9 of 19 for memory care, $6,999 to $11,750; read 28 Dec, page re-read 31 Dec) and C (the State's record: a visit count is not a score; 'View 2567' is the report) for five towns (Evanston, Wilmette, Winnetka, Glenview, Lake Forest; arrival notes fb-res-<town3>-<a|b|c>-MMDD) and three Page captions (fb-page-<a|b|c>-MMDD). 18 of 18 pass disclosure_check (fb or page); group texts 86 to 109 words with the link; no community named; no tour link. The operator posts after re-reading /help/ and the price summary on the day; no rate is stated before ten families through one opening.",
+   "sources": [
+    "https://evanstonseniorcareguide.com/help/",
+    "https://evanstonseniorcareguide.com/senior-living-prices/",
+    "https://evanstonseniorcareguide.com/senior-living-evanston/the-mather/",
+    "https://evanstonseniorcareguide.com/guides/check-illinois-inspection-records/",
+    "https://evanstonseniorcareguide.com/api/find-help"
+   ],
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/proposals/help-offer-openings-2026-12-31.md"
+   },
+   "lesson": "Figures for opening B are the price page's own summary (read 28 Dec); they must be re-read on the day of use.",
+   "done_utc": "2026-12-31T01:14Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -53909,7 +53924,7 @@
   "picked": "ACQ-2083 done, ACQ-2084 done, ACQ-2085 done, ACQ-2086 done, ACQ-2087 done",
   "why": "Worked: 6 tasks (two private-table research rows, disclosure check for Page posts, five residents' group texts, group search, search read stored); stopped: no-worthwhile-work; resume: new Search Console read or new request"
  },
- "last_verified_action": "ACQ-2087 done 2026-12-31T00:52Z: Five H5-RES texts ready for the operator in growth.json and ops/proposals/h5-res-five-2026-12-31.md: Deerfield Neighborhood (from 2 Jan), What's Happening in G…",
+ "last_verified_action": "ACQ-2088 done 2026-12-31T01:14Z: ops/proposals/help-offer-openings-2026-12-31.md: openings A (the form in use), B (printed prices: price page summary, 8 of 19 places print an assisted living s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55024,9 +55039,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdq4R73u4TE7JhcJZg",
-   "utc": "2026-12-31T01:12Z",
+   "utc": "2026-12-31T01:14Z",
    "since_utc": "2026-12-31T01:12Z",
-   "stock_ready_start": 102
+   "stock_ready_start": 102,
+   "productive_min": 0,
+   "deliverables": [
+    "post_text:ops/proposals/help-offer-openings-2026-12-31.md"
+   ],
+   "time_s": {
+    "tasks": 129
+   },
+   "mark_utc": "2026-12-31T01:14:09Z"
   },
   "monitor": {
    "last_utc": "2026-12-30T20:30Z"
