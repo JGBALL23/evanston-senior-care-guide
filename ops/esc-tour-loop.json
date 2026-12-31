@@ -55175,18 +55175,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeadXX1V4EdmyJY8Gk",
-   "utc": "2026-12-31T15:01Z",
+   "utc": "2026-12-31T15:02Z",
    "since_utc": "2026-12-31T14:57Z",
    "stock_ready_start": 123,
    "time_s": {
     "tasks": 62,
     "planning": 98,
-    "projects": 110
+    "projects": 167
    },
-   "mark_utc": "2026-12-31T15:01:30Z",
+   "mark_utc": "2026-12-31T15:02:27Z",
    "productive_min": 2,
    "deliverables": [
-    "project:PJ08 measure"
+    "project:PJ08 measure",
+    "project:PJ33 investigate"
    ]
   },
   "monitor": {
@@ -90805,7 +90806,7 @@
     "metric": "sheet-dc tagged genuine visitors on the six discharge guides and fetches of /downloads/hospital-discharge-questions.pdf (tag_read.py and the monitor's pdf_opens read); tour-path steps whose arrival note is sheet-dc.",
     "why": "15 Dec 2026 (ACQ-1075): no professional association route passes the email safeguards (ACMA Illinois: presentations and exhibitor fees; NASW Illinois: paid ads $325/month; ALCA Midwest: sponsorship; CMSA Mid-America and SSWLHC: membership, sites 403; IHA and the State: no route); the hospitals' and the State's discharge material is national and misses Illinois screening, bed hold and pending Medicaid; seven of nine best-ranked never-sent guides are this moment (ops/research/ranked-but-never-sent-2026-12-14.md). Built: PR #327.",
     "plan": "1 (15 Dec) the sheet as review PR #327, verified by two independent readers. 2 after merge: the operator's next follow-ups in the classes that already had first emails and meet these families (Long-Term Care Ombudsman, SHIP sites, placement care managers, elder-law offices) offer the sheet for a family facing a discharge, tagged sheet-dc; texts written by the worker under ANNEX outreach. 3 +14 days after the first such send: read sheet-dc. 4 if read > 0: a link to the sheet from the six guides (one review PR).",
-    "next_step": "Not offered yet (no reply from the four discharge classes since 17 Dec); kill clock not started. Next look 31 Dec or at the first such reply.",
+    "next_step": "Waiting. The first discharge-class office that wrote (State ombudsman program, 29 Dec) gets the 1 January note first (nfa-0104, 4 Jan, held on ACQ-2032's pull request). Next look: at that office's answer to nfa-0104, or 11 Jan 2027: offer the discharge sheet as the one thing of the following note if the answer leaves room.",
     "kill_when": "No sheet-dc genuine visitor and no genuine fetch of the PDF 30 days after the first follow-up offering it ships: stop offering it and say so in the log.",
     "id": "PJ33",
     "status": "waiting",
@@ -90836,10 +90837,16 @@
       "run": "cse_014eaiSdMANcYEwcJLcakuHB",
       "result": "Look of 24 Dec 2026. PR #327 merged 15 Dec; https://evanstonseniorcareguide.com/downloads/hospital-discharge-questions.pdf answers 200 today. The offer (ops/proposals/pj33-discharge-sheet-offer.md) is used only in a reply to an office of the four discharge classes (Long-Term Care Ombudsman, SHIP sites, placement care managers, elder-law offices) that has written to us. ops/state.json (updated 24 Dec 09:49Z): no message from those classes since 17 Dec, no action carrying the sheet's link, no sheet-dc tag in ops/state.json, ops/growth.json or ops/cloud.json. So the sheet has never been offered, and the 30-day kill clock (from the first follow-up offering it) has not started. Counts: offers 0, sheet-dc visitors 0, PDF fetches not read here (the monitor's pdf_opens). Judgment (hypothesis, not rule): a route that waits for an inbound reply from four classes that last answered on 17 Dec may never fire; the sheet's other routes are its link from the six discharge guides (plan step 4, gated on a read > 0) and the NOTE-FOR-ADVISERS offers already stocked. Verdict: waiting; next look 31 Dec with the operator's records, or at the first reply from one of the four classes.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-31T15:02Z",
+      "run": "cse_014eaiSeadXX1V4EdmyJY8Gk",
+      "result": "Look of 31 Dec 2026 (cse_014eaiSeadXX1V4EdmyJY8Gk). FACT, ops/state.json replies since 24 Dec: one from the four discharge classes, P-nfa-0102 of 29 Dec (the State long-term care ombudsman program, its training side: yes to short notes when rules change). Its next note is already prepared: nfa-0104 for Mon 4 Jan (ops/proposals/nfa-first-note-2027-01-04.md), which offers the 1 January printable; adding the discharge sheet to that note would put two offers in one short note, against the one-thing rule of the notes, so the sheet is not added there. FACT: that note waits on ACQ-2032, whose printable (branch claude/new-year-sheet-20261230, 01ec96e, verified) has no pull request: opening one was refused by the permission check in an earlier session, and no open PR from that branch exists today (GitHub read 31 Dec). Offers of the discharge sheet: 0; sheet-dc visitors: 0. Kill clock not started.",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-31T15:00Z",
-    "updated_utc": "2026-12-24T14:34Z"
+    "not_before_utc": "2027-01-11T15:00Z",
+    "updated_utc": "2026-12-31T15:02Z"
    },
    {
     "name": "Price answers: the dated starting-price page cited where AI and search answers give stale or conflicting prices",
