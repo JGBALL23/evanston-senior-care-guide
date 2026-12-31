@@ -55156,15 +55156,19 @@
    "time_s": {
     "tasks": 275,
     "stock": 1383,
-    "planning": 93
+    "planning": 136
    },
-   "mark_utc": "2026-12-31T12:40:11Z",
+   "mark_utc": "2026-12-31T12:40:54Z",
    "stock_ready_last": 116,
    "deliverables": [
     "stock:financial and tax +4 (ready 116 of 384)",
     "email_draft:ops/proposals/help-first-advisers-2026-12-31.md"
    ],
-   "productive_min": 2
+   "productive_min": 2,
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-31T12:40Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -69171,9 +69175,9 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T01:27Z",
-    "last_plan_result": "31 Dec 01:2xZ: the only Search Console read is still the one of 30 Dec (30 Nov-27 Dec), planned at 19:25Z, 20:39Z and 22:47Z; reread for scout SC3 (ACQ-2090): 'responsible party assisted living' (36 showings, position 31-36) is served by a section of the responsible-party page and belongs to TITLES…",
-    "last_plan_run": "cse_014eaiSdq4R73u4TE7JhcJZg"
+    "last_planned_utc": "2026-12-31T12:40Z",
+    "last_plan_result": "31 Dec: Search Console rows of the 30 Dec read (period 30 Nov-27 Dec, routine payload) against coverage: responsible-party queries (36 impressions, pos ~34) already a DEMAND Open topic on drafts; local memory/dementia care queries (pos 77-85) are plays LOCAL-INTENT/COMMUNITY-NAME (#599 pending); re…",
+    "last_plan_run": "cse_014eaiSbtUzJaXNYz5dLyRPX"
    },
    {
     "id": "technical",
@@ -69206,9 +69210,9 @@
     "open_prs": [],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T01:27Z",
-    "last_plan_result": "31 Dec 01:2xZ: no new count since the 22:47Z plan (scoreboard.daily 30 Dec unchanged: 2 saved requests, 1 family). Two saves are too few to judge a step of /help/; nothing passes.",
-    "last_plan_run": "cse_014eaiSdq4R73u4TE7JhcJZg",
+    "last_planned_utc": "2026-12-31T12:40Z",
+    "last_plan_result": "31 Dec: the request page (/help/) is the step that brought family requests (3 families, 1 professional since 29 Dec, scoreboard.help_by_source); the ten guides with most impressions in the 30 Dec read already link /help/ 3-4 times each (main, built pages). Tour form and assessment not redesigned (o…",
+    "last_plan_run": "cse_014eaiSbtUzJaXNYz5dLyRPX",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -69702,6 +69706,8 @@
    }
   ],
   "log": [
+   "2026-12-31T12:40Z conversion +0: 31 Dec: the request page (/help/) is the step that brought family requests (3 families, 1 professional since 29 Dec, scoreboard.help_by_source); the ten guides…",
+   "2026-12-31T12:40Z search +0: 31 Dec: Search Console rows of the 30 Dec read (period 30 Nov-27 Dec, routine payload) against coverage: responsible-party queries (36 impressions, pos ~34) al…",
    "2026-12-31T01:46Z build +0: 31 Dec 02:3xZ: evidence = the asset-gaps sweep of this session (Search Console read of 30 Dec matched to live pages; the Medicare and assisted living cluster s…",
    "2026-12-31T01:40Z technical +0: 31 Dec 02:0xZ on main 7c2256a (after #616, Lake Forest pages included): sitemap 226 URLs all 200; 305 internal links from those pages, 79 beyond the sitemap, a…",
    "2026-12-31T01:27Z conversion +0: 31 Dec 01:2xZ: no new count since the 22:47Z plan (scoreboard.daily 30 Dec unchanged: 2 saved requests, 1 family). Two saves are too few to judge a step of /he…",
@@ -69739,9 +69745,7 @@
    "2026-12-29T18:16Z distribution +0: 29 Dec 18:2xZ: new since 13:28Z: #581 and #593 merged, /help/ and the price PDF answer 200, ACQ-1959 and ACQ-1990 done (texts for the request page prepared). T…",
    "2026-12-29T18:16Z search +0: 29 Dec 18:2xZ: the evidence is the same as the 17:13Z pass (the payload's Search Console read of 23 Dec, period to 20 Dec; newest on file 24 Dec). Strongest un…",
    "2026-12-29T17:14Z partnerships +0: 29 Dec 17:2xZ: what this lane could take on is held (communities, placement advisers, hospital and rehab desks: row recXxQMpOxxrjavnN). DIRECTORIES reads on 5 …",
-   "2026-12-29T17:13Z search +0: 29 Dec 17:2xZ, ranked by the 28 Dec rule. Evidence: the fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; same read earlier sessions used) and li…",
-   "2026-12-29T16:45Z build +0: Ranked against the 28 Dec rule (brings a choosing family to /help/ this month or raises the chance they send it): a new statewide guide does neither this month…",
-   "2026-12-29T16:45Z technical +0: 29 Dec 16:5xZ crawl of the live site: 200 sitemap URLs all 200, 232 internal link targets all 200, no redirects; robots.txt and /llms.txt 200; Playwright at 39…"
+   "2026-12-29T17:13Z search +0: 29 Dec 17:2xZ, ranked by the 28 Dec rule. Evidence: the fire payload's Search Console read (23 Nov-20 Dec, read 23 Dec; same read earlier sessions used) and li…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -95425,35 +95429,35 @@
    ]
   },
   "evidence": {
-   "fp": "cceedf74cc1a",
+   "fp": "e50fe8bcae38",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "804f97c8493f",
+    "cloud.json": "334958ddf165",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
-    "growth.json": "a4aaf2444a5d",
+    "growth.json": "bf01f57482e6",
     "live.json": "fa0bc509577c",
     "loopctl.py": "10de7d5c4bad",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "3a5dacabd20f",
+    "state.json": "88a5a53bbe78",
     "tag_ledger.json": "436305b209f9",
     "certs": "945a536720c1",
     "improve": "1f2d6c46cf01",
-    "operator": "953e35f7e907",
+    "operator": "f07305743d7a",
     "procedure": "1e3d363561f4",
-    "proposals": "b08f0e7a117f",
+    "proposals": "83dcc875d825",
     "research": "68144cb1f0a2",
-    "reviews": "24f2566db051",
+    "reviews": "0e4370bc5e9c",
     "strategy": "5fdd32c96ff8",
     "tools": "07f5de8377c9",
     "loop:activation": "a8cea986c3b2",
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "fb97d47c7b63",
+    "loop:completed": "e5ce3fe71eaa",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/idle_after_nothing_min": "e6c3dd630428",
     "loop:controller/migrated_from": "a8c11ef3116b",
@@ -95464,12 +95468,12 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "aeb1e39ff736",
+    "loop:last_verified_action": "d51134b86042",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "33a667255753",
     "loop:owner_decisions": "80989633cc8b",
-    "loop:owner_review_needed": "27c8e6b4d721",
+    "loop:owner_review_needed": "0927fe86fa4a",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
     "loop:planner/budget_hours_per_day": "1574bddb75c7",
@@ -95504,11 +95508,11 @@
     "loop:planner/projects_about": "52075977543d",
     "loop:planner/retry_minutes": "22d200f8670d",
     "loop:planner/revenue": "a42261aac448",
-    "loop:planner/stock": "dc04da36eb5b",
+    "loop:planner/stock": "2ede90a70e5d",
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "37f5069b07aa",
+    "loop:queue": "d00f8e99f5c3",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -95517,13 +95521,26 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-31T08:58Z",
+   "since_utc": "2026-12-31T12:40Z",
    "moved": [
-    "cloud.json"
+    "cloud.json",
+    "growth.json",
+    "loop:completed",
+    "loop:last_verified_action",
+    "loop:owner_review_needed",
+    "loop:planner/stock",
+    "loop:queue",
+    "operator",
+    "proposals",
+    "reviews",
+    "state.json"
    ],
-   "lanes_empty": {},
+   "lanes_empty": {
+    "search": "2026-12-31T12:40Z",
+    "conversion": "2026-12-31T12:40Z"
+   },
    "stop": null,
-   "epoch": 44
+   "epoch": 45
   }
  },
  "owner_decisions": [
