@@ -816,6 +816,60 @@
    "found_utc": "2026-12-31T10:00Z",
    "blocked_reason": "A DECISION FOR WHOEVER WROTE THE RULE (supervising session): the rule assumes the short form keeps the note within 92 words, and in about half the requests it covers it does not. The independent reader (ops/reviews/help-note-medicaid-with-own-funds.md) counted 50,208 notes with Medicaid plus own funds and a range: 25,144 take the new form exactly (example G word for word, 87 words; no defect, no named place of the same operator, summaries correct); 25,064 would run 93 to 114 words (11,768 of them at 93; 2,704 would name a place), and commit 3e4cbf1 sends them the earlier Medicaid-first form unchanged. Medicaid alone and every other way of paying: 0 differences from before over 279,360 requests each. Choose what gives way: (a) the 92-word limit for this form (e.g. 115), (b) a shorter finding wording, or (c) keep the fallback as it is. Until then #621 carries the commit as it stands (safe: the fallback is today's form).",
    "result": "Ported to the generator on the branch of PR #621 (commit 3e4cbf1): mixed form after the ordinary finding, MEDICAID_TOO sentence, Medicaid question, short acknowledgment, up to 92 words; example G added to the proposal (ops/proposals/help-note-v3-2026-12-30.md) and its reference file, and as a word-for-word test. Tests: test_find_help 129/0, test.js 862/862, check-guides 14740/0, test_help_compare 9/0. Reader (agent, fresh context): Reopened, because 49.9% of the covered notes fall back to the old form; decision above."
+  },
+  {
+   "id": "ACQ-2094",
+   "task": "THE NOTE, VERSION 3, MIXED FORM: THE ANSWER TO THE QUESTION OF ACQ-2091 (supervising session, 31 Dec). Its (b) and (a) together, in this order; (c) stays as the last resort. (b) SHORTER WORDING: the Medicaid sentence becomes 'One thing to know: Illinois Medicaid doesn't pay in licensed assisted living (details attached).' (14 words in place of 22); nothing else is reworded. (a) THE LIMIT FOR THIS FORM ONLY is 100 words before the closing word. (a2) A note that is still over 100 names no place: the finding takes the count form ('<N> communities publish a starting price within your range; they are marked in the attached list.') and the rest stays. (c) Only a note that is over 100 even in the count form takes the Medicaid-first form of today. The rules for naming a place stand unchanged (ops/proposals/help-note-v3-2026-12-30.md). WANTED: the generator on the branch of #621 with a test for each step; the reader's count again (how many notes take the form with names, how many the count form, how many fall back); example G in the proposal and its reference file with the shorter sentence; then ONE package cut from main with #617 to #621 at its new head, for one review by the operator. Package #622 is then superseded: its suites were green on 33ab172 on 31 Dec 15:26Z in the operator's run, and it was not merged, so that the review is made once.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-note-mixed-form-decision-20261231",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "queue ACQ-2091, blocked_reason; ops/reviews/help-note-medicaid-with-own-funds.md",
+   "expected_tour_acquisition_value": "The site's generator gives the note the operator's builder gives, so a request is answered from one builder.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "the reader's count shows the fallback under 1 in 100 of the covered notes, or says why not; every suite passes; a package pull request is cut and named in controller/package",
+   "found_utc": "2026-12-31T15:44Z"
+  },
+  {
+   "id": "ACQ-2095",
+   "task": "THE UNSENT FOLLOW-UPS IN THE FORM THAT ACTED. EVIDENCE: the lab note of 31 Dec ('form test read': long form 2 of 8, short-question form 0 of 18) and the result of ACQ-2092 (2 of 5 against 0 of 5). 47 ready follow-ups still carry the short-question variant in `text`, and an organisation gets one follow-up only. WANTED: for every ready follow-up whose variant is short-question, the as-written long form back in `text` (the proposal files hold it), variant as-written, the short text kept in `text_short`; disclosure_check, similarity_guard and stock_check again; /help/ read again (open: true). Then the round's order by what has answered: practices that advise on paying first, then home care and home health, then the rest. THE OPERATOR'S NEXT ROUND IS MON 4 JAN (1 Jan is not a sending day). None went on 31 Dec: that block answered three organisations that had written and put up two group posts.",
+   "workstream": "acquisition",
+   "lane": "acquisition",
+   "source": "followup",
+   "key": "followups-long-form-20261231",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "ops/growth.json (lab note of 31 Dec); queue ACQ-2092, result",
+   "expected_tour_acquisition_value": "Each organisation's one follow-up goes out in the form that has drawn answers.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "python3 -I -B ops/tools/outgoing_check.py --prefix em-help- --day 2027-01-04 lists no short-question item; the checks pass; the order of the round is in ops/operator/NEXT.md",
+   "found_utc": "2026-12-31T15:44Z"
+  },
+  {
+   "id": "ACQ-2096",
+   "task": "GROUP TEXTS FOR THE VENUES OF 31 DEC (ops/state.json, venues and posts). WANTED: (1) for group:5802930386450147 (Lake Forest Neighbors) and group:11364981305 (Lake Bluff, Illinois) one text each in opening A with the town in the first words, not before 2 Jan 15:30Z; (2) for Chicago North Shore What's Happening (next 2 Jan 15:34Z) one text in opening C; (3) for What's Happening in Wilmette (next 4 Jan 16:10Z) one in opening B. Each with its own arrival note fb-res-<venue>-<opening>-MMDD, disclosure_check --kind fb and similarity_guard against every text posted since 28 Dec (today's two are in posts: fb-res-glv-1231, opening A; fb-res-lsb-b-1231, opening B). Figures from the town's page and the price page, re-read on the day. NOT NEEDED: a web search for groups. Facebook's own search was read by the operator on 31 Dec for ten town names; what was found, and why each group is or is not used, is in venues.",
+   "workstream": "acquisition",
+   "lane": "acquisition",
+   "source": "followup",
+   "key": "group-texts-new-venues-20261231",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "ops/state.json venues (entries of 31 Dec) and due.post_next",
+   "expected_tour_acquisition_value": "A post is ready for each day a group allows one.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "four texts ready for the operator in ops/growth.json, each with its checks and its not_before time",
+   "found_utc": "2026-12-31T15:44Z"
   }
  ],
  "completed": [
@@ -54092,8 +54146,7 @@
   "H. MESSAGES TO OTHER SENIOR LIVING COMMUNITIES: none is sent until the exact words of a message have been released (private table, rows recPtNEVHQBZsCpJb and recSNqshsxI8U5qo6; ops/operator/disclosure-policy.md, section 0, point 6). Prepared and on hold: cc-1228r, cc-1228m, cc-1228t.",
   "I. THE SENTENCE THAT INVITES TO THE SIX QUESTIONS (24 Dec). On every guide it says what is not collected and never what the reader gets. Proposed: 'Which care fits? 6 questions — in two minutes you see which level fits, the answers that produced it, what is published about its cost and what to ask on a visit. No name, email or phone asked. Educational guidance, not a diagnosis.' Fact: 5 starts against 85 qualified visits in 28 days. It is yours because it is the assessment's own invitation and the reason is how few start (your word of 16 Dec). Cost: one string. Recommendation: yes. (What a guide ends with, by the reader's stage, is not held by that word and is in work.)",
   "J. ONE PREPARED PROPOSAL WAITS FOR YOUR YES (25 Dec; your words of 24 Dec: 'Prepare everything necessary to validate whether prospective customers are willing to pay.'). It is written out in the private table (rows of 25 Dec), with what only you can do before it could start; your reading of your employer's rules comes first. Nothing in it has been offered or sent to anyone, and nothing is until you say so.",
-  "ONLY YOU: what waits for the owner is on the board in the private table (row recsr89bUNCtV2g4X), most valuable first; the open point about the publish task is row rec63yKcyUK1Pxcz3. LIVE: package #607 and the merges of 30 Dec (main 7c2256a, read on the site 30 Dec); package #596 since 2026-12-29T15:32Z (the request for help at /help/, the price page and its one-page sheet, the starting price on the four record pages, /llms.txt), and package #584 of 28 Dec. || FOR THE OPERATOR. EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). TOUR PATH: the marked end-to-end test of 9 Dec, 02:04Z to 02:06Z (arrival tag test-do-not-count; one submission named TEST-DO-NOT-CONTACT E2E-TEST, reference e8a32a23, stored and verified by the server, notification delivered at 02:06:15Z) is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. A marked test of that kind runs only when it is asked for (private table, the board). The parts of this line that were about the mail domain's set-up and about older open points are on the board since 2026-12-27T22:58Z.",
-  "M. A PRACTICE THAT RECEIVED THE GUIDE'S FOLLOW-UP PROPOSES A MEETING (its reply of 31 Dec 00:06Z, thread em-1217f12 / em-help-123009). The operator's answer of the day says only thanks and that he will come back about a time. Needs owner approval; private table, row recsr89bUNCtV2g4X (the board, line 1)."
+  "ONLY YOU: what waits for the owner is on the board in the private table (row recsr89bUNCtV2g4X), most valuable first; the open point about the publish task is row rec63yKcyUK1Pxcz3. LIVE: package #607 and the merges of 30 Dec (main 7c2256a, read on the site 30 Dec); package #596 since 2026-12-29T15:32Z (the request for help at /help/, the price page and its one-page sheet, the starting price on the four record pages, /llms.txt), and package #584 of 28 Dec. || FOR THE OPERATOR. EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). TOUR PATH: the marked end-to-end test of 9 Dec, 02:04Z to 02:06Z (arrival tag test-do-not-count; one submission named TEST-DO-NOT-CONTACT E2E-TEST, reference e8a32a23, stored and verified by the server, notification delivered at 02:06:15Z) is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. A marked test of that kind runs only when it is asked for (private table, the board). The parts of this line that were about the mail domain's set-up and about older open points are on the board since 2026-12-27T22:58Z."
  ],
  "hourly_backlog_policy": {
   "enabled": true,
@@ -97158,7 +97211,20 @@
    "words": "In the private table, row recHh83Hjl9gq1U1L. Not here.",
    "means": "Read the row whole, with its Next step, before the next block. Nothing changes for the worker.",
    "applied": {
-    "audit session": "2026-12-31T14:07Z: the row written; its own check-in moved to 7 Jan"
+    "audit session": "2026-12-31T14:07Z: the row written; its own check-in moved to 7 Jan",
+    "supervising session": "2026-12-31T15:13Z: the row read whole with its Next step. From this block: one report a day (the evening one); no second look at what is settled; the usage line at one clock time on 4 to 7 Jan; requests and replies the hour they are seen"
+   }
+  },
+  {
+   "utc": "2026-12-31T15:10Z",
+   "source": "the supervising chat (Thu 31 Dec 2026, 09:10 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the supervising session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recupqn1zjEk3LW66. Recorded here 2026-12-31T15:44Z.",
+   "words": "In the private table, row recupqn1zjEk3LW66. Not here.",
+   "means": "Read the row whole, with its Next step. Nothing changes for the worker.",
+   "applied": {
+    "supervising session": "2026-12-31T15:15Z: done as the row says (one reply in the thread, action A-em-help-123009)"
    }
   }
  ],
