@@ -817,6 +817,24 @@
    "found_utc": "2026-12-31T10:00Z",
    "blocked_reason": "A DECISION FOR WHOEVER WROTE THE RULE (supervising session): the rule assumes the short form keeps the note within 92 words, and in about half the requests it covers it does not. The independent reader (ops/reviews/help-note-medicaid-with-own-funds.md) counted 50,208 notes with Medicaid plus own funds and a range: 25,144 take the new form exactly (example G word for word, 87 words; no defect, no named place of the same operator, summaries correct); 25,064 would run 93 to 114 words (11,768 of them at 93; 2,704 would name a place), and commit 3e4cbf1 sends them the earlier Medicaid-first form unchanged. Medicaid alone and every other way of paying: 0 differences from before over 279,360 requests each. Choose what gives way: (a) the 92-word limit for this form (e.g. 115), (b) a shorter finding wording, or (c) keep the fallback as it is. Until then #621 carries the commit as it stands (safe: the fallback is today's form).",
    "result": "Ported to the generator on the branch of PR #621 (commit 3e4cbf1): mixed form after the ordinary finding, MEDICAID_TOO sentence, Medicaid question, short acknowledgment, up to 92 words; example G added to the proposal (ops/proposals/help-note-v3-2026-12-30.md) and its reference file, and as a word-for-word test. Tests: test_find_help 129/0, test.js 862/862, check-guides 14740/0, test_help_compare 9/0. Reader (agent, fresh context): Reopened, because 49.9% of the covered notes fall back to the old form; decision above."
+  },
+  {
+   "id": "ACQ-2100",
+   "task": "THE OPTIONAL LATER MESSAGE OF THE REQUEST PAGE: ABOUT THREE DAYS IN PLACE OF ABOUT TWO WEEKS, FOR NEW REQUESTS ONLY (private table, row rec5qdREsnpssGLvB: read it whole; it releases this one wording). A pull request on main, separate from package #623. (1) The box in tools/build_help.mjs and help/index.html: 'You may write to me once more, in about three days, to help me narrow the list. (Optional)'. It stays unticked and optional; one message at most. (2) netlify/functions/find-help.mjs: followUpFrom is 3 days after the request; the stored consent keeps its words and takes a new version. A record with the older version keeps its own date: nothing already stored is recalculated. (3) help-answer.mjs: the sentence that announces it, and FOLLOW_UP in these words: 'Hi there, / A few days ago you asked for a <kind of care> list and said I could write once more. / How is the search going? If it would help, I can narrow the list, explain the costs, or put together questions for the places you are considering. A few words is enough. If you are all set, there is no need to reply. / Warmly,' then the signature and the default line. (4) The privacy page's sentence 'about two weeks later' says three days for requests from the day it goes live and two weeks for earlier ones. (5) Tests: ticked, not ticked, an older record. Nothing else on the page, in the form or in the privacy page changes.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "help-follow-up-three-days-20261231",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "private table, row rec5qdREsnpssGLvB",
+   "expected_tour_acquisition_value": "A family that asked for one more message gets it while it is still searching.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "one pull request with only these changes; all suites green; its number in the result, ready for the operator's review",
+   "found_utc": "2026-12-31T18:46Z"
   }
  ],
  "completed": [
@@ -97555,6 +97573,30 @@
    "means": "Read the row whole, with its Next step; disclosure-policy.md, section 0, point 11.",
    "applied": {
     "supervising session": "2026-12-31T17:05Z: policy point 11, the check and its tests"
+   }
+  },
+  {
+   "utc": "2026-12-31T18:04Z",
+   "source": "the supervising chat (Thu 31 Dec 2026, 12:04 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the supervising session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row rec5npX8VxfWMhzcT. Recorded here 2026-12-31T18:46Z.",
+   "words": "In the private table, row rec5npX8VxfWMhzcT. Not here.",
+   "means": "Read the row whole, with its Next step.",
+   "applied": {
+    "supervising session": "shown to the owner the same hour; nothing changed before the next entry"
+   }
+  },
+  {
+   "utc": "2026-12-31T18:44Z",
+   "source": "the supervising chat (Thu 31 Dec 2026, 12:44 Chicago)",
+   "for": "supervising session and worker",
+   "recorded_by": "Claude, the supervising session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row rec5qdREsnpssGLvB. Recorded here 2026-12-31T18:46Z.",
+   "words": "In the private table, row rec5qdREsnpssGLvB. Not here.",
+   "means": "Read the row whole, with its Next step.",
+   "applied": {
+    "supervising session": "2026-12-31T18:46Z: the operator's builder is at version 4; the two checks set; task help-follow-up-three-days-20261231"
    }
   }
  ],
