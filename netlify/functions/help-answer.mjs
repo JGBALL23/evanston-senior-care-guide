@@ -473,6 +473,8 @@ export const listFile = (today, care) => `Your-${care === "memory" ? "memory-car
 const UNITS = ["studio", "one bedroom", "shared suite", "shared room", "shared studio"];
 const BANDTXT = { u5: "under $5,000 a month", "5to7": "between $5,000 and $7,500 a month", "7to10": "between $7,500 and $10,000 a month", o10: "over $10,000 a month" };
 /* The forms of the note, fullest first (the ladder). */
+/* The one sentence on Medicaid when it is named together with own funds or long-term care insurance (ACQ-2091). */
+export const MEDICAID_TOO = "One thing to know: Illinois Medicaid doesn't pay in licensed assisted living; its route is the Supportive Living Program (details attached).";
 const FORMS = [{ ack: 2, tap: 1, units: 1 }, { ack: 2, tap: 0, units: 1 }, { ack: 2, tap: 0, units: 0 }, { ack: 1, tap: 0, units: 1 },
   { ack: 1, tap: 0, units: 0 }, { ack: 0, tap: 0, units: 1 }, { ack: 0, tap: 0, units: 0 }];
 
@@ -514,6 +516,13 @@ export function note(places, req, today, made = answer(places, req, today)) {
   const others = TOWNS.filter((t) => !towns.includes(t) && places.some((p) => p.town === t && fits(p, req.care)));
   const where = all ? "the 17 towns this guide covers" : towns.length <= 3 ? join(towns) : `the ${num(towns.length)} towns you chose`;
   const medicaid = n > 0 && pays.includes("medicaid") && secs.some((s) => s.h === "Paying" && (s.lines || []).some((l) => /^Medicaid\. In Illinois it does not pay in a licensed assisted living place\./.test(l)));
+  /* THE NOTE, VERSION 3, MEDICAID WITH OWN FUNDS OR INSURANCE (31 Dec 2026, ACQ-2091, key help-note-medicaid-with-own-funds-20261231):
+     when Medicaid is named together with own funds or long-term care insurance and a range is given, the note keeps the
+     ordinary finding for the range, then ONE sentence on Medicaid, then the Medicaid question; the short acknowledgment
+     keeps it within NOTE_WORDS.flex. Medicaid alone (or with no range) keeps the form where its fact stands first, and so
+     does a note whose ordinary finding with the Medicaid sentence would be over NOTE_WORDS.flex even in the short form. */
+  let mixed = medicaid && (pays.includes("own") || pays.includes("ltci")) && !!BUDGET[req.budget];
+  let medFirst = medicaid && !mixed;
   const body = (form) => {
     const late = req.when === "later" || req.when === "learning";
     const ack = form.ack === 0 ? "I know this search can feel overwhelming, and I'm happy to help make it easier."
@@ -545,11 +554,12 @@ export function note(places, req, today, made = answer(places, req, today)) {
       else { noPrices = true; find += " It doesn't publish a price online, so that's the first thing to ask."; }
     } else if (req.care !== "unsure" && band) {
       const inside = pick(["inside"]), below = pick(["below"]), above = pick(["above"]), aff = inside.concat(below);
-      if (aff.length && aff.length <= 3 && !medicaid && !aff.some((x) => own(x.name))) {
+      if (aff.length && aff.length <= 3 && !medFirst && !aff.some((x) => own(x.name))) {
         ds = aff.slice().sort((a, b) => a.name.localeCompare(b.name)).map(detail);
         const monthly = ds.every((d) => d.month);
-        const range = below.length && inside.length ? "within or below your range" : below.length ? "below your range" : monthly ? BANDTXT[req.budget] : "within your range";
-        find = `${cap(num(aff.length))} ${kindWord} ${com(aff.length)} ${aff.length === 1 ? "publishes a starting price" : "publish starting prices"} ${range}:`; priced = true;
+        const range = below.length && inside.length ? "within or below your range" : below.length ? "below your range" : monthly && !mixed ? BANDTXT[req.budget] : "within your range";
+        /* With Medicaid and own funds: the shorter finding of the proposal's example G (no kind of care, "within your range"). */
+        find = `${cap(num(aff.length))} ${mixed ? "" : kindWord + " "}${com(aff.length)} ${aff.length === 1 ? "publishes a starting price" : "publish starting prices"} ${range}:`; priced = true;
       } else if (aff.length) {
         const k = inside.length || below.length; priced = true;
         find = `${cap(num(k))} of the ${n} ${k === 1 ? `publishes ${an(kindWord)} ${kindWord} starting price` : `publish ${kindWord} starting prices`} ${inside.length ? "within your range" + (below.length ? `, and ${num(below.length)} below it` : "") : "below your range"}. ${aff.length === 1 ? "It's" : "They're"} marked on the attached list.`;
@@ -574,9 +584,9 @@ export function note(places, req, today, made = answer(places, req, today)) {
     }
     const tail = [];
     if (priced) tail.push("Additional fees and care costs may apply.");
-    if (n >= 2) tail.push(`I've attached ${n === 2 ? "both" : "all " + n} options for comparison${form.tap ? ", with phone numbers you can tap" : ""}.`);
+    if (n >= 2) tail.push(`I've attached ${n === 2 ? "both" : "all " + n} options${mixed ? "" : " for comparison"}${form.tap ? ", with phone numbers you can tap" : ""}.`);
     else if (n === 1) tail.push("I've attached its details.");
-    const medic = medicaid ? "One thing to know first: Illinois Medicaid doesn't pay in licensed assisted living. Its route is the Supportive Living Program, in other buildings (details attached)." : "";
+    const medic = medFirst ? "One thing to know first: Illinois Medicaid doesn't pay in licensed assisted living. Its route is the Supportive Living Program, in other buildings (details attached)." : "";
     /* THE ONE QUESTION, by what they told us; never one they have already answered (NOTE_QUESTIONS, the first row that applies). */
     const Q = NOTE_QUESTIONS;
     let ask, q;
@@ -601,12 +611,16 @@ export function note(places, req, today, made = answer(places, req, today)) {
       : [ds.length ? find.replace(/:$/, ": " + join(ds.map((d) => prose(d, form))) + ".") : find].concat(tail);
     if (medic) return { paras: [ack, medic, fact[1], ask], q, fact, bullets: 0 };
     const mid = bl.length ? find + "\n" + bl.join("\n") + (tail.length ? "\n" + tail.join(" ") : "") : [find].concat(tail).join(" ");
+    if (mixed) return { paras: [ack, mid, MEDICAID_TOO, ask], q, fact: fact.concat([MEDICAID_TOO]), bullets: bl.length };
     return { paras: [ack, mid, ask], q, fact, bullets: bl.length };
   };
   /* The fullest form inside the limit: first the line on tapping goes, then the units, then the acknowledgment shortens.
      Where even the shortest form is over the limit (a fee to state, three places to name), it is sent up to NOTE_WORDS.flex. */
   let sent = null, used = null;
-  for (const form of FORMS) { const b = body(form); if (wordCount("Hi there,\n\n" + b.paras.join("\n\n")) <= NOTE_WORDS.max) { sent = b; used = { ...form, q: b.q }; break; } }
+  /* With Medicaid and own funds: the short acknowledgment only, the unit kept while the note stays within NOTE_WORDS.flex. */
+  if (mixed) for (const form of FORMS.filter((f) => f.ack === 0)) { const b = body(form), w = wordCount("Hi there,\n\n" + b.paras.join("\n\n")); if (w <= NOTE_WORDS.flex) { sent = b; used = { ...form, q: b.q, ...(w > NOTE_WORDS.max ? { flex: w } : {}) }; break; } }
+  if (mixed && !sent) { mixed = false; medFirst = true; }
+  if (!sent) for (const form of FORMS) { const b = body(form); if (wordCount("Hi there,\n\n" + b.paras.join("\n\n")) <= NOTE_WORDS.max) { sent = b; used = { ...form, q: b.q }; break; } }
   if (!sent) { const form = FORMS[FORMS.length - 1], b = body(form), w = wordCount("Hi there,\n\n" + b.paras.join("\n\n")); if (w > NOTE_WORDS.flex) throw new Error("no form of the note stays inside " + NOTE_WORDS.flex + " words: " + w); sent = b; used = { ...form, q: b.q, flex: w }; }
   const lead = "Hi there,\n\n" + sent.paras.join("\n\n");
   const area = all ? "Evanston and the North Shore" : towns.length <= 3 ? join(towns) : `${num(towns.length)} towns`;
@@ -616,7 +630,7 @@ export function note(places, req, today, made = answer(places, req, today)) {
      speaks as a letter) and the question (the page has no one to reply to), and with what is attached to the note said
      as what stands below on the page. With no place in the towns chosen, the page's list names no other town, so the
      summary names them itself (release check of 30 Dec 2026). */
-  const summary = sent.fact.map((t) => t.replace(/^One thing to know first: /, "").replace(/\(details attached\)/, "(details below)")
+  const summary = sent.fact.map((t) => t.replace(/^One thing to know(?: first)?: /, "").replace(/\(details attached\)/, "(details below)")
     .replace(/^I've attached /, "The list below has ").replace(/, and the attached page names (that town|those towns)\.$/, `: ${join(others)}.`)
     .replace(/The attached page says/, "The list below says").replace(/is on the attached page\./, "is in the list below.").replace(/on the attached list\./, "in the list below."));
   return { subject, lead, text, leadWords: wordCount(lead), words: wordCount(text), used, file: listFile(today, req.care), day: today, groups, summary, codes: codes(req),

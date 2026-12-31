@@ -337,7 +337,9 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     if (paras[1] !== ACKS[b.used.ack](req)) no("the acknowledgment", paras[1]);
     /* the words: 50 to 80 before Warmly; over 80 only in the shortest form, where a fee or a third place is stated */
     if (b.leadWords !== A.wordCount(b.lead) || b.leadWords < A.NOTE_WORDS.min || b.leadWords > A.NOTE_WORDS.flex) no("words " + b.leadWords);
-    if (b.leadWords > A.NOTE_WORDS.max) { v3.over++; if (!b.used.flex || b.used.ack !== 0 || b.used.units || !(b.bullets === 3 || /, plus a \$/.test(b.lead))) no("over 80 words without a fee or a third place to state", b.leadWords); }
+    /* 31 Dec 2026 (ACQ-2091): Medicaid with own funds (its own sentence and the short acknowledgment) may take the note to 92. */
+    if (b.leadWords > A.NOTE_WORDS.max && /\n\nOne thing to know: /.test(b.lead)) { v3.over++; if (!b.used.flex || b.used.ack !== 0 || b.leadWords > A.NOTE_WORDS.flex) no("Medicaid with own funds over 92 or not in the short form", b.leadWords); }
+    else if (b.leadWords > A.NOTE_WORDS.max) { v3.over++; if (!b.used.flex || b.used.ack !== 0 || b.used.units || !(b.bullets === 3 || /, plus a \$/.test(b.lead))) no("over 80 words without a fee or a third place to state", b.leadWords); }
     /* exactly one question, the last paragraph, and the first row of the table that applies */
     const q = paras[paras.length - 1];
     if ((b.lead.match(/\?/g) || []).length !== 1 || !q.includes("?") || q !== b.question) no("not one question at the end");
@@ -434,13 +436,27 @@ check("due by the end of the next working day, weekends and holidays skipped", F
   {
     /* The ways of paying the 960 do not vary (they ask "not sure"): the same checks with each other way, where Medicaid
        and VA benefits or long-term care insurance change the question or the facts that stand first. */
-    let pn = 0; const pBad = [];
+    let pn = 0, mixedSeen = 0; const pBad = [];
+    /* The amounts the ordinary note (own funds alone) states, and the same for the form with Medicaid: the finding is the same one. */
+    const dollars = (t) => [...t.replace(/ (?:under \$[\d,]+|between \$[\d,]+ and \$[\d,]+) a month/g, "").matchAll(/\$[\d,]+/g)].map((m) => m[0]);
+    const ordinaryFinding = (req) => A.note(T, { ...req, pay: req.pay.filter((x) => x !== "medicaid") }, day).lead.split("\n\n").slice(2, -1).join("\n\n");
     for (const pay of [["own"], ["va"], ["ltci"], ["medicaid"], ["medicaid", "own"]]) for (const care of Object.keys(A.CARE)) for (const towns of townSets) for (const when of Object.keys(A.WHEN)) for (const budget of Object.keys(A.BUDGET)) {
       const req = { care, towns, when, budget, pay, followUp: false }, id = `${pay.join("+")}/${care}/${towns.length}/${when}/${budget}`;
       let made, b; try { made = A.answer(T, req, day); b = A.note(T, req, day, made); } catch (e) { pBad.push("build " + id + " " + e.message); continue; }
       pn++; noteV3(b, made, req, id, pBad);
-      if (made.count && pay.includes("medicaid") && (b.bullets || !/^Hi there,\n\n[^\n]+\n\nOne thing to know first: Illinois Medicaid doesn't pay in licensed assisted living\./.test(b.lead) || /\$/.test(b.lead))) pBad.push("Medicaid: its fact first, no place named, no price summed up " + id);
+      /* 31 Dec 2026 (ACQ-2091): Medicaid with own funds and a range keeps the ordinary finding, then the one sentence on
+         Medicaid, then the Medicaid question, with the short acknowledgment, within 92 words; where that would be over 92
+         (or with Medicaid alone, or no range) the fact stands first as before. */
+      const mixedForm = /\n\nOne thing to know: /.test(b.lead);
+      if (mixedForm) {
+        const ps = b.lead.split("\n\n");
+        if (!(pay.includes("own") && A.BUDGET[budget]) || ps.length !== 5 || ps[1] !== "I know this search can feel overwhelming, and I'm happy to help make it easier." || ps[3] !== A.MEDICAID_TOO || ps[4] !== QS.medicaid[0] || b.leadWords > A.NOTE_WORDS.flex
+          || JSON.stringify(dollars(ps[2])) !== JSON.stringify(dollars(ordinaryFinding(req))) || !/(Additional fees and care costs may apply\. )?I've attached (both|all \d+) options\.$|I've attached its details\.$/.test(ps[2]))
+          pBad.push("Medicaid with own funds: ordinary finding, one sentence, the Medicaid question " + id + ": " + JSON.stringify(ps[2]));
+        mixedSeen++;
+      } else if (made.count && pay.includes("medicaid") && (b.bullets || !/^Hi there,\n\n[^\n]+\n\nOne thing to know first: Illinois Medicaid doesn't pay in licensed assisted living\./.test(b.lead) || /\$/.test(b.lead))) pBad.push("Medicaid: its fact first, no place named, no price summed up " + id);
     }
+    check("Medicaid with own funds and a range (ACQ-2091): the ordinary finding, then one sentence on Medicaid, then its question, in the short form", mixedSeen > 0, mixedSeen + " in that form");
     check("the note (version 3) with each way of paying (2,400 more): Medicaid's fact first and no place named; VA or insurance in the question", pn === 2400 && pBad.length === 0, `${pn} built; ` + pBad.slice(0, 3).join(" | "));
   }
   {
@@ -487,8 +503,10 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     D: [78, "Subject: Your assisted living or memory care list: 5 communities in Evanston, Skokie and Wilmette\n\nHi there,\n\nI know it's hard to search before you know which kind of care fits. I'm happy to help make that easier.\n\nPublished starting prices begin at $7,575 for assisted living and $10,995 for memory care (neither stated as monthly); three of the 5 don't publish one. Additional fees and care costs may apply. I've attached all 5 options for comparison.\n\nWould it help to walk through which level of care fits, or to compare costs first?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
     E: [77, "Subject: Your assisted living list: 19 communities in Evanston and the North Shore\n\nHi there,\n\nLooking into assisted living ahead of time gives you room to compare, and I'm happy to help make that search easier.\n\nEight of the 19 publish assisted living starting prices, from $4,800 to $7,875; the others you'll need to ask. Additional fees and care costs may apply. I've attached all 19 options for comparison, with phone numbers you can tap.\n\nWhat's most important to your family right now — location, affordability, or the level of care?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
     F: [78, "Subject: Your assisted living list: 4 communities in Evanston, Skokie and Wilmette\n\nHi there,\n\nI know finding the right assisted living community for someone you love can feel overwhelming. I'm happy to help make that search easier.\n\nOne thing to know first: Illinois Medicaid doesn't pay in licensed assisted living. Its route is the Supportive Living Program, in other buildings (details attached).\n\nI've attached all 4 options with their published starting prices.\n\nWould it help to see how the Supportive Living Program works, or are you comparing private-pay options too?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
+    /* 31 Dec 2026 (ACQ-2091): example G, Medicaid named together with own funds, from the live records. */
+    G: [87, "Subject: Your assisted living list: 6 communities in Evanston and Morton Grove\n\nHi there,\n\nI know this search can feel overwhelming, and I'm happy to help make it easier.\n\nOne community publishes a starting price within your range:\n- Montclair, Morton Grove — $4,800/month (studio), plus a $5,500 community fee\nAdditional fees and care costs may apply. I've attached all 6 options.\n\nOne thing to know: Illinois Medicaid doesn't pay in licensed assisted living; its route is the Supportive Living Program (details attached).\n\nWould it help to see how the Supportive Living Program works, or are you comparing private-pay options too?\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide"],
     };
-    const REQ = { A: { care: "assisted", towns: A.TOWNS, when: "now", budget: "u5", pay: ["own"] }, B: { care: "assisted", towns: ["Northbrook"], when: "soon", budget: "5to7", pay: ["own"] },
+    const REQ = { G: { care: "assisted", towns: ["Evanston", "Morton Grove"], when: "soon", budget: "u5", pay: ["medicaid", "own"] }, A: { care: "assisted", towns: A.TOWNS, when: "now", budget: "u5", pay: ["own"] }, B: { care: "assisted", towns: ["Northbrook"], when: "soon", budget: "5to7", pay: ["own"] },
       C: { care: "memory", towns: A.TOWNS, when: "soon", budget: "u5", pay: ["own"] }, D: { care: "unsure", towns: ["Evanston", "Skokie", "Wilmette"], when: "soon", budget: "unsure", pay: ["own"] },
       E: { care: "assisted", towns: A.TOWNS, when: "learning", budget: "unsure", pay: ["own"] }, F: { care: "assisted", towns: ["Evanston", "Skokie", "Wilmette"], when: "soon", budget: "5to7", pay: ["medicaid"] } };
     const off = [];
@@ -496,7 +514,7 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       const b = A.note(T, { ...REQ[k], followUp: false }, day), got = "Subject: " + b.subject + "\n\n" + b.lead + "\n\nWarmly,\n" + b.sign.join("\n");
       if (got !== want || b.leadWords !== w) off.push(k + " (" + b.leadWords + " words): " + (got.split("\n").find((l, i) => l !== want.split("\n")[i]) || ""));
     }
-    check("the note (version 3): the six examples of the proposal come out word for word, with their word counts", off.length === 0, off.join(" | "));
+    check("the note (version 3): the seven examples of the proposal come out word for word, with their word counts", off.length === 0, off.join(" | "));
   }
   {
     /* The later message (version 3, the proposal's draft): built from the request, one question, never a second message. */
