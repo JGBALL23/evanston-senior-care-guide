@@ -383,7 +383,7 @@ const num = (n) => (n <= 12 ? NUM[n] : String(n));
 /* A word holds a letter or a digit: a dash or a bullet mark standing alone is not a word (version 3). */
 export const wordCount = (t) => t.trim().split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
 /* The words of the note before "Warmly" (version 3, 30 Dec 2026): flex only where even the shortest form is over max. */
-export const NOTE_WORDS = { min: 50, max: 80, flex: 92 };
+export const NOTE_WORDS = { min: 50, max: 80, flex: 92, mixed: 100 };
 const an = (w) => (/^[aeiou]/i.test(w || "") ? "an" : "a");
 export const TRUST = "Nothing here is a recommendation, no place pays to be listed, and your request was passed to no community.";
 /* THE INVITATION (30 Dec 2026, task ACQ-2070; the owner's own words of that day, kept in the private table). It is an
@@ -474,7 +474,8 @@ const UNITS = ["studio", "one bedroom", "shared suite", "shared room", "shared s
 const BANDTXT = { u5: "under $5,000 a month", "5to7": "between $5,000 and $7,500 a month", "7to10": "between $7,500 and $10,000 a month", o10: "over $10,000 a month" };
 /* The forms of the note, fullest first (the ladder). */
 /* The one sentence on Medicaid when it is named together with own funds or long-term care insurance (ACQ-2091). */
-export const MEDICAID_TOO = "One thing to know: Illinois Medicaid doesn't pay in licensed assisted living; its route is the Supportive Living Program (details attached).";
+/* The shorter wording of 31 Dec 2026 (ACQ-2094, step b): 14 words in place of 22; nothing else reworded. */
+export const MEDICAID_TOO = "One thing to know: Illinois Medicaid doesn't pay in licensed assisted living (details attached).";
 const FORMS = [{ ack: 2, tap: 1, units: 1 }, { ack: 2, tap: 0, units: 1 }, { ack: 2, tap: 0, units: 0 }, { ack: 1, tap: 0, units: 1 },
   { ack: 1, tap: 0, units: 0 }, { ack: 0, tap: 0, units: 1 }, { ack: 0, tap: 0, units: 0 }];
 
@@ -521,9 +522,13 @@ export function note(places, req, today, made = answer(places, req, today)) {
      ordinary finding for the range, then ONE sentence on Medicaid, then the Medicaid question; the short acknowledgment
      keeps it within NOTE_WORDS.flex. Medicaid alone (or with no range) keeps the form where its fact stands first, and so
      does a note whose ordinary finding with the Medicaid sentence would be over NOTE_WORDS.flex even in the short form. */
+  /* THE MIXED FORM, VERSION 3 (31 Dec 2026, ACQ-2094, key help-note-mixed-form-decision-20261231): (b) the shorter Medicaid
+     sentence; (a) the limit for this form only is NOTE_WORDS.mixed (100) words before "Warmly"; (a2) a note still over it
+     names no place: the finding takes the count form and the rest stays; (c) only a note over the limit even in the count
+     form takes the Medicaid-first form. The rules for naming a place are unchanged. */
   let mixed = medicaid && (pays.includes("own") || pays.includes("ltci")) && !!BUDGET[req.budget];
   let medFirst = medicaid && !mixed;
-  const body = (form) => {
+  const body = (form, countOnly = false) => {
     const late = req.when === "later" || req.when === "learning";
     const ack = form.ack === 0 ? "I know this search can feel overwhelming, and I'm happy to help make it easier."
       : form.ack === 1 ? "I know finding the right community for someone you love can feel overwhelming. I'm happy to help make that search easier."
@@ -554,7 +559,11 @@ export function note(places, req, today, made = answer(places, req, today)) {
       else { noPrices = true; find += " It doesn't publish a price online, so that's the first thing to ask."; }
     } else if (req.care !== "unsure" && band) {
       const inside = pick(["inside"]), below = pick(["below"]), above = pick(["above"]), aff = inside.concat(below);
-      if (aff.length && aff.length <= 3 && !medFirst && !aff.some((x) => own(x.name))) {
+      if (aff.length && aff.length <= 3 && !medFirst && !aff.some((x) => own(x.name)) && countOnly) {
+        /* (a2) The count form of the mixed note: the same places, no name, no amount. */
+        const range = below.length && inside.length ? "within or below your range" : below.length ? "below your range" : "within your range";
+        find = `${cap(num(aff.length))} ${com(aff.length)} ${aff.length === 1 ? "publishes a starting price" : "publish a starting price"} ${range}; ${aff.length === 1 ? "it is" : "they are"} marked in the attached list.`; priced = true;
+      } else if (aff.length && aff.length <= 3 && !medFirst && !aff.some((x) => own(x.name))) {
         ds = aff.slice().sort((a, b) => a.name.localeCompare(b.name)).map(detail);
         const monthly = ds.every((d) => d.month);
         const range = below.length && inside.length ? "within or below your range" : below.length ? "below your range" : monthly && !mixed ? BANDTXT[req.budget] : "within your range";
@@ -618,10 +627,13 @@ export function note(places, req, today, made = answer(places, req, today)) {
      Where even the shortest form is over the limit (a fee to state, three places to name), it is sent up to NOTE_WORDS.flex. */
   let sent = null, used = null;
   /* With Medicaid and own funds: the short acknowledgment only, the unit kept while the note stays within NOTE_WORDS.flex. */
-  if (mixed) for (const form of FORMS.filter((f) => f.ack === 0)) { const b = body(form), w = wordCount("Hi there,\n\n" + b.paras.join("\n\n")); if (w <= NOTE_WORDS.flex) { sent = b; used = { ...form, q: b.q, ...(w > NOTE_WORDS.max ? { flex: w } : {}) }; break; } }
+  /* The words of the shortest mixed form tried at each step (named, count), kept with a fallback so the tests can see why. */
+  const mixedOver = [];
+  if (mixed) for (const countOnly of [false, true]) { let w = 0; for (const form of FORMS.filter((f) => f.ack === 0)) { const b = body(form, countOnly); w = wordCount("Hi there,\n\n" + b.paras.join("\n\n")); if (w <= NOTE_WORDS.mixed) { sent = b; used = { ...form, q: b.q, ...(countOnly ? { count: 1 } : {}), ...(w > NOTE_WORDS.max ? { flex: w } : {}) }; break; } } if (sent) break; mixedOver.push(w); }
   if (mixed && !sent) { mixed = false; medFirst = true; }
   if (!sent) for (const form of FORMS) { const b = body(form); if (wordCount("Hi there,\n\n" + b.paras.join("\n\n")) <= NOTE_WORDS.max) { sent = b; used = { ...form, q: b.q }; break; } }
   if (!sent) { const form = FORMS[FORMS.length - 1], b = body(form), w = wordCount("Hi there,\n\n" + b.paras.join("\n\n")); if (w > NOTE_WORDS.flex) throw new Error("no form of the note stays inside " + NOTE_WORDS.flex + " words: " + w); sent = b; used = { ...form, q: b.q, flex: w }; }
+  if (mixedOver.length) used = { ...used, mixedOver };
   const lead = "Hi there,\n\n" + sent.paras.join("\n\n");
   const area = all ? "Evanston and the North Shore" : towns.length <= 3 ? join(towns) : `${num(towns.length)} towns`;
   const subject = n ? `Your ${CARE[req.care]} list: ${n} ${n === 1 ? "community" : "communities"} in ${area}` : `Your ${CARE[req.care]} request for ${all ? area : join(towns)}`;
@@ -632,7 +644,7 @@ export function note(places, req, today, made = answer(places, req, today)) {
      summary names them itself (release check of 30 Dec 2026). */
   const summary = sent.fact.map((t) => t.replace(/^One thing to know(?: first)?: /, "").replace(/\(details attached\)/, "(details below)")
     .replace(/^I've attached /, "The list below has ").replace(/, and the attached page names (that town|those towns)\.$/, `: ${join(others)}.`)
-    .replace(/The attached page says/, "The list below says").replace(/is on the attached page\./, "is in the list below.").replace(/on the attached list\./, "in the list below."));
+    .replace(/The attached page says/, "The list below says").replace(/is on the attached page\./, "is in the list below.").replace(/(?:on|in) the attached list\./, "in the list below."));
   return { subject, lead, text, leadWords: wordCount(lead), words: wordCount(text), used, file: listFile(today, req.care), day: today, groups, summary, codes: codes(req),
     sign, fine, reply, trust: TRUST, listed, placeTowns: [...new Set(listed.map((p) => p.town))], question: sent.paras[sent.paras.length - 1],
     bullets: sent.bullets, followUp: followUpText(req, n) };
