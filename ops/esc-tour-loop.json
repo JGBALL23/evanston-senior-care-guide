@@ -54167,6 +54167,48 @@
    },
    "done_utc": "2026-12-31T16:19Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-2099",
+   "task": "EXPERIMENT: size the Chicago far north side for the request page. Count, from the State's own licence lookup (IDPH) and the City of Chicago's assisted living / shared housing listing, the licensed assisted living and shared housing places in ZIPs 60626, 60645, 60659, 60660 and 60640 (Rogers Park, West Ridge, Edgewater), with each one's licence status; then a verdict: build an 18th area for /help/ (a review PR on main with the records, under the same rules as the 17 towns) or drop with the count.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "markets:chicago-far-north-help-area",
+   "evidence": "ops/cloud.json scoreboard.help_by_source (31 Dec): 2 of the 3 families counted so far came through the Rogers Park group post fb-rp-1230; /help/ covers 17 suburbs only (read 31 Dec); the guide already has a live Rogers Park/West Ridge who-to-call page and two Chicago venues (Rogers Park News, Edgewater News). City listing found 31 Dec: chicago.gov senior services, Assisted Living Information.",
+   "expected_tour_acquisition_value": "If those families look within their own neighbourhood, a request page that lists only suburbs answers them less well than it answers a Wilmette family; an area of their own makes the post that brought most families more useful.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the count per ZIP with sources read that day, and a build-or-drop verdict recorded in the ledger",
+   "experiment": {
+    "hypothesis": "Families reached through Chicago north-side groups are under-served by a request page limited to 17 suburbs, and adding their neighbourhoods raises requests per post there.",
+    "evidence": "2 of 3 families from fb-rp-1230 (counts only; what towns they chose is not read here)",
+    "test": "count the licensed places; if 3 or more, build the area as a review PR; then compare requests per Chicago-group post before and after it is live",
+    "metric": "saved requests per Chicago-group post (scoreboard.help_by_source)",
+    "read_when": "after two Chicago-group posts with the area live",
+    "stop_rule": "fewer than 3 licensed places in those ZIPs, or no request from two posts with the area live",
+    "scale_rule": "a request from each of two posts with the area live justifies one Chicago group a week; the pace of posts is held by the supervising session"
+   },
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-31T16:21Z",
+   "result": "Counted from the State's facility lookup (llcs.dph.illinois.gov, Assisted Living/Shared Housing, 625 of 658 records read 31 Dec in a headless browser): 24 Chicago addresses; Rogers Park and West Ridge 0, Edgewater 1 (2 with one on Foster Avenue at the Uptown edge). The City's listing page answered 403. Verdict DROP under the stop rule (fewer than 3): an 18th area would list one or two places; Evanston, adjacent and already in /help/, is where Rogers Park families' nearest licensed places are. Ledger CHICAGO-FAR-NORTH-HELP-AREA with what would reopen it.",
+   "verdicts": [
+    {
+     "target": "Chicago far north side as a /help/ area",
+     "verdict": "drop",
+     "why": "0 licensed places in Rogers Park and West Ridge, 1 to 2 in Edgewater (State lookup, 31 Dec)"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ops/strategy/LEDGER.json CHICAGO-FAR-NORTH-HELP-AREA"
+   },
+   "done_utc": "2026-12-31T16:27Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -54177,7 +54219,7 @@
   "picked": "none (ACQ-2080 waits on #621 merge, open at 15:27Z)",
   "why": "Worked: search-demand lab look on the 30 Dec read, nothing uncovered; #621 still open so ACQ-2080 cannot start; stopped: no-worthwhile-work; resume: #621 merge, 1 Jan 14:00Z or a newer Search Console read"
  },
- "last_verified_action": "ACQ-2098 done 2026-12-31T16:19Z: fb-res-lsb-c-MMDD ready for the six-town group (opening C, not before 7 Jan 15:38Z), 109 words; disclosure_check fb PASS; similarity_guard 0 held against 96 te…",
+ "last_verified_action": "ACQ-2099 done 2026-12-31T16:27Z: Counted from the State's facility lookup (llcs.dph.illinois.gov, Assisted Living/Shared Housing, 625 of 658 records read 31 Dec in a headless browser): 24 Chic…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55300,7 +55342,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc91rKUrbDuG2UzHVd",
-   "utc": "2026-12-31T16:19Z",
+   "utc": "2026-12-31T16:27Z",
    "since_utc": "2026-12-31T15:45Z",
    "stock_ready_start": 123,
    "deliverables": [
@@ -55308,13 +55350,14 @@
     "post_text:ops/proposals/group-texts-new-venues-2026-12-31.md",
     "verification:ops/reviews/help-note-medicaid-with-own-funds.md",
     "publish_pr:PR #623",
-    "post_text:ops/proposals/group-texts-new-venues-2026-12-31.md"
+    "post_text:ops/proposals/group-texts-new-venues-2026-12-31.md",
+    "verdict:ops/strategy/LEDGER.json CHICAGO-FAR-NORTH-HELP-AREA"
    ],
    "time_s": {
-    "tasks": 2042,
+    "tasks": 2502,
     "planning": 45
    },
-   "mark_utc": "2026-12-31T16:19:47Z",
+   "mark_utc": "2026-12-31T16:27:27Z",
    "productive_min": 7
   },
   "monitor": {
