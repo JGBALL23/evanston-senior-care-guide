@@ -50,6 +50,7 @@ P.S. If you would rather I not write again, reply no.
 
 Subject: Your Lawyer Referral Service on our legal-help page
 
+```
 Hello,
 
 My free guide helps families near Evanston find senior living, by kind of care, and answer the questions that come with it. It has a new page on free and low-cost legal help for an older parent in Cook County. On the Lawyer Referral Service it says:
@@ -66,6 +67,7 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+```
 
 
 ## Illinois Legal Aid Online (em-1228lh04)
