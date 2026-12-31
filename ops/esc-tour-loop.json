@@ -55150,25 +55150,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtUzJaXNYz5dLyRPX",
-   "utc": "2026-12-31T12:40Z",
+   "utc": "2026-12-31T12:41Z",
    "since_utc": "2026-12-31T12:11Z",
    "stock_ready_start": 112,
    "time_s": {
     "tasks": 275,
     "stock": 1383,
-    "planning": 136
+    "planning": 136,
+    "lab: nothing found": 52
    },
-   "mark_utc": "2026-12-31T12:40:54Z",
+   "mark_utc": "2026-12-31T12:41:46Z",
    "stock_ready_last": 116,
    "deliverables": [
     "stock:financial and tax +4 (ready 116 of 384)",
     "email_draft:ops/proposals/help-first-advisers-2026-12-31.md"
    ],
-   "productive_min": 2,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-31T12:40Z"
-   }
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-31T08:58Z"
@@ -90728,10 +90725,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-30T17:54Z",
-     "run": "cse_014eaiSeKt1nUHtH2U3LegsS",
+     "last_utc": "2026-12-31T12:41Z",
+     "run": "cse_014eaiSbtUzJaXNYz5dLyRPX",
      "project": null,
-     "result": "Experiments lens, 30 Dec 2026 18:0xZ. Read ops/experiments.md X01-X18 for any test whose read date has come or whose number moved. None due today: X03 reads 31 Dec (28 days of g-* assessment starts), X09's stop date is 31 Dec, X06 reads 4 Jan, X16 25 Jan, X17 and X18 15 Jan; X04, X05, X11, X13, X14 read on Search Console, and the latest stored read (26 Dec, period to 22 Dec) is the one they were already read against; the next read needs a period ending after 27 Dec. Same-hour checks this session: live crawl clean (224 sitemap URLs and 256 internal targets 200, /llms.txt 200), so nothing on th…",
+     "result": "Lens experiments, 31 Dec 2026 (cse_014eaiSbtUzJaXNYz5dLyRPX). TEST READ: the form test of follow-ups that bring the request page (ACQ-2023, T1, sent 30 Dec 15:48-16:01Z). Both mailboxes searched 31 Dec for answers from the 29 domains of the 26 shipped follow-ups (counts only). LONG FORM ('as-written': what the page does, the tagged link, 'Nothing is needed back'): 8 shipped, 2 acted (1 request through /help/ from a financial firm's domain, 1 reply from a person after two openings, inviting a meeting: owner's time). SHORT-QUESTION FORM: 18 shipped, 0 acted. FACT: 2/8 vs 0/18 (Fisher one-sided …",
      "marker": null
     },
     "local-seo": {
@@ -90799,6 +90796,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-31T12:41Z",
+     "run": "cse_014eaiSbtUzJaXNYz5dLyRPX",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens experiments, 31 Dec 2026 (cse_014eaiSbtUzJaXNYz5dLyRPX). TEST READ: the form test of follow-ups that bring the request page (ACQ-2023, T1, sent 30 Dec 15:48-16:01Z). Both mailboxes searched 31 Dec for answers from the 29 domains of the 26 shipped follow-ups (counts only). LONG FORM ('as-written': what the page does, the tagged link, 'Nothing is needed back'): 8 shipped, 2 acted (1 request through /help/ from a financial firm's domain, 1 reply from a person after two openings, inviting a meeting: owner's time). SHORT-QUESTION FORM: 18 shipped, 0 acted. FACT: 2/8 vs 0/18 (Fisher one-sided p about 0.08); HYPOTHESIS: the long form works better for professionals because it says what the page does for their clients; caveat: both results are in one class (financial and tax, 2 of 5 there vs 0 of 5 short), so class and form are not separated. DECISION: change one thing, not stop: every NEW follow-up or first email that brings /help/ is written in the long form from today (ACQ-2092's four first emails already are); the 63 ready short-question items go as dated so the test can still be read (they are the comparison arm, and rewriting each by hand is the operator's time against weak evidence). NEXT READ: Mon 11 Jan 2027, the answers and /help/ requests by tag of everything sent 30 Dec to 8 Jan in each form; STOP RULE: if the long form has brought nothing outside financial firms by then, the advantage is the class, not the form; SCALE RULE: if it holds in a second class, the ready short items of that class are rewritten in the long form. Written into ops/operator/NEXT.md (UPDATE 31 Dec) as the email order."
+    },
     {
      "utc": "2026-12-31T03:28Z",
      "run": "cse_014eaiSbC96Z4qe1dkuYgasX",
@@ -91519,20 +91528,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens model, 28 Dec 2026. A compliance gap the private table marked unread: one real-estate rule on referral fees (68 Ill. Adm. Code 1450.780) read on a secondary host (Cornell LII, read 28 Dec 2026; ilga.gov answers 403 to this session), and searches of 210 ILCS 9 and 77 Ill. Adm. Code 295 for a referral-fee clause (none found, not conclusive). Result written in the private table, row recOCpWepyJ0DyJRG (Evidence and Next step): one question for the attorney narrowed and one variant ruled out on the rule's own words. Nothing built in the repository; no site change; every decision stays with the owner."
-    },
-    {
-     "utc": "2026-12-28T18:45Z",
-     "run": "cse_014eaiSaf8nSnPJ5pMeFe3Er",
-     "lens": "operations",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/improve/proposals/2026-12-28-do-due-within-grace-before-close.md"
-     ],
-     "beyond_cadence": false,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lab, lens operations, 28 Dec 2026 (cse_014eaiSaf8nSnPJ5pMeFe3Er). Yesterday's change judged: the stock_check.py section() fix of 27 Dec is kept; run today over the stock it reads 60 texts, 0 problems (one text not found, nl-host). Costliest habit of the last day, from controller/sessions: a session closes no-worthwhile-work minutes before its own next_due_utc, and the timer starts a whole new session for that one item. 28 Dec: closes at 15:47Z, 16:40Z, 17:06Z, 18:20Z were followed by starts at 16:12Z, 16:57Z, 17:27Z, 18:41Z with 4, 5, 23 and about 5 productive minutes; this session came for one sweep (demand-questions, +0) and was offered all eight lanes again, planned +0 at 18:11-18:16Z with no new input. The fix lies in the helper's close, so it is proposed, not built: ops/improve/proposals/2026-12-28-do-due-within-grace-before-close.md (exit 6 at a no-work close when an item falls due inside grace_minutes; adds no wait or cap, moves work earlier). Number to move: starts within 30 minutes of a no-work close that produce under 10 productive minutes (3 of 4 on 28 Dec)."
     }
    ],
    "lenses": [
@@ -91703,9 +91698,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
+    "empty_streak": 4,
     "empty_minutes": 2,
-    "last_utc": "2026-12-31T03:28Z",
+    "last_utc": "2026-12-31T12:41Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
