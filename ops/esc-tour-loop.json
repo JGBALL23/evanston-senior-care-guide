@@ -55778,17 +55778,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeJ8MJfD7uYUeRqBSR",
-   "utc": "2027-01-01T23:57Z",
+   "utc": "2027-01-01T23:59Z",
    "since_utc": "2027-01-01T23:52Z",
    "stock_ready_start": 168,
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
     "pr:#630"
    ],
    "time_s": {
-    "tasks": 337
+    "tasks": 337,
+    "planning": 131
    },
-   "mark_utc": "2027-01-01T23:57:37Z"
+   "mark_utc": "2027-01-01T23:59:48Z"
   },
   "monitor": {
    "last_utc": "2027-01-01T21:14Z"
@@ -71925,9 +71926,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2027-01-01T12:16Z",
-    "next_check_utc": "2027-01-02T00:16Z",
-    "last_result": "1 Jan: the only publish-ready draft not on main (licensed-assisted-living-near-evanston-idph-list) is already in open publish batch #384; no other page on drafts qualifies.",
+    "last_checked_utc": "2027-01-01T23:59Z",
+    "next_check_utc": "2027-01-02T11:59Z",
+    "last_result": "2 Jan 00:0x: the only publish-ready draft not on main (licensed-assisted-living-near-evanston-idph-list; packet verdict publish-ready) is in open publish batch #384 (gh api: open). The last build-guides.py commit on drafts is 522b3ef of 27 Dec, which touched another guide, so the page is unchanged …",
     "last_added": 0
    },
    {
@@ -71940,9 +71941,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2027-01-01T12:16Z",
-    "next_check_utc": "2027-01-02T00:16Z",
-    "last_result": "1 Jan: slugs in build-guides.py, drafts 109 vs main 188: one draft not on main (licensed-assisted-living-near-evanston-idph-list), and it has a packet (ops/reviews, verdict publish-ready). Nothing to review.",
+    "last_checked_utc": "2027-01-01T23:59Z",
+    "next_check_utc": "2027-01-02T11:59Z",
+    "last_result": "2 Jan 00:0x: build-guides.py on drafts has 109 slugs and on main 188. Only licensed-assisted-living-near-evanston-idph-list is on drafts and not on main, and it has a packet in ops/reviews. Nothing to review.",
     "last_added": 0
    },
    {
@@ -72114,6 +72115,8 @@
    }
   ],
   "sweep_log": [
+   "2027-01-01T23:59Z publish-ready +0: 2 Jan 00:0x: the only publish-ready draft not on main (licensed-assisted-living-near-evanston-idph-list; packet verdict publish-ready) is in open publish batch…",
+   "2027-01-01T23:59Z draft-review +0: 2 Jan 00:0x: build-guides.py on drafts has 109 slugs and on main 188. Only licensed-assisted-living-near-evanston-idph-list is on drafts and not on main, and i…",
    "2027-01-01T19:58Z demand-questions +0: 1 Jan 20:1xZ: checked the Illinois laws effective 1 Jan 2027 (HB4517 cameras in assisted living; HB3392 admission assessment; PA 104-0509 closure notice; PA 10…",
    "2027-01-01T19:57Z search-console +0: 1 Jan 20:0xZ: this launch's payload carries the Make read 2026-12-30T18:41Z (period 30 Nov-27 Dec), the same read on file in cloud.json scoreboard.search_conso…",
    "2027-01-01T16:34Z seasonal +0: 1 Jan 2027: moments to 15 Feb against main 5c74395 and the queue. New-year figures: live Medicare pages already carry 2026 and 2027 Part A/B deductibles (grep …",
@@ -72171,9 +72174,7 @@
    "2026-12-27T23:58Z live-accuracy +0: 27 Dec 23:5xZ: main moved 5bf4b33 -> 9bf983b (#576): build-guides.py diff (56 changed lines) adds the emailed-question line and its privacy wording; no figure,…",
    "2026-12-27T23:58Z publish-ready +0: 27 Dec 23:5xZ: of the 20 drafts not on main, 19 are on the publish batch branch (ACQ-1890, head ab6dfcf, 26 pages with the two built there today); the 20th sta…",
    "2026-12-27T23:58Z draft-review +0: 27 Dec 23:5xZ: drafts head 522b3ef; 20 guides on drafts not on main, every one with a packet in ops/reviews/. Nothing to review.",
-   "2026-12-27T23:05Z channel-yield +0: 27 Dec 23:1xZ: outcomes 21-27 Dec: 64 qualified visitors (search 11, facebook 6, referral 0, other 47), 0 tour-form views, 0 assessment starts, 0 inquiries; 3 …",
-   "2026-12-27T18:56Z demand-questions +0: 27 Dec: answered by build order 3 (ACQ-1869; research/rule-question-build-order-3.md on drafts). 46 web searches on the questions families ask next after the p…",
-   "2026-12-27T18:27Z search-console +0: 27 Dec 18:3xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read used on 25 and 26 Dec; the newest on fi…"
+   "2026-12-27T23:05Z channel-yield +0: 27 Dec 23:1xZ: outcomes 21-27 Dec: 64 qualified visitors (search 11, facebook 6, referral 0, other 47), 0 tour-form views, 0 assessment starts, 0 inquiries; 3 …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
