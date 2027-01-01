@@ -58,6 +58,7 @@ export const LIMITS = { places: [2, 5], points: [1, 4] };
 
 const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const val = (p, k) => ((p.lines.find((l) => l.k === k) || {}).v || "");
+const tel = (v) => "tel:+1" + v.replace(/\D/g, "");
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const short = (d) => d.replace(/^([A-Z][a-z]{2})[a-z]* /, "$1 ");
 const usDate = (d) => { const m = String(d).match(/^(\d{1,2}) ([A-Z][a-z]+) (\d{4})$/); return m ? `${m[2]} ${+m[1]}, ${m[3]}` : d; };
@@ -139,7 +140,9 @@ export function html(s, opt = {}) {
   const { b, cols, rows } = s, req = b.req;
   const discUrl = (s.disc.match(/(https:\S+)$/) || [])[1];
   const discHtml = esc(s.disc.replace(/ Full disclosure: https:\S+$/, "")) + (s.sister ? " " + esc(s.sister) : "") + (discUrl ? ` <a href="${discUrl}">Full disclosure</a>.` : "");
-  const td = (r, c, i) => `<td data-place="${esc(cols[i].name)}">${c ? c.map((t, j) => `<span class="${j ? "s" : "m"}">${esc(t)}</span>`).join("") : `<span class="m na">${NOT_PUBLISHED}</span><span class="s">${esc(ASK[r.k])}</span>`}</td>`;
+  /* The phone number is a tel: link, as on the list (ACQ-2073). */
+  const value = (r, t, i) => (r.k === "contact" && t === val(cols[i], "Phone") && /\d/.test(t) ? `<a href="${tel(t)}">${esc(t)}</a>` : esc(t));
+  const td = (r, c, i) => `<td data-place="${esc(cols[i].name)}">${c ? c.map((t, j) => `<span class="${j ? "s" : "m"}">${value(r, t, i)}</span>`).join("") : `<span class="m na">${NOT_PUBLISHED}</span><span class="s">${esc(ASK[r.k])}</span>`}</td>`;
   const head = `<tr><th scope="col" class="pt">Point</th>${cols.map((p) => `<th scope="col"><span class="nm">${esc(p.name)}</span><span class="tw">${esc(p.town)}</span></th>`).join("")}</tr>`;
   const body = rows.map((r) => `<tr><th scope="row" class="pt">${esc(r.label)}</th>${r.cells.map((c, i) => td(r, c, i)).join("")}</tr>`).join("");
   const css = `@page{size:Letter ${cols.length > 3 ? "landscape" : "portrait"};margin:${cols.length > 3 ? "0.7in 0.5in 0.6in" : "0.85in 0.62in 0.75in"}}
@@ -150,7 +153,7 @@ table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;ma
 thead th{background:#13324a;color:#fff;text-align:left;padding:7pt 9pt;font-size:10pt;vertical-align:bottom}thead th:first-child{border-radius:6pt 0 0 0}thead th:last-child{border-radius:0 6pt 0 0}
 .nm{display:block;font-weight:700}.tw{display:block;font-weight:400;font-size:8.8pt;opacity:.85}
 tbody th,tbody td{padding:7pt 9pt;vertical-align:top;border-bottom:1pt solid #dfe6e9;text-align:left}tbody tr:nth-child(odd) td,tbody tr:nth-child(odd) th{background:#f0f5f6}
-th.pt{width:21%;font-size:9.6pt;color:#00675f}td .m{display:block;font-weight:700}td .s{display:block;font-size:9pt;color:#405b68}td .na{color:#8a4b00}
+th.pt{width:21%;font-size:9.6pt;color:#00675f}thead th.pt{color:#fff}a{color:#00675f;font-weight:700;text-decoration:underline;text-underline-offset:2pt}td .m{display:block;font-weight:700}td .s{display:block;font-size:9pt;color:#405b68}td .na{color:#8a4b00}
 .note,.foot{font-size:9.2pt;color:#405b68;margin:0 0 5pt}
 @media print, screen and (min-width:641px){.w h1{font-size:17pt}.w .sub{font-size:9.6pt}.w .for{margin-bottom:7pt}.w th.pt{width:14%;font-size:8.8pt}.w tbody th,.w tbody td{padding:4pt 6pt}.w td .m{font-size:9.2pt}.w td .s{font-size:7.9pt;line-height:1.3}.w thead th{padding:5pt 6pt;font-size:9pt}.w .note,.w .foot{font-size:8.4pt;margin:0 0 3pt}}
 @media screen and (max-width:640px){body{padding:16px;font-size:16px}h1{font-size:26px}table,thead,tbody,tr,th,td{display:block;width:auto}thead{display:none}
