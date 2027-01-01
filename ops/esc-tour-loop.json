@@ -821,24 +821,6 @@
    "found_utc": "2026-12-31T10:00Z",
    "blocked_reason": "A DECISION FOR WHOEVER WROTE THE RULE (supervising session): the rule assumes the short form keeps the note within 92 words, and in about half the requests it covers it does not. The independent reader (ops/reviews/help-note-medicaid-with-own-funds.md) counted 50,208 notes with Medicaid plus own funds and a range: 25,144 take the new form exactly (example G word for word, 87 words; no defect, no named place of the same operator, summaries correct); 25,064 would run 93 to 114 words (11,768 of them at 93; 2,704 would name a place), and commit 3e4cbf1 sends them the earlier Medicaid-first form unchanged. Medicaid alone and every other way of paying: 0 differences from before over 279,360 requests each. Choose what gives way: (a) the 92-word limit for this form (e.g. 115), (b) a shorter finding wording, or (c) keep the fallback as it is. Until then #621 carries the commit as it stands (safe: the fallback is today's form).",
    "result": "Ported to the generator on the branch of PR #621 (commit 3e4cbf1): mixed form after the ordinary finding, MEDICAID_TOO sentence, Medicaid question, short acknowledgment, up to 92 words; example G added to the proposal (ops/proposals/help-note-v3-2026-12-30.md) and its reference file, and as a word-for-word test. Tests: test_find_help 129/0, test.js 862/862, check-guides 14740/0, test_help_compare 9/0. Reader (agent, fresh context): Reopened, because 49.9% of the covered notes fall back to the old form; decision above."
-  },
-  {
-   "id": "ACQ-2114",
-   "task": "THE FOUNDER LINE. Five small word changes, one pull request on current main, nothing else. (1) build-guides.py, both sentences 'Joseph Gonzales is the author and publisher of Evanston Senior Care Guide' (pages /sourcing/ and /for-organizations/): 'Joseph Gonzales is the founder and publisher of Evanston Senior Care Guide'; rebuild both pages. (2) staged/privacy.html AND _dist/privacy.html, by hand in both: 'Joseph Gonzales, the founder of this guide, runs it as his own project.' The rest of that paragraph, the affiliation sentence included, stays word for word. (3) netlify/functions/help-answer.mjs, both signatures ('sign' and followUpText): 'Joseph Gonzales' / 'Founder, Evanston Senior Care Guide'; update the tests that read the signature. CONSENT_VERSION, every disclosure, every other sentence and the per-page 'By Joseph Gonzales' lines stay as they are. Never touch #439.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "founder-line-20270101",
-   "priority": 3,
-   "status": "ready",
-   "evidence": "private row recsFy46FrwapvpJf",
-   "expected_tour_acquisition_value": "Small: families and organizations see plainly who answers for the guide.",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker",
-   "done_when": "one pull request with exactly these five places and their tests changed; all suites green",
-   "found_utc": "2027-01-01T23:51Z"
   }
  ],
  "completed": [
@@ -54624,6 +54606,32 @@
     "ref": "PR 621"
    },
    "done_utc": "2027-01-01T21:14Z"
+  },
+  {
+   "id": "ACQ-2114",
+   "task": "THE FOUNDER LINE. Five small word changes, one pull request on current main, nothing else. (1) build-guides.py, both sentences 'Joseph Gonzales is the author and publisher of Evanston Senior Care Guide' (pages /sourcing/ and /for-organizations/): 'Joseph Gonzales is the founder and publisher of Evanston Senior Care Guide'; rebuild both pages. (2) staged/privacy.html AND _dist/privacy.html, by hand in both: 'Joseph Gonzales, the founder of this guide, runs it as his own project.' The rest of that paragraph, the affiliation sentence included, stays word for word. (3) netlify/functions/help-answer.mjs, both signatures ('sign' and followUpText): 'Joseph Gonzales' / 'Founder, Evanston Senior Care Guide'; update the tests that read the signature. CONSENT_VERSION, every disclosure, every other sentence and the per-page 'By Joseph Gonzales' lines stay as they are. Never touch #439.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "founder-line-20270101",
+   "priority": 3,
+   "status": "done",
+   "evidence": "private row recsFy46FrwapvpJf",
+   "expected_tour_acquisition_value": "Small: families and organizations see plainly who answers for the guide.",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "one pull request with exactly these five places and their tests changed; all suites green",
+   "found_utc": "2027-01-01T23:51Z",
+   "result": "Review PR #630 (branch claude/founder-line-20270101, cut from main 5c74395) opened. It makes 4 of the 5 changes: build-guides.py (both sentences now read 'founder and publisher'; /sourcing/ and /for-organizations/ rebuilt, _dist shows only those 2 lines) and both help-answer.mjs signatures ('Founder, Evanston Senior Care Guide'). Two tests were changed to pin the new text, and the PR lists them under Tests changed. Suites: test.js 862/862; check-guides.js 14740/0; test_find_help 120/0; test_help_compare 9/0; inquiry 36/36; simple_first_check exit 0; mobile-nav skipped (no websockets). The privacy.html sentence (staged and _dist) was NOT changed: ROLE AND LIMITS forbids changing the privacy notice. It stays for the owner to edit by hand and is named in the PR body. Not merged.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#630"
+   },
+   "lesson": "A task that touches the privacy notice is split: the allowed parts ship and the notice is left for the owner.",
+   "done_utc": "2027-01-01T23:57Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -54634,7 +54642,7 @@
   "picked": "none",
   "why": "Worked: markets lab look (Niles in-home help) empty, already served by the live Niles page; stopped: no-worthwhile-work; resume: next Search Console read or 2 Jan package window"
  },
- "last_verified_action": "ACQ-2113 done 2027-01-01T21:14Z: In a separate clone, branch claude/help-note-v3-20261230 merged with origin/main (after #625/#627, 1 Jan 15:30Z): CONFLICT in three source files, netlify/funct…",
+ "last_verified_action": "ACQ-2114 done 2027-01-01T23:57Z: Review PR #630 (branch claude/founder-line-20270101, cut from main 5c74395) opened. It makes 4 of the 5 changes: build-guides.py (both sentences now read 'foun…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55770,9 +55778,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeJ8MJfD7uYUeRqBSR",
-   "utc": "2027-01-01T23:52Z",
+   "utc": "2027-01-01T23:57Z",
    "since_utc": "2027-01-01T23:52Z",
-   "stock_ready_start": 168
+   "stock_ready_start": 168,
+   "productive_min": 6,
+   "deliverables": [
+    "pr:#630"
+   ],
+   "time_s": {
+    "tasks": 337
+   },
+   "mark_utc": "2027-01-01T23:57:37Z"
   },
   "monitor": {
    "last_utc": "2027-01-01T21:14Z"
@@ -71238,9 +71254,10 @@
      518,
      560,
      617,
-     621
+     621,
+     630
     ],
-    "owner_open": 21,
+    "owner_open": 22,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-31T19:54Z",
     "last_plan_result": "31 Dec 20:0xZ: records unchanged since 19:51Z; build lane last planned 01:46Z with 4 live tasks and 4 unshipped PRs (518,560,617,621). Publish-ready review packets checked against a fresh clone of main: the not-on-main ones are PR packets already in the package or held (e.g. #546 front door), no ne…",
