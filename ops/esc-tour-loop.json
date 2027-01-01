@@ -55624,13 +55624,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSedywBcnUaRJHtTm9w",
-   "utc": "2027-01-01T14:43Z",
+   "utc": "2027-01-01T14:46Z",
    "since_utc": "2027-01-01T14:42Z",
    "stock_ready_start": 136,
    "time_s": {
-    "tasks": 108
+    "tasks": 108,
+    "planning": 128
    },
-   "mark_utc": "2027-01-01T14:43:48Z"
+   "mark_utc": "2027-01-01T14:45:56Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
@@ -71539,13 +71541,14 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-31T12:39Z",
-    "next_check_utc": "2027-01-01T08:39Z",
+    "last_checked_utc": "2027-01-01T14:45Z",
+    "next_check_utc": "2027-01-02T10:45Z",
     "last_added": 0,
-    "last_result": "31 Dec 12:4xZ: 100 ready items dated to today re-read; 14 linked pages 200, /api/find-help open; today's Edgewater post conditional on fb-edg-1212 (still pending); email order written into NEXT.md UPDATE 31 Dec with the ACQ-2092 evidence (long-form request-page follow-ups 2 of 5 acted, short form 0…"
+    "last_result": "1 Jan: 163 ready items dated to 5 Jan re-read against private row rec76LKXQXW06PF8q (no /sourcing/ or #disclosure link): 0 found; 13 linked site paths: 12 answer 200, the 1 January printable 404 (branch claude/new-year-sheet-20261230 has no pull request; ACQ-2032 refused 30 Dec). NEXT.md: n…"
    }
   ],
   "sweep_log": [
+   "2027-01-01T14:45Z operator-next +0: 1 Jan: 163 ready items dated to 5 Jan re-read against private row rec76LKXQXW06PF8q (no /sourcing/ or #disclosure link): 0 found; 13 linked site paths:…",
    "2027-01-01T14:21Z site-health +0: 1 Jan: all 226 sitemap URLs answer 200, and so do /help/, /senior-living-prices/, /llms.txt and /api/find-help. All 247 distinct internal links found on those …",
    "2027-01-01T14:20Z search-presence +0: 1 Jan: 3 searches in the research index (Evanston assisted living cost with licensed list and prices; memory care Evanston; the domain): 0 of 3, directories ow…",
    "2027-01-01T12:32Z asset-gaps +0: 1 Jan: the only query evidence is the routine-fire Search Console payload, the same Make read of 30 Dec (30 Nov-27 Dec) already gated for gaps on 31 Dec and 1 …",
@@ -71604,8 +71607,7 @@
    "2026-12-27T12:27Z asset-gaps +0: 27 Dec 12:3xZ: the fire payload carries the same Search Console read as the 00:0xZ pass (period 23 Nov-20 Dec, read 23 Dec); no new query evidence, drafts unch…",
    "2026-12-27T12:27Z live-accuracy +0: 27 Dec 12:3xZ: main moved 3be5d41 -> 5bf4b33 (#569). Its build-guides.py diff (16+/41-) removes the tour line from 24 guides and rewrites one section heading a…",
    "2026-12-27T12:27Z publish-ready +0: 27 Dec 12:3xZ: drafts unchanged (fcb04ab); the one draft not on main stays in #384 under the owner's line D. Nothing to package.",
-   "2026-12-27T12:27Z draft-review +0: 27 Dec 12:3xZ: drafts head still fcb04ab (26 Dec 00:44Z); no new draft slug since the 00:0xZ pass. Nothing to review.",
-   "2026-12-27T12:27Z operator-next +0: 27 Dec 12:3xZ: 65 items ready for 28-29 Dec (52 email, 9 posts/other, 1 form, 3 by page address). Inline texts re-checked under the 27 Dec disclosure rule with…"
+   "2026-12-27T12:27Z draft-review +0: 27 Dec 12:3xZ: drafts head still fcb04ab (26 Dec 00:44Z); no new draft slug since the 00:0xZ pass. Nothing to review."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
