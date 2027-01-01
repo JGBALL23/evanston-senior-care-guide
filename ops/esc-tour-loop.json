@@ -857,21 +857,6 @@
    "found_utc": "2026-12-31T18:55Z",
    "owner_decision": "Not cut by the worker (cse_014eaiSd2NHSqkJHmxrAjHxF, 31 Dec 2026). (1) Its done_when names the pull request of ACQ-2100 (help-follow-up-three-days-20261231), and that pull request does not exist: ACQ-2100 is waiting_on_owner because it changes consent, the privacy page and when the site writes to a family. (2) This sentence is itself a promise to a family about how its data is deleted (netlify/functions/help-answer.mjs line 247, mirrored in help/index.html line 197 and pinned by tools/test_find_help.mjs line 305 via 'reply DELETE'). A worker session does not change what the site tells families about their data (ROLE AND LIMITS: privacy notice and site-wide netlify/ files). Joseph or the supervising session: make it together with ACQ-2100 by hand. Found on main today: the old words stand in both files; the new words in the task are ready to paste.",
    "result": "Checked on main 31 Dec 2026: the sentence 'To have it all deleted, reply DELETE.' stands in netlify/functions/help-answer.mjs:247 and help/index.html:197; tests in tools/test_find_help.mjs match on 'reply DELETE' only, so the new words would keep them passing. Not changed: the target pull request (ACQ-2100) does not exist and the change is privacy wording for families, outside worker limits."
-  },
-  {
-   "id": "ACQ-2106",
-   "task": "Verify the ETS corrections on claude/accuracy-20270101 (commits 944c8ff, 242b488, 9e8e5c4, bad0474: Northbrook, Northfield, Wilmette, Winnetka who-to-call guides)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:nssc-ets:bad0474",
-   "priority": 1,
-   "evidence": "ACQ-2105: four correction commits on claude/accuracy-20270101",
-   "expected_tour_acquisition_value": "quality gate: no sentence ships before a second reader verified it",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source by an independent reader agent; 'Reader check' lines and 'Corrections verified' or 'Reopened' in each of the four packets",
-   "status": "ready",
-   "found_utc": "2027-01-01T12:29Z"
   }
  ],
  "completed": [
@@ -54404,6 +54389,37 @@
    },
    "done_utc": "2027-01-01T12:29Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-2106",
+   "task": "Verify the ETS corrections on claude/accuracy-20270101 (commits 944c8ff, 242b488, 9e8e5c4, bad0474: Northbrook, Northfield, Wilmette, Winnetka who-to-call guides)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:nssc-ets:bad0474",
+   "priority": 1,
+   "evidence": "ACQ-2105: four correction commits on claude/accuracy-20270101",
+   "expected_tour_acquisition_value": "quality gate: no sentence ships before a second reader verified it",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader agent; 'Reader check' lines and 'Corrections verified' or 'Reopened' in each of the four packets",
+   "status": "done",
+   "found_utc": "2027-01-01T12:29Z",
+   "result": "Independent reader agents (fresh context, brief word for word) checked every changed sentence on claude/accuracy-20270101 (PR #625). Round 1 (944c8ff, 242b488, 9e8e5c4, bad0474): Northbrook, Northfield and Wilmette verified; Winnetka reopened because the footer still dated every figure to 22 Dec while the ETS figure was read 1 Jan. The same gap stood on all four pages, so round 2 fixed all four in one pass (31ea14e, 8a30bc0, 88d4db0, 81c3e47): figures_except dates the ride service to 1 January 2027; recommended additions applied (Northfield and Winnetka: 'multiple requests per week by an individual cannot be accommodated'; Winnetka: the age rule). Suites all green again; quotecheck all FOUND (23, 38, 31, 37). Round 2 readers: all four 'Corrections verified'. Optional additions still open, not defects: quote 'ETS is not an urgent or emergency service' (all four) and the multiple-requests sentence on Wilmette.",
+   "verdicts": [
+    "northbrook-who-to-call: verified",
+    "northfield-who-to-call: verified",
+    "wilmette-who-to-call: verified",
+    "winnetka-who-to-call: verified after round 2"
+   ],
+   "sources": [
+    "https://www.nssc.org/programs/support-and-resources/ (read 1 Jan 2027 by the worker and by each reader)"
+   ],
+   "lesson": "When a correction changes a figure, also update the page's footer read date (figures_except); the first reader caught it on one page and it applied to all four.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #625 head 81c3e47"
+   },
+   "done_utc": "2027-01-01T12:44Z"
   }
  ],
  "blocked": [],
@@ -54414,7 +54430,7 @@
   "picked": "none (no ready tasks; outside the operating window)",
   "why": "Worked: night-watch monitor (site 4/4 200, 0 tour requests, 0 new replies, no new merges); stopped: time (operating window closed); resume: window opens 2027-01-01T12:00Z"
  },
- "last_verified_action": "ACQ-2105 done 2027-01-01T12:29Z: quotecheck --all on main fe3dc7e (1 Jan): 49 NOT FOUND in 22 guides; most sit behind unreadable or known-walled sources as on 31 Dec. New and real: North Shore…",
+ "last_verified_action": "ACQ-2106 done 2027-01-01T12:44Z: Independent reader agents (fresh context, brief word for word) checked every changed sentence on claude/accuracy-20270101 (PR #625). Round 1 (944c8ff, 242b488,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55537,17 +55553,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd46Tfbp3hryjskCGK",
-   "utc": "2027-01-01T12:40Z",
+   "utc": "2027-01-01T12:44Z",
    "since_utc": "2027-01-01T12:12Z",
    "stock_ready_start": 136,
    "time_s": {
     "planning": 396,
-    "tasks": 828
+    "tasks": 1528
    },
-   "mark_utc": "2027-01-01T12:32:24Z",
+   "mark_utc": "2027-01-01T12:44:04Z",
    "productive_min": 1,
    "deliverables": [
-    "correction:claude/accuracy-20270101 bad0474"
+    "correction:claude/accuracy-20270101 bad0474",
+    "verification:PR #625 head 81c3e47"
    ]
   },
   "monitor": {

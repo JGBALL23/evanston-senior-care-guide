@@ -89,3 +89,19 @@ Reopened: the footer says every figure was read on 22 December 2026 (library exc
 Reader: agent in cse_014eaiSd46Tfbp3hryjskCGK
 
 Corrections applied (round 2, after the Winnetka reader check found the footer date unchanged; the same gap stood on all four pages): claude/accuracy-20270101 81c3e47, 1 Jan 2027, cse_014eaiSd46Tfbp3hryjskCGK: figures_except now dates North Shore Senior Center's ride service to 1 January 2027; recommended additions applied where the page lacked them (Northfield and Winnetka: 'multiple requests per week by an individual cannot be accommodated'; Winnetka: the age rule).
+
+## Reader check 2027-01-01
+
+Check of commit 81c3e47 (branch claude/accuracy-20270101), read in /tmp/reader-winnetka-who-to-call. quotecheck: 37 quotations, 37 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 13 cited pages, 0 unreadable (whole output read). I fetched https://www.nssc.org/programs/support-and-resources/ myself (curl, HTTP 200, 1 Jan 2027); the ETS text below is as it reads today. The commit changes two sentences and the footer on this page; it adds no link (the paragraph's tel links 847-242-6257 and 847-784-6053 and the nssc.org source link are unchanged from main and match the source). Rebuilding from build-guides.py reproduces _dist with no change.
+
+- "North Shore Senior Center runs an Escorted Transportation Service for "independent adults age 60+ and individuals with disabilities age 18–59"." -- source, under "Escorted Transportation Services": "The Escorted Transportation Service (ETS) is a volunteer-based program that provides independent adults age 60+ and individuals with disabilities age 18–59 with occasional rides to medical and dental appointments." FOUND; characters match (the source and the guide both use an en dash, U+2013, in "18–59"). Same scope: every ETS rider; the guide's next sentence keeps the township limit (Northfield and New Trier, Winnetka in New Trier).
+- "The center says "ETS drivers cannot accommodate wheelchairs" and that the service "is intended for the occasional appointment; multiple requests per week by an individual cannot be accommodated"." -- source, same heading: "Please note that ETS drivers cannot accommodate wheelchairs. ETS is not an urgent or emergency service and is intended for the occasional appointment; multiple requests per week by an individual cannot be accommodated." FOUND word for word; same scope (every ETS rider).
+- Footer: "Every figure on this page was read from the source listed above on 22 December 2026, except the Winnetka-Northfield Public Library District's home delivery details and number, read from its own page on 24 December 2026, and North Shore Senior Center's ride service (its notice period, who may ride and the car rule), read on 1 January 2027." -- the "10 days" notice, the age rule and the car rule are on nssc.org today as quoted ("At least 10 days advance notice is required."; "Clients must be able to get in and out of a car without assistance."); the ETS items still dated 22 Dec (no fees, 9 a.m.-3:30 p.m., townships, both phone numbers, wheelchairs, excluded hospitals) read the same today. The footer now covers the figures changed on 1 Jan; same scope. This closes the earlier reopening. _dist matches the new "figures_except" field.
+- Recommended addition still open (Improve; not a defect): under "Escorted Transportation Services", "ETS is not an urgent or emergency service" (scope: every ETS rider).
+
+Quotations checked: 2 changed (37 on page, all FOUND). Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+Reader: independent reader agent, cse_014eaiSd46Tfbp3hryjskCGK
+
+Corrections verified
+
+Reader: agent in cse_014eaiSd46Tfbp3hryjskCGK
