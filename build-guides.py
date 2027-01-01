@@ -30421,6 +30421,7 @@ GUIDES = [
         "bridge": ("A Northbrook office can arrange a ride or bring library books "
                    "to the door; it cannot tell you how much daily help your "
                    "parent now needs."),
+        "figures_except": "North Shore Senior Center&rsquo;s ride service (its notice period, who may ride and the car rule), read on 1 January 2027",
         "reviewed": "2026-12-20",
         "title": "Who to Call in Northbrook When a Parent Needs Help",
         "h1": "Who to call in Northbrook when an older parent needs help",
