@@ -366,3 +366,154 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+## Third batch, same day: a residents' association, four congregation ministries, a care pharmacy, a therapy practice
+
+Seven more, same rules: first email between 7 and 23 Dec 2026, no answer, no follow-up. disclosure_check PASS (7 of 7); similarity_guard with every ready em- item (8,515 pairs): none held. For organisations in Niles and Park Ridge (not among the page's 17 towns) the text says which nearby towns it covers.
+
+## em-help-010518 — Downtown Evanston Residents Association (DERA), Evanston
+
+Send: reply in the thread of em-1222d01, not before 2027-01-05T14:30Z. Subject: Re: A question for downtown Evanston residents
+
+```
+Hello,
+
+A short follow-up to my note of 22 December about downtown Evanston residents. Many of your members have a parent nearby, and when the question of assisted living or memory care comes up, it is hard to know even which places exist. The guide now has a free page for that: five short questions, and the answer lists every State-licensed place in Evanston and 16 North Shore towns that fits, alphabetically, with the State's record and the starting price each prints where it prints one. It asks for an email address only.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010518
+
+If your newsletter ever carries a line of local resources, the link is free to use there. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010519 — Winnetka Presbyterian Church, Stephen Ministry
+
+Send: reply in the thread of fm-1208-19, not before 2027-01-05T14:30Z. Subject: Re: For your Stephen Ministry coordinator
+
+```
+Hello,
+
+A follow-up to my earlier note for your Stephen Ministry coordinator. Care receivers and their families sometimes reach the point of asking where a parent could live with more help. For Winnetka and 16 nearby towns from Evanston to Lake Forest, the guide can now answer that for free and at once: the family picks the towns, the kind of care and a monthly range, and sees every licensed assisted living or memory care place that fits, with the State's record of each and its printed starting price where there is one. No calls follow.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010519
+
+If your ministers keep a list of resources, the link is free to add. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010520 — Ss. Peter & Lambert Parish, Ministry of Bereavement, Skokie
+
+Send: reply in the thread of em-1217h06, not before 2027-01-05T14:30Z. Subject: Re: A question from a guide for Skokie families
+
+```
+Hello,
+
+Following up on my note of 23 December. After a loss, some Skokie families soon face a second decision: where the surviving parent should live. The guide has added a free request page for them. They choose Skokie or any of 16 other towns from Evanston to Lake Forest, assisted living or memory care, and a price range, and see all the State-licensed places that match, in alphabetical order, with the State's record and the starting price each publishes where it publishes one. Nothing is sent to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010520
+
+If the ministry gives families a list of resources, the link is free to put there. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010521 — St. John Brebeuf Parish, Ministers of Care, Niles
+
+Send: reply in the thread of em-1217h04, not before 2027-01-05T14:30Z. Subject: Re: Ministers of Care training, and one question
+
+```
+Hello,
+
+One more note after my message of 23 December. Your Ministers of Care often visit parishioners whose families are starting to ask about a move. The guide now has a free page that lists, for Skokie, Morton Grove, Glenview and the other towns around Niles up to Lake Forest (17 in all, with Evanston), every licensed assisted living or memory care place that fits the care and budget a family chooses, with the State's record and the starting price each prints, where it prints one. It asks only for an email address.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010521
+
+If it helps the ministers when a family asks, the link is free to pass on. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010522 — Care One Pharmacy Services, Niles (independent long term care pharmacy)
+
+Send: reply in the thread of em-1215x03, not before 2027-01-05T14:30Z. Subject: Re: A question about families and the first medication pass
+
+```
+Hello,
+
+A short follow-up to my note of 15 December about families and the first medication pass. Before that first pass, a family has had to choose the place. For families still choosing on the North Shore, the guide now offers a free page: towns, assisted living or memory care, timing and a monthly figure, and at once the alphabetical list of every State-licensed place that fits, with what the State's record shows and the starting price the place prints where it prints one. No name or phone number is asked for.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010522
+
+If your staff speak with families before admission, the link is free to share. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010523 — Advanced Physical Therapy & Health Services, Park Ridge (Parkinson's boxing)
+
+Send: reply in the thread of em-1215p01, not before 2027-01-05T14:30Z. Subject: Re: Parkinson's boxing, and what families ask next
+
+```
+Hello,
+
+Following my note of 15 December about Parkinson's boxing and what families ask next. When the next question is a move to more care, the guide now has a free page covering 17 towns east and north of Park Ridge, from Evanston and Skokie to Lake Forest: the family states the care, the towns and a budget and sees every State-licensed residence that fits, unranked, with the State's record and the starting price each prints where it prints one. The guide also has a page on Parkinson's and the choice between assisted living and a nursing home.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010523
+
+If a patient's family asks, the link is free to pass on. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010524 — St. Andrews Lutheran Church, Ministry to Homebound, Park Ridge
+
+Send: reply in the thread of em-1218c02, not before 2027-01-05T14:30Z. Subject: Re: Your Christmas deliveries to homebound members
+
+```
+Hello,
+
+A brief follow-up to my 23 December note about your deliveries to homebound members. After the holidays some of their families will be asking whether a parent can stay at home. For those who look at the towns from Evanston and Skokie up to Lake Forest, the guide can now show, free, every licensed assisted living or memory care place that fits the care and monthly range they pick, alphabetically, with the State's record and any starting price the place prints. It shares nothing with any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010524
+
+If your ministry keeps a resource list for families, the link is free to add. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
