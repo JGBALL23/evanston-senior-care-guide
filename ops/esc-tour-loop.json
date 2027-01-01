@@ -55721,23 +55721,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSavpbxjf1VP1kZZHKn",
-   "utc": "2027-01-01T16:34Z",
+   "utc": "2027-01-01T16:35Z",
    "since_utc": "2027-01-01T16:27Z",
    "stock_ready_start": 160,
    "time_s": {
     "tasks": 282,
     "projects": 120,
-    "planning": 72
+    "planning": 72,
+    "lab": 37
    },
-   "mark_utc": "2027-01-01T16:34:54Z",
-   "productive_min": 2,
+   "mark_utc": "2027-01-01T16:35:31Z",
+   "productive_min": 3,
    "deliverables": [
-    "project:PJ03 execute"
-   ],
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2027-01-01T16:34Z"
-   }
+    "project:PJ03 execute",
+    "lab:objectives built step:PJ03"
+   ]
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
@@ -92557,10 +92555,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-31T14:29Z",
-     "run": "cse_014eaiScZaxpArUsdtkN1BRw",
+     "last_utc": "2027-01-01T16:35Z",
+     "run": "cse_014eaiSavpbxjf1VP1kZZHKn",
      "project": null,
-     "result": "Lab look, 31 Dec 2026 (cse_014eaiScZaxpArUsdtkN1BRw), lens objectives. Question: which objective has not moved, and what is the cheapest test that would move genuine family requests this month? FACTS read today: tour-form inquiries 0 in 28 days (outcomes --days 28); requests through /help/ since 29 Dec: 3 families, all from Facebook group posts in opening A (fb-esn-1229 1, fb-rp-1230 2) and 1 professional request from a follow-up email (scoreboard.help_by_source, updated 10:00Z). Hypothesis 1 tested and FALSE: the pages with the most search impressions in the 30 Dec read (does-medicare-pay-fo…",
+     "result": "LENS objectives, 1 Jan 2027 (cse_014eaiSavpbxjf1VP1kZZHKn). QUESTION: which arrivals turn into a family's request since /help/ went live (29 Dec), so the volume goes where requests come from. EVIDENCE read this session: ops/cloud.json scoreboard.daily rows 29-31 Dec (help_* fields, written by the supervising session), PJ03 log reads of 30 and 31 Dec, and today's Netlify totals (31 Dec 16:35Z to 1 Jan 16:33Z, browser class). FACTS: saved requests on record 3 families + 1 professional (29 Dec: 1 family, note fb-esn-1229; 30 Dec: 2 families, fb-rp-1230 and em-help-123001, plus 1 professional). V…",
      "marker": null
     },
     "intermediaries": {
@@ -92719,6 +92717,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2027-01-01T16:35Z",
+     "run": "cse_014eaiSavpbxjf1VP1kZZHKn",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ03"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "LENS objectives, 1 Jan 2027 (cse_014eaiSavpbxjf1VP1kZZHKn). QUESTION: which arrivals turn into a family's request since /help/ went live (29 Dec), so the volume goes where requests come from. EVIDENCE read this session: ops/cloud.json scoreboard.daily rows 29-31 Dec (help_* fields, written by the supervising session), PJ03 log reads of 30 and 31 Dec, and today's Netlify totals (31 Dec 16:35Z to 1 Jan 16:33Z, browser class). FACTS: saved requests on record 3 families + 1 professional (29 Dec: 1 family, note fb-esn-1229; 30 Dec: 2 families, fb-rp-1230 and em-help-123001, plus 1 professional). Views without any start: Reels fb-reel-01/02 5, resident-group posts of 31 Dec and 1 Jan (hpn, evc, dfd, nbg, lkf, lsb, hpk) about 14, pinned page post 1. Today's window: 24 views, 0 starts. FACT: every request came from a neighbourhood group post that asks whether the reader is choosing now (Evanston, Rogers Park), or from an email to a person who had asked. HYPOTHESIS (3 requests, too few to be sure): the request page converts when the post reaches people choosing this month; resident and Reel audiences look without starting. It is not a page defect (the same page saved 3 of about 10 views from those two posts). NO NEW PROJECT: the volume question is which group posts and how many, and that decision is the supervising session's (ACQ-848, PJ03). Written into PJ03's next step: starts per 10 views by audience at the next read, and links ending at the tag. WHAT WOULD REOPEN IT: a week of reads with 30 or more views per audience, or a request from a Reel or resident group."
+    },
     {
      "utc": "2027-01-01T15:51Z",
      "run": "cse_014eaiSd5djTwzmB3oxdE8F8",
@@ -93435,18 +93447,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Operations lens, 29 Dec 2026. Judged the last change under test: none was applied since the proposal of 28 Dec (do-due-within-grace) and the proposals of 19 and 21 Dec; nothing to keep or undo. Today's numbers (efficiency, 28 Dec 19:12Z to 29 Dec 19:12Z): 27 sessions, 26 closed no-worthwhile-work, median 4 minutes, 24 under 30 minutes, about 193,000 characters of procedure and helper output read per session, 82 helper refusals (of them 28 close refusals for operator stock). The largest waste is still a start with no new input: this session started 24 minutes after the last close, with plan.due offering all eight lanes again although each was planned +0 earlier today on the same evidence (the payload's Search Console read is the read of 23 Dec already on file), and stock.due with every lightly-worked class already screened. The fix lies in the helper's eligibility rule (plan.due only on newer evidence; stock not a start reason when the pools are used up), which ops/improve/proposals/2026-12-19-stock-due-when-every-class-used-up.md and 2026-12-21-short-sessions.md already describe with a replay test; a fourth proposal would repeat them. Built nothing; the open item is the supervising session's decision on those proposals."
-    },
-    {
-     "utc": "2026-12-29T18:44Z",
-     "run": "cse_014eaiSav3iNgUU6HU7M2hUD",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens seekers, 29 Dec 2026 (cse_014eaiSav3iNgUU6HU7M2hUD). Sources read today with the web search tool: eight results pages for searches a choosing family types (assisted living Evanston cost; memory care Wilmette Glenview for my mother; Evanston caregiver support group January; assisted living rate increase letter January Illinois; Evanston senior living news; Evanston assisted living dementia forum threads; Skokie Niles options after hospital discharge; Evanston senior living closing or sold). Hosts in the answers: caring.com, aplaceformom.com, seniorly.com, seniorliving.org, care.com, seniorhousingnet.com, seniors.fyi, communityresourcefinder.org, juf.org, cje.net, berkadia.com, rejournals.com, hfs.illinois.gov, ilga.gov, patch.com, epl.org. Candidates weighed: (1) the guide in none of the eight answers; national directories hold every first page: already the finding of P2 (row recv6OKFlyDDgda3r) and ledger ANSWER-ENGINES; nothing new to build before #592 is read. (2) Caregiver groups this January (CJE Care Collective at the Evanston library 26 Jan; Community Resource Finder listings): already on file (ops/reviews/caregiver-support-groups-evanston.md, lab-local-respite-groups-2026-12-23.md, L14). (3) Ownership changes of two Evanston places in 2026 (a 160-unit community sold in Sept, a nursing home sold in March): the record pages follow the State's licensee and the operator is unchanged; no page fact changes. (4) Library community organisations directory and Patch: on file (pj23-directory-map, F280, F639). (5) Rate-increase and hospital-discharge questions of January: live guides exist (illinois-assisted-living-rate-increase, hospital-discharge-not-safe-to-go-home). (6) CCRC / life care Evanston searches (15 showings in the payload read): a town page would fall under the disclosure policy; held for the owner, and small. Verdict: empty sprint. Every candidate the look found is already a page, a play or an owner hold. What would reopen it: the read of #592 (answer engines) after it ships, a new Search Console read, or his yes to the other towns' pages."
     }
    ],
    "lenses": [
@@ -93619,7 +93619,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2027-01-01T15:51Z",
+    "last_utc": "2027-01-01T16:35Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
