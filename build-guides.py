@@ -32256,7 +32256,7 @@ GUIDES = [
         "reviewed": "2026-12-22",
         "figures_except": ("the Winnetka-Northfield Public Library District&rsquo;s "
                            "home delivery details and number, read from its own page "
-                           "on 24 December 2026"),
+                           "on 24 December 2026, and North Shore Senior Center&rsquo;s ride service (its notice period, who may ride and the car rule), read on 1 January 2027"),
         "title": "Who to Call in Winnetka When a Parent Needs Help",
         "h1": "Who to call in Winnetka when an older parent needs help",
         "desc": ("Public offices for Winnetka families with an older parent: "
@@ -32404,7 +32404,9 @@ GUIDES = [
             ]),
             ("Rides, memory loss and a break for the caregiver", [
                 "<p><strong>Rides to the doctor or dentist.</strong> North Shore "
-                "Senior Center runs an Escorted Transportation Service. It says "
+                "Senior Center runs an Escorted Transportation Service for "
+                "&ldquo;independent adults age 60+ and individuals with "
+                "disabilities age 18&ndash;59&rdquo;. It says "
                 "&ldquo;There are no fees for this service&rdquo; and &ldquo;ETS "
                 "is open to residents of Northfield and New Trier "
                 "townships&rdquo;; Winnetka is in New Trier Township. The service "
@@ -32420,7 +32422,8 @@ GUIDES = [
                 'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
                 "The center says &ldquo;ETS drivers cannot accommodate "
                 "wheelchairs&rdquo; and that the service &ldquo;is intended for "
-                "the occasional appointment&rdquo;.</p>",
+                "the occasional appointment; multiple requests per week by an "
+                "individual cannot be accommodated&rdquo;.</p>",
                 "<p><strong>Memory loss.</strong> The center&rsquo;s Memory "
                 "Caf&eacute; is &ldquo;a friendly, and supportive space for people "
                 "with memory loss and their care partners&rdquo;, and "
