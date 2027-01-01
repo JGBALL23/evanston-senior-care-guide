@@ -671,7 +671,7 @@
    "key": "help-arbor-license-reread-20261230",
    "priority": 2,
    "status": "waiting_on_data",
-   "not_before_utc": "2027-01-01T14:00Z",
+   "not_before_utc": "2027-01-02T14:00Z",
    "evidence": "Release check ACQ-1957 (ops/reviews/family-help-581.md, note 4): State's lookup read 28 Dec 2026, both blocks end 29 Dec 2026, no newer block.",
    "expected_tour_acquisition_value": "Keeps the two entries' license lines current in the answers families get from /help/ between 30 Dec and the general re-read from 18 Jan (ACQ-1960).",
    "impact": 3,
@@ -682,7 +682,8 @@
    "found_utc": "2026-12-28T16:34Z",
    "note": "Read early by cse_014eaiSdJkGWoqiQW7mWGJNM on 30 Dec 2026 01:56Z to 02:0xZ (headless browser, typeahead option): Arbor Terrace Glenview (license 3001384) and Arbor Terrace Highland Park (license 3001389) both still show only Probationary 09/01/2026 to 12/29/2026, facility Active; no newer block. Nothing to enter yet: the entries already tell a family to ask for the license that applies now. Read again from 14:00Z as set (also ACQ-2047, done: Glenview page holds).",
    "note_recheck": "30 Dec 2026 14:1xZ (cse_014eaiSdgTk1eUmHKMGfXJRK): the State's lookup, License Information tab, read in a headless browser for both places: each still shows one block only, Probationary, effective 09/01/2026, expiration 12/29/2026, facility status Active. Identical to data/help-places.json and data/town-records.json (read 28 Dec), so nothing to enter yet; the pages already tell a family to ask for the license that applies now. Postponement 1 of the keep rule: read again on or after 31 Dec 14:00Z.",
-   "note_recheck2": "31 Dec 2026 14:3xZ (cse_014eaiScZaxpArUsdtkN1BRw): the State's lookup read in a headless browser (typeahead, License Information tab): Arbor Terrace Glenview 3001384 and Arbor Terrace Highland Park 3001389 each still show one block only, Probationary, effective 09/01/2026, expiration 12/29/2026, facility Active. Same as data/help-places.json, nothing to enter; the entries already tell a family to ask for the license that applies now. Postponement 2 of the keep rule: read again on or after 1 Jan 14:00Z; at a third postponement it becomes a lettered line (late: the State's posting of a new block; only the State can supply it)."
+   "note_recheck2": "31 Dec 2026 14:3xZ (cse_014eaiScZaxpArUsdtkN1BRw): the State's lookup read in a headless browser (typeahead, License Information tab): Arbor Terrace Glenview 3001384 and Arbor Terrace Highland Park 3001389 each still show one block only, Probationary, effective 09/01/2026, expiration 12/29/2026, facility Active. Same as data/help-places.json, nothing to enter; the entries already tell a family to ask for the license that applies now. Postponement 2 of the keep rule: read again on or after 1 Jan 14:00Z; at a third postponement it becomes a lettered line (late: the State's posting of a new block; only the State can supply it).",
+   "note_recheck3": "1 Jan 2027 14:2xZ (cse_014eaiScFV3FNtSVFf5ZvEoJ): the State's lookup read in a headless browser (typeahead, License Information tab). Arbor Terrace Glenview 3001384 and Arbor Terrace Highland Park 3001389 each still show one block only: Probationary, effective 09/01/2026, expiration 12/29/2026, facility Active. This matches data/help-places.json, so there is nothing to enter, and the entries already tell a family to ask for the license that applies now. Postponement 3. No lettered line was added: only the State can supply a new block, so there is nothing for Joseph to decide (DAILY PACKAGE: a decision only when it unblocks work worth more than his minute). Read again on or after 2 Jan 14:00Z; ACQ-1960 re-reads everything from 18 Jan."
   },
   {
    "id": "ACQ-1985",
@@ -55574,16 +55575,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFV3FNtSVFf5ZvEoJ",
-   "utc": "2027-01-01T14:17Z",
+   "utc": "2027-01-01T14:19Z",
    "since_utc": "2027-01-01T14:12Z",
    "stock_ready_start": 136,
    "deliverables": [
     "publish_pr:PR #626"
    ],
    "time_s": {
-    "tasks": 315
+    "tasks": 426
    },
-   "mark_utc": "2027-01-01T14:17:15Z"
+   "mark_utc": "2027-01-01T14:19:06Z"
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
