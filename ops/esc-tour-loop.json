@@ -55721,17 +55721,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSavpbxjf1VP1kZZHKn",
-   "utc": "2027-01-01T16:31Z",
+   "utc": "2027-01-01T16:33Z",
    "since_utc": "2027-01-01T16:27Z",
    "stock_ready_start": 160,
    "time_s": {
-    "tasks": 282
+    "tasks": 282,
+    "projects": 120
    },
-   "mark_utc": "2027-01-01T16:31:42Z",
-   "current": {
-    "what": "ACQ-456",
-    "since_utc": "2027-01-01T16:31Z"
-   }
+   "mark_utc": "2027-01-01T16:33:42Z",
+   "productive_min": 2,
+   "deliverables": [
+    "project:PJ03 execute"
+   ]
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
@@ -90554,7 +90555,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "Worker: read fb-res-lsb-b-1231, fb-res-hpk-1230 and any request-for-help post the operator records as posted at +24 h from Netlify (marks help-view/started/saved by note). The Rogers Park slot opens Thu 7 Jan 2027 after 16:30Z (growth.json use_when). Decision on further posts stays with the supervising session (ACQ-848).",
+    "next_step": "Worker: at +24 h after the next group post the operator records (Rogers Park slot opens Thu 7 Jan 2027 after 16:30Z; any request-for-help post before it), read help-view/started/saved by note again; compare starts per 10 views for resident groups, Reels and the Rogers Park group. Operator: a link in a post should end at the tag (words glued to it split the count, e.g. 1231no, 1231Free). Decision on further posts stays with the supervising session (ACQ-848).",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -90722,10 +90723,16 @@
       "run": "cse_014eaiSbcUKZtX2b2brYq4J2",
       "result": "fb-rp-1230 +24 h read, 31 Dec 2026 16:3xZ (cse_014eaiSbcUKZtX2b2brYq4J2). Netlify observability, site e25a95a5-..., window 30 Dec 16:30Z to 31 Dec 16:30Z, browser class, urls_with_query, pages 1-2 (120 rows). FACT, marks by arrival note fb-rp-1230: help-view 4, help-started 3, help-email 2, help-saved 2, help-out 1. The records (ops/state.json, supervising session 30 Dec) hold ONE family request with this note (17:32Z); the 2 saved marks are not two families (the page may mark a save twice; unknown which). Landing loads /help/?ref=fb-rp-1230 are not in the 120 rows read (the page view marks stand for them). Other group/page tags in the same window: fb-res-lsb-b-1231 1 landing, fb-res-hpk-1230 1 landing, fb-page-pin 1 landing, none with a start or save mark in the rows read. Request page /help/ untagged: 8 loads, help-view direct 6. Result: fb-rp-1230 is the post with a family request (1 of 1 families from posts since 30 Dec); the other two posts of 30-31 Dec show one arrival each and no step. Hypothesis, not fact: a request-for-help post in a large neighbourhood group yields about one start per post; the sample is one post.",
       "stage": "execute"
+     },
+     {
+      "utc": "2027-01-01T16:33Z",
+      "run": "cse_014eaiSavpbxjf1VP1kZZHKn",
+      "result": "+24 h read, 1 Jan 2027 16:3xZ (cse_014eaiSavpbxjf1VP1kZZHKn). Netlify observability, site e25a95a5, window 31 Dec 16:35Z to 1 Jan 16:33Z, UserAgentCategory browser, totals only (get-topk urls and urls_with_query, pages 1-2). FACT: /t/help-view 24, help-started 0, help-email 0, help-saved 0, help-out 0, help-tried 0, so no request was saved in the window (no alert). help-view by arrival note: direct 5, fb-reel-02 3, fb-reel-01 2, fb-res-hpn-d-1231 2 (+1 as '...free'), fb-res-evc-d-1231 2 (+2 as '...1231no'), fb-res-dfd-f-0101 2, fb-res-nbg-s-0101 2, fb-res-lkf-a-1231 1, m 1. The two tags this step named: fb-res-lsb-b-1231 0 and fb-res-hpk-1230 0 in this window (each had 1 landing in the window before). Some tags arrive with words glued on ('1231no', '1231Free'): the link as pasted in a post carries text after the tag, so those views are split across two notes. Against the window before (fb-rp-1230 alone: 4 views, 3 started, 2 saved, one family request on record): about 20 views from the Reels and the resident-group posts of 31 Dec and 1 Jan brought 0 starts. HYPOTHESIS (small numbers, one holiday day): these audiences look at the page but are not choosing now; the Rogers Park group post was read by people who were.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2027-01-01T16:30Z",
-    "updated_utc": "2026-12-31T16:30Z"
+    "not_before_utc": "2027-01-02T16:30Z",
+    "updated_utc": "2027-01-01T16:33Z"
    },
    {
     "id": "PJ04",
