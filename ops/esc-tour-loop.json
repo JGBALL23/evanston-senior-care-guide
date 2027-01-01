@@ -55723,7 +55723,12 @@
    "holder": "cse_014eaiSeC4xtQEj89XPJHx7a",
    "utc": "2027-01-01T19:57Z",
    "since_utc": "2027-01-01T19:57Z",
-   "stock_ready_start": 168
+   "stock_ready_start": 168,
+   "productive_min": 0,
+   "time_s": {
+    "planning": 27
+   },
+   "mark_utc": "2027-01-01T19:57:27Z"
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
@@ -71825,9 +71830,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-31T18:12Z",
-    "next_check_utc": "2027-01-01T18:12Z",
-    "last_result": "31 Dec 18:1xZ: this launch's payload carries the Make read 2026-12-30T18:41Z (period 30 Nov-27 Dec), already on file in cloud.json scoreboard.search_console and used by ACQ-2006, SC3 and the lab on 30-31 Dec. No newer read: nothing new to map; the next weekly read is due about 6 Jan.",
+    "last_checked_utc": "2027-01-01T19:57Z",
+    "next_check_utc": "2027-01-02T19:57Z",
+    "last_result": "1 Jan 20:0xZ: this launch's payload carries the Make read 2026-12-30T18:41Z (period 30 Nov-27 Dec), the same read on file in cloud.json scoreboard.search_console and already used by the search plans of 1 Jan 14:23Z and 16:34Z. No newer read: nothing new to map; next weekly read due about 6 Jan.",
     "last_added": 0
    },
    {
@@ -71938,6 +71943,7 @@
    }
   ],
   "sweep_log": [
+   "2027-01-01T19:57Z search-console +0: 1 Jan 20:0xZ: this launch's payload carries the Make read 2026-12-30T18:41Z (period 30 Nov-27 Dec), the same read on file in cloud.json scoreboard.search_conso…",
    "2027-01-01T16:34Z seasonal +0: 1 Jan 2027: moments to 15 Feb against main 5c74395 and the queue. New-year figures: live Medicare pages already carry 2026 and 2027 Part A/B deductibles (grep …",
    "2027-01-01T15:29Z page-ladder +0: Sixth ladder pass on Make's read of 30 Dec (30 Nov-27 Dec, 155 pages, 45 clicks): strategy/ladder/pages updated (161 entries, 40 new, 14 up a rung: 8 to clicks…",
    "2027-01-01T14:45Z operator-next +0: 1 Jan: 163 ready items dated to 5 Jan re-read against private row rec76LKXQXW06PF8q (no /sourcing/ or #disclosure link): 0 found; 13 linked site paths:…",
@@ -71996,8 +72002,7 @@
    "2026-12-27T23:05Z channel-yield +0: 27 Dec 23:1xZ: outcomes 21-27 Dec: 64 qualified visitors (search 11, facebook 6, referral 0, other 47), 0 tour-form views, 0 assessment starts, 0 inquiries; 3 …",
    "2026-12-27T18:56Z demand-questions +0: 27 Dec: answered by build order 3 (ACQ-1869; research/rule-question-build-order-3.md on drafts). 46 web searches on the questions families ask next after the p…",
    "2026-12-27T18:27Z search-console +0: 27 Dec 18:3xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read used on 25 and 26 Dec; the newest on fi…",
-   "2026-12-27T12:27Z asset-gaps +0: 27 Dec 12:3xZ: the fire payload carries the same Search Console read as the 00:0xZ pass (period 23 Nov-20 Dec, read 23 Dec); no new query evidence, drafts unch…",
-   "2026-12-27T12:27Z live-accuracy +0: 27 Dec 12:3xZ: main moved 3be5d41 -> 5bf4b33 (#569). Its build-guides.py diff (16+/41-) removes the tour line from 24 guides and rewrites one section heading a…"
+   "2026-12-27T12:27Z asset-gaps +0: 27 Dec 12:3xZ: the fire payload carries the same Search Console read as the 00:0xZ pass (period 23 Nov-20 Dec, read 23 Dec); no new query evidence, drafts unch…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
