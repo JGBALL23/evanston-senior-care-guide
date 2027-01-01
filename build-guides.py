@@ -26680,7 +26680,8 @@ GUIDES = [
         "bridge": ("These Wilmette and North Shore numbers tell you whom to call; "
                    "they cannot tell you how much daily help your parent needs now."),
         # 22 Dec 2026 (ACQ-1521, re-cut of ACQ-1393): Elderwerks' line, read that day.
-        "figures_except": "Elderwerks Educational Services&rsquo;, read on 22 December 2026",
+        "figures_except": ("Elderwerks Educational Services&rsquo;, read on 22 December 2026, and "
+                           "North Shore Senior Center&rsquo;s ride service (its notice period, who may ride and the car rule), read on 1 January 2027"),
         "reviewed": "2026-12-18",
         "title": "Who to Call in Wilmette When a Parent Needs Help",
         "h1": "Who to call in Wilmette when an older parent needs help",
@@ -26810,13 +26811,15 @@ GUIDES = [
             ("Rides, memory loss and a break for the caregiver", [
                 "<p><strong>Rides to the doctor or dentist.</strong> North Shore "
                 "Senior Center&rsquo;s Escorted Transportation Service is "
-                "&ldquo;a volunteer-based program that provides independent older "
+                "&ldquo;a volunteer-based program that provides independent "
                 "adults age 60+ and individuals with disabilities age 18&ndash;59 "
                 "with occasional rides to medical and dental appointments.&rdquo; "
                 "The center says &ldquo;There are no fees for this service&rdquo;, "
                 "that &ldquo;ETS is open to residents of Northfield and New Trier "
-                "townships&rdquo;, that registration is required, that drivers "
-                "cannot accommodate wheelchairs and that at least 7 days&rsquo; "
+                "townships&rdquo;, that registration is required, that "
+                "&ldquo;Clients must be able to get in and out of a car without "
+                "assistance&rdquo;, that drivers "
+                "cannot accommodate wheelchairs and that at least 10 days&rsquo; "
                 "notice is needed. It takes rides only to appointments "
                 "scheduled between 9 a.m. and 3:30 p.m., Monday through Friday, "
                 "and only to places inside its boundaries: Half Day Road in "
@@ -30425,6 +30428,7 @@ GUIDES = [
         "bridge": ("A Northbrook office can arrange a ride or bring library books "
                    "to the door; it cannot tell you how much daily help your "
                    "parent now needs."),
+        "figures_except": "North Shore Senior Center&rsquo;s ride service (its notice period, who may ride and the car rule), read on 1 January 2027",
         "reviewed": "2026-12-20",
         "title": "Who to Call in Northbrook When a Parent Needs Help",
         "h1": "Who to call in Northbrook when an older parent needs help",
@@ -30539,12 +30543,14 @@ GUIDES = [
                 'Ask on <a href="tel:+18477248300">847-724-8300</a>.</p>',
                 "<p><strong>A volunteer driver to the doctor.</strong> North Shore "
                 "Senior Center&rsquo;s Escorted Transportation Service gives "
-                "&ldquo;independent older adults age 60+ and individuals with "
+                "&ldquo;independent adults age 60+ and individuals with "
                 "disabilities age 18&ndash;59&rdquo; occasional rides to medical and "
                 "dental appointments, Monday to Friday, for appointments between "
                 "9 a.m. and 3:30 p.m., with no fee. The center says &ldquo;ETS is "
                 "open to residents of Northfield and New Trier townships&rdquo;, "
-                "that drivers cannot take wheelchairs, and that &ldquo;At least 7 "
+                "that &ldquo;Clients must be able to get in and out of a car "
+                "without assistance&rdquo;, "
+                "that drivers cannot take wheelchairs, and that &ldquo;At least 10 "
                 "days advance notice is required.&rdquo; It is meant for the "
                 "occasional appointment, not several a week, and the ride&rsquo;s "
                 "destination must lie within the center&rsquo;s boundaries: Half "
@@ -32256,7 +32262,7 @@ GUIDES = [
         "reviewed": "2026-12-22",
         "figures_except": ("the Winnetka-Northfield Public Library District&rsquo;s "
                            "home delivery details and number, read from its own page "
-                           "on 24 December 2026"),
+                           "on 24 December 2026, and North Shore Senior Center&rsquo;s ride service (its notice period, who may ride and the car rule), read on 1 January 2027"),
         "title": "Who to Call in Winnetka When a Parent Needs Help",
         "h1": "Who to call in Winnetka when an older parent needs help",
         "desc": ("Public offices for Winnetka families with an older parent: "
@@ -32404,13 +32410,17 @@ GUIDES = [
             ]),
             ("Rides, memory loss and a break for the caregiver", [
                 "<p><strong>Rides to the doctor or dentist.</strong> North Shore "
-                "Senior Center runs an Escorted Transportation Service. It says "
+                "Senior Center runs an Escorted Transportation Service for "
+                "&ldquo;independent adults age 60+ and individuals with "
+                "disabilities age 18&ndash;59&rdquo;. It says "
                 "&ldquo;There are no fees for this service&rdquo; and &ldquo;ETS "
                 "is open to residents of Northfield and New Trier "
                 "townships&rdquo;; Winnetka is in New Trier Township. The service "
                 "is for &ldquo;appointments scheduled between 9 a.m. and 3:30 "
-                "p.m.&rdquo;, Monday through Friday, and &ldquo;At least 7 days "
-                "advance notice is required.&rdquo; The center says "
+                "p.m.&rdquo;, Monday through Friday, and &ldquo;At least 10 days "
+                "advance notice is required.&rdquo; It also says &ldquo;Clients "
+                "must be able to get in and out of a car without "
+                "assistance.&rdquo; The center says "
                 "&ldquo;Lake Forest Hospital, Lutheran General Hospital, and "
                 "Northwestern Memorial Hospital&rdquo; are outside its service "
                 "area. Register on "
@@ -32418,7 +32428,8 @@ GUIDES = [
                 'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
                 "The center says &ldquo;ETS drivers cannot accommodate "
                 "wheelchairs&rdquo; and that the service &ldquo;is intended for "
-                "the occasional appointment&rdquo;.</p>",
+                "the occasional appointment; multiple requests per week by an "
+                "individual cannot be accommodated&rdquo;.</p>",
                 "<p><strong>Memory loss.</strong> The center&rsquo;s Memory "
                 "Caf&eacute; is &ldquo;a friendly, and supportive space for people "
                 "with memory loss and their care partners&rdquo;, and "
@@ -32471,6 +32482,7 @@ GUIDES = [
         "slug": "northfield-who-to-call",
         "bridge": ("A list of Northfield offices can point you to the right desk; "
                    "it cannot say how much help your parent needs each day."),
+        "figures_except": "North Shore Senior Center&rsquo;s ride service (its notice period, who may ride and the car rule), read on 1 January 2027",
         "reviewed": "2026-12-25",
         "title": "Who to Call in Northfield When a Parent Needs Help",
         "h1": "Who to call in Northfield when an older parent needs help",
@@ -32630,14 +32642,16 @@ GUIDES = [
             ("Rides, memory loss and a break for the caregiver", [
                 "<p><strong>Rides to the doctor or dentist.</strong> North Shore "
                 "Senior Center runs an Escorted Transportation Service for "
-                "&ldquo;independent older adults age 60+ and individuals with "
+                "&ldquo;independent adults age 60+ and individuals with "
                 "disabilities age 18&ndash;59&rdquo;. It says "
                 "&ldquo;There are no fees for this service&rdquo; and &ldquo;ETS "
                 "is open to residents of Northfield and New Trier "
                 "townships&rdquo;. The service "
                 "is for &ldquo;appointments scheduled between 9 a.m. and 3:30 "
-                "p.m.&rdquo;, Monday through Friday, and &ldquo;At least 7 days "
-                "advance notice is required.&rdquo; Rides go only to places "
+                "p.m.&rdquo;, Monday through Friday, and &ldquo;At least 10 days "
+                "advance notice is required.&rdquo; It also says &ldquo;Clients "
+                "must be able to get in and out of a car without "
+                "assistance.&rdquo; Rides go only to places "
                 "inside the center&rsquo;s boundaries, from Half Day Road in "
                 "Highland Park to Howard Street in Evanston; the center says "
                 "&ldquo;Lake Forest Hospital, Lutheran General Hospital, and "
@@ -32647,7 +32661,8 @@ GUIDES = [
                 'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
                 "The center says &ldquo;ETS drivers cannot accommodate "
                 "wheelchairs&rdquo; and that the service &ldquo;is intended for "
-                "the occasional appointment&rdquo;.</p>",
+                "the occasional appointment; multiple requests per week by an "
+                "individual cannot be accommodated&rdquo;.</p>",
                 "<p><strong>Taxi coupons.</strong> Northfield Township says its "
                 "Dial-A-Ride &ldquo;provides discount coupons to Northfield "
                 "Township income-eligible residents with permanent disabilities "
