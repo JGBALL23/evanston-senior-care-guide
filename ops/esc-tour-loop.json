@@ -54575,6 +54575,37 @@
    },
    "done_utc": "2027-01-01T15:57Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-2113",
+   "task": "Refresh PR #621 (help note v3): it now conflicts with main after #627 merged on 1 Jan 15:30Z. Merge origin/main into its branch; built-file conflicts are resolved by the build, source-file conflicts go under OUT in the next package.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:621",
+   "priority": 1,
+   "evidence": "gh api pulls/621 mergeable_state dirty at 2027-01-01T21:2xZ (monitor of cse_014eaiSe9MVqP3wava7Mgggn); #627 and #625 merged 15:30Z",
+   "expected_tour_acquisition_value": "keeps the help-request path change shippable; the clean package #629 already carries #621's content",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "#621 merges cleanly with main, or the colliding source files are named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2027-01-01T21:14Z",
+   "result": "In a separate clone, branch claude/help-note-v3-20261230 merged with origin/main (after #625/#627, 1 Jan 15:30Z): CONFLICT in three source files, netlify/functions/find-help.mjs, netlify/functions/help-answer.mjs and tools/test_find_help.mjs. Source conflicts are not the worker's to resolve: merge aborted, nothing pushed. For OUT in the next package: #621 (help note v3) collides with #627 (the later message after about three days) in those three files. The recut package #629 (clean, carries #621's content per its description) is the shippable form; once #629 is merged, #621 is superseded.",
+   "verdicts": [
+    "OUT: #621 vs #627 source conflict in find-help.mjs, help-answer.mjs, test_find_help.mjs"
+   ],
+   "sources": [
+    "gh api pulls/621 and /629 mergeable_state, 2027-01-01T21:2xZ",
+    "git merge origin/main in /tmp/site"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR 621"
+   },
+   "done_utc": "2027-01-01T21:14Z"
   }
  ],
  "blocked": [],
@@ -54585,7 +54616,7 @@
   "picked": "none",
   "why": "Worked: two sweeps (search-console, demand-questions) returned 0 on unchanged evidence; operations lab look added today's numbers to the open helper proposal; stopped: no-worthwhile-work; resume: a Search Console read ending after 27 Dec, a tour request or org reply"
  },
- "last_verified_action": "ACQ-2112 done 2027-01-01T15:57Z: Recommended addition applied to PR #628 as commit 8b5d15c (one clause: a place can also describe memory care without a program on its State record, so ask whic…",
+ "last_verified_action": "ACQ-2113 done 2027-01-01T21:14Z: In a separate clone, branch claude/help-note-v3-20261230 merged with origin/main (after #625/#627, 1 Jan 15:30Z): CONFLICT in three source files, netlify/funct…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55725,9 +55756,17 @@
    "since_utc": "2027-01-01T21:11Z",
    "stock_ready_start": 168,
    "time_s": {
-    "monitor": 181
+    "monitor": 181,
+    "tasks": 53
    },
-   "mark_utc": "2027-01-01T21:14:01Z"
+   "mark_utc": "2027-01-01T21:14:54Z",
+   "current": {
+    "what": "refresh-pr:621",
+    "since_utc": "2027-01-01T21:14Z"
+   },
+   "deliverables": [
+    "verification:PR 621"
+   ]
   },
   "monitor": {
    "last_utc": "2027-01-01T21:14Z"
