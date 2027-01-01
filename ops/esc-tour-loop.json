@@ -821,41 +821,6 @@
    "found_utc": "2026-12-31T10:00Z",
    "blocked_reason": "A DECISION FOR WHOEVER WROTE THE RULE (supervising session): the rule assumes the short form keeps the note within 92 words, and in about half the requests it covers it does not. The independent reader (ops/reviews/help-note-medicaid-with-own-funds.md) counted 50,208 notes with Medicaid plus own funds and a range: 25,144 take the new form exactly (example G word for word, 87 words; no defect, no named place of the same operator, summaries correct); 25,064 would run 93 to 114 words (11,768 of them at 93; 2,704 would name a place), and commit 3e4cbf1 sends them the earlier Medicaid-first form unchanged. Medicaid alone and every other way of paying: 0 differences from before over 279,360 requests each. Choose what gives way: (a) the 92-word limit for this form (e.g. 115), (b) a shorter finding wording, or (c) keep the fallback as it is. Until then #621 carries the commit as it stands (safe: the fallback is today's form).",
    "result": "Ported to the generator on the branch of PR #621 (commit 3e4cbf1): mixed form after the ordinary finding, MEDICAID_TOO sentence, Medicaid question, short acknowledgment, up to 92 words; example G added to the proposal (ops/proposals/help-note-v3-2026-12-30.md) and its reference file, and as a word-for-word test. Tests: test_find_help 129/0, test.js 862/862, check-guides 14740/0, test_help_compare 9/0. Reader (agent, fresh context): Reopened, because 49.9% of the covered notes fall back to the old form; decision above."
-  },
-  {
-   "id": "ACQ-2110",
-   "task": "Memory care guide: a first-screen line that sends a family searching 'memory care evanston il' to the four State-listed programs on the live Evanston list (/senior-living-evanston/#memory-care), as a small tested review pull request against main",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:memory-care-guide-answer-to-list",
-   "evidence": "Make Search Console read of 30 Dec (30 Nov-27 Dec): memory care queries naming Evanston 154 impressions, dementia/Alzheimer's 87, 0 clicks, positions 66-85; /guides/memory-care-evanston/ 39 impressions at 37.4 (the best-placed local memory care page); /senior-living-evanston/ 5 impressions. Results page read 1 Jan 2027 (web search + fetch): CareScout (formerly Seniorly) says 21 memory care communities in Evanston but 1 of its first 20 has an Evanston address; A Place for Mom says 48 (and 51) with 2 of its first 10 in Evanston; neither cites the State's record; both lead with a phone line or adviser. The guide's answer links the licensed list, not the live list of the four programs.",
-   "expected_tour_acquisition_value": "A choosing family on the memory care guide reaches the four State-listed Evanston programs and, from the list, the request for help (/help/) in one click; measured as openings of /help/ from the guide and the guide's position for memory care queries on the next reads.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "one review pull request against main changing only the guide's first-screen answer (one sentence and one link, in the Evanston list's own words), build and all suites green, an independent reader's verdict in the pull request body; rung before and expected after in strategy/ladder/pages",
-   "note": "numbered ACQ-2109 in PR #628 and its commit e867014 before an id collision with the supervising session's ACQ-2109 (both added 1 Jan ~15:30Z); this task is the one that PR names",
-   "score": 4.5,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2027-01-01T15:44Z"
-  },
-  {
-   "id": "ACQ-2111",
-   "task": "Verify the sentence commit e867014 (PR #628) added to memory-care-evanston",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:memory-care-evanston:e867014",
-   "priority": 1,
-   "evidence": "PR #628, commit e867014cc40f4c2c7b759dd137a1529379c12217 on claude/memory-care-answer-to-list-20270101",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2027-01-01T15:44Z"
   }
  ],
  "completed": [
@@ -54540,6 +54505,54 @@
    },
    "done_utc": "2027-01-01T15:51Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-2111",
+   "task": "Verify the sentence commit e867014 (PR #628) added to memory-care-evanston",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:memory-care-evanston:e867014",
+   "priority": 1,
+   "evidence": "PR #628, commit e867014cc40f4c2c7b759dd137a1529379c12217 on claude/memory-care-answer-to-list-20270101",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2027-01-01T15:44Z",
+   "result": "Independent reader (agent in this session, fresh context) checked the one sentence commit e867014 added to memory-care-evanston: 6 claims scope-checked against the IDPH lookup read 1 Jan 2027 (AL: The Mather 12, Three Crowns Park 18, Trulee Evanston 33 with an Alzheimer's Special Care Program; LTC: Westminster Place the only active Evanston record listing one); link target #memory-care on main shows the four; quotecheck 23/23. 0 scope defects, 0 corrections. Verdict: publish-ready. One optional recommended addition (the list's own line that a nursing home can also have a dementia unit) is in the packet for a later session.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/memory-care-evanston-answer-list.md"
+   },
+   "done_utc": "2027-01-01T15:54Z"
+  },
+  {
+   "id": "ACQ-2110",
+   "task": "Memory care guide: a first-screen line that sends a family searching 'memory care evanston il' to the four State-listed programs on the live Evanston list (/senior-living-evanston/#memory-care), as a small tested review pull request against main",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:memory-care-guide-answer-to-list",
+   "evidence": "Make Search Console read of 30 Dec (30 Nov-27 Dec): memory care queries naming Evanston 154 impressions, dementia/Alzheimer's 87, 0 clicks, positions 66-85; /guides/memory-care-evanston/ 39 impressions at 37.4 (the best-placed local memory care page); /senior-living-evanston/ 5 impressions. Results page read 1 Jan 2027 (web search + fetch): CareScout (formerly Seniorly) says 21 memory care communities in Evanston but 1 of its first 20 has an Evanston address; A Place for Mom says 48 (and 51) with 2 of its first 10 in Evanston; neither cites the State's record; both lead with a phone line or adviser. The guide's answer links the licensed list, not the live list of the four programs.",
+   "expected_tour_acquisition_value": "A choosing family on the memory care guide reaches the four State-listed Evanston programs and, from the list, the request for help (/help/) in one click; measured as openings of /help/ from the guide and the guide's position for memory care queries on the next reads.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one review pull request against main changing only the guide's first-screen answer (one sentence and one link, in the Evanston list's own words), build and all suites green, an independent reader's verdict in the pull request body; rung before and expected after in strategy/ladder/pages",
+   "note": "numbered ACQ-2109 in PR #628 and its commit e867014 before an id collision with the supervising session's ACQ-2109 (both added 1 Jan ~15:30Z); this task is the one that PR names",
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2027-01-01T15:44Z",
+   "result": "PR #628 (branch claude/memory-care-answer-to-list-20270101, commit e867014): one sentence and one link in the first-screen answer of /guides/memory-care-evanston/ sending a family to the four State-listed memory care programs on /senior-living-evanston/#memory-care, in that list's own words; no place named, no title or date change. Build and suites green (test.js 862/862, check-guides 14740/0, quotecheck 23/23; citations script: 17 bot refusals on other guides' hosts only). Independent reader: publish-ready, 0 corrections (ACQ-2111). Rung before: 2 (39 impressions, 37.4; 30 Dec read). Expected: openings of the list and /help/ from the guide by link, position a hypothesis; read at the first Search Console read after merge.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #628"
+   },
+   "lesson": "A depth-1 clone gives every file the date of the last commit; read a page's last change with the commits API before judging whether a read covers it.",
+   "done_utc": "2027-01-01T15:54Z"
   }
  ],
  "blocked": [],
@@ -54550,7 +54563,7 @@
   "picked": "ACQ-810 waiting_on_data; ACQ-1401 waiting_on_data; ACQ-1839 waiting_on_data",
   "why": "Worked: 24 long-form /help/ follow-ups stocked for 5 Jan; rechecks postponed; 4 Jan note's printable 404 flagged; stopped: no-worthwhile-work; resume: next Search Console read or 2 Jan 15:00Z rechecks"
  },
- "last_verified_action": "ACQ-2109 done 2027-01-01T15:51Z: Package recut on main 5c74395f as PR #629 (branch claude/package-20270101-b, head ecb25c1): #617, #618, #619, #620 merged --no-ff, each cleanly; #621 left out …",
+ "last_verified_action": "ACQ-2110 done 2027-01-01T15:54Z: PR #628 (branch claude/memory-care-answer-to-list-20270101, commit e867014): one sentence and one link in the first-screen answer of /guides/memory-care-evanst…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55686,19 +55699,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd5djTwzmB3oxdE8F8",
-   "utc": "2027-01-01T15:52Z",
+   "utc": "2027-01-01T15:54Z",
    "since_utc": "2027-01-01T15:27Z",
    "stock_ready_start": 160,
    "productive_min": 8,
    "time_s": {
     "planning": 147,
-    "tasks": 1311,
+    "tasks": 1474,
     "lab": 21
    },
-   "mark_utc": "2027-01-01T15:51:39Z",
+   "mark_utc": "2027-01-01T15:54:22Z",
    "deliverables": [
     "publish_pr:PR #629",
-    "lab:competitors built pr:628"
+    "lab:competitors built pr:628",
+    "verification:ops/reviews/memory-care-evanston-answer-list.md",
+    "pr:PR #628"
    ]
   },
   "monitor": {
