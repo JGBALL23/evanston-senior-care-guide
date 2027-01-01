@@ -55624,9 +55624,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd5djTwzmB3oxdE8F8",
-   "utc": "2027-01-01T15:27Z",
+   "utc": "2027-01-01T15:29Z",
    "since_utc": "2027-01-01T15:27Z",
-   "stock_ready_start": 160
+   "stock_ready_start": 160,
+   "productive_min": 2,
+   "time_s": {
+    "planning": 147
+   },
+   "mark_utc": "2027-01-01T15:29:27Z"
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
@@ -71639,10 +71644,10 @@
     "evidence": "ops/cloud.json scoreboard (search_console, search_console_pages, search_console_queries: Make's weekly read); the live page; today's results page for its top query (what the pages above it answer that ours does not); strategy/ladder/pages (each page's last recorded rung and change).",
     "output": "One task for each page the evidence supports (lane search): one change per page as a small tested review pull request against main whose body gives the rung before, the evidence and the rung expected after. Not an element that is pending in the open package (two changes to one element cannot both merge). For an element changed recently and not read since, say what a second change would do to that reading and decide: no count of days decides (the 28-day rule was removed on 17 Dec 2026). Record each page's rung and change in strategy/ladder/pages. No new read since the last pass is a one-line result.",
     "why": "Compounding (Joseph, 26 Nov 2026: build upon previous work): the same pages improve read after read instead of new pages starting from zero.",
-    "next_check_utc": "2027-01-01T15:56Z",
-    "last_checked_utc": "2026-12-25T15:56Z",
+    "next_check_utc": "2027-01-08T15:29Z",
+    "last_checked_utc": "2027-01-01T15:29Z",
     "last_added": 0,
-    "last_result": "Fifth ladder pass on Make's read of 23 Dec (23 Nov-20 Dec, 120 pages) with the 7-day page table of the 24 Dec Chrome read: strategy/ladder/pages rewritten (122 entries, 34 new, 9 up a rung incl. evanston-who-to-call and fide-snp to clicks, 1 down: illinois-medicaid-long-term-care 3->2). Five neares…",
+    "last_result": "Sixth ladder pass on Make's read of 30 Dec (30 Nov-27 Dec, 155 pages, 45 clicks): strategy/ladder/pages updated (161 entries, 40 new, 14 up a rung: 8 to clicks incl. hospital-discharge-not-safe 2->5 and long-term-care-ombudsman 3->5; 10 down incl. fide-snp 3->2, who-qualifies 3->2, supportive-livin…",
     "output_before_1218": "At most three tasks a pass (lane search): one change per page as a small tested review pull request against main whose body gives the rung before, the evidence and the rung expected after. Never an element that is pending in the open package or was changed in the last 28 days: record the rung again after two reads and measure first. Record each page's rung and change in strategy/ladder/pages. No new read since the last pass is a one-line result."
    },
    {
@@ -71677,6 +71682,7 @@
    }
   ],
   "sweep_log": [
+   "2027-01-01T15:29Z page-ladder +0: Sixth ladder pass on Make's read of 30 Dec (30 Nov-27 Dec, 155 pages, 45 clicks): strategy/ladder/pages updated (161 entries, 40 new, 14 up a rung: 8 to clicks…",
    "2027-01-01T14:45Z operator-next +0: 1 Jan: 163 ready items dated to 5 Jan re-read against private row rec76LKXQXW06PF8q (no /sourcing/ or #disclosure link): 0 found; 13 linked site paths:…",
    "2027-01-01T14:21Z site-health +0: 1 Jan: all 226 sitemap URLs answer 200, and so do /help/, /senior-living-prices/, /llms.txt and /api/find-help. All 247 distinct internal links found on those …",
    "2027-01-01T14:20Z search-presence +0: 1 Jan: 3 searches in the research index (Evanston assisted living cost with licensed list and prices; memory care Evanston; the domain): 0 of 3, directories ow…",
@@ -71735,8 +71741,7 @@
    "2026-12-27T18:27Z search-console +0: 27 Dec 18:3xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read used on 25 and 26 Dec; the newest on fi…",
    "2026-12-27T12:27Z asset-gaps +0: 27 Dec 12:3xZ: the fire payload carries the same Search Console read as the 00:0xZ pass (period 23 Nov-20 Dec, read 23 Dec); no new query evidence, drafts unch…",
    "2026-12-27T12:27Z live-accuracy +0: 27 Dec 12:3xZ: main moved 3be5d41 -> 5bf4b33 (#569). Its build-guides.py diff (16+/41-) removes the tour line from 24 guides and rewrites one section heading a…",
-   "2026-12-27T12:27Z publish-ready +0: 27 Dec 12:3xZ: drafts unchanged (fcb04ab); the one draft not on main stays in #384 under the owner's line D. Nothing to package.",
-   "2026-12-27T12:27Z draft-review +0: 27 Dec 12:3xZ: drafts head still fcb04ab (26 Dec 00:44Z); no new draft slug since the 00:0xZ pass. Nothing to review."
+   "2026-12-27T12:27Z publish-ready +0: 27 Dec 12:3xZ: drafts unchanged (fcb04ab); the one draft not on main stays in #384 under the owner's line D. Nothing to package."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -98975,61 +98980,61 @@
      "last_change_utc": null,
      "change": "pending: #81 title (package)",
      "rung": 5,
-     "position": 52.3,
-     "impressions": 102,
+     "position": 55.0,
+     "impressions": 113,
      "clicks": 6,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "illinois-medicaid-estate-recovery": {
      "rung": 5,
-     "position": 8.6,
-     "impressions": 120,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 8.4,
+     "impressions": 104,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": "pending: #92 title/description and #89 (package)",
      "clicks": 1
     },
     "guides": {
      "rung": 5,
-     "position": 37.4,
-     "impressions": 32,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 48.6,
+     "impressions": 45,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 2
     },
     "does-medicare-pay-for-senior-care": {
      "rung": 2,
-     "position": 45.7,
-     "impressions": 969,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 61.0,
+     "impressions": 643,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": "pending: #167 headings, #176 hub links; local AL link merged 3 Dec (measure after two reads)",
      "clicks": 0
     },
     "illinois-advance-directive-power-of-attorney": {
      "rung": 2,
-     "position": 46.6,
-     "impressions": 207,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 47.5,
+     "impressions": 177,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": "pending: PR #264 (11 Dec) short answer names where the state forms are; measure after two reads",
      "clicks": 0
     },
     "illinois-benefit-access-program": {
      "rung": 5,
-     "position": 18.7,
-     "impressions": 518,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 19.7,
+     "impressions": 568,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": "pending: #89 (package)",
-     "clicks": 5
+     "clicks": 2
     },
     "illinois-care-facility-complaint": {
      "rung": 5,
-     "position": 28.0,
-     "impressions": 244,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 27.6,
+     "impressions": 416,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 1
@@ -99038,124 +99043,124 @@
      "rung": 4,
      "position": 8.7,
      "impressions": 3,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
     },
     "illinois-elder-abuse-reporting": {
      "rung": 2,
-     "position": 34.8,
-     "impressions": 132,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 39.3,
+     "impressions": 134,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": "pending: PR #265 (11 Dec) title and description in 'hotline/report' words; measure after two reads",
      "clicks": 0
     },
     "illinois-fide-snp-explained": {
-     "rung": 3,
-     "position": 19.8,
-     "impressions": 302,
-     "read_utc": "2026-12-23T18:56Z",
+     "rung": 2,
+     "position": 20.5,
+     "impressions": 318,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
     },
     "illinois-home-care-ombudsman-program": {
      "rung": 2,
-     "position": 26.4,
-     "impressions": 70,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 28.9,
+     "impressions": 62,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
     },
     "illinois-home-caregiver-background-check": {
-     "rung": 3,
-     "position": 17.0,
-     "impressions": 20,
-     "read_utc": "2026-12-23T18:56Z",
+     "rung": 4,
+     "position": 8.8,
+     "impressions": 10,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
     },
     "illinois-home-delivered-meals": {
-     "rung": 2,
-     "position": 37.6,
-     "impressions": 10,
-     "read_utc": "2026-12-23T18:56Z",
+     "rung": 4,
+     "position": 10.0,
+     "impressions": 1,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
     },
     "illinois-medicaid-long-term-care": {
      "rung": 2,
-     "position": 29.0,
-     "impressions": 87,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 25.5,
+     "impressions": 143,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": "pending: #89 (package)",
      "clicks": 0
     },
     "illinois-medicaid-look-back-period": {
      "rung": 3,
-     "position": 18.9,
-     "impressions": 77,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 16.5,
+     "impressions": 103,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": "legal-help section 2 Dec (#141); position 18.0 -> 21.5 on the 2 Dec read; measure after two reads",
      "clicks": 0
     },
     "illinois-medicare-savings-program": {
-     "rung": 2,
-     "position": 29.8,
-     "impressions": 23,
-     "read_utc": "2026-12-23T18:56Z",
+     "rung": 4,
+     "position": 4.5,
+     "impressions": 2,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
     },
     "illinois-nursing-home-preadmission-screening": {
      "rung": 5,
-     "position": 11.5,
-     "impressions": 250,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 10.3,
+     "impressions": 253,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": "title 28 Nov (ACQ-102); pending: #173 accuracy corrections; measure after two reads",
-     "clicks": 3
+     "clicks": 2
     },
     "illinois-nursing-home-resident-rights": {
-     "rung": 3,
-     "position": 14.6,
-     "impressions": 7,
-     "read_utc": "2026-12-23T18:56Z",
+     "rung": 4,
+     "position": 5.0,
+     "impressions": 2,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
     },
     "illinois-pace-program": {
      "rung": 4,
-     "position": 7.7,
-     "impressions": 3,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 8.5,
+     "impressions": 2,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
     },
     "illinois-supportive-living-program": {
-     "rung": 5,
-     "position": 9.0,
-     "impressions": 44,
-     "read_utc": "2026-12-23T18:56Z",
+     "rung": 4,
+     "position": 9.1,
+     "impressions": 43,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": "pending: #89 (package)",
-     "clicks": 1
+     "clicks": 0
     },
     "medicare-durable-medical-equipment-coverage": {
      "rung": 2,
-     "position": 34.7,
-     "impressions": 3,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 28.5,
+     "impressions": 4,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
@@ -99179,47 +99184,47 @@
     },
     "va-caregiver-support-program": {
      "rung": 2,
-     "position": 51.0,
-     "impressions": 510,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 55.2,
+     "impressions": 392,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
     },
     "va-nursing-home-and-respite-care": {
      "rung": 4,
-     "position": 6.8,
-     "impressions": 4,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 7.3,
+     "impressions": 6,
+     "read_utc": "2026-12-30T18:41Z",
      "last_change_utc": null,
      "change": null,
      "clicks": 0
     },
     "assisted-living-evanston": {
      "last_change_utc": null,
-     "change": null,
+     "change": "rebuilt on main 31 Dec (after this read window): measure on the next read before any second change",
      "rung": 2,
-     "position": 72.7,
-     "impressions": 313,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 72.4,
+     "impressions": 425,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "assisted-living-cost-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 2,
-     "position": 62.7,
-     "impressions": 11,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 59.4,
+     "impressions": 16,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "check-illinois-inspection-records": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 11.2,
-     "impressions": 11,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 10.6,
+     "impressions": 9,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-senior-health-insurance-program": {
@@ -99253,9 +99258,9 @@
      "last_change_utc": null,
      "change": null,
      "rung": 2,
-     "position": 28.1,
-     "impressions": 77,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 27.8,
+     "impressions": 78,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "senior-care-cost-calculator": {
@@ -99264,16 +99269,16 @@
      "rung": 2,
      "position": 43.8,
      "impressions": 31,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "pay-for-memory-care-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 2,
-     "position": 47.6,
-     "impressions": 48,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 46.9,
+     "impressions": 49,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "rehab-hospital-or-nursing-home-rehab-medicare": {
@@ -99282,16 +99287,16 @@
      "rung": 2,
      "position": 42.5,
      "impressions": 33,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-power-of-attorney-for-property": {
      "last_change_utc": null,
      "change": null,
      "rung": 2,
-     "position": 52.2,
-     "impressions": 30,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 50.7,
+     "impressions": 31,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-assisted-living-involuntary-move-out": {
@@ -99300,52 +99305,52 @@
      "rung": 3,
      "position": 11.3,
      "impressions": 19,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-medicaid-pending-nursing-home": {
      "last_change_utc": null,
      "change": null,
-     "rung": 3,
-     "position": 14.3,
-     "impressions": 34,
-     "read_utc": "2026-12-23T18:56Z",
+     "rung": 4,
+     "position": 9.0,
+     "impressions": 91,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "assisted-living-money-runs-out-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 26.9,
-     "impressions": 40,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 26.3,
+     "impressions": 41,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 1
     },
     "illinois-nursing-home-responsible-party": {
      "last_change_utc": null,
      "change": null,
      "rung": 2,
-     "position": 30.7,
-     "impressions": 56,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 30.3,
+     "impressions": 57,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "medicare-fast-appeal-hospital-rehab-discharge": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 6.5,
-     "impressions": 8,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 7.3,
+     "impressions": 10,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "evanston-respite-care": {
      "last_change_utc": null,
-     "change": null,
+     "change": "rebuilt on main 31 Dec (after this read window): measure on the next read before any second change",
      "rung": 2,
-     "position": 21.9,
-     "impressions": 37,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 21.2,
+     "impressions": 42,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-memory-care-assisted-living": {
@@ -99354,7 +99359,7 @@
      "rung": 2,
      "position": 34.6,
      "impressions": 10,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-nursing-home-bed-hold-hospitalization": {
@@ -99363,7 +99368,7 @@
      "rung": 4,
      "position": 6.5,
      "impressions": 28,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "parent-dental-dentures-medicare-medicaid-illinois": {
@@ -99372,7 +99377,7 @@
      "rung": 2,
      "position": 34.4,
      "impressions": 32,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "adult-day-care-medicare-illinois-va": {
@@ -99381,25 +99386,25 @@
      "rung": 2,
      "position": 24.8,
      "impressions": 6,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "home-care-or-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 2,
-     "position": 70.4,
-     "impressions": 5,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 59.5,
+     "impressions": 6,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-parent-unsafe-driving-family-report": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 5.9,
-     "impressions": 50,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 5.7,
+     "impressions": 61,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "medicare-guide-model-dementia-care": {
@@ -99408,16 +99413,16 @@
      "rung": 5,
      "position": 33.7,
      "impressions": 10,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 1
     },
     "moving-parent-to-illinois-from-another-state": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 13.4,
-     "impressions": 26,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 12.6,
+     "impressions": 30,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "parent-with-dementia-wandering-missing-illinois": {
@@ -99426,16 +99431,16 @@
      "rung": 5,
      "position": 5.6,
      "impressions": 15,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 1
     },
     "selling-parents-house-illinois-medicaid": {
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 7.5,
-     "impressions": 33,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 7.0,
+     "impressions": 58,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 1
     },
     "illinois-money-management-program": {
@@ -99444,16 +99449,16 @@
      "rung": 5,
      "position": 16.8,
      "impressions": 8,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 1
     },
     "couple-different-care-needs-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 13.5,
-     "impressions": 13,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 13.3,
+     "impressions": 14,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "evanston-who-to-call": {
@@ -99462,17 +99467,17 @@
      "rung": 5,
      "position": 18.1,
      "impressions": 17,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 1
     },
     "hospital-discharge-not-safe-to-go-home": {
      "last_change_utc": null,
      "change": null,
-     "rung": 2,
-     "position": 26.4,
-     "impressions": 10,
-     "read_utc": "2026-12-23T18:56Z",
-     "clicks": 0
+     "rung": 5,
+     "position": 21.1,
+     "impressions": 14,
+     "read_utc": "2026-12-30T18:41Z",
+     "clicks": 1
     },
     "illinois-family-caregiver-support-program": {
      "last_change_utc": null,
@@ -99480,16 +99485,16 @@
      "rung": 3,
      "position": 10.4,
      "impressions": 5,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-hire-family-member-caregiver": {
      "last_change_utc": null,
      "change": null,
      "rung": 2,
-     "position": 59.7,
-     "impressions": 3,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 32.2,
+     "impressions": 6,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-assisted-living-rate-increase": {
@@ -99498,7 +99503,7 @@
      "rung": 5,
      "position": 4.5,
      "impressions": 10,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 1
     },
     "call-medicare-for-parent-authorization": {
@@ -99507,16 +99512,16 @@
      "rung": 3,
      "position": 19.5,
      "impressions": 38,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "dementia-evaluation-parent-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 35.6,
-     "impressions": 10,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 33.1,
+     "impressions": 11,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 1
     },
     "long-term-care-insurance-assisted-living-illinois": {
@@ -99525,7 +99530,7 @@
      "rung": 2,
      "position": 41.8,
      "impressions": 9,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-life-plan-contracts": {
@@ -99534,7 +99539,7 @@
      "rung": 4,
      "position": 3.5,
      "impressions": 2,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "incontinence-supplies-medicare-medicaid-illinois": {
@@ -99542,8 +99547,8 @@
      "change": null,
      "rung": 4,
      "position": 8.7,
-     "impressions": 26,
-     "read_utc": "2026-12-23T18:56Z",
+     "impressions": 27,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "life-insurance-pay-for-assisted-living-illinois": {
@@ -99552,34 +99557,34 @@
      "rung": 2,
      "position": 48.0,
      "impressions": 2,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "nursing-homes-evanston": {
      "last_change_utc": null,
-     "change": null,
-     "rung": 3,
-     "position": 18.0,
-     "impressions": 1,
-     "read_utc": "2026-12-23T18:56Z",
+     "change": "rebuilt on main 31 Dec (after this read window): measure on the next read before any second change",
+     "rung": 2,
+     "position": 38.0,
+     "impressions": 3,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "parent-hearing-loss-hearing-aids-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 10.8,
-     "impressions": 27,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 13.6,
+     "impressions": 42,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "parent-keeps-falling-at-home-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 5.2,
-     "impressions": 17,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 5.7,
+     "impressions": 27,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "va-aid-and-attendance-benefit": {
@@ -99588,7 +99593,7 @@
      "rung": 2,
      "position": 60.0,
      "impressions": 1,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "privacy.html": {
@@ -99604,19 +99609,19 @@
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 6.5,
-     "impressions": 51,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 7.4,
+     "impressions": 94,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 1
     },
     "assisted-living-staffing-night-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 7.1,
-     "impressions": 30,
-     "read_utc": "2026-12-23T18:56Z",
-     "clicks": 0
+     "rung": 5,
+     "position": 6.9,
+     "impressions": 58,
+     "read_utc": "2026-12-30T18:41Z",
+     "clicks": 1
     },
     "assisted-living-tax-deduction-parent": {
      "last_change_utc": null,
@@ -99624,25 +99629,25 @@
      "rung": 2,
      "position": 38.0,
      "impressions": 1,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "elderly-parent-scammed-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 13.7,
-     "impressions": 41,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 14.7,
+     "impressions": 55,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "family-meeting-parent-care-siblings-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 5.0,
-     "impressions": 2,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 3.0,
+     "impressions": 4,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "home-modifications-stair-lift-ramp-illinois": {
@@ -99651,61 +99656,61 @@
      "rung": 2,
      "position": 28.3,
      "impressions": 12,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "hospice-in-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 9.3,
-     "impressions": 23,
-     "read_utc": "2026-12-23T18:56Z",
-     "clicks": 0
+     "rung": 5,
+     "position": 17.5,
+     "impressions": 50,
+     "read_utc": "2026-12-30T18:41Z",
+     "clicks": 2
     },
     "how-long-to-move-into-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 6.1,
-     "impressions": 13,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 5.7,
+     "impressions": 14,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-medicaid-redetermination-renewal": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 10.4,
-     "impressions": 39,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 10.3,
+     "impressions": 41,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-parent-refuses-to-move-guardianship": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 12.3,
-     "impressions": 20,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 11.3,
+     "impressions": 23,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "illinois-who-to-call": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 18.6,
-     "impressions": 21,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 17.0,
+     "impressions": 25,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "licensed-assisted-living-evanston-idph-list": {
      "last_change_utc": null,
-     "change": null,
+     "change": "rebuilt on main 31 Dec (after this read window): measure on the next read before any second change",
      "rung": 2,
-     "position": 48.9,
-     "impressions": 31,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 41.9,
+     "impressions": 37,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "parent-belongings-moving-assisted-living-evanston": {
@@ -99714,7 +99719,7 @@
      "rung": 4,
      "position": 4.5,
      "impressions": 4,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "parent-living-alone-lonely-illinois": {
@@ -99723,34 +99728,34 @@
      "rung": 4,
      "position": 8.9,
      "impressions": 10,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "parent-nursing-home-assisted-living-closing-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 4.1,
-     "impressions": 29,
-     "read_utc": "2026-12-23T18:56Z",
-     "clicks": 2
+     "position": 6.0,
+     "impressions": 57,
+     "read_utc": "2026-12-30T18:41Z",
+     "clicks": 3
     },
     "pets-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 6.1,
-     "impressions": 14,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 8.2,
+     "impressions": 29,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "reverse-mortgage-parent-assisted-living-nursing-home": {
      "last_change_utc": null,
      "change": null,
      "rung": 2,
-     "position": 29.7,
-     "impressions": 3,
-     "read_utc": "2026-12-23T18:56Z",
+     "position": 46.0,
+     "impressions": 5,
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "sourcing": {
@@ -99759,107 +99764,107 @@
      "rung": 4,
      "position": 1.0,
      "impressions": 2,
-     "read_utc": "2026-12-23T18:56Z",
+     "read_utc": "2026-12-30T18:41Z",
      "clicks": 0
     },
     "assisted-living-move-in-specials-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 7.1,
-     "impressions": 12,
+     "position": 7.7,
+     "impressions": 25,
      "clicks": 1,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "illinois-medicaid-prepaid-funeral": {
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 5.9,
-     "impressions": 11,
+     "position": 16.1,
+     "impressions": 38,
      "clicks": 1,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "parent-smokes-assisted-living-nursing-home-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 7.3,
-     "impressions": 44,
+     "position": 7.1,
+     "impressions": 51,
      "clicks": 1,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "parent-wants-to-leave-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 23.6,
-     "impressions": 20,
+     "position": 26.7,
+     "impressions": 49,
      "clicks": 1,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "parkinsons-assisted-living-or-nursing-home-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 6.2,
-     "impressions": 5,
+     "position": 13.3,
+     "impressions": 14,
      "clicks": 1,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "senior-transportation-evanston": {
      "last_change_utc": null,
      "change": null,
      "rung": 5,
-     "position": 8.7,
-     "impressions": 10,
+     "position": 10.4,
+     "impressions": 32,
      "clicks": 1,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "adult-day-care-evanston": {
      "last_change_utc": null,
-     "change": null,
+     "change": "rebuilt on main 31 Dec (after this read window): measure on the next read before any second change",
      "rung": 2,
-     "position": 29.9,
-     "impressions": 18,
+     "position": 36.0,
+     "impressions": 49,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "assisted-living-come-and-go-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 7.1,
-     "impressions": 31,
+     "rung": 3,
+     "position": 14.2,
+     "impressions": 55,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "assisted-living-doctors-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 6.4,
-     "impressions": 14,
+     "rung": 3,
+     "position": 10.7,
+     "impressions": 42,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "camera-in-assisted-living-room-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 8.8,
-     "impressions": 28,
-     "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "rung": 5,
+     "position": 8.3,
+     "impressions": 62,
+     "clicks": 1,
+     "read_utc": "2026-12-30T18:41Z"
     },
     "dementia-behavior-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 5.2,
-     "impressions": 13,
+     "rung": 3,
+     "position": 11.7,
+     "impressions": 31,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "dementia-evenings-getting-harder-illinois": {
      "last_change_utc": null,
@@ -99868,79 +99873,79 @@
      "position": 8.0,
      "impressions": 1,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "elderly-parent-refuses-to-bathe-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 4.2,
-     "impressions": 6,
-     "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "rung": 5,
+     "position": 6.0,
+     "impressions": 17,
+     "clicks": 1,
+     "read_utc": "2026-12-30T18:41Z"
     },
     "heart-failure-assisted-living-or-nursing-home-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 6.0,
-     "impressions": 5,
+     "position": 5.4,
+     "impressions": 13,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "illinois-long-term-care-ombudsman": {
      "last_change_utc": null,
      "change": null,
-     "rung": 3,
-     "position": 10.3,
-     "impressions": 18,
-     "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "rung": 5,
+     "position": 10.5,
+     "impressions": 78,
+     "clicks": 1,
+     "read_utc": "2026-12-30T18:41Z"
     },
     "lgbtq-parent-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 19.3,
-     "impressions": 10,
+     "position": 17.9,
+     "impressions": 14,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "morton-grove-who-to-call": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 13.1,
-     "impressions": 15,
+     "position": 16.4,
+     "impressions": 31,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "new-year-changes-older-parents-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 9.0,
-     "impressions": 2,
-     "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "rung": 5,
+     "position": 9.2,
+     "impressions": 103,
+     "clicks": 3,
+     "read_utc": "2026-12-30T18:41Z"
     },
     "parent-hoarding-unsafe-home-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 4.0,
-     "impressions": 4,
+     "position": 6.5,
+     "impressions": 31,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "parent-limited-english-interpreter-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 2,
-     "position": 22.5,
-     "impressions": 6,
+     "position": 27.1,
+     "impressions": 9,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "parent-losing-sight-medicare-va-illinois": {
      "last_change_utc": null,
@@ -99949,115 +99954,475 @@
      "position": 9.0,
      "impressions": 1,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "parent-move-in-with-you-or-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 3,
-     "position": 13.4,
-     "impressions": 9,
+     "rung": 2,
+     "position": 30.0,
+     "impressions": 22,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "parent-serious-mental-illness-care-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 7.9,
-     "impressions": 11,
-     "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "rung": 5,
+     "position": 8.3,
+     "impressions": 34,
+     "clicks": 1,
+     "read_utc": "2026-12-30T18:41Z"
     },
     "private-caregiver-in-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 2,
-     "position": 41.9,
-     "impressions": 19,
+     "position": 40.5,
+     "impressions": 43,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "religious-practice-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 5.0,
-     "impressions": 1,
+     "position": 4.3,
+     "impressions": 3,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "rogers-park-west-ridge-who-to-call": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 10.0,
-     "impressions": 1,
+     "rung": 3,
+     "position": 17.0,
+     "impressions": 17,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "senior-living-no-family-nearby-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 4.0,
-     "impressions": 7,
+     "position": 4.4,
+     "impressions": 21,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "skokie-who-to-call": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 11.5,
-     "impressions": 10,
+     "position": 10.2,
+     "impressions": 44,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "stroke-assisted-living-or-nursing-home-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 4,
-     "position": 1.0,
-     "impressions": 1,
+     "position": 7.4,
+     "impressions": 8,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "tour-assisted-living-holiday-week-evanston": {
      "last_change_utc": null,
      "change": null,
-     "rung": 2,
-     "position": 23.0,
-     "impressions": 1,
+     "rung": 3,
+     "position": 19.5,
+     "impressions": 2,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "what-illinois-assisted-living-must-provide": {
      "last_change_utc": null,
      "change": null,
-     "rung": 4,
-     "position": 7.6,
-     "impressions": 27,
+     "rung": 3,
+     "position": 11.9,
+     "impressions": 65,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "who-qualifies-for-assisted-living-illinois": {
      "last_change_utc": null,
      "change": null,
-     "rung": 3,
-     "position": 15.4,
-     "impressions": 20,
+     "rung": 2,
+     "position": 27.7,
+     "impressions": 55,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
     },
     "younger-onset-dementia-care-illinois": {
      "last_change_utc": null,
      "change": null,
      "rung": 3,
-     "position": 11.4,
+     "position": 15.7,
+     "impressions": 51,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "blocked-from-visiting-elderly-parent-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 5,
+     "position": 4.7,
+     "impressions": 6,
+     "clicks": 1,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "parent-refuses-help-at-home-self-neglect-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 5,
+     "position": 14.6,
+     "impressions": 45,
+     "clicks": 1,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "assisted-living-hospital-stay-charges-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 9.7,
+     "impressions": 7,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "caregiver-support-groups-evanston": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 2,
+     "position": 48.6,
+     "impressions": 14,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "deerfield-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 17.0,
+     "impressions": 2,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "des-plaines-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 16.2,
+     "impressions": 12,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "does-medicaid-pay-for-assisted-living-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 2,
+     "position": 63.4,
+     "impressions": 11,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "does-medicare-pay-for-nursing-home-care": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 2,
+     "position": 67.0,
+     "impressions": 14,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "does-medicare-pay-for-palliative-care": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 11.0,
+     "impressions": 1,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "elderly-parent-depressed-wont-get-help-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 7.0,
+     "impressions": 3,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "elderly-parent-drinking-too-much-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 5.3,
+     "impressions": 3,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "free-legal-help-older-parent-cook-county": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 9.0,
+     "impressions": 1,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "glenview-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 10.4,
+     "impressions": 10,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "highland-park-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 8.1,
+     "impressions": 9,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "hospital-caregiver-designation-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 7.5,
+     "impressions": 2,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "hospital-discharge-who-to-call-evanston": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 9.0,
+     "impressions": 5,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "illinois-medicaid-denied-appeal": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 10.7,
+     "impressions": 29,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "illinois-medicaid-immigrant-parent-care": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 10.5,
+     "impressions": 6,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "illinois-nursing-home-discharge-hearing-timeline": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 5.3,
+     "impressions": 3,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "illinois-tax-on-parent-retirement-income": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 2,
+     "position": 48.5,
+     "impressions": 2,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "lake-forest-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 8.5,
+     "impressions": 6,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "leave-nursing-home-go-home-medicaid-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 5.7,
+     "impressions": 9,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "lincolnwood-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 2,
+     "position": 22.3,
+     "impressions": 7,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "memory-care-evanston": {
+     "last_change_utc": null,
+     "change": "rebuilt on main 31 Dec (after this read window): measure on the next read before any second change",
+     "rung": 2,
+     "position": 37.4,
+     "impressions": 39,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "new-guardian-of-parent-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 2,
+     "position": 93.0,
+     "impressions": 1,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "niles-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 2,
+     "position": 53.1,
      "impressions": 27,
      "clicks": 0,
-     "read_utc": "2026-12-23T18:56Z"
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "northbrook-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 11.0,
+     "impressions": 2,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "northfield-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 13.7,
+     "impressions": 3,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "nursing-home-discharge-next-place-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 6.6,
+     "impressions": 5,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "parent-home-alone-winter-heat-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 5.7,
+     "impressions": 12,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "parent-lease-moving-into-care-evanston": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 9.7,
+     "impressions": 3,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "parent-on-dialysis-assisted-living-or-nursing-home-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 6.2,
+     "impressions": 5,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "park-ridge-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 14.0,
+     "impressions": 9,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "report-illinois-home-care-agency": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 13.5,
+     "impressions": 66,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "senior-living-adviser-who-pays-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 8.3,
+     "impressions": 3,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "senior-parent-snap-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 13.2,
+     "impressions": 10,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "wheelchair-assisted-living-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 11.9,
+     "impressions": 27,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "wilmette-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 7.7,
+     "impressions": 7,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "winnetka-who-to-call": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 3.5,
+     "impressions": 4,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
+    },
+    "senior-living-evanston": {
+     "last_change_utc": null,
+     "change": "rebuilt on main 31 Dec (after this read window): measure on the next read before any second change",
+     "rung": 2,
+     "position": 55.4,
+     "impressions": 5,
+     "clicks": 0,
+     "read_utc": "2026-12-30T18:41Z"
     }
    }
   },
