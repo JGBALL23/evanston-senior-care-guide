@@ -350,7 +350,7 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     for (const care of Object.keys(A.CARE)) { const fu = A.followUpLead(care), fw = A.wordCount(fu), ft = A.followUpText(care);
       check("the later message (" + care + "): inside NOTE_WORDS, one question, names the permission, wants no answer, signature, the default line", fw >= A.NOTE_WORDS.min && fw <= A.NOTE_WORDS.max
         && (fu.match(/\?/g) || []).length === 1 && fu.includes("A few days ago you asked for " + A.FOLLOW_UP_KIND[care] + " and said I could write once more.")
-        && fu.includes("If you are all set, there is no need to reply.") && ft.endsWith("\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide\n\n" + A.DEFAULT_LINE + "\n") && !/two weeks/.test(ft), fw + " words"); }
+        && fu.includes("If you are all set, there is no need to reply.") && ft.endsWith("\n\nWarmly,\nJoseph Gonzales\nFounder, Evanston Senior Care Guide\n\n" + A.DEFAULT_LINE + "\n") && !/two weeks/.test(ft), fw + " words"); }
     const dek = (readFileSync(join(ROOT, "help/index.html"), "utf8").match(/<p class="hub__dek">([^<]*)<\/p>/) || [])[1] || "";
     const sentences = dek.replace(/&rsquo;/g, "'").split(/(?<=\.) /);
     check("the first paragraph of /help/: short sentences (at most 25 words), what to do, what shows, and when", sentences.length >= 3 && sentences.every((x) => A.wordCount(x) <= 25)

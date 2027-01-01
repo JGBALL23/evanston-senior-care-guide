@@ -2923,7 +2923,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     heads[0] === "Who writes the guides, and how AI tools are used" && heads[1] === "Where the facts come from",
     heads.join(" | "));
   check("methodology page: names the author as the person responsible",
-    mt.indexOf("Joseph Gonzales is the author and publisher of Evanston Senior Care Guide.") !== -1 &&
+    // 1 Jan 2027: the owner is presented as founder (ACQ-2114); the sentence is otherwise unchanged.
+    mt.indexOf("Joseph Gonzales is the founder and publisher of Evanston Senior Care Guide.") !== -1 &&
     mt.indexOf("is responsible for what the guides say") !== -1);
   check("methodology page: says the guides are researched and drafted with AI tools",
     mt.indexOf("The guides are researched and drafted with AI tools") !== -1);

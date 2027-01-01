@@ -250,7 +250,7 @@ export function sections(places, req, today) {
   out.push({ mail: true, lines: [MADE] });
   out.push({ mail: true, lines: [`${SAID} Full disclosure: ${SITE}/sourcing/#disclosure`] });
   out.push({ mail: true, lines: [DEFAULT_LINE] });
-  out.push({ mail: true, sign: ["Joseph Gonzales", "Evanston Senior Care Guide"] });
+  out.push({ mail: true, sign: ["Joseph Gonzales", "Founder, Evanston Senior Care Guide"] });
   return { sections: out, count: n, towns };
 }
 
@@ -395,7 +395,7 @@ export const followUpLead = (care) => `Hi there,\n\nA few days ago you asked for
   + "How is the search going? If it would help, I can narrow the list, explain the costs, or put together questions for the places you are considering. "
   + "A few words is enough. If you are all set, there is no need to reply.";
 export function followUpText(care) {
-  return followUpLead(care) + "\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide\n\n" + DEFAULT_LINE + "\n";
+  return followUpLead(care) + "\n\nWarmly,\nJoseph Gonzales\nFounder, Evanston Senior Care Guide\n\n" + DEFAULT_LINE + "\n";
 }
 
 /* The price lines of the answer, read back: [{kind, where: below|inside|above|printed|loose|silent, items: [{name, from}]}] */

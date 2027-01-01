@@ -41057,7 +41057,7 @@ def byline(g):
 
 SOURCING_BODY = [
     ("Who writes the guides, and how AI tools are used", [
-        "<p>Joseph Gonzales is the author and publisher of Evanston Senior "
+        "<p>Joseph Gonzales is the founder and publisher of Evanston Senior "
         "Care Guide. He is named on every guide and is responsible for what "
         "the guides say.</p>",
         "<p>The guides are researched and drafted with AI tools, following "
@@ -41545,7 +41545,7 @@ def build_for_orgs():
     ]))
 
     sec.append(("Who makes the guide", [
-        "<p>Joseph Gonzales is the author and publisher of Evanston Senior "
+        "<p>Joseph Gonzales is the founder and publisher of Evanston Senior "
         "Care Guide. <a href=\"/#about\">About this guide</a> &middot; %s</p>"
         % METHOD_LINK,
     ]))
