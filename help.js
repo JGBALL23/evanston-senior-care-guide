@@ -109,6 +109,19 @@
     mark("/t/help-saved.txt");
   }
 
+  /* ---------- pass the page to a brother or sister ----------
+     The reader's own share sheet or, where there is none, the clipboard. The message is the same for everyone:
+     no answer, no address, no reference. Nothing is sent or counted by this site. */
+  var share = $("help-share"), copy = navigator.clipboard && navigator.clipboard.writeText;
+  if (share && (navigator.share || copy)) {
+    share.hidden = false;
+    $("help-share-btn").addEventListener("click", function () {
+      var text = "For us to look at together: a free page that lists the State-licensed assisted living and memory care places in Evanston and 16 towns nearby. Choose the towns, the care and a monthly range, and it shows every place that fits, with its phone number and the starting price it prints: https://evanstonseniorcareguide.com/help/?ref=sib-help";
+      if (navigator.share) { navigator.share({ title: "For us to look at together", text: text })["catch"](function () {}); return; }
+      navigator.clipboard.writeText(text).then(function () { $("help-share-note").textContent = "Copied. Paste it into a message to them."; })["catch"](function () {});
+    });
+  }
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     mark("/t/help-tried.txt");
