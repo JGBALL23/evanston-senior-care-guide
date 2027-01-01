@@ -55752,21 +55752,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe9MVqP3wava7Mgggn",
-   "utc": "2027-01-01T21:14Z",
+   "utc": "2027-01-01T21:15Z",
    "since_utc": "2027-01-01T21:11Z",
    "stock_ready_start": 168,
    "time_s": {
     "monitor": 181,
-    "tasks": 53
+    "tasks": 53,
+    "lab: nothing found": 54
    },
-   "mark_utc": "2027-01-01T21:14:54Z",
-   "current": {
-    "what": "refresh-pr:621",
-    "since_utc": "2027-01-01T21:14Z"
-   },
+   "mark_utc": "2027-01-01T21:15:48Z",
    "deliverables": [
     "verification:PR 621"
-   ]
+   ],
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2027-01-01T21:14Z"
@@ -92718,10 +92716,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-31T15:28Z",
-     "run": "cse_014eaiSdqPmE6yMWGLFZfPVh",
+     "last_utc": "2027-01-01T21:15Z",
+     "run": "cse_014eaiSe9MVqP3wava7Mgggn",
      "project": null,
-     "result": "Search-demand sprint on the Search Console read of 30 Dec (period 30 Nov to 27 Dec, the payload of this start repeats it). Looked for clusters ranking 8 to 40, or top 10 without clicks, that no live project covers. 'pending hfs' (26 showings, position 5.7, 0 clicks) and the medicaid-pending, estate-recovery, complaint and benefit-access pages are already in TITLES-QUERY-WORDS with this read as their comparison (judged on or after 22 Jan). 'responsible party assisted living' and 'assisted living responsible party' (36 showings, position 31 to 36, landing on the nursing-home page) are an Open t…",
+     "result": "LENS search-demand, 1 Jan 2027 21:3xZ (cse_014eaiSe9MVqP3wava7Mgggn). Evidence: the Make Search Console read of 30 Dec (30 Nov-27 Dec; 6,916 showings, 45 clicks, weighted position 29.7) in the launch payload, and today's first results page for 'memory care Evanston IL cost', read by me. Cluster weighed: the local memory-care/dementia wordings (memory care evanston il 38 at 77.2, dementia care evanston il 43 at 79.3, alzheimer's care evanston il 33 at 84.6, memory care facility evanston il 30 at 78.5, memory care communities evanston il 25 at 65.9; 0 clicks) and /assisted-living-evanston/ 425 …",
      "marker": "2026-12-30T18:41Z"
     },
     "local-intent": {
@@ -92866,6 +92864,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2027-01-01T21:15Z",
+     "run": "cse_014eaiSe9MVqP3wava7Mgggn",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS search-demand, 1 Jan 2027 21:3xZ (cse_014eaiSe9MVqP3wava7Mgggn). Evidence: the Make Search Console read of 30 Dec (30 Nov-27 Dec; 6,916 showings, 45 clicks, weighted position 29.7) in the launch payload, and today's first results page for 'memory care Evanston IL cost', read by me. Cluster weighed: the local memory-care/dementia wordings (memory care evanston il 38 at 77.2, dementia care evanston il 43 at 79.3, alzheimer's care evanston il 33 at 84.6, memory care facility evanston il 30 at 78.5, memory care communities evanston il 25 at 65.9; 0 clicks) and /assisted-living-evanston/ 425 at 72.4. FACT: today's page one is held by paid-referral directories and listing sites (A Place for Mom x2, Seniorly, Caring.com, seniorliving.org, an elder-care atlas clone) and one community; the guide is not on it, as on 21 Dec. FACT: those sites print conflicting Evanston memory-care averages (about $4,490, $5,929 and $6,008 a month), which is the evidence PJ34 (dated price answers) already rests on. Verdict: no new project; the cluster is covered by live projects (PJ30, PJ34) and by the pages live since 26 and 30 Dec, which no Search Console read yet measures. Reopens with the first read whose period ends after 3 Jan (Make reads weekly, about 6 Jan)."
+    },
     {
      "utc": "2027-01-01T19:59Z",
      "run": "cse_014eaiSeC4xtQEj89XPJHx7a",
@@ -93584,18 +93594,6 @@
      "minutes": 0,
      "quick": true,
      "result": "{\"result\":\"Lens experiments, read on NOTE-FOR-ADVISERS, the only test whose numbers moved today. Baseline: 0 yes answers (offers sending from 29 Dec, target 10 by 31 Jan). Read: 1 yes the same day from the state long-term care ombudsman program's training coordinator, who wrote that he had missed the Medicaid retroactive-coverage change until our page and that a different format helps. Decision: keep, change nothing; the remaining 18 offers are stocked through 8 Jan and their read is 11 Jan. Lesson: the value named is the plain dated digest of changes with sources, not the page itself, so the next note should be the same format. Not built: the next note itself, because no rule change after 1 Jan 2027 is verified yet; building it now would be a page made to have something to record. Empty sprint, said plainly; the reply is prepared for the operator (reply_draft nfa-0102).\"}"
-    },
-    {
-     "utc": "2026-12-29T20:26Z",
-     "run": "cse_014eaiSdyZ8uTTo7zrw49azp",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Own question instead of the lens's keeper question (looked at by 13 sessions in a row): now that /help/ is live, do the pages that already earn search showings send a choosing family to it? Read today (curl, 29 Dec 20:2xZ): /guides/does-medicare-pay-for-senior-care/ (969 showings in the payload's read), /assisted-living-evanston/ (313), the cost, memory-care-payment, memory care and licensed-list guides: each links /help/ (nav plus, on the Medicare page, a contextual 'Looking for senior living near Evanston? See every licensed place that fits'); /senior-living-prices/ links /help/ three times; both new pages are in the sitemap; the titles of /help/, /senior-living-prices/ and /assisted-living-evanston/ carry the town and the care words families type. The price-page links on the cost guides are in #597 (open, unshipped). Peer threads (Reddit and the like) were searched by earlier sessions with no Evanston thread found; nothing new today to reopen them. Result: nothing to build; the channel work of this session was the 42 /help/ follow-ups. Reopens: the first Search Console read with /help/ or /senior-living-prices/ in it (impressions with no clicks would call for a title or snippet change), or #597 shipping."
     }
    ],
    "lenses": [
@@ -93766,9 +93764,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
+    "empty_streak": 3,
     "empty_minutes": 0,
-    "last_utc": "2027-01-01T19:59Z",
+    "last_utc": "2027-01-01T21:15Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
