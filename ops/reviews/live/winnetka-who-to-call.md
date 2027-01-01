@@ -71,3 +71,21 @@ Source as it reads 1 Jan 2027 (WebFetch and curl, heading "Escorted Transportati
 
 Corrections applied: claude/accuracy-20270101 bad0474, 1 Jan 2027, cse_014eaiSd46Tfbp3hryjskCGK. Quotation checker after the correction: every quotation FOUND, 0 unreadable.
 Quotations checked: 3. Claims scope-checked: 3. Scope defects: 0. Corrections required: 2.
+
+## Reader check 2027-01-01
+
+Check of commit bad0474 (branch claude/accuracy-20270101), read in /tmp/reader-winnetka-who-to-call. quotecheck: 36 quotations, 36 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 13 cited pages, 0 unreadable. I fetched https://www.nssc.org/programs/support-and-resources/ myself (curl, HTTP 200, 1 Jan 2027); the text below is as it reads today. The commit changes one paragraph ("Rides to the doctor or dentist"), adds no link; its two tel links (847-242-6257 register, 847-784-6053 ride requests) are unchanged from main and match the source ("Call 847.242.6257 to register ... ETS Ride Request Line at 847.784.6053"). _dist matches build-guides.py.
+
+- "...and "At least 10 days advance notice is required."" -- source, under "Escorted Transportation Services": "ETS is not an urgent or emergency service and is intended for the occasional appointment; multiple requests per week by an individual cannot be accommodated. At least 10 days advance notice is required." FOUND word for word; same scope (every ETS ride, Northfield and New Trier township residents; the guide places it in the ETS paragraph after the township rule). Figure correct today (10 days).
+- "It also says "Clients must be able to get in and out of a car without assistance."" -- source, same heading: "The Escorted Transportation Service (ETS) is a volunteer-based program that provides independent adults age 60+ and individuals with disabilities age 18–59 with occasional rides to medical and dental appointments. Clients must be able to get in and out of a car without assistance." FOUND word for word; same scope (all ETS clients; "It" is the center's ETS description, as the sentence before says).
+- Footer and header, not reworded but now covering the changed figure: "Last reviewed 22 December 2026." and "Every figure on this page was read from the source listed above on 22 December 2026, except the Winnetka-Northfield Public Library District's home delivery details and number, read from its own page on 24 December 2026." -- the "10 days" figure was read from nssc.org on 1 January 2027 (commit message: "Source read 1 Jan 2027"), and the page said 7 days when the 22 Dec figures were read. WRONG DATE: the footer says the figure was read on 22 December 2026. Fix: add the ETS notice and car rule to "figures_except" in build-guides.py ("... and North Shore Senior Center's Escorted Transportation Service notice period and rider rule, read from its page on 1 January 2027"), or re-read all 13 sources and set "reviewed" to 2027-01-01. (Same defect as the 24 Dec reader check, closed then by "figures_except".)
+- Recommended additions (Improve; not defects), all under "Escorted Transportation Services", scope every ETS rider: the service is for "independent adults age 60+ and individuals with disabilities age 18–59" (the guide gives no age rule); "multiple requests per week by an individual cannot be accommodated"; "ETS is not an urgent or emergency service".
+
+Quotations checked: 2 changed (36 on page, all FOUND). Claims scope-checked: 4. Scope defects: 0. Corrections required: 1.
+Reader: independent reader agent, cse_014eaiSd46Tfbp3hryjskCGK
+
+Reopened: the footer says every figure was read on 22 December 2026 (library excepted), but the new "10 days" ETS notice figure was read from nssc.org on 1 January 2027; "figures_except" (or "reviewed") in build-guides.py was not updated. The changed sentences themselves are word-perfect and in scope.
+
+Reader: agent in cse_014eaiSd46Tfbp3hryjskCGK
+
+Corrections applied (round 2, after the Winnetka reader check found the footer date unchanged; the same gap stood on all four pages): claude/accuracy-20270101 81c3e47, 1 Jan 2027, cse_014eaiSd46Tfbp3hryjskCGK: figures_except now dates North Shore Senior Center's ride service to 1 January 2027; recommended additions applied where the page lacked them (Northfield and Winnetka: 'multiple requests per week by an individual cannot be accommodated'; Winnetka: the age rule).

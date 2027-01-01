@@ -55537,22 +55537,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd46Tfbp3hryjskCGK",
-   "utc": "2027-01-01T12:30Z",
+   "utc": "2027-01-01T12:40Z",
    "since_utc": "2027-01-01T12:12Z",
    "stock_ready_start": 136,
    "time_s": {
-    "planning": 240,
+    "planning": 396,
     "tasks": 828
    },
-   "mark_utc": "2027-01-01T12:29:48Z",
+   "mark_utc": "2027-01-01T12:32:24Z",
    "productive_min": 1,
    "deliverables": [
     "correction:claude/accuracy-20270101 bad0474"
-   ],
-   "current": {
-    "what": "ACQ-2106",
-    "since_utc": "2027-01-01T12:29Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
@@ -70481,9 +70477,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      619,
-     620
+     620,
+     625
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "",
     "last_planned_utc": "2027-01-01T12:13Z",
     "last_plan_result": "1 Jan 12:2xZ crawl: sitemap 226 URLs all 200; 251 internal links and assets from those pages all 200; 909 outbound links: 660 200, 42 403 (bot walls), 2 404 only the fonts.googleapis/gstatic bare preconnect hosts (not links a visitor follows), 205 no answer of which 204 ilga.gov (TLS chain unknown …",
@@ -71051,9 +71048,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-31T13:20Z",
-    "next_check_utc": "2027-01-01T01:20Z",
-    "last_result": "31 Dec 13:3xZ: evidence unchanged since 01:5xZ: the payload carries the same Make Search Console read of 30 Dec (30 Nov-27 Dec), already gated by SC3 and this angle; main still 7c2256a. Checked the payload's larger clusters against main: Medicare and assisted living, advance directives, POA for pro…",
+    "last_checked_utc": "2027-01-01T12:32Z",
+    "next_check_utc": "2027-01-02T00:32Z",
+    "last_result": "1 Jan: the only query evidence is the routine-fire Search Console payload, the same Make read of 30 Dec (30 Nov-27 Dec) already gated for gaps on 31 Dec and 1 Jan 01:43Z. Re-read the choosing-family queries (assisted living cost evanston il 56 imp pos 72, dementia care evanston il 43 pos 79, memory…",
     "last_added": 0
    },
    {
@@ -71096,10 +71093,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-31T13:20Z",
-    "next_check_utc": "2027-01-01T01:20Z",
-    "last_result": "31 Dec 13:2xZ: quotecheck --all on main 7c2256a (unchanged since the 01:4xZ check): 44 NOT FOUND in 18 guides (51 in 19 at 01:4xZ: fewer pages unreadable this time), 2 NEAR MATCH (OIG AO-14-01, Pace ADA guide; as before). Every NOT FOUND line has an unreadable cited source of the kinds already on r…",
-    "last_added": 0
+    "last_checked_utc": "2027-01-01T12:31Z",
+    "next_check_utc": "2027-01-02T00:31Z",
+    "last_result": "1 Jan 12:2xZ: quotecheck --all on main fe3dc7e: 49 NOT FOUND in 22 guides (44 in 18 on 31 Dec). The four new guides are northbrook, northfield, wilmette and winnetka who-to-call: North Shore Senior Center changed its ETS text (10 days' notice, not 7; 'independent adults'; new car-transfer rule), re…",
+    "last_added": 1
    },
    {
     "id": "demand-questions",
@@ -71127,9 +71124,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-12-29T22:53Z",
-    "next_check_utc": "2026-12-31T22:53Z",
-    "last_result": "Read cloud.json scoreboard daily rows 22 to 29 Dec (29 Dec 22:5xZ): 6 days read, 126 qualified visitors; facebook 12 (6 on 26 Dec with tag hol-fm-1226 landing 3, 6 on 29 Dec), search 28, referral 0, other 86; tour-form views 0; help requests 0 on 29 Dec (the first day read). Tags with landings: hol…",
+    "last_checked_utc": "2027-01-01T12:32Z",
+    "next_check_utc": "2027-01-03T12:32Z",
+    "last_result": "1 Jan: scoreboard 26 Dec-1 Jan: 262 visits (ESTIMATE, stylesheet method since 24 Dec), facebook 33, search 62; tour-form views 0. help_by_source (to 31 Dec 15:44Z): 3 families, all from group posts with opening A (fb-esn-1229 Evanston/Skokie 1, fb-rp-1230 Rogers Park 2); 1 professional request from…",
     "last_added": 0
    },
    {
@@ -71255,6 +71252,9 @@
    }
   ],
   "sweep_log": [
+   "2027-01-01T12:32Z asset-gaps +0: 1 Jan: the only query evidence is the routine-fire Search Console payload, the same Make read of 30 Dec (30 Nov-27 Dec) already gated for gaps on 31 Dec and 1 …",
+   "2027-01-01T12:32Z channel-yield +0: 1 Jan: scoreboard 26 Dec-1 Jan: 262 visits (ESTIMATE, stylesheet method since 24 Dec), facebook 33, search 62; tour-form views 0. help_by_source (to 31 Dec 15:…",
+   "2027-01-01T12:31Z live-accuracy +1: 1 Jan 12:2xZ: quotecheck --all on main fe3dc7e: 49 NOT FOUND in 22 guides (44 in 18 on 31 Dec). The four new guides are northbrook, northfield, wilmette and wi…",
    "2027-01-01T12:16Z publish-ready +0: 1 Jan: the only publish-ready draft not on main (licensed-assisted-living-near-evanston-idph-list) is already in open publish batch #384; no other page on draf…",
    "2027-01-01T12:16Z draft-review +0: 1 Jan: slugs in build-guides.py, drafts 109 vs main 188: one draft not on main (licensed-assisted-living-near-evanston-idph-list), and it has a packet (ops/rev…",
    "2026-12-31T18:49Z demand-questions +0: 31 Dec: the 40 Search Console queries of the read of 30 Dec (period 30 Nov-27 Dec) checked against guide slugs on drafts and DEMAND.md: each subject (Medicare …",
@@ -71311,10 +71311,7 @@
    "2026-12-27T12:27Z draft-review +0: 27 Dec 12:3xZ: drafts head still fcb04ab (26 Dec 00:44Z); no new draft slug since the 00:0xZ pass. Nothing to review.",
    "2026-12-27T12:27Z operator-next +0: 27 Dec 12:3xZ: 65 items ready for 28-29 Dec (52 email, 9 posts/other, 1 form, 3 by page address). Inline texts re-checked under the 27 Dec disclosure rule with…",
    "2026-12-27T00:01Z asset-gaps +0: 27 Dec 00:0xZ: same Search Console read (23 Nov-20 Dec, read 23 Dec) as the 26 Dec 12:5xZ pass; no new query evidence. Lab look of this session tested survivor…",
-   "2026-12-27T00:01Z publish-ready +0: 27 Dec 00:0xZ: #549 merged (5 guides live); the only draft not on main is licensed-assisted-living-near-evanston-idph-list in open #384, held for owner line D.…",
-   "2026-12-27T00:01Z draft-review +0: 27 Dec 00:0xZ: drafts unchanged since fcb04ab (26 Dec 00:44Z); one guide slug on drafts not on main (licensed-assisted-living-near-evanston-idph-list), which h…",
-   "2026-12-27T00:01Z live-accuracy +0: 27 Dec 00:0xZ: quotecheck on main (3be5d41) for five guides live since #549: immigrant-parent-care 10/10, tax-on-retirement-income 8/8, new-guardian 9/9, nursi…",
-   "2026-12-26T17:46Z search-console +0: 26 Dec 17:4xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read as on 25 Dec; newest on file is the Chr…"
+   "2026-12-27T00:01Z publish-ready +0: 27 Dec 00:0xZ: #549 merged (5 guides live); the only draft not on main is licensed-assisted-living-near-evanston-idph-list in open #384, held for owner line D.…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
