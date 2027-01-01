@@ -821,6 +821,24 @@
    "found_utc": "2026-12-31T10:00Z",
    "blocked_reason": "A DECISION FOR WHOEVER WROTE THE RULE (supervising session): the rule assumes the short form keeps the note within 92 words, and in about half the requests it covers it does not. The independent reader (ops/reviews/help-note-medicaid-with-own-funds.md) counted 50,208 notes with Medicaid plus own funds and a range: 25,144 take the new form exactly (example G word for word, 87 words; no defect, no named place of the same operator, summaries correct); 25,064 would run 93 to 114 words (11,768 of them at 93; 2,704 would name a place), and commit 3e4cbf1 sends them the earlier Medicaid-first form unchanged. Medicaid alone and every other way of paying: 0 differences from before over 279,360 requests each. Choose what gives way: (a) the 92-word limit for this form (e.g. 115), (b) a shorter finding wording, or (c) keep the fallback as it is. Until then #621 carries the commit as it stands (safe: the fallback is today's form).",
    "result": "Ported to the generator on the branch of PR #621 (commit 3e4cbf1): mixed form after the ordinary finding, MEDICAID_TOO sentence, Medicaid question, short acknowledgment, up to 92 words; example G added to the proposal (ops/proposals/help-note-v3-2026-12-30.md) and its reference file, and as a word-for-word test. Tests: test_find_help 129/0, test.js 862/862, check-guides 14740/0, test_help_compare 9/0. Reader (agent, fresh context): Reopened, because 49.9% of the covered notes fall back to the old form; decision above."
+  },
+  {
+   "id": "ACQ-2114",
+   "task": "THE FOUNDER LINE. Five small word changes, one pull request on current main, nothing else. (1) build-guides.py, both sentences 'Joseph Gonzales is the author and publisher of Evanston Senior Care Guide' (pages /sourcing/ and /for-organizations/): 'Joseph Gonzales is the founder and publisher of Evanston Senior Care Guide'; rebuild both pages. (2) staged/privacy.html AND _dist/privacy.html, by hand in both: 'Joseph Gonzales, the founder of this guide, runs it as his own project.' The rest of that paragraph, the affiliation sentence included, stays word for word. (3) netlify/functions/help-answer.mjs, both signatures ('sign' and followUpText): 'Joseph Gonzales' / 'Founder, Evanston Senior Care Guide'; update the tests that read the signature. CONSENT_VERSION, every disclosure, every other sentence and the per-page 'By Joseph Gonzales' lines stay as they are. Never touch #439.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "founder-line-20270101",
+   "priority": 3,
+   "status": "ready",
+   "evidence": "private row recsFy46FrwapvpJf",
+   "expected_tour_acquisition_value": "Small: families and organizations see plainly who answers for the guide.",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "one pull request with exactly these five places and their tests changed; all suites green",
+   "found_utc": "2027-01-01T23:51Z"
   }
  ],
  "completed": [
@@ -99130,6 +99148,18 @@
    "means": "Read the row whole, with its Next step.",
    "applied": {
     "supervising session": "2027-01-01T23:22Z: the order of Monday's follow-ups changed; the evening report follows the row"
+   }
+  },
+  {
+   "utc": "2027-01-01T23:49Z",
+   "source": "the supervising chat (Fri 1 Jan 2027, 17:49 Chicago)",
+   "for": "supervising session, audit session and worker",
+   "recorded_by": "Claude, the supervising session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recsFy46FrwapvpJf. Recorded here 2027-01-01T23:51Z.",
+   "words": "In the private table, row recsFy46FrwapvpJf. Not here.",
+   "means": "STANDING, for every text written from now on. Read the row whole, with its Next step, before writing any email, post, form or page.",
+   "applied": {
+    "supervising session": "2027-01-01T23:51Z: stored drafts, live site and sent mail read against it, nothing to take back; task founder-line-20270101 added"
    }
   }
  ],
