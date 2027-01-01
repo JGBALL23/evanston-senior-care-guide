@@ -55588,7 +55588,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFV3FNtSVFf5ZvEoJ",
-   "utc": "2027-01-01T14:20Z",
+   "utc": "2027-01-01T14:21Z",
    "since_utc": "2027-01-01T14:12Z",
    "stock_ready_start": 136,
    "deliverables": [
@@ -55596,10 +55596,10 @@
    ],
    "time_s": {
     "tasks": 426,
-    "planning": 62
+    "planning": 151
    },
-   "mark_utc": "2027-01-01T14:20:08Z",
-   "productive_min": 1
+   "mark_utc": "2027-01-01T14:21:37Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
@@ -71387,9 +71387,9 @@
     "evidence": "A crawl of the live sitemap; check-guides.js, test.js and the checklist PDF test on a clone of main.",
     "output": "A review PR for a real defect on a page visitors reach, or a clean verdict.",
     "why": "Broken pages lose visitors and rankings.",
-    "last_checked_utc": "2026-12-29T13:29Z",
-    "next_check_utc": "2027-01-01T13:29Z",
-    "last_result": "29 Dec: live sitemap 198 URLs all 200 with one h1, title and self canonical (privacy.html has no meta description: a site-wide file, no visitor effect); 219 internal link targets all resolve; main 79b28e8: test.js 862/862, check-guides.js 14720/0, check-mobile-nav.py clean. /help/ and /senior-livin…",
+    "last_checked_utc": "2027-01-01T14:21Z",
+    "next_check_utc": "2027-01-04T14:21Z",
+    "last_result": "1 Jan: all 226 sitemap URLs answer 200, and so do /help/, /senior-living-prices/, /llms.txt and /api/find-help. All 247 distinct internal links found on those pages answer 200 (curl). Every repository suite passes on main fe3dc7e plus the package (PR #626: test.js 862/862, check-guides 14740/0, pay…",
     "last_added": 0
    },
    {
@@ -71440,6 +71440,7 @@
    }
   ],
   "sweep_log": [
+   "2027-01-01T14:21Z site-health +0: 1 Jan: all 226 sitemap URLs answer 200, and so do /help/, /senior-living-prices/, /llms.txt and /api/find-help. All 247 distinct internal links found on those …",
    "2027-01-01T14:20Z search-presence +0: 1 Jan: 3 searches in the research index (Evanston assisted living cost with licensed list and prices; memory care Evanston; the domain): 0 of 3, directories ow…",
    "2027-01-01T12:32Z asset-gaps +0: 1 Jan: the only query evidence is the routine-fire Search Console payload, the same Make read of 30 Dec (30 Nov-27 Dec) already gated for gaps on 31 Dec and 1 …",
    "2027-01-01T12:32Z channel-yield +0: 1 Jan: scoreboard 26 Dec-1 Jan: 262 visits (ESTIMATE, stylesheet method since 24 Dec), facebook 33, search 62; tour-form views 0. help_by_source (to 31 Dec 15:…",
@@ -71498,8 +71499,7 @@
    "2026-12-27T12:27Z live-accuracy +0: 27 Dec 12:3xZ: main moved 3be5d41 -> 5bf4b33 (#569). Its build-guides.py diff (16+/41-) removes the tour line from 24 guides and rewrites one section heading a…",
    "2026-12-27T12:27Z publish-ready +0: 27 Dec 12:3xZ: drafts unchanged (fcb04ab); the one draft not on main stays in #384 under the owner's line D. Nothing to package.",
    "2026-12-27T12:27Z draft-review +0: 27 Dec 12:3xZ: drafts head still fcb04ab (26 Dec 00:44Z); no new draft slug since the 00:0xZ pass. Nothing to review.",
-   "2026-12-27T12:27Z operator-next +0: 27 Dec 12:3xZ: 65 items ready for 28-29 Dec (52 email, 9 posts/other, 1 form, 3 by page address). Inline texts re-checked under the 27 Dec disclosure rule with…",
-   "2026-12-27T00:01Z asset-gaps +0: 27 Dec 00:0xZ: same Search Console read (23 Nov-20 Dec, read 23 Dec) as the 26 Dec 12:5xZ pass; no new query evidence. Lab look of this session tested survivor…"
+   "2026-12-27T12:27Z operator-next +0: 27 Dec 12:3xZ: 65 items ready for 28-29 Dec (52 email, 9 posts/other, 1 form, 3 by page address). Inline texts re-checked under the 27 Dec disclosure rule with…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
