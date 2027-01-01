@@ -54442,6 +54442,39 @@
     "ref": "PR #626"
    },
    "done_utc": "2027-01-01T14:17Z"
+  },
+  {
+   "id": "ACQ-2108",
+   "task": "Verdict on Skyline Village Chicago as a first-email target (supervising session, NEXT.md note of 31 Dec 15:44Z, point 5): write one first email only if its own site shows it is none of the four kinds not written to and the pool check passes.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "distribution:skyline-village-first-email-20270101",
+   "priority": 2,
+   "evidence": "ops/operator/NEXT.md, FOR THE WORKER 2026-12-31T15:44Z point 5",
+   "expected_tour_acquisition_value": "a village that co-sponsors with a nonprofit that already answered could pass /help/ to members choosing a place",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "ACT with one ready first email, or WATCH or DROP with the reason from its own page",
+   "status": "done",
+   "found_utc": "2027-01-01T14:22Z",
+   "result": "WATCH. Its own site could not be read on 1 Jan: skylinevillagechicago.org answered 403 to curl and to a headless browser (home and /about/), so the condition of the supervising session's note (its own site shows it is none of the four kinds not written to) cannot be met. Secondary evidence only (Checkbook listing, last updated May 2022): a members' village for the Gold Coast, the Loop, New East Side, River North and Streeterville. Those areas lie outside the 17 towns /help/ serves (Bannockburn to Winnetka), so a first email could not offer members a list for their own area; it would reach a member choosing near Evanston only by chance. No email written. Reopen when its own site answers, or when /help/ widens to Chicago (P5 read, 26 Jan).",
+   "verdicts": [
+    "skyline-village-chicago: WATCH (own site 403; area outside /help/'s 17 towns)"
+   ],
+   "sources": [
+    "https://www.skylinevillagechicago.org/ (403, 1 Jan 2027)",
+    "https://checkbook.org/chicago-area/elder-villages (read 1 Jan 2027, listing of May 2022)"
+   ],
+   "lesson": "A target's area has to be one /help/ serves before a first email can offer it; check that first.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ACQ-2108"
+   },
+   "done_utc": "2027-01-01T14:23Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -54452,7 +54485,7 @@
   "picked": "none",
   "why": "Worked: own look only (live site check, partners lab sprint empty); stopped: no-worthwhile-work; resume: cut window 14:00Z or a Search Console read whose period ends after 27 Dec"
  },
- "last_verified_action": "ACQ-2107 done 2027-01-01T14:17Z: Package PR #626 (claude/package-20270101, head 23401f9, from main fe3dc7e): #617, #618, #619, #620, #621 up to its verified head de26310, and the accuracy PR #…",
+ "last_verified_action": "ACQ-2108 done 2027-01-01T14:23Z: WATCH. Its own site could not be read on 1 Jan: skylinevillagechicago.org answered 403 to curl and to a headless browser (home and /about/), so the condition o…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55588,17 +55621,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFV3FNtSVFf5ZvEoJ",
-   "utc": "2027-01-01T14:22Z",
+   "utc": "2027-01-01T14:23Z",
    "since_utc": "2027-01-01T14:12Z",
    "stock_ready_start": 136,
    "deliverables": [
-    "publish_pr:PR #626"
+    "publish_pr:PR #626",
+    "verdict:ACQ-2108"
    ],
    "time_s": {
-    "tasks": 426,
+    "tasks": 514,
     "planning": 151
    },
-   "mark_utc": "2027-01-01T14:21:37Z",
+   "mark_utc": "2027-01-01T14:23:05Z",
    "productive_min": 3
   },
   "monitor": {
