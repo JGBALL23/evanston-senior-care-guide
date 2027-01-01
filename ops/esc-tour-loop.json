@@ -55692,11 +55692,13 @@
    "productive_min": 8,
    "time_s": {
     "planning": 147,
-    "tasks": 1311
+    "tasks": 1311,
+    "lab": 21
    },
-   "mark_utc": "2027-01-01T15:51:18Z",
+   "mark_utc": "2027-01-01T15:51:39Z",
    "deliverables": [
-    "publish_pr:PR #629"
+    "publish_pr:PR #629",
+    "lab:competitors built pr:628"
    ]
   },
   "monitor": {
@@ -70574,7 +70576,7 @@
    "pr": 629,
    "branch": "claude/package-20270101-b",
    "head": "ecb25c1904e080388e33733be075db5663f4bd04",
-   "cut_utc": "2027-01-01T15:58Z",
+   "cut_utc": "2027-01-01T15:50Z",
    "contains": [
     617,
     618,
@@ -92526,10 +92528,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-31T13:21Z",
-     "run": "cse_014eaiSeRCVZUyzf16cqV38e",
+     "last_utc": "2027-01-01T15:51Z",
+     "run": "cse_014eaiSd5djTwzmB3oxdE8F8",
      "project": null,
-     "result": "Lab look, 31 Dec 2026 (cse_014eaiSeRCVZUyzf16cqV38e), lens competitors, narrowed to two local searches from the 30 Dec read (period 30 Nov-27 Dec): 'senior respite care evanston il' (21 showings, place 26.5) and 'assisted living evanston il' (28 showings, place 68.5). Sources read today: results pages for both searches (web search, 31 Dec); carescout.com's Trulee Evanston page (fetched; seniorly.com now answers 308 to carescout.com); result entries from seniorliving.org, caring.com, aplaceformom.com, care.com, seniorhousingnet.com, thekey.com, epl.org. Records read first: research respite (la…",
+     "result": "Lab look, lens competitors, 1 Jan 2027, on the largest local choosing search group of the 30 Dec read (memory care naming Evanston: 154 impressions, plus 87 for dementia or Alzheimer's care, 0 clicks, positions about 66 to 85). Sources read today: web search results pages for \"memory care evanston il\" and \"dementia care evanston il\"; carescout.com/memory-care/illinois/evanston (seniorly.com now 308-redirects there); aplaceformom.com/memory-care/illinois/evanston; caring.com (403 to the fetch, seen only in the results page); visitingangels.com and cityofevanston.org Dementia Friendly Evanston …",
      "marker": null
     },
     "markets": {
@@ -92611,6 +92613,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2027-01-01T15:51Z",
+     "run": "cse_014eaiSd5djTwzmB3oxdE8F8",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:628"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": false,
+     "result": "Lab look, lens competitors, 1 Jan 2027, on the largest local choosing search group of the 30 Dec read (memory care naming Evanston: 154 impressions, plus 87 for dementia or Alzheimer's care, 0 clicks, positions about 66 to 85). Sources read today: web search results pages for \"memory care evanston il\" and \"dementia care evanston il\"; carescout.com/memory-care/illinois/evanston (seniorly.com now 308-redirects there); aplaceformom.com/memory-care/illinois/evanston; caring.com (403 to the fetch, seen only in the results page); visitingangels.com and cityofevanston.org Dementia Friendly Evanston (results page). Internal: /senior-living-evanston/ and /guides/memory-care-evanston/ on main; commits API for their dates. What wins for others: national directories hold page one with inflated counts. CareScout says 21 memory care communities \"in Evanston\", but 1 of its first 20 listings has an Evanston address. A Place for Mom says 48, and 51 elsewhere on the same page, with 2 of its first 10 in Evanston. Neither cites the State's record, and both lead with a phone line, an adviser or a quiz. The dementia results mix home care agencies with the City's dementia-friendly page. Candidates: (1) send the guide's best-placed local memory care page to the live list of the four State-listed programs. Built as PR #628: one sentence, no place named, suites green, reader check in this session. (2) A memory care landing of its own naming the places: held for the owner (#433, line D). (3) A first-screen answer on the dementia page for in-home care: outside the 28 Dec ranking rule (home care is not a residence choice). (4) Links from other sites to the list: the ceiling recorded in ledger LOCAL-INTENT. Verdict: one move built (PR #628). Its reading comes from the next Search Console read and the daily row's link counts."
+    },
     {
      "utc": "2027-01-01T14:58Z",
      "run": "cse_014eaiSedywBcnUaRJHtTm9w",
@@ -93325,18 +93341,6 @@
      "minutes": 0,
      "quick": true,
      "result": "Lens seekers, 29 Dec 2026 (cse_014eaiSav3iNgUU6HU7M2hUD). Sources read today with the web search tool: eight results pages for searches a choosing family types (assisted living Evanston cost; memory care Wilmette Glenview for my mother; Evanston caregiver support group January; assisted living rate increase letter January Illinois; Evanston senior living news; Evanston assisted living dementia forum threads; Skokie Niles options after hospital discharge; Evanston senior living closing or sold). Hosts in the answers: caring.com, aplaceformom.com, seniorly.com, seniorliving.org, care.com, seniorhousingnet.com, seniors.fyi, communityresourcefinder.org, juf.org, cje.net, berkadia.com, rejournals.com, hfs.illinois.gov, ilga.gov, patch.com, epl.org. Candidates weighed: (1) the guide in none of the eight answers; national directories hold every first page: already the finding of P2 (row recv6OKFlyDDgda3r) and ledger ANSWER-ENGINES; nothing new to build before #592 is read. (2) Caregiver groups this January (CJE Care Collective at the Evanston library 26 Jan; Community Resource Finder listings): already on file (ops/reviews/caregiver-support-groups-evanston.md, lab-local-respite-groups-2026-12-23.md, L14). (3) Ownership changes of two Evanston places in 2026 (a 160-unit community sold in Sept, a nursing home sold in March): the record pages follow the State's licensee and the operator is unchanged; no page fact changes. (4) Library community organisations directory and Patch: on file (pj23-directory-map, F280, F639). (5) Rate-increase and hospital-discharge questions of January: live guides exist (illinois-assisted-living-rate-increase, hospital-discharge-not-safe-to-go-home). (6) CCRC / life care Evanston searches (15 showings in the payload read): a town page would fall under the disclosure policy; held for the owner, and small. Verdict: empty sprint. Every candidate the look found is already a page, a play or an owner hold. What would reopen it: the read of #592 (answer engines) after it ships, a new Search Console read, or his yes to the other towns' pages."
-    },
-    {
-     "utc": "2026-12-29T18:16Z",
-     "run": "cse_014eaiSbtg9Pg7XhcsaVedKa",
-     "lens": "model",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "quick": true,
-     "result": "LENS model, 29 Dec 2026 18:2xZ (cse_014eaiSbtg9Pg7XhcsaVedKa). One source read today at an official host; the look and its result are in the private table, row recpPRbKhxLhRvp05. Nothing built on the site and no task queued (ledger MODEL, needs-owner). Reopens on the first genuine /help/ request or a later row of the private table."
     }
    ],
    "lenses": [
@@ -93507,9 +93511,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 22,
-    "empty_minutes": 7,
-    "last_utc": "2027-01-01T14:58Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2027-01-01T15:51Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
