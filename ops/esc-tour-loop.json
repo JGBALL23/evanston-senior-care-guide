@@ -55727,13 +55727,17 @@
    "time_s": {
     "tasks": 282,
     "projects": 120,
-    "planning": 43
+    "planning": 72
    },
-   "mark_utc": "2027-01-01T16:34:25Z",
+   "mark_utc": "2027-01-01T16:34:54Z",
    "productive_min": 2,
    "deliverables": [
     "project:PJ03 execute"
-   ]
+   ],
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2027-01-01T16:34Z"
+   }
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
@@ -71060,9 +71064,9 @@
     ],
     "owner_open": 12,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2027-01-01T14:23Z",
-    "last_plan_result": "1 Jan: Make Search Console read of 30 Dec (30 Nov to 27 Dec) and 3 research-index searches. Candidates: (1) memory-care-evanston link to the price page's memory-care figures: fails the gate because the page changed 26 and 28 Dec (title, request-for-help lead), so measure first; (2) /assisted-living…",
-    "last_plan_run": "cse_014eaiScFV3FNtSVFf5ZvEoJ"
+    "last_planned_utc": "2027-01-01T16:34Z",
+    "last_plan_result": "1 Jan 16:5xZ: lanes ranked by outcomes 28d (search 73, distribution 38, partnerships 11). Search was planned 14:23Z today on the same Search Console read (30 Dec, period to 27 Dec; the fire payload carries that same read) and records unchanged since; choosing searches (memory care/assisted living +…",
+    "last_plan_run": "cse_014eaiSavpbxjf1VP1kZZHKn"
    },
    {
     "id": "technical",
@@ -71113,9 +71117,9 @@
     "open_prs": [],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2027-01-01T01:43Z",
-    "last_plan_result": "1 Jan 01:5xZ: post texts are stocked to 5 Jan in the six groups and the supervising session set 1-2 Jan posts (private row recFE9SdNSTJtxGfi) and the Reel shares; a worker post text now would duplicate scheduled posts in the same groups; next input is the visits those posts bring (scoreboard 2 Jan).",
-    "last_plan_run": "cse_014eaiSaZhN41zY5o69xUbmC"
+    "last_planned_utc": "2027-01-01T16:34Z",
+    "last_plan_result": "1 Jan 16:5xZ: new evidence is the PJ03 +24 h read (24 help views, 0 starts; Reels and resident-group posts view, the Rogers Park group post of 30 Dec started and saved). Posts are stocked to 5 Jan and set by the supervising session; a worker post text now would duplicate them. The finding (tag text…",
+    "last_plan_run": "cse_014eaiSavpbxjf1VP1kZZHKn"
    },
    {
     "id": "partnerships",
@@ -71592,6 +71596,8 @@
    }
   ],
   "log": [
+   "2027-01-01T16:34Z distribution +0: 1 Jan 16:5xZ: new evidence is the PJ03 +24 h read (24 help views, 0 starts; Reels and resident-group posts view, the Rogers Park group post of 30 Dec started a…",
+   "2027-01-01T16:34Z search +0: 1 Jan 16:5xZ: lanes ranked by outcomes 28d (search 73, distribution 38, partnerships 11). Search was planned 14:23Z today on the same Search Console read (30 D…",
    "2027-01-01T14:23Z technical +0: 1 Jan: 226 sitemap URLs and 247 internal links answer 200; every suite passes on main plus package #626; the accuracy PR #625 is in the package. The optional E…",
    "2027-01-01T14:23Z search +0: 1 Jan: Make Search Console read of 30 Dec (30 Nov to 27 Dec) and 3 research-index searches. Candidates: (1) memory-care-evanston link to the price page's memor…",
    "2027-01-01T12:13Z conversion +0: 1 Jan: outcomes 28d: 354 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; last 7 days 262 visitors (other 167, search 62, facebook 33) …",
@@ -71629,9 +71635,7 @@
    "2026-12-30T16:56Z conversion +0: Read Netlify for the 24 h to 30 Dec 16:5xZ: the fb-esn-1229 arrivals walk through /help/ (view 3, started 2, email 2, tried 2, saved 2 beacons), which is the r…",
    "2026-12-30T16:56Z search +0: Looked at the launch payload's Search Console read (period 23 Nov to 20 Dec, read 23 Dec). It is older than the read on record (to 22 Dec, read 24 Dec), so it …",
    "2026-12-30T16:17Z conversion +1: 30 Dec 16:3xZ: read private row reck8tWqMN0nMi82m and ACQ-2059's lesson (one assessment path, 390 px only); passed: the remaining assessment paths, /help/ and …",
-   "2026-12-30T15:14Z distribution +0: 30 Dec 15:5xZ: read the lane's 20 map items and channel_yield, and ledger FB-LINK-POSTS (exhausted-market; posts already stocked day by day to 5 Jan), D13 (pos…",
-   "2026-12-30T15:13Z demand +0: 30 Dec 15:3xZ: this run's payload Search Console read (23 Dec, period 23 Nov-20 Dec) queries held against the 109 slugs on drafts, main's _dist/guides and DEMA…",
-   "2026-12-30T14:44Z search +0: 30 Dec 15:0xZ: main still d29902f (ls-remote), the same build the 13:21Z pass crawled; the routine-fire payload of this run carries the Search Console read of …"
+   "2026-12-30T15:14Z distribution +0: 30 Dec 15:5xZ: read the lane's 20 map items and channel_yield, and ledger FB-LINK-POSTS (exhausted-market; posts already stocked day by day to 5 Jan), D13 (pos…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -97339,7 +97343,7 @@
    ]
   },
   "evidence": {
-   "fp": "9487992f3edf",
+   "fp": "5e69a50fcd45",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
@@ -97348,7 +97352,7 @@
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "c7400088375a",
     "growth.json": "5ebd0a2189a4",
-    "live.json": "4526dba40bcc",
+    "live.json": "b3934f4624d1",
     "loopctl.py": "10de7d5c4bad",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
@@ -97414,7 +97418,7 @@
     "loop:planner/outcomes": "13460a68fba1",
     "loop:planner/package": "b4783a5f316c",
     "loop:planner/project_discovery": "54ee72e28a45",
-    "loop:planner/projects": "26c3747aa695",
+    "loop:planner/projects": "9f0be5e56994",
     "loop:planner/projects_about": "52075977543d",
     "loop:planner/retry_minutes": "22d200f8670d",
     "loop:planner/revenue": "a42261aac448",
@@ -97422,7 +97426,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "dc1ec0a74a99",
+    "loop:queue": "2bbd3c9448ca",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -97431,55 +97435,18 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2027-01-01T15:57Z",
+   "since_utc": "2027-01-01T16:34Z",
    "moved": [
-    "cloud.json",
-    "loop:completed",
-    "loop:controller/package",
-    "loop:last_verified_action",
-    "loop:owner_review_needed",
-    "loop:planner/lanes",
-    "loop:queue",
-    "loop:strategy",
-    "research",
-    "reviews",
-    "state.json",
-    "strategy"
+    "live.json",
+    "loop:planner/projects",
+    "loop:queue"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSd5djTwzmB3oxdE8F8",
-    "utc": "2027-01-01T15:57Z",
-    "day": "2027-01-01",
-    "open": {
-     "play": {
-      "basis": "needs-evidence",
-      "why": "Every play's next step waits for a Search Console read whose period ends after 27 Dec (TOWN-PAGES, EASIER-LOCAL-SEARCHES), on or after 22 to 27 Jan (LOCAL-INTENT, TITLES-QUERY-WORDS, ILLINOIS-RULE-QUESTIONS), or the ans…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "The stock for Mon 4 Jan is full (128) and Tue 5 Jan partly (29 plus the 24 long-form follow-ups prepared today). The 28 Dec reassessment measured first emails of these kinds at about 11 visits per 592 sends. More rows b…"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "This session took its real look (competitors lens, memory care page one, 4 outside hosts) and built PR #628. The next lens, objectives, is a re-read of the plan that the Monday check of 4 Jan does with the first week's …"
-     },
-     "planning": {
-      "basis": "low-value",
-      "why": "The new evidence today (the 30 Dec read) was used by the ladder pass and the map, and the search lane got its one supported change (#628). Build, publish and demand were planned on 31 Dec, and the statewide work they wo…"
-     },
-     "backlog discovery": {
-      "basis": "needs-evidence",
-      "why": "The decision-search map shows that every local gap now has a live page changed after the read window. What decides the next move is the next read (period after 27 Dec) and the /help/ openings by link, neither available …"
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the acquisition means about 600 to 1,500 openings a month of the request page (/help/). By the private reassessment (row recxb0BJvVoGohsCK), that needs the local place and town pages on page one, bought searches, or desks sending families. The last two wait on rows recxb0BJvVoGohsCK and recczAAau8nywkepd. Th…",
-     "next_best": "The next best independent move is links from other sites to the live list and record pages, and the reader-verified PR #628 and package #629 reaching the site through the daily merge.",
-     "worthwhile_when": "Worth resuming when a Search Console read whose period ends after 27 Dec arrives, when #628 or #629 is merged, when a held line in the private table is answered, or when the operator's 4 Jan round shows replies."
-    }
+   "lanes_empty": {
+    "search": "2027-01-01T16:34Z",
+    "distribution": "2027-01-01T16:34Z"
    },
-   "epoch": 68
+   "stop": null,
+   "epoch": 69
   }
  },
  "owner_decisions": [
