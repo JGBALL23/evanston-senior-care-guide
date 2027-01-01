@@ -26674,7 +26674,8 @@ GUIDES = [
         "bridge": ("These Wilmette and North Shore numbers tell you whom to call; "
                    "they cannot tell you how much daily help your parent needs now."),
         # 22 Dec 2026 (ACQ-1521, re-cut of ACQ-1393): Elderwerks' line, read that day.
-        "figures_except": "Elderwerks Educational Services&rsquo;, read on 22 December 2026",
+        "figures_except": ("Elderwerks Educational Services&rsquo;, read on 22 December 2026, and "
+                           "North Shore Senior Center&rsquo;s ride service (its notice period, who may ride and the car rule), read on 1 January 2027"),
         "reviewed": "2026-12-18",
         "title": "Who to Call in Wilmette When a Parent Needs Help",
         "h1": "Who to call in Wilmette when an older parent needs help",
