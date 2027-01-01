@@ -54326,6 +54326,33 @@
    ],
    "done_utc": "2026-12-31T19:51Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-2104",
+   "task": "Monthly strategy review",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "strategy-review:202701",
+   "priority": 2,
+   "evidence": "strategy/reviews/monthly",
+   "expected_tour_acquisition_value": "effort moves to what measurably brings visitors and tour requests",
+   "executor": "worker (research and preparation only)",
+   "done_when": "baseline, objective status, program next steps and frontier list rewritten from measured results; one entry in strategy/reviews/log",
+   "status": "done",
+   "found_utc": "2027-01-01T01:43Z",
+   "result": "December review written to strategy: baseline (as of 1 Jan), Q1 objective statuses, program next steps P1, P3, P4, P5, P9, one log entry. Moved: first 3 genuine family requests via /help/ on 29-30 Dec, opened mostly from tagged Facebook posts (16 openings) and help emails (6); local-intent showings ~150 a week (from ~5), 0 clicks at positions 55-85; 25 statewide pages at position 10 or better; 2 outside listings. Not moved: tour form 0. No change of direction, so no lettered decision; no frontier question added (0 open of 991 explored, the 28 Dec reassessment holds the month's questions). Estimates are marked as such.",
+   "deliverable": {
+    "type": "data",
+    "ref": "strategy/reviews/log 2026-12"
+   },
+   "sources": [
+    "ops/cloud.json scoreboard.daily",
+    "Make Search Console read 30 Dec (routine-fire payload)",
+    "outcomes --days 28"
+   ],
+   "done_utc": "2027-01-01T01:44Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -54336,7 +54363,7 @@
   "picked": "none ready",
   "why": "Worked: calendar lens look, empty; stopped: no-worthwhile-work; resume: Search Console period ending after 27 Dec or 4 Jan check"
  },
- "last_verified_action": "ACQ-2103 done 2026-12-31T19:51Z: Verdicts for the three hosts: North Shore Senior Center ACT: one event (Savvy Caregiver Training, Tuesdays 12 Jan to 16 Feb 2027, Glenview, dementia caregiving…",
+ "last_verified_action": "ACQ-2104 done 2027-01-01T01:44Z: December review written to strategy: baseline (as of 1 Jan), Q1 objective statuses, program next steps P1, P3, P4, P5, P9, one log entry. Moved: first 3 genuin…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55459,9 +55486,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZhN41zY5o69xUbmC",
-   "utc": "2027-01-01T01:42Z",
+   "utc": "2027-01-01T01:44Z",
    "since_utc": "2027-01-01T01:42Z",
-   "stock_ready_start": 136
+   "stock_ready_start": 136,
+   "time_s": {
+    "planning": 61,
+    "tasks": 79
+   },
+   "mark_utc": "2027-01-01T01:44:20Z",
+   "productive_min": 1,
+   "deliverables": [
+    "data:strategy/reviews/log 2026-12"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-31T20:59Z"
@@ -70292,9 +70328,9 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T20:59Z",
-    "last_plan_result": "Read the Make Search Console read of 30 Dec (30 Nov-27 Dec) queries and pages against the queue and completed tasks: 'pending hfs' (26 impressions, pos 5.7, 0 clicks) has a description change under its 28-day test since 25 Dec (ACQ-1650/ACQ-2079), so a second change would make neither measurable; i…",
-    "last_plan_run": "cse_014eaiSf92SGvdtT6FXs8ucT"
+    "last_planned_utc": "2027-01-01T01:43Z",
+    "last_plan_result": "1 Jan 01:5xZ: the only new evidence is the routine-fire Search Console payload, which is the same Make read of 30 Dec (30 Nov-27 Dec) the 20:59Z pass already put through the gate; no newer read, no new query or page row, so no candidate; next real input is the next Search Console read.",
+    "last_plan_run": "cse_014eaiSaZhN41zY5o69xUbmC"
    },
    {
     "id": "technical",
@@ -70344,9 +70380,9 @@
     "open_prs": [],
     "owner_open": 23,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T16:17Z",
-    "last_plan_result": "Read help_by_source (31 Dec: group posts the only source with families) and ops/state.json venues: 13 of 14 eligible groups have a ready text; the six-town group (next slot 7 Jan 15:38Z) had none: +1 (opening C). New groups are found by the operator's own Facebook search (31 Dec), not by the worker.",
-    "last_plan_run": "cse_014eaiSc91rKUrbDuG2UzHVd"
+    "last_planned_utc": "2027-01-01T01:43Z",
+    "last_plan_result": "1 Jan 01:5xZ: post texts are stocked to 5 Jan in the six groups and the supervising session set 1-2 Jan posts (private row recFE9SdNSTJtxGfi) and the Reel shares; a worker post text now would duplicate scheduled posts in the same groups; next input is the visits those posts bring (scoreboard 2 Jan).",
+    "last_plan_run": "cse_014eaiSaZhN41zY5o69xUbmC"
    },
    {
     "id": "partnerships",
@@ -70823,6 +70859,8 @@
    }
   ],
   "log": [
+   "2027-01-01T01:43Z distribution +0: 1 Jan 01:5xZ: post texts are stocked to 5 Jan in the six groups and the supervising session set 1-2 Jan posts (private row recFE9SdNSTJtxGfi) and the Reel shar…",
+   "2027-01-01T01:43Z search +0: 1 Jan 01:5xZ: the only new evidence is the routine-fire Search Console payload, which is the same Make read of 30 Dec (30 Nov-27 Dec) the 20:59Z pass already p…",
    "2026-12-31T20:59Z demand +0: Same read: Evanston queries (assisted living cost evanston il 56, dementia care evanston il 43, memory care evanston il 38, memory care facility evanston il 30…",
    "2026-12-31T20:59Z search +0: Read the Make Search Console read of 30 Dec (30 Nov-27 Dec) queries and pages against the queue and completed tasks: 'pending hfs' (26 impressions, pos 5.7, 0 …",
    "2026-12-31T19:54Z publish +0: 31 Dec 20:0xZ: publish lane has #623 in today's package (owner_wip 1); no publish-ready guide packet that is neither on main nor in an open PR; a second stacke…",
@@ -70860,9 +70898,7 @@
    "2026-12-30T14:44Z partnerships +0: 30 Dec 15:0xZ: read opportunity_map items of the lane: 4 ACT (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) each already has its han…",
    "2026-12-30T13:32Z technical +0: 30 Dec 13:3xZ on main d29902f (first technical pass since #591's 24 pages): test.js 862/862, check-guides.js 14,740/14,740; check-citations.sh 828 citations, 1…",
    "2026-12-30T13:21Z search +0: 30 Dec 13:2xZ: main still d29902f, the build crawled by the 01:4xZ pass; live crawl again: 224 sitemap URLs all 200, 245 internal link targets all 200. No Sear…",
-   "2026-12-30T01:53Z conversion +0: 30 Dec 01:5xZ: /help/ served from main's build (d29902f) in a headless browser, iPhone SE and desktop, /api and /t requests stubbed or blocked so no count move…",
-   "2026-12-30T01:49Z search +1: 30 Dec 01:4xZ: crawl of the live sitemap (224 URLs, all 200, canonical and h1 correct; long titles are front-loaded and not a defect); the 8 town pages live si…",
-   "2026-12-30T00:02Z distribution +0: Distribution: posts stocked day by day to 5 Jan (FB-LINK-POSTS), 37 em-help follow-ups for 30 Dec and 4 Jan, PR #597 waiting for the cut; the funnel read (veri…"
+   "2026-12-30T01:53Z conversion +0: 30 Dec 01:5xZ: /help/ served from main's build (d29902f) in a headless browser, iPhone SE and desktop, /api and /t requests stubbed or blocked so no count move…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -96556,12 +96592,12 @@
    ]
   },
   "evidence": {
-   "fp": "1d6cf4c774a4",
+   "fp": "b88f15786bd3",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "046e268110bc",
+    "cloud.json": "1daa0fd275df",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
     "growth.json": "2eb42c625d4f",
@@ -96569,7 +96605,7 @@
     "loopctl.py": "10de7d5c4bad",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "cb7884d684ed",
+    "state.json": "a59a239bcc5d",
     "tag_ledger.json": "39431974972e",
     "certs": "945a536720c1",
     "improve": "cd4629dc721d",
@@ -96599,7 +96635,7 @@
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "33a667255753",
-    "loop:owner_decisions": "0fe8ca441ce1",
+    "loop:owner_decisions": "72aa17238a1c",
     "loop:owner_review_needed": "5ec9090a86db",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
@@ -96639,7 +96675,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "01e9a98d15c1",
+    "loop:queue": "9f646e2b50bf",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -96648,51 +96684,19 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2026-12-31T23:28Z",
+   "since_utc": "2027-01-01T01:43Z",
    "moved": [
-    "loop:controller/idle_after_nothing_min",
+    "cloud.json",
     "loop:owner_decisions",
-    "research",
-    "tools"
+    "loop:queue",
+    "state.json"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSbvzYTLBkCJ5UU3yxy",
-    "utc": "2026-12-31T23:28Z",
-    "day": "2026-12-31",
-    "open": {
-     "play": {
-      "basis": "external-event",
-      "why": "Every worker play waits on a dated read: TOWN-PAGES and EASIER-LOCAL-SEARCHES on a Search Console period ending after 27 Dec (the payload ends on 27 Dec); WHO-HELPS-CHOOSE after 4 Jan; ANSWER-ENGINES 12 Jan; HOME-CARE-S…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "4 Jan holds 128 items; 5 Jan is short, but more first emails of classes listed used up (11 since 17 Dec; 592 sent for about 11 visits) cost usage (row rec3H7RmaIZKu5iq3) without raising the odds of a request (row recxb0…"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "One sprint this session (calendar lens, empty, recorded). The next suggested lens, model, is the way of earning, which waits on the owner's choice in the private table (13 days); a re-read today adds nothing."
-     },
-     "planning": {
-      "basis": "low-value",
-      "why": "Every lane was planned today with +0 (sessions of 31 Dec); nothing moved in the evidence since except the owner's usage note, so a new pass would repeat them."
-     },
-     "sweep angles": {
-      "basis": "needs-evidence",
-      "why": "channel-yield needs the next monitoring pass (night watch 04:00Z) for new 7-day counts; the pass at 20:59Z found about 12 visits and 0 tour requests."
-     },
-     "backlog discovery": {
-      "basis": "low-value",
-      "why": "Fallback avenues were taken 25 times recently and the investigation areas are all done (13 of 13); a 16th empty lab streak shows no unexamined pool today."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the requests needs choosing families reaching /help/ in volume: search positions for town and place queries now 65 to 85 must reach page one, or the held plays PAID-LOCAL-SEARCH, FB-LINK-POSTS, NEXTDOOR and LOCAL-PRESS must open (ledger: needs-owner). None of those is the worker's to raise.",
-     "next_best": "Read the first Search Console period ending after 27 Dec for the town and record pages live since 28-30 Dec; repeat the pattern of any page at position 10 or better.",
-     "worthwhile_when": "A Search Console read with a period ending after 27 Dec, the 4 Jan Monday check, a tour request or reply, or a held play's ledger entry changing."
-    }
+   "lanes_empty": {
+    "search": "2027-01-01T01:43Z",
+    "distribution": "2027-01-01T01:43Z"
    },
-   "epoch": 60
+   "stop": null,
+   "epoch": 61
   }
  },
  "owner_decisions": [
@@ -98085,14 +98089,13 @@
   "how_to_use": "Read this object when you plan (step 6e), sweep, explore and review. It ranks work; it never widens ROLE AND LIMITS. A working target is a yardstick for the monthly review, not a forecast and not a result. Rank a candidate that advances an objective of the current quarter above an equal-scoring one. The programs name what compounds: each has a standing angle, lane or step where its next step is found, so the backlog refills from the plan and not only from events. The monthly review (task keyed strategy-review:YYYYMM, due when status shows strategy.review_due) rewrites the baseline, each objective's status, the programs' next steps and the frontier list from measured results, adds one entry to reviews/log, and puts a change of direction to Joseph as one lettered decision.",
   "north_star": "Tour requests through the site's own form that Westminster Place can confirm, counted per month. Leading measures, read weekly: genuine local visitors by source; tour-path steps (checklist opens, assessment starts, tour-form views); Search Console clicks and impressions, local-intent queries first; outside pages that list the guide; organization replies. Tasks, commits, drafts and pages are never the measure.",
   "baseline": {
-   "as_of": "2026-12-01",
-   "genuine_visitors": "34 in the nine measured days 22-30 Nov (scoreboard): Facebook 22 (65%), search 3, referral 0, other 9; the last four days brought 7 (27 Nov 1, 28 Nov 1, 29 Nov 5, 30 Nov 0), all on days with or without an operator post",
-   "tour_requests": "0 in the scoreboard period (Gmail tour-request alerts: none)",
-   "tour_path_counts": "readable again since 26 Nov (beacon events): 22-30 Nov checklist opens 2, assessment starts 1, tour-form views 1; three earlier days null",
-   "search": "latest Make read 25 Nov (period 26 Oct-22 Nov, only 16-22 Nov with rows): 1,242 impressions, 2 clicks, average position 32.8; 781 impressions on does-medicare-pay-for-senior-care at 32.5; one Evanston query (assisted living cost evanston il, 5 impressions, position 78.2); 3 pages at position 10 or better for a query set of 10+ impressions (estate recovery 7.2/51, pre-admission screening 8.5/42, supportive living 8.0/12). No newer read yet: the next weekly read is expected about 2 Dec",
-   "pages": "53 guides live on main (71be59e, live since 30 Nov 15:31Z) against 32 on 26 Nov, including the Evanston nursing homes and rehab page; one local assisted-living page; the tour checklist PDF",
-   "authority": "11 referral emails sent, 0 organization replies, 0 outside pages known to list the guide",
-   "effort": "last 7 days (metrics): 76 sessions, 11.5 productive hours, 270 tasks: 98 verifications, 53 corrections, 28 review packets, 16 audits against 13 guides, 5 email drafts and 1 post text; 74 of 76 sessions stopped for no-worthwhile-work"
+   "as_of": "2027-01-01",
+   "family_requests": "FACT: 3 genuine family requests through /help/ (29 Dec 1, 30 Dec 2; scoreboard help_requests), the first ever; 0 tour requests through the tour form in December. 31 Dec help counts not read yet.",
+   "help_page": "FACT (estimates of steps, not people): 29-30 Dec help_views 30, help_starts 7, help_saved 5; openings came from tagged Facebook posts (fb-esn, fb-pro, fb-nsw, fb-rp, fb-res-hpk, page pin: 16), tagged emails (em-help-*: 6), the price sheet (3) and direct (11).",
+   "visits": "ESTIMATE: 326 visits on 25 readable December days (method breaks 16 and 24 Dec; 19-23 Dec lost): search 143, facebook 40, referral 11, other 213. By week: 11, 15, 52, 65, 183 (week of 28 Dec, four days).",
+   "search": "FACT, Make read 30 Dec (30 Nov-27 Dec): 6,916 impressions, 45 clicks, average position 29.7; last 7 days 15 clicks, 2,528 impressions. Queries naming Evanston, Niles, Rogers Park or Des Plaines (3+ showings each): about 600 showings, 0 clicks, positions mostly 55-85 (assisted living cost evanston il 56 at 72.4; memory care evanston il 38 at 77.2). 25 pages average position 10 or better with 10+ showings, all statewide guides.",
+   "authority": "FACT: 660 referral emails sent in all, 73 organisation replies, 2 outside pages list the guide.",
+   "note": "December review by worker cse_014eaiSaZhN41zY5o69xUbmC. Series breaks named in ops/cloud.json scoreboard note."
   },
   "diagnosis": [
    "THE CONSTRAINT, as read on 17 Dec 2026 (a reading of the numbers, read again whenever they move; not a rule, a required step or a report): too few local families who are choosing care see the guide. In the 26 days to 17 Dec the scoreboard holds 57 visits that could be families (Facebook 34, Google 13, other sites 10), 6 views of the tour form and 0 requests. At that size nothing after the visit can be judged, and the tour form is left alone until its reviews (owner, 16 Dec).",
@@ -98123,49 +98126,56 @@
       "text": "The tour path is measurable again.",
       "measure": "tour-path counts present in every daily scoreboard row",
       "working_target": "by 15 Dec 2026",
-      "status": "on track: tour-path counts present in every scoreboard row since 26 Nov (null 23-25 Nov); keep for 14 more days to call it met (1 Dec review)"
+      "status": "met with a caveat: step counts on every readable row since 26 Nov; 19-23 Dec visits lost for good (1 Jan review)",
+      "status_before_0101": "on track: tour-path counts present in every scoreboard row since 26 Nov (null 23-25 Nov); keep for 14 more days to call it met (1 Dec review)"
      },
      {
       "id": "Q1-2",
       "text": "Every decision-stage question an Evanston family searches has one page that answers it on the first screen; the nearest towns are covered where evidence supports it.",
       "measure": "local-intent impressions a week (Search Console queries naming Evanston or a North Shore town)",
       "working_target": "300 a week by the end of February (5 in the week of 16-22 Nov); town coverage decided by a research report in December",
-      "status": "behind: 5 local-intent impressions in the only read (16-22 Nov); local pages live now: assisted living Evanston, nursing homes and rehab Evanston (30 Nov); town research report not written yet (1 Dec review)"
+      "status": "behind but moving: about 600 local-intent showings in 28 days (about 150 a week, from 5 a week in November), 0 clicks, positions 55-85; Evanston directory and four record pages live since 28 Dec, other towns' pages wait for the owner's yes (1 Jan review)",
+      "status_before_0101": "behind: 5 local-intent impressions in the only read (16-22 Nov); local pages live now: assisted living Evanston, nursing homes and rehab Evanston (30 Nov); town research report not written yet (1 Dec review)"
      },
      {
       "id": "Q1-3",
       "text": "Pages that already show in search move up a rung each month (page ladder).",
       "measure": "pages with an average position of 10 or better for a query with at least 10 impressions",
       "working_target": "12 by the end of February",
-      "status": "3 of 12 (estate recovery, pre-admission screening, supportive living at 10 or better with 10+ impressions; 25 Nov read) (1 Dec review)"
+      "status": "met on a page-level proxy: 25 pages average position 10 or better with 10+ showings (30 Dec read); all statewide, so they bring few choosing families (1 Jan review)",
+      "status_before_0101": "3 of 12 (estate recovery, pre-admission screening, supportive living at 10 or better with 10+ impressions; 25 Nov read) (1 Dec review)"
      },
      {
       "id": "Q1-4",
       "text": "Local reach beyond one channel.",
       "measure": "genuine visitors a month and the share from outside Facebook",
       "working_target": "300 a month by February, at least a third from search, referrals and other local sources (25 in four days now, 64% Facebook)",
-      "status": "behind: 34 genuine visitors in nine measured days (about 110 a month at that rate), 35% from outside Facebook; four of the last four days under 6 (1 Dec review)"
+      "status": "on track on an estimate: 326 visits on 25 readable December days, 88% from outside Facebook; series breaks 16 and 24 Dec (1 Jan review)",
+      "status_before_0101": "behind: 34 genuine visitors in nine measured days (about 110 a month at that rate), 35% from outside Facebook; four of the last four days under 6 (1 Dec review)"
      },
      {
       "id": "Q1-5",
       "text": "The guide earns its first outside listings with things worth listing, not with requests.",
       "measure": "outside pages known to list the guide (scoreboard totals, placements_live)",
       "working_target": "3 by the end of February (0 now)",
-      "status": "0 of 3: no outside page lists the guide; plain email requests closed (11 sent, 0 replies); asset-led approaches (PJ02 press tips, PJ07, PJ08) not yet measured (1 Dec review)"
+      "status": "2 of 3: two outside pages list the guide (1 Jan review)",
+      "status_before_0101": "0 of 3: no outside page lists the guide; plain email requests closed (11 sent, 0 replies); asset-led approaches (PJ02 press tips, PJ07, PJ08) not yet measured (1 Dec review)"
      },
      {
       "id": "Q1-6",
       "text": "Families and search systems can see who writes and reviews the guide and how it is sourced.",
       "measure": "trust elements live",
       "working_target": "the parts that need no decision in a package by 31 Dec; anything about Joseph or Westminster Place as one lettered decision",
-      "status": "open: no trust elements recorded as live; F04 verdict act not yet turned into a page change (1 Dec review)"
+      "status": "not re-read in this review (1 Jan review)",
+      "status_before_0101": "open: no trust elements recorded as live; F04 verdict act not yet turned into a page change (1 Dec review)"
      },
      {
       "id": "Q1-7",
       "text": "First tour requests through the form.",
       "measure": "tour requests a month (north star)",
       "working_target": "at least 1 a month by February",
-      "status": "0 tour requests so far (1 Dec review)"
+      "status": "tour form 0; the request page brought the first 3 genuine family requests on 29-30 Dec (1 Jan review)",
+      "status_before_0101": "0 tour requests so far (1 Dec review)"
      }
     ],
     "theme_before_1217": "Measure the path, win local intent, climb with what already ranks"
@@ -98259,8 +98269,9 @@
     "compounds": "the same pages improve read after read instead of new pages starting from zero",
     "cadence": "weekly, after Make's Search Console read (Wednesday evening UTC)",
     "measure": "rungs gained per month",
-    "next_step": "On each weekly read: first the rows that name Evanston or a North Shore town (16 Dec: /assisted-living-evanston/ at position 71 with 167 impressions), then the pages nearest position 10. Make's query rows stop after the letter n (17 Dec): until that is mended, read the page rows for the towns.",
-    "next_step_before_1217": "Ladder pass on the next Make read (about 2 Dec): rungs for the 53 live pages; the five closest to position 10 get one title/description or first-screen change each, none on an element changed in the last 28 days."
+    "next_step": "On each read: first the queries naming Evanston and the nearby towns (about 600 showings, 0 clicks, positions 55-85 on the 30 Dec read) against the record and price pages live since 28-29 Dec; measure those before any change to statewide pages.",
+    "next_step_before_1217": "Ladder pass on the next Make read (about 2 Dec): rungs for the 53 live pages; the five closest to position 10 get one title/description or first-screen change each, none on an element changed in the last 28 days.",
+    "next_step_before_0101": "On each weekly read: first the rows that name Evanston or a North Shore town (16 Dec: /assisted-living-evanston/ at position 71 with 167 impressions), then the pages nearest position 10. Make's query rows stop after the letter n (17 Dec): until that is mended, read the page rows for the towns."
    },
    {
     "id": "P2",
@@ -98280,7 +98291,8 @@
     "compounds": "every dated moment prepared once is reused and improved each year",
     "cadence": "weekly look 45 days ahead",
     "measure": "moments with a page and a post ready ten days before",
-    "next_step": "Holiday visits run to 1 January: one post text per open operator slot using the noticed-changes guide; 1 January Medicare figures queued; Medicare Advantage Open Enrollment (1 Jan-31 Mar) section ready by 20 Dec."
+    "next_step": "Holiday visits ended 1 Jan (the New Year guide: 103 showings, position 9.2, 3 clicks). Next: Medicare Advantage Open Enrollment to 31 Mar and the 2027 figures where a live page states them.",
+    "next_step_before_0101": "Holiday visits run to 1 January: one post text per open operator slot using the noticed-changes guide; 1 January Medicare figures queued; Medicare Advantage Open Enrollment (1 Jan-31 Mar) section ready by 20 Dec."
    },
    {
     "id": "P4",
@@ -98289,8 +98301,9 @@
     "compounds": "hooks and venues that brought visitors are reused; the others are dropped",
     "cadence": "whenever the operator has room to post",
     "measure": "genuine visitors by ref tag",
-    "next_step": "A text ready for every slot the operator has, local to the group's town where a town page exists. Facebook brought 29 visits in its first 12 days and 5 in the last 14 from 7 posts (17 Dec): read each post's visits at 48 hours and say which kind of post still brings them. Care questions that members ask in the groups are the operator's to find and to answer in public; keep a short, sourced answer ready for the common ones (paying, the first call, respite).",
-    "next_step_before_1217": "Measure fb-rp-1130 and the 5 Dec Edgewater slot (PJ03, PJ11); prepare a post text for every operator slot through mid-December: this is the only program that has brought visitors so far."
+    "next_step": "Every post and email carries a tagged link to /help/; read help_views by arrival tag at 48 hours and repeat the kinds that opened the page (29-30 Dec: Facebook group posts 16 openings, help emails 6).",
+    "next_step_before_1217": "Measure fb-rp-1130 and the 5 Dec Edgewater slot (PJ03, PJ11); prepare a post text for every operator slot through mid-December: this is the only program that has brought visitors so far.",
+    "next_step_before_0101": "A text ready for every slot the operator has, local to the group's town where a town page exists. Facebook brought 29 visits in its first 12 days and 5 in the last 14 from 7 posts (17 Dec): read each post's visits at 48 hours and say which kind of post still brings them. Care questions that members ask in the groups are the operator's to find and to answer in public; keep a short, sourced answer ready for the common ones (paying, the first call, respite)."
    },
    {
     "id": "P5",
@@ -98299,9 +98312,10 @@
     "compounds": "each listing lifts every page",
     "cadence": "as organisations answer; every message written for one organisation",
     "measure": "outside pages that list the guide; organization replies",
-    "next_step": "From answer to placement. About 40 organisations have answered and 2 public pages list the guide (17 Dec). For each one that answered: what it confirmed, whether it lists or hands out the guide, and one concrete offer in its own thread, written for it (the printable for its desk or packet, a line on its resources page); nothing is promised in the owner's name, no call, no meeting (owner, 10 Dec). Count pages that list the guide and visits from other sites. New first emails come from new local pages: the email that asks an organisation to check its own line is answered about 4 times in 10, other kinds about 1 in 20.",
+    "next_step": "Multiply first: organisations that already said yes get the request page (supervising session 31 Dec; the rest 4 Jan), then repeat a yes with similar keepers.",
     "cadence_before_1217": "at most three proposals per class before a response is seen",
-    "next_step_before_1217": "Measure the press tips (PJ02) and the Evanston Chicago village listing (PJ07) after the operator ships; build the professionals page (PJ08). No new plain-request class."
+    "next_step_before_1217": "Measure the press tips (PJ02) and the Evanston Chicago village listing (PJ07) after the operator ships; build the professionals page (PJ08). No new plain-request class.",
+    "next_step_before_0101": "From answer to placement. About 40 organisations have answered and 2 public pages list the guide (17 Dec). For each one that answered: what it confirmed, whether it lists or hands out the guide, and one concrete offer in its own thread, written for it (the printable for its desk or packet, a line on its resources page); nothing is promised in the owner's name, no call, no meeting (owner, 10 Dec). Count pages that list the guide and visits from other sites. New first emails come from new local pages: the email that asks an organisation to check its own line is answered about 4 times in 10, other kinds about 1 in 20."
    },
    {
     "id": "P6",
@@ -98339,7 +98353,8 @@
     "compounds": "effort moves to what measurably works",
     "cadence": "monthly; outcomes rows weekly",
     "measure": "share of session time in the two best-yielding programs",
-    "next_step": "Next review in the first session of January 2027: compare visitors by source and the share of session time in P4 and P2 against this review."
+    "next_step": "Next review in the first session of February 2027: family requests, conversations and introduction requests by arrival tag against this baseline.",
+    "next_step_before_0101": "Next review in the first session of January 2027: compare visitors by source and the share of session time in P4 and P2 against this review."
    }
   ],
   "ladder": {
@@ -99574,6 +99589,15 @@
      "what_did_not": "Visitors: 34 genuine in nine measured days, 65% Facebook, 3 from search, 0 referrals, 0 tour requests; search clicks 2 in the only read; local-intent impressions 5; no outside listing; 0 replies to 11 emails. Last week's effort went mostly to verification, correction and audit (167 of 270 tasks) while 74 of 76 sessions ended for lack of work.",
      "what_changes": "Ranking only, inside the plan: acquisition before maintenance as time_split already says. Each session first prepares operator post texts for open slots (P4), then the town report and local pages (P2), then ladder changes on the next read (P1); accuracy audits only when a reader reopens something or a dated figure changes (P8). No change of direction, so no lettered decision.",
      "objective_status": "Q1-1 on track; Q1-2, Q1-4 behind; Q1-3 3 of 12; Q1-5 0 of 3; Q1-6 open; Q1-7 0."
+    },
+    {
+     "month": "2026-12",
+     "utc": "2027-01-01T02:10Z",
+     "run": "cse_014eaiSaZhN41zY5o69xUbmC",
+     "what_moved": "The first 3 genuine family requests (29-30 Dec) through /help/, opened mostly from tagged Facebook posts and help emails; local-intent showings from about 5 to about 150 a week; 25 statewide pages at position 10 or better; 2 outside listings; visits about 183 in the last four-day week (estimate).",
+     "what_did_not": "Tour requests 0; local-intent clicks 0 at positions 55-85; cold first emails (660 sent) brought few visits; 19-23 Dec visits lost.",
+     "what_changes": "Ranking only, inside the plan and the constraint set on 28 Dec: work is ranked by whether it brings a choosing family to /help/ or helps one there send the request; tagged posts and yes-sayers first, then local place and price pages on the search reads. No change of direction, so no lettered decision. Frontier: none added (0 open of 991 explored; the 28 Dec reassessment holds the month's questions).",
+     "objective_status": "Q1-1 met with caveat; Q1-2 behind, moving; Q1-3 met (page proxy); Q1-4 on track (estimate); Q1-5 2 of 3; Q1-6 not re-read; Q1-7 0 tour, 3 family requests."
     }
    ]
   },
@@ -99585,8 +99609,8 @@
    "Verified work reaches families only through Joseph's merge of the daily package; the merge now publishes automatically."
   ],
   "principle_before_1217": "One change per page element, then measure before changing it again.",
-  "revised_utc": "2026-12-17T21:50Z",
-  "revised_by": "supervising session",
+  "revised_utc": "2027-01-01T02:10Z",
+  "revised_by": "cse_014eaiSaZhN41zY5o69xUbmC",
   "revised_note": "After the owner's message of 17 Dec 2026, 15:11 Chicago (owner_decisions 2026-12-17T21:11Z): diagnosis rewritten from that day's numbers; Q1's theme names the one constraint; next steps of P1, P2, P4, P5 and P6 brought up to date. Removed, because they were the supervising session's own limits and not the owner's: P2 'one local asset a week'; P5 'at most three proposals per class before a response is seen' and 'No new plain-request class'; P1 'none on an element changed in the last 28 days'; P6 'a change to a step only after 30 genuine visitors' (the owner's rule of 16 Dec stands in its place); the principle that made a page element wait for a measurement. The earlier texts are kept beside the new ones (..._before_1217). This is a way of reading the numbers: it adds no rule, no required step and no report.",
   "owner_objectives": {
    "said_utc": "2026-12-18T17:34Z",
@@ -99870,7 +99894,17 @@
    ]
   },
   "revised_note_1221": "v3, 21 Dec 2026, on the owner's words of that day (owner_decisions 2026-12-21T21:11Z): strategy/constraint holds the business's current biggest constraint with its evidence, measure, scale and invalidation tests; planner/investigation holds his list of thirteen areas; the plays in ops/strategy/LEDGER.json carry a volume object. Nothing in v2 is removed: time_split stays the plan's guide and is not a quota (his words: no arbitrary percentage allocations). Set by the owner's audit session, 21 Dec 2026.",
-  "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word."
+  "revised_note_1222": "The time split (about 80, 15 and 5 per cent; written on 26 Nov 2026 as an owner rule of 17 Nov, a sentence found in no record of his words) was retired entirely by the owner on 22 Dec 2026, 15:34 Chicago: \"Retire the 80/15/5 allocation entirely. Dynamically allocate effort according to the highest-impact business constraint.\" The plan holds no share of time, percentage or fixed order of kinds of work; strategy/constraint says what holds the business back and work is ranked against it. Set by the supervising session on his word.",
+  "baseline_before_0101": {
+   "as_of": "2026-12-01",
+   "genuine_visitors": "34 in the nine measured days 22-30 Nov (scoreboard): Facebook 22 (65%), search 3, referral 0, other 9; the last four days brought 7 (27 Nov 1, 28 Nov 1, 29 Nov 5, 30 Nov 0), all on days with or without an operator post",
+   "tour_requests": "0 in the scoreboard period (Gmail tour-request alerts: none)",
+   "tour_path_counts": "readable again since 26 Nov (beacon events): 22-30 Nov checklist opens 2, assessment starts 1, tour-form views 1; three earlier days null",
+   "search": "latest Make read 25 Nov (period 26 Oct-22 Nov, only 16-22 Nov with rows): 1,242 impressions, 2 clicks, average position 32.8; 781 impressions on does-medicare-pay-for-senior-care at 32.5; one Evanston query (assisted living cost evanston il, 5 impressions, position 78.2); 3 pages at position 10 or better for a query set of 10+ impressions (estate recovery 7.2/51, pre-admission screening 8.5/42, supportive living 8.0/12). No newer read yet: the next weekly read is expected about 2 Dec",
+   "pages": "53 guides live on main (71be59e, live since 30 Nov 15:31Z) against 32 on 26 Nov, including the Evanston nursing homes and rehab page; one local assisted-living page; the tour checklist PDF",
+   "authority": "11 referral emails sent, 0 organization replies, 0 outside pages known to list the guide",
+   "effort": "last 7 days (metrics): 76 sessions, 11.5 productive hours, 270 tasks: 98 verifications, 53 corrections, 28 review packets, 16 audits against 13 guides, 5 email drafts and 1 post text; 74 of 76 sessions stopped for no-worthwhile-work"
+  }
  },
  "next_discovery": "Next due: 1 Jan 2027, the 2027 figure and rule re-reads (technical tasks, HOME-CARE-STATE-LIST) and the 14:00Z package cut; the next Make Search Console read judges the town and directory pages. Waiting on Joseph: the board in the private table (row recsr89bUNCtV2g4X)."
 }
