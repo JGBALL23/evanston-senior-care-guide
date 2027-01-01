@@ -857,6 +857,21 @@
    "found_utc": "2026-12-31T18:55Z",
    "owner_decision": "Not cut by the worker (cse_014eaiSd2NHSqkJHmxrAjHxF, 31 Dec 2026). (1) Its done_when names the pull request of ACQ-2100 (help-follow-up-three-days-20261231), and that pull request does not exist: ACQ-2100 is waiting_on_owner because it changes consent, the privacy page and when the site writes to a family. (2) This sentence is itself a promise to a family about how its data is deleted (netlify/functions/help-answer.mjs line 247, mirrored in help/index.html line 197 and pinned by tools/test_find_help.mjs line 305 via 'reply DELETE'). A worker session does not change what the site tells families about their data (ROLE AND LIMITS: privacy notice and site-wide netlify/ files). Joseph or the supervising session: make it together with ACQ-2100 by hand. Found on main today: the old words stand in both files; the new words in the task are ready to paste.",
    "result": "Checked on main 31 Dec 2026: the sentence 'To have it all deleted, reply DELETE.' stands in netlify/functions/help-answer.mjs:247 and help/index.html:197; tests in tools/test_find_help.mjs match on 'reply DELETE' only, so the new words would keep them passing. Not changed: the target pull request (ACQ-2100) does not exist and the change is privacy wording for families, outside worker limits."
+  },
+  {
+   "id": "ACQ-2106",
+   "task": "Verify the ETS corrections on claude/accuracy-20270101 (commits 944c8ff, 242b488, 9e8e5c4, bad0474: Northbrook, Northfield, Wilmette, Winnetka who-to-call guides)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:nssc-ets:bad0474",
+   "priority": 1,
+   "evidence": "ACQ-2105: four correction commits on claude/accuracy-20270101",
+   "expected_tour_acquisition_value": "quality gate: no sentence ships before a second reader verified it",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader agent; 'Reader check' lines and 'Corrections verified' or 'Reopened' in each of the four packets",
+   "status": "ready",
+   "found_utc": "2027-01-01T12:29Z"
   }
  ],
  "completed": [
@@ -54353,6 +54368,42 @@
    ],
    "done_utc": "2027-01-01T01:44Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-2105",
+   "task": "Accuracy audit: North Shore Senior Center ETS paragraph on the Northbrook, Northfield, Wilmette and Winnetka who-to-call guides (source changed: 10 days' notice, 'independent adults', car transfer rule)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:nssc-ets-20270101",
+   "priority": 1,
+   "evidence": "quotecheck --all on main fe3dc7e, 1 Jan 2027: ETS quotations NOT FOUND on nssc.org/programs/support-and-resources/ (page readable); page re-read 1 Jan 2027 by WebFetch and curl: 'At least 10 days advance notice is required.'",
+   "expected_tour_acquisition_value": "a family in four North Shore towns that follows the guide's 7-day figure books too late and loses the ride; a correct who-to-call page keeps the trust that brings families back to /help/",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit per guide on claude/accuracy-20270101 with every quotation FOUND, all suites green, a packet section in ops/reviews/live/<slug>.md, and a verify-live task for the independent reader",
+   "score": 15.0,
+   "status": "done",
+   "found_utc": "2027-01-01T12:29Z",
+   "result": "quotecheck --all on main fe3dc7e (1 Jan): 49 NOT FOUND in 22 guides; most sit behind unreadable or known-walled sources as on 31 Dec. New and real: North Shore Senior Center changed its Escorted Transportation Service text (read 1 Jan by WebFetch and curl): 'At least 10 days advance notice is required.' (guides said 7), 'independent adults age 60+' (guides quoted 'independent older adults'), and a new rule 'Clients must be able to get in and out of a car without assistance.' Corrected on four live guides (Northbrook, Northfield, Wilmette, Winnetka who-to-call) in the rolling accuracy branch claude/accuracy-20270101, one commit per guide (944c8ff, 242b488, 9e8e5c4, bad0474); reviewed dates unchanged; only those four built pages and build-guides.py differ from main. All four guides: every quotation FOUND. Suites: test.js 862/862, check-guides 14740/0, paying_nav, direct_inquiry 29/29, every tools/test_*.mjs and test_*.py pass. Verify task ACQ-2106 for the independent reader.",
+   "verdicts": [
+    "northbrook-who-to-call: corrected",
+    "northfield-who-to-call: corrected",
+    "wilmette-who-to-call: corrected",
+    "winnetka-who-to-call: corrected"
+   ],
+   "sources": [
+    "https://www.nssc.org/programs/support-and-resources/ (read 1 Jan 2027)"
+   ],
+   "lesson": "A provider's service page can change its notice period silently; the all-guides checker finds it only when the old words are inside quotation marks.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "claude/accuracy-20270101 bad0474"
+   },
+   "done_utc": "2027-01-01T12:29Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -54363,7 +54414,7 @@
   "picked": "none (no ready tasks; outside the operating window)",
   "why": "Worked: night-watch monitor (site 4/4 200, 0 tour requests, 0 new replies, no new merges); stopped: time (operating window closed); resume: window opens 2027-01-01T12:00Z"
  },
- "last_verified_action": "ACQ-2104 done 2027-01-01T01:44Z: December review written to strategy: baseline (as of 1 Jan), Q1 objective statuses, program next steps P1, P3, P4, P5, P9, one log entry. Moved: first 3 genuin…",
+ "last_verified_action": "ACQ-2105 done 2027-01-01T12:29Z: quotecheck --all on main fe3dc7e (1 Jan): 49 NOT FOUND in 22 guides; most sit behind unreadable or known-walled sources as on 31 Dec. New and real: North Shore…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55486,9 +55537,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd46Tfbp3hryjskCGK",
-   "utc": "2027-01-01T12:12Z",
+   "utc": "2027-01-01T12:30Z",
    "since_utc": "2027-01-01T12:12Z",
-   "stock_ready_start": 136
+   "stock_ready_start": 136,
+   "time_s": {
+    "planning": 240,
+    "tasks": 828
+   },
+   "mark_utc": "2027-01-01T12:29:48Z",
+   "productive_min": 1,
+   "deliverables": [
+    "correction:claude/accuracy-20270101 bad0474"
+   ],
+   "current": {
+    "what": "ACQ-2106",
+    "since_utc": "2027-01-01T12:29Z"
+   }
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
@@ -70421,9 +70485,9 @@
     ],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T18:49Z",
-    "last_plan_result": "31 Dec crawl of the live site: all 226 sitemap URLs answer 200; all 247 distinct internal links found on those pages answer 200. No broken page or link, so no fix to plan.",
-    "last_plan_run": "cse_014eaiSasgLKpxVkWfnpYqQb"
+    "last_planned_utc": "2027-01-01T12:13Z",
+    "last_plan_result": "1 Jan 12:2xZ crawl: sitemap 226 URLs all 200; 251 internal links and assets from those pages all 200; 909 outbound links: 660 200, 42 403 (bot walls), 2 404 only the fonts.googleapis/gstatic bare preconnect hosts (not links a visitor follows), 205 no answer of which 204 ilga.gov (TLS chain unknown …",
+    "last_plan_run": "cse_014eaiSd46Tfbp3hryjskCGK"
    },
    {
     "id": "conversion",
@@ -70437,9 +70501,9 @@
     "open_prs": [],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T16:17Z",
-    "last_plan_result": "Read scoreboard.help_by_source and steps_read: no measured defect at a step; the request note's mixed form was just changed (package #623); the tour form waits for the owner's 25-view review (2 on record). Nothing passes the gate before the package is live and read.",
-    "last_plan_run": "cse_014eaiSc91rKUrbDuG2UzHVd",
+    "last_planned_utc": "2027-01-01T12:13Z",
+    "last_plan_result": "1 Jan: outcomes 28d: 354 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; last 7 days 262 visitors (other 167, search 62, facebook 33) and 0 form views. Form views stay far below the owner's first review point (25 genuine views, 16 Dec), so no redesign; the path was walked o…",
+    "last_plan_run": "cse_014eaiSd46Tfbp3hryjskCGK",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -70933,6 +70997,8 @@
    }
   ],
   "log": [
+   "2027-01-01T12:13Z conversion +0: 1 Jan: outcomes 28d: 354 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; last 7 days 262 visitors (other 167, search 62, facebook 33) …",
+   "2027-01-01T12:13Z technical +0: 1 Jan 12:2xZ crawl: sitemap 226 URLs all 200; 251 internal links and assets from those pages all 200; 909 outbound links: 660 200, 42 403 (bot walls), 2 404 on…",
    "2027-01-01T01:43Z distribution +0: 1 Jan 01:5xZ: post texts are stocked to 5 Jan in the six groups and the supervising session set 1-2 Jan posts (private row recFE9SdNSTJtxGfi) and the Reel shar…",
    "2027-01-01T01:43Z search +0: 1 Jan 01:5xZ: the only new evidence is the routine-fire Search Console payload, which is the same Make read of 30 Dec (30 Nov-27 Dec) the 20:59Z pass already p…",
    "2026-12-31T20:59Z demand +0: Same read: Evanston queries (assisted living cost evanston il 56, dementia care evanston il 43, memory care evanston il 38, memory care facility evanston il 30…",
@@ -70970,9 +71036,7 @@
    "2026-12-30T15:13Z demand +0: 30 Dec 15:3xZ: this run's payload Search Console read (23 Dec, period 23 Nov-20 Dec) queries held against the 109 slugs on drafts, main's _dist/guides and DEMA…",
    "2026-12-30T14:44Z search +0: 30 Dec 15:0xZ: main still d29902f (ls-remote), the same build the 13:21Z pass crawled; the routine-fire payload of this run carries the Search Console read of …",
    "2026-12-30T14:44Z partnerships +0: 30 Dec 15:0xZ: read opportunity_map items of the lane: 4 ACT (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) each already has its han…",
-   "2026-12-30T13:32Z technical +0: 30 Dec 13:3xZ on main d29902f (first technical pass since #591's 24 pages): test.js 862/862, check-guides.js 14,740/14,740; check-citations.sh 828 citations, 1…",
-   "2026-12-30T13:21Z search +0: 30 Dec 13:2xZ: main still d29902f, the build crawled by the 01:4xZ pass; live crawl again: 224 sitemap URLs all 200, 245 internal link targets all 200. No Sear…",
-   "2026-12-30T01:53Z conversion +0: 30 Dec 01:5xZ: /help/ served from main's build (d29902f) in a headless browser, iPhone SE and desktop, /api and /t requests stubbed or blocked so no count move…"
+   "2026-12-30T13:32Z technical +0: 30 Dec 13:3xZ on main d29902f (first technical pass since #591's 24 pages): test.js 862/862, check-guides.js 14,740/14,740; check-citations.sh 828 citations, 1…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -71002,9 +71066,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-31T12:40Z",
-    "next_check_utc": "2027-01-01T00:40Z",
-    "last_result": "31 Dec: the one drafts page not on main (licensed-assisted-living-near-evanston-idph-list, publish-ready) is in publish batch #384, which controller/package/excluded holds out of the package; no other qualifying page.",
+    "last_checked_utc": "2027-01-01T12:16Z",
+    "next_check_utc": "2027-01-02T00:16Z",
+    "last_result": "1 Jan: the only publish-ready draft not on main (licensed-assisted-living-near-evanston-idph-list) is already in open publish batch #384; no other page on drafts qualifies.",
     "last_added": 0
    },
    {
@@ -71017,9 +71081,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-31T12:40Z",
-    "next_check_utc": "2027-01-01T00:40Z",
-    "last_result": "31 Dec: drafts has 1 guide not on main (licensed-assisted-living-near-evanston-idph-list); it has a packet (Verdict: publish-ready). No draft without a packet.",
+    "last_checked_utc": "2027-01-01T12:16Z",
+    "next_check_utc": "2027-01-02T00:16Z",
+    "last_result": "1 Jan: slugs in build-guides.py, drafts 109 vs main 188: one draft not on main (licensed-assisted-living-near-evanston-idph-list), and it has a packet (ops/reviews, verdict publish-ready). Nothing to review.",
     "last_added": 0
    },
    {
@@ -71191,6 +71255,8 @@
    }
   ],
   "sweep_log": [
+   "2027-01-01T12:16Z publish-ready +0: 1 Jan: the only publish-ready draft not on main (licensed-assisted-living-near-evanston-idph-list) is already in open publish batch #384; no other page on draf…",
+   "2027-01-01T12:16Z draft-review +0: 1 Jan: slugs in build-guides.py, drafts 109 vs main 188: one draft not on main (licensed-assisted-living-near-evanston-idph-list), and it has a packet (ops/rev…",
    "2026-12-31T18:49Z demand-questions +0: 31 Dec: the 40 Search Console queries of the read of 30 Dec (period 30 Nov-27 Dec) checked against guide slugs on drafts and DEMAND.md: each subject (Medicare …",
    "2026-12-31T18:12Z search-console +0: 31 Dec 18:1xZ: this launch's payload carries the Make read 2026-12-30T18:41Z (period 30 Nov-27 Dec), already on file in cloud.json scoreboard.search_console an…",
    "2026-12-31T13:20Z asset-gaps +0: 31 Dec 13:3xZ: evidence unchanged since 01:5xZ: the payload carries the same Make Search Console read of 30 Dec (30 Nov-27 Dec), already gated by SC3 and this …",
@@ -71248,9 +71314,7 @@
    "2026-12-27T00:01Z publish-ready +0: 27 Dec 00:0xZ: #549 merged (5 guides live); the only draft not on main is licensed-assisted-living-near-evanston-idph-list in open #384, held for owner line D.…",
    "2026-12-27T00:01Z draft-review +0: 27 Dec 00:0xZ: drafts unchanged since fcb04ab (26 Dec 00:44Z); one guide slug on drafts not on main (licensed-assisted-living-near-evanston-idph-list), which h…",
    "2026-12-27T00:01Z live-accuracy +0: 27 Dec 00:0xZ: quotecheck on main (3be5d41) for five guides live since #549: immigrant-parent-care 10/10, tax-on-retirement-income 8/8, new-guardian 9/9, nursi…",
-   "2026-12-26T17:46Z search-console +0: 26 Dec 17:4xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read as on 25 Dec; newest on file is the Chr…",
-   "2026-12-26T17:13Z demand-questions +0: 26 Dec 17:1xZ: checked the Search Console queries in this launch's payload (read 23 Dec, period 23 Nov-20 Dec) and two new public-question searches (SLP reside…",
-   "2026-12-26T13:15Z operator-next +0: 26 Dec 13:2xZ: NEXT.md UPDATE written for 26-28 Dec. Post links of hol-fm-1226, fb-lf-1227, fb-wil-1228 answer 200. Mon 28 Dec order set: verify-our-line check…"
+   "2026-12-26T17:46Z search-console +0: 26 Dec 17:4xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read as on 25 Dec; newest on file is the Chr…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -96762,7 +96826,10 @@
    "moved": [
     "cloud.json"
    ],
-   "lanes_empty": {},
+   "lanes_empty": {
+    "technical": "2027-01-01T12:13Z",
+    "conversion": "2027-01-01T12:13Z"
+   },
    "stop": null,
    "epoch": 64
   }
