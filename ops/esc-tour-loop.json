@@ -55630,10 +55630,14 @@
    ],
    "time_s": {
     "tasks": 514,
-    "planning": 151
+    "planning": 172
    },
-   "mark_utc": "2027-01-01T14:23:05Z",
-   "productive_min": 3
+   "mark_utc": "2027-01-01T14:23:26Z",
+   "productive_min": 3,
+   "current": {
+    "what": "plan:technical",
+    "since_utc": "2027-01-01T14:23Z"
+   }
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
@@ -70684,9 +70688,9 @@
     ],
     "owner_open": 11,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2027-01-01T01:43Z",
-    "last_plan_result": "1 Jan 01:5xZ: the only new evidence is the routine-fire Search Console payload, which is the same Make read of 30 Dec (30 Nov-27 Dec) the 20:59Z pass already put through the gate; no newer read, no new query or page row, so no candidate; next real input is the next Search Console read.",
-    "last_plan_run": "cse_014eaiSaZhN41zY5o69xUbmC"
+    "last_planned_utc": "2027-01-01T14:23Z",
+    "last_plan_result": "1 Jan: Make Search Console read of 30 Dec (30 Nov to 27 Dec) and 3 research-index searches. Candidates: (1) memory-care-evanston link to the price page's memory-care figures: fails the gate because the page changed 26 and 28 Dec (title, request-for-help lead), so measure first; (2) /assisted-living…",
+    "last_plan_run": "cse_014eaiScFV3FNtSVFf5ZvEoJ"
    },
    {
     "id": "technical",
@@ -70704,9 +70708,9 @@
     ],
     "owner_open": 5,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2027-01-01T12:13Z",
-    "last_plan_result": "1 Jan 12:2xZ crawl: sitemap 226 URLs all 200; 251 internal links and assets from those pages all 200; 909 outbound links: 660 200, 42 403 (bot walls), 2 404 only the fonts.googleapis/gstatic bare preconnect hosts (not links a visitor follows), 205 no answer of which 204 ilga.gov (TLS chain unknown …",
-    "last_plan_run": "cse_014eaiSd46Tfbp3hryjskCGK"
+    "last_planned_utc": "2027-01-01T14:23Z",
+    "last_plan_result": "1 Jan: 226 sitemap URLs and 247 internal links answer 200; every suite passes on main plus package #626; the accuracy PR #625 is in the package. The optional ETS additions (not urgent or emergency, multiple requests) are not defects; the reader called them optional, and a second change to the same …",
+    "last_plan_run": "cse_014eaiScFV3FNtSVFf5ZvEoJ"
    },
    {
     "id": "conversion",
@@ -71216,6 +71220,8 @@
    }
   ],
   "log": [
+   "2027-01-01T14:23Z technical +0: 1 Jan: 226 sitemap URLs and 247 internal links answer 200; every suite passes on main plus package #626; the accuracy PR #625 is in the package. The optional E…",
+   "2027-01-01T14:23Z search +0: 1 Jan: Make Search Console read of 30 Dec (30 Nov to 27 Dec) and 3 research-index searches. Candidates: (1) memory-care-evanston link to the price page's memor…",
    "2027-01-01T12:13Z conversion +0: 1 Jan: outcomes 28d: 354 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; last 7 days 262 visitors (other 167, search 62, facebook 33) …",
    "2027-01-01T12:13Z technical +0: 1 Jan 12:2xZ crawl: sitemap 226 URLs all 200; 251 internal links and assets from those pages all 200; 909 outbound links: 660 200, 42 403 (bot walls), 2 404 on…",
    "2027-01-01T01:43Z distribution +0: 1 Jan 01:5xZ: post texts are stocked to 5 Jan in the six groups and the supervising session set 1-2 Jan posts (private row recFE9SdNSTJtxGfi) and the Reel shar…",
@@ -71253,9 +71259,7 @@
    "2026-12-30T16:17Z conversion +1: 30 Dec 16:3xZ: read private row reck8tWqMN0nMi82m and ACQ-2059's lesson (one assessment path, 390 px only); passed: the remaining assessment paths, /help/ and …",
    "2026-12-30T15:14Z distribution +0: 30 Dec 15:5xZ: read the lane's 20 map items and channel_yield, and ledger FB-LINK-POSTS (exhausted-market; posts already stocked day by day to 5 Jan), D13 (pos…",
    "2026-12-30T15:13Z demand +0: 30 Dec 15:3xZ: this run's payload Search Console read (23 Dec, period 23 Nov-20 Dec) queries held against the 109 slugs on drafts, main's _dist/guides and DEMA…",
-   "2026-12-30T14:44Z search +0: 30 Dec 15:0xZ: main still d29902f (ls-remote), the same build the 13:21Z pass crawled; the routine-fire payload of this run carries the Search Console read of …",
-   "2026-12-30T14:44Z partnerships +0: 30 Dec 15:0xZ: read opportunity_map items of the lane: 4 ACT (D-weak-ties, D-estate-sales, D-medicare-home-health, D-stephen-ministry) each already has its han…",
-   "2026-12-30T13:32Z technical +0: 30 Dec 13:3xZ on main d29902f (first technical pass since #591's 24 pages): test.js 862/862, check-guides.js 14,740/14,740; check-citations.sh 828 citations, 1…"
+   "2026-12-30T14:44Z search +0: 30 Dec 15:0xZ: main still d29902f (ls-remote), the same build the 13:21Z pass crawled; the routine-fire payload of this run carries the Search Console read of …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -96949,7 +96953,7 @@
    ]
   },
   "evidence": {
-   "fp": "7a7a820d8943",
+   "fp": "c44ba501b053",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
@@ -96957,7 +96961,7 @@
     "cloud.json": "b8ebd9b81e62",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "a976b0049615",
-    "growth.json": "2eb42c625d4f",
+    "growth.json": "aab4219475e1",
     "live.json": "4526dba40bcc",
     "loopctl.py": "10de7d5c4bad",
     "public.json": "d4c92c99432a",
@@ -96977,23 +96981,23 @@
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "e4517030960d",
+    "loop:completed": "76f8e9d74fa6",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/idle_after_nothing_min": "cae91e45aed8",
     "loop:controller/migrated_from": "a8c11ef3116b",
-    "loop:controller/package": "070355791734",
+    "loop:controller/package": "687b0fc2391d",
     "loop:controller/procedure": "082f5fd95d8b",
     "loop:controller/procedure_core": "81c78c6a03bf",
     "loop:controller/since_utc": "8f7d73371191",
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "8f77b887428f",
+    "loop:last_verified_action": "dbaf522b3e8c",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
-    "loop:opportunity_map": "33a667255753",
+    "loop:opportunity_map": "30f7d86c83b5",
     "loop:owner_decisions": "68f1a78d2ff9",
-    "loop:owner_review_needed": "5ec9090a86db",
+    "loop:owner_review_needed": "beec386c2c2b",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
     "loop:planner/budget_hours_per_day": "1574bddb75c7",
@@ -97014,7 +97018,7 @@
     "loop:planner/idle_wake_floor_minutes": "b6589fc6ab0d",
     "loop:planner/improve": "518fcad33d7c",
     "loop:planner/investigation": "93dbabc0757d",
-    "loop:planner/lanes": "a99662c3f5f7",
+    "loop:planner/lanes": "d2f7cd3d6be9",
     "loop:planner/learn_hours_per_day": "1574bddb75c7",
     "loop:planner/low_water": "77de68daecd8",
     "loop:planner/make_ops_about": "f10abcfe62a3",
@@ -97032,7 +97036,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "01e9a98d15c1",
+    "loop:queue": "0c9e734ee053",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -97041,51 +97045,23 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2027-01-01T12:45Z",
+   "since_utc": "2027-01-01T14:23Z",
    "moved": [
+    "growth.json",
     "loop:completed",
+    "loop:controller/package",
     "loop:last_verified_action",
+    "loop:opportunity_map",
+    "loop:owner_review_needed",
     "loop:planner/lanes",
-    "reviews"
+    "loop:queue"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSd46Tfbp3hryjskCGK",
-    "utc": "2027-01-01T12:45Z",
-    "day": "2027-01-01",
-    "open": {
-     "play": {
-      "basis": "needs-evidence",
-      "why": "Every play the worker can run now (TOWN-PAGES, LOCAL-INTENT, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, TITLES-QUERY-WORDS, PAYER-PAGES, ILLINOIS-RULE-QUESTIONS, ANSWER-ENGINES) waits on a Search Console read whose period…"
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "136 items are ready and 128 of them are for Mon 4 Jan. The follow-up pool's town-page angle was used on 31 Dec and the rest of that pool was screened out. First emails have brought about one visit per 50 to 100 sends, s…"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "This session's seekers sprint was empty: every January caregiver venue it found near Evanston has already been written to or screened. The partners lens would go over the same partner pool the stock rules already cover."
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "The build, publish, demand and search lanes were planned on this same Search Console read on 31 Dec and 1 Jan 01:43Z, and all came to +0. Without a new read or a new reply, they would do it again on the same evidence."
-     },
-     "sweep angles": {
-      "basis": "external-event",
-      "why": "operator-next writes NEXT.md for the next sending block, Mon 4 Jan. The supervising session rewrites it near that block, so a rewrite on 1 Jan would be done twice."
-     },
-     "backlog discovery": {
-      "basis": "low-value",
-      "why": "This session looked at every angle offered, with one correction as the result. Plan and sweep results from the last 24 hours show the backlog avenues read on the same evidence, and repeating them would be the redundant …"
-     }
-    },
-    "constraint": {
-     "ten_times": "Opening-A group posts at the operator's pace in the groups not yet given the offer (3 of 3 family requests came that way), plus the lines held in private row recxb0BJvVoGohsCK, which are the owner's to decide.",
-     "next_best": "The next Search Console read for the local and town pages, and the 14:00Z package cut that ships #625.",
-     "worthwhile_when": "A new Search Console read arrives, the cut window opens, or help requests or replies move."
-    }
+   "lanes_empty": {
+    "search": "2027-01-01T14:23Z",
+    "technical": "2027-01-01T14:23Z"
    },
-   "epoch": 65
+   "stop": null,
+   "epoch": 66
   }
  },
  "owner_decisions": [
