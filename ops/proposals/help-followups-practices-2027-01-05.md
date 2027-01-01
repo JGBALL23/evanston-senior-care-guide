@@ -173,3 +173,196 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+## Second batch, same day: advisers, hospice bereavement, home health, movers and a care team
+
+Nine more, same rules: first email on 14, 22 or 23 Dec 2026, no answer, no follow-up. disclosure_check PASS (9 of 9); similarity_guard with every ready em- item (7,626 pairs): none held.
+
+## em-help-010509 — Kimmet & Associates, Inc., Chicago (Lincoln Square area)
+
+Send: reply in the thread of em-1217f05, not before 2027-01-05T14:30Z. Subject: Re: When balancing the checkbook becomes hard
+
+```
+Hello,
+
+A short follow-up to my note of 22 December about clients whose parents find the checkbook getting hard. Often the next conversation is about whether a parent can stay at home, and what a move would cost. The guide now has a free page for that: the family picks the towns north of the city (Evanston to Lake Forest), assisted living or memory care and a monthly range, and sees every State-licensed place that fits, with the State's record and the starting price each place prints, where it prints one. Only an email address is asked for.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010509
+
+If a client asks, the link is free to pass on. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010510 — Moller Wealth Partners, Northfield
+
+Send: reply in the thread of em-1208p21, not before 2027-01-05T14:30Z. Subject: Re: (the first email's subject)
+
+```
+Hello,
+
+One more note after my message of 22 December. When a client's planning turns to a parent's move, the first practical question is usually which places nearby would fit the care needed and the budget. Since 29 December the guide answers that in a minute for Northfield and 16 other towns from Evanston to Lake Forest: every licensed assisted living or memory care place that matches, in alphabetical order, with the State's record and the starting price it prints where it prints one. Nothing is passed to any community, and no calls follow.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010510
+
+If it is useful to your clients, the link is free to share. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010511 — JourneyCare, Grief Support
+
+Send: reply in the thread of em-1222h01, not before 2027-01-05T14:30Z. Subject: Re: For the adult children in your grief workshops
+
+```
+Hello,
+
+Following up on my note of 22 December about the adult children in your grief workshops. Some of them are now deciding where a surviving parent should live. For families near Evanston and on the North Shore, the guide has added a free request page: they choose towns, the kind of care and a price range, and at once see each State-licensed assisted living or memory care place that qualifies, with its State record and published starting price where there is one. It asks for no name or phone number.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010511
+
+If it fits your resource list for bereaved families, the link is free to use. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010512 — Residential Hospice, Bereavement Services
+
+Send: reply in the thread of em-1222h02, not before 2027-01-05T14:30Z. Subject: Re: When a widowed parent now lives alone
+
+```
+Hello,
+
+A brief follow-up to my 22 December note about a widowed parent who now lives alone. When the family starts to ask whether Mom or Dad should move, the guide can now show them, for Evanston and 16 North Shore towns, all the licensed places that fit the care and monthly amount they choose, listed alphabetically with the State's record and the starting price each prints, where it prints one. Nothing is ranked and no community receives the request.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010512
+
+If your bereavement staff give families a list of resources, the link is free to put there. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010513 — AlliedCare Home Health of Illinois
+
+Send: reply in the thread of em-1214t02, not before 2027-01-05T14:30Z. Subject: Re: For your medical social services staff
+
+```
+Hello,
+
+One follow-up to my 23 December note for your medical social services staff. When a patient's episode ends and home no longer looks safe, the family asks where a parent could go. The guide now has a free page that lists, for Evanston and the North Shore suburbs, every State-licensed assisted living or memory care place matching the care type, towns and budget the family picks, with the State's record and any starting price the place prints. Only an email address is needed.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010513
+
+If your social workers keep a resource sheet, the link is free to add. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010514 — Chicago Health Inc.
+
+Send: reply in the thread of em-1214t03, not before 2027-01-05T14:30Z. Subject: Re: The homebound rule, in plain words
+
+```
+Hello,
+
+Following my note of 23 December about the homebound rule. For patients whose families decide a move is the next step, the guide has added something practical: a free request page where a son or daughter names the care needed, a monthly range and any of 17 towns from Evanston to Lake Forest, and gets the full alphabetical list of licensed places that fit, with each one's State record and printed starting price where it has one. No calls, and nothing goes to any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010514
+
+If it helps your clinicians when a family asks, the link is free to share. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010515 — Hollander Storage & Moving (senior moving)
+
+Send: reply in the thread of em-1214m04, not before 2027-01-05T14:30Z. Subject: Re: (the first email's subject)
+
+```
+Hello,
+
+A short follow-up to my note of 14 December about what families ask before moving day. Many of them call a mover before they have settled where a parent is going. For those still choosing on the North Shore, the guide now has a free page: five questions (towns, assisted living or memory care, timing, budget, how it will be paid) and the answer lists every State-licensed place that fits, with the State's record and the starting price it prints where it prints one.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010515
+
+If your senior-move team talks with families at that stage, the link is free to pass on. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010516 — Top Tier Transitions, Chicago (Greater Chicagoland incl. North Shore)
+
+Send: reply in the thread of em-1208p09, not before 2027-01-05T14:30Z. Subject: Re: (the first email's subject)
+
+```
+Hello,
+
+One more note after my message of 14 December. Some of the families you help with a transition have not yet chosen the place. For the North Shore, from Evanston to Lake Forest, the guide can now give them, free and at once, every licensed assisted living or memory care residence that fits the care and monthly figure they name, in alphabetical order, with the State's record of each and the starting price it publishes where it publishes one. It asks only for an email address and shares nothing with any community.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010516
+
+If a family you work with is still choosing, the link is free to share. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-help-010517 — Kenilworth Union Church, Congregational Care (general address on its contact page)
+
+Send: reply in the thread of em-1215c, not before 2027-01-05T14:30Z. Subject: Re: (the first email's subject)
+
+```
+Hello,
+
+A short follow-up to my note of 22 December to the Congregational Care team. When a member's family begins to look for assisted living or memory care for a parent, the guide now has a free page for them that covers Kenilworth, Evanston and 15 other nearby towns: they choose the towns, the kind of care and a monthly range, and see each State-licensed place that fits, alphabetically, with the State's record and the starting price it prints where it prints one. It asks for an email address only.
+
+https://evanstonseniorcareguide.com/help/?ref=em-help-010517
+
+If your care team keeps a list of resources for members, the link is free to add. Nothing is needed back.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
