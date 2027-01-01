@@ -55486,14 +55486,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZhN41zY5o69xUbmC",
-   "utc": "2027-01-01T01:44Z",
+   "utc": "2027-01-01T01:46Z",
    "since_utc": "2027-01-01T01:42Z",
    "stock_ready_start": 136,
    "time_s": {
     "planning": 61,
-    "tasks": 79
+    "tasks": 79,
+    "lab: nothing found": 111
    },
-   "mark_utc": "2027-01-01T01:44:20Z",
+   "mark_utc": "2027-01-01T01:46:11Z",
    "productive_min": 1,
    "deliverables": [
     "data:strategy/reviews/log 2026-12"
@@ -91955,10 +91956,10 @@
      "marker": null
     },
     "first-request-24h": {
-     "last_utc": "2026-12-31T01:27Z",
-     "run": "cse_014eaiSdq4R73u4TE7JhcJZg",
+     "last_utc": "2027-01-01T01:46Z",
+     "run": "cse_014eaiSaZhN41zY5o69xUbmC",
      "project": null,
-     "result": "Lens first-request-24h, 31 Dec 2026 (session cse_014eaiSdq4R73u4TE7JhcJZg). NUMBER OF THE LAST LOOK'S ACTION, read first (ops/cloud.json scoreboard.daily, help_by_source): 29 Dec 11 openings of /help/, 1 family (fb-esn-1229); 30 Dec 8 openings in the worker's windows (16 in the supervising session's one read), 1 family (fb-rp-1230) and 1 professional (em-help-123001). Both families came from a residents' group post with the town in the first words (opening A). What it changes: the next move is more openings of the same offer where a choosing family already is, not a new offer. INSIDE, read to…",
+     "result": "Lens first-request-24h, 1 Jan 2027 01:5xZ. NUMBER FIRST: the last action's number is help_views by arrival tag: 29-30 Dec 30 openings, 16 from tagged Facebook group posts, 6 from help emails, 3 from the price sheet; 3 family requests (help_requests 1 + 2). 31 Dec not read yet (night watch at 04:00Z reads it). That says: tagged group posts and in-thread notes open the page; cold first emails do not. TODAY'S SINGLE THING: two tagged posts in new groups (Northbrook/Glenview/Niles/Des Plaines, Deerfield) on 1 Jan morning and the Reel share in Lake Bluff, already set by the supervising session; no…",
      "marker": null
     },
     "seller": {
@@ -91970,6 +91971,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2027-01-01T01:46Z",
+     "run": "cse_014eaiSaZhN41zY5o69xUbmC",
+     "lens": "first-request-24h",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": true,
+     "result": "Lens first-request-24h, 1 Jan 2027 01:5xZ. NUMBER FIRST: the last action's number is help_views by arrival tag: 29-30 Dec 30 openings, 16 from tagged Facebook group posts, 6 from help emails, 3 from the price sheet; 3 family requests (help_requests 1 + 2). 31 Dec not read yet (night watch at 04:00Z reads it). That says: tagged group posts and in-thread notes open the page; cold first emails do not. TODAY'S SINGLE THING: two tagged posts in new groups (Northbrook/Glenview/Niles/Des Plaines, Deerfield) on 1 Jan morning and the Reel share in Lake Bluff, already set by the supervising session; nothing a worker adds would reach a family sooner. What keeps more from leaving: 1 Jan is a holiday and the email round is Mon 4 Jan (12 in-thread items and 4 event items ready, ops/proposals/yes-sayers-and-events-2027-01-04.md). CANDIDATES LOOKED AT: (1) Skyline Village Chicago, named on 31 Dec as worth a direct email: directory listing (checkbook.org) puts its members in the Gold Coast, Loop, River North and Streeterville, outside the 17 towns of /help/; its own site skyline.clubexpress.com answers 403 to both routes, so the procedure's own-site check cannot be made; its class (aging-in-place village) gave nothing on 18 Dec. Verdict DROP for now; reopen if /help/ widens to Chicago neighbourhoods or the site becomes readable. (2) Event follow-ups in further answered threads (Mesulam Institute care-partner groups em-1209vag; Wilmette Park District Mallinckrodt Center em-1209w07; Progress Center em-1209vaf): each thread already holds our first email, their answer, our thanks and a next question of 17 Dec, and Mallinckrodt has another item ready; a fifth message would be duplicate contact. DROP. (3) A new post text: the six groups are stocked to 5 Jan and the new groups are the supervising session's for 1-2 Jan: would duplicate. No build. NUMBER THAT SHOWS TOMORROW: help_views with arrival tags fb-res-nbg-e-0101 and fb-res-dfd-f-0101, and help_requests, on the 1 Jan row."
+    },
     {
      "utc": "2026-12-31T23:28Z",
      "run": "cse_014eaiSbvzYTLBkCJ5UU3yxy",
@@ -92684,18 +92697,6 @@
      "minutes": 0,
      "quick": true,
      "result": "ASSUMPTION 25 (new, 29 Dec 2026): a family searching can find the request page and the price page at all. If false (noindex, wrong canonical, missing from the sitemap, blocked in robots.txt, no internal links), every search play aimed at /help/ would be wasted. LOOKED (curl of the live site, 29 Dec 15:5xZ, after package #596 went live at 15:32Z): /help/ and /senior-living-prices/ answer 200; robots meta 'max-image-preview:large' (no noindex), no X-Robots-Tag header; each canonical is its own address; both are in sitemap.xml; robots.txt allows all but /t/; /llms.txt answers 200 and names both; the home page links /help/ three times and the cost guide four times. DECISION: KEEP, it holds. What changes from tomorrow: nothing in the build work; whether they rank is a Search Console question (the first read with a period ending after 29 Dec), and asking Google to index both is the supervising session's step on launch day. Added to the list in ops/GROWTH-LOOP.md."
-    },
-    {
-     "utc": "2026-12-29T13:30Z",
-     "run": "cse_014eaiScwvtF5tCw3g8QYkmq",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lab look, 29 Dec 2026, lens open-field. Read: the ledger (39 plays), the constraint brief and the three private rows it names, and today's research-index results for an Evanston choosing search and for the domain. Looked for an idea in no file: searched the repository's research and work files for twenty transfers (map and business listings, local news sites, estate agents, estate sales, move managers, pharmacies, hearing and foot care, dialysis, geriatric practices, home health, classifieds, event listings, meetups, obituaries, sports leagues for older adults); each already has a file or a ledger play, and those that reach a choosing family this month are held (hospital class, communities, advisers) or need the owner's account (listings, neighbourhood network). Today's search shows the gap the guide fills (no result lists State-licensed places with dated printed prices), and that gap ships with #581 (request for help, price page) and #592 (answer engines). FACT: no new transfer found that brings a choosing family to /help/ this month without a hold or the owner's hands. HYPOTHESIS: the next measurable step is the launch itself; its counts (ACQ-1958) and texts (ACQ-1959, ACQ-1990, ACQ-2007) are queued and dated. Reopens: #581 live, a new Search Console read with a period after 27 Dec, or an owner answer on MODEL or P4. Nothing built."
     }
    ],
    "lenses": [
@@ -92866,9 +92867,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 16,
+    "empty_streak": 17,
     "empty_minutes": 7,
-    "last_utc": "2026-12-31T23:28Z",
+    "last_utc": "2027-01-01T01:46Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
