@@ -47,7 +47,7 @@ const ALLOWED_KEYS = ["care", "towns", "when", "budget", "pay", "email", "follow
    test_find_help.mjs holds it equal to the one on the page. */
 export const CONSENT_STATEMENT = "I am asking Evanston Senior Care Guide for help finding a senior living community. "
   + "It may use what I entered here to answer me by email.";
-export const CONSENT_VERSION = "2026-12-28a";
+export const CONSENT_VERSION = "2027-01-01a";
 
 const EMAIL_OK = /^[^\s@,;<>"]+@[^\s@,;<>"]+\.[^\s@,;<>"]{2,}$/;
 const PAY_WORDS = { own: "own funds", ltci: "long-term care insurance", va: "a veterans' benefit", medicaid: "Medicaid", unsure: "not sure" };
@@ -136,7 +136,7 @@ export function notification(row, made, short = null) {
     "after " + KEEP_DAYS + " days; this message is deleted when the family asks, and at the latest 180 days after the last message.",
     ...(made && short ? ["", "----- the answer -----", "", "Subject: " + short.subject, "Attach: " + short.file, "CODES: " + short.codes, "", short.text]
       : made ? ["", "----- the answer -----", "", "Subject: " + made.subject, "", made.text] : []),
-    ...(r.followUp ? ["", "----- the later message, on or after " + words(row.followUpFrom) + " -----", "", followUpText()] : [])
+    ...(r.followUp ? ["", "----- the later message, on or after " + words(row.followUpFrom) + " -----", "", followUpText(r.care)] : [])
   ].join("\n");
 }
 
@@ -178,7 +178,7 @@ export default async (request) => {
 
   const now = Date.now(), receivedAt = new Date(now).toISOString(), id = crypto.randomUUID(), today = chicagoDay(now);
   const row = { id, reference: id.slice(0, 6).toUpperCase(), receivedAt, dueBy: dueDay(now),
-    followUpFrom: r.followUp ? new Date(Date.parse(today + "T12:00:00Z") + 14 * 86400000).toISOString().slice(0, 10) : null,
+    followUpFrom: r.followUp ? new Date(Date.parse(today + "T12:00:00Z") + 3 * 86400000).toISOString().slice(0, 10) : null,
     request: r, consentStatement: CONSENT_STATEMENT, consentVersion: CONSENT_VERSION, consentedAt: receivedAt };
 
   const stored = await store(row);

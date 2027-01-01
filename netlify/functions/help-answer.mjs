@@ -244,8 +244,8 @@ export function sections(places, req, today) {
   const sister = fit.filter((p) => p.same_operator).map((p) => p.name).sort();
   out.push({ h: "What this list cannot tell you", lines: [LIMITS[0], LIMITS[1], RULE.replace("these towns", "the towns you chose")]
     .concat(sheltered ? [SHELTERED] : [], [LIMITS[2]], sister.length ? [`${join(sister)} and Westminster Place have the same operator.`] : [], [NOT_PASSED]) });
-  out.push({ lines: ["If something is missing, or a place tells you otherwise, reply to the email and it is looked up again. To have it all deleted, reply DELETE. "
-    + (req.followUp ? "As you asked, one more message comes in about two weeks. Nothing else is sent unless you reply." : "Nothing more is sent unless you reply.")] });
+  out.push({ lines: ["If something is missing, or a place tells you otherwise, reply to the email and it is looked up again. To have our emails deleted, reply DELETE: they are deleted within one working day, and the website's own copy within 30 days of your request. "
+    + (req.followUp ? "As you asked, one more message comes in about three days. Nothing else is sent unless you reply." : "Nothing more is sent unless you reply.")] });
   /* The email says who sends it and how it was made. The page /help/ says both itself, so what it shows leaves these out (onPage). */
   out.push({ mail: true, lines: [MADE] });
   out.push({ mail: true, lines: [`${SAID} Full disclosure: ${SITE}/sourcing/#disclosure`] });
@@ -388,12 +388,14 @@ export const OFFER_LIST = "Reply to the email this list came with.";
 export const OFFER_ADDRESS = "hello@evanstonseniorcareguide.com";
 export const OFFER_SUBJECT = "Help comparing";
 export const OFFER_FORM = "After the list, you can ask for help comparing the places. Nothing depends on asking.";
-/* The later message, sent once and only to whoever ticked the box, in about two weeks. */
-export const FOLLOW_UP = "Hello, two weeks ago you asked Evanston Senior Care Guide for a list of places and said I could write "
-  + "to you once, so this is that one message. " + OFFER + " Just reply to this email, or send one word: VISITED, CHOSE, "
-  + "LOOKING or STOPPED. Nothing else is sent unless you reply, and your reply goes to no community.";
-export function followUpText() {
-  return FOLLOW_UP + "\n\n" + DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide\n";
+/* The later message, sent once and only to whoever ticked the box: about three days after the request (requests before
+   1 Jan 2027 ticked "about two weeks" and keep the day stored with them). It asks one question and wants no answer. */
+export const FOLLOW_UP_KIND = { assisted: "an assisted living list", memory: "a memory care list", unsure: "a senior living list" };
+export const followUpLead = (care) => `Hi there,\n\nA few days ago you asked for ${FOLLOW_UP_KIND[care] || FOLLOW_UP_KIND.unsure} and said I could write once more.\n\n`
+  + "How is the search going? If it would help, I can narrow the list, explain the costs, or put together questions for the places you are considering. "
+  + "A few words is enough. If you are all set, there is no need to reply.";
+export function followUpText(care) {
+  return followUpLead(care) + "\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide\n\n" + DEFAULT_LINE + "\n";
 }
 
 /* The price lines of the answer, read back: [{kind, where: below|inside|above|printed|loose|silent, items: [{name, from}]}] */

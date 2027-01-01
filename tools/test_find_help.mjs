@@ -107,7 +107,7 @@ const an = (over = {}, places = two, today = day) => A.answer(places, { ...base,
 {
   const m = an({ pay: ["medicaid"] }), i = m.secs.findIndex((s) => s.h === "Paying"), j = m.secs.findIndex((s) => s.places);
   check("Medicaid alone: what it does not pay for comes before the list", i > 0 && i < j && /does not pay in a licensed assisted living place/.test(m.text));
-  check("one more message is announced only when asked for", /one more message comes in about two weeks/.test(an({ followUp: true }).text) && !/two weeks/.test(an().text));
+  check("one more message is announced only when asked for", /one more message comes in about three days/.test(an({ followUp: true }).text) && !/three days|two weeks/.test(an().text));
   const none = an({ care: "memory", towns: ["Glencoe", "Kenilworth"] });
   check("towns without a licensed place: the answer says so", none.count === 0 && /shows no licensed place with a memory care program there/.test(none.text));
 }
@@ -302,7 +302,7 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     if (/Westminster Place/.test(b.lead) || T.filter((p) => p.same_operator).some((p) => b.lead.includes(p.name))) bad.push("names a place of the disclosure sentence " + id);
     if (made.count && !new RegExp(made.count === 2 ? "has both " : `(has all ${made.count} |has the one )`).test(b.lead)) bad.push("count " + id);
     if (/\ball 2\b/.test(b.lead) || (made.count === 1 && /posts no .*price/.test(b.lead) && /posted price/.test(b.lead))) bad.push("a count or a price said two ways " + id);
-    for (const t of [A.DEFAULT_LINE, A.SAID + " Full disclosure: " + A.SITE + "/sourcing/#disclosure", "read with AI tools", "reply DELETE", A.TRUST, followUp ? "one more message comes in about two weeks" : "Nothing more is sent unless you reply."]) if (!b.text.includes(t)) bad.push("missing " + t.slice(0, 30) + " " + id);
+    for (const t of [A.DEFAULT_LINE, A.SAID + " Full disclosure: " + A.SITE + "/sourcing/#disclosure", "read with AI tools", "reply DELETE", A.TRUST, followUp ? "one more message comes in about three days" : "Nothing more is sent unless you reply."]) if (!b.text.includes(t)) bad.push("missing " + t.slice(0, 30) + " " + id);
     if (!b.text.trim().endsWith(A.DEFAULT_LINE)) bad.push("last line " + id);
     if (JSON.stringify(JSON.parse(b.codes)) !== JSON.stringify({ care, towns: [...towns].sort(), when, budget, pay: ["unsure"], followUp })) bad.push("codes " + id);
     docCheck(D.build(req, day, T), req, id);
@@ -346,10 +346,11 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       A.finding([cell("A Place", false), cell("B Place", false), { ...cell("C Place", false), tag: "", from: "" }], fr, 3).head === "Two of the three post a starting price inside your range: A Place (from $5,000) and B Place (from $5,000)."
       && A.finding([cell("A Place", false), cell("Westminster Place", true), { ...cell("C Place", false), tag: "", from: "" }], fr, 3).head === "Two of the three post a starting price inside your range."
       && A.finding([cell("A Place", false), cell("B Place", false), cell("C Place", false)], fr, 4).head === "Three of the four post a starting price inside your range.");
-    const fu = A.FOLLOW_UP, fw = A.wordCount(fu);
-    check("the later message: inside NOTE_WORDS, one question, the one message agreed to, nothing else unless they reply, no community, the default line",
-      fw >= A.NOTE_WORDS.min && fw <= A.NOTE_WORDS.max && (fu.match(/\?/g) || []).length === 1 && /said I could write to you once, so this is that one message/.test(fu)
-      && fu.includes("Nothing else is sent unless you reply") && fu.includes("your reply goes to no community") && A.followUpText().includes("\n\n" + A.DEFAULT_LINE + "\n\n") && !/This is it\./.test(fu), fw + " words");
+    /* 1 Jan 2027: the later message after about three days, by the kind of care; one question, no answer needed. */
+    for (const care of Object.keys(A.CARE)) { const fu = A.followUpLead(care), fw = A.wordCount(fu), ft = A.followUpText(care);
+      check("the later message (" + care + "): inside NOTE_WORDS, one question, names the permission, wants no answer, signature, the default line", fw >= A.NOTE_WORDS.min && fw <= A.NOTE_WORDS.max
+        && (fu.match(/\?/g) || []).length === 1 && fu.includes("A few days ago you asked for " + A.FOLLOW_UP_KIND[care] + " and said I could write once more.")
+        && fu.includes("If you are all set, there is no need to reply.") && ft.endsWith("\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide\n\n" + A.DEFAULT_LINE + "\n") && !/two weeks/.test(ft), fw + " words"); }
     const dek = (readFileSync(join(ROOT, "help/index.html"), "utf8").match(/<p class="hub__dek">([^<]*)<\/p>/) || [])[1] || "";
     const sentences = dek.replace(/&rsquo;/g, "'").split(/(?<=\.) /);
     check("the first paragraph of /help/: short sentences (at most 25 words), what to do, what shows, and when", sentences.length >= 3 && sentences.every((x) => A.wordCount(x) <= 25)
@@ -363,8 +364,10 @@ check("due by the end of the next working day, weekends and holidays skipped", F
      30 Dec 2026 (ACQ-2070): its one question is now the owner's invitation (A.OFFER), in place of "Did the list help? One
      word is enough: ..."; "a list of senior living places" became "a list of places" to stay inside NOTE_WORDS. The
      assertion pins the new opening word for word; the four assurances are held by the check above, unchanged. */
-  check("the later message is word for word, with the default line and the signature", A.followUpText().startsWith("Hello, two weeks ago you asked Evanston Senior Care Guide for a list of places and said I could write to you once, so this is that one message. " + A.OFFER + " Just reply to this email, or send one word: VISITED, CHOSE, LOOKING or STOPPED.")
-    && A.followUpText().includes("your reply goes to no community.\n\n" + A.DEFAULT_LINE + "\n\nJoseph Gonzales\nEvanston Senior Care Guide"));
+  check("the later message is word for word", A.followUpLead("memory") === "Hi there,\n\nA few days ago you asked for a memory care list and said I could write once more.\n\nHow is the search going? If it would help, I can narrow the list, explain the costs, or put together questions for the places you are considering. A few words is enough. If you are all set, there is no need to reply.");
+  { const h = readFileSync(join(ROOT, "help/index.html"), "utf8"), pv = readFileSync(join(ROOT, "staged/privacy.html"), "utf8").replace(/\s+/g, " ");
+    check("the box, its words and the privacy page say the same: three days, one message, not ticked before", h.includes('<input type="checkbox" id="help-later" /><span>You may write to me once more, in about three days, to help me narrow the list. (Optional)</span>')
+      && pv.includes("one is sent about three days later (about two weeks later if you asked before January 1, 2027), and no more.")); }
   /* ---- ACQ-2070 (30 Dec 2026): the invitation to ask for help comparing, once on each of the five things a family sees ---- */
   {
     const D = await import(join(ROOT, "tools/help_list_pdf.mjs"));
@@ -388,7 +391,7 @@ check("due by the end of the next working day, weekends and holidays skipped", F
       if (RANKS.test(strip(page).replace(/Nothing here is (a recommendation|ranked or recommended)/g, ""))) bad.push("ranking word on the page " + id);
     }
     check("the invitation over the 960: once in the note as its one question, once on the list's first page, once in the page's answer after the table", n === 960 && bad.length === 0, `${n} built; ` + bad.slice(0, 4).join(" | "));
-    check("the invitation in the later message: once, its one question, inside NOTE_WORDS", times(A.FOLLOW_UP, A.OFFER) === 1 && (A.FOLLOW_UP.match(/\?/g) || []).length === 1 && A.wordCount(A.FOLLOW_UP) <= A.NOTE_WORDS.max && A.wordCount(A.FOLLOW_UP) >= A.NOTE_WORDS.min, A.wordCount(A.FOLLOW_UP) + " words");
+    check("the later message carries its own question, not the invitation", Object.keys(A.CARE).every((c) => times(A.followUpText(c), A.OFFER) === 0));
     const hp = readFileSync(join(ROOT, "help/index.html"), "utf8"), facts = (hp.match(/<ul class="help__facts">([\s\S]*?)<\/ul>/) || ["", ""])[1];
     check("one line before the form, with the three ticks: help comparing can be asked for, nothing depends on it", times(hp, A.OFFER_FORM) === 1 && facts.includes(`<li>${A.OFFER_FORM}</li>`) && (facts.match(/<li>/g) || []).length === 4 && hp.indexOf(A.OFFER_FORM) < hp.indexOf('<form id="help-form"'));
     check("the invitation's words promise nothing more and rank nothing", ![A.OFFER, A.OFFER_MAIL, A.OFFER_LIST, A.OFFER_FORM].some((x) => RANKS.test(x) || /\b(today|now|soon|only|hurry|last|few|deadline|spots?|openings?)\b/i.test(x)));
@@ -400,7 +403,8 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     check("the mailbox gets the note under 'the answer', the file to attach and the choices as codes", t.includes("----- the answer -----") && t.includes("Attach: " + nt.file) && /^Your-(memory-care|assisted-living|senior-living)-list-\d{4}-\d\d-\d\d\.pdf$/.test(nt.file) && /CODES: \{"care":/.test(t) && t.includes(nt.lead) && !t.includes("ASK EACH ONE FIRST") && t.includes("node tools/help_list_pdf.mjs '"));
     check("the document is made for the Chicago day of the note and its file", t.includes("node tools/help_list_pdf.mjs '" + nt.codes + "' " + F.chicagoDay(Date.now()) + " (it writes " + nt.file + ")") && nt.day === F.chicagoDay(Date.now()));
     check("the codes hold the choices and nothing of the person", !/family@|reference|[0-9A-F]{6}"/.test(t.match(/CODES: (.*)/)[1]));
-    check("asked for, the later message is in the mail with its day", t.includes("----- the later message, on or after ") && t.includes(A.FOLLOW_UP));
+    check("asked for, the later message is in the mail with its day", t.includes("----- the later message, on or after ") && t.includes(A.followUpText(base.care).trim()));
+    { const d0 = Date.parse(F.chicagoDay(Date.now()) + "T12:00:00Z"), d3 = new Date(d0 + 3 * 86400000).toISOString().slice(0, 10); check("its day is the third after the request", t.includes("on or after " + A.words(d3) + " -----")); }
     check("the page gets the same summary first", Array.isArray(r.answer.summary) && r.answer.summary.length >= 2 && r.answer.summary.every((x) => nt.lead.includes(x.replace("The list below", "The attached list").replace("the list below names", "the attached page names"))));
   } else check("records too old today: the note is not tested through the function", true);
 }

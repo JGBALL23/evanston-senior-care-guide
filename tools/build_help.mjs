@@ -114,7 +114,7 @@ ${q("pay", "How will it be paid?", "Choose all that apply.",
         <p class="help__err" id="err-email" hidden></p>
       </div>
       <div class="help__trap" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
-      <label class="plan__check"><input type="checkbox" id="help-later" /><span>You may write to me once more, in about two weeks, to ask whether this helped. (Optional)</span></label>
+      <label class="plan__check"><input type="checkbox" id="help-later" /><span>You may write to me once more, in about three days, to help me narrow the list. (Optional)</span></label>
       <div id="q-consent">
         <label class="plan__check"><input type="checkbox" id="help-consent" /><span>${esc(CONSENT_STATEMENT)}</span></label>
         <p class="help__err" id="err-consent" hidden></p>
