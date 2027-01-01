@@ -154,12 +154,13 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the worked example from the 2027 OPM Chicago table and the VA fact sheet, all suites pass, quotecheck FOUND, an independent reader's 'Corrections verified', and the PR in lanes search open_prs",
    "status": "waiting_on_data",
-   "not_before_utc": "2027-01-01T15:00Z",
+   "not_before_utc": "2027-01-02T15:00Z",
    "score": 3.0,
    "priority": 2,
    "found_utc": "2026-12-10T05:17Z",
    "note": "30 Dec 14:42Z, cse_014eaiSbMzB7hsGdb8YoEXYz: recheck; web search (30 Dec) and opm.gov show only the 2026 Chicago tables (26Tables/CHI); no 2027 GS locality table yet. Postponed 24 hours (3rd postponement): for the next package cut as one lettered line, what is late: OPM's 2027 GS tables; who supplies it: OPM (external event; usually published around the new year once the pay order is signed). Earlier: 29 Dec 14:58Z, cse_014eaiSeCG8E1RHNZucTyWCH: recheck; web search found only OPM's 2026 Chicago tables (26Tables/CHI); no 2027 General Schedule locality table published yet. Postponed 24 hours (2nd postponement). Earlier: 28 Dec, 1st postponement.",
-   "note_recheck3": "31 Dec 2026 14:4xZ, cse_014eaiScZaxpArUsdtkN1BRw: web search found only OPM's 2026 Chicago table (26Tables CHI); no 2027 General Schedule locality table yet; opm.gov answered 403 to curl. 3rd postponement. What is late: OPM's 2027 tables; only OPM can supply them, so no lettered line is added (nothing in it is the owner's to decide; an external publication, recorded here)."
+   "note_recheck3": "31 Dec 2026 14:4xZ, cse_014eaiScZaxpArUsdtkN1BRw: web search found only OPM's 2026 Chicago table (26Tables CHI); no 2027 General Schedule locality table yet; opm.gov answered 403 to curl. 3rd postponement. What is late: OPM's 2027 tables; only OPM can supply them, so no lettered line is added (nothing in it is the owner's to decide; an external publication, recorded here).",
+   "note_recheck4": "1 Jan 2027 14:5xZ, cse_014eaiSedywBcnUaRJHtTm9w: web search and opm.gov: only the 2026 Chicago table (26Tables/CHI); 27Tables/html/CHI.aspx redirects (302) and 2027/general-schedule answers 404. OPM's 2027 tables not yet published (external event). Postponed 24 hours."
   },
   {
    "id": "ACQ-837",
@@ -345,10 +346,11 @@
    },
    "status": "waiting_on_data",
    "found_utc": "2026-12-19T18:32Z",
-   "not_before_utc": "2027-01-01T15:00Z",
+   "not_before_utc": "2027-01-02T15:00Z",
    "waiting_for": "IDPH's one-page flyer under P.A. 104-0666 (its verification method decides the page). Read 22 Dec 2026 (ops/research/home-care-directory-freshness-2026-12-22.md): no flyer on IDPH's home services page or FAQ; the IDPH-linked directory (data.illinois.gov 9miz-pbzm) was refreshed 16 Nov 2026, 1,244 rows, 291 with a lapsed expiry date; 159 agencies in Evanston and 15 nearby towns, 129 unexpired. The list half is usable only with a verify-with-IDPH caveat. Re-check the IDPH page on or after 1 Jan 2027.",
    "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): checked the three official routes; nothing built.",
-   "progress": "19 Dec 2026 ~19:55Z (cse_014eaiSdJAYRtxnNGx6mSwYp): rechecked. IDPH home-health, home-services and placement pages show no flyer and no license-verification text; data.illinois.gov home health (snippet: as of April 2024) and home services (October 2024) directories carry no 2026 date; ilga.gov answered 403, so the Act text was not re-read. Blocker unchanged."
+   "progress": "19 Dec 2026 ~19:55Z (cse_014eaiSdJAYRtxnNGx6mSwYp): rechecked. IDPH home-health, home-services and placement pages show no flyer and no license-verification text; data.illinois.gov home health (snippet: as of April 2024) and home services (October 2024) directories carry no 2026 date; ilga.gov answered 403, so the Act text was not re-read. Blocker unchanged.",
+   "note_recheck": "1 Jan 2027 14:5xZ, cse_014eaiSedywBcnUaRJHtTm9w: the Act is in force today; IDPH's home services page and its FAQ (curl, both 200) carry no flyer and no mention of the referral rule; web search finds only the Act text (ilga.gov 104-0666) and a trade newsletter. Flyer not yet published. Postponed 24 hours."
   },
   {
    "id": "ACQ-1402",
@@ -541,13 +543,14 @@
    "done_when": "The checks print no line 'to put right', and a daily row carries own_checks and tags_active.",
    "status": "waiting_on_data",
    "found_utc": "2026-12-26T18:00Z",
-   "not_before_utc": "2027-01-01T15:00Z",
+   "not_before_utc": "2027-01-02T15:00Z",
    "waiting_for": "The next monitoring pass (due 20:28Z): it writes own_checks and tags_active into the daily row and runs tagrecord.py --fold after the night watch closes a day. Parts (1) marking our own live checks, (3) the tue-gvnb-1222 record, (4) the Search Console read and (6) are the supervising session's; this session opened no live page in a browser (curl only), so it added no own checks.",
    "audit_note_steps": "26 Dec 2026 19:09Z (audit session): read day by day, none of the 6 tour-form views on file can be tied to a family (ops/research/after-the-audit-2026-12-26.md). So that the next ones can be: tagrecord.py --row DAY --steps '{\"tour_form_views\": {\"<tag or search|facebook|direct|other>\": n}, \"assessment_starts\": {...}, \"checklist_opens\": {...}}' writes each step with the link it came by (the s= token of the beacon; a count per link, no visitor). The scorecard's line B then counts the steps that came by search, a post, a listed link, a sheet or a family link. If the host's totals do not give the step beacons by their token, say so here and the line stays as it is.",
    "progress": "26 Dec 20:3xZ (cse_014eaiSdSdnqdiTm28JV2Z7W, monitor pass): (1) and (2) are in place for the row of 2026-12-26: own_checks 0 and tags_active written with tagrecord.py --row, ledger folded; a full beacon set from user agent 'ESCG-live-check' (15:00Z hour) was left out of the steps by name. metrics_check.py now prints 2 lines 'to put right', neither of them (1) or (2): family-tag-no-date (sheet-evanston has 2 landings and no public_from in ops/tag_ledger.json; no record of ours says when that sheet's link went public: the session that made the sheet, or the supervising session, writes it) and post-says-two-things (fb-wnk-1213 reads pending and visible in ops/state.json: the operator's next Facebook pass settles it). Both need a fact this worker cannot see. Recheck at the next monitor pass.",
    "supervising_session_note": "2026-12-27T09:54Z, the supervising session, daily check of 27 Dec: this session's requests to the live site carry the user agent ESCG-live-check and a page it opens in a browser carries ?ref=test-do-not-count; the tag ledger is folded in this commit; the count toward the form reviews says 'up to'. Left of this task: the Search Console read due 30 Dec, entered with both lists and their period.",
    "note": "30 Dec 14:42Z, cse_014eaiSbMzB7hsGdb8YoEXYz: recheck; the Search Console read due about 30 Dec has not arrived (the payload's read is still that of 23 Dec, whose query list ends at 'pcafc', the old 500-row cut). Postponed 24 hours. Earlier: ",
-   "note_recheck": "31 Dec 2026 14:4xZ, cse_014eaiScZaxpArUsdtkN1BRw: the read of 30 Dec 18:41Z is in hand (routine payload, period 2026-11-30..2026-12-27) and its query list runs a to z, so (7) is confirmed: the 5,000-row request reached past the old cut at n. Done now: both lists in scoreboard carry that period (search-period cleared); 10 clicked pages missing from search_console_pages added from the payload, the list now sums to the total's 45 (search-total cleared); tagrecord.py --fold run, 7 landing days folded into ops/tag_ledger.json (ledger-behind cleared). Checks now: 0 errors, 4 to put right (own-checks rows: the monitoring pass writes them; in_source for the searches list; totals.referral_emails_sent 627 vs 658 in the record; the decision re-read 'checklist-and-six-questions-lead'). Postponed 24 hours for the rest."
+   "note_recheck": "31 Dec 2026 14:4xZ, cse_014eaiScZaxpArUsdtkN1BRw: the read of 30 Dec 18:41Z is in hand (routine payload, period 2026-11-30..2026-12-27) and its query list runs a to z, so (7) is confirmed: the 5,000-row request reached past the old cut at n. Done now: both lists in scoreboard carry that period (search-period cleared); 10 clicked pages missing from search_console_pages added from the payload, the list now sums to the total's 45 (search-total cleared); tagrecord.py --fold run, 7 landing days folded into ops/tag_ledger.json (ledger-behind cleared). Checks now: 0 errors, 4 to put right (own-checks rows: the monitoring pass writes them; in_source for the searches list; totals.referral_emails_sent 627 vs 658 in the record; the decision re-read 'checklist-and-six-questions-lead'). Postponed 24 hours for the rest.",
+   "note_recheck2": "1 Jan 2027 14:5xZ, cse_014eaiSedywBcnUaRJHtTm9w: in_source written for the searches list from the Make read of 30 Dec (229 searches, 2,164 showings, 1 click; the read itself keeps only searches with 3+ showings): search-list-partial cleared. tagrecord.py --fold: 3 landing days folded (ledger-behind cleared). metrics_check now: 0 errors, 4 to put right: own-checks rows (the monitoring pass writes them), outreach-total 73 vs 78 (scoreboard total vs record), a closing line of an earlier session (622 vs 7 stocked), the decision re-read 'checklist-and-six-questions-lead'. Postponed 24 hours for the rest."
   },
   {
    "id": "ACQ-1840",
@@ -55621,9 +55624,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSedywBcnUaRJHtTm9w",
-   "utc": "2027-01-01T14:42Z",
+   "utc": "2027-01-01T14:43Z",
    "since_utc": "2027-01-01T14:42Z",
-   "stock_ready_start": 136
+   "stock_ready_start": 136,
+   "time_s": {
+    "tasks": 108
+   },
+   "mark_utc": "2027-01-01T14:43:48Z"
   },
   "monitor": {
    "last_utc": "2027-01-01T08:58Z"
