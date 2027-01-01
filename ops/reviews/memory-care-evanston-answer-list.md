@@ -47,3 +47,11 @@ The sentence sends a family to a list of four named places, with the State recor
 Quotations checked: 0 (the changed sentence holds none; the page-wide checker run shows 23/23 FOUND). Claims scope-checked: 6. Scope defects: 0. Corrections required: 0.
 Verdict: publish-ready
 Reader: agent in cse_014eaiSd5djTwzmB3oxdE8F8
+
+## Reader check 2027-01-01
+
+Checked commit 8b5d15c9842a032681806302698b701e317e14c5 (branch claude/memory-care-answer-to-list-20270101), read in /tmp/reader-memory-care-evanston. No file of the repository changed; nothing committed, pushed or sent. Quote checker rerun: 23 quotations, 23 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 13 cited pages, 0 unreadable. The commit adds no quotation and no link.
+
+- Changed sentence (Short answer, memory-care-evanston): "A place can also describe memory care without a program on its State record, so ask each place which license its memory care is under." Source: this site's list on main, /senior-living-evanston/#memory-care, section "Memory care: 4 state-listed programs": "A nursing home can also have a dementia unit: ask each place which license its memory care is under." and "ALIYA of Evanston also describes memory care on its own site (read 20 December 2026). Its State record leaves the program field blank, so ask how its memory care is licensed." Read today: ALIYA's own site (aliyaevanston.com) still lists "memory care" under "Levels of Care" and "specialized Memory Care support". The IDPH Facility Lookup, read earlier today for this review, shows the ALIYA of Evanston long term care record with the Alzheimer's Special Care Program field blank. Same scope: Evanston, the State's (IDPH) licensing records, any setting (assisted living or nursing home). The sentence gives no payer, figure or deadline. It is the Recommended addition as suggested, word for word, and it is right for the family reader the guide addresses.
+Corrections verified
+Reader: agent in cse_014eaiSd5djTwzmB3oxdE8F8

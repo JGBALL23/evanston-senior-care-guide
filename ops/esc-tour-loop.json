@@ -54553,6 +54553,28 @@
    },
    "lesson": "A depth-1 clone gives every file the date of the last commit; read a page's last change with the commits API before judging whether a read covers it.",
    "done_utc": "2027-01-01T15:54Z"
+  },
+  {
+   "id": "ACQ-2112",
+   "task": "Apply the recommended addition of ops/reviews/memory-care-evanston-answer-list.md to PR #628 and have it verified",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:memory-care-evanston:answer-list-addition",
+   "priority": 1,
+   "evidence": "ops/reviews/memory-care-evanston-answer-list.md, Recommended additions 1",
+   "expected_tour_acquisition_value": "a family does not read the four programs as every memory care option in Evanston",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the clause on the PR branch, suites green, one reader check of the changed sentences with 'Corrections verified'",
+   "status": "done",
+   "found_utc": "2027-01-01T15:55Z",
+   "result": "Recommended addition applied to PR #628 as commit 8b5d15c (one clause: a place can also describe memory care without a program on its State record, so ask which license it is under; from the list's own memory care section). test.js 862/862, check-guides 14740/0, quotecheck 23/23. One reader check by a fresh agent: Corrections verified. Both commits of #628 are verified; #628 is ready for the next daily package.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #628 commit 8b5d15c"
+   },
+   "done_utc": "2027-01-01T15:57Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -54563,7 +54585,7 @@
   "picked": "ACQ-810 waiting_on_data; ACQ-1401 waiting_on_data; ACQ-1839 waiting_on_data",
   "why": "Worked: 24 long-form /help/ follow-ups stocked for 5 Jan; rechecks postponed; 4 Jan note's printable 404 flagged; stopped: no-worthwhile-work; resume: next Search Console read or 2 Jan 15:00Z rechecks"
  },
- "last_verified_action": "ACQ-2110 done 2027-01-01T15:54Z: PR #628 (branch claude/memory-care-answer-to-list-20270101, commit e867014): one sentence and one link in the first-screen answer of /guides/memory-care-evanst…",
+ "last_verified_action": "ACQ-2112 done 2027-01-01T15:57Z: Recommended addition applied to PR #628 as commit 8b5d15c (one clause: a place can also describe memory care without a program on its State record, so ask whic…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55699,21 +55721,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd5djTwzmB3oxdE8F8",
-   "utc": "2027-01-01T15:54Z",
+   "utc": "2027-01-01T15:57Z",
    "since_utc": "2027-01-01T15:27Z",
    "stock_ready_start": 160,
-   "productive_min": 8,
+   "productive_min": 10,
    "time_s": {
     "planning": 147,
-    "tasks": 1474,
+    "tasks": 1643,
     "lab": 21
    },
-   "mark_utc": "2027-01-01T15:54:22Z",
+   "mark_utc": "2027-01-01T15:57:11Z",
    "deliverables": [
     "publish_pr:PR #629",
     "lab:competitors built pr:628",
     "verification:ops/reviews/memory-care-evanston-answer-list.md",
-    "pr:PR #628"
+    "pr:PR #628",
+    "correction:PR #628 commit 8b5d15c"
    ]
   },
   "monitor": {
