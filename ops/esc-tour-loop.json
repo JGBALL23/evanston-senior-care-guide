@@ -55721,14 +55721,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSavpbxjf1VP1kZZHKn",
-   "utc": "2027-01-01T16:33Z",
+   "utc": "2027-01-01T16:34Z",
    "since_utc": "2027-01-01T16:27Z",
    "stock_ready_start": 160,
    "time_s": {
     "tasks": 282,
-    "projects": 120
+    "projects": 120,
+    "planning": 43
    },
-   "mark_utc": "2027-01-01T16:33:42Z",
+   "mark_utc": "2027-01-01T16:34:25Z",
    "productive_min": 2,
    "deliverables": [
     "project:PJ03 execute"
@@ -71827,10 +71828,10 @@
     "evidence": "strategy/calendar/moments; the official page for each date as it reads today; Search Console queries from the same weeks; public questions from that season in earlier years (kind of venue and date only); the calendar scout's findings (SC4).",
     "output": "Per moment at most one task: a page built on drafts (lane build) or a sourced addition to a live page (review pull request), and one post text or handoff prepared for the operator under step 8's rules. Add newly found dated moments to strategy/calendar/moments with their source. A moment with a page and a post ready is a one-line result.",
     "why": "Demand follows the calendar, and work prepared ahead is reused every year.",
-    "next_check_utc": "2027-01-01T16:30Z",
-    "last_checked_utc": "2026-12-25T16:30Z",
+    "next_check_utc": "2027-01-08T16:34Z",
+    "last_checked_utc": "2027-01-01T16:34Z",
     "last_added": 0,
-    "last_result": "25 Dec: moments to 8 Feb checked on their official pages today. Tax season: irs.gov p502 and p501 still 'For use in preparing 2025 Returns' (ACQ-887 stays dated 5 Jan). Advance directive registry (1 Jan): search found the statute only, no Secretary of State launch notice; ilsos.gov unreachable here…"
+    "last_result": "1 Jan 2027: moments to 15 Feb against main 5c74395 and the queue. New-year figures: live Medicare pages already carry 2026 and 2027 Part A/B deductibles (grep of main); MSP 2027 limits wait on IDoA/HFS (ACQ-1018, 20 Jan); home equity 2027 not posted by IDoA (its sheet still reads 2026 today; ACQ-10…"
    },
    {
     "id": "operator-next",
@@ -71849,6 +71850,7 @@
    }
   ],
   "sweep_log": [
+   "2027-01-01T16:34Z seasonal +0: 1 Jan 2027: moments to 15 Feb against main 5c74395 and the queue. New-year figures: live Medicare pages already carry 2026 and 2027 Part A/B deductibles (grep …",
    "2027-01-01T15:29Z page-ladder +0: Sixth ladder pass on Make's read of 30 Dec (30 Nov-27 Dec, 155 pages, 45 clicks): strategy/ladder/pages updated (161 entries, 40 new, 14 up a rung: 8 to clicks…",
    "2027-01-01T14:45Z operator-next +0: 1 Jan: 163 ready items dated to 5 Jan re-read against private row rec76LKXQXW06PF8q (no /sourcing/ or #disclosure link): 0 found; 13 linked site paths:…",
    "2027-01-01T14:21Z site-health +0: 1 Jan: all 226 sitemap URLs answer 200, and so do /help/, /senior-living-prices/, /llms.txt and /api/find-help. All 247 distinct internal links found on those …",
@@ -71907,8 +71909,7 @@
    "2026-12-27T18:56Z demand-questions +0: 27 Dec: answered by build order 3 (ACQ-1869; research/rule-question-build-order-3.md on drafts). 46 web searches on the questions families ask next after the p…",
    "2026-12-27T18:27Z search-console +0: 27 Dec 18:3xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec), the same read used on 25 and 26 Dec; the newest on fi…",
    "2026-12-27T12:27Z asset-gaps +0: 27 Dec 12:3xZ: the fire payload carries the same Search Console read as the 00:0xZ pass (period 23 Nov-20 Dec, read 23 Dec); no new query evidence, drafts unch…",
-   "2026-12-27T12:27Z live-accuracy +0: 27 Dec 12:3xZ: main moved 3be5d41 -> 5bf4b33 (#569). Its build-guides.py diff (16+/41-) removes the tour line from 24 guides and rewrites one section heading a…",
-   "2026-12-27T12:27Z publish-ready +0: 27 Dec 12:3xZ: drafts unchanged (fcb04ab); the one draft not on main stays in #384 under the owner's line D. Nothing to package."
+   "2026-12-27T12:27Z live-accuracy +0: 27 Dec 12:3xZ: main moved 3be5d41 -> 5bf4b33 (#569). Its build-guides.py diff (16+/41-) removes the tour line from 24 guides and rewrites one section heading a…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
