@@ -30643,7 +30643,9 @@ GUIDES = [
                    "and one Evanston nursing home (read 28 December 2026): this "
                    "site&rsquo;s "
                    '<a href="/senior-living-evanston/#memory-care">Evanston list shows '
-                   "the four side by side</a>, with what each record says. "
+                   "the four side by side</a>, with what each record says. A place "
+                   "can also describe memory care without a program on its State "
+                   "record, so ask each place which license its memory care is under. "
                    "For a nursing home, Medicare&rsquo;s Care Compare "
                    "is the place to compare health inspections, staffing and quality "
                    "measures. For a first call about dementia support, the Illinois "
