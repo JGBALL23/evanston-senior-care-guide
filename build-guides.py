@@ -32472,6 +32472,7 @@ GUIDES = [
         "slug": "northfield-who-to-call",
         "bridge": ("A list of Northfield offices can point you to the right desk; "
                    "it cannot say how much help your parent needs each day."),
+        "figures_except": "North Shore Senior Center&rsquo;s ride service (its notice period, who may ride and the car rule), read on 1 January 2027",
         "reviewed": "2026-12-25",
         "title": "Who to Call in Northfield When a Parent Needs Help",
         "h1": "Who to call in Northfield when an older parent needs help",
@@ -32650,7 +32651,8 @@ GUIDES = [
                 'request rides on <a href="tel:+18477846053">847-784-6053</a>. '
                 "The center says &ldquo;ETS drivers cannot accommodate "
                 "wheelchairs&rdquo; and that the service &ldquo;is intended for "
-                "the occasional appointment&rdquo;.</p>",
+                "the occasional appointment; multiple requests per week by an "
+                "individual cannot be accommodated&rdquo;.</p>",
                 "<p><strong>Taxi coupons.</strong> Northfield Township says its "
                 "Dial-A-Ride &ldquo;provides discount coupons to Northfield "
                 "Township income-eligible residents with permanent disabilities "
