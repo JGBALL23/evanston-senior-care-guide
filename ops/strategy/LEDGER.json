@@ -2194,6 +2194,67 @@
    "updated_utc": "2026-12-31T16:27Z",
    "updated_by": "cse_014eaiSc91rKUrbDuG2UzHVd",
    "first_utc": "2026-12-31T16:27Z"
+  },
+  {
+   "id": "NORTH-SIDE-HELP",
+   "approach": "The request for help (/help/) offered to organisations on Chicago's North Side next to Evanston, saying plainly that it lists no place inside Chicago",
+   "status": "untested",
+   "hypothesis": "Families in Rogers Park, Edgewater and Lincoln Square choose among places in Evanston and the North Shore, so the page serves them although it does not cover Chicago.",
+   "evidence": "FACT: the Rogers Park group post fb-rp-1230 (30 Dec 2026) gave 4-5 help views, 3 starts and 1 family's saved request, the best rate of any arrival so far (scoreboard 30 Dec; PJ03 read 31 Dec). Earlier /help/ follow-up batches left Chicago organisations out because the page does not cover Chicago.",
+   "tried": "1 Jan 2027 (cse_014eaiSavpbxjf1VP1kZZHKn): 4 follow-ups prepared for Tue 5 Jan, em-help-0105c01 to c04 (a State representative's office, two congregation programmes, an older men's club), ops/proposals/help-followups-north-side-2027-01-05.md.",
+   "result": "not read yet",
+   "reopen_when": "a start or an answer from the four tags at the 12 Jan read (scale), or a new North Side request from any other arrival",
+   "next_step": "Operator sends em-help-0105c01..c04 from 5 Jan 14:30Z. Worker: at the first +7 day read (12 Jan), help-view/started/saved by the four tags and answers by a person.",
+   "who": "operator",
+   "blocked_by": null,
+   "experiment": {
+    "hypothesis": "North Side families next to Evanston use /help/ for Evanston and North Shore places.",
+    "evidence": "fb-rp-1230: 3 starts, 1 saved request from about 5 views.",
+    "test": "4 in-thread follow-ups to North Side organisations, each saying Chicago places are not listed.",
+    "metric": "help-view, help-started, help-saved by tag; answers by a person.",
+    "read_when": "2027-01-12",
+    "stop_rule": "0 starts from the four tags and no answer by a person: stop this frame for Chicago organisations.",
+    "scale_rule": "1 start or 1 answer: the other North Side organisations in followup_pool (about 20) get the same follow-up; the volume is held only by that pool (one follow-up each)."
+   },
+   "volume": {
+    "attempt": "in-thread follow-up bringing /help/",
+    "now": 4,
+    "result": "not read",
+    "ceiling": {
+     "what": "North Side organisations in followup_pool with one unanswered first email (about 20); one follow-up each",
+     "held_by": "market"
+    },
+    "ten_times": "about 40 organisations, which would need new first emails across the North Side",
+    "next_step": "Operator: send em-help-0105c01..c04 from 5 Jan 14:30Z; worker reads on 12 Jan",
+    "scale_when": "a start or an answer from the four",
+    "stop_when": "0 starts and no answer at the 12 Jan read",
+    "risks": "a reader expecting Chicago places; the texts say they are not listed",
+    "who": "operator",
+    "updated_utc": "2027-01-01T16:44Z",
+    "changes": [
+     {
+      "utc": "2027-01-01T16:44Z",
+      "by": "cse_014eaiSavpbxjf1VP1kZZHKn",
+      "keys": [
+       "attempt",
+       "ceiling",
+       "next_step",
+       "now",
+       "result",
+       "risks",
+       "scale_when",
+       "stop_when",
+       "ten_times",
+       "who"
+      ]
+     }
+    ]
+   },
+   "why": "not run yet: the sends go out on 5 Jan 2027",
+   "unknown": "whether North Side families use a page that lists no Chicago place; whether an office or club passes the link on; one post's 3 starts may be chance",
+   "updated_utc": "2027-01-01T16:44Z",
+   "updated_by": "cse_014eaiSavpbxjf1VP1kZZHKn",
+   "first_utc": "2027-01-01T16:44Z"
   }
  ]
 }
