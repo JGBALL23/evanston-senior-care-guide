@@ -2227,7 +2227,7 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-202.htm'),
     "ilcs_nh_3_423": ('Nursing Home Care Act, 210 ILCS 45/3-423 \u2014 notice before a facility closes',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-423.htm'),
-    "ilcs_al_100_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/100 \u2014 notice of closure (current text and text from 1 January 2027, ILGA file repository)',
+    "ilcs_al_100_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/100 \u2014 notice of closure (text in force since 1 January 2027, with the text before it, ILGA file repository)',
                         'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K100.html'),
     "pa_104_0509": ('Public Act 104-0509, effective 1 January 2027 \u2014 amends 210 ILCS 9/100',
                     'https://ftp.ilga.gov/Public%20Acts/104/104-0509.htm'),
@@ -9163,7 +9163,13 @@ GUIDES = [
         # of 25 Nov shows this page for "va caregiver program", "va comprehensive
         # assistance for family caregivers" and "va family caregiver program"
         # (84 impressions, position 51, 0 clicks); the title named no program.
-        "title": "VA Caregiver Programs: PCAFC Stipend and Caregiver Support",
+        # Search title, second change (ESCG worker ACQ-492, 30 Dec 2026): Make's
+        # Search Console read of 30 Dec (30 Nov-27 Dec) shows the page 392 times
+        # at position 55.2 with 0 clicks after the first change; searches use the
+        # program's words ("va comprehensive assistance for family caregivers" 13
+        # impressions, position 41.0). The program's words now stand before the
+        # acronym; VA's full name adds "Program of", which the 70-character cap leaves out.
+        "title": "VA Comprehensive Assistance for Family Caregivers (PCAFC) Stipend",
         "h1": "Can a family caregiver get paid by the VA to care for a veteran at home?",
         "desc": ("Who qualifies for the stipend of VA's Program of Comprehensive "
                  "Assistance for Family Caregivers (PCAFC), and the VA caregiver "
@@ -12540,7 +12546,11 @@ GUIDES = [
                 "<p>Respite can be given at home, at an adult day center or in a "
                 "24-hour facility; the model page describes it as covering services "
                 "&ldquo;including in-home care, adult day center programs, and "
-                "facility-based respite&rdquo;. The yearly limit moves with "
+                "facility-based respite&rdquo;. GUIDE respite comes from the "
+                "program or a partner it contracts with; respite outside GUIDE, "
+                "with its own rules and costs, is in <a "
+                "href=\"/guides/evanston-respite-care/\">respite care in "
+                "Evanston</a>. The yearly limit moves with "
                 "inflation. The model page gives $2,500 a year, and the questions "
                 "and answers say the cap is $2,500 per patient &ldquo;(adjusted for "
                 "inflation each year)&rdquo;; the payment methodology paper, in its "
@@ -13372,7 +13382,11 @@ GUIDES = [
                 "caregiver support groups, and gives the Senior Services "
                 "division&rsquo;s email, aging@cityofevanston.org, for "
                 "questions. A diagnosis is a doctor&rsquo;s question; the page is "
-                "for what comes alongside it.</p>",
+                "for what comes alongside it. The groups and the day programs "
+                "themselves: <a href=\"/guides/caregiver-support-groups-evanston/\">"
+                "caregiver support groups and memory caf&eacute;s near "
+                "Evanston</a> and <a href=\"/guides/adult-day-care-evanston/\">adult "
+                "day care near Evanston</a>.</p>",
                 "<p>If memory care may be needed later, "
                 '<a href="/guides/illinois-memory-care-assisted-living/">what '
                 "Illinois requires of memory care in assisted living</a> explains "
@@ -20475,7 +20489,8 @@ GUIDES = [
         "bridge": ("The notice tells you how long you have; it does not tell you "
                    "what level of care your parent needs in the next place, and "
                    "that is worth knowing before you start visiting."),
-        "reviewed": "2026-12-11",
+        "reviewed": "2027-01-02",
+        "listed": "2026-12-11",
         "figures_except": ("the rules on a sale, a conversion and a probationary "
                            "license, read from 77 Ill. Adm. Code 295.1010 and 295.800 and "
                            "210 ILCS 45/3-112, 45/2-104.1 and 9/145 on 24 December 2026"),
@@ -20545,13 +20560,13 @@ GUIDES = [
                 "Department, to the Office of State Long Term Care Ombudsman, to "
                 "any resident who must be transferred or discharged, to the "
                 "resident's representative, and to a member of the resident's "
-                "family, where practicable.&rdquo; For assisted living, it "
-                "&ldquo;shall be given to the Department, to any resident who must "
-                "have their residency terminated, the resident's representative, "
-                "and to a member of the resident's family, where "
-                "practicable.&rdquo; From 1 January 2027, Public Act 104-0509 adds "
-                "the Office of the State Long Term Care Ombudsman to that list for "
-                "assisted living too.</p>",
+                "family, where practicable.&rdquo; For assisted living, since 1 "
+                "January 2027 (Public Act 104-0509), it &ldquo;shall be given to "
+                "the Department, to the Office of the State Long Term Care "
+                "Ombudsman, to any resident who must have their residency "
+                "terminated, the resident's representative, and to a member of the "
+                "resident's family, where practicable.&rdquo; Before that date the "
+                "Ombudsman was not on the assisted living list.</p>",
                 "<p>Both laws say the same about its contents: the notice "
                 "&ldquo;shall state the proposed date of closing and the reason for "
                 "closing.&rdquo; If you are your parent&rsquo;s representative and "
@@ -20677,9 +20692,13 @@ GUIDES = [
                 "received&rdquo;, and visits the home &ldquo;not more than 48 hours "
                 "after notification of closure&rdquo;, with an exception when the "
                 "notice comes on a Friday. A nursing home must send its notice to "
-                "the State Long Term Care Ombudsman; an assisted living does not "
-                "have to until 1 January 2027, so your call may be how the "
-                "ombudsman learns of the closing.</p>",
+                "the State Long Term Care Ombudsman, and since 1 January 2027 an "
+                "assisted living must too. An assisted living that gave its notice "
+                "before that day did not have to send it there, so your call may "
+                "be how the ombudsman learns of the closing. Call on the first day "
+                "anyway: the manual covers a closing reported by &ldquo;the "
+                "facility, or another entity&rdquo;, and those 24 and 48 hours run "
+                "from when the program has notice.</p>",
                 "<p>On that visit, the manual says, the ombudsman tries to see "
                 "every resident to discuss their rights during a closure, and it "
                 "gives as an example the &ldquo;right to choose a new facility and "
@@ -24339,7 +24358,10 @@ GUIDES = [
                 "about services. You may also contact the Illinois Department on "
                 "Aging Senior HelpLine or a national information and assistance "
                 "service.&rdquo; The Department lists its Senior HelpLine as "
-                "1-800-252-8966 (711 TRS).</p>",
+                "1-800-252-8966 (711 TRS). Near Evanston: <a "
+                "href=\"/guides/evanston-respite-care/\">respite care in Evanston</a>; "
+                "for the daytime only, <a href=\"/guides/adult-day-care-evanston/\">adult "
+                "day care near Evanston</a>.</p>",
                 "<p>The Department&rsquo;s dementia page adds that &ldquo;AAAs "
                 "can refer caregivers to other programs after assessing the "
                 "caregiver&rsquo;s needs using a tool called TCARE&rdquo;, and "
@@ -25529,7 +25551,11 @@ GUIDES = [
                 "more about respite services in your area, contact your local "
                 "AAA using the map tool, or the Illinois Respite Coalition using "
                 "the search tool.&rdquo; It does not say whether an age limit "
-                "applies to the person cared for, so ask when you call.</p>",
+                "applies to the person cared for, so ask when you call. Near "
+                "Evanston: <a href=\"/guides/caregiver-support-groups-evanston/\">"
+                "caregiver support groups and memory caf&eacute;s</a> and <a "
+                "href=\"/guides/evanston-respite-care/\">respite care in "
+                "Evanston</a>.</p>",
                 "<p>If you are still working out whether assisted living, memory "
                 "care or more help at home fits best, the free <a "
                 "href=\"/\">six-question assessment</a> on this site walks "
@@ -30639,7 +30665,20 @@ GUIDES = [
                    '<a href="/guides/licensed-assisted-living-evanston-idph-list/">list '
                    "of the licensed assisted living establishments with an Evanston "
                    "address</a>, read from the state&rsquo;s lookup, shows what each "
-                   "record says. For a nursing home, Medicare&rsquo;s Care Compare "
+                   "record says. "
+                   # 1 Jan 2027 (ESCG worker ACQ-2109): one sentence and one link to the live
+                   # Evanston list's memory care section, in that list's own words (its section
+                   # read on main 1 Jan 2027). Search Console, 30 Nov-27 Dec: memory care
+                   # queries naming Evanston 154 showings, 0 clicks, positions 66 to 85.
+                   "On the State&rsquo;s records, an Alzheimer&rsquo;s Special Care "
+                   "Program is listed at three Evanston assisted living establishments "
+                   "and one Evanston nursing home (read 28 December 2026): this "
+                   "site&rsquo;s "
+                   '<a href="/senior-living-evanston/#memory-care">Evanston list shows '
+                   "the four side by side</a>, with what each record says. A place "
+                   "can also describe memory care without a program on its State "
+                   "record, so ask each place which license its memory care is under. "
+                   "For a nursing home, Medicare&rsquo;s Care Compare "
                    "is the place to compare health inspections, staffing and quality "
                    "measures. For a first call about dementia support, the Illinois "
                    "Department on Aging&rsquo;s Senior HelpLine is 1-800-252-8966."),

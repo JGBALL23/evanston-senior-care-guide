@@ -88,10 +88,7 @@ ${nav}
     <p class="help__promise"><strong>Free. No name, no phone number, no calls.</strong> Your request is passed to no community. ${OFFER_FORM}</p>
     <p class="hub__key"><strong>Disclosure:</strong> the author of this guide works at Westminster Place. <a href="/sourcing/#disclosure">Full disclosure</a></p>
 
-    <div id="help-closed" class="help__closed" hidden>
-      <h2 class="kind__h">Requests are paused right now</h2>
-      <p class="kind__intro">Nothing you enter here would be answered, so the form is closed. The records stay open: <a href="/senior-living-evanston/">the places in Evanston</a> and <a href="/guides/licensed-assisted-living-evanston-idph-list/">the State&rsquo;s own list</a>.</p>
-    </div>
+    <div id="help-closed" class="help__closed" hidden></div>
 
     <form id="help-form" class="help__form" novalidate>
 ${q("care", "What kind of care?", "Assisted living helps with daily tasks such as bathing, dressing and medicines. Memory care is usually a secured area with staff trained in dementia care.",
