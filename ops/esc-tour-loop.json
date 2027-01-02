@@ -204,27 +204,6 @@
    "note": "21 Dec 14:0xZ: irs.gov/publications/p502 and p501 both still read For use in preparing 2025 Returns; recheck early January."
   },
   {
-   "id": "ACQ-927",
-   "task": "On or after 1 January 2027, when Public Act 104-0509 is in force: a small review pull request against main on the live guide parent-nursing-home-assisted-living-closing-illinois that brings its time-bound sentences to the law as it then reads. Today the guide says 'From 1 January 2027, Public Act 104-0509 adds the Office of the State Long Term Care Ombudsman to that list for assisted living too' and 'an assisted living does not have to until 1 January 2027, so your call may be how the ombudsman learns of the closing'; from 1 January both read as a future that has passed, and the second gives a reason for calling that no longer holds for assisted living. Re-read 210 ILCS 9/100 as ILGA shows it that day, quote the in-force notice list for assisted living with its scope (voluntary closing; residents whose residency must be terminated), keep the advice to call the ombudsman on the first day with the reason the sources still support (the ombudsman manual's 24-hour contact and 48-hour visit; an assisted living outside Evanston has a different regional office), keep the library date under the LIBRARY DATE rule, run quotecheck, the build and every suite, and queue the verify-live reader task.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "technical:closing-guide-pa104-0509-in-force",
-   "priority": 2,
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "evidence": "Public Act 104-0509 read 13 Dec 2026 on ilga.gov (Legislation/PublicActs/View/104-0509): amends 210 ILCS 9/100 so the notice of closure also goes 'to the Office of the State Long Term Care Ombudsman'; Effective Date 1/1/2027. Live guide text read 13 Dec 2026 in main's _dist (build-guides.py line about 17538: 'have to until 1 January 2027, so your call may be how the ...').",
-   "expected_tour_acquisition_value": "Families whose parent's home is closing must find a new place within weeks and are the most active seekers near Evanston (idea bank 9); the guide they land on must give them the rule in force, or it loses their trust at the moment they choose where to tour.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main changing only the time-bound sentences of that guide with the in-force text quoted and scoped, quotecheck FOUND, build and all suites pass, library date kept, verify-live reader task queued; or verdict 'holds' if ILGA shows the law not in force",
-   "not_before_utc": "2027-01-02T15:00Z",
-   "status": "waiting_on_data",
-   "not_before": "Public Act 104-0509 in force (1 January 2027); the PR is cut from main that day",
-   "score": 8.0,
-   "found_utc": "2026-12-13T06:06Z"
-  },
-  {
    "id": "ACQ-1018",
    "task": "2027 Medicare Savings Program limits on the live guide illinois-medicare-savings-program: when the Illinois Department on Aging posts its 2027 chart (or Medicare.gov shows 'Monthly income and resource limits for 2027'), prepare one small tested review PR against main (claude/msp-2027-limits) that adds the 2027 QMB, SLMB and QI monthly income limits and the asset limits beside the 2026 ones (as PR #236 did for Medicare costs), each with its source sentence in the PR body; keep the library date (listed); then an independent reader verifies the changed sentences (verify-live).",
    "workstream": "technical",
@@ -861,6 +840,21 @@
    "found_utc": "2027-01-02T05:16Z",
    "not_before_utc": "2027-01-03T14:00Z",
    "waiting_for": "The task says it comes after four-more-towns-20270102: that work is draft PR #635, not merged. Built now it would stack a second record-pages pull request on an unmerged one (both change tools/build_find_pages.mjs and the find pages). Resume when #635 is merged (check 5d of main), or cut from main if #635 is dropped."
+  },
+  {
+   "id": "ACQ-2123",
+   "task": "Verify the sentences that commit 0df4722 on branch claude/closing-notice-in-force-20270102 changed (PR #637) in the live guide parent-nursing-home-assisted-living-closing-illinois",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-nursing-home-assisted-living-closing-illinois:0df4722",
+   "priority": 1,
+   "evidence": "PR #637, ACQ-927",
+   "expected_tour_acquisition_value": "a verified correction can enter the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; packet line added",
+   "status": "ready",
+   "found_utc": "2027-01-02T13:40Z"
   }
  ],
  "completed": [
@@ -54837,6 +54831,35 @@
    },
    "done_utc": "2027-01-02T13:14Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-927",
+   "task": "On or after 1 January 2027, when Public Act 104-0509 is in force: a small review pull request against main on the live guide parent-nursing-home-assisted-living-closing-illinois that brings its time-bound sentences to the law as it then reads. Today the guide says 'From 1 January 2027, Public Act 104-0509 adds the Office of the State Long Term Care Ombudsman to that list for assisted living too' and 'an assisted living does not have to until 1 January 2027, so your call may be how the ombudsman learns of the closing'; from 1 January both read as a future that has passed, and the second gives a reason for calling that no longer holds for assisted living. Re-read 210 ILCS 9/100 as ILGA shows it that day, quote the in-force notice list for assisted living with its scope (voluntary closing; residents whose residency must be terminated), keep the advice to call the ombudsman on the first day with the reason the sources still support (the ombudsman manual's 24-hour contact and 48-hour visit; an assisted living outside Evanston has a different regional office), keep the library date under the LIBRARY DATE rule, run quotecheck, the build and every suite, and queue the verify-live reader task.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "technical:closing-guide-pa104-0509-in-force",
+   "priority": 2,
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "evidence": "Public Act 104-0509 read 13 Dec 2026 on ilga.gov (Legislation/PublicActs/View/104-0509): amends 210 ILCS 9/100 so the notice of closure also goes 'to the Office of the State Long Term Care Ombudsman'; Effective Date 1/1/2027. Live guide text read 13 Dec 2026 in main's _dist (build-guides.py line about 17538: 'have to until 1 January 2027, so your call may be how the ...').",
+   "expected_tour_acquisition_value": "Families whose parent's home is closing must find a new place within weeks and are the most active seekers near Evanston (idea bank 9); the guide they land on must give them the rule in force, or it loses their trust at the moment they choose where to tour.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main changing only the time-bound sentences of that guide with the in-force text quoted and scoped, quotecheck FOUND, build and all suites pass, library date kept, verify-live reader task queued; or verdict 'holds' if ILGA shows the law not in force",
+   "not_before_utc": "2027-01-02T15:00Z",
+   "status": "done",
+   "not_before": "Public Act 104-0509 in force (1 January 2027); the PR is cut from main that day",
+   "score": 8.0,
+   "found_utc": "2026-12-13T06:06Z",
+   "result": "PR #637 (branch claude/closing-notice-in-force-20270102, commit 0df4722): the two time-bound sentences of parent-nursing-home-assisted-living-closing-illinois brought to 210 ILCS 9/100 as in force since 1 Jan 2027 (ILGA file repository read 2 Jan 2027: text after amendment by P.A. 104-509 names 'the Office of the State Long Term Care Ombudsman'; scope: voluntary closing, residents whose residency must be terminated). The call-on-the-first-day advice kept with the manual's 24-hour contact and 48-hour visit as its reason. Reviewed 2027-01-02, listed 2026-12-11 kept (no change to _dist/guides/index.html). quotecheck 37/37 FOUND; test.js 862/862; check-guides 14750/0; test_paying_nav 1046505/0; direct 29/29; tools mjs 11 and py 16 pass; mobile nav exit 0. Verify-live reader task queued (ACQ in this session).",
+   "sources": "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K100.html (read 2 Jan 2027)",
+   "deliverable": {
+    "type": "pr",
+    "ref": "637"
+   },
+   "done_utc": "2027-01-02T13:40Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -54847,7 +54870,7 @@
   "picked": "ACQ-2118 done (PR #635); ACQ-2121 done (PR #636); ACQ-2122 done (verification); ACQ-2119 waiting_on_data (after #635 merge)",
   "why": "Worked: draft PR #635 adds 7 licensed places in Des Plaines, Niles, Norridge and Park Ridge (read twice) and 21 towns to /help/; PR #636 local links, reader-verified; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-2120 done 2027-01-02T13:14Z: Read 2 Jan 2027 (two reader agents, 15 pages opened, 20 towns: the 17 of /help/ plus Niles, Park Ridge, Des Plaines). The Evanston Public Library Community Org…",
+ "last_verified_action": "ACQ-927 done 2027-01-02T13:40Z: PR #637 (branch claude/closing-notice-in-force-20270102, commit 0df4722): the two time-bound sentences of parent-nursing-home-assisted-living-closing-illinois …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55983,19 +56006,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2XvufeTmPwnUPzYH",
-   "utc": "2027-01-02T13:23Z",
+   "utc": "2027-01-02T13:41Z",
    "since_utc": "2027-01-02T13:08Z",
    "stock_ready_start": 168,
-   "productive_min": 7,
+   "productive_min": 8,
    "deliverables": [
-    "verdict:ACQ-2120"
+    "verdict:ACQ-2120",
+    "pr:637"
    ],
    "time_s": {
-    "tasks": 402,
+    "tasks": 1422,
     "stock: nothing found": 6,
     "planning": 538
    },
-   "mark_utc": "2027-01-02T13:23:46Z"
+   "mark_utc": "2027-01-02T13:40:46Z",
+   "current": {
+    "what": "ACQ-2123",
+    "since_utc": "2027-01-02T13:40Z"
+   }
   },
   "monitor": {
    "last_utc": "2027-01-02T07:59Z"
@@ -71717,9 +71745,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      619,
-     620
+     620,
+     637
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "",
     "last_planned_utc": "2027-01-01T14:23Z",
     "last_plan_result": "1 Jan: 226 sitemap URLs and 247 internal links answer 200; every suite passes on main plus package #626; the accuracy PR #625 is in the package. The optional ETS additions (not urgent or emergency, multiple requests) are not defects; the reader called them optional, and a second change to the same …",
