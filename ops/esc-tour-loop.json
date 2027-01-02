@@ -850,7 +850,7 @@
    "source": "followup",
    "key": "chicago-north-side-page-20270102",
    "priority": 2,
-   "status": "ready",
+   "status": "waiting_on_data",
    "evidence": "two of the guide's three best reading groups are on or next to the north side; no page lists a place there",
    "expected_tour_acquisition_value": "Medium to high: a list with prices and records for the north side, to be found in search and passed on in answers.",
    "impact": 4,
@@ -858,7 +858,9 @@
    "effort": 3,
    "executor": "worker",
    "done_when": "a pull request with the data read twice, the page built and all suites green",
-   "found_utc": "2027-01-02T05:16Z"
+   "found_utc": "2027-01-02T05:16Z",
+   "not_before_utc": "2027-01-03T14:00Z",
+   "waiting_for": "The task says it comes after four-more-towns-20270102: that work is draft PR #635, not merged. Built now it would stack a second record-pages pull request on an unmerged one (both change tools/build_find_pages.mjs and the find pages). Resume when #635 is merged (check 5d of main), or cut from main if #635 is dropped."
   },
   {
    "id": "ACQ-2120",
@@ -879,22 +881,19 @@
    "found_utc": "2027-01-02T05:31Z"
   },
   {
-   "id": "ACQ-2121",
-   "task": "LINKS TO THE LOCAL PAGES THAT STAND CLOSE TO PAGE ONE. Google, 28 days to 31 Dec 2026: respite care Evanston 14.8 to 26, Alzheimer's Evanston 20.6, caregiver support Evanston 22.9, senior services Skokie 8.4 and Des Plaines 19.6, memory care near me 20.6. Pages: /guides/evanston-respite-care/, /guides/caregiver-support-groups-evanston/, /guides/memory-care-evanston/, /memory-care-near-evanston/, /guides/adult-day-care-evanston/, /guides/skokie-who-to-call/, /senior-living-skokie/. From the guides whose readers need them next, add one plain link each in the text where it helps (the words a family types, no repeated blocks), at most three per guide; make the titles and the first sentence of these seven pages say the place and the thing searched for, where they do not. No new guide. Tests as they are; one pull request.",
-   "workstream": "acquisition",
-   "lane": "search",
+   "id": "ACQ-2122",
+   "task": "Verify the sentences that commit 89fe328 on branch claude/local-links-20270102 changed (PR #636) in four live guides: dementia-evenings-getting-harder-illinois, medicare-guide-model-dementia-care, evanston-who-to-call, younger-onset-dementia-care-illinois",
+   "workstream": "technical",
+   "lane": "technical",
    "source": "followup",
-   "key": "links-to-near-page-one-20270102",
-   "priority": 4,
+   "key": "verify-live:local-links:89fe328",
+   "priority": 1,
+   "evidence": "PR #636, commit 89fe328",
+   "expected_tour_acquisition_value": "quality gate before the links ship",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its target page; packet line added",
    "status": "ready",
-   "evidence": "Search Console, 1,000 queries read 2 Jan 2027 04:50Z",
-   "expected_tour_acquisition_value": "Local pages one step from page one are the cheapest gain in search.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker",
-   "done_when": "one pull request, all suites green, positions noted for a read on 23 January",
-   "found_utc": "2027-01-02T05:50Z"
+   "found_utc": "2027-01-02T12:58Z"
   }
  ],
  "completed": [
@@ -54797,6 +54796,30 @@
    },
    "done_utc": "2027-01-02T12:53Z",
    "minutes": 42
+  },
+  {
+   "id": "ACQ-2121",
+   "task": "LINKS TO THE LOCAL PAGES THAT STAND CLOSE TO PAGE ONE. Google, 28 days to 31 Dec 2026: respite care Evanston 14.8 to 26, Alzheimer's Evanston 20.6, caregiver support Evanston 22.9, senior services Skokie 8.4 and Des Plaines 19.6, memory care near me 20.6. Pages: /guides/evanston-respite-care/, /guides/caregiver-support-groups-evanston/, /guides/memory-care-evanston/, /memory-care-near-evanston/, /guides/adult-day-care-evanston/, /guides/skokie-who-to-call/, /senior-living-skokie/. From the guides whose readers need them next, add one plain link each in the text where it helps (the words a family types, no repeated blocks), at most three per guide; make the titles and the first sentence of these seven pages say the place and the thing searched for, where they do not. No new guide. Tests as they are; one pull request.",
+   "workstream": "acquisition",
+   "lane": "search",
+   "source": "followup",
+   "key": "links-to-near-page-one-20270102",
+   "priority": 4,
+   "status": "done",
+   "evidence": "Search Console, 1,000 queries read 2 Jan 2027 04:50Z",
+   "expected_tour_acquisition_value": "Local pages one step from page one are the cheapest gain in search.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker",
+   "done_when": "one pull request, all suites green, positions noted for a read on 23 January",
+   "found_utc": "2027-01-02T05:50Z",
+   "result": "PR #636 (branch claude/local-links-20270102, commit 89fe328): four guides (dementia evenings, Medicare GUIDE model, Evanston who-to-call, younger-onset dementia) each get one sentence with plain links to respite care in Evanston, caregiver support groups near Evanston and adult day care near Evanston; at most two links per guide. Titles and first lines of the seven target pages already name the place and the searched thing: unchanged. Tests unchanged; check-guides 14750/0, test.js 862/862, simple_first 387/387, guide_ref_carry 32/0. Positions for the read on 23 Jan 2027: respite care Evanston 14.8-26, Alzheimer's Evanston 20.6, caregiver support Evanston 22.9, senior services Skokie 8.4, Des Plaines 19.6, memory care near me 20.6. Independent reader check: task ACQ-2122.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "636"
+   },
+   "done_utc": "2027-01-02T12:59Z"
   }
  ],
  "blocked": [],
@@ -54807,7 +54830,7 @@
   "picked": "none (monitor only)",
   "why": "Worked: night-watch monitor (site 4/4 ok, 0 tour requests, 0 new help requests besides the owner's marked test, #630/#631 merged and live); stopped: time (operating window closed); resume: window opens 2027-01-02T12:00Z"
  },
- "last_verified_action": "ACQ-2118 done 2027-01-02T12:53Z: Draft PR #635 (branch claude/four-more-towns-20270102, commit ef5a58a): 7 licensed assisted living places in Des Plaines (2), Niles (1), Norridge (1) and Park …",
+ "last_verified_action": "ACQ-2121 done 2027-01-02T12:59Z: PR #636 (branch claude/local-links-20270102, commit 89fe328): four guides (dementia evenings, Medicare GUIDE model, Evanston who-to-call, younger-onset dementi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55943,17 +55966,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeN3EroBh6cdJ5nf3U",
-   "utc": "2027-01-02T12:53Z",
+   "utc": "2027-01-02T12:59Z",
    "since_utc": "2027-01-02T12:12Z",
    "stock_ready_start": 168,
    "productive_min": 42,
    "deliverables": [
-    "pr:635"
+    "pr:635",
+    "pr:636"
    ],
    "time_s": {
-    "tasks": 2509
+    "tasks": 2829
    },
-   "mark_utc": "2027-01-02T12:53:49Z"
+   "mark_utc": "2027-01-02T12:59:09Z",
+   "current": {
+    "what": "ACQ-2122",
+    "since_utc": "2027-01-02T12:58Z"
+   }
   },
   "monitor": {
    "last_utc": "2027-01-02T07:59Z"
@@ -71654,9 +71682,10 @@
      437,
      438,
      618,
-     628
+     628,
+     636
     ],
-    "owner_open": 12,
+    "owner_open": 13,
     "cooldown_until_utc": "",
     "last_planned_utc": "2027-01-02T02:43Z",
     "last_plan_result": "Looked at the Search Console read carried in this launch (period 30 Nov-27 Dec, read 30 Dec 18:41Z): it is the same read recorded on 30 Dec as ACQ-1840's first measuring read, so no new evidence. Choosing searches (assisted living cost/memory/dementia care Evanston at place 68-85; respite care Evan…",
