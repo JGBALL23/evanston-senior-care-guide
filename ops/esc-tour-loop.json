@@ -841,6 +841,24 @@
    "blocked_reason": "drafts' citation gate lacks ilga.gov and cookcountyassessoril.gov (main has both); syncing the gate is the supervising session's or the owner's step, not the worker's",
    "score": 4.0,
    "found_utc": "2027-01-02T00:02Z"
+  },
+  {
+   "id": "ACQ-2116",
+   "task": "THE NOTICE'S SUBJECT NAMES ONLY TOWNS WITH A MATCH. netlify/functions/help-answer.mjs, where `subject` is built: with n matches it names every town chosen, also one with none ('4 communities in Evanston and Wilmette' when Wilmette has none). With n > 0 build `area` from the chosen towns that have a listed place (placeTowns), same wording rules as now; with n = 0 leave as is. If the text already says which chosen town has none, change nothing else; if it does not and up to 3 towns were chosen, add '; none is in X' to the sentence about the attachment, inside NOTE_WORDS. Add a test over all pairs of towns for both kinds of care. Never touch #439.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "notice-subject-towns-20270102",
+   "priority": 3,
+   "status": "ready",
+   "evidence": "live check of 2 Jan 2027 00:54Z",
+   "expected_tour_acquisition_value": "Small: the first line of a family's answer is exactly true.",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "one pull request with this change and its test; all suites green",
+   "found_utc": "2027-01-02T01:07Z"
   }
  ],
  "completed": [
@@ -99362,6 +99380,18 @@
    "means": "Read the row whole, with its Next step.",
    "applied": {
     "supervising session": "2027-01-02T00:46Z: done as the row's Next step says"
+   }
+  },
+  {
+   "utc": "2027-01-02T00:53Z",
+   "source": "the supervising chat (Fri 1 Jan 2027, 18:53 Chicago)",
+   "for": "supervising session, audit session and worker",
+   "recorded_by": "Claude, the supervising session",
+   "note": "Not written in this repository: the private table 'Strategy (private)', row recltBRcfmd2YpSTc. Recorded here 2027-01-02T01:07Z.",
+   "words": "In the private table, row recltBRcfmd2YpSTc. Not here.",
+   "means": "STANDING and governing. Read the row whole, with its Next step, before planning or writing anything.",
+   "applied": {
+    "supervising session": "2027-01-02T01:07Z: in force from now on"
    }
   }
  ],
