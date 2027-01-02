@@ -374,8 +374,11 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     const sentences = dek.replace(/&rsquo;/g, "'").split(/(?<=\.) /);
     check("the first paragraph of /help/: short sentences (at most 25 words), what to do, what shows, and when", sentences.length >= 3 && sentences.every((x) => A.wordCount(x) <= 25)
       && /five short questions/.test(dek) && /email address/.test(dek) && /phone number/.test(dek) && /starting price/.test(dek) && /State.{1,7}s record/.test(dek)
-      && /on this page at once/.test(dek) && /end of the next working day/.test(dek), sentences.map((x) => A.wordCount(x)).join(","));
+      && /on this page at once/.test(dek), sentences.map((x) => A.wordCount(x)).join(","));
   }
+  /* 2 Jan 2027: the exception (the answer by email while the records are being read again) stands beside the email box. */
+  check("beside the email box: the note and the exception, both by the end of the next working day", /<p class="help__hint" id="hint-email">[^<]*end of the next working day\. While its records are being read again, the answer comes by email by then instead\.<\/p>/
+    .test(readFileSync(join(ROOT, "help/index.html"), "utf8")));
   check("a word that ranks or promises fails the test", RANKS.test("This is the best place for your mother.") && RANKS.test("We recommend two of them.") && !RANKS.test("There are 4 State-licensed places for assisted living in Evanston."));
   /* 30 Dec 2026 (ACQ-2066): the later message was shortened to the note's own limits (it read "... and allowed one later
      message. This is it. Did the list help? ..." in 83 words); this assertion pins the new opening word for word, and the
@@ -411,8 +414,11 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     }
     check("the invitation over the 960: once in the note as its one question, once on the list's first page, once in the page's answer after the table", n === 960 && bad.length === 0, `${n} built; ` + bad.slice(0, 4).join(" | "));
     check("the later message carries its own question, not the invitation", Object.keys(A.CARE).every((c) => times(A.followUpText(c), A.OFFER) === 0));
-    const hp = readFileSync(join(ROOT, "help/index.html"), "utf8"), facts = (hp.match(/<ul class="help__facts">([\s\S]*?)<\/ul>/) || ["", ""])[1];
-    check("one line before the form, with the three ticks: help comparing can be asked for, nothing depends on it", times(hp, A.OFFER_FORM) === 1 && facts.includes(`<li>${A.OFFER_FORM}</li>`) && (facts.match(/<li>/g) || []).length === 4 && hp.indexOf(A.OFFER_FORM) < hp.indexOf('<form id="help-form"'));
+    /* 2 Jan 2027: the four ticks became one short paragraph, so that on a phone the first question stands on the first screen. */
+    const hp = readFileSync(join(ROOT, "help/index.html"), "utf8"), facts = (hp.match(/<p class="help__promise">([\s\S]*?)<\/p>/) || ["", ""])[1];
+    check("before the form, with what it costs and asks: help comparing can be asked for, nothing depends on it", times(hp, A.OFFER_FORM) === 1 && facts.endsWith(A.OFFER_FORM) && /^<strong>Free\. No name, no phone number, no calls\.<\/strong> Your request is passed to no community\./.test(facts) && hp.indexOf(A.OFFER_FORM) < hp.indexOf('<form id="help-form"'));
+    check("the order of the list stands in the form, above the button", /alphabetical order\. Nothing is ranked\.<\/p>\s*<p><button/.test(hp));
+    check("before the first question: at most 80 words with the disclosure", A.wordCount(hp.slice(hp.indexOf('<p class="hub__dek">'), hp.indexOf('<div id="help-closed"')).replace(/<[^>]+>/g, " ")) <= 80, String(A.wordCount(hp.slice(hp.indexOf('<p class="hub__dek">'), hp.indexOf('<div id="help-closed"')).replace(/<[^>]+>/g, " "))));
     check("the invitation's words promise nothing more and rank nothing", ![A.OFFER, A.OFFER_MAIL, A.OFFER_LIST, A.OFFER_FORM].some((x) => RANKS.test(x) || /\b(today|now|soon|only|hurry|last|few|deadline|spots?|openings?)\b/i.test(x)));
   }
   reset(); const r = await (await post(good)).json();
