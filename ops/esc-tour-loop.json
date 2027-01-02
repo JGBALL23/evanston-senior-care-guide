@@ -841,6 +841,42 @@
    "blocked_reason": "drafts' citation gate lacks ilga.gov and cookcountyassessoril.gov (main has both); syncing the gate is the supervising session's or the owner's step, not the worker's",
    "score": 4.0,
    "found_utc": "2027-01-02T00:02Z"
+  },
+  {
+   "id": "ACQ-2118",
+   "task": "FOUR MORE TOWNS IN THE COMPARISON: NILES, PARK RIDGE, DES PLAINES, NORRIDGE. The State's lookup (type Assisted Living/Shared Housing, county Cook, all 12 pages, 111 entries, read 2 Jan 2027 05:10Z) shows there: Niles: 7000 N Newark Ave; Park Ridge: 510 N Greenwood Ave, 1725 Ballard Rd, 10 N Summit; Des Plaines: 1750 Elmhurst Rd, 1665 Oakton Place, 800 S River Rd (each twice: an old and a new name, so read which license is in force); Norridge: 4747 N Canfield Ave. The guide lists none of them. (1) Read each place's State record and its own site by the same two-reader rule and the same fields as data/help-places.json and data/town-records.json; include places licensed for sheltered care alone by the same rule. (2) Add them, and the four towns to TOWNS in netlify/functions/help-answer.mjs and to the towns on /help/. (3) Every sentence that says '17 towns' takes its number from TOWNS.length (21), in pages, answers, notes, PDF and tests. (4) Build their town and record pages with tools/build_towns.py, the price page, and tools/build_find_pages.mjs (memory care near Evanston; the Skokie page: add Niles to NEXT and drop the sentence that says these towns are not listed yet, except Chicago). Form, questions and their order stay as they are. No price without the page it is printed on. Draft pull request first with the data and its sources listed; the supervising session reads and merges. Never touch #439.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "four-more-towns-20270102",
+   "priority": 1,
+   "status": "ready",
+   "evidence": "Google shows the site for senior services in Skokie, Des Plaines and Niles at positions 8 to 35 (28 days to 31 Dec 2026), and no page lists a place there",
+   "expected_tour_acquisition_value": "High: families in these towns get an answer where today they get none.",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 4,
+   "executor": "worker",
+   "done_when": "a pull request with the data read twice, the pages built and all suites green",
+   "found_utc": "2027-01-02T05:16Z"
+  },
+  {
+   "id": "ACQ-2119",
+   "task": "CHICAGO'S NORTH SIDE, A PAGE OF ITS OWN (after four-more-towns-20270102). The same State list shows these addresses on the north and northwest side: 5520 N Paulina St, 933 W Foster Ave, 908 W Argyle, 7262 W Peterson Ave, 6016-20 N Nina Ave, 7432 W Talcott, 4239 N Oak Park Ave, 4715 W Irving Park Rd, 4021 W Belmont, 3535 N Ashland Ave, 3121 N Sheridan Rd, 2960 N Lake Shore Dr, 2710 N Clark St (several twice: an old and a new name). Read each record and own site by the same two-reader rule into a data file of its own (data/chicago-north-places.json), and build one page /senior-living-chicago-north-side/ with tools/build_find_pages.mjs's card (starting price printed, phone, State record facts), alphabetical by neighborhood street order not needed: alphabetical by name. /help/ stays as it is: the page says plainly that the personal list covers the towns north of the city, and links it. Draft pull request with sources; the supervising session reads and merges. Never touch #439.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "chicago-north-side-page-20270102",
+   "priority": 2,
+   "status": "ready",
+   "evidence": "two of the guide's three best reading groups are on or next to the north side; no page lists a place there",
+   "expected_tour_acquisition_value": "Medium to high: a list with prices and records for the north side, to be found in search and passed on in answers.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker",
+   "done_when": "a pull request with the data read twice, the page built and all suites green",
+   "found_utc": "2027-01-02T05:16Z"
   }
  ],
  "completed": [
