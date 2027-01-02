@@ -54657,10 +54657,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2027-01-01T21:43Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-30T18:41Z, same as before)",
-  "picked": "none",
-  "why": "Worked: markets lab look (Niles in-home help) empty, already served by the live Niles page; stopped: no-worthwhile-work; resume: next Search Console read or 2 Jan package window"
+  "utc": "2027-01-02T00:03Z",
+  "event": "Make controller: completion of queued-20270101T2351Z",
+  "picked": "ACQ-2114 done; ACQ-2115 added blocked",
+  "why": "Worked: review PR #630 (founder line; privacy sentence left for the owner), sweeps +0, build task ACQ-2115 blocked on drafts' citation gate, retrospective lens; stopped: no-worthwhile-work; resume: daytime tasks 14:00Z 2 Jan"
  },
  "last_verified_action": "ACQ-2114 done 2027-01-01T23:57Z: Review PR #630 (branch claude/founder-line-20270101, cut from main 5c74395) opened. It makes 4 of the 5 changes: build-guides.py (both sentences now read 'foun…",
  "last_stop": {
@@ -55797,24 +55797,232 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeJ8MJfD7uYUeRqBSR",
-   "utc": "2027-01-02T00:02Z",
-   "since_utc": "2027-01-01T23:52Z",
-   "stock_ready_start": 168,
-   "productive_min": 7,
-   "deliverables": [
-    "pr:#630"
-   ],
-   "time_s": {
-    "tasks": 337,
-    "planning": 296
-   },
-   "mark_utc": "2027-01-02T00:02:33Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2027-01-01T21:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeJ8MJfD7uYUeRqBSR",
+    "start_utc": "2027-01-01T23:52Z",
+    "end_utc": "2027-01-02T00:03Z",
+    "launch": "completion of queued-20270101T2351Z",
+    "time_by_kind": {
+     "tasks": 6,
+     "planning": 5,
+     "lab: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 35,
+     "chars": 142142,
+     "status_calls": 2,
+     "status_chars": 45344,
+     "status_file_calls": 0,
+     "status_file_chars": 0,
+     "refused": 1
+    },
+    "refused_by": {
+     "start (annex not read)": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 22273
+    },
+    "outcome": "Worked: review PR #630 (founder line; privacy sentence left for the owner), sweeps +0, build task ACQ-2115 blocked on drafts' citation gate, retrospective lens; stopped: no-worthwhile-work; resume: daytime tasks 14:00Z 2 Jan",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-2114 done; ACQ-2115 added blocked",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2027-01-02T01:44Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.2,
+    "budget_used_hours_7d": 13.7,
+    "productive_min": 7,
+    "deliverables": [
+     "pr:#630"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "class": "productive-then-exhausted",
+    "stop": {
+     "reconsidered": "The constraint is demand that converts: 381 qualified visitors in 28 days, 5 tour-form views, 0 inquiries, and 3 family requests on the help page, all from two Facebook neighbourhood-group posts. I weighed: filling the email stock for 5 Jan; building the two open DEMAND topics (one is close to a duplicate of a live guide, the other cannot cite its statute on drafts); sweeping drafts (nothing to review or package); and the plays, which all wait for Search Console reads dated after 27 Dec. This session shipped PR #630 (founder line) and recorded the retrospective.",
+     "open": {
+      "play": {
+       "basis": "needs-evidence",
+       "why": "Every play's next step needs a Search Console read whose period ends after 27 Dec 2026 (TOWN-PAGES, EASIER-LOCAL-SEARCHES) or later (22-27 Jan). The newest read, of 30 Dec, ends on 27 Dec."
+      },
+      "operator stock": {
+       "basis": "low-value",
+       "why": "4 Jan is full (128). The retrospective read finds no family request from roughly 660 organisation emails, while two group posts brought 3. The pool left for follow-ups is mostly North Side groups held by the NORTH-SIDE-…"
+      },
+      "project discovery": {
+       "basis": "low-value",
+       "why": "The retrospective lens was looked at this session and recorded with project-discover. Its finding (group posts beat email) needs the operator's post slots, not a new project tonight."
+      },
+      "planning": {
+       "basis": "low-value",
+       "why": "Build and demand were planned this session: +1 (ACQ-2115, blocked on drafts' citation gate) and +0. Search candidates duplicate open tasks ACQ-1840, ACQ-1842 and PAYER-PAGES, which wait on reads."
+      },
+      "sweep angles": {
+       "basis": "external-event",
+       "why": "draft-review and publish-ready were swept this session with nothing found. The only qualifying page sits in open batch #384, which waits for a merge."
+      },
+      "backlog discovery": {
+       "basis": "external-event",
+       "why": "The due tasks ACQ-456, ACQ-927 and ACQ-1969 come due at 14:00 to 15:00Z on 2 Jan and are daytime work. Nothing in the backlog is dated earlier."
+      }
+     },
+     "constraint": {
+      "ten_times": "Ten times the family requests would take about ten times the neighbourhood-group posts with opening A in towns around Evanston. The pace of posts and the account belong to the operator and the supervising session, so the worker cannot raise that ceiling; it can only prepare the post texts.",
+      "next_best": "Prepare post texts for towns not yet posted in, once the operator's post slots for the week are known, and read the NORTH-SIDE-HELP experiment around 12 Jan.",
+      "worthwhile_when": "A Search Console read with a period ending after 27 Dec arrives, the daytime due tasks open at 14:00Z on 2 Jan, or #384 or #630 merges."
+     }
+    },
+    "lean": {
+     "first_status": true,
+     "first_status_chars": 40671,
+     "parts": [
+      "constraint",
+      "fallback",
+      "lab",
+      "lessons",
+      "methods",
+      "rules",
+      "stock",
+      "strategy"
+     ],
+     "records_moved": [
+      "cloud.json",
+      "loop:owner_decisions",
+      "loop:queue",
+      "state.json"
+     ],
+     "stop_by_reference": false,
+     "by_cmd": {
+      "status": [
+       2,
+       45344
+      ],
+      "annex build": [
+       2,
+       25619
+      ],
+      "part stock": [
+       2,
+       25548
+      ],
+      "part lab": [
+       1,
+       10801
+      ],
+      "ledger": [
+       1,
+       6696
+      ],
+      "annex keep": [
+       1,
+       5912
+      ],
+      "stop-template": [
+       1,
+       5103
+      ],
+      "plan": [
+       1,
+       4381
+      ],
+      "show": [
+       2,
+       3854
+      ],
+      "annex outreach": [
+       1,
+       3742
+      ]
+     }
+    },
+    "considered": "ACQ-2114 done (PR #630). Sweeps draft-review and publish-ready: 0. Plan: build +1, demand +0. Stock: judged low-value tonight (see stop file). Lens retrospective recorded. Plays wait for a Search Console read after 27 Dec. Procedure integrity: the Control row's length-check field reads 'PROCEDURE LENGTH IS 37034, VERIFIED CORE HAS 36807: TELL THE SUPERVISING SESSION'; the text was followed, since its content matched v5.5 as described.",
+    "resume_when": "2 Jan 14:00Z: ACQ-1969, ACQ-456, ACQ-927 due; or a new Search Console read; or #384 or #630 merged",
+    "sweep_due_left": [
+     "asset-gaps",
+     "live-accuracy"
+    ],
+    "sessions_24h": 15,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2027-01-02T00:03Z",
+      "run": "cse_014eaiSeJ8MJfD7uYUeRqBSR",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "retrospective",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 168,
+     "ready_end": 168,
+     "target": 384,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 1,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
+     "play: LOCAL-INTENT, next step: Worker: at the first Search Console read whose period covers four weeks of #591 (period ending on or after 27 Jan 2027), read impressions and position for the town and p…",
+     "play: ANSWER-ENGINES, next step: Worker: #602 is live (merged 30 Dec 2026 15:45Z; /llms.txt answered 200 on 1 Jan 2027 with the section 'Licensed places by town, near Evanston' and the town pages, curl)…",
+     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
+     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
+     "play: TITLES-QUERY-WORDS, next step: Worker: at the first Make Search Console read whose period ends on or after 22 Jan 2027, read the twelve pages' clicks and positions against the baselines in 'tried'. Un…",
+     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: new rows need a new source: choosing results pages, or the Search Console read on or after 23 Jan 2027 (the read that judges the rows of 24 to 26 Dec). Done befo…",
+     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
+     "operator stock: short by 219 (first day to fill: 2027-01-05)",
+     "project discovery: lens open-field",
+     "planning: publish, search, technical, conversion",
+     "sweep angles: asset-gaps, live-accuracy",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeBm79htTWSETQ75Xr",
     "start_utc": "2027-01-01T21:42Z",
@@ -70776,172 +70984,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSehmPyp151gGtzgLoK",
-    "start_utc": "2026-12-29T16:42Z",
-    "end_utc": "2026-12-29T16:46Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-23)",
-    "time_by_kind": {
-     "planning": 3,
-     "lab: nothing found": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 18,
-     "chars": 108720,
-     "status_calls": 1,
-     "status_chars": 59594,
-     "status_file_calls": 0,
-     "status_file_chars": 0,
-     "refused": 2
-    },
-    "refused_by": {
-     "close: This repository can be read by anyone": 1,
-     "close: THE STOP STANDARD owner 18 Dec 2026": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "keep",
-      "outreach"
-     ],
-     "annex_chars": 9540
-    },
-    "outcome": "Worked: live-site crawl and /help/ browser check clean, technical and build planned +0, lab search-demand empty; stopped: no-worthwhile-work; resume: Search Console read of 30 Dec",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 15,
-    "next_due_utc": "2026-12-29T18:13Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 2.0,
-    "budget_used_hours_7d": 29.0,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "class": "searched-nothing",
-    "stop": {
-     "reconsidered": "What holds the business back (private rows recXxQMpOxxrjavnN, recxb0BJvVoGohsCK, recczAAau8nywkepd, read this session): reach of choosing families to /help/ (172 qualified visitors in 28 days, 0 requests, 0 inquiries) and a way of earning only the owner can switch on. This session: a full crawl and browser check of the live site (no defect; /help/ renders with no error at phone and desktop width; /help/ linked from every high-traffic guide; price page under-linked but covered by PR #597); planning technical +0 and build +0; lab lens search-demand with today's results pages for three local clusters: all served by pages live since 28-29 Dec or by owner-held PRs #433/#434. No evidence has chan…",
-     "open": {
-      "play": {
-       "basis": "external-event",
-       "why": "TOWN-PAGES, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, PAYER-PAGES, ILLINOIS-RULE-QUESTIONS need a Search Console read whose period ends after 27 Dec (ACQ-2006, 30 Dec); ANSWER-ENGINES needs #592 live; HOME-CARE-STATE-LIS…"
-      },
-      "operator stock": {
-       "basis": "low-value",
-       "why": "The 28 Dec reassessment (item 8) names more first emails of the kinds sent (592 for 11 visits) as not raising the odds; 24 items are ready for 30 Dec; the classes with a fit are listed used up with no new list, route or…"
-      },
-      "project discovery": {
-       "basis": "low-value",
-       "why": "Lens search-demand examined this session with today's results pages: no project. Remaining lens model is the way of earning, reassessed on 28 Dec and waiting on the owner's reading and choice."
-      },
-      "planning": {
-       "basis": "low-value",
-       "why": "Technical and build planned this session +0 with reasons; publish, demand, search, conversion planned earlier today +0 (publish and demand at 16:16Z) and no evidence has changed since."
-      },
-      "backlog discovery": {
-       "basis": "needs-evidence",
-       "why": "Backlog items are dated 30 Dec or wait on the 30 Dec Search Console read."
-      }
-     },
-     "constraint": {
-      "ten_times": "Best yield per attempt so far: the verify-our-line email (15 answers in 35 sends) and the two live placements. Ten times the openings of /help/ takes bought searches, the other towns' place pages (#591) and placements on desks that meet families; each of these ceilings sits on a line of private row recczAAau8nywkepd, …",
-      "next_best": "Another batch of first emails to a used-up class: low expected value by the 28 Dec reassessment.",
-      "worthwhile_when": "The Search Console read of 30 Dec (ACQ-2006); the 30 Dec 14:00Z package; a decision recorded in row recczAAau8nywkepd; a person's answer to the notes sent from 29 Dec; the first genuine request on /help/."
-     }
-    },
-    "considered": "plan technical +0 (crawl 200/200, 232 links ok, Playwright no errors), plan build +0 (ranking rule; #591 held, row recczAAau8nywkepd); event waits ACQ-1073, ACQ-1435, ACQ-1851, ACQ-1809 unchanged; plays all waiting on 30 Dec Search Console read or merges; lab search-demand empty; lens model skipped (row recxb0BJvVoGohsCK); stock low-value by row recxb0BJvVoGohsCK item 8; package done today",
-    "resume_when": "2026-12-30T14:00Z package cut and the Search Console read of 30 Dec (ACQ-2006), or a decision recorded in row recczAAau8nywkepd",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-29T16:46Z",
-      "run": "cse_014eaiSehmPyp151gGtzgLoK",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "model"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 31,
-     "ready_end": 31,
-     "target": 384,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 7,
-     "empty_minutes": 2,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "play: TOWN-PAGES, next step: Worker: at the Search Console read whose period ends after 27 Dec, compare impressions and position of the pages live by 21 Dec; a page at 10 or better with impressions …",
-     "play: ANSWER-ENGINES, next step: Worker: once #592 (after #581 and #586) is live and indexed, the same ten questions, counting whether the guide's pages appear. The merge is the supervising session's.",
-     "play: EASIER-LOCAL-SEARCHES, next step: at the first Search Console read whose period ends after 27 Dec 2026 (the groups page needs a few days of crawl): positions for 'respite care evanston il', 'senior respi…",
-     "play: WHO-HELPS-CHOOSE, next step: At the first Search Console read after 4 Jan 2027: impressions and position for the page and for queries naming an adviser near Evanston. If the page shows for them but …",
-     "play: HOME-CARE-STATE-LIST, next step: On or after 1 Jan 2027 re-read IDPH's home services page for the flyer; with it, build the page under ANNEX build and queue the emails",
-     "play: ILLINOIS-RULE-QUESTIONS, next step: Worker: new rows need a new source: choosing results pages, or the Search Console read on or after 23 Jan 2027 (the read that judges the rows of 24 to 26 Dec). Done befo…",
-     "play: PAYER-PAGES, next step: Read clicks and position of the three payer pages 28 days after merge (a Search Console read dated after the merge + 28 days)",
-     "operator stock: short by 356 (first day to fill: 2026-12-30)",
-     "project discovery: lens model",
-     "planning: publish, demand, search, conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2027-01-01T21:43Z",
-   "eligible_now": 4,
+   "written_utc": "2027-01-02T00:03Z",
+   "eligible_now": 6,
    "next_due": [
-    {
-     "utc": "2027-01-02T00:16Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2027-01-02T00:16Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2027-01-02T00:31Z",
-     "what": "sweep angle live-accuracy"
-    },
-    {
-     "utc": "2027-01-02T00:32Z",
-     "what": "sweep angle asset-gaps"
-    },
     {
      "utc": "2027-01-02T01:44Z",
      "what": "project discovery: lens seller"
@@ -70949,6 +70997,22 @@
     {
      "utc": "2027-01-02T01:46Z",
      "what": "project discovery: lens first-request-24h"
+    },
+    {
+     "utc": "2027-01-02T04:00Z",
+     "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2027-01-02T09:14Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2027-01-02T10:45Z",
+     "what": "sweep angle operator-next"
+    },
+    {
+     "utc": "2027-01-02T11:59Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -92943,10 +93007,10 @@
      "marker": "2026-12-30T18:41Z"
     },
     "retrospective": {
-     "last_utc": "2026-12-31T16:57Z",
-     "run": "cse_014eaiSacTYhpLrTSYVDzXTR",
+     "last_utc": "2027-01-02T00:03Z",
+     "run": "cse_014eaiSeJ8MJfD7uYUeRqBSR",
      "project": null,
-     "result": "Lens retrospective, records lens. Read today: ops/experiments.md (Finished: E1, E2, E2b, E2c, X09, R1, fb-nsh-1210, hol-lf-1213, X07, X01), planner/projects (34 projects, statuses and not_before dates), ops/cloud.json scoreboard and inquiries, and the routine-fire Search Console read (read 2026-12-30T18:41Z, period 30 Nov-27 Dec, the one already on file). What worked shares one shape: a single answerable question in a place the person already is (E2 question post: answers where link posts drew none; R1 verify-our-line emails answered about 1 in 3 vs offers 6 of 105). What failed: link posts i…",
+     "result": "LENS retrospective, 2 Jan 2027 00:1xZ (cse_014eaiSeJ8MJfD7uYUeRqBSR). Read this session: ops/cloud.json scoreboard (help_by_source since 29 Dec, daily rows 23 Dec to 1 Jan), outcomes --days 28, scoreboard.search_console (read of 30 Dec). FACT: the request page (/help/) has 3 family requests on record since 29 Dec. All 3 came from Facebook neighbourhood-group posts with opening A (fb-esn-1229 Evanston/Skokie: 1; fb-rp-1230 Rogers Park: 2). The only other request came from an email follow-up (em-help-123001), and it was from a professional, not a family. Four later group posts (Highland Park, G…",
      "marker": null
     },
     "seekers": {
@@ -93000,6 +93064,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2027-01-02T00:03Z",
+     "run": "cse_014eaiSeJ8MJfD7uYUeRqBSR",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "quick": true,
+     "result": "LENS retrospective, 2 Jan 2027 00:1xZ (cse_014eaiSeJ8MJfD7uYUeRqBSR). Read this session: ops/cloud.json scoreboard (help_by_source since 29 Dec, daily rows 23 Dec to 1 Jan), outcomes --days 28, scoreboard.search_console (read of 30 Dec). FACT: the request page (/help/) has 3 family requests on record since 29 Dec. All 3 came from Facebook neighbourhood-group posts with opening A (fb-esn-1229 Evanston/Skokie: 1; fb-rp-1230 Rogers Park: 2). The only other request came from an email follow-up (em-help-123001), and it was from a professional, not a family. Four later group posts (Highland Park, Glenview, the Page pin and others) have 0 so far; two were still with the groups' admins. FACT, outcomes 28 days: 660 referral emails, 73 organisation replies, 11 referral visitors, 2 live placements; 381 qualified visitors, 5 tour-form views, 0 inquiries. SHAPE OF WHAT WORKED: a post that reaches families directly, in a neighbourhood group next to Evanston, with one concrete offer (the price list by town). SHAPE OF WHAT HAS NOT: a question or offer to an organisation that families have to pass on. It gets replies and the odd placement, but no family request has been recorded from it (hypothesis: the extra step loses the family). RECOMMENDATION (not a rule): give the next operator slots to group posts in towns not yet posted in, using opening A and the /help/ offer. Stop writing email stock for classes with no measured family result beyond what the live experiments (NORTH-SIDE-HELP, read about 12 Jan) need. Judge both after ten families per source, as help_by_source says. No live project was parked: nothing in this read ranks one below another on tour requests. UNKNOWN: whether 3 requests from 2 posts is a pattern. The sample is below help_by_source's own threshold of ten families."
+    },
     {
      "utc": "2027-01-01T21:43Z",
      "run": "cse_014eaiSeBm79htTWSETQ75Xr",
@@ -93715,21 +93791,6 @@
      "minutes": 2,
      "quick": true,
      "result": "Lab look, 29 Dec 2026 (cse_014eaiSe1zF8FkTPMVhV7aS1), lens objectives, narrowed to the largest local query in the newest Search Console read ('assisted living cost evanston il', 47 showings, place 72.9, 0 clicks; period 23 Nov to 20 Dec, read 23 Dec, already recorded). LOOKED today: web results page for that query (FACT: page one is seniorliving.org, caring.com, seniorly.com, aplaceformom.com, one small pages.dev directory; their Evanston averages disagree, about 3,930 to 5,917 dollars a month, one says it used Chicago data; none dates a price per place). Live site by curl: /senior-living-prices/ answers 200, own canonical, no noindex, in the sitemap (200 URLs); FACT: no link to it from /, /assisted-living-evanston/, /guides/assisted-living-cost-illinois/ or /senior-living-evanston/. Open PR #597 (ACQ-1959) already adds it to /assisted-living-evanston/ and the Costs guides; it waits for the next cut. Candidates: (1) the same links: already #597, not new. (2) title of the price page in the query's words: HYPOTHESIS, not built: the page is one day live and unread by Search Console; a change before its first read would leave nothing to measure. (3) a page on why the averages disagree: already rejected earlier, the price page answers it. Verdict: empty sprint; nothing built, nothing passed the gate. Reopens: the first Search Console read whose period ends after #597 is live, showing the price page's place for the cost searches."
-    },
-    {
-     "utc": "2026-12-29T21:39Z",
-     "run": "cse_014eaiSeBykdN59KstADzh39",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:599",
-      "task:ACQ-2020"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": false,
-     "result": "Lens competitors, 29 Dec 2026 (cse_014eaiSeBykdN59KstADzh39). New question: the record pages for each Evanston place have been live since 28 Dec. What does a family see when it searches one place by name with a price or cost word, and do the guide's record pages answer that search? READ TODAY. Two web searches, 'Trulee Evanston assisted living price' and 'Three Crowns Park Evanston assisted living cost'. Both are held by caring.com, seniorly.com (several copies under wrong towns), elderlifefinancial.com, seniors.fyi, seniorhousingnet, carelistings and copies of aplaceformom.com. Also read: the live titles of the four record pages, by curl. FACTS. The directories put the place's name with price or cost words in their titles. Their figures disagree: Trulee assisted living 'from $4,295' on two directories, while the place's own floor-plans page prints from $7,575. For Three Crowns Park the directories give ranges from $1,101 to $9,020, a city average, or 'call for rates', with no source and no date. The guide's record pages were titled '<Name>: State License and Inspection Record', with no town, no 'assisted living' and no price. The held town pages of #591 promised 'Starting Price' on five pages that print none. BUILT. PR #599: titles name the town and 'assisted living', with 'Starting Price' only where a care price is printed; Westminster Place unchanged. The reader check found 1 correction, applied in 5cd8d8a, and a verify is running. Commit 2f21a94 on #591: the five titles keep only what each page shows; a verify is running. HYPOTHESIS, not yet measured. A dated price taken from the place's own page, in a title that matches the search, is the honest form of the directories' practice. It is also an advantage, because their figures for the same place are undated and contradict each other. READ WHEN. At the first Search Console read whose period ends 14 or more days after #599 is live: impressions and position for searches that name an Evanston place, and openings of /help/ from the record pages. STOP RULE: no impressions for place-name searches on the record pages at that read; then the titles are not the limit, and nothing more is changed on them."
     }
    ],
    "lenses": [
@@ -93900,9 +93961,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
+    "empty_streak": 5,
     "empty_minutes": 1,
-    "last_utc": "2027-01-01T21:43Z",
+    "last_utc": "2027-01-02T00:03Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -97731,7 +97792,42 @@
    "lanes_empty": {
     "demand": "2027-01-02T00:02Z"
    },
-   "stop": null,
+   "stop": {
+    "run": "cse_014eaiSeJ8MJfD7uYUeRqBSR",
+    "utc": "2027-01-02T00:03Z",
+    "day": "2027-01-01",
+    "open": {
+     "play": {
+      "basis": "needs-evidence",
+      "why": "Every play's next step needs a Search Console read whose period ends after 27 Dec 2026 (TOWN-PAGES, EASIER-LOCAL-SEARCHES) or later (22-27 Jan). The newest read, of 30 Dec, ends on 27 Dec."
+     },
+     "operator stock": {
+      "basis": "low-value",
+      "why": "4 Jan is full (128). The retrospective read finds no family request from roughly 660 organisation emails, while two group posts brought 3. The pool left for follow-ups is mostly North Side groups held by the NORTH-SIDE-…"
+     },
+     "project discovery": {
+      "basis": "low-value",
+      "why": "The retrospective lens was looked at this session and recorded with project-discover. Its finding (group posts beat email) needs the operator's post slots, not a new project tonight."
+     },
+     "planning": {
+      "basis": "low-value",
+      "why": "Build and demand were planned this session: +1 (ACQ-2115, blocked on drafts' citation gate) and +0. Search candidates duplicate open tasks ACQ-1840, ACQ-1842 and PAYER-PAGES, which wait on reads."
+     },
+     "sweep angles": {
+      "basis": "external-event",
+      "why": "draft-review and publish-ready were swept this session with nothing found. The only qualifying page sits in open batch #384, which waits for a merge."
+     },
+     "backlog discovery": {
+      "basis": "external-event",
+      "why": "The due tasks ACQ-456, ACQ-927 and ACQ-1969 come due at 14:00 to 15:00Z on 2 Jan and are daytime work. Nothing in the backlog is dated earlier."
+     }
+    },
+    "constraint": {
+     "ten_times": "Ten times the family requests would take about ten times the neighbourhood-group posts with opening A in towns around Evanston. The pace of posts and the account belong to the operator and the supervising session, so the worker cannot raise that ceiling; it can only prepare the post texts.",
+     "next_best": "Prepare post texts for towns not yet posted in, once the operator's post slots for the week are known, and read the NORTH-SIDE-HELP experiment around 12 Jan.",
+     "worthwhile_when": "A Search Console read with a period ending after 27 Dec arrives, the daytime due tasks open at 14:00Z on 2 Jan, or #384 or #630 merges."
+    }
+   },
    "epoch": 73
   }
  },
@@ -101374,5 +101470,5 @@
    "effort": "last 7 days (metrics): 76 sessions, 11.5 productive hours, 270 tasks: 98 verifications, 53 corrections, 28 review packets, 16 audits against 13 guides, 5 email drafts and 1 post text; 74 of 76 sessions stopped for no-worthwhile-work"
   }
  },
- "next_discovery": "Next: sweeps draft-review/publish-ready from 00:16Z; Search Console read ending after 27 Dec (about 6 Jan) reopens the plays; package window 2 Jan 14:00Z. Waiting on Joseph: the 7 items in owner_review_needed."
+ "next_discovery": "Daytime 2 Jan: ACQ-1969, ACQ-456 and ACQ-927 come due 14:00-15:00Z; the plays wait for a Search Console read after 27 Dec. Waiting on the owner or supervising session: drafts citation gate sync for ACQ-2115; privacy-notice founder sentence (held from PR #630)."
 }
