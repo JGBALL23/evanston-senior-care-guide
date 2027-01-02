@@ -118,3 +118,19 @@ Reader: independent reader, cse_014eaiSc2XvufeTmPwnUPzYH
 Corrections verified
 Reader: agent in cse_014eaiSc2XvufeTmPwnUPzYH
 Corrections verified: 2027-01-02, agent in cse_014eaiSc2XvufeTmPwnUPzYH (commit 0df4722, PR #637)
+
+## Reader check 2027-01-02
+
+Scope: the sentences commit 0ed16e1 (branch claude/closing-notice-in-force-20270102) changed. It applied recommended additions 1 to 3 of the previous check: two sentences in the first paragraph of "Call the ombudsman on the first day" and the Sources label for 210 ILCS 9/100. The text is the same in _dist/guides/parent-nursing-home-assisted-living-closing-illinois/index.html and build-guides.py. I read it in a fresh clone at /tmp/reader-parent-nursing-home-assisted-living-closing-illinois and changed no repository file. quotecheck found 38 quotations: 38 FOUND, 0 NEAR MATCH, 0 NOT FOUND. It read all 13 cited pages (0 unreadable). I also fetched these myself today: 210 ILCS 9/100 and P.A. 104-0509 from ftp.ilga.gov (HTTP 200, using the ILGA intermediate certificate in ops/certs), and the Chapter 1200 PDF (HTTP 200). No URL changed, so no link needed checking against main.
+
+- "An assisted living that gave its notice before that day did not have to send it there, so your call may be how the ombudsman learns of the closing." -- Source, 210 ILCS 9/100, "(Text of Section before amendment by P.A. 104-509) Sec. 100. Notice of closure.": "The notice shall be given to the Department, to any resident who must have their residency terminated, the resident's representative, and to a member of the resident's family, where practicable." The Ombudsman is not on that list. The amended text, which adds "to the Office of the State Long Term Care Ombudsman", ends "(Source: P.A. 104-509, eff. 1-1-27.)". "That day" refers back to 1 January 2027 in the sentence before it. Same scope: an Illinois assisted living, with notice given before 1 January 2027. The advice that follows (call on the first day) is right for this reader.
+- "Call on the first day anyway: the manual covers a closing reported by "the facility, or another entity", and those 24 and 48 hours run from when the program has notice." -- Source, Chapter 1200 (Department on Aging LTCOP manual, 07/2021), section B: "If the facility, or another entity notifies the Regional Program of a closure, the Regional Ombudsman shall immediately notify the Office." The quotation matches exactly (FOUND, #33; the lower-case "the" follows the source's "If the"). Then C.1: "... as soon as possible but no later than 24 hours after notice is received", and D: "Visit the facility not more than 48 hours after notification of closure, unless notification occurs on a Friday ...". Same scope: closures that the Illinois LTCOP handles, nursing homes and assisted living alike, whoever reports them. The Friday exception is already given two sentences earlier.
+- Sources label "Assisted Living and Shared Housing Act, 210 ILCS 9/100 -- notice of closure (text in force since 1 January 2027, with the text before it, ILGA file repository)" -- Source page: it shows "(Text of Section before amendment by P.A. 104-509)" and "(Text of Section after amendment by P.A. 104-509)", the second ending "eff. 1-1-27". Same. The label is accurate.
+
+The earlier recommended additions (3-112(c) transition-plan acceptance; 210 ILCS 9/75(a); 210 ILCS 9/90 contract items; 295.800 a) 3) for conversions) remain unapplied. They are not defects.
+
+Quotations checked: 1. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+Reader: independent reader, cse_014eaiSc2XvufeTmPwnUPzYH
+Corrections verified
+Reader: agent in cse_014eaiSc2XvufeTmPwnUPzYH
+Corrections verified: 2027-01-02, agent in cse_014eaiSc2XvufeTmPwnUPzYH (commit 0ed16e1, PR #637)

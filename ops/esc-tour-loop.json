@@ -840,24 +840,6 @@
    "found_utc": "2027-01-02T05:16Z",
    "not_before_utc": "2027-01-03T14:00Z",
    "waiting_for": "The task says it comes after four-more-towns-20270102: that work is draft PR #635, not merged. Built now it would stack a second record-pages pull request on an unmerged one (both change tools/build_find_pages.mjs and the find pages). Resume when #635 is merged (check 5d of main), or cut from main if #635 is dropped."
-  },
-  {
-   "id": "ACQ-2124",
-   "task": "Apply the three recommended additions of the reader check of 2 Jan 2027 (ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md) to PR #637 in one commit, each from its source sentence: (1) for a notice dated before 1 January 2027, an assisted living did not have to send it to the ombudsman, so the family's call may be how the ombudsman learns of it; (2) quote the ombudsman manual's Chapter 1200 section B as the basis for the family's call counting as notice; (3) correct the sources label of ilcs_al_100_cur. Then one independent reader check of the changed sentences.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "additions:parent-nursing-home-assisted-living-closing-illinois:20270102",
-   "priority": 2,
-   "evidence": "reader check 2 Jan 2027 on PR #637",
-   "expected_tour_acquisition_value": "a family facing a closing gets the reason to call that applies to its own notice date",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "one commit on claude/closing-notice-in-force-20270102 with the three additions; suites pass; reader 'Corrections verified'",
-   "status": "ready",
-   "found_utc": "2027-01-02T13:44Z"
   }
  ],
  "completed": [
@@ -54886,6 +54868,32 @@
    },
    "done_utc": "2027-01-02T13:44Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-2124",
+   "task": "Apply the three recommended additions of the reader check of 2 Jan 2027 (ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md) to PR #637 in one commit, each from its source sentence: (1) for a notice dated before 1 January 2027, an assisted living did not have to send it to the ombudsman, so the family's call may be how the ombudsman learns of it; (2) quote the ombudsman manual's Chapter 1200 section B as the basis for the family's call counting as notice; (3) correct the sources label of ilcs_al_100_cur. Then one independent reader check of the changed sentences.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "additions:parent-nursing-home-assisted-living-closing-illinois:20270102",
+   "priority": 2,
+   "evidence": "reader check 2 Jan 2027 on PR #637",
+   "expected_tour_acquisition_value": "a family facing a closing gets the reason to call that applies to its own notice date",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/closing-notice-in-force-20270102 with the three additions; suites pass; reader 'Corrections verified'",
+   "status": "done",
+   "found_utc": "2027-01-02T13:44Z",
+   "result": "Commit 0ed16e1 on PR #637 applied the reader's three recommended additions of 2 Jan in one commit: (1) a notice an assisted living gave before 1 Jan 2027 did not have to go to the ombudsman, so the family's call may be how it learns; (2) the manual's Chapter 1200 section B, 'the facility, or another entity', as the basis for the family's call; (3) the 210 ILCS 9/100 sources label. quotecheck 38/38 FOUND; test.js 862/862; check-guides 14750/0; test_paying_nav 1046505/0; direct 29/29; tools mjs 11 and py 16 pass; mobile nav 0. One fresh-context reader check: 3 claims scope-checked, 0 defects, 'Corrections verified'.",
+   "verdicts": "Corrections verified",
+   "deliverable": {
+    "type": "correction",
+    "ref": "0ed16e1 (PR #637)"
+   },
+   "done_utc": "2027-01-02T13:55Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -54896,7 +54904,7 @@
   "picked": "ACQ-2118 done (PR #635); ACQ-2121 done (PR #636); ACQ-2122 done (verification); ACQ-2119 waiting_on_data (after #635 merge)",
   "why": "Worked: draft PR #635 adds 7 licensed places in Des Plaines, Niles, Norridge and Park Ridge (read twice) and 21 towns to /help/; PR #636 local links, reader-verified; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-2123 done 2027-01-02T13:44Z: Independent reader (agent in this session, fresh context) checked the sentences commit 0df4722 (PR #637) changed: quotecheck 37/37 FOUND, 13 cited pages read; …",
+ "last_verified_action": "ACQ-2124 done 2027-01-02T13:55Z: Commit 0ed16e1 on PR #637 applied the reader's three recommended additions of 2 Jan in one commit: (1) a notice an assisted living gave before 1 Jan 2027 did n…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -56032,21 +56040,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2XvufeTmPwnUPzYH",
-   "utc": "2027-01-02T13:44Z",
+   "utc": "2027-01-02T13:55Z",
    "since_utc": "2027-01-02T13:08Z",
    "stock_ready_start": 168,
-   "productive_min": 12,
+   "productive_min": 15,
    "deliverables": [
     "verdict:ACQ-2120",
     "pr:637",
-    "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md"
+    "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
+    "correction:0ed16e1 (PR #637)"
    ],
    "time_s": {
-    "tasks": 1631,
+    "tasks": 2287,
     "stock: nothing found": 6,
     "planning": 538
    },
-   "mark_utc": "2027-01-02T13:44:15Z"
+   "mark_utc": "2027-01-02T13:55:11Z"
   },
   "monitor": {
    "last_utc": "2027-01-02T07:59Z"
