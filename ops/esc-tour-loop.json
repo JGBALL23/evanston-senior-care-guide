@@ -54678,6 +54678,37 @@
    "lesson": "the n=1 memory-care sentence sits near 80 words; naming the towns with a place instead of all chosen keeps the added clause inside the limit",
    "done_utc": "2027-01-02T01:15Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-2117",
+   "task": "GROUP TEXTS FOR THE VENUES JOINED 1 JAN (ops/state.json venues; supervising session's evening block of 2 Jan 02:11Z). WANTED: one opening-A text each for group:42516528431 (Edison Park / Norwood Park, IL Neighborhoods; business promotion Mondays only; members ask for memory care or senior living for a parent) and group:1651391214956053 (What's happening in Highland Park/Highwood; one promotion a week for local businesses), neither of which had any text in ops/growth.json. Both groups need the owner's participation step before a first post, so each text waits for it. Facts from the live /help/ page and town pages read today; disclosure_check --kind fb and similarity_guard against every post_text in growth.json.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "group-texts-new-venues-20270101",
+   "priority": 1,
+   "evidence": "ops/state.json venues group:42516528431 and group:1651391214956053 (member true, eligible false, no post text); lesson 26: all 3 family requests came from group posts with opening A",
+   "expected_tour_acquisition_value": "A ready text for two newly joined groups (20.8K and 10.2K members) the day the owner is admitted, in the only channel that has produced family requests.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "two texts in ops/growth.json ready with status hold until the owner's admission, each with its checks and what to re-read on the day",
+   "status": "done",
+   "found_utc": "2027-01-02T02:15Z",
+   "result": "Two group texts ready for the operator (status hold until the owner is admitted) in ops/growth.json and ops/proposals/group-texts-new-venues-2027-01-01.md: fb-res-epk-a-MMDD (Edison Park / Norwood Park, opening A, Mondays only, not before 4 Jan 16:00Z; says plainly that Chicago, Park Ridge and Niles are not among the 17 towns) and fb-res-hph-a-MMDD (Highland Park/Highwood, opening A, not before 4 Jan 16:00Z). Facts read live 2 Jan 02:20Z: /help/ town list (17 towns), /api/find-help open:true (the 'paused' block is hidden by default), /senior-living-highland-park/ (2 places, read 28 Dec; one licence term shown ending 29 Dec 2026, so the count is to be re-read on the day). disclosure_check --kind fb 2 PASS; similarity_guard: a first Highland Park draft was held at 0.78 against fb-res-lbf-a and rewritten; final 0 held.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/proposals/group-texts-new-venues-2027-01-01.md"
+   },
+   "sources": [
+    "https://evanstonseniorcareguide.com/help/",
+    "https://evanstonseniorcareguide.com/api/find-help",
+    "https://evanstonseniorcareguide.com/senior-living-highland-park/"
+   ],
+   "lesson": "A venue joined by the operator can have no text in growth.json: check new venue ids against the ready texts after each operator block.",
+   "done_utc": "2027-01-02T02:16Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -54688,7 +54719,7 @@
   "picked": "none",
   "why": "Worked: lab look on public forum threads (none found, ledger updated); stopped: no-worthwhile-work; resume: next Search Console read or a new /help/ request"
  },
- "last_verified_action": "ACQ-2116 done 2027-01-02T01:15Z: PR #631 (branch claude/notice-subject-towns-20270102, commit 3a29096). In note(): with n>0, the subject is built from the chosen towns with a listed place (pla…",
+ "last_verified_action": "ACQ-2117 done 2027-01-02T02:16Z: Two group texts ready for the operator (status hold until the owner is admitted) in ops/growth.json and ops/proposals/group-texts-new-venues-2027-01-01.md: fb-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55824,9 +55855,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd8b5zK7HPZefrNumm",
-   "utc": "2027-01-02T02:12Z",
+   "utc": "2027-01-02T02:16Z",
    "since_utc": "2027-01-02T02:12Z",
-   "stock_ready_start": 168
+   "stock_ready_start": 168,
+   "productive_min": 0,
+   "deliverables": [
+    "post_text:ops/proposals/group-texts-new-venues-2027-01-01.md"
+   ],
+   "time_s": {
+    "tasks": 256
+   },
+   "mark_utc": "2027-01-02T02:16:16Z"
   },
   "monitor": {
    "last_utc": "2027-01-01T21:14Z"
