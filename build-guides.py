@@ -39444,16 +39444,25 @@ FIND_BY_CATEGORY = {
     # pricing a place it answers the next question better than the list of
     # kinds of care, so the cost guides' next step goes there (an anchor that
     # starts with "/" is a whole address; see find_line).
+    # 2 Jan 2027: the line under the short answer leads to the request for
+    # help (/help/), not to the Evanston hub: a reader says which towns, what
+    # care and what range, and sees the places that fit. The hub stays in the
+    # closing block and the menu. The cost guides name the price page too.
     "Costs": ("Pricing assisted living or memory care near Evanston?",
-              "See the starting price each place prints, with the day it was read",
-              "/senior-living-prices/"),
+              "Get the free list that fits your monthly range", "/help/",
+              ' Or see <a href="/senior-living-prices/">the starting price '
+              'each place prints, with the day it was read</a>.'),
     "Staying at home": ("If home stops being enough:",
-                        "senior living in Evanston, by kind of care", ""),
-    "Checking a community": ("Checking a place in Evanston?",
-                             "Where the public lists are, by kind of care", ""),
+                        "get the free list of licensed places near Evanston "
+                        "that fit", "/help/"),
+    "Checking a community": ("Choosing a place near Evanston or on the North "
+                             "Shore?",
+                             "Get the free list: every licensed place that "
+                             "fits, with its State record", "/help/"),
 }
-FIND_DEFAULT = ("Looking for a place in Evanston?",
-                "Start with the kind of care", "")
+FIND_DEFAULT = ("Looking near Evanston or on the North Shore?",
+                "Get the free list of licensed assisted living and memory "
+                "care that fits", "/help/")
 
 
 MAIN_OPEN = '<main class="band" id="main">'
@@ -39468,10 +39477,10 @@ STRAP = ('<aside class="strap" aria-label="What this site is for">'
 
 
 def find_line(g):
-    lead, text, anchor = FIND_BY_CATEGORY.get(CARDS[g["slug"]][0], FIND_DEFAULT)
+    lead, text, anchor, *more = FIND_BY_CATEGORY.get(CARDS[g["slug"]][0], FIND_DEFAULT)
     href = anchor if anchor.startswith("/") else HUB_HREF + anchor
-    return ('<p class="bridge__go bridge__go--find">%s <a href="%s">%s</a>.</p>'
-            % (lead, href, text))
+    return ('<p class="bridge__go bridge__go--find">%s <a href="%s">%s</a>.%s</p>'
+            % (lead, href, text, "".join(more)))
 
 
 def closing_find_block(g):
