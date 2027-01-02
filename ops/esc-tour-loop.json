@@ -56062,7 +56062,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2XvufeTmPwnUPzYH",
-   "utc": "2027-01-02T14:00Z",
+   "utc": "2027-01-02T14:02Z",
    "since_utc": "2027-01-02T13:08Z",
    "stock_ready_start": 168,
    "productive_min": 16,
@@ -56076,9 +56076,13 @@
    "time_s": {
     "tasks": 2624,
     "stock: nothing found": 6,
-    "planning": 538
+    "planning": 613
    },
-   "mark_utc": "2027-01-02T14:00:48Z"
+   "mark_utc": "2027-01-02T14:02:03Z",
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2027-01-02T14:02Z"
+   }
   },
   "monitor": {
    "last_utc": "2027-01-02T07:59Z"
@@ -71737,11 +71741,11 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T19:54Z",
-    "last_plan_result": "31 Dec 20:0xZ: publish lane has #623 in today's package (owner_wip 1); no publish-ready guide packet that is neither on main nor in an open PR; a second stacked publish PR would duplicate #623. Nothing passes.",
+    "last_planned_utc": "2027-01-02T14:02Z",
+    "last_plan_result": "2 Jan 14:1xZ: today's package cut in #629 holds every verified review PR (#617-#620, #628, #636, #637); drafts unchanged since 30 Dec; its one publish-ready page is in held batch #384. Nothing else to package.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request",
-    "last_plan_run": "cse_014eaiSdNVFaCqx5LoreSAEj"
+    "last_plan_run": "cse_014eaiSc2XvufeTmPwnUPzYH"
    },
    {
     "id": "demand",
@@ -71804,9 +71808,9 @@
     ],
     "owner_open": 5,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2027-01-01T14:23Z",
-    "last_plan_result": "1 Jan: 226 sitemap URLs and 247 internal links answer 200; every suite passes on main plus package #626; the accuracy PR #625 is in the package. The optional ETS additions (not urgent or emergency, multiple requests) are not defects; the reader called them optional, and a second change to the same …",
-    "last_plan_run": "cse_014eaiScFV3FNtSVFf5ZvEoJ"
+    "last_planned_utc": "2027-01-02T14:02Z",
+    "last_plan_result": "2 Jan 14:1xZ: live sitemap 228 URLs all 200; 249 distinct internal link targets on those pages all 200 (no redirect, no error); quotecheck --all on main cf72ce2: no new defect (same 42 NOT FOUND in 15 audited guides). A clean crawl is a complete result.",
+    "last_plan_run": "cse_014eaiSc2XvufeTmPwnUPzYH"
    },
    {
     "id": "conversion",
@@ -72316,6 +72320,8 @@
    }
   ],
   "log": [
+   "2027-01-02T14:02Z publish +0: 2 Jan 14:1xZ: today's package cut in #629 holds every verified review PR (#617-#620, #628, #636, #637); drafts unchanged since 30 Dec; its one publish-ready pa…",
+   "2027-01-02T14:02Z technical +0: 2 Jan 14:1xZ: live sitemap 228 URLs all 200; 249 distinct internal link targets on those pages all 200 (no redirect, no error); quotecheck --all on main cf72ce…",
    "2027-01-02T13:15Z distribution +0: NEXT.md section 1: posts prepared day by day to 27 Jan in the open groups, conditions stated per row; state.json due.post_next set by the supervising session; …",
    "2027-01-02T13:15Z search +0: Newest Search Console read (2 Jan 02:45Z, 28 days to 31 Dec) holds totals only (10,200 impressions, 62 clicks, position 27.4; 7 days: 25 clicks): no page or qu…",
    "2027-01-02T02:43Z search +0: Looked at the Search Console read carried in this launch (period 30 Nov-27 Dec, read 30 Dec 18:41Z): it is the same read recorded on 30 Dec as ACQ-1840's first…",
@@ -72353,9 +72359,7 @@
    "2026-12-31T00:48Z distribution +1: 31 Dec 00:5xZ: read state.json venues (34), due.post_next (pace of two group posts a day from 30 Dec, next posts limited by open groups) and growth.json post s…",
    "2026-12-30T22:47Z conversion +0: 30 Dec 22:47Z: new evidence since the 17:50Z plan (cloud.json, the supervising session's one read of 30 Dec, 06:00Z-22:10Z): 16 openings of /help/, 3 forms started, 2 saved (1 family, 1 professional). Both were answered; the one change they showed (the note's question choices and the top range) is task ACQ-2081, worked this session on #621. Two saves from one day's openings is too few to judge any step of the page; nothing else passes the gate.",
    "2026-12-30T22:47Z search +0: 30 Dec 22:47Z: the only Search Console read is the same one planned at 19:25Z and 20:39Z (period 30 Nov-27 Dec, read 18:41Z). Rechecked its choosing searches: …",
-   "2026-12-30T20:39Z search +1: Search Console read of 30 Dec (period 30 Nov-27 Dec). Passed: 'pending hfs' (26 showings, position 5.7, 0 clicks) on a page whose title leaves out HFS (ACQ-207…",
-   "2026-12-30T19:25Z search +0: 30 Dec Make read (30 Nov-27 Dec) checked for candidates: 'pending hfs' 26 impr. at 5.7 with 0 clicks (illinois-medicaid-pending-nursing-home), 'idph complaint …",
-   "2026-12-30T17:54Z demand +0: Read the stored Search Console list (119 rows, 25 Nov-22 Dec) against 120+ guide slugs on drafts, the live sitemap and DEMAND.md (2 Open): Medicare-and-assiste…"
+   "2026-12-30T20:39Z search +1: Search Console read of 30 Dec (period 30 Nov-27 Dec). Passed: 'pending hfs' (26 showings, position 5.7, 0 clicks) on a page whose title leaves out HFS (ACQ-207…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -72370,9 +72374,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2027-01-02T00:35Z",
-    "next_check_utc": "2027-01-02T12:35Z",
-    "last_result": "2 Jan 00:5xZ: evidence unchanged: the payload carries the same Make Search Console read of 30 Dec (30 Nov-27 Dec) gated on 30 Dec, 31 Dec (twice) and 1 Jan; the build pass of 00:02Z today took its one new topic (responsible-party contract). Its choosing queries (memory care, dementia care, assisted…",
+    "last_checked_utc": "2027-01-02T14:01Z",
+    "next_check_utc": "2027-01-03T02:01Z",
+    "last_result": "2 Jan 14:0xZ: evidence unchanged since the 00:5x pass: the only new Search Console read (2 Jan 02:45Z) has totals, no query rows; drafts unchanged since 30 Dec; DEMAND.md unchanged. No new decision-stage need with evidence.",
     "last_added": 0
    },
    {
@@ -72567,13 +72571,15 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2027-01-01T14:45Z",
-    "next_check_utc": "2027-01-02T10:45Z",
+    "last_checked_utc": "2027-01-02T14:01Z",
+    "next_check_utc": "2027-01-03T10:01Z",
     "last_added": 0,
-    "last_result": "1 Jan: 163 ready items dated to 5 Jan re-read against private row rec76LKXQXW06PF8q (no /sourcing/ or #disclosure link): 0 found; 13 linked site paths: 12 answer 200, the 1 January printable 404 (branch claude/new-year-sheet-20261230 has no pull request; ACQ-2032 refused 30 Dec). NEXT.md: n…"
+    "last_result": "2 Jan 14:0xZ: NEXT.md section 2 already orders the 4 Jan round (ACQ-2095) and the 5 Jan additions; 168 ready items roll from 4 Jan; posts set day by day to 27 Jan. Nothing to reorder today; a rewrite now would be a rewording."
    }
   ],
   "sweep_log": [
+   "2027-01-02T14:01Z operator-next +0: 2 Jan 14:0xZ: NEXT.md section 2 already orders the 4 Jan round (ACQ-2095) and the 5 Jan additions; 168 ready items roll from 4 Jan; posts set day by day to 27 …",
+   "2027-01-02T14:01Z asset-gaps +0: 2 Jan 14:0xZ: evidence unchanged since the 00:5x pass: the only new Search Console read (2 Jan 02:45Z) has totals, no query rows; drafts unchanged since 30 Dec…",
    "2027-01-02T13:23Z live-accuracy +0: 2 Jan 13:2xZ: quotecheck --all on main cf72ce2 (after #632/#634): 42 NOT FOUND in the same 15 guides as at 00:4xZ (each with a done audit); 2 NEAR MATCH (OIG A…",
    "2027-01-02T13:16Z publish-ready +0: 2 Jan 13:2xZ: drafts unchanged since 30 Dec; the one publish-ready draft is in open batch #384 (held/excluded). Nothing to package.",
    "2027-01-02T13:16Z draft-review +0: 2 Jan 13:2xZ: drafts head 360d458 (30 Dec) unchanged since the 00:0x sweep; the only draft guide not on main (licensed-assisted-living-near-evanston-idph-list)…",
@@ -72631,9 +72637,7 @@
    "2026-12-28T18:13Z search-console +0: 28 Dec 18:1xZ: this launch's payload again carries the Make read of 23 Dec 18:56Z (period 23 Nov-20 Dec); the newest on file is the 24 Dec read. No newer read:…",
    "2026-12-28T18:13Z operator-next +0: NEXT.md is kept by the audit session (READ FIRST of 28 Dec 09:16Z, with private-row pointers), so it was not rewritten: one dated block added under 2. EMAIL fo…",
    "2026-12-28T18:12Z asset-gaps +0: Checked DEMAND.md Open on drafts (2 worker topics, both open over 30 h, so buildable under Build (1)) against main: (1) the assisted living contract and respon…",
-   "2026-12-28T16:35Z publish-ready +0: 28 Dec: #585 (27 pages) merged with package #584; the one draft left off main stays in #384 under owner line D. Nothing new qualifies for packaging.",
-   "2026-12-28T16:35Z draft-review +0: 28 Dec: drafts head still 522b3ef (unchanged since the 27 Dec sweep, when all 20 drafts not on main had packets); 19 of them went live today in #585. Nothing t…",
-   "2026-12-28T16:35Z live-accuracy +0: 28 Dec 16:4xZ: main moved 9bf983b -> 34c6634 (package #584 with publish batch #585). The 27 new guide pages all answer 200 live; each went through a review pac…"
+   "2026-12-28T16:35Z publish-ready +0: 28 Dec: #585 (27 pages) merged with package #584; the one draft left off main stays in #384 under owner line D. Nothing new qualifies for packaging."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -98070,7 +98074,7 @@
    ]
   },
   "evidence": {
-   "fp": "6dff4d1e14dc",
+   "fp": "814a7dc49c24",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
@@ -98091,30 +98095,30 @@
     "procedure": "1e3d363561f4",
     "proposals": "537d6e3b0565",
     "research": "a7f981fa648c",
-    "reviews": "9ba07bc50bfe",
+    "reviews": "cba60254fd11",
     "strategy": "c0563367a277",
     "tools": "60e95bebfec4",
     "loop:activation": "a8cea986c3b2",
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "874ac1d801b6",
+    "loop:completed": "88abe1da941b",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/idle_after_nothing_min": "cae91e45aed8",
     "loop:controller/migrated_from": "a8c11ef3116b",
-    "loop:controller/package": "f8e2e495cccf",
+    "loop:controller/package": "71cbe08c45cb",
     "loop:controller/procedure": "082f5fd95d8b",
     "loop:controller/procedure_core": "81c78c6a03bf",
     "loop:controller/since_utc": "8f7d73371191",
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "8d3a6cde883f",
+    "loop:last_verified_action": "37299bc97c64",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "30f7d86c83b5",
     "loop:owner_decisions": "8c1bfd3bb70e",
-    "loop:owner_review_needed": "11dde33e7497",
+    "loop:owner_review_needed": "7f895297c0c1",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
     "loop:planner/budget_hours_per_day": "1574bddb75c7",
@@ -98135,7 +98139,7 @@
     "loop:planner/idle_wake_floor_minutes": "b6589fc6ab0d",
     "loop:planner/improve": "518fcad33d7c",
     "loop:planner/investigation": "93dbabc0757d",
-    "loop:planner/lanes": "8420b57a8d01",
+    "loop:planner/lanes": "da08c0d13031",
     "loop:planner/learn_hours_per_day": "1574bddb75c7",
     "loop:planner/low_water": "77de68daecd8",
     "loop:planner/make_ops_about": "f10abcfe62a3",
@@ -98153,7 +98157,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "afb6586a7f2f",
+    "loop:queue": "39382753124c",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -98162,19 +98166,22 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2027-01-02T13:15Z",
+   "since_utc": "2027-01-02T14:02Z",
    "moved": [
     "loop:completed",
+    "loop:controller/package",
     "loop:last_verified_action",
-    "loop:planner/stock",
-    "loop:queue"
+    "loop:owner_review_needed",
+    "loop:planner/lanes",
+    "loop:queue",
+    "reviews"
    ],
    "lanes_empty": {
-    "search": "2027-01-02T13:15Z",
-    "distribution": "2027-01-02T13:15Z"
+    "technical": "2027-01-02T14:02Z",
+    "publish": "2027-01-02T14:02Z"
    },
    "stop": null,
-   "epoch": 82
+   "epoch": 83
   }
  },
  "owner_decisions": [
