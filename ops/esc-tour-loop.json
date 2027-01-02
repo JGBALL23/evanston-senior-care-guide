@@ -54916,6 +54916,33 @@
    },
    "done_utc": "2027-01-02T14:00Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-2126",
+   "task": "REQUEST PAGE READ AS CLOSED BY TEXT READERS. /help/ ships its 'Requests are paused right now ... the form is closed' notice in the static HTML behind the hidden attribute; help.js only reveals it when /api/find-help answers open:false. A reader that ignores hidden (HTML-to-text fetchers used by answer engines) reads the open page as closed: tested 2 Jan 2027 with a web fetch tool, which answered 'No. The page says requests are paused' while /api/find-help answered {\"open\":true} and a real browser showed the form and no notice. Fix: the notice's words move into help.js and are written into the empty #help-closed box only when the page closes; nothing else changes. Review PR against main.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:help-closed-notice-by-script",
+   "evidence": "curl of /help/ and /api/find-help 2 Jan 2027 13:1xZ and 14:1xZ; Playwright render 14:1xZ (closed hidden, form visible); WebFetch of /help/ 14:1xZ answered 'No. The page says requests are paused'",
+   "expected_tour_acquisition_value": "answer engines and text readers that send families to the request page no longer tell them it is closed (ledger ANSWER-ENGINES; the constraint ranks the request page first)",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main; find_help and every suite pass; the built /help/ contains no 'paused' text; a real browser with the API switched off still shows the notice (test_find_help)",
+   "score": 12.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2027-01-02T14:05Z",
+   "result": "PR #638 (branch claude/help-closed-notice-by-script-20270102, commit 9681076): the /help/ paused notice moved from the static HTML (hidden) into help.js, written into the empty #help-closed box only when /api/find-help answers open:false. Found 2 Jan 2027: a web fetch tool read the open page as 'No. The page says requests are paused' while the API answered {\"open\":true} and a real browser showed the form. Built /help/ now holds no 'paused' text. test_find_help 124/0 (incl. switched-off browser test), test.js 862/862, check-guides 14750/0, paying 1046505/0, direct 29/29, all tools mjs/py pass, mobile 0. No test changed.",
+   "lesson": "A notice kept in a page behind the hidden attribute is read as the page's state by text readers and answer engines: keep conditional notices in the script that shows them.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "638"
+   },
+   "done_utc": "2027-01-02T14:09Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -54926,7 +54953,7 @@
   "picked": "ACQ-2118 done (PR #635); ACQ-2121 done (PR #636); ACQ-2122 done (verification); ACQ-2119 waiting_on_data (after #635 merge)",
   "why": "Worked: draft PR #635 adds 7 licensed places in Des Plaines, Niles, Norridge and Park Ridge (read twice) and 21 towns to /help/; PR #636 local links, reader-verified; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-2125 done 2027-01-02T14:00Z: Package recut on main cf72ce2e in open PR #629 (branch claude/package-20270101-b, head 6b3a345; title and body rewritten with gh api PATCH, number kept): origi…",
+ "last_verified_action": "ACQ-2126 done 2027-01-02T14:09Z: PR #638 (branch claude/help-closed-notice-by-script-20270102, commit 9681076): the /help/ paused notice moved from the static HTML (hidden) into help.js, writt…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -56062,25 +56089,28 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2XvufeTmPwnUPzYH",
-   "utc": "2027-01-02T14:02Z",
+   "utc": "2027-01-02T14:09Z",
    "since_utc": "2027-01-02T13:08Z",
    "stock_ready_start": 168,
-   "productive_min": 17,
+   "productive_min": 21,
    "deliverables": [
     "verdict:ACQ-2120",
     "pr:637",
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
     "correction:0ed16e1 (PR #637)",
     "publish_pr:629",
-    "project:PJ13 measure"
+    "project:PJ13 measure",
+    "pr:638",
+    "lab:seller built pr:638, task:ACQ-2126"
    ],
    "time_s": {
-    "tasks": 2624,
+    "tasks": 3002,
     "stock: nothing found": 6,
     "planning": 613,
-    "projects": 47
+    "projects": 47,
+    "lab": 10
    },
-   "mark_utc": "2027-01-02T14:02:50Z"
+   "mark_utc": "2027-01-02T14:09:18Z"
   },
   "monitor": {
    "last_utc": "2027-01-02T07:59Z"
@@ -71819,8 +71849,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 4,
+    "open_prs": [
+     638
+    ],
+    "owner_open": 5,
     "cooldown_until_utc": "",
     "last_planned_utc": "2027-01-02T01:16Z",
     "last_plan_result": "2 Jan 01:2xZ: ranked by the private row's test (does it bring a choosing family to /help/ or make one there more likely to send). The owner-marked live test of 1 Jan covered the whole journey, and its only defect (a town with no match named in the note's subject) is fixed in review PR #631 this ses…",
@@ -93439,14 +93471,29 @@
      "marker": null
     },
     "seller": {
-     "last_utc": "2026-12-30T01:44Z",
-     "run": "cse_014eaiSdJkGWoqiQW7mWGJNM",
+     "last_utc": "2027-01-02T14:09Z",
+     "run": "cse_014eaiSc2XvufeTmPwnUPzYH",
      "project": null,
-     "result": "Lab look, lens seller, 30 Dec 2026 (UTC; worker cse_014eaiSdJkGWoqiQW7mWGJNM). Question: the ask we have not made, with the relationships, pages and channels we have. SOURCES READ TODAY. Outside: buzzsprout.com, the Start With Occupancy episode on free referrals from local influencers (YMCA, clergy, barbers, clubs, realtors; ask = conversation first, then make referring easy: card with QR, one-page flyer, pre-written email; a contact rotation); web search results on how placement agencies win first clients (seniorhousingnews.com placement-agent piece, amadaseniorcare.com franchise marketing p…",
+     "result": "LAB LOOK, a question of my own (said plainly; the suggested lens 'seller' was set aside because the owner's reassessment of 28 Dec, private row recxb0BJvVoGohsCK, read today, already studies the referral businesses and their first contact with families, and the answerers were worked through in ops/operator/answerers.md). QUESTION: does the one page the constraint ranks first (/help/) tell every reader that it is open? SOURCES read today: curl of /help/ and /api/find-help (open true); a headless Chromium render (notice hidden, form visible); a web fetch tool's reading of /help/, which answered…",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2027-01-02T14:09Z",
+     "run": "cse_014eaiSc2XvufeTmPwnUPzYH",
+     "lens": "seller",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:638",
+      "task:ACQ-2126"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "quick": false,
+     "result": "LAB LOOK, a question of my own (said plainly; the suggested lens 'seller' was set aside because the owner's reassessment of 28 Dec, private row recxb0BJvVoGohsCK, read today, already studies the referral businesses and their first contact with families, and the answerers were worked through in ops/operator/answerers.md). QUESTION: does the one page the constraint ranks first (/help/) tell every reader that it is open? SOURCES read today: curl of /help/ and /api/find-help (open true); a headless Chromium render (notice hidden, form visible); a web fetch tool's reading of /help/, which answered 'No. The page says requests are paused'. FINDING (fact): the closed notice sits in the static HTML behind the hidden attribute, and a text reader that ignores hidden reads the open page as closed; answer engines read pages this way (ledger ANSWER-ENGINES). BUILT: PR #638 moves the notice into help.js (shown only when the API answers open:false); all suites pass. WHAT COUNTS AS A RESULT: at the ANSWER-ENGINES read on or after 12 Jan, no answer describes the request page as paused or closed, and openings of /help/ with the note of an answer engine; not the merge itself."
+    },
     {
      "utc": "2027-01-02T02:17Z",
      "run": "cse_014eaiSd8b5zK7HPZefrNumm",
@@ -94164,18 +94211,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lab look, lens seller, 30 Dec 2026 (UTC; worker cse_014eaiSdJkGWoqiQW7mWGJNM). Question: the ask we have not made, with the relationships, pages and channels we have. SOURCES READ TODAY. Outside: buzzsprout.com, the Start With Occupancy episode on free referrals from local influencers (YMCA, clergy, barbers, clubs, realtors; ask = conversation first, then make referring easy: card with QR, one-page flyer, pre-written email; a contact rotation); web search results on how placement agencies win first clients (seniorhousingnews.com placement-agent piece, amadaseniorcare.com franchise marketing page, seniorliving.org): discharge planners and other professionals first, trust, follow-up systems; consumeraffairs.com and theseniorlist.com reviews of A Place for Mom: a call within about 10 minutes, about five communities, and the main complaint is the volume of calls after; communityresourcefinder.org listings of Evanston caregiver groups (Jan 2027 dates not posted). Records: ops/state.json action counts (638 emails, 67 replies, 53 email replies), the ledger (44 entries), research for seller, ask, business profile, referral card, forwardable, barber; ops/proposals/help-followups-movers-lawyers-2026-12-30.md; private rows recXxQMpOxxrjavnN, recxb0BJvVoGohsCK and recczAAau8nywkepd. Live site, curl today: /help/ and 11 choosing-family pages answer 200 and each links to /help/. CANDIDATES WEIGHED. (1) The ask to the offices that answered: bring /help/ to their families. Already prepared: 37 em-help follow-ups for 30 Dec and 4 Jan, the P3 price-sheet sentence, the NOTE-FOR-ADVISERS offers (29 Dec to 8 Jan). Adding to them would be a second message to the same desk, which the work orders rule out. (2) A pre-written paragraph a desk can forward to a family (the podcast's 'make referring easy'). This is a variant of (1) in texts that are already checked. There is no evidence that forwarding effort is what stops a desk; read it from the em-help tags instead (+14 days). Not built. (3) In-person influencers (barbers, clergy, clubs): needs a person on the ground, which is the owner's hands; congregations and clubs are used up by email (stock used_up 25 Dec / 17 Dec). (4) A competitor's first contact (a call within minutes): the guide's offer is the reverse (no calls), and the complaint in the reviews confirms that is the right difference. Nothing to change before the first 25 to 50 genuine /help/ openings are read (his review rule). (5) Bought searches, the other towns' pages, the neighbourhood network, the press essay: each already has its line in rows recxb0BJvVoGohsCK and recczAAau8nywkepd; nothing new to add here. Verdict: empty sprint. The seller's asks we have not made are already stocked for 30 Dec to 8 Jan, or have their line in the rows named above. The next evidence is the em-help tagged openings (read +14 days from send) and the first /help/ counts in the scoreboard's daily rows."
-    },
-    {
-     "utc": "2026-12-30T00:56Z",
-     "run": "cse_014eaiSbgjnvFqZ9CFxf4eA8",
-     "lens": "first-request-24h",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": false,
-     "minutes": 0,
-     "quick": true,
-     "result": "LENS first-request-24h, 30 Dec 2026 (cse_014eaiSbgjnvFqZ9CFxf4eA8). FACT, read today: Netlify, 24 h to 00:5xZ 30 Dec, browser class: /help/ 6 loads, help.js 10, /t/help-view beacon with the note fb-esn-1229 4 (the 29 Dec Facebook post is the only arrival note seen on the request page), /senior-living-prices/ 9, the price PDF 3, Evanston record pages 4-5 each. POST /api/find-help 3 (200): 15:34Z the marked test; 22:35Z and 22:36Z new. Gmail (guide's address): two help-request notices at those minutes, same outside sender, unread at the look: by every sign the first request a family sent through /help/, arrived after the 20:59Z monitor and before any session read it. ALERT sent to the owner (push, no details); hashes only in cloud.json inquiries.alerted. Not counted as genuine here: the supervising session confirms and writes help_requests. WHAT THIS CHANGES: the answer to the lens question today is not a new build but the copy promised to that family by end of 30 Dec Chicago, which is the operator's and the owner's, not a worker's. The number to read tomorrow: whether the copy went in time (help_copies_in_time) and the family's reply; second, openings of /help/ by the note fb-esn-1229 versus email tags of the 30 Dec em-help round (17 items, outgoing_check 0 failed for em-help-1230*). HYPOTHESIS: the Facebook post of 29 Dec brought the request (the only tagged arrival on the page that day); unknown until the request's arrival note is read in the store. Outgoing check also found 4 failing items (em-0104a01 no text; em-1228ch02 and em-1228lh03 past-dated count mismatches; em-help-1231w07 P.S. line under the reply rule, already left open to the operator in NEXT.md 3g c): nothing changed by the worker. Built: nothing; worthwhile next: the read of the request's arrival note, then more of whatever brought it."
     }
    ],
    "lenses": [
@@ -94348,7 +94383,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2027-01-02T02:17Z",
+    "last_utc": "2027-01-02T14:09Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
