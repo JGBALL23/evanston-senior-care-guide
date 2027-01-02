@@ -109,7 +109,7 @@ const main = `<main class="band" id="main">
     <h2 class="kind__h" id="short-h">Starting prices in short</h2>
     <dl class="rec">
       <div><dt>Assisted living</dt><dd>${A.n} of ${A.of} places print a starting price, ${A.range} a month</dd></div>
-      <div><dt>Memory care</dt><dd>${M.n} of ${M.of} print one, ${M.range} a month. ${shared} of them print the price of a shared room</dd></div>
+      <div><dt>Memory care</dt><dd>${M.n} of ${M.of} print one, ${M.range} a month. ${shared} of them print the price of a shared room. <a href="/memory-care-near-evanston/">Memory care near Evanston, by town</a></dd></div>
       <div><dt>Independent living, rent</dt><dd>${rents.length} places print one, ${range(rents)} a month</dd></div>
       <div><dt>Independent living, entrance fee</dt><dd>${fees.length} places print one besides Westminster Place, ${range(fees)} (The Mather and Vi at The Glen print theirs as 2026 prices), with a monthly fee on top</dd></div>
       <div><dt>For comparison</dt><dd>The Illinois median for assisted living is $6,219 a month (CareScout survey, 2025)</dd></div>

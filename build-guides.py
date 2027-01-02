@@ -39476,8 +39476,21 @@ STRAP = ('<aside class="strap" aria-label="What this site is for">'
          '<span aria-hidden="true">&rarr;</span></a></aside>\n' % HELP_HREF)
 
 
+# 2 Jan 2027: the memory care guides and the Skokie guide also name the page that lists the places themselves
+# (tools/build_find_pages.mjs): a reader of these asks "which places", and the guide alone does not say.
+_MC = (' Or see <a href="/memory-care-near-evanston/">every memory care place near Evanston, with the starting price each '
+       'prints</a>.')
+MORE_BY_SLUG = {s: _MC for s in ("memory-care-evanston", "pay-for-memory-care-illinois", "illinois-memory-care-assisted-living",
+                                 "younger-onset-dementia-care-illinois", "dementia-behavior-assisted-living-illinois",
+                                 "parent-with-dementia-wandering-missing-illinois", "dementia-evenings-getting-harder-illinois",
+                                 "dementia-evaluation-parent-illinois")}
+MORE_BY_SLUG["skokie-who-to-call"] = ' Or see <a href="/senior-living-skokie/">assisted living close to Skokie</a>.'
+
+
 def find_line(g):
     lead, text, anchor, *more = FIND_BY_CATEGORY.get(CARDS[g["slug"]][0], FIND_DEFAULT)
+    if g["slug"] in MORE_BY_SLUG:
+        more = [MORE_BY_SLUG[g["slug"]]]
     href = anchor if anchor.startswith("/") else HUB_HREF + anchor
     return ('<p class="bridge__go bridge__go--find">%s <a href="%s">%s</a>.%s</p>'
             % (lead, href, text, "".join(more)))
@@ -41586,6 +41599,7 @@ def build_sitemap():
         urls.append((SITE + "/help/", "0.9", "monthly", "2026-12-28"))
     if os.path.isfile("senior-living-prices/index.html"):
         urls.append((SITE + "/senior-living-prices/", "0.8", "monthly", "2026-12-28"))
+    urls += [(SITE + "/" + p[:-len("index.html")], "0.9", "monthly", "2027-01-02") for p in FIND_PAGES]
     # The record pages of the licensed assisted living places; the date is the
     # day the State's record was read (data/evanston-records.json).
     urls += [(SITE + "/" + p[:-len("index.html")], "0.6", "monthly", "2026-12-28") for p in RECORD_PAGES]
@@ -41653,6 +41667,9 @@ SHARED_ASSETS = ["styles.css", "app.js", "assessment.js", "nav.js",
                  "help/index.html", "help.js",
                  # what each place prints about its price (tools/build_prices.mjs)
                  "senior-living-prices/index.html"]
+# 2 Jan 2027: memory care near Evanston, and Skokie (tools/build_find_pages.mjs).
+FIND_PAGES = [p for p in ("memory-care-near-evanston/index.html", "senior-living-skokie/index.html") if os.path.isfile(p)]
+SHARED_ASSETS += FIND_PAGES
 # 28 Dec 2026: one page per licensed assisted living place in Evanston,
 # written by tools/build_records.py from data/evanston-records.json.
 RECORD_PAGES = (["senior-living-evanston/%s/index.html" % p["slug"] for p in
