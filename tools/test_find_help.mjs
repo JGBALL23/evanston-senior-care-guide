@@ -315,6 +315,25 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     const none = A.note(T, { care: "memory", towns: ["Bannockburn"], when: "soon", budget: "u5", pay: ["medicaid"], followUp: false }, day);
     check("no place in the towns chosen: the page's summary names the other towns itself", none.summary.some((x) => /other towns this guide covers: [A-Z]/.test(x)) && !none.summary.some((x) => /attached|list below names/.test(x)), none.summary.join(" "));
   }
+  /* ---- ACQ-2116 (2 Jan 2027): the note's subject names only chosen towns with a match; the sentence about the
+     attachment names a chosen town with none. Every pair of towns, both kinds of care. ---- */
+  {
+    let pn = 0, pBad = [];
+    for (const care of ["assisted", "memory"]) for (let i = 0; i < A.TOWNS.length; i++) for (let j = i + 1; j < A.TOWNS.length; j++) {
+      const towns = [A.TOWNS[i], A.TOWNS[j]], req = { care, towns, when: "soon", budget: "5to7", pay: ["own"], followUp: false }, id = care + "/" + towns.join("+");
+      let b; try { b = A.note(T, req, day); } catch (e) { pBad.push("build " + id + " " + e.message); continue; }
+      pn++;
+      const have = towns.filter((t) => T.some((p) => p.town === t && b.listed.some((x) => x.name === p.name))), none = towns.filter((t) => !have.includes(t));
+      if (JSON.stringify([...b.placeTowns].sort()) !== JSON.stringify([...have].sort())) pBad.push("placeTowns " + id);
+      if (!b.listed.length) continue;
+      for (const t of none) if (b.subject.includes(t)) pBad.push("subject names a town with none " + id + ": " + b.subject);
+      for (const t of have) if (!b.subject.includes(t)) pBad.push("subject leaves out a town with a match " + id + ": " + b.subject);
+      if (none.length && !b.lead.includes("; none is in " + none[0] + ".")) pBad.push("the attachment sentence does not say which town has none " + id);
+      if (!none.length && /; none is in /.test(b.lead)) pBad.push("says none where every town has one " + id);
+      if (b.leadWords < A.NOTE_WORDS.min || b.leadWords > A.NOTE_WORDS.max) pBad.push("words " + b.leadWords + " " + id);
+    }
+    check("every pair of towns, assisted and memory care: the subject names only towns with a match, the note names the town with none", pn === A.TOWNS.length * (A.TOWNS.length - 1) && pBad.length === 0, pn + " built; " + pBad.slice(0, 3).join(" | "));
+  }
   /* ---- ACQ-2066 (30 Dec 2026): the finding names what it counts; the later message inside the note's limits ---- */
   {
     let fn = 0, fBad = [], namedSeen = 0, withheld = 0;
@@ -350,13 +369,16 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     for (const care of Object.keys(A.CARE)) { const fu = A.followUpLead(care), fw = A.wordCount(fu), ft = A.followUpText(care);
       check("the later message (" + care + "): inside NOTE_WORDS, one question, names the permission, wants no answer, signature, the default line", fw >= A.NOTE_WORDS.min && fw <= A.NOTE_WORDS.max
         && (fu.match(/\?/g) || []).length === 1 && fu.includes("A few days ago you asked for " + A.FOLLOW_UP_KIND[care] + " and said I could write once more.")
-        && fu.includes("If you are all set, there is no need to reply.") && ft.endsWith("\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide\n\n" + A.DEFAULT_LINE + "\n") && !/two weeks/.test(ft), fw + " words"); }
+        && fu.includes("If you are all set, there is no need to reply.") && ft.endsWith("\n\nWarmly,\nJoseph Gonzales\nFounder, Evanston Senior Care Guide\n\n" + A.DEFAULT_LINE + "\n") && !/two weeks/.test(ft), fw + " words"); }
     const dek = (readFileSync(join(ROOT, "help/index.html"), "utf8").match(/<p class="hub__dek">([^<]*)<\/p>/) || [])[1] || "";
     const sentences = dek.replace(/&rsquo;/g, "'").split(/(?<=\.) /);
     check("the first paragraph of /help/: short sentences (at most 25 words), what to do, what shows, and when", sentences.length >= 3 && sentences.every((x) => A.wordCount(x) <= 25)
       && /five short questions/.test(dek) && /email address/.test(dek) && /phone number/.test(dek) && /starting price/.test(dek) && /State.{1,7}s record/.test(dek)
-      && /on this page at once/.test(dek) && /end of the next working day/.test(dek), sentences.map((x) => A.wordCount(x)).join(","));
+      && /on this page at once/.test(dek), sentences.map((x) => A.wordCount(x)).join(","));
   }
+  /* 2 Jan 2027: the exception (the answer by email while the records are being read again) stands beside the email box. */
+  check("beside the email box: the note and the exception, both by the end of the next working day", /<p class="help__hint" id="hint-email">[^<]*end of the next working day\. While its records are being read again, the answer comes by email by then instead\.<\/p>/
+    .test(readFileSync(join(ROOT, "help/index.html"), "utf8")));
   check("a word that ranks or promises fails the test", RANKS.test("This is the best place for your mother.") && RANKS.test("We recommend two of them.") && !RANKS.test("There are 4 State-licensed places for assisted living in Evanston."));
   /* 30 Dec 2026 (ACQ-2066): the later message was shortened to the note's own limits (it read "... and allowed one later
      message. This is it. Did the list help? ..." in 83 words); this assertion pins the new opening word for word, and the
@@ -392,8 +414,11 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     }
     check("the invitation over the 960: once in the note as its one question, once on the list's first page, once in the page's answer after the table", n === 960 && bad.length === 0, `${n} built; ` + bad.slice(0, 4).join(" | "));
     check("the later message carries its own question, not the invitation", Object.keys(A.CARE).every((c) => times(A.followUpText(c), A.OFFER) === 0));
-    const hp = readFileSync(join(ROOT, "help/index.html"), "utf8"), facts = (hp.match(/<ul class="help__facts">([\s\S]*?)<\/ul>/) || ["", ""])[1];
-    check("one line before the form, with the three ticks: help comparing can be asked for, nothing depends on it", times(hp, A.OFFER_FORM) === 1 && facts.includes(`<li>${A.OFFER_FORM}</li>`) && (facts.match(/<li>/g) || []).length === 4 && hp.indexOf(A.OFFER_FORM) < hp.indexOf('<form id="help-form"'));
+    /* 2 Jan 2027: the four ticks became one short paragraph, so that on a phone the first question stands on the first screen. */
+    const hp = readFileSync(join(ROOT, "help/index.html"), "utf8"), facts = (hp.match(/<p class="help__promise">([\s\S]*?)<\/p>/) || ["", ""])[1];
+    check("before the form, with what it costs and asks: help comparing can be asked for, nothing depends on it", times(hp, A.OFFER_FORM) === 1 && facts.endsWith(A.OFFER_FORM) && /^<strong>Free\. No name, no phone number, no calls\.<\/strong> Your request is passed to no community\./.test(facts) && hp.indexOf(A.OFFER_FORM) < hp.indexOf('<form id="help-form"'));
+    check("the order of the list stands in the form, above the button", /alphabetical order\. Nothing is ranked\.<\/p>\s*<p><button/.test(hp));
+    check("before the first question: at most 80 words with the disclosure", A.wordCount(hp.slice(hp.indexOf('<p class="hub__dek">'), hp.indexOf('<div id="help-closed"')).replace(/<[^>]+>/g, " ")) <= 80, String(A.wordCount(hp.slice(hp.indexOf('<p class="hub__dek">'), hp.indexOf('<div id="help-closed"')).replace(/<[^>]+>/g, " "))));
     check("the invitation's words promise nothing more and rank nothing", ![A.OFFER, A.OFFER_MAIL, A.OFFER_LIST, A.OFFER_FORM].some((x) => RANKS.test(x) || /\b(today|now|soon|only|hurry|last|few|deadline|spots?|openings?)\b/i.test(x)));
   }
   reset(); const r = await (await post(good)).json();

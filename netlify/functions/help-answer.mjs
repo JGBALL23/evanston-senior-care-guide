@@ -250,7 +250,7 @@ export function sections(places, req, today) {
   out.push({ mail: true, lines: [MADE] });
   out.push({ mail: true, lines: [`${SAID} Full disclosure: ${SITE}/sourcing/#disclosure`] });
   out.push({ mail: true, lines: [DEFAULT_LINE] });
-  out.push({ mail: true, sign: ["Joseph Gonzales", "Evanston Senior Care Guide"] });
+  out.push({ mail: true, sign: ["Joseph Gonzales", "Founder, Evanston Senior Care Guide"] });
   return { sections: out, count: n, towns };
 }
 
@@ -395,7 +395,7 @@ export const followUpLead = (care) => `Hi there,\n\nA few days ago you asked for
   + "How is the search going? If it would help, I can narrow the list, explain the costs, or put together questions for the places you are considering. "
   + "A few words is enough. If you are all set, there is no need to reply.";
 export function followUpText(care) {
-  return followUpLead(care) + "\n\nWarmly,\nJoseph Gonzales\nEvanston Senior Care Guide\n\n" + DEFAULT_LINE + "\n";
+  return followUpLead(care) + "\n\nWarmly,\nJoseph Gonzales\nFounder, Evanston Senior Care Guide\n\n" + DEFAULT_LINE + "\n";
 }
 
 /* The price lines of the answer, read back: [{kind, where: below|inside|above|printed|loose|silent, items: [{name, from}]}] */
@@ -442,8 +442,13 @@ export function note(places, req, today, made = answer(places, req, today)) {
   const m = secs[0].lines[0].match(/The State's record shows (\d+|no) (.+?) there\./), what0 = m ? m[2] : "licensed places";
   const groups = priceGroups(secs), band = !!BUDGET[req.budget];
   const others = TOWNS.filter((t) => !towns.includes(t) && places.some((p) => p.town === t && fits(p, req.care)));
+  /* The chosen towns with a listed place, and those without (2 Jan 2027, task ACQ-2116): the subject names only towns
+     with a match, and with up to three towns chosen the sentence about the attachment says which has none. */
+  const placeTowns = towns.filter((t) => listed.some((p) => p.town === t)), noneIn = n && !all && towns.length <= 3 ? towns.filter((t) => !placeTowns.includes(t)) : [];
   const body = (form) => {
-    const where = all ? "the 17 towns this guide covers" : (towns.length <= 2 || (form.towns && towns.length <= 4) ? join(towns) : `the ${num(towns.length)} towns you chose`);
+    /* With a town that has none named (ACQ-2116), the count is said of the towns that have a place: "in Deerfield; none is in Bannockburn". */
+    const gap = n && noneIn.length && form.none !== 0 ? `; none is in ${join(noneIn)}` : "", at = gap ? placeTowns : towns;
+    const where = all ? "the 17 towns this guide covers" : (at.length <= 2 || (form.towns && at.length <= 4) ? join(at) : `the ${num(at.length)} towns you chose`);
     const s = [ACK[req.care][form.ack ? 0 : 1]];
     if (!n) {
       const kind = what0.replace(/^places/, "place").replace(/^licensed places/, "licensed place");
@@ -458,8 +463,8 @@ export function note(places, req, today, made = answer(places, req, today)) {
     const what = req.care === "memory" ? `State-licensed ${com} with a memory care program`
       : req.care === "assisted" ? `${com} licensed for assisted living${sheltered ? " or sheltered care" : ""}`
       : `${com} licensed for assisted living${sheltered ? ", sheltered care" : ""} or memory care`;
-    s.push(n === 1 ? `The attached page has the one ${what} in ${where}, with its phone number${groups.some((g) => g.where !== "silent") ? ", posted price" : ""} and State record.`
-      : `The attached list has ${n === 2 ? "both" : "all " + n} ${what} in ${where}${form.tap === 0 ? "" : ", with phone numbers you can tap"}.`);
+    s.push(n === 1 ? `The attached page has the one ${what} in ${where}, with its phone number${groups.some((g) => g.where !== "silent") ? ", posted price" : ""} and State record${gap}.`
+      : `The attached list has ${n === 2 ? "both" : "all " + n} ${what} in ${where}${form.tap === 0 ? "" : ", with phone numbers you can tap"}${gap}.`);
     const named = (xs) => join(xs.map((x) => `${x.name} (from ${x.from})`)), posts = (k) => (k === 1 ? "posts" : "post");
     if (req.care !== "unsure" && band) {
       const pick = (w) => groups.filter((g) => g.where === w).flatMap((g) => g.items), inside = pick("inside"), below = pick("below"), above = pick("above");
@@ -478,13 +483,17 @@ export function note(places, req, today, made = answer(places, req, today)) {
   };
   /* The fullest form that stays inside the limit. */
   let sent = null, used = null;
-  for (const form of [{ ack: 1, towns: 1, names: 1 }, { ack: 1, towns: 0, names: 1 }, { ack: 1, towns: 1, names: 0 }, { ack: 1, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 1 }, { ack: 0, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 0, tap: 0 }, { ack: 1, towns: 0, names: 0, tap: 0, again: 0 }, { ack: 0, towns: 0, names: 0, tap: 0, again: 0 }]) {
+  const forms = [{ ack: 1, towns: 1, names: 1 }, { ack: 1, towns: 0, names: 1 }, { ack: 1, towns: 1, names: 0 }, { ack: 1, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 1 }, { ack: 0, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 0, tap: 0 }, { ack: 1, towns: 0, names: 0, tap: 0, again: 0 }, { ack: 0, towns: 0, names: 0, tap: 0, again: 0 }];
+  /* Every form with the town that has none named first; only when none fits, the same forms without it (ACQ-2116). */
+  for (const form of forms.concat(forms.map((f) => ({ ...f, none: 0 })))) {
     const b = body(form);
     if (wordCount("Hello, " + b.join(" ")) <= NOTE_WORDS.max) { sent = b; used = form; break; }
   }
   if (!sent) throw new Error("no form of the note stays inside " + NOTE_WORDS.max + " words");
   const lead = "Hello,\n\n" + sent[0] + "\n\n" + sent.slice(1, -1).join(" ") + "\n\n" + sent[sent.length - 1];
-  const area = all ? "Evanston and the North Shore" : towns.length <= 3 ? join(towns) : `${num(towns.length)} towns`;
+  /* With a match, the subject names only the chosen towns that have a listed place (ACQ-2116); same wording rules. */
+  const inSubject = n ? placeTowns : towns;
+  const area = all ? "Evanston and the North Shore" : inSubject.length <= 3 ? join(inSubject) : `${num(inSubject.length)} towns`;
   const subject = n ? `Your ${CARE[req.care]} list: ${n} ${n === 1 ? "community" : "communities"} in ${area}` : `Your ${CARE[req.care]} request for ${all ? area : join(towns)}`;
   const text = lead + "\n\n" + sign.join("\n") + "\n\n" + [reply, TRUST].concat(fine).join("\n\n") + "\n";
   /* The summary the page shows first: the note's own sentences of fact, without the greeting, the first sentence (it
@@ -493,7 +502,7 @@ export function note(places, req, today, made = answer(places, req, today)) {
   const summary = sent.slice(1, -1).filter((t) => !/^Reply with /.test(t)).map((t) => t.replace(/^The attached (list|page)/, "The list below")
     .replace(/, and the attached page names (that town|those towns)\.$/, `: ${join(others)}.`));
   return { subject, lead, text, leadWords: wordCount(lead), words: wordCount(text), used, file: listFile(today, req.care), day: today, groups, summary, codes: codes(req),
-    sign, fine, reply, trust: TRUST, listed, placeTowns: [...new Set(listed.map((p) => p.town))] };
+    sign, fine, reply, trust: TRUST, listed, placeTowns };
 }
 
 /* ============================================================

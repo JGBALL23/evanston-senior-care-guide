@@ -80,15 +80,12 @@ const page = `<!DOCTYPE html>
 ${nav}
 <main class="band" id="main">
   <div class="wrap hub help">
-    <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; Evanston and the North Shore</p>
+    <!-- 2 Jan 2027: on a phone the first question stands on the first screen. What was said here at length stands where
+         it is needed: when the answer comes by email instead, beside the email box; the order of the list, above the button. The questions, their order and the disclosure are as they were. -->
+    <p class="eyebrow">Evanston and the North Shore</p>
     <h1 class="h2">Help finding a senior living community</h1>
-    <p class="hub__dek">Answer five short questions and give an email address. You then see every licensed place that fits, with its phone number, the starting price it prints and the State&rsquo;s record. The answer shows on this page at once. While its records are being read again, it comes by email instead, by the end of the next working day.</p>
-    <ul class="help__facts">
-      <li>Free. No name and no phone number.</li>
-      <li>No calls. Your request is passed to no community.</li>
-      <li>Every place that fits, in alphabetical order. Nothing is ranked.</li>
-      <li>${OFFER_FORM}</li>
-    </ul>
+    <p class="hub__dek">Answer five short questions and give an email address. Every licensed place that fits shows on this page at once. You see each one&rsquo;s phone number, the starting price it prints and the State&rsquo;s record.</p>
+    <p class="help__promise"><strong>Free. No name, no phone number, no calls.</strong> Your request is passed to no community. ${OFFER_FORM}</p>
     <p class="hub__key"><strong>Disclosure:</strong> the author of this guide works at Westminster Place. <a href="/sourcing/#disclosure">Full disclosure</a></p>
 
     <div id="help-closed" class="help__closed" hidden>
@@ -119,6 +116,7 @@ ${q("pay", "How will it be paid?", "Choose all that apply.",
         <label class="plan__check"><input type="checkbox" id="help-consent" /><span>${esc(CONSENT_STATEMENT)}</span></label>
         <p class="help__err" id="err-consent" hidden></p>
       </div>
+      <p class="help__hint help__what">You get every place that fits, in alphabetical order. Nothing is ranked.</p>
       <p><button class="btn btn--primary btn--xl" type="submit" id="help-send">Show me the places</button></p>
       <p class="help__hint">What you enter is used to answer you and for nothing else. It is passed to no community. The site deletes it after ${KEEP_DAYS} days. <a href="/privacy.html#help">How a request is handled</a></p>
       <p class="help__status" id="help-status" role="status" aria-live="polite"></p>

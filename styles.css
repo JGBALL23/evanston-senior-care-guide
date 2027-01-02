@@ -3097,6 +3097,17 @@ main { overflow-wrap: break-word; }
 .help__facts { list-style: none; margin: 20px 0 0; padding: 0; max-width: 760px; }
 .help__facts li { position: relative; padding: 5px 0 5px 30px; font-size: 17.5px; line-height: 1.5; color: var(--ink); }
 .help__facts li::before { content: "\2713"; position: absolute; left: 4px; color: var(--forest-2); font-weight: 600; }
+.help__promise { margin: 12px 0 0; max-width: 760px; font-size: 17px; line-height: 1.5; color: var(--ink); }
+.help__promise strong { font-weight: 600; color: var(--forest-2); }
+.help__what { margin-top: 22px; }
+@media (max-width: 640px) {
+  .help { margin-top: -34px; }
+  .help .hub__dek { font-size: 17.5px; line-height: 1.5; }
+  .help .help__promise { font-size: 16px; margin-top: 10px; }
+  .help > .hub__key { font-size: 14.5px; margin: 10px 0 0; }
+  .help .help__form { margin-top: 16px; }
+  .help .help__form > .help__q:first-of-type { margin-top: 20px; }
+}
 .help__form { max-width: 760px; margin: 30px 0 0; padding: 6px 0 0; border-top: 1px solid var(--line); }
 /* A fieldset draws its legend above its own padding, so the room between two questions is margin. */
 .help__q { border: 0; margin: 30px 0 0; padding: 0; min-width: 0; scroll-margin-top: calc(var(--nav-h) + 12px); }
