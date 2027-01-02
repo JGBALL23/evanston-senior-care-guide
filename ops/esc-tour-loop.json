@@ -55824,17 +55824,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdGpBbE5zEMQPCPUi8",
-   "utc": "2027-01-02T01:15Z",
+   "utc": "2027-01-02T01:17Z",
    "since_utc": "2027-01-02T01:09Z",
    "stock_ready_start": 168,
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
     "pr:#631"
    ],
    "time_s": {
-    "tasks": 364
+    "tasks": 364,
+    "planning": 70,
+    "lab: nothing found": 53
    },
-   "mark_utc": "2027-01-02T01:15:04Z"
+   "mark_utc": "2027-01-02T01:17:07Z"
   },
   "monitor": {
    "last_utc": "2027-01-01T21:14Z"
@@ -71511,9 +71513,9 @@
     ],
     "owner_open": 12,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2027-01-02T00:39Z",
-    "last_plan_result": "2 Jan 00:5xZ: ranked by outcomes 28d (search 75, distribution 40, partnerships 11). Evidence is the Make Search Console read of 30 Dec (30 Nov-27 Dec), the one planned on 1 Jan 14:23Z and 16:34Z; its local choosing queries map to live pages whose changes are under reading (TITLES-QUERY-WORDS 22 Jan…",
-    "last_plan_run": "cse_014eaiSdfA6bXABce4LrzUSg"
+    "last_planned_utc": "2027-01-02T01:16Z",
+    "last_plan_result": "2 Jan 01:2xZ: the latest Search Console read (Make, 30 Dec) covers the period to 27 Dec and was already planned against (last plan 00:39Z today). Every search play (TOWN-PAGES, LOCAL-INTENT, TITLES-QUERY-WORDS, EASIER-LOCAL-SEARCHES, WHO-HELPS-CHOOSE, PAYER-PAGES) is waiting for a read whose period…",
+    "last_plan_run": "cse_014eaiSdGpBbE5zEMQPCPUi8"
    },
    {
     "id": "technical",
@@ -71546,9 +71548,9 @@
     "open_prs": [],
     "owner_open": 4,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2027-01-01T12:13Z",
-    "last_plan_result": "1 Jan: outcomes 28d: 354 qualified visitors, 5 tour-form views, 4 assessment starts, 0 inquiries; last 7 days 262 visitors (other 167, search 62, facebook 33) and 0 form views. Form views stay far below the owner's first review point (25 genuine views, 16 Dec), so no redesign; the path was walked o…",
-    "last_plan_run": "cse_014eaiSd46Tfbp3hryjskCGK",
+    "last_planned_utc": "2027-01-02T01:16Z",
+    "last_plan_result": "2 Jan 01:2xZ: ranked by the private row's test (does it bring a choosing family to /help/ or make one there more likely to send). The owner-marked live test of 1 Jan covered the whole journey, and its only defect (a town with no match named in the note's subject) is fixed in review PR #631 this ses…",
+    "last_plan_run": "cse_014eaiSdGpBbE5zEMQPCPUi8",
     "evidence_before_1218": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception."
    },
    {
@@ -72042,6 +72044,8 @@
    }
   ],
   "log": [
+   "2027-01-02T01:16Z search +0: 2 Jan 01:2xZ: the latest Search Console read (Make, 30 Dec) covers the period to 27 Dec and was already planned against (last plan 00:39Z today). Every search …",
+   "2027-01-02T01:16Z conversion +0: 2 Jan 01:2xZ: ranked by the private row's test (does it bring a choosing family to /help/ or make one there more likely to send). The owner-marked live test of…",
    "2027-01-02T00:39Z distribution +0: 2 Jan 00:5xZ: new evidence since 16:34Z: library and city senior programs where paid placement advisers meet families (Glenview library 6 Mar 2026, Evanston li…",
    "2027-01-02T00:39Z search +0: 2 Jan 00:5xZ: ranked by outcomes 28d (search 75, distribution 40, partnerships 11). Evidence is the Make Search Console read of 30 Dec (30 Nov-27 Dec), the one…",
    "2027-01-02T00:02Z demand +0: DEMAND.md Open already holds 2 worker topics. Among the Search Console queries of 30 Dec, those with impressions map to existing guides or open plays (Medicare…",
@@ -72079,9 +72083,7 @@
    "2026-12-30T17:54Z demand +0: Read the stored Search Console list (119 rows, 25 Nov-22 Dec) against 120+ guide slugs on drafts, the live sitemap and DEMAND.md (2 Open): Medicare-and-assiste…",
    "2026-12-30T17:53Z technical +0: Live crawl 30 Dec 17:58Z: 224 sitemap URLs all 200, 256 internal link and asset targets all 200, robots.txt and llms.txt 200; no defect on a visitor page, so n…",
    "2026-12-30T17:50Z conversion +0: 30 Dec 17:5xZ: the only read of /help/ is the supervising session's of 29 Dec 15:30-16:00Z (four openings: the marked test and three platform loads; no family)…",
-   "2026-12-30T17:50Z search +0: 30 Dec 17:5xZ: crawled 15 live pages that show for choosing searches (home, /assisted-living-evanston/, memory-care-evanston, licensed list, cost, pay for memo…",
-   "2026-12-30T17:06Z build +0: 30 Dec 17:2xZ: ranked by the private row's test (brings a choosing family to /help/ this month). Candidates: build order 4 pages (dupe: ACQ-1926, resumes 19:00…",
-   "2026-12-30T17:06Z publish +0: 30 Dec 17:2xZ: compared drafts _dist/guides (190 slugs) with main (189): the one drafts-only page is licensed-assisted-living-near-evanston-idph-list (packet p…"
+   "2026-12-30T17:50Z search +0: 30 Dec 17:5xZ: crawled 15 live pages that show for choosing searches (home, /assisted-living-evanston/, memory-care-evanston, licensed list, cost, pay for memo…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -93129,10 +93131,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-31T18:50Z",
-     "run": "cse_014eaiSasgLKpxVkWfnpYqQb",
+     "last_utc": "2027-01-02T01:17Z",
+     "run": "cse_014eaiSdGpBbE5zEMQPCPUi8",
      "project": null,
-     "result": "Lens assumptions, 31 Dec 2026. Assumption examined (new, not among the 24 on file): \"the site is visible for the searches of a family choosing near Evanston\". Test: the Make Search Console read of 30 Dec (period 30 Nov-27 Dec), totals only. FACT: of the 40 top queries, 16 name Evanston: 444 impressions, 0 clicks, impression-weighted position 72.0; the other 24: 666 impressions, 1 click, position 55.9. FACT: /assisted-living-evanston/ holds 425 impressions at position 72.4; /guides/memory-care-evanston/ 39 at 37.4, /guides/evanston-respite-care/ 42 at 21.2. FACT: the 31 Dec crawl found all 226…",
+     "result": "Lens assumptions, 2 Jan 2027 01:3xZ. I took the assumption whose failure would change the most acquisition work: that family requests come through search and the guides. I read scoreboard.help_by_source (updated 31 Dec 15:44Z). All 3 family requests since 29 Dec came from neighbourhood group posts with opening A (Evanston/Skokie 1, Rogers Park 2). One professional request came from a follow-up email. Search, guide and Page-post arrivals brought 0. Replies to the note: 0 of 3. Verdict: kept as a hypothesis (below the ten-family rule). It is written as assumption 26 in ops/GROWTH-LOOP.md with w…",
      "marker": null
     },
     "operations": {
@@ -93165,6 +93167,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2027-01-02T01:17Z",
+     "run": "cse_014eaiSdGpBbE5zEMQPCPUi8",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "quick": true,
+     "result": "Lens assumptions, 2 Jan 2027 01:3xZ. I took the assumption whose failure would change the most acquisition work: that family requests come through search and the guides. I read scoreboard.help_by_source (updated 31 Dec 15:44Z). All 3 family requests since 29 Dec came from neighbourhood group posts with opening A (Evanston/Skokie 1, Rogers Park 2). One professional request came from a follow-up email. Search, guide and Page-post arrivals brought 0. Replies to the note: 0 of 3. Verdict: kept as a hypothesis (below the ten-family rule). It is written as assumption 26 in ops/GROWTH-LOOP.md with what would show it false and its re-read at ten families. No new project: the lever (more posts with opening A in groups where families ask) is the operator's, and that stock is already on the operator's board. P5 on 26 Jan still judges the statewide readers. Outside look, same sprint: a web search (2 Jan) for Evanston families asking in public for assisted living recommendations returned only directories (aplaceformom, caring.com, seniorly, seniorliving.org, checkbook). No public thread was found. This fits the record that the national directories hold the results page and that requests come from group posts, where families do ask. Candidate moves: none new that the worker ships. More group posts with opening A are the operator's, and the stock is already on the board. No project started; not padded."
+    },
     {
      "utc": "2027-01-02T00:38Z",
      "run": "cse_014eaiSdfA6bXABce4LrzUSg",
@@ -93880,18 +93894,6 @@
      "minutes": 1,
      "quick": true,
      "result": "Lab look, 29 Dec 2026 (cse_014eaiSaoT6aMHpKssaVECWu), lens local-seo, narrowed to the two local decision groups with impressions and no measured read since the directory went live: nursing homes in Evanston (31 impressions, positions 80 to 85 in the payload rows, period to 20 Dec) and life-plan / CCRC in Evanston (15 impressions, positions 65 to 73). Sources read today: (1) web search \"nursing homes Evanston IL\" (one index, not Google): page one is caring.com, aplaceformom.com, care.com, superpages, ProPublica's nursing-home record, BBB, seniorresource.com, elderguide.com, nursinghomedatabase.com, nursinghomedata.org, assistedlivingmagazine.com; (2) web search \"life care community CCRC Evanston IL\": Newsweek's CCRC ranking, seniorly.com, caring.com, whereyoulivematters.org, seniorhousingnet.com, care.com; (3) curl of the live site: /senior-living-evanston/, /guides/nursing-homes-evanston/, /guides/illinois-life-plan-contracts/, /guides/independent-living-evanston/ all 200; the sitemap lists the directory and four record pages; (4) the payload's Search Console rows (read 23 Dec, period to 20 Dec) and ops/research/high-intent-local-searches-2026-12-21.md. Candidates weighed: (a) a separate page for CCRC / life plan communities in Evanston: the directory (live 28 Dec) and the life-plan contracts guide already answer it; a third page would split the same small query group (15 impressions) - not built. (b) A nursing-home page built from CMS records: exists (/guides/nursing-homes-evanston/); page one's only record-based answers are ProPublica and two data sites, which supports the page's angle but gives nothing to build today. (c) Links from outside pages to the directory: the pages that rank are lead-generation directories and data sites, none of which would link; the local link play is already in the ledger and waits on the owner's accounts. FACT: every page these searches need is live; the newest of them went live 28 Dec, after the newest Search Console period (to 20 Dec). HYPOTHESIS: their effect shows first in a read whose period ends after 27 Dec. UNKNOWN: whether the directory is indexed yet. Verdict: empty sprint. Nothing built; the next evidence is the Search Console read with a period ending after 27 Dec, already the condition of the TOWN-PAGES and EASIER-LOCAL-SEARCHES plays."
-    },
-    {
-     "utc": "2026-12-29T22:54Z",
-     "run": "cse_014eaiSbiH5PkCNfMbSyatCh",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "quick": true,
-     "result": "Lens markets (families nobody near here serves well), 29 Dec 2026, worker cse_014eaiSbiH5PkCNfMbSyatCh. QUESTION: is there a family that is choosing near Evanston that the national referral sites skip and the request page (/help/) cannot serve, where a small change could bring genuine requests in January? LOOK (read today): live /help/ and help.js; netlify/functions/help-answer.mjs on main (baabf6b); live /guides/illinois-supportive-living-program/ and /guides/does-medicaid-pay-for-assisted-living-illinois/; the routine-fire payload's Search Console queries (23 Nov to 20 Dec). FOUND: (1) MEDICAID-ONLY FAMILIES (fact): the request page leaves out supportive living, and a family that ticks Medicaid alone is told first that no place on the list takes it, with the guide's Medicaid page; the supportive living guide states HFS's Cook County list (read 17 Nov) shows no site in Evanston, Skokie, Wilmette, Niles, Morton Grove, Lincolnwood, Glenview or Park Ridge. So the guide already says all it can inside the 17 towns; serving them means listing buildings outside those towns, which widens the area: that waits on the P5 read of 26 Jan (private row recczAAau8nywkepd). Reach (fact): 44 impressions on the supportive living guide and 9 on 'memory care facilities that accept medicaid in illinois' in 28 days: small. National referral sites are paid by communities and do not serve this family (hypothesis, consistent with the reassessment's industry reading). Not built: a test now would widen the area before that read. (2) FAMILIES DECIDING FROM FAR AWAY and (3) VETERANS' FAMILIES: both are running plays (FAMILIES-FAR-AWAY; the VA pages are statewide readers, P5's question). Nothing new found. VERDICT: watch. REOPEN WHEN: the P5 read of 26 Jan 2027 shows openings from statewide guides with first choices that stop, or the towns are widened (private row recczAAau8nywkepd); then a list of the nearest supportive living sites from HFS's own list, read twice, is the first test."
     }
    ],
    "lenses": [
@@ -94062,9 +94064,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 6,
-    "empty_minutes": 1,
-    "last_utc": "2027-01-02T00:38Z",
+    "empty_streak": 7,
+    "empty_minutes": 2,
+    "last_utc": "2027-01-02T01:17Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -97788,7 +97790,7 @@
    ]
   },
   "evidence": {
-   "fp": "0fba424b3547",
+   "fp": "58de869ea20a",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
@@ -97801,7 +97803,7 @@
     "loopctl.py": "10de7d5c4bad",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "ae31830623c7",
+    "state.json": "4ab4507167e2",
     "tag_ledger.json": "8eefcc23df48",
     "certs": "945a536720c1",
     "improve": "3fd7c5784a09",
@@ -97816,7 +97818,7 @@
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "e966b7231f36",
+    "loop:completed": "f100f0318a16",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/idle_after_nothing_min": "cae91e45aed8",
     "loop:controller/migrated_from": "a8c11ef3116b",
@@ -97827,11 +97829,11 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "690dadb5511d",
+    "loop:last_verified_action": "925a882bec8b",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "30f7d86c83b5",
-    "loop:owner_decisions": "8442fbcee5af",
+    "loop:owner_decisions": "b223f20f8274",
     "loop:owner_review_needed": "11dde33e7497",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
@@ -97853,7 +97855,7 @@
     "loop:planner/idle_wake_floor_minutes": "b6589fc6ab0d",
     "loop:planner/improve": "518fcad33d7c",
     "loop:planner/investigation": "93dbabc0757d",
-    "loop:planner/lanes": "a92b5694c28e",
+    "loop:planner/lanes": "3c2e9eb48e6b",
     "loop:planner/learn_hours_per_day": "1574bddb75c7",
     "loop:planner/low_water": "77de68daecd8",
     "loop:planner/make_ops_about": "f10abcfe62a3",
@@ -97880,49 +97882,20 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2027-01-02T00:39Z",
+   "since_utc": "2027-01-02T01:16Z",
    "moved": [
+    "loop:completed",
+    "loop:last_verified_action",
     "loop:owner_decisions",
-    "state.json",
-    "strategy"
+    "loop:planner/lanes",
+    "state.json"
    ],
    "lanes_empty": {
-    "search": "2027-01-02T00:39Z",
-    "distribution": "2027-01-02T00:39Z"
+    "conversion": "2027-01-02T01:16Z",
+    "search": "2027-01-02T01:16Z"
    },
-   "stop": {
-    "run": "cse_014eaiSdfA6bXABce4LrzUSg",
-    "utc": "2027-01-02T00:40Z",
-    "day": "2027-01-01",
-    "open": {
-     "play": {
-      "basis": "needs-evidence",
-      "why": "Every worker play's next step is a Search Console read with a period ending after 27 Dec (or 22 to 27 Jan); the newest read ends 27 Dec. The 31 Dec and 1 Jan posts are read by the monitor at +48 h (from 2 Jan 19:29Z)."
-     },
-     "operator stock": {
-      "basis": "low-value",
-      "why": "4 Jan holds 128 items and 5 Jan 37; first emails have brought no family request (EMAIL-OFFER failed-hypothesis), the four freshest classes are used up, and private row recXxfieZIsfsU1AO sets the order of 4 Jan. More fir…"
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "Lens open-field was looked at properly this session and gave LIBRARY-PROGRAMS (needs the owner); the next lens, assumptions, was examined repeatedly on records that have not moved since the retrospective of 00:03Z today."
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "build and demand were planned at 00:02Z today on the same Search Console read; search and distribution planned this session with +0; technical's evidence (quotecheck) was read this session with no new defect; publish ha…"
-     },
-     "backlog discovery": {
-      "basis": "owner-approval",
-      "why": "The new approach found tonight (the Aging Well Expo vendor form and library programs) needs a form or a presenter in person: private row recohVMmOiQRupHoO. The remaining backlog tasks have not_before dates from 2 Jan 14…"
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the family requests needs ten times the neighbourhood-group posts with the offer: the operator's posting pace and the groups that accept a first post (several hold posts for admins or decline), plus in-person places where choosing families gather (the Aging Well Expo, library programs), which need the owner.",
-     "next_best": "The +48 h reads of the 31 Dec and 1 Jan posts by opening (A, B, D, S, F), which tell which opening to scale; then private row recohVMmOiQRupHoO.",
-     "worthwhile_when": "2 Jan 14:00Z (the daily package and the backlog tasks due at 14:00-16:30Z), a Search Console read with a period after 27 Dec, or a new request for help."
-    }
-   },
-   "epoch": 74
+   "stop": null,
+   "epoch": 75
   }
  },
  "owner_decisions": [
