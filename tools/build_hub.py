@@ -46,7 +46,9 @@ KINDS = [
 DEEPER = {
     "assisted": [("assisted-living-evanston/index.html", "/assisted-living-evanston/",
                   "How to compare assisted living in Evanston: licenses, costs and tour questions")],
-    "memory": [("guides/memory-care-evanston/index.html", "/guides/memory-care-evanston/",
+    "memory": [("memory-care-near-evanston/index.html", "/memory-care-near-evanston/",
+                "Every memory care place near Evanston, with its starting price"),
+               ("guides/memory-care-evanston/index.html", "/guides/memory-care-evanston/",
                 "Memory care in Evanston: how to check, compare and pay")],
     "independent": [("guides/independent-living-evanston/index.html", "/guides/independent-living-evanston/",
                      "Independent living in Evanston: what it is and what to ask"),

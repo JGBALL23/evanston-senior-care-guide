@@ -19,6 +19,9 @@ const RECORD_PAGES = RECORDS.places.map((p) => "senior-living-evanston/" + p.slu
    pages carries the disclosure sentence once, with a clause on the shared operator
    of the kind the price page has. */
 const LAKE_FOREST_PAGES = ["senior-living-lake-forest/index.html", "senior-living-lake-forest/lake-forest-place/index.html"];
+/* 2 Jan 2027: memory care near Evanston and the Skokie page (tools/build_find_pages.mjs). Both list every licensed
+   place of their towns, the author's workplace included, and carry the disclosure sentence once. */
+const FIND_PAGES = ["memory-care-near-evanston/index.html", "senior-living-skokie/index.html"];
 /* 28 Dec 2026. THE ONE SHORT DISCLOSURE, word for word the same wherever the author's job bears on what a page
    shows, and the link to the one full disclosure. It is said once on a page. */
 const SAID = "<strong>Disclosure:</strong> the author of this guide works at Westminster Place.";
@@ -1390,7 +1393,7 @@ check("the inspection guide tells families to check every place the same way, an
        carries the disclosure (recordPages below holds it). */
     .concat(RECORD_PAGES)
     /* 30 Dec 2026: the two Lake Forest pages (LAKE_FOREST_PAGES above). */
-    .concat(LAKE_FOREST_PAGES);
+    .concat(LAKE_FOREST_PAGES).concat(FIND_PAGES);
   const walkAll = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walkAll(path.join(d, e.name)) : (/\.(html|js|css|json|txt|xml|webmanifest)$/.test(e.name) ? [path.join(d, e.name)] : []));
   /* The sitemap lists the record pages' addresses; anything else in it is
@@ -1416,13 +1419,35 @@ check("the inspection guide tells families to check every place the same way, an
   check("the author's job is said in one sentence, once on a page, with the link to the full disclosure", uneven.length === 0, uneven.slice(0, 5).join(", "));
   check("the pages that say it are the ones that list, describe or offer a tour of that community",
     JSON.stringify(sayers.sort()) === JSON.stringify(["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html",
-      "guides/licensed-assisted-living-evanston-idph-list/index.html", "help/index.html", "index.html", "privacy.html", "senior-living-evanston/index.html", "senior-living-prices/index.html"].concat(RECORD_PAGES).concat(LAKE_FOREST_PAGES).sort()),
+      "guides/licensed-assisted-living-evanston-idph-list/index.html", "help/index.html", "index.html", "privacy.html", "senior-living-evanston/index.html", "senior-living-prices/index.html"].concat(RECORD_PAGES).concat(LAKE_FOREST_PAGES).concat(FIND_PAGES).sort()),
     sayers.join(", "));
   const TOUR_PAGES = ["assisted-living-evanston/index.html", "guides/independent-living-evanston/index.html", "index.html"];
   const touring = walkAll(DIST).filter((f) => f.endsWith(".html") && /href="[^"]*(?:tour=|#plan-visit)/.test(read(f)))
     .map((f) => path.relative(DIST, f).split(path.sep).join("/")).sort();
   check("the tour request is linked only from the three pages that carry it today",
     JSON.stringify(touring) === JSON.stringify(TOUR_PAGES), touring.join(", "));
+})();
+
+/* 2 Jan 2027. MEMORY CARE NEAR EVANSTON, AND SKOKIE (tools/build_find_pages.mjs). Held: built, one card for every place
+   of data/help-places.json that the page covers, every price on them the one in that file, the request for help linked,
+   no place in Skokie in the data while the page says there is none. */
+(function findPages() {
+  const all = JSON.parse(read(path.join(__dirname, "data", "help-places.json")));
+  const next = ["Evanston", "Glenview", "Lincolnwood", "Morton Grove", "Wilmette"];
+  const price = (n) => "$" + n.toLocaleString("en-US");
+  const want = { "memory-care-near-evanston/index.html": all.filter((p) => p.program === "Yes" || p.name === "Westminster Place"),
+    "senior-living-skokie/index.html": all.filter((p) => next.includes(p.town)) };
+  FIND_PAGES.forEach((f) => {
+    const file = path.join(DIST, f), h = fs.existsSync(file) ? read(file) : "";
+    check(f + ": built", h.length > 0);
+    const names = (h.match(/<h3 class="place__name">[^<]*/g) || []).map((x) => x.slice(24)).sort();
+    check(f + ": one card for every place it covers", JSON.stringify(names) === JSON.stringify(want[f].map((p) => p.name.replace(/'/g, "&rsquo;")).sort()), names.length + " cards");
+    const ok = new Set(all.filter((p) => p.name !== "Westminster Place" && p.price).flatMap((p) => JSON.stringify(p.price).match(/\d{4,5}|\$[\d,]+/g) || []).map((x) => x[0] === "$" ? x : price(Number(x))));
+    const odd = (h.replace(/<script[\s\S]*?<\/script>/g, "").match(/\$[\d,]*\d/g) || []).filter((x) => !ok.has(x));
+    check(f + ": every amount is one a place prints", odd.length === 0, odd.join(" "));
+    check(f + ": leads to the request for help", h.indexOf('<a class="btn btn--primary" href="/help/">') !== -1);
+  });
+  check("the Skokie page: no place in Skokie in the data", !all.some((p) => p.town === "Skokie"));
 })();
 
 /* ---- OWNER FINDING 8, 2026-10-18: the index read as a list of links ----
@@ -2472,7 +2497,7 @@ check("sitemap has one url per page",
   /* 28 Dec 2026: + 8, the request for help (/help/) and the page of printed prices.
      28 Dec 2026 (ESCG worker ACQ-1981, draft): + the record pages and town pages of the nine other towns that /help/
      lists, one per entry of data/town-records.json and one per town (tools/build_towns.py). */
-  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 8 + RECORD_PAGES.length + TOWN_PAGE_COUNT,
+  (sitemap.match(/<url>/g) || []).length === SLUGS.length + 8 + FIND_PAGES.length + RECORD_PAGES.length + TOWN_PAGE_COUNT,
   (sitemap.match(/<url>/g) || []).length + " urls for "
     + SLUGS.length + " guides");
 (function forOrganizations() {
