@@ -2385,6 +2385,14 @@ if (fs.existsSync(ROUTINE)) {
     guidePages.every((h) => (h.match(/<aside class="strap"/g) || []).length === 1 &&
       h.indexOf('<aside class="strap"') < h.indexOf('<main class="band" id="main">') &&
       h.includes("bridge__go--find") && h.includes('href="/senior-living-evanston/')));
+  /* 2 Jan 2027: the next step leads to the request for help (/help/); only the Medicare guides keep the nursing home
+     line, because /help/ lists assisted living and memory care and no nursing home. The link carries no tag of its own:
+     nav.js puts the visitor's arrival note on it. */
+  const nextStep = guidePages.map((h) => (h.match(/<p class="bridge__go bridge__go--find">(.*?)<\/p>/) || ["", ""])[1]);
+  check("the next step under the short answer leads to /help/, except the nursing home line",
+    nextStep.every((t) => /<a href="\/help\/">/.test(t) !== /#nursing-homes/.test(t)) &&
+      nextStep.filter((t) => /<a href="\/help\/">/.test(t)).length > 150 && !nextStep.some((t) => /\?ref=/.test(t)),
+    nextStep.filter((t) => /<a href="\/help\/">/.test(t)).length + " of " + nextStep.length);
 })();
 
 /* 28 Dec 2026. One page per licensed assisted living place in Evanston. Held:
