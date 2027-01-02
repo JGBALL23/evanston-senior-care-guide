@@ -12540,7 +12540,9 @@ GUIDES = [
                 "<p>Respite can be given at home, at an adult day center or in a "
                 "24-hour facility; the model page describes it as covering services "
                 "&ldquo;including in-home care, adult day center programs, and "
-                "facility-based respite&rdquo;. The yearly limit moves with "
+                "facility-based respite&rdquo;. For what there is near Evanston, "
+                "see <a href=\"/guides/evanston-respite-care/\">respite care in "
+                "Evanston</a>. The yearly limit moves with "
                 "inflation. The model page gives $2,500 a year, and the questions "
                 "and answers say the cap is $2,500 per patient &ldquo;(adjusted for "
                 "inflation each year)&rdquo;; the payment methodology paper, in its "
@@ -13372,7 +13374,11 @@ GUIDES = [
                 "caregiver support groups, and gives the Senior Services "
                 "division&rsquo;s email, aging@cityofevanston.org, for "
                 "questions. A diagnosis is a doctor&rsquo;s question; the page is "
-                "for what comes alongside it.</p>",
+                "for what comes alongside it. The groups and the day programs "
+                "themselves: <a href=\"/guides/caregiver-support-groups-evanston/\">"
+                "caregiver support groups and memory caf&eacute;s near "
+                "Evanston</a> and <a href=\"/guides/adult-day-care-evanston/\">adult "
+                "day care near Evanston</a>.</p>",
                 "<p>If memory care may be needed later, "
                 '<a href="/guides/illinois-memory-care-assisted-living/">what '
                 "Illinois requires of memory care in assisted living</a> explains "
@@ -24339,7 +24345,10 @@ GUIDES = [
                 "about services. You may also contact the Illinois Department on "
                 "Aging Senior HelpLine or a national information and assistance "
                 "service.&rdquo; The Department lists its Senior HelpLine as "
-                "1-800-252-8966 (711 TRS).</p>",
+                "1-800-252-8966 (711 TRS). Near Evanston: <a "
+                "href=\"/guides/evanston-respite-care/\">respite care in Evanston</a> "
+                "and <a href=\"/guides/adult-day-care-evanston/\">adult day care "
+                "near Evanston</a>.</p>",
                 "<p>The Department&rsquo;s dementia page adds that &ldquo;AAAs "
                 "can refer caregivers to other programs after assessing the "
                 "caregiver&rsquo;s needs using a tool called TCARE&rdquo;, and "
@@ -25529,7 +25538,11 @@ GUIDES = [
                 "more about respite services in your area, contact your local "
                 "AAA using the map tool, or the Illinois Respite Coalition using "
                 "the search tool.&rdquo; It does not say whether an age limit "
-                "applies to the person cared for, so ask when you call.</p>",
+                "applies to the person cared for, so ask when you call. Near "
+                "Evanston: <a href=\"/guides/caregiver-support-groups-evanston/\">"
+                "caregiver support groups and memory caf&eacute;s</a> and <a "
+                "href=\"/guides/evanston-respite-care/\">respite care in "
+                "Evanston</a>.</p>",
                 "<p>If you are still working out whether assisted living, memory "
                 "care or more help at home fits best, the free <a "
                 "href=\"/\">six-question assessment</a> on this site walks "
