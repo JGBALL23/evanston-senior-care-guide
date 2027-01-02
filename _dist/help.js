@@ -28,7 +28,16 @@
   function one(name) { return checked(name)[0] || ""; }
 
   /* ---------- closed: say so before anyone fills it in ---------- */
-  function close() { form.hidden = true; $("help-closed").hidden = false; }
+  /* 2 Jan 2027: the notice's words live here, not in the page, so that a reader that ignores the
+     hidden attribute (a text or answer engine) never reads an open page as closed. */
+  function close() {
+    var box = $("help-closed");
+    box.innerHTML = '<h2 class="kind__h">Requests are paused right now</h2>' +
+      '<p class="kind__intro">Nothing you enter here would be answered, so the form is closed. The records stay open: ' +
+      '<a href="/senior-living-evanston/">the places in Evanston</a> and ' +
+      '<a href="/guides/licensed-assisted-living-evanston-idph-list/">the State&rsquo;s own list</a>.</p>';
+    form.hidden = true; box.hidden = false;
+  }
   fetch("/api/find-help", { cache: "no-store" }).then(function (r) { return r.json(); })
     .then(function (s) { if (s && s.open === false) { close(); } })["catch"](function () { /* the answer to the request will say */ });
 
