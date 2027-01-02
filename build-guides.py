@@ -2227,7 +2227,7 @@ SRC = {
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K2-202.htm'),
     "ilcs_nh_3_423": ('Nursing Home Care Act, 210 ILCS 45/3-423 \u2014 notice before a facility closes',
                       'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-423.htm'),
-    "ilcs_al_100_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/100 \u2014 notice of closure (current text and text from 1 January 2027, ILGA file repository)',
+    "ilcs_al_100_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/100 \u2014 notice of closure (text in force since 1 January 2027, with the text before it, ILGA file repository)',
                         'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K100.html'),
     "pa_104_0509": ('Public Act 104-0509, effective 1 January 2027 \u2014 amends 210 ILCS 9/100',
                     'https://ftp.ilga.gov/Public%20Acts/104/104-0509.htm'),
@@ -20679,9 +20679,12 @@ GUIDES = [
                 "after notification of closure&rdquo;, with an exception when the "
                 "notice comes on a Friday. A nursing home must send its notice to "
                 "the State Long Term Care Ombudsman, and since 1 January 2027 an "
-                "assisted living must too. Call on the first day anyway: those "
-                "24 and 48 hours run from when the program has notice, and your "
-                "call is notice about your own parent.</p>",
+                "assisted living must too. An assisted living that gave its notice "
+                "before that day did not have to send it there, so your call may "
+                "be how the ombudsman learns of the closing. Call on the first day "
+                "anyway: the manual covers a closing reported by &ldquo;the "
+                "facility, or another entity&rdquo;, and those 24 and 48 hours run "
+                "from when the program has notice.</p>",
                 "<p>On that visit, the manual says, the ombudsman tries to see "
                 "every resident to discuss their rights during a closure, and it "
                 "gives as an example the &ldquo;right to choose a new facility and "
