@@ -290,7 +290,7 @@ export function toHtml(secs, wrap = true, mark = false) {
 
 export function answer(places, req, today) {
   const { sections: secs, count, towns } = sections(places, req, today);
-  const area = towns.length === TOWNS.length ? "Evanston and the North Shore" : join(towns);
+  const area = towns.length === TOWNS.length ? "and near Evanston" : join(towns);
   const c = cap(CARE[req.care]);
   return { count, subject: `${c} in ${area}: ${count ? count + (count === 1 ? " licensed place" : " licensed places") : "what the State's record shows"}`,
     text: toText(secs), html: toHtml(secs), secs };
@@ -498,8 +498,8 @@ export function note(places, req, today, made = answer(places, req, today)) {
   const lead = "Hello,\n\n" + sent[0] + "\n\n" + sent.slice(1, -1).join(" ") + "\n\n" + sent[sent.length - 1];
   /* With a match, the subject names only the chosen towns that have a listed place (ACQ-2116); same wording rules. */
   const inSubject = n ? placeTowns : towns;
-  const area = all ? "Evanston and the North Shore" : inSubject.length <= 3 ? join(inSubject) : `${num(inSubject.length)} towns`;
-  const subject = n ? `Your ${CARE[req.care]} list: ${n} ${n === 1 ? "community" : "communities"} in ${area}` : `Your ${CARE[req.care]} request for ${all ? area : join(towns)}`;
+  const area = all ? "and near Evanston" : inSubject.length <= 3 ? join(inSubject) : `${num(inSubject.length)} towns`;
+  const subject = n ? `Your ${CARE[req.care]} list: ${n} ${n === 1 ? "community" : "communities"} in ${area}` : `Your ${CARE[req.care]} request for ${all ? "Evanston and nearby towns" : join(towns)}`;
   const text = lead + "\n\n" + sign.join("\n") + "\n\n" + [reply, TRUST].concat(fine).join("\n\n") + "\n";
   /* The summary the page shows first: the note's own sentences of fact, without the greeting, the first sentence (it
      speaks as a letter) and the question (the page has no one to reply to). With no place in the towns chosen, the

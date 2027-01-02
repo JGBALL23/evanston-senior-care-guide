@@ -101,7 +101,7 @@ const foot = shell.slice(shell.indexOf('<footer class="foot">')).replace('<scrip
 
 const main = `<main class="band" id="main">
   <div class="wrap hub">
-    <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; Evanston and the North Shore</p>
+    <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; Evanston, the North Shore and nearby towns</p>
     <h1 class="h2">What senior living costs near Evanston</h1>
     <p class="hub__dek">The starting price each place prints on its own site, with the day it was read and the page it stands on. ${esc(NOT_TOTAL)} Read on ${read}.</p>
     <p class="hub__key"><strong>Disclosure:</strong> the author of this guide works at Westminster Place. Lake Forest Place and Ten Twenty Grove have the same operator. <a href="/sourcing/#disclosure">Full disclosure</a></p>

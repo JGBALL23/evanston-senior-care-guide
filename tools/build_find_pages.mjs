@@ -78,7 +78,7 @@ write("memory-care-near-evanston", `Memory Care near Evanston, IL: ${M.length} P
   `Every licensed place near Evanston that offers memory care, by town: the starting price each prints (from ${usd(Math.min(...ms))} to ${usd(Math.max(...ms))} a month), its phone number and its State record.`,
   `    <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; <a href="/help/">Help finding a community</a></p>
     <h1 class="h2">Memory care near Evanston: every licensed place and its starting price</h1>
-    <p class="hub__dek">${M.length} places in Evanston and on the North Shore offer memory care under a State license. ${ms.length} of them print a starting price, from ${usd(Math.min(...ms))} to ${usd(Math.max(...ms))} a month. Read on ${read}.</p>
+    <p class="hub__dek">${M.length} places in and near Evanston offer memory care under a State license. ${ms.length} of them print a starting price, from ${usd(Math.min(...ms))} to ${usd(Math.max(...ms))} a month. Read on ${read}.</p>
     ${DISCLOSURE(M.map((p) => p.name))}
 
   <section class="kind" id="short" aria-labelledby="short-h">

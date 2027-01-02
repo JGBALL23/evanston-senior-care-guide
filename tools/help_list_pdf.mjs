@@ -108,7 +108,7 @@ export function html(b, opt = {}) {
   const P = [];
   /* page 1: the summary */
   if (n) {
-    P.push(`<h1>${esc(kindTitle + (pt.length <= 3 ? " in " + join(pt) : " on the North Shore"))}</h1>`);
+    P.push(`<h1>${esc(kindTitle + (pt.length <= 3 ? " in " + join(pt) : " in and near Evanston"))}</h1>`);
     P.push(`<p class="sub">${esc(cap(num(n)))} ${n === 1 ? "community" : "communities"} in ${esc(num(pt.length))} ${pt.length === 1 ? "town" : "towns"}${n > 1 ? ", listed by town" : ""}. Tap a phone number to call.</p>`);
     P.push(`<p class="for">Your request: ${esc(reqLine)}</p>`);
     /* A price printed without its kind of care is not counted as a price of the kind asked about (release check, 30 Dec 2026). */
