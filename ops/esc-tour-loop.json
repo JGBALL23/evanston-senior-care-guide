@@ -54894,6 +54894,28 @@
    },
    "done_utc": "2027-01-02T13:55Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-2125",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20270102",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2027-01-02T14:00Z",
+   "result": "Package recut on main cf72ce2e in open PR #629 (branch claude/package-20270101-b, head 6b3a345; title and body rewritten with gh api PATCH, number kept): origin/main merged in, then #628 (both commits verified, ACQ-2111/2112), #636 (corrections verified, ACQ-2122) and #637 up to 0ed16e1 (ACQ-927 and additions ACQ-2124, each verified by a fresh reader) merged --no-ff, cleanly; #617-#620 already on the branch. OUT: #635 (held: places in other towns), #621, #560, #518, #524 and the held/excluded list. No file under netlify/ or site-wide file changes. After build-guides.py git status empty; test.js 862/862, check-guides 14750/0, test_paying_nav 1046505/0, direct_inquiry_consistency 29/29, tools mjs 11/11 and py 16/16, check-mobile-nav exit 0. controller/package, publish lane open_prs [629] and line 1 of owner_review_needed rewritten.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "629"
+   },
+   "done_utc": "2027-01-02T14:00Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -54904,7 +54926,7 @@
   "picked": "ACQ-2118 done (PR #635); ACQ-2121 done (PR #636); ACQ-2122 done (verification); ACQ-2119 waiting_on_data (after #635 merge)",
   "why": "Worked: draft PR #635 adds 7 licensed places in Des Plaines, Niles, Norridge and Park Ridge (read twice) and 21 towns to /help/; PR #636 local links, reader-verified; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-2124 done 2027-01-02T13:55Z: Commit 0ed16e1 on PR #637 applied the reader's three recommended additions of 2 Jan in one commit: (1) a notice an assisted living gave before 1 Jan 2027 did n…",
+ "last_verified_action": "ACQ-2125 done 2027-01-02T14:00Z: Package recut on main cf72ce2e in open PR #629 (branch claude/package-20270101-b, head 6b3a345; title and body rewritten with gh api PATCH, number kept): origi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -54939,7 +54961,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 1 Jan (one merge, 3 minutes): merge #629. It replaces #626 (#625 is already live inside #627) and holds #617 (tap-to-call comparison sheet), #618 (VA caregiver title in the program's words), #619 (the 'View 2567/POC' sentence on record pages) and #620 (The Mather's own information-request link); #621 is left out. No change to how Westminster Place appears, the tour form, consent, privacy or tracking. After the merge nothing else is needed: the publish task deploys it and notifies you.",
+  "PACKAGE 2 Jan (one merge, 3 minutes): merge #629. It holds #617 (tap-to-call comparison sheet), #618 (VA caregiver title in the program's words), #619 (the 'View 2567/POC' sentence on record pages) and #620 (The Mather's own information-request link), offered since 1 Jan, and, new today, #637 (the closing-notice guide brought to the law in force since 1 January 2027), #628 (memory care guide: a first-screen line to the four State-listed memory care programs) and #636 (links from four guides to the Evanston respite, caregiver support and adult day pages); each change read by an independent reader, every suite passes, nothing about the tour form, the consent text, the privacy notice, tracking or how Westminster Place appears changes. After the merge nothing else is needed: the task 'ESCG publish after merge' publishes it and tells you live or not.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "D. THE COMMUNITY PAGES. The list of Evanston's places and four record pages (site pull request #580) are live since 2026-12-28T16:32Z (package #584; release check ops/reviews/evanston-directory-580.md); #546 and #307 are closed. One question from that check is on the board in the private table (how the pages treat one mark in Medicare's data: by one rule for all eight nursing homes they tell the reader to look for it and state it for none). Everything else of the kind stays out of every package until it is released by name: #432 to #438, #418, #384, record pages of other towns, and #439 (another assistant's: nobody merges, closes or edits it). One-screen notes for the older drafts: ops/reviews/owner/.",
   "H. MESSAGES TO OTHER SENIOR LIVING COMMUNITIES: none is sent until the exact words of a message have been released (private table, rows recPtNEVHQBZsCpJb and recSNqshsxI8U5qo6; ops/operator/disclosure-policy.md, section 0, point 6). Prepared and on hold: cc-1228r, cc-1228m, cc-1228t.",
@@ -56040,22 +56062,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2XvufeTmPwnUPzYH",
-   "utc": "2027-01-02T13:55Z",
+   "utc": "2027-01-02T14:00Z",
    "since_utc": "2027-01-02T13:08Z",
    "stock_ready_start": 168,
-   "productive_min": 15,
+   "productive_min": 16,
    "deliverables": [
     "verdict:ACQ-2120",
     "pr:637",
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
-    "correction:0ed16e1 (PR #637)"
+    "correction:0ed16e1 (PR #637)",
+    "publish_pr:629"
    ],
    "time_s": {
-    "tasks": 2287,
+    "tasks": 2624,
     "stock: nothing found": 6,
     "planning": 538
    },
-   "mark_utc": "2027-01-02T13:55:11Z"
+   "mark_utc": "2027-01-02T14:00:48Z"
   },
   "monitor": {
    "last_utc": "2027-01-02T07:59Z"
@@ -71371,28 +71394,27 @@
   "package": {
    "pr": 629,
    "branch": "claude/package-20270101-b",
-   "head": "ecb25c1904e080388e33733be075db5663f4bd04",
-   "cut_utc": "2027-01-01T15:50Z",
+   "head": "6b3a345ba608777e7a820dea930888d5ffe8f771",
+   "cut_utc": "2027-01-02T14:02Z",
    "contains": [
     617,
     618,
     619,
-    620
+    620,
+    628,
+    636,
+    637
    ],
    "batch": null,
    "accuracy": null,
    "out": [
     {
-     "n": 626,
-     "why": "replaced by #629 (recut of 1 Jan, task ACQ-2109)"
+     "n": 635,
+     "why": "draft naming places in other towns: held (private table, row recXxQMpOxxrjavnN)"
     },
     {
      "n": 621,
-     "why": "left out by ACQ-2109: the operator's builder writes the note in a newer form; #627 changed the same places"
-    },
-    {
-     "n": 628,
-     "why": "new 1 Jan; reader check not finished at the cut"
+     "why": "left out since 1 Jan: the operator's builder writes the note in a newer form; #627 changed the same places"
     },
     {
      "n": 560,
@@ -71411,8 +71433,8 @@
      "why": "held or excluded until released by name"
     }
    ],
-   "cut_by": "cse_014eaiSd5djTwzmB3oxdE8F8",
-   "checks": "at ecb25c1 (main 5c74395f + #617-#620) after build-guides.py (git status empty): test.js 862/862; check-guides 14740/0; test_paying_nav 1046505/0; direct_inquiry 29/29; every tools mjs (11) and py (16) test passes; check-mobile-nav.py exit 0.",
+   "cut_by": "cse_014eaiSc2XvufeTmPwnUPzYH",
+   "checks": "at 6b3a345 (main cf72ce2e + #617-#620, #628, #636, #637 up to 0ed16e1) after build-guides.py (git status empty): test.js 862/862; check-guides 14750/0; test_paying_nav 1046505/0; direct_inquiry 29/29; every tools mjs (11) and py (16) test passes; check-mobile-nav.py exit 0.",
    "excluded": [
     307,
     384,
