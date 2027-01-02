@@ -841,24 +841,6 @@
    "blocked_reason": "drafts' citation gate lacks ilga.gov and cookcountyassessoril.gov (main has both); syncing the gate is the supervising session's or the owner's step, not the worker's",
    "score": 4.0,
    "found_utc": "2027-01-02T00:02Z"
-  },
-  {
-   "id": "ACQ-2116",
-   "task": "THE NOTICE'S SUBJECT NAMES ONLY TOWNS WITH A MATCH. netlify/functions/help-answer.mjs, where `subject` is built: with n matches it names every town chosen, also one with none ('4 communities in Evanston and Wilmette' when Wilmette has none). With n > 0 build `area` from the chosen towns that have a listed place (placeTowns), same wording rules as now; with n = 0 leave as is. If the text already says which chosen town has none, change nothing else; if it does not and up to 3 towns were chosen, add '; none is in X' to the sentence about the attachment, inside NOTE_WORDS. Add a test over all pairs of towns for both kinds of care. Never touch #439.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "notice-subject-towns-20270102",
-   "priority": 3,
-   "status": "ready",
-   "evidence": "live check of 2 Jan 2027 00:54Z",
-   "expected_tour_acquisition_value": "Small: the first line of a family's answer is exactly true.",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker",
-   "done_when": "one pull request with this change and its test; all suites green",
-   "found_utc": "2027-01-02T01:07Z"
   }
  ],
  "completed": [
@@ -54670,6 +54652,32 @@
    "lesson": "A task that touches the privacy notice is split: the allowed parts ship and the notice is left for the owner.",
    "done_utc": "2027-01-01T23:57Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-2116",
+   "task": "THE NOTICE'S SUBJECT NAMES ONLY TOWNS WITH A MATCH. netlify/functions/help-answer.mjs, where `subject` is built: with n matches it names every town chosen, also one with none ('4 communities in Evanston and Wilmette' when Wilmette has none). With n > 0 build `area` from the chosen towns that have a listed place (placeTowns), same wording rules as now; with n = 0 leave as is. If the text already says which chosen town has none, change nothing else; if it does not and up to 3 towns were chosen, add '; none is in X' to the sentence about the attachment, inside NOTE_WORDS. Add a test over all pairs of towns for both kinds of care. Never touch #439.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "notice-subject-towns-20270102",
+   "priority": 3,
+   "status": "done",
+   "evidence": "live check of 2 Jan 2027 00:54Z",
+   "expected_tour_acquisition_value": "Small: the first line of a family's answer is exactly true.",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "one pull request with this change and its test; all suites green",
+   "found_utc": "2027-01-02T01:07Z",
+   "result": "PR #631 (branch claude/notice-subject-towns-20270102, commit 3a29096). In note(): with n>0, the subject is built from the chosen towns with a listed place (placeTowns), using the same wording rules. With up to 3 towns chosen and some without a place, the attachment sentence gives the count for the towns with places and adds '; none is in X', tried first in every form inside NOTE_WORDS. The text did not say this before. New test: all 136 town pairs x assisted/memory (272 notes). Verified green: test.js 862/862, check-guides.js 14740/0, test_find_help 121/0 (before the fix the new check failed on 14 of 142 cases, then fixed), test_help_compare 9/9, simple_first_check 387/387. #439 not touched.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#631"
+   },
+   "lesson": "the n=1 memory-care sentence sits near 80 words; naming the towns with a place instead of all chosen keeps the added clause inside the limit",
+   "done_utc": "2027-01-02T01:15Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -54680,7 +54688,7 @@
   "picked": "none ready",
   "why": "Worked: quotation check of main (no new defect), asset-gaps and two planning passes +0, lab look found the Aging Well Expo and library programs (private row); stopped: no-worthwhile-work; resume: 2 Jan 14:00Z package and tasks"
  },
- "last_verified_action": "ACQ-2114 done 2027-01-01T23:57Z: Review PR #630 (branch claude/founder-line-20270101, cut from main 5c74395) opened. It makes 4 of the 5 changes: build-guides.py (both sentences now read 'foun…",
+ "last_verified_action": "ACQ-2116 done 2027-01-02T01:15Z: PR #631 (branch claude/notice-subject-towns-20270102, commit 3a29096). In note(): with n>0, the subject is built from the chosen towns with a listed place (pla…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55816,9 +55824,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdGpBbE5zEMQPCPUi8",
-   "utc": "2027-01-02T01:09Z",
+   "utc": "2027-01-02T01:15Z",
    "since_utc": "2027-01-02T01:09Z",
-   "stock_ready_start": 168
+   "stock_ready_start": 168,
+   "productive_min": 6,
+   "deliverables": [
+    "pr:#631"
+   ],
+   "time_s": {
+    "tasks": 364
+   },
+   "mark_utc": "2027-01-02T01:15:04Z"
   },
   "monitor": {
    "last_utc": "2027-01-01T21:14Z"
@@ -71424,9 +71440,10 @@
      560,
      617,
      621,
-     630
+     630,
+     631
     ],
-    "owner_open": 22,
+    "owner_open": 23,
     "cooldown_until_utc": "",
     "last_planned_utc": "2027-01-02T00:02Z",
     "last_plan_result": "Looked at DEMAND.md Open (2 worker topics, both open for more than 30 hours) and the Search Console read of 30 Dec. Responsible-party contract topic: not built, because it is close to a duplicate of the live guide illinois-nursing-home-responsible-party, which has had an assisted living section sin…",
