@@ -121,7 +121,7 @@ export function notification(row, made, short = null) {
     "REFERENCE:    " + row.reference,
     "",
     "KIND OF CARE: " + CARE[r.care],
-    "TOWNS:        " + (r.towns.length === TOWNS.length ? "all 17" : r.towns.join(", ")),
+    "TOWNS:        " + (r.towns.length === TOWNS.length ? `all ${TOWNS.length}` : r.towns.join(", ")),
     "WHEN:         " + WHEN[r.when],
     "BUDGET:       " + (BUDGET[r.budget] || "not sure"),
     "PAYING WITH:  " + r.pay.map((k) => PAY_WORDS[k]).join(", "),

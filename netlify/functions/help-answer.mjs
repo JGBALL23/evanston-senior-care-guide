@@ -28,9 +28,11 @@
 
 export const SITE = "https://evanstonseniorcareguide.com";
 export const MAX_AGE = 31;
-export const TOWNS = ["Bannockburn", "Deerfield", "Evanston", "Glencoe", "Glenview", "Highland Park", "Highwood",
-  "Kenilworth", "Lake Bluff", "Lake Forest", "Lincolnwood", "Morton Grove", "Northbrook", "Northfield", "Skokie",
-  "Wilmette", "Winnetka"];
+export const TOWNS = ["Bannockburn", "Deerfield", "Des Plaines", "Evanston", "Glencoe", "Glenview", "Highland Park",
+  "Highwood", "Kenilworth", "Lake Bluff", "Lake Forest", "Lincolnwood", "Morton Grove", "Niles", "Norridge",
+  "Northbrook", "Northfield", "Park Ridge", "Skokie", "Wilmette", "Winnetka"];
+/* 2 Jan 2027 (ESCG worker ACQ-2118): Des Plaines, Niles, Norridge and Park Ridge added; every sentence that counts the
+   towns takes its number from TOWNS.length. */
 export const CARE = { assisted: "assisted living", memory: "memory care", unsure: "assisted living or memory care" };
 export const WHEN = { now: "as soon as possible", soon: "in 1 to 3 months", later: "later than 3 months from now",
   learning: "with no date yet" };
@@ -200,7 +202,7 @@ export function sections(places, req, today) {
   here.forEach((p) => usable(p, today));
   const fit = here.filter((p) => fits(p, care)).sort(byName), left = here.filter((p) => !fit.includes(p)).sort(byName);
   const empty = towns.filter((t) => !fit.some((p) => p.town === t));
-  const n = fit.length, where = towns.length === TOWNS.length ? "the 17 towns this guide covers" : join(towns);
+  const n = fit.length, where = towns.length === TOWNS.length ? `the ${TOWNS.length} towns this guide covers` : join(towns);
   const sheltered = fit.some(isSheltered), s = n === 1 ? "" : "s";
   const what = { assisted: `place${s} licensed for assisted living${sheltered ? " or sheltered care" : ""}`, memory: `licensed place${s} with a memory care program`,
     unsure: `place${s} licensed for assisted living${sheltered ? ", sheltered care" : ""} or memory care` }[care];
@@ -288,7 +290,7 @@ export function toHtml(secs, wrap = true, mark = false) {
 
 export function answer(places, req, today) {
   const { sections: secs, count, towns } = sections(places, req, today);
-  const area = towns.length === TOWNS.length ? "Evanston and the North Shore" : join(towns);
+  const area = towns.length === TOWNS.length ? "and near Evanston" : join(towns);
   const c = cap(CARE[req.care]);
   return { count, subject: `${c} in ${area}: ${count ? count + (count === 1 ? " licensed place" : " licensed places") : "what the State's record shows"}`,
     text: toText(secs), html: toHtml(secs), secs };
@@ -448,7 +450,7 @@ export function note(places, req, today, made = answer(places, req, today)) {
   const body = (form) => {
     /* With a town that has none named (ACQ-2116), the count is said of the towns that have a place: "in Deerfield; none is in Bannockburn". */
     const gap = n && noneIn.length && form.none !== 0 ? `; none is in ${join(noneIn)}` : "", at = gap ? placeTowns : towns;
-    const where = all ? "the 17 towns this guide covers" : (at.length <= 2 || (form.towns && at.length <= 4) ? join(at) : `the ${num(at.length)} towns you chose`);
+    const where = all ? `the ${TOWNS.length} towns this guide covers` : (at.length <= 2 || (form.towns && at.length <= 4) ? join(at) : `the ${num(at.length)} towns you chose`);
     const s = [ACK[req.care][form.ack ? 0 : 1]];
     if (!n) {
       const kind = what0.replace(/^places/, "place").replace(/^licensed places/, "licensed place");
@@ -468,14 +470,14 @@ export function note(places, req, today, made = answer(places, req, today)) {
     const named = (xs) => join(xs.map((x) => `${x.name} (from ${x.from})`)), posts = (k) => (k === 1 ? "posts" : "post");
     if (req.care !== "unsure" && band) {
       const pick = (w) => groups.filter((g) => g.where === w).flatMap((g) => g.items), inside = pick("inside"), below = pick("below"), above = pick("above");
-      if (n === 1) s.push(inside.length ? "Its starting price is inside your range." : below.length ? "Its starting price is below your range." : above.length ? "Its starting price is above your range." : `It posts no ${CARE[req.care]} price online, so that is the first thing to ask.`);
+      if (n === 1) s.push(inside.length ? "Its starting price is inside your range." : below.length ? "Its starting price is below your range." : above.length ? "Its starting price is above your range." : `It posts no ${CARE[req.care]} price online${form.ask === 0 ? "" : ", so that is the first thing to ask"}.`);
       else if (inside.length && inside.length <= 2 && form.names && !inside.some((x) => own(x.name))) s.push(`${cap(num(inside.length))} ${posts(inside.length)} a starting price inside your range: ${named(inside)}.`);
       else if (inside.length) s.push(`${cap(num(inside.length))} ${posts(inside.length)} a starting price inside your range.`);
       else if (below.length || above.length) s.push(`None posts a starting price inside your range: ${[below.length ? `${num(below.length)} ${below.length === 1 ? "starts" : "start"} below it` : "", above.length ? `${num(above.length)} ${above.length === 1 ? "starts" : "start"} above it` : ""].filter(Boolean).join(" and ")}.`);
       else s.push(`None posts ${an(CARE[req.care])} ${CARE[req.care]} price online, so that is the first thing to ask.`);
     } else {
       const k = new Set(groups.filter((g) => g.where !== "silent").flatMap((g) => g.items.map((x) => x.name))).size;
-      s.push(n === 1 ? (k ? "It posts a starting price." : "It posts no price online, so that is the first thing to ask.")
+      s.push(n === 1 ? (k ? "It posts a starting price." : `It posts no price online${form.ask === 0 ? "" : ", so that is the first thing to ask"}.`)
         : k === n ? "All of them post a starting price." : k ? `${cap(num(k))} of them ${posts(k)} a starting price; the others you will need to ask.` : "None posts a price online, so that is the first thing to ask.");
     }
     s.push(OFFER_MAIL);
@@ -483,7 +485,10 @@ export function note(places, req, today, made = answer(places, req, today)) {
   };
   /* The fullest form that stays inside the limit. */
   let sent = null, used = null;
-  const forms = [{ ack: 1, towns: 1, names: 1 }, { ack: 1, towns: 0, names: 1 }, { ack: 1, towns: 1, names: 0 }, { ack: 1, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 1 }, { ack: 0, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 0, tap: 0 }, { ack: 1, towns: 0, names: 0, tap: 0, again: 0 }, { ack: 0, towns: 0, names: 0, tap: 0, again: 0 }];
+  const forms = [{ ack: 1, towns: 1, names: 1 }, { ack: 1, towns: 0, names: 1 }, { ack: 1, towns: 1, names: 0 }, { ack: 1, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 1 }, { ack: 0, towns: 0, names: 0 }, { ack: 0, towns: 0, names: 0, tap: 0 }, { ack: 1, towns: 0, names: 0, tap: 0, again: 0 }, { ack: 0, towns: 0, names: 0, tap: 0, again: 0 },
+    /* 2 Jan 2027 (ESCG worker ACQ-2118): with two-word town names (Des Plaines, Park Ridge) a one-place note that names
+       the town with none can pass the limit by a word; the last form drops only the clause after "online". */
+    { ack: 0, towns: 0, names: 0, tap: 0, again: 0, ask: 0 }];
   /* Every form with the town that has none named first; only when none fits, the same forms without it (ACQ-2116). */
   for (const form of forms.concat(forms.map((f) => ({ ...f, none: 0 })))) {
     const b = body(form);
@@ -493,8 +498,8 @@ export function note(places, req, today, made = answer(places, req, today)) {
   const lead = "Hello,\n\n" + sent[0] + "\n\n" + sent.slice(1, -1).join(" ") + "\n\n" + sent[sent.length - 1];
   /* With a match, the subject names only the chosen towns that have a listed place (ACQ-2116); same wording rules. */
   const inSubject = n ? placeTowns : towns;
-  const area = all ? "Evanston and the North Shore" : inSubject.length <= 3 ? join(inSubject) : `${num(inSubject.length)} towns`;
-  const subject = n ? `Your ${CARE[req.care]} list: ${n} ${n === 1 ? "community" : "communities"} in ${area}` : `Your ${CARE[req.care]} request for ${all ? area : join(towns)}`;
+  const area = all ? "and near Evanston" : inSubject.length <= 3 ? join(inSubject) : `${num(inSubject.length)} towns`;
+  const subject = n ? `Your ${CARE[req.care]} list: ${n} ${n === 1 ? "community" : "communities"} in ${area}` : `Your ${CARE[req.care]} request for ${all ? "Evanston and nearby towns" : join(towns)}`;
   const text = lead + "\n\n" + sign.join("\n") + "\n\n" + [reply, TRUST].concat(fine).join("\n\n") + "\n";
   /* The summary the page shows first: the note's own sentences of fact, without the greeting, the first sentence (it
      speaks as a letter) and the question (the page has no one to reply to). With no place in the towns chosen, the
@@ -557,8 +562,8 @@ export function pageHtml(places, req, made) {
       + listed.map((p) => `<details class="ha__place"><summary><span class="ha__nm">${esc(p.name)}</span><span class="ha__tw">${esc(p.town)}</span></summary><div class="ha__body">${p.lines.map(line).join("")}</div></details>`).join(""));
   } else {
     const others = TOWNS.filter((t) => !towns.includes(t) && places.some((p) => p.town === t && fits(p, req.care)));
-    const none = (secs[0].lines[0].match(/The State's record shows no .+? there\./) || [secs[0].lines[0]])[0].replace(/ there\.$/, ` in ${all ? "the 17 towns this guide covers" : join(towns)}.`);
-    out.push(`<div class="ha__finding"><strong>${esc(none)}</strong>${others.length ? `<span>Towns where the record does show them, in alphabetical order among the 17 this guide covers: ${esc(join(others))}.</span>` : ""}</div>`);
+    const none = (secs[0].lines[0].match(/The State's record shows no .+? there\./) || [secs[0].lines[0]])[0].replace(/ there\.$/, ` in ${all ? `the ${TOWNS.length} towns this guide covers` : join(towns)}.`);
+    out.push(`<div class="ha__finding"><strong>${esc(none)}</strong>${others.length ? `<span>Towns where the record does show them, in alphabetical order among the ${TOWNS.length} this guide covers: ${esc(join(others))}.</span>` : ""}</div>`);
     out.push(offerHtml());
   }
   /* Good to know: every other line of the answer, word for word, under its own heading. Lines without a heading of

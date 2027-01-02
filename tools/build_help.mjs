@@ -82,7 +82,7 @@ ${nav}
   <div class="wrap hub help">
     <!-- 2 Jan 2027: on a phone the first question stands on the first screen. What was said here at length stands where
          it is needed: when the answer comes by email instead, beside the email box; the order of the list, above the button. The questions, their order and the disclosure are as they were. -->
-    <p class="eyebrow">Evanston and the North Shore</p>
+    <p class="eyebrow">Evanston, the North Shore and nearby towns</p>
     <h1 class="h2">Help finding a senior living community</h1>
     <p class="hub__dek">Answer five short questions and give an email address. Every licensed place that fits shows on this page at once. You see each one&rsquo;s phone number, the starting price it prints and the State&rsquo;s record.</p>
     <p class="help__promise"><strong>Free. No name, no phone number, no calls.</strong> Your request is passed to no community. ${OFFER_FORM}</p>
@@ -94,7 +94,7 @@ ${nav}
 ${q("care", "What kind of care?", "Assisted living helps with daily tasks such as bathing, dressing and medicines. Memory care is usually a secured area with staff trained in dementia care.",
     radio("care", [["assisted", "Assisted living"], ["memory", "Memory care"], ["unsure", "Not sure yet"]]))}
 ${q("towns", "Which towns?", "Choose any number.",
-    boxes("towns", TOWNS.map((t) => [t, t])) + `\n          <button type="button" class="help__all" id="all-towns" aria-pressed="false">All 17 towns</button>`)}
+    boxes("towns", TOWNS.map((t) => [t, t])) + `\n          <button type="button" class="help__all" id="all-towns" aria-pressed="false">All ${TOWNS.length} towns</button>`)}
 ${q("when", "When might the move be?", "",
     radio("when", [["now", "As soon as possible"], ["soon", "In 1 to 3 months"], ["later", "Later"], ["learning", "No date yet"]]))}
 ${q("budget", "About how much a month?", "The answer sets the starting prices places print against this.",
@@ -141,7 +141,7 @@ ${q("pay", "How will it be paid?", "Choose all that apply.",
     <section class="kind" id="which" aria-labelledby="which-h">
       <h2 class="kind__h" id="which-h">Which places are on the list</h2>
       <p class="kind__intro">${esc(RULE)}</p>
-      <p class="kind__intro">One rule decides it, the same for every town: the State&rsquo;s facility lookup shows the license at an address there. Today that is ${PLACES.length} places in ${withPlaces.length} of the 17 towns. The lookup shows none in ${join(without)}.</p>
+      <p class="kind__intro">One rule decides it, the same for every town: the State&rsquo;s facility lookup shows the license at an address there. Today that is ${PLACES.length} places in ${withPlaces.length} of the ${TOWNS.length} towns. The lookup shows none in ${join(without)}.</p>
       <p class="kind__intro">${esc(SHELTERED)}</p>
     </section>
 

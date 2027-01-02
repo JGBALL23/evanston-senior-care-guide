@@ -1433,9 +1433,11 @@ check("the inspection guide tells families to check every place the same way, an
    no place in Skokie in the data while the page says there is none. */
 (function findPages() {
   const all = JSON.parse(read(path.join(__dirname, "data", "help-places.json")));
-  const next = ["Evanston", "Glenview", "Lincolnwood", "Morton Grove", "Wilmette"];
+  // 2 Jan 2027 (ESCG worker ACQ-2118): Niles is listed now and borders Skokie; memory care on a campus nursing
+  // home's record (memory_elsewhere: Westminster Place, Central Baptist Village) counts as the memory page counts it.
+  const next = ["Evanston", "Glenview", "Lincolnwood", "Morton Grove", "Niles", "Wilmette"];
   const price = (n) => "$" + n.toLocaleString("en-US");
-  const want = { "memory-care-near-evanston/index.html": all.filter((p) => p.program === "Yes" || p.name === "Westminster Place"),
+  const want = { "memory-care-near-evanston/index.html": all.filter((p) => p.program === "Yes" || p.memory_elsewhere),
     "senior-living-skokie/index.html": all.filter((p) => next.includes(p.town)) };
   FIND_PAGES.forEach((f) => {
     const file = path.join(DIST, f), h = fs.existsSync(file) ? read(file) : "";

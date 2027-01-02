@@ -7,7 +7,7 @@
 
    Run:  node tools/build_find_pages.mjs      then python3 build-guides.py, which copies the pages. */
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { sortKey, words, fits, isSheltered, RULE, SHELTERED, NOT_TOTAL } from "../netlify/functions/help-answer.mjs";
+import { sortKey, words, join, fits, isSheltered, RULE, SHELTERED, NOT_TOTAL } from "../netlify/functions/help-answer.mjs";
 
 const PLACES = JSON.parse(readFileSync("data/help-places.json", "utf8"));
 const TOWN = JSON.parse(readFileSync("data/town-records.json", "utf8")).places, EV = JSON.parse(readFileSync("data/evanston-records.json", "utf8")).places;
@@ -43,7 +43,7 @@ const byTown = (list, kinds) => [...new Set(list.map((p) => p.town))].sort().map
 ${list.filter((p) => p.town === t).sort((a, b) => (sortKey(a.name) < sortKey(b.name) ? -1 : 1)).map((p) => card(p, kinds)).join("\n")}
     </ul>
   </section>`).join("\n\n");
-const reads = [...new Set(PLACES.map((p) => p.read))].sort(), read = words(reads[0]);
+const reads = [...new Set(PLACES.map((p) => p.read))].sort(), read = join(reads.map(words)); /* every day an entry was read (2 Jan 2027, ESCG worker ACQ-2118) */
 
 const shell = readFileSync("help/index.html", "utf8");
 function write(dir, title, desc, main) {
@@ -65,7 +65,7 @@ const SOURCES = (extra = "") => `  <section class="res__block">
     <h2 class="res__h">Sources</h2>
     <ul class="res__list">
       <li><a href="https://llcs.dph.illinois.gov/s/facility-lookup" target="_blank" rel="noopener">Illinois Department of Public Health, Facility Lookup</a>: which places are licensed, for what and at which address, read ${read}.${extra}</li>
-      <li>Each place&rsquo;s own site, linked in its entry, read on the same day. No referral site was used. <a href="/senior-living-prices/">What each place prints about its price</a></li>
+      <li>Each place&rsquo;s own site, linked in its entry, read on the same day as its record. No referral site was used. <a href="/senior-living-prices/">What each place prints about its price</a></li>
     </ul>
     <p class="visit__fine">${esc(RULE)} ${esc(SHELTERED)}</p>
     <p class="visit__fine">Records and prices change; the place&rsquo;s written quote and the State&rsquo;s lookup are always the current ones. Nothing here is ranked or recommended, and no place pays to be listed. If something is wrong or out of date, write to <a href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>. Educational information, not medical, legal or financial advice.</p>
@@ -78,7 +78,7 @@ write("memory-care-near-evanston", `Memory Care near Evanston, IL: ${M.length} P
   `Every licensed place near Evanston that offers memory care, by town: the starting price each prints (from ${usd(Math.min(...ms))} to ${usd(Math.max(...ms))} a month), its phone number and its State record.`,
   `    <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; <a href="/help/">Help finding a community</a></p>
     <h1 class="h2">Memory care near Evanston: every licensed place and its starting price</h1>
-    <p class="hub__dek">${M.length} places in Evanston and on the North Shore offer memory care under a State license. ${ms.length} of them print a starting price, from ${usd(Math.min(...ms))} to ${usd(Math.max(...ms))} a month. Read on ${read}.</p>
+    <p class="hub__dek">${M.length} places in and near Evanston offer memory care under a State license. ${ms.length} of them print a starting price, from ${usd(Math.min(...ms))} to ${usd(Math.max(...ms))} a month. Read on ${read}.</p>
     ${DISCLOSURE(M.map((p) => p.name))}
 
   <section class="kind" id="short" aria-labelledby="short-h">
@@ -104,14 +104,14 @@ ${byTown(M, ["memory"])}
 ${SOURCES()}`);
 
 /* ---- Skokie ---- */
-const NEXT = ["Evanston", "Glenview", "Lincolnwood", "Morton Grove", "Wilmette"], S = PLACES.filter((p) => NEXT.includes(p.town));
+const NEXT = ["Evanston", "Glenview", "Lincolnwood", "Morton Grove", "Niles", "Wilmette"], S = PLACES.filter((p) => NEXT.includes(p.town));
 if (PLACES.some((p) => p.town === "Skokie")) throw new Error("data/help-places.json has a place in Skokie: this page says there is none");
 const as = S.filter((p) => p.name !== NO_FIGURE && fits(p, "assisted") && p.price && p.price.assisted).map((p) => p.price.assisted[0]);
 write("senior-living-skokie", `Assisted Living in Skokie, IL: None Licensed in Town, ${S.length} Close By`,
   `The State's lookup shows no licensed assisted living with a Skokie address. The ${S.length} licensed places in the towns next to Skokie, with the starting price each prints and its phone number.`,
   `    <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; <a href="/help/">Help finding a community</a></p>
     <h1 class="h2">Assisted living in Skokie: what the State&rsquo;s record shows, and the ${S.length} places close by</h1>
-    <p class="hub__dek">The State&rsquo;s lookup shows no licensed assisted living with a Skokie address. Families in Skokie look in the towns around it: ${S.length} licensed places stand in Evanston, Glenview, Lincolnwood, Morton Grove and Wilmette. ${as.length} of them print a starting price for assisted living, from ${usd(Math.min(...as))} to ${usd(Math.max(...as))} a month. Read on ${read}.</p>
+    <p class="hub__dek">The State&rsquo;s lookup shows no licensed assisted living with a Skokie address. Families in Skokie look in the towns around it: ${S.length} licensed places stand in ${join(NEXT)}. ${as.length} of them print a starting price for assisted living, from ${usd(Math.min(...as))} to ${usd(Math.max(...as))} a month. Read on ${read}.</p>
     ${DISCLOSURE(S.map((p) => p.name))}
 
   <section class="kind" id="short" aria-labelledby="short-h">
@@ -127,7 +127,7 @@ write("senior-living-skokie", `Assisted Living in Skokie, IL: None Licensed in T
       <li><strong>Help to stay at home.</strong> The Village and the township have people to call. <a href="/guides/skokie-who-to-call/">Who to call in Skokie about an older parent</a></li>
       <li><strong>A building that calls itself assisted living.</strong> Ask for its State license. <a href="/guides/check-illinois-inspection-records/">How to check a care community&rsquo;s record</a></li>
     </ul>
-    <p class="kind__intro">The State&rsquo;s lookup also shows licensed assisted living in Niles, Park Ridge, Des Plaines and Chicago. This guide does not list those places yet.</p>
+    <p class="kind__intro">The State&rsquo;s lookup also shows licensed assisted living in Chicago. This guide does not list those places yet.</p>
   </section>
 
 ${byTown(S, ["assisted", "memory"])}

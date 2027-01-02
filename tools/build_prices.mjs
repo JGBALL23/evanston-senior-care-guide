@@ -56,7 +56,8 @@ const all = PLACES.map((p) => {
 all.sort((a, b) => (a.town + "|" + sortKey(a.name) < b.town + "|" + sortKey(b.name) ? -1 : 1));
 
 
-const read = words(IND.read), range = (xs) => `from ${usd(Math.min(...xs))} to ${usd(Math.max(...xs))}`;
+/* 2 Jan 2027 (ESCG worker ACQ-2118): the entries were read on more than one day; the page names each day. */
+const read = join([...new Set(all.map((p) => p.read))].sort().map(words)), range = (xs) => `from ${usd(Math.min(...xs))} to ${usd(Math.max(...xs))}`;
 const kind = (k) => { const o = all.filter((p) => p[k] !== false), y = o.map((p) => p[k]).filter(Boolean); return { of: o.length, n: y.length, range: range(y) }; };
 const A = kind("assisted"), M = kind("memory");
 const shown = (p) => p.name !== NO_FIGURE;
@@ -100,7 +101,7 @@ const foot = shell.slice(shell.indexOf('<footer class="foot">')).replace('<scrip
 
 const main = `<main class="band" id="main">
   <div class="wrap hub">
-    <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; Evanston and the North Shore</p>
+    <p class="eyebrow"><a href="/">Evanston Senior Care Guide</a> &middot; Evanston, the North Shore and nearby towns</p>
     <h1 class="h2">What senior living costs near Evanston</h1>
     <p class="hub__dek">The starting price each place prints on its own site, with the day it was read and the page it stands on. ${esc(NOT_TOTAL)} Read on ${read}.</p>
     <p class="hub__key"><strong>Disclosure:</strong> the author of this guide works at Westminster Place. Lake Forest Place and Ten Twenty Grove have the same operator. <a href="/sourcing/#disclosure">Full disclosure</a></p>

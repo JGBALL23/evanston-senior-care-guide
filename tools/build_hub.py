@@ -23,6 +23,12 @@ import re, json, os, sys
 
 SITE = "https://evanstonseniorcareguide.com"
 SLUG = "senior-living-evanston"
+# 2 Jan 2027 (ESCG worker ACQ-2118): the number of towns the request for help covers, read from TOWNS in
+# netlify/functions/help-answer.mjs, so that no page says a number of its own.
+_HA = io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "netlify", "functions", "help-answer.mjs"),
+              encoding="utf-8").read()
+TOWN_COUNT = len(re.findall(r'"([^"]+)"', re.search(r"export const TOWNS = \[(.*?)\];", _HA, re.S).group(1)))
+TOWNS_MARK = "@@TOWN_COUNT@@"
 OUT = os.path.join(SLUG, "index.html")
 DATA = os.path.join("data", "evanston-communities.json")
 RECORDS = os.path.join("data", "evanston-records.json")
@@ -381,7 +387,7 @@ def build():
 %(chips)s
     </nav>
     <p class="hub__key">Not sure which kind of care fits? <a href="/#assessment">Six questions, about two minutes</a>. No name, no email and no phone number.</p>
-    <p class="hub__key">Looking beyond Evanston too? <a href="/help/">See every licensed place that fits, in 17 towns</a>, with the prices they publish.</p>
+    <p class="hub__key">Looking beyond Evanston too? <a href="/help/">See every licensed place that fits, in @@TOWN_COUNT@@ towns</a>, with the prices they publish.</p>
     <p class="hub__key">* %(said)s Ten Twenty Grove has the same operator. %(full)s</p>
 
 %(sections)s
@@ -458,7 +464,7 @@ def build():
             body = page[page.index("<main"):page.index("</main>")]
             assert name not in body, "held page names " + name
     os.makedirs(SLUG, exist_ok=True)
-    io.open(OUT, "w", encoding="utf-8", newline="\n").write(page)
+    io.open(OUT, "w", encoding="utf-8", newline="\n").write(page.replace(TOWNS_MARK, str(TOWN_COUNT)))
     print("wrote %s: %d communities; %s" % (OUT, n, ", ".join("%s %d" % (k, count[k]) for k, _, _, _ in KINDS)))
 
 

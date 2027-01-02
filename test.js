@@ -3082,7 +3082,7 @@ check("the two notification tails are mutually exclusive",
   /* 28 Dec 2026 (ESCG worker ACQ-1981, draft #591): + the town folders of tools/build_towns.py.
      29 Dec 2026 (ESCG worker ACQ-2028): + senior-living-lake-forest, the Lake Forest town page and record page
      released by the owner on 29 Dec 2026 by the same rule. */
-  "probe-routing.mjs", "research", "robots.txt", "senior-living-deerfield", "senior-living-evanston", "senior-living-glenview", "senior-living-highland-park", "senior-living-lake-bluff", "senior-living-lake-forest", "senior-living-lincolnwood", "senior-living-morton-grove", "senior-living-northbrook", "senior-living-prices", "senior-living-skokie", "senior-living-wilmette", "share-cards", "shoot-plan.mjs", "shot-desktop.png",
+  "probe-routing.mjs", "research", "robots.txt", "senior-living-deerfield", "senior-living-des-plaines", "senior-living-evanston", "senior-living-glenview", "senior-living-highland-park", "senior-living-lake-bluff", "senior-living-lake-forest", "senior-living-lincolnwood", "senior-living-morton-grove", "senior-living-northbrook", "senior-living-prices", "senior-living-niles", "senior-living-norridge", "senior-living-park-ridge", "senior-living-skokie", "senior-living-wilmette", "share-cards", "shoot-plan.mjs", "shot-desktop.png",
   "shot-mobile-375.png", "shot-mobile-390.png", "shot-mobile-430.png", "shot-mobile.png", "shots.mjs", "sitemap.xml",
   "staged", "styles.css", "t", "test.js", "tools", "v-cost-desktop.png",
   "v-cost-mobile.png", "v-hero-desktop.png", "v-hero-mobile.png", "v-levels-desktop.png", "v-plan-desktop.png", "v-plan-mobile.png",
