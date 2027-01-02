@@ -879,21 +879,6 @@
    "executor": "worker",
    "done_when": "the list of directories with each one's rule, and the requests in the stock for 5 January",
    "found_utc": "2027-01-02T05:31Z"
-  },
-  {
-   "id": "ACQ-2122",
-   "task": "Verify the sentences that commit 89fe328 on branch claude/local-links-20270102 changed (PR #636) in four live guides: dementia-evenings-getting-harder-illinois, medicare-guide-model-dementia-care, evanston-who-to-call, younger-onset-dementia-care-illinois",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:local-links:89fe328",
-   "priority": 1,
-   "evidence": "PR #636, commit 89fe328",
-   "expected_tour_acquisition_value": "quality gate before the links ship",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its target page; packet line added",
-   "status": "ready",
-   "found_utc": "2027-01-02T12:58Z"
   }
  ],
  "completed": [
@@ -54820,6 +54805,28 @@
     "ref": "636"
    },
    "done_utc": "2027-01-02T12:59Z"
+  },
+  {
+   "id": "ACQ-2122",
+   "task": "Verify the sentences that commit 89fe328 on branch claude/local-links-20270102 changed (PR #636) in four live guides: dementia-evenings-getting-harder-illinois, medicare-guide-model-dementia-care, evanston-who-to-call, younger-onset-dementia-care-illinois",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:local-links:89fe328",
+   "priority": 1,
+   "evidence": "PR #636, commit 89fe328",
+   "expected_tour_acquisition_value": "quality gate before the links ship",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its target page; packet line added",
+   "status": "done",
+   "found_utc": "2027-01-02T12:58Z",
+   "result": "Independent reader (agent in this session) checked the four link sentences of PR #636 (commit 89fe328): two passed; two scope defects (adult day offered for evenings; Evanston respite link read as GUIDE-paid respite). Both corrected in one commit 0ee168c and verified once by the reader: 'Corrections verified'. Quotations 32/32 and 27/27 FOUND. Recommended addition noted in the packet (North Shore Senior Center respite is open to a person with dementia at any age), not applied. Packet: ops/reviews/live/local-links-636.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/local-links-636.md"
+   },
+   "done_utc": "2027-01-02T13:06Z",
+   "minutes": 9
   }
  ],
  "blocked": [],
@@ -54830,7 +54837,7 @@
   "picked": "none (monitor only)",
   "why": "Worked: night-watch monitor (site 4/4 ok, 0 tour requests, 0 new help requests besides the owner's marked test, #630/#631 merged and live); stopped: time (operating window closed); resume: window opens 2027-01-02T12:00Z"
  },
- "last_verified_action": "ACQ-2121 done 2027-01-02T12:59Z: PR #636 (branch claude/local-links-20270102, commit 89fe328): four guides (dementia evenings, Medicare GUIDE model, Evanston who-to-call, younger-onset dementi…",
+ "last_verified_action": "ACQ-2122 done 2027-01-02T13:06Z: Independent reader (agent in this session) checked the four link sentences of PR #636 (commit 89fe328): two passed; two scope defects (adult day offered for ev…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55966,22 +55973,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeN3EroBh6cdJ5nf3U",
-   "utc": "2027-01-02T12:59Z",
+   "utc": "2027-01-02T13:06Z",
    "since_utc": "2027-01-02T12:12Z",
    "stock_ready_start": 168,
-   "productive_min": 42,
+   "productive_min": 51,
    "deliverables": [
     "pr:635",
-    "pr:636"
+    "pr:636",
+    "verification:ops/reviews/live/local-links-636.md"
    ],
    "time_s": {
-    "tasks": 2829
+    "tasks": 3274
    },
-   "mark_utc": "2027-01-02T12:59:09Z",
-   "current": {
-    "what": "ACQ-2122",
-    "since_utc": "2027-01-02T12:58Z"
-   }
+   "mark_utc": "2027-01-02T13:06:34Z"
   },
   "monitor": {
    "last_utc": "2027-01-02T07:59Z"
