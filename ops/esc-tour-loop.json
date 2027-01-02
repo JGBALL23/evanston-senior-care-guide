@@ -56065,24 +56065,22 @@
    "utc": "2027-01-02T14:02Z",
    "since_utc": "2027-01-02T13:08Z",
    "stock_ready_start": 168,
-   "productive_min": 16,
+   "productive_min": 17,
    "deliverables": [
     "verdict:ACQ-2120",
     "pr:637",
     "verification:ops/reviews/live/parent-nursing-home-assisted-living-closing-illinois.md",
     "correction:0ed16e1 (PR #637)",
-    "publish_pr:629"
+    "publish_pr:629",
+    "project:PJ13 measure"
    ],
    "time_s": {
     "tasks": 2624,
     "stock: nothing found": 6,
-    "planning": 613
+    "planning": 613,
+    "projects": 47
    },
-   "mark_utc": "2027-01-02T14:02:03Z",
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2027-01-02T14:02Z"
-   }
+   "mark_utc": "2027-01-02T14:02:50Z"
   },
   "monitor": {
    "last_utc": "2027-01-02T07:59Z"
@@ -92207,7 +92205,7 @@
     "metric": "Pages of the site Bing shows for site:evanstonseniorcareguide.com (baseline 0, 10 Dec 2026); bingbot requests and bing.com or duckduckgo.com referrers in Netlify's 24-hour log.",
     "why": "10 Dec 2026: bing.com shows no page of the site for site: and 'There are no results' for the quoted name; 3 Dec 2026 (F380): DuckDuckGo 0 results for site: and absent from its top 10 for the two queries where Google ranks the guide 7.6 and 13.6; 27 Nov 2026 (F17): last IndexNow submission 18 Nov (33 URLs), main now has 87 sitemap URLs; the IndexNow key file is live (200, 10 Dec). The decision drafted on S10 on 27 Nov was never put in front of anyone.",
     "plan": "1 (10 Dec, done): the exact IndexNow submission of main's 87 sitemap URLs prepared for the supervising session (ops/proposals/indexnow-2026-12-10.md and .json) and the line put in tomorrow's package. 2 The supervising session submits (free, no account) and, if the owner agrees, adds the same step to the publish-after-merge task. 3 Read at +7 and +14 days after an accepted submission: Bing site: count, bingbot and Bing/DDG referrers. 4 Still 0 at +14 days: one ONLY YOU line for the Bing Webmaster Tools sign-in, then stop.",
-    "next_step": "At the first look after 2 Jan 2027: domain and two guide titles in the web index; a hit = won; none by 9 Jan with bingbot crawling = one ONLY YOU line (Bing Webmaster Tools sitemap, 5 min)",
+    "next_step": "Supervising session: a browser look at Bing site:evanstonseniorcareguide.com and two guide titles in its day block (cloud reads are refused); worker: none by 9 Jan with bingbot crawling = one ONLY YOU line",
     "kill_when": "14 days after an accepted IndexNow submission Bing still shows no page of the site: record it, one Webmaster Tools line for the owner, stop.",
     "stage": "measure",
     "priority": 2,
@@ -92250,11 +92248,17 @@
       "run": "cse_014eaiSbXzCWoejHYrktHVvX",
       "result": "26 Dec 14:0xZ: before writing the ONLY YOU line, read Netlify's request log (observability get-topk user_agents, site e25a95a5, window clamped to the last 24 hours, 25 Dec 14:0xZ to 26 Dec 14:0xZ): bingbot/2.0 made 31 requests, 0 errors. The project's own exception holds (\"unless a monitoring pass finds bingbot ... first\"): Bing is crawling without a sign-in, so no ONLY YOU line goes into the package (exhaust the tools first). The research web index (26 Dec) still returns no page of the site for the domain query, so crawl has not yet become index. Next: at the next Search-presence look after 2 Jan 2027, query the domain and two guide titles in the web index; a hit = won; still nothing by 9 Jan with bingbot still crawling = one ONLY YOU line then (Bing Webmaster Tools, sitemap submit, about 5 minutes).",
       "stage": "measure"
+     },
+     {
+      "utc": "2027-01-02T14:02Z",
+      "run": "cse_014eaiSc2XvufeTmPwnUPzYH",
+      "result": "2 Jan 2027 14:0xZ: first look after 2 Jan attempted from the cloud: Bing search (site:, quoted name, name plus topic) answers automated requests from this address with unrelated results (a site: query returned dropshipping pages), and DuckDuckGo's HTML endpoint answers with its anomaly page (HTTP 202, 0 results). Neither is a reading of the index, so no verdict. The look needs a person's browser: the supervising session in its day block (Bing site:evanstonseniorcareguide.com and two guide titles). The rule stands: none by 9 Jan with bingbot crawling = one ONLY YOU line (Bing Webmaster Tools sitemap, 5 min).",
+      "stage": "measure"
      }
     ],
     "lens": "local-seo",
-    "not_before_utc": "2027-01-02T15:00Z",
-    "updated_utc": "2026-12-26T14:02Z"
+    "not_before_utc": "2027-01-05T15:00Z",
+    "updated_utc": "2027-01-02T14:02Z"
    },
    {
     "name": "From a kind reply to a listing: offices that keep a residents' resource page",
