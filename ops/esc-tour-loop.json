@@ -843,24 +843,6 @@
    "found_utc": "2027-01-02T00:02Z"
   },
   {
-   "id": "ACQ-2118",
-   "task": "FOUR MORE TOWNS IN THE COMPARISON: NILES, PARK RIDGE, DES PLAINES, NORRIDGE. The State's lookup (type Assisted Living/Shared Housing, county Cook, all 12 pages, 111 entries, read 2 Jan 2027 05:10Z) shows there: Niles: 7000 N Newark Ave; Park Ridge: 510 N Greenwood Ave, 1725 Ballard Rd, 10 N Summit; Des Plaines: 1750 Elmhurst Rd, 1665 Oakton Place, 800 S River Rd (each twice: an old and a new name, so read which license is in force); Norridge: 4747 N Canfield Ave. The guide lists none of them. (1) Read each place's State record and its own site by the same two-reader rule and the same fields as data/help-places.json and data/town-records.json; include places licensed for sheltered care alone by the same rule. (2) Add them, and the four towns to TOWNS in netlify/functions/help-answer.mjs and to the towns on /help/. (3) Every sentence that says '17 towns' takes its number from TOWNS.length (21), in pages, answers, notes, PDF and tests. (4) Build their town and record pages with tools/build_towns.py, the price page, and tools/build_find_pages.mjs (memory care near Evanston; the Skokie page: add Niles to NEXT and drop the sentence that says these towns are not listed yet, except Chicago). Form, questions and their order stay as they are. No price without the page it is printed on. Draft pull request first with the data and its sources listed; the supervising session reads and merges. Never touch #439.",
-   "workstream": "acquisition",
-   "lane": "build",
-   "source": "followup",
-   "key": "four-more-towns-20270102",
-   "priority": 1,
-   "status": "ready",
-   "evidence": "Google shows the site for senior services in Skokie, Des Plaines and Niles at positions 8 to 35 (28 days to 31 Dec 2026), and no page lists a place there",
-   "expected_tour_acquisition_value": "High: families in these towns get an answer where today they get none.",
-   "impact": 4,
-   "confidence": 4,
-   "effort": 4,
-   "executor": "worker",
-   "done_when": "a pull request with the data read twice, the pages built and all suites green",
-   "found_utc": "2027-01-02T05:16Z"
-  },
-  {
    "id": "ACQ-2119",
    "task": "CHICAGO'S NORTH SIDE, A PAGE OF ITS OWN (after four-more-towns-20270102). The same State list shows these addresses on the north and northwest side: 5520 N Paulina St, 933 W Foster Ave, 908 W Argyle, 7262 W Peterson Ave, 6016-20 N Nina Ave, 7432 W Talcott, 4239 N Oak Park Ave, 4715 W Irving Park Rd, 4021 W Belmont, 3535 N Ashland Ave, 3121 N Sheridan Rd, 2960 N Lake Shore Dr, 2710 N Clark St (several twice: an old and a new name). Read each record and own site by the same two-reader rule into a data file of its own (data/chicago-north-places.json), and build one page /senior-living-chicago-north-side/ with tools/build_find_pages.mjs's card (starting price printed, phone, State record facts), alphabetical by neighborhood street order not needed: alphabetical by name. /help/ stays as it is: the page says plainly that the personal list covers the towns north of the city, and links it. Draft pull request with sources; the supervising session reads and merges. Never touch #439.",
    "workstream": "acquisition",
@@ -54781,6 +54763,40 @@
    "lesson": "A venue joined by the operator can have no text in growth.json: check new venue ids against the ready texts after each operator block.",
    "done_utc": "2027-01-02T02:16Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-2118",
+   "task": "FOUR MORE TOWNS IN THE COMPARISON: NILES, PARK RIDGE, DES PLAINES, NORRIDGE. The State's lookup (type Assisted Living/Shared Housing, county Cook, all 12 pages, 111 entries, read 2 Jan 2027 05:10Z) shows there: Niles: 7000 N Newark Ave; Park Ridge: 510 N Greenwood Ave, 1725 Ballard Rd, 10 N Summit; Des Plaines: 1750 Elmhurst Rd, 1665 Oakton Place, 800 S River Rd (each twice: an old and a new name, so read which license is in force); Norridge: 4747 N Canfield Ave. The guide lists none of them. (1) Read each place's State record and its own site by the same two-reader rule and the same fields as data/help-places.json and data/town-records.json; include places licensed for sheltered care alone by the same rule. (2) Add them, and the four towns to TOWNS in netlify/functions/help-answer.mjs and to the towns on /help/. (3) Every sentence that says '17 towns' takes its number from TOWNS.length (21), in pages, answers, notes, PDF and tests. (4) Build their town and record pages with tools/build_towns.py, the price page, and tools/build_find_pages.mjs (memory care near Evanston; the Skokie page: add Niles to NEXT and drop the sentence that says these towns are not listed yet, except Chicago). Form, questions and their order stay as they are. No price without the page it is printed on. Draft pull request first with the data and its sources listed; the supervising session reads and merges. Never touch #439.",
+   "workstream": "acquisition",
+   "lane": "build",
+   "source": "followup",
+   "key": "four-more-towns-20270102",
+   "priority": 1,
+   "status": "done",
+   "evidence": "Google shows the site for senior services in Skokie, Des Plaines and Niles at positions 8 to 35 (28 days to 31 Dec 2026), and no page lists a place there",
+   "expected_tour_acquisition_value": "High: families in these towns get an answer where today they get none.",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 4,
+   "executor": "worker",
+   "done_when": "a pull request with the data read twice, the pages built and all suites green",
+   "found_utc": "2027-01-02T05:16Z",
+   "result": "Draft PR #635 (branch claude/four-more-towns-20270102, commit ef5a58a): 7 licensed assisted living places in Des Plaines (2), Niles (1), Norridge (1) and Park Ridge (3), each State record and own site read on 2 Jan 2027 by two readers (the worker and independent reader agents; every field agreed). Town pages and record pages built; TOWNS is 21 and every count of towns comes from TOWNS.length; Skokie page lists Niles as a neighbour and names only Chicago as not listed. Asbury Court held out: its assisted living entry shows 'Inactive - CHOW' and no current entry was found. Sheltered-care-only places in the four towns were not found in this pass. Four test assertions changed with dated comments (listed under Tests changed). Suites: check-guides 14750/0, test.js 862/862, find_help 124/0, help_compare 9/0, guide_ref_carry 32/0, simple_first 387/387.",
+   "verdicts": {
+    "asbury-court": "WATCH: reopen when the lookup shows an active assisted living entry at 1750 Elmhurst Rd"
+   },
+   "sources": [
+    "https://llcs.dph.illinois.gov/s/facility-lookup",
+    "https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+    "each place's own site, listed in the PR"
+   ],
+   "lesson": "A State entry can carry an active license row while its Facility Status says Inactive - CHOW: read the status line, not only the license tab.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "635"
+   },
+   "done_utc": "2027-01-02T12:53Z",
+   "minutes": 42
   }
  ],
  "blocked": [],
@@ -54791,7 +54807,7 @@
   "picked": "none (monitor only)",
   "why": "Worked: night-watch monitor (site 4/4 ok, 0 tour requests, 0 new help requests besides the owner's marked test, #630/#631 merged and live); stopped: time (operating window closed); resume: window opens 2027-01-02T12:00Z"
  },
- "last_verified_action": "ACQ-2117 done 2027-01-02T02:16Z: Two group texts ready for the operator (status hold until the owner is admitted) in ops/growth.json and ops/proposals/group-texts-new-venues-2027-01-01.md: fb-…",
+ "last_verified_action": "ACQ-2118 done 2027-01-02T12:53Z: Draft PR #635 (branch claude/four-more-towns-20270102, commit ef5a58a): 7 licensed assisted living places in Des Plaines (2), Niles (1), Norridge (1) and Park …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55927,9 +55943,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeN3EroBh6cdJ5nf3U",
-   "utc": "2027-01-02T12:12Z",
+   "utc": "2027-01-02T12:53Z",
    "since_utc": "2027-01-02T12:12Z",
-   "stock_ready_start": 168
+   "stock_ready_start": 168,
+   "productive_min": 42,
+   "deliverables": [
+    "pr:635"
+   ],
+   "time_s": {
+    "tasks": 2509
+   },
+   "mark_utc": "2027-01-02T12:53:49Z"
   },
   "monitor": {
    "last_utc": "2027-01-02T07:59Z"
@@ -71563,9 +71587,10 @@
      518,
      560,
      617,
-     621
+     621,
+     635
     ],
-    "owner_open": 21,
+    "owner_open": 22,
     "cooldown_until_utc": "",
     "last_planned_utc": "2027-01-02T00:02Z",
     "last_plan_result": "Looked at DEMAND.md Open (2 worker topics, both open for more than 30 hours) and the Search Console read of 30 Dec. Responsible-party contract topic: not built, because it is close to a duplicate of the live guide illinois-nursing-home-responsible-party, which has had an assisted living section sin…",
