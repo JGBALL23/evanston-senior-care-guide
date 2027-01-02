@@ -20475,7 +20475,8 @@ GUIDES = [
         "bridge": ("The notice tells you how long you have; it does not tell you "
                    "what level of care your parent needs in the next place, and "
                    "that is worth knowing before you start visiting."),
-        "reviewed": "2026-12-11",
+        "reviewed": "2027-01-02",
+        "listed": "2026-12-11",
         "figures_except": ("the rules on a sale, a conversion and a probationary "
                            "license, read from 77 Ill. Adm. Code 295.1010 and 295.800 and "
                            "210 ILCS 45/3-112, 45/2-104.1 and 9/145 on 24 December 2026"),
@@ -20545,13 +20546,13 @@ GUIDES = [
                 "Department, to the Office of State Long Term Care Ombudsman, to "
                 "any resident who must be transferred or discharged, to the "
                 "resident's representative, and to a member of the resident's "
-                "family, where practicable.&rdquo; For assisted living, it "
-                "&ldquo;shall be given to the Department, to any resident who must "
-                "have their residency terminated, the resident's representative, "
-                "and to a member of the resident's family, where "
-                "practicable.&rdquo; From 1 January 2027, Public Act 104-0509 adds "
-                "the Office of the State Long Term Care Ombudsman to that list for "
-                "assisted living too.</p>",
+                "family, where practicable.&rdquo; For assisted living, since 1 "
+                "January 2027 (Public Act 104-0509), it &ldquo;shall be given to "
+                "the Department, to the Office of the State Long Term Care "
+                "Ombudsman, to any resident who must have their residency "
+                "terminated, the resident's representative, and to a member of the "
+                "resident's family, where practicable.&rdquo; Before that date the "
+                "Ombudsman was not on the assisted living list.</p>",
                 "<p>Both laws say the same about its contents: the notice "
                 "&ldquo;shall state the proposed date of closing and the reason for "
                 "closing.&rdquo; If you are your parent&rsquo;s representative and "
@@ -20677,9 +20678,10 @@ GUIDES = [
                 "received&rdquo;, and visits the home &ldquo;not more than 48 hours "
                 "after notification of closure&rdquo;, with an exception when the "
                 "notice comes on a Friday. A nursing home must send its notice to "
-                "the State Long Term Care Ombudsman; an assisted living does not "
-                "have to until 1 January 2027, so your call may be how the "
-                "ombudsman learns of the closing.</p>",
+                "the State Long Term Care Ombudsman, and since 1 January 2027 an "
+                "assisted living must too. Call on the first day anyway: those "
+                "24 and 48 hours run from when the program has notice, and your "
+                "call is notice about your own parent.</p>",
                 "<p>On that visit, the manual says, the ombudsman tries to see "
                 "every resident to discuss their rights during a closure, and it "
                 "gives as an example the &ldquo;right to choose a new facility and "
