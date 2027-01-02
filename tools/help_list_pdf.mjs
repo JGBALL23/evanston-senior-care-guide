@@ -51,7 +51,7 @@ export function request(codes) {
   const keys = ["care", "towns", "when", "budget", "pay", "followUp"];
   if (!r || typeof r !== "object" || Object.keys(r).some((k) => !keys.includes(k))) throw new Error("the codes hold a field the form does not have");
   if (!CARE[r.care] || !WHEN[r.when] || !(r.budget in BUDGET)) throw new Error("care, when or budget is not one of the form's choices");
-  if (!Array.isArray(r.towns) || !r.towns.length || r.towns.some((t) => !TOWNS.includes(t))) throw new Error("a town is not one of the 17");
+  if (!Array.isArray(r.towns) || !r.towns.length || r.towns.some((t) => !TOWNS.includes(t))) throw new Error(`a town is not one of the ${TOWNS.length}`);
   if (!Array.isArray(r.pay) || !r.pay.length || r.pay.some((p) => !PAY.includes(p))) throw new Error("a way of paying is not one of the form's choices");
   return { care: r.care, towns: [...new Set(r.towns)].sort(), when: r.when, budget: r.budget, pay: [...new Set(r.pay)].sort(), followUp: !!r.followUp };
 }
@@ -99,7 +99,7 @@ export function html(b, opt = {}) {
   const kind = req.care === "unsure" ? "" : CARE[req.care], k = kind ? kind + " " : "";
   const kindTitle = req.care === "memory" ? "Memory care" : req.care === "assisted" ? "Assisted living" : "Assisted living and memory care";
   const towns = [...new Set(req.towns)].sort(), all = towns.length === TOWNS.length, pt = b.placeTowns;
-  const reqLine = [CARE[req.care], all ? "all 17 towns" : towns.length <= 3 ? join(towns) : `${towns.length} towns`, WHEN[req.when], BUDGET[req.budget]].filter(Boolean).join(" · ");
+  const reqLine = [CARE[req.care], all ? `all ${TOWNS.length} towns` : towns.length <= 3 ? join(towns) : `${towns.length} towns`, WHEN[req.when], BUDGET[req.budget]].filter(Boolean).join(" · ");
   const cells = rows(b), posted = cells.filter((c) => c.posted).length, band = BUDGET[req.budget];
   const lakeForest = listed.some((p) => rec(p.name).same_operator);
   const disc = b.fine.find((t) => /^Disclosure:/.test(t)) || "", dflt = b.fine.find((t) => /independent educational resource/.test(t)) || "";
@@ -127,7 +127,7 @@ export function html(b, opt = {}) {
     P.push(`<h1>${esc(kindTitle)}: what the State's record shows</h1>`);
     P.push(`<p class="for">Your request: ${esc(reqLine)}</p>`);
     const others = TOWNS.filter((t) => !req.towns.includes(t) && PLACES.some((p) => p.town === t && fits(p, req.care)));
-    P.push(`<div class="call"><b>${esc((secs[0].lines[0].match(/The State's record shows no .+? there\./) || [secs[0].lines[0]])[0].replace(/ there\.$/, ` in ${all ? "the 17 towns this guide covers" : join(towns)}.`))}</b>${others.length ? `<span>Towns where the record does show them, in alphabetical order among the 17 this guide covers: ${esc(join(others))}.</span>` : ""}</div>`);
+    P.push(`<div class="call"><b>${esc((secs[0].lines[0].match(/The State's record shows no .+? there\./) || [secs[0].lines[0]])[0].replace(/ there\.$/, ` in ${all ? `the ${TOWNS.length} towns this guide covers` : join(towns)}.`))}</b>${others.length ? `<span>Towns where the record does show them, in alphabetical order among the ${TOWNS.length} this guide covers: ${esc(join(others))}.</span>` : ""}</div>`);
     P.push(`<div class="offer"><b>${esc(OFFER)}</b><span>${esc(OFFER_LIST)}</span></div>`);
     P.push(`<p class="foot">${discHtml} ${esc(dflt)}</p>`);
   }

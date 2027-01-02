@@ -128,7 +128,7 @@ def price_section(name, help_places, printed):
     <p class="kind__intro">This page shows no figure for it (see the disclosure above). Its own site is the place to read its prices.</p>
     <p class="kind__note">%s <a href="/senior-living-prices/">The starting price every place near Evanston prints</a></p>
     <p class="place__acts"><a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>Its own site <span aria-hidden="true">&#8599;</span></a>%s</p>
-    <p class="kind__intro"><a href="/help/">See every licensed place that fits, in 17 towns</a></p>
+    <p class="kind__intro"><a href="/help/">See every licensed place that fits, in @@TOWN_COUNT@@ towns</a></p>
   </section>""" % (NOT_TOTAL, (p.get("price") or {}).get("url") or p["contact"],
                     ('\n      <a class="place__go" href="%s" target="_blank" rel="noopener" data-own-site>Its independent living floor plans '
                      'and pricing page <span aria-hidden="true">&#8599;</span></a>' % printed["independent"][name]["url"])
@@ -178,14 +178,17 @@ def price_section(name, help_places, printed):
     <p class="kind__intro">%s</p>
     <p class="kind__note">%s%s %s <a href="/senior-living-prices/">The starting price every place near Evanston prints</a></p>
     <p class="place__acts">%s</p>
-    <p class="kind__intro"><a href="/help/">See every licensed place that fits, in 17 towns</a></p>
+    <p class="kind__intro"><a href="/help/">See every licensed place that fits, in @@TOWN_COUNT@@ towns</a></p>
   </section>""" % ("<br />\n      ".join("%s: %s" % (k, esc(v)) for k, v in lines),
                    ("Starting prices as its own site prints them, read %s." % read) if pages else ("Looked for on %s." % read),
                    " Its page does not say &ldquo;a month&rdquo;." if month else "", NOT_TOTAL, links)
 
 
 def build_one(p, c, d, others, nav, price="", title=None, desc_more=""):
-    read = d["read"]
+    read = dict(d["read"])
+    # 2 Jan 2027 (ESCG worker ACQ-2118): a place read on another day than the file's other places carries its own
+    # dates in read_dates, and its page says that day.
+    read.update(p.get("read_dates") or {})
     name = c["name"]
     slug = "%s/%s" % (hub.SLUG, p["slug"])
     # title and desc_more are given only by build() below, for the Evanston pages. tools/build_towns.py (draft #591)
@@ -495,7 +498,7 @@ def build():
                      "desc_more": ", and the starting price its own site prints" if priced else ""}
         io.open(out, "w", encoding="utf-8", newline="\n").write(build_one(p, c, d, others, nav,
                                                                             price_section(name, help_places, printed),
-                                                                            **extra))
+                                                                            **extra).replace(hub.TOWNS_MARK, str(hub.TOWN_COUNT)))
         print("wrote", out)
 
 

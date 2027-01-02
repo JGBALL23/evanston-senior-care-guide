@@ -21,6 +21,15 @@ import build_records as br
 DATA = os.path.join("data", "town-records.json")
 
 
+def town_read(recs, d):
+    """2 Jan 2027 (ESCG worker ACQ-2118): the day the town's records were read; the file's day unless every place of
+    the town carries its own (read_dates), and never a mix."""
+    days = {(r.get("read_dates") or {}).get("idph", d["read"]["idph"]) for r in recs}
+    if len(days) != 1:
+        raise SystemExit("the records of one town were read on different days: %s" % sorted(days))
+    return days.pop()
+
+
 def town_slug(town):
     return "senior-living-" + re.sub(r"[^a-z0-9]+", "-", town.lower()).strip("-")
 
@@ -139,8 +148,8 @@ def town_page(town, recs, help_places, shell, d):
 
   <section class="kind" id="help" aria-labelledby="help-h">
     <h2 class="kind__h" id="help-h">Choosing between them</h2>
-    <p class="kind__intro">The request for help lists every licensed place in 17 towns that fits the kind of care, the town and the budget you give, with the starting price each prints.</p>
-    <p class="place__acts"><a class="place__go" href="/help/">See every licensed place that fits, in 17 towns</a></p>
+    <p class="kind__intro">The request for help lists every licensed place in @@TOWN_COUNT@@ towns that fits the kind of care, the town and the budget you give, with the starting price each prints.</p>
+    <p class="place__acts"><a class="place__go" href="/help/">See every licensed place that fits, in @@TOWN_COUNT@@ towns</a></p>
   </section>
 
   <section class="res__block">
@@ -151,7 +160,7 @@ def town_page(town, recs, help_places, shell, d):
     <p class="visit__fine">Records change; the State&rsquo;s lookup is always the current one. A place is not judged, scored or recommended here. If something is wrong or out of date, write to <a href="mailto:hello@evanstonseniorcareguide.com">hello@evanstonseniorcareguide.com</a>. Educational information, not medical, legal or financial advice.</p>
   </section>
   </div>
-</main>""" % {"town": town, "count": "one place" if n == 1 else "%d places" % n, "read": d["read"]["idph"],
+</main>""" % {"town": town, "count": "one place" if n == 1 else "%d places" % n, "read": town_read(recs, d),
              "cards": cards, "not_total": br.NOT_TOTAL, "lookup": br.LOOKUP}
     url = "%s/%s/" % (hub.SITE, ts)
     plain = lambda t: t.replace("&rsquo;", "'")
@@ -189,13 +198,13 @@ def pages():
             continue
         ts, h = town_page(town, recs, help_places, shell, d)
         out[os.path.join(ts, "index.html")] = h
-    return out
+    return {k: v.replace(hub.TOWNS_MARK, str(hub.TOWN_COUNT)) for k, v in out.items()}
 
 
 def build():
     for path, h in pages().items():
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        io.open(path, "w", encoding="utf-8", newline="\n").write(h)
+        io.open(path, "w", encoding="utf-8", newline="\n").write(h.replace(hub.TOWNS_MARK, str(hub.TOWN_COUNT)))
         print("wrote", path)
 
 

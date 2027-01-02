@@ -112,14 +112,14 @@ ul { margin: 0; padding-left: 12pt; } li { margin: 0 0 1pt; }
 <table>
 ${rows}
 </table>
-<p class="lead" style="margin-top:4pt">The other ${SILENT} licensed places in the 17 towns this guide covers print no price for assisted living or memory care, and none without naming the kind. They are named, with the page each was looked for on, at evanstonseniorcareguide.com/senior-living-prices.</p>
+<p class="lead" style="margin-top:4pt">The other ${SILENT} licensed places in the ${TOWNS.length} towns this guide covers print no price for assisted living or memory care, and none without naming the kind. They are named, with the page each was looked for on, at evanstonseniorcareguide.com/senior-living-prices.</p>
 <h2>FROM A STARTING PRICE TO THE TOTAL COST</h2>
 <ul>${ASK.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
 <p>${esc(TOTAL_LINE)}</p>
 <div class="foot">
   ${qrSvg(HELP_URL)}
   <div><a class="site" href="${HELP_URL}">evanstonseniorcareguide.com/help</a><br>
-  Every licensed place in 17 towns that fits the kind of care, the town and the monthly range a family gives, with the State&rsquo;s record and the starting price each prints. Free.<br>
+  Every licensed place in ${TOWNS.length} towns that fits the kind of care, the town and the monthly range a family gives, with the State&rsquo;s record and the starting price each prints. Free.<br>
   <b>Checked on</b> ${CHECKED}. <b>Good through</b> ${GOOD_THROUGH}: prices change without notice; ask for the next sheet.<br>
   ${esc(DISCLOSURE)} Educational only, not medical, legal or financial advice.</div>
 </div>

@@ -20,7 +20,9 @@ const L = await import(join(ROOT, "tools/help_list_pdf.mjs"));
 let pass = 0, fail = 0;
 function check(name, ok, detail = "") { ok ? pass++ : fail++; console.log(`${ok ? "PASS" : "FAIL"}  ${name.padEnd(74)} ${ok ? "" : detail}`); }
 
-const day = PLACES[0].read;
+/* 2 Jan 2027 (ESCG worker ACQ-2118): the newest day an entry was read, not the first entry's: the entries of Des Plaines,
+   Niles, Norridge and Park Ridge were read on another day than the others, and a day before their read is no "today". */
+const day = [...new Set(PLACES.map((p) => p.read))].sort().pop();
 const T = PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] }));
 const KEYS = Object.keys(C.POINTS);
 const sets = [];

@@ -43,7 +43,9 @@ check("a price names the page it was read on, and is a number a month", PLACES.e
 check("no entry holds a person's name or a mail address", !/administrator|@|\bMr\b|\bMrs\b|\bDr\./i.test(JSON.stringify(PLACES)));
 
 /* ---- 2. THE ANSWER ---- */
-const day = PLACES[0].read;
+/* 2 Jan 2027 (ESCG worker ACQ-2118): the newest day an entry was read, not the first entry's: the entries of Des Plaines,
+   Niles, Norridge and Park Ridge were read on another day than the others, and a day before their read is no "today". */
+const day = [...new Set(PLACES.map((p) => p.read))].sort().pop();
 const two = PLACES.map((p) => ({ ...p, read_by: ["a", "b"], own_site_by: ["a", "b"], ltc_by: ["a", "b"] }));
 const base = { care: "assisted", towns: ["Evanston", "Glenview", "Wilmette"], when: "soon", budget: "5to7", pay: ["own"] };
 const an = (over = {}, places = two, today = day) => A.answer(places, { ...base, ...over }, today);
@@ -128,7 +130,10 @@ check("one reading only, of the record, of a place's own site or of its campus r
 check("a record older than 31 days: no answer", /was read/.test(stops(() => an({}, two, new Date(Date.parse(day) + 32 * 864e5).toISOString().slice(0, 10)))));
 {
   const gone = an({}, two.map((p) => (p.town === "Glenview" ? { ...p, license: { ...p.license, to: new Date(Date.parse(day) + 864e5).toISOString().slice(0, 10) } } : p)), new Date(Date.parse(day) + 5 * 864e5).toISOString().slice(0, 10));
-  check("a license whose last day has passed is shown as the record of its day", (gone.text.match(/That is the record as read on [A-Z][a-z]+ \d+, \d{4}: ask for the license that applies now/g) || []).length === two.filter((p) => p.town === "Glenview" && !p.license_next && gone.text.includes(p.name + "\n")).length && !/That is the record as read/.test(an().text));
+  check("a license whose last day has passed is shown as the record of its day", (gone.text.match(/That is the record as read on [A-Z][a-z]+ \d+, \d{4}: ask for the license that applies now/g) || []).length === two.filter((p) => p.town === "Glenview" && !p.license_next && gone.text.includes(p.name + "\n")).length && ((x) => (x.text.match(/That is the record as read on/g) || []).length
+    /* 2 Jan 2027 (ESCG worker ACQ-2118): on the newest read day a license on the record may already have ended (Arbor
+       Terrace Glenview's, 29 Dec 2026); the answer marks exactly those, and no other. */
+    === two.filter((p) => base.towns.includes(p.town) && !p.license_next && p.license.to < day && x.text.includes(p.name + "\n")).length)(an()));
   const line = "Lake Forest Place and Westminster Place have the same operator.";
   check("an answer with the operator's other place says so, on the page too", !an().text.includes(line) && ((x) => x.text.split(line).length === 2 && A.toHtml(A.onPage(x.secs), false, true).includes(line))(an({ care: "unsure", towns: ["Lake Forest"] })));
 }

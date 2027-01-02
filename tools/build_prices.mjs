@@ -56,7 +56,8 @@ const all = PLACES.map((p) => {
 all.sort((a, b) => (a.town + "|" + sortKey(a.name) < b.town + "|" + sortKey(b.name) ? -1 : 1));
 
 
-const read = words(IND.read), range = (xs) => `from ${usd(Math.min(...xs))} to ${usd(Math.max(...xs))}`;
+/* 2 Jan 2027 (ESCG worker ACQ-2118): the entries were read on more than one day; the page names each day. */
+const read = join([...new Set(all.map((p) => p.read))].sort().map(words)), range = (xs) => `from ${usd(Math.min(...xs))} to ${usd(Math.max(...xs))}`;
 const kind = (k) => { const o = all.filter((p) => p[k] !== false), y = o.map((p) => p[k]).filter(Boolean); return { of: o.length, n: y.length, range: range(y) }; };
 const A = kind("assisted"), M = kind("memory");
 const shown = (p) => p.name !== NO_FIGURE;
