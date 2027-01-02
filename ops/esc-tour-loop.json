@@ -821,6 +821,26 @@
    "found_utc": "2026-12-31T10:00Z",
    "blocked_reason": "A DECISION FOR WHOEVER WROTE THE RULE (supervising session): the rule assumes the short form keeps the note within 92 words, and in about half the requests it covers it does not. The independent reader (ops/reviews/help-note-medicaid-with-own-funds.md) counted 50,208 notes with Medicaid plus own funds and a range: 25,144 take the new form exactly (example G word for word, 87 words; no defect, no named place of the same operator, summaries correct); 25,064 would run 93 to 114 words (11,768 of them at 93; 2,704 would name a place), and commit 3e4cbf1 sends them the earlier Medicaid-first form unchanged. Medicaid alone and every other way of paying: 0 differences from before over 279,360 requests each. Choose what gives way: (a) the 92-word limit for this form (e.g. 115), (b) a shorter finding wording, or (c) keep the fallback as it is. Until then #621 carries the commit as it stands (safe: the fallback is today's form).",
    "result": "Ported to the generator on the branch of PR #621 (commit 3e4cbf1): mixed form after the ordinary finding, MEDICAID_TOO sentence, Medicaid question, short acknowledgment, up to 92 words; example G added to the proposal (ops/proposals/help-note-v3-2026-12-30.md) and its reference file, and as a word-for-word test. Tests: test_find_help 129/0, test.js 862/862, check-guides 14740/0, test_help_compare 9/0. Reader (agent, fresh context): Reopened, because 49.9% of the covered notes fall back to the old form; decision above."
+  },
+  {
+   "id": "ACQ-2115",
+   "task": "BUILD the open DEMAND.md topic 'does the house keep the senior homestead exemption and the assessment freeze while a parent lives in assisted living or a nursing home (Cook County)' once drafts can cite its sources. The answer is in the statute: 35 ILCS 200/15-170(c) and 15-172. Both were read 2 Jan 2027 00:3xZ through ops/tools/ilga.sh (ftp.ilga.gov, full TLS). The exemption continues after the qualifying person becomes a resident of a facility licensed under the Assisted Living and Shared Housing Act or the Nursing Home Care Act, provided the home stays occupied by a spouse (15-170: a spouse 65 or older) or stays unoccupied and still owned. The Department of Revenue's Property Tax Relief page (tax.illinois.gov, 200) gives the freeze income limit ($75,000 for taxable year 2026) and the annual PTAX-340 filing, and says Cook County needs an annual application with the Assessor. That page does not state the facility rule. BLOCKER: check-guides.js on drafts has no ilga.gov and no cookcountyassessoril.gov in PRIMARY_HOSTS, while main has both (drafts' gate is behind main). cookcountyassessoril.gov also answers 403 to this environment. The worker may not edit gates on drafts.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:homestead-exemption-facility-move-cook",
+   "priority": 2,
+   "status": "blocked",
+   "evidence": "DEMAND.md ## Open line of 25 Dec 2026 (search autocomplete); statute read 2 Jan 2027; drafts check-guides.js PRIMARY_HOSTS compared with main's on 2 Jan 2027",
+   "expected_tour_acquisition_value": "A decision-stage page for families moving a parent into assisted living: a money question asked at the time of the move, with a bridge to the price page.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the page is built on drafts under ROUTINE.md with the statute cited, all five checks green, and a review task added; or a verdict that the sources still cannot be cited",
+   "blocked_reason": "drafts' citation gate lacks ilga.gov and cookcountyassessoril.gov (main has both); syncing the gate is the supervising session's or the owner's step, not the worker's",
+   "score": 4.0,
+   "found_utc": "2027-01-02T00:02Z"
   }
  ],
  "completed": [
@@ -55778,7 +55798,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeJ8MJfD7uYUeRqBSR",
-   "utc": "2027-01-01T23:59Z",
+   "utc": "2027-01-02T00:02Z",
    "since_utc": "2027-01-01T23:52Z",
    "stock_ready_start": 168,
    "productive_min": 7,
@@ -55787,9 +55807,9 @@
    ],
    "time_s": {
     "tasks": 337,
-    "planning": 131
+    "planning": 296
    },
-   "mark_utc": "2027-01-01T23:59:48Z"
+   "mark_utc": "2027-01-02T00:02:33Z"
   },
   "monitor": {
    "last_utc": "2027-01-01T21:14Z"
@@ -71260,10 +71280,10 @@
     ],
     "owner_open": 22,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T19:54Z",
-    "last_plan_result": "31 Dec 20:0xZ: records unchanged since 19:51Z; build lane last planned 01:46Z with 4 live tasks and 4 unshipped PRs (518,560,617,621). Publish-ready review packets checked against a fresh clone of main: the not-on-main ones are PR packets already in the package or held (e.g. #546 front door), no ne…",
+    "last_planned_utc": "2027-01-02T00:02Z",
+    "last_plan_result": "Looked at DEMAND.md Open (2 worker topics, both open for more than 30 hours) and the Search Console read of 30 Dec. Responsible-party contract topic: not built, because it is close to a duplicate of the live guide illinois-nursing-home-responsible-party, which has had an assisted living section sin…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSdNVFaCqx5LoreSAEj"
+    "last_plan_run": "cse_014eaiSeJ8MJfD7uYUeRqBSR"
    },
    {
     "id": "publish",
@@ -71299,9 +71319,9 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-31T20:59Z",
-    "last_plan_result": "Same read: Evanston queries (assisted living cost evanston il 56, dementia care evanston il 43, memory care evanston il 38, memory care facility evanston il 30; positions 65-85) are answered by live pages (/assisted-living-evanston/, memory-care-evanston, the Evanston directory live since 28 Dec); …",
-    "last_plan_run": "cse_014eaiSf92SGvdtT6FXs8ucT"
+    "last_planned_utc": "2027-01-02T00:02Z",
+    "last_plan_result": "DEMAND.md Open already holds 2 worker topics. Among the Search Console queries of 30 Dec, those with impressions map to existing guides or open plays (Medicare/payer pages: PAYER-PAGES; Evanston memory care and cost searches: ACQ-1842 and the price page live since 29 Dec; responsible party: live gu…",
+    "last_plan_run": "cse_014eaiSeJ8MJfD7uYUeRqBSR"
    },
    {
     "id": "search",
@@ -71857,6 +71877,8 @@
    }
   ],
   "log": [
+   "2027-01-02T00:02Z demand +0: DEMAND.md Open already holds 2 worker topics. Among the Search Console queries of 30 Dec, those with impressions map to existing guides or open plays (Medicare…",
+   "2027-01-02T00:02Z build +1: Looked at DEMAND.md Open (2 worker topics, both open for more than 30 hours) and the Search Console read of 30 Dec. Responsible-party contract topic: not built…",
    "2027-01-01T16:34Z distribution +0: 1 Jan 16:5xZ: new evidence is the PJ03 +24 h read (24 help views, 0 starts; Reels and resident-group posts view, the Rogers Park group post of 30 Dec started a…",
    "2027-01-01T16:34Z search +0: 1 Jan 16:5xZ: lanes ranked by outcomes 28d (search 73, distribution 38, partnerships 11). Search was planned 14:23Z today on the same Search Console read (30 D…",
    "2027-01-01T14:23Z technical +0: 1 Jan: 226 sitemap URLs and 247 internal links answer 200; every suite passes on main plus package #626; the accuracy PR #625 is in the package. The optional E…",
@@ -71894,9 +71916,7 @@
    "2026-12-30T17:06Z build +0: 30 Dec 17:2xZ: ranked by the private row's test (brings a choosing family to /help/ this month). Candidates: build order 4 pages (dupe: ACQ-1926, resumes 19:00…",
    "2026-12-30T17:06Z publish +0: 30 Dec 17:2xZ: compared drafts _dist/guides (190 slugs) with main (189): the one drafts-only page is licensed-assisted-living-near-evanston-idph-list (packet p…",
    "2026-12-30T16:56Z conversion +0: Read Netlify for the 24 h to 30 Dec 16:5xZ: the fb-esn-1229 arrivals walk through /help/ (view 3, started 2, email 2, tried 2, saved 2 beacons), which is the r…",
-   "2026-12-30T16:56Z search +0: Looked at the launch payload's Search Console read (period 23 Nov to 20 Dec, read 23 Dec). It is older than the read on record (to 22 Dec, read 24 Dec), so it …",
-   "2026-12-30T16:17Z conversion +1: 30 Dec 16:3xZ: read private row reck8tWqMN0nMi82m and ACQ-2059's lesson (one assessment path, 390 px only); passed: the remaining assessment paths, /help/ and …",
-   "2026-12-30T15:14Z distribution +0: 30 Dec 15:5xZ: read the lane's 20 map items and channel_yield, and ledger FB-LINK-POSTS (exhausted-market; posts already stocked day by day to 5 Jan), D13 (pos…"
+   "2026-12-30T16:56Z search +0: Looked at the launch payload's Search Console read (period 23 Nov to 20 Dec, read 23 Dec). It is older than the read on record (to 22 Dec, read 24 Dec), so it …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -97606,12 +97626,12 @@
    ]
   },
   "evidence": {
-   "fp": "3c97d9f47c83",
+   "fp": "d879cad9c495",
    "parts": {
     ".gitignore": "d3c76a862349",
     "GOVERNANCE.md": "d2f7ab731555",
     "GROWTH-LOOP.md": "7ed58845749c",
-    "cloud.json": "99e80d7dbc33",
+    "cloud.json": "cc13a9184ff6",
     "decisions_evidence.json": "79d8dffe84ad",
     "experiments.md": "c7400088375a",
     "growth.json": "f3f6a938838d",
@@ -97619,7 +97639,7 @@
     "loopctl.py": "10de7d5c4bad",
     "public.json": "d4c92c99432a",
     "quotecheck.py": "8fc5ea43856f",
-    "state.json": "dbbd216cfcb2",
+    "state.json": "417afc2690ff",
     "tag_ledger.json": "8eefcc23df48",
     "certs": "945a536720c1",
     "improve": "3fd7c5784a09",
@@ -97634,7 +97654,7 @@
     "loop:authority": "868619265df8",
     "loop:baseline": "b454b83d656e",
     "loop:blocked": "97d170e1550e",
-    "loop:completed": "a0aef38f5e0e",
+    "loop:completed": "e966b7231f36",
     "loop:controller/addenda": "e91b1016b517",
     "loop:controller/idle_after_nothing_min": "cae91e45aed8",
     "loop:controller/migrated_from": "a8c11ef3116b",
@@ -97645,11 +97665,11 @@
     "loop:controller/system": "fcccbce5461e",
     "loop:hourly_backlog_policy": "54c3b6016707",
     "loop:last_stop": "88b4447b44f9",
-    "loop:last_verified_action": "889900d7aba4",
+    "loop:last_verified_action": "690dadb5511d",
     "loop:next_work_source": "bde006aa3a8b",
     "loop:objective": "af5410ce28df",
     "loop:opportunity_map": "30f7d86c83b5",
-    "loop:owner_decisions": "68f1a78d2ff9",
+    "loop:owner_decisions": "2f35bb85bcf0",
     "loop:owner_review_needed": "11dde33e7497",
     "loop:planner/added_utc": "0892dbdf040a",
     "loop:planner/angles": "9bab8adac6d4",
@@ -97671,7 +97691,7 @@
     "loop:planner/idle_wake_floor_minutes": "b6589fc6ab0d",
     "loop:planner/improve": "518fcad33d7c",
     "loop:planner/investigation": "93dbabc0757d",
-    "loop:planner/lanes": "338d8b5bf86f",
+    "loop:planner/lanes": "a92b5694c28e",
     "loop:planner/learn_hours_per_day": "1574bddb75c7",
     "loop:planner/low_water": "77de68daecd8",
     "loop:planner/make_ops_about": "f10abcfe62a3",
@@ -97689,7 +97709,7 @@
     "loop:planner/unshipped": "4b885acefc19",
     "loop:planner/version": "e6e872017fcf",
     "loop:planner/why": "e989f4e4308c",
-    "loop:queue": "2bbd3c9448ca",
+    "loop:queue": "6d69be314170",
     "loop:safety": "bcc02034f26e",
     "loop:schema_version": "356a192b7913",
     "loop:status": "98a575afc32f",
@@ -97698,48 +97718,21 @@
     "loop:timestamp_corrections": "c4217d0d55cb",
     "loop:trigger": "5a516a647f10"
    },
-   "since_utc": "2027-01-01T21:16Z",
+   "since_utc": "2027-01-02T00:02Z",
    "moved": [
     "cloud.json",
     "loop:completed",
     "loop:last_verified_action",
+    "loop:owner_decisions",
     "loop:planner/lanes",
-    "loop:planner/outcomes"
+    "loop:queue",
+    "state.json"
    ],
-   "lanes_empty": {},
-   "stop": {
-    "run": "cse_014eaiSe9MVqP3wava7Mgggn",
-    "utc": "2027-01-01T21:16Z",
-    "day": "2027-01-01",
-    "open": {
-     "play": {
-      "basis": "needs-evidence",
-      "why": "Every worker play's next step waits for a Search Console read whose period ends after 27 Dec (Make reads weekly, next about 6 Jan), the 12 Jan answer-engine read, or reads dated 22-27 Jan; the launch payload is the same…"
-     },
-     "operator stock": {
-      "basis": "needs-evidence",
-      "why": "The stock covers 4 Jan and part of 5 Jan; adding volume to classes whose 4-5 Jan sends are not yet read at +2 and +7 days would scale an unmeasured audience. Unchanged since the 19:59Z statement."
-     },
-     "project discovery": {
-      "basis": "low-value",
-      "why": "I took search-demand today with a fresh results page: directories hold the local queries and the cluster is covered by PJ30/PJ34. The markets lens rests on the same reads and private-table rows, none of which has change…"
-     },
-     "planning": {
-      "basis": "needs-evidence",
-      "why": "Build, publish, demand and search were planned today (12:13Z-16:34Z) on the same Search Console read with +0; the only new data is a 12-hour window with 0 beacons. The next read with new evidence is the weekly Make read…"
-     },
-     "backlog discovery": {
-      "basis": "low-value",
-      "why": "The frontier is not due (0 open, 991 explored) and the fallback's sources are the same reads and files the earlier passes today used; a repeat pass would be redundant research the owner ruled out."
-     }
-    },
-    "constraint": {
-     "ten_times": "Ten times the local reach would take page-one presence for the Evanston choosing queries now held by paid directories, or ten times the measured Facebook resident-group arrivals; the first waits on the pages live since 26-30 Dec being crawled and measured, the second on posting volume that the owner and operator hold.",
-     "next_best": "Merge of package #629 (the owner's standing yes via the supervising session) and the weekly Search Console read about 6 Jan, which judges TOWN-PAGES, EASIER-LOCAL-SEARCHES and WHO-HELPS-CHOOSE.",
-     "worthwhile_when": "A Search Console read whose period ends after 27 Dec, a merge of #629, a family's request or reply, or the +2 day read of the 4 Jan operator sends."
-    }
+   "lanes_empty": {
+    "demand": "2027-01-02T00:02Z"
    },
-   "epoch": 72
+   "stop": null,
+   "epoch": 73
   }
  },
  "owner_decisions": [
