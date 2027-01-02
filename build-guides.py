@@ -30645,7 +30645,20 @@ GUIDES = [
                    '<a href="/guides/licensed-assisted-living-evanston-idph-list/">list '
                    "of the licensed assisted living establishments with an Evanston "
                    "address</a>, read from the state&rsquo;s lookup, shows what each "
-                   "record says. For a nursing home, Medicare&rsquo;s Care Compare "
+                   "record says. "
+                   # 1 Jan 2027 (ESCG worker ACQ-2109): one sentence and one link to the live
+                   # Evanston list's memory care section, in that list's own words (its section
+                   # read on main 1 Jan 2027). Search Console, 30 Nov-27 Dec: memory care
+                   # queries naming Evanston 154 showings, 0 clicks, positions 66 to 85.
+                   "On the State&rsquo;s records, an Alzheimer&rsquo;s Special Care "
+                   "Program is listed at three Evanston assisted living establishments "
+                   "and one Evanston nursing home (read 28 December 2026): this "
+                   "site&rsquo;s "
+                   '<a href="/senior-living-evanston/#memory-care">Evanston list shows '
+                   "the four side by side</a>, with what each record says. A place "
+                   "can also describe memory care without a program on its State "
+                   "record, so ask each place which license its memory care is under. "
+                   "For a nursing home, Medicare&rsquo;s Care Compare "
                    "is the place to compare health inspections, staffing and quality "
                    "measures. For a first call about dementia support, the Illinois "
                    "Department on Aging&rsquo;s Senior HelpLine is 1-800-252-8966."),
