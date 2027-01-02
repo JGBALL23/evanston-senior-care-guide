@@ -861,24 +861,6 @@
    "found_utc": "2027-01-02T05:16Z",
    "not_before_utc": "2027-01-03T14:00Z",
    "waiting_for": "The task says it comes after four-more-towns-20270102: that work is draft PR #635, not merged. Built now it would stack a second record-pages pull request on an unmerged one (both change tools/build_find_pages.mjs and the find pages). Resume when #635 is merged (check 5d of main), or cut from main if #635 is dropped."
-  },
-  {
-   "id": "ACQ-2120",
-   "task": "LIBRARY, VILLAGE AND TOWNSHIP RESOURCE DIRECTORIES THAT LIST SERVICES FOR OLDER ADULTS. Evanston Public Library keeps a public Community Organizations Directory with a Senior Services category (epl.org/community-organizations-directory/wpbdp_category/senior, read 2 Jan 2027): its entries include agencies, businesses and websites. For the towns on /help/ plus Niles, Park Ridge and Des Plaines: find each public directory or resource page of a library, village, township, park district or chamber that lists services for older adults or caregivers, and read its own page on how a listing is added and who qualifies. For each that can take a free public information site: one short request by email to the address the page itself gives (default line, no employment words, no compensation, nothing promised), stocked for Tuesday 5 January 2027, arrival note dir-<short name>. Skip any that take only nonprofits or residents' groups, or charge a fee, and record why. First check every organization against the contacts already made: an organization written to in the last 30 days gets no second message; note it for its next follow-up instead. No senior living community, hospital, rehabilitation provider or placement service.",
-   "workstream": "acquisition",
-   "lane": "distribution",
-   "source": "followup",
-   "key": "public-directories-20270102",
-   "priority": 3,
-   "status": "ready",
-   "evidence": "epl.org directory read 2 Jan 2027",
-   "expected_tour_acquisition_value": "Lasting links from pages families already use when they look for help, and better standing in search.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker",
-   "done_when": "the list of directories with each one's rule, and the requests in the stock for 5 January",
-   "found_utc": "2027-01-02T05:31Z"
   }
  ],
  "completed": [
@@ -54827,6 +54809,34 @@
    },
    "done_utc": "2027-01-02T13:06Z",
    "minutes": 9
+  },
+  {
+   "id": "ACQ-2120",
+   "task": "LIBRARY, VILLAGE AND TOWNSHIP RESOURCE DIRECTORIES THAT LIST SERVICES FOR OLDER ADULTS. Evanston Public Library keeps a public Community Organizations Directory with a Senior Services category (epl.org/community-organizations-directory/wpbdp_category/senior, read 2 Jan 2027): its entries include agencies, businesses and websites. For the towns on /help/ plus Niles, Park Ridge and Des Plaines: find each public directory or resource page of a library, village, township, park district or chamber that lists services for older adults or caregivers, and read its own page on how a listing is added and who qualifies. For each that can take a free public information site: one short request by email to the address the page itself gives (default line, no employment words, no compensation, nothing promised), stocked for Tuesday 5 January 2027, arrival note dir-<short name>. Skip any that take only nonprofits or residents' groups, or charge a fee, and record why. First check every organization against the contacts already made: an organization written to in the last 30 days gets no second message; note it for its next follow-up instead. No senior living community, hospital, rehabilitation provider or placement service.",
+   "workstream": "acquisition",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "public-directories-20270102",
+   "priority": 3,
+   "status": "done",
+   "evidence": "epl.org directory read 2 Jan 2027",
+   "expected_tour_acquisition_value": "Lasting links from pages families already use when they look for help, and better standing in search.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker",
+   "done_when": "the list of directories with each one's rule, and the requests in the stock for 5 January",
+   "found_utc": "2027-01-02T05:31Z",
+   "result": "Read 2 Jan 2027 (two reader agents, 15 pages opened, 20 towns: the 17 of /help/ plus Niles, Park Ridge, Des Plaines). The Evanston Public Library Community Organizations Directory and its Senior category answer 404 today (curl and WebFetch; also 404 on 12 and 29 Dec), so the task's premise does not hold. No library, village, township, park district or chamber page read publishes a way to add or suggest a listing. Pages that list older-adult resources: City of Evanston Levy Senior Resources (providers only), Glenview PL Community Resources (non-profits; suggestion form has a CAPTCHA), Lincolnwood PL Community Resources (no address), Village of Lincolnwood Social Service Resources, Northbrook Resource Directory (businesses listed; phone only), Des Plaines Human Services guide PDF and Des Plaines PL Social Services, Morton Grove Family and Senior Services, Winnetka-Northfield PL Community Resources, Highland Park Dementia Friendly page, Moraine Township services, Lake Forest Dickinson Hall. pool-check: all 12 domains already written to, in the stock, dropped or screened; none new. Requests stocked for 5 Jan: 0. Not read (403/404/script): Glencoe Community Organizations, Deerfield PL community resources, Lake Forest Library accessibility resources, Park Ridge library and park district.",
+   "verdicts": "DROP for a first request at every page read: no listing route, providers-only lists, or the domain already written to (one organisation, one first email). WATCH: Village of Glencoe Community Organizations page (403 to automated reading) - listed for the operator's browser.",
+   "sources": "cityofevanston.org levy senior_resources; glenviewpl.org/community-resources; lincolnwoodlibrary.org/community-resources; lincolnwoodil.org/464; northbrook.il.us/ResourceDirectory; desplainesil.gov 2026 community resource guide; dppl.org/social-services; mortongroveil.org family-and-senior-services; wnpld.org/community-resources; cityhpil.com dementia friendly; morainetownship.org/services; cityoflakeforest.com dickinson_hall; epl.org directory (404)",
+   "lesson": "Town and library resource pages near Evanston are short lists chosen by staff with no submission route, and every one of their domains has already had our first email: a listing there comes through an existing relationship (a follow-up that brings them a line to check), not a listing request.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ACQ-2120"
+   },
+   "done_utc": "2027-01-02T13:14Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -54837,7 +54847,7 @@
   "picked": "ACQ-2118 done (PR #635); ACQ-2121 done (PR #636); ACQ-2122 done (verification); ACQ-2119 waiting_on_data (after #635 merge)",
   "why": "Worked: draft PR #635 adds 7 licensed places in Des Plaines, Niles, Norridge and Park Ridge (read twice) and 21 towns to /help/; PR #636 local links, reader-verified; stopped: context-full; resume: package cut 14:00Z"
  },
- "last_verified_action": "ACQ-2122 done 2027-01-02T13:06Z: Independent reader (agent in this session) checked the four link sentences of PR #636 (commit 89fe328): two passed; two scope defects (adult day offered for ev…",
+ "last_verified_action": "ACQ-2120 done 2027-01-02T13:14Z: Read 2 Jan 2027 (two reader agents, 15 pages opened, 20 towns: the 17 of /help/ plus Niles, Park Ridge, Des Plaines). The Evanston Public Library Community Org…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -55973,9 +55983,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2XvufeTmPwnUPzYH",
-   "utc": "2027-01-02T13:08Z",
+   "utc": "2027-01-02T13:14Z",
    "since_utc": "2027-01-02T13:08Z",
-   "stock_ready_start": 168
+   "stock_ready_start": 168,
+   "productive_min": 6,
+   "deliverables": [
+    "verdict:ACQ-2120"
+   ],
+   "time_s": {
+    "tasks": 402,
+    "stock: nothing found": 6
+   },
+   "mark_utc": "2027-01-02T13:14:48Z"
   },
   "monitor": {
    "last_utc": "2027-01-02T07:59Z"
@@ -94263,14 +94282,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-13T20:55Z",
-     "run": "cse_014eaiSduRMBNr9Xb8GWFbma",
-     "class": "home modification",
-     "added": 1,
-     "ready": 258,
-     "note": "1 email for Thu 17 Dec (em-1217hm1, ADA Home Pros; route b; one question, names home-care-or-assisted-living-illinois); about 12 businesses read: Delta Remodels already in stock, the rest gmail-only, franchises, out of area or unreadable"
-    },
-    {
      "utc": "2026-12-13T20:57Z",
      "run": "cse_014eaiSduRMBNr9Xb8GWFbma",
      "class": "retiree and older adults' club",
@@ -94938,6 +94949,15 @@
      "added": 4,
      "ready": 168,
      "note": "4 follow-ups (experiment NORTH-SIDE-HELP: a State representative's office, two congregation programmes, an older men's club, Rogers Park to Lincoln Square) for Tue 5 Jan 14:30Z, pointing to /help/ and saying Chicago places are not listed; WEAR, Rep. Huynh's office (a person answered 11 Dec, unrecor…"
+    },
+    {
+     "utc": "2027-01-02T13:14Z",
+     "run": "cse_014eaiSc2XvufeTmPwnUPzYH",
+     "class": "public resource directory",
+     "added": 0,
+     "empty": true,
+     "ready": 168,
+     "note": "ACQ-2120: 15 pages in 20 towns read 2 Jan 2027; no listing route on any; all 12 domains already contacted or screened; 0 items"
     }
    ],
    "rest_max_hours": 3,
@@ -97010,6 +97030,12 @@
      "used_up_utc": "2026-12-28T17:05Z",
      "tries": 1,
      "note": "Read for the two property-tax pages live since 28 Dec (#585: senior exemption after a parent died; tax deferral on a move): the assessors of Niles, New Trier, Northfield and Maine townships are on township domains already written to (Niles…"
+    },
+    "public-resource-directory": {
+     "class": "public resource directory",
+     "used_up_utc": "2027-01-02T13:14Z",
+     "tries": 1,
+     "note": "ACQ-2120: 15 pages in 20 towns read 2 Jan 2027; no listing route on any; all 12 domains already contacted or screened; 0 items"
     }
    },
    "days_ahead_was": 5,
