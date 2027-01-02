@@ -315,6 +315,25 @@ check("due by the end of the next working day, weekends and holidays skipped", F
     const none = A.note(T, { care: "memory", towns: ["Bannockburn"], when: "soon", budget: "u5", pay: ["medicaid"], followUp: false }, day);
     check("no place in the towns chosen: the page's summary names the other towns itself", none.summary.some((x) => /other towns this guide covers: [A-Z]/.test(x)) && !none.summary.some((x) => /attached|list below names/.test(x)), none.summary.join(" "));
   }
+  /* ---- ACQ-2116 (2 Jan 2027): the note's subject names only chosen towns with a match; the sentence about the
+     attachment names a chosen town with none. Every pair of towns, both kinds of care. ---- */
+  {
+    let pn = 0, pBad = [];
+    for (const care of ["assisted", "memory"]) for (let i = 0; i < A.TOWNS.length; i++) for (let j = i + 1; j < A.TOWNS.length; j++) {
+      const towns = [A.TOWNS[i], A.TOWNS[j]], req = { care, towns, when: "soon", budget: "5to7", pay: ["own"], followUp: false }, id = care + "/" + towns.join("+");
+      let b; try { b = A.note(T, req, day); } catch (e) { pBad.push("build " + id + " " + e.message); continue; }
+      pn++;
+      const have = towns.filter((t) => T.some((p) => p.town === t && b.listed.some((x) => x.name === p.name))), none = towns.filter((t) => !have.includes(t));
+      if (JSON.stringify([...b.placeTowns].sort()) !== JSON.stringify([...have].sort())) pBad.push("placeTowns " + id);
+      if (!b.listed.length) continue;
+      for (const t of none) if (b.subject.includes(t)) pBad.push("subject names a town with none " + id + ": " + b.subject);
+      for (const t of have) if (!b.subject.includes(t)) pBad.push("subject leaves out a town with a match " + id + ": " + b.subject);
+      if (none.length && !b.lead.includes("; none is in " + none[0] + ".")) pBad.push("the attachment sentence does not say which town has none " + id);
+      if (!none.length && /; none is in /.test(b.lead)) pBad.push("says none where every town has one " + id);
+      if (b.leadWords < A.NOTE_WORDS.min || b.leadWords > A.NOTE_WORDS.max) pBad.push("words " + b.leadWords + " " + id);
+    }
+    check("every pair of towns, assisted and memory care: the subject names only towns with a match, the note names the town with none", pn === A.TOWNS.length * (A.TOWNS.length - 1) && pBad.length === 0, pn + " built; " + pBad.slice(0, 3).join(" | "));
+  }
   /* ---- ACQ-2066 (30 Dec 2026): the finding names what it counts; the later message inside the note's limits ---- */
   {
     let fn = 0, fBad = [], namedSeen = 0, withheld = 0;
