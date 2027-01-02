@@ -325,9 +325,9 @@
    },
    "status": "waiting_on_data",
    "found_utc": "2026-12-19T18:32Z",
-   "not_before_utc": "2027-01-02T15:00Z",
+   "not_before_utc": "2027-01-05T15:00Z",
    "waiting_for": "IDPH's one-page flyer under P.A. 104-0666 (its verification method decides the page). Read 22 Dec 2026 (ops/research/home-care-directory-freshness-2026-12-22.md): no flyer on IDPH's home services page or FAQ; the IDPH-linked directory (data.illinois.gov 9miz-pbzm) was refreshed 16 Nov 2026, 1,244 rows, 291 with a lapsed expiry date; 159 agencies in Evanston and 15 nearby towns, 129 unexpired. The list half is usable only with a verify-with-IDPH caveat. Re-check the IDPH page on or after 1 Jan 2027.",
-   "note": "19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): checked the three official routes; nothing built.",
+   "note": "2 Jan 2027 13:5xZ (cse_014eaiSc2XvufeTmPwnUPzYH): Act in force since 1 Jan 2027; web search (IDPH, the Act, HB4612 bill status) finds the Act text and a trade-association summary but no published IDPH flyer. Recheck 5 Jan. Earlier: 19 Dec (cse_014eaiSePdF7ueLrr3eM1J2G): checked the three official routes; nothing built.",
    "progress": "19 Dec 2026 ~19:55Z (cse_014eaiSdJAYRtxnNGx6mSwYp): rechecked. IDPH home-health, home-services and placement pages show no flyer and no license-verification text; data.illinois.gov home health (snippet: as of April 2024) and home services (October 2024) directories carry no 2026 date; ilga.gov answered 403, so the Act text was not re-read. Blocker unchanged.",
    "note_recheck": "1 Jan 2027 14:5xZ, cse_014eaiSedywBcnUaRJHtTm9w: the Act is in force today; IDPH's home services page and its FAQ (curl, both 200) carry no flyer and no mention of the referral rule; web search finds only the Act text (ilga.gov 104-0666) and a trade newsletter. Flyer not yet published. Postponed 24 hours."
   },
@@ -522,12 +522,12 @@
    "done_when": "The checks print no line 'to put right', and a daily row carries own_checks and tags_active.",
    "status": "waiting_on_data",
    "found_utc": "2026-12-26T18:00Z",
-   "not_before_utc": "2027-01-02T15:00Z",
+   "not_before_utc": "2027-01-03T15:00Z",
    "waiting_for": "The next monitoring pass (due 20:28Z): it writes own_checks and tags_active into the daily row and runs tagrecord.py --fold after the night watch closes a day. Parts (1) marking our own live checks, (3) the tue-gvnb-1222 record, (4) the Search Console read and (6) are the supervising session's; this session opened no live page in a browser (curl only), so it added no own checks.",
    "audit_note_steps": "26 Dec 2026 19:09Z (audit session): read day by day, none of the 6 tour-form views on file can be tied to a family (ops/research/after-the-audit-2026-12-26.md). So that the next ones can be: tagrecord.py --row DAY --steps '{\"tour_form_views\": {\"<tag or search|facebook|direct|other>\": n}, \"assessment_starts\": {...}, \"checklist_opens\": {...}}' writes each step with the link it came by (the s= token of the beacon; a count per link, no visitor). The scorecard's line B then counts the steps that came by search, a post, a listed link, a sheet or a family link. If the host's totals do not give the step beacons by their token, say so here and the line stays as it is.",
    "progress": "26 Dec 20:3xZ (cse_014eaiSdSdnqdiTm28JV2Z7W, monitor pass): (1) and (2) are in place for the row of 2026-12-26: own_checks 0 and tags_active written with tagrecord.py --row, ledger folded; a full beacon set from user agent 'ESCG-live-check' (15:00Z hour) was left out of the steps by name. metrics_check.py now prints 2 lines 'to put right', neither of them (1) or (2): family-tag-no-date (sheet-evanston has 2 landings and no public_from in ops/tag_ledger.json; no record of ours says when that sheet's link went public: the session that made the sheet, or the supervising session, writes it) and post-says-two-things (fb-wnk-1213 reads pending and visible in ops/state.json: the operator's next Facebook pass settles it). Both need a fact this worker cannot see. Recheck at the next monitor pass.",
    "supervising_session_note": "2026-12-27T09:54Z, the supervising session, daily check of 27 Dec: this session's requests to the live site carry the user agent ESCG-live-check and a page it opens in a browser carries ?ref=test-do-not-count; the tag ledger is folded in this commit; the count toward the form reviews says 'up to'. Left of this task: the Search Console read due 30 Dec, entered with both lists and their period.",
-   "note": "30 Dec 14:42Z, cse_014eaiSbMzB7hsGdb8YoEXYz: recheck; the Search Console read due about 30 Dec has not arrived (the payload's read is still that of 23 Dec, whose query list ends at 'pcafc', the old 500-row cut). Postponed 24 hours. Earlier: ",
+   "note": "2 Jan 2027 13:5xZ (cse_014eaiSc2XvufeTmPwnUPzYH): metrics_check.py: 0 errors, 8 to put right. own-checks: 6 daily rows since 24 Dec carry no own_checks (the monitoring pass writes it with tagrecord.py --row DAY --own-checks N). search-period: the Search Console total of 2 Jan 02:45Z covers 28 days to 31 Dec while the page and search lists still cover 30 Nov-27 Dec: both lists and the total need one sitting (the supervising session reads Search Console). Neither is mine to write outside a monitoring pass. Recheck after the next monitoring pass and the next Search Console read. Earlier: 30 Dec 14:42Z, cse_014eaiSbMzB7hsGdb8YoEXYz: recheck; the Search Console read due about 30 Dec has not arrived (the payload's read is still that of 23 Dec, whose query list ends at 'pcafc', the old 500-row cut). Postponed 24 hours. Earlier: ",
    "note_recheck": "31 Dec 2026 14:4xZ, cse_014eaiScZaxpArUsdtkN1BRw: the read of 30 Dec 18:41Z is in hand (routine payload, period 2026-11-30..2026-12-27) and its query list runs a to z, so (7) is confirmed: the 5,000-row request reached past the old cut at n. Done now: both lists in scoreboard carry that period (search-period cleared); 10 clicked pages missing from search_console_pages added from the payload, the list now sums to the total's 45 (search-total cleared); tagrecord.py --fold run, 7 landing days folded into ops/tag_ledger.json (ledger-behind cleared). Checks now: 0 errors, 4 to put right (own-checks rows: the monitoring pass writes them; in_source for the searches list; totals.referral_emails_sent 627 vs 658 in the record; the decision re-read 'checklist-and-six-questions-lead'). Postponed 24 hours for the rest.",
    "note_recheck2": "1 Jan 2027 14:5xZ, cse_014eaiSedywBcnUaRJHtTm9w: in_source written for the searches list from the Make read of 30 Dec (229 searches, 2,164 showings, 1 click; the read itself keeps only searches with 3+ showings): search-list-partial cleared. tagrecord.py --fold: 3 landing days folded (ledger-behind cleared). metrics_check now: 0 errors, 4 to put right: own-checks rows (the monitoring pass writes them), outreach-total 73 vs 78 (scoreboard total vs record), a closing line of an earlier session (622 vs 7 stocked), the decision re-read 'checklist-and-six-questions-lead'. Postponed 24 hours for the rest."
   },
@@ -653,7 +653,7 @@
    "key": "help-arbor-license-reread-20261230",
    "priority": 2,
    "status": "waiting_on_data",
-   "not_before_utc": "2027-01-02T14:00Z",
+   "not_before_utc": "2027-01-04T14:00Z",
    "evidence": "Release check ACQ-1957 (ops/reviews/family-help-581.md, note 4): State's lookup read 28 Dec 2026, both blocks end 29 Dec 2026, no newer block.",
    "expected_tour_acquisition_value": "Keeps the two entries' license lines current in the answers families get from /help/ between 30 Dec and the general re-read from 18 Jan (ACQ-1960).",
    "impact": 3,
@@ -662,7 +662,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "both entries carry the license block the State shows on the day read, read by two, suites pass, commit named in the result",
    "found_utc": "2026-12-28T16:34Z",
-   "note": "Read early by cse_014eaiSdJkGWoqiQW7mWGJNM on 30 Dec 2026 01:56Z to 02:0xZ (headless browser, typeahead option): Arbor Terrace Glenview (license 3001384) and Arbor Terrace Highland Park (license 3001389) both still show only Probationary 09/01/2026 to 12/29/2026, facility Active; no newer block. Nothing to enter yet: the entries already tell a family to ask for the license that applies now. Read again from 14:00Z as set (also ACQ-2047, done: Glenview page holds).",
+   "note": "Read 2 Jan 2027 13:3xZ (cse_014eaiSc2XvufeTmPwnUPzYH; headless browser, typeahead option, License Information tab of llcs.dph.illinois.gov facility lookup): Arbor Terrace Glenview (license 3001384) and Arbor Terrace Highland Park (license 3001389) still show only Probationary, effective 09/01/2026, expiration 12/29/2026; both facilities Active; no newer block. Nothing to enter: the entries already tell a family to ask for the license that applies now. Read again with ACQ-2049 on 4 Jan. Earlier: Read early by cse_014eaiSdJkGWoqiQW7mWGJNM on 30 Dec 2026 01:56Z to 02:0xZ (headless browser, typeahead option): Arbor Terrace Glenview (license 3001384) and Arbor Terrace Highland Park (license 3001389) both still show only Probationary 09/01/2026 to 12/29/2026, facility Active; no newer block. Nothing to enter yet: the entries already tell a family to ask for the license that applies now. Read again from 14:00Z as set (also ACQ-2047, done: Glenview page holds).",
    "note_recheck": "30 Dec 2026 14:1xZ (cse_014eaiSdgTk1eUmHKMGfXJRK): the State's lookup, License Information tab, read in a headless browser for both places: each still shows one block only, Probationary, effective 09/01/2026, expiration 12/29/2026, facility status Active. Identical to data/help-places.json and data/town-records.json (read 28 Dec), so nothing to enter yet; the pages already tell a family to ask for the license that applies now. Postponement 1 of the keep rule: read again on or after 31 Dec 14:00Z.",
    "note_recheck2": "31 Dec 2026 14:3xZ (cse_014eaiScZaxpArUsdtkN1BRw): the State's lookup read in a headless browser (typeahead, License Information tab): Arbor Terrace Glenview 3001384 and Arbor Terrace Highland Park 3001389 each still show one block only, Probationary, effective 09/01/2026, expiration 12/29/2026, facility Active. Same as data/help-places.json, nothing to enter; the entries already tell a family to ask for the license that applies now. Postponement 2 of the keep rule: read again on or after 1 Jan 14:00Z; at a third postponement it becomes a lettered line (late: the State's posting of a new block; only the State can supply it).",
    "note_recheck3": "1 Jan 2027 14:2xZ (cse_014eaiScFV3FNtSVFf5ZvEoJ): the State's lookup read in a headless browser (typeahead, License Information tab). Arbor Terrace Glenview 3001384 and Arbor Terrace Highland Park 3001389 each still show one block only: Probationary, effective 09/01/2026, expiration 12/29/2026, facility Active. This matches data/help-places.json, so there is nothing to enter, and the entries already tell a family to ask for the license that applies now. Postponement 3. No lettered line was added: only the State can supply a new block, so there is nothing for Joseph to decide (DAILY PACKAGE: a decision only when it unblocks work worth more than his minute). Read again on or after 2 Jan 14:00Z; ACQ-1960 re-reads everything from 18 Jan."
@@ -56006,7 +56006,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2XvufeTmPwnUPzYH",
-   "utc": "2027-01-02T13:42Z",
+   "utc": "2027-01-02T13:43Z",
    "since_utc": "2027-01-02T13:08Z",
    "stock_ready_start": 168,
    "productive_min": 8,
@@ -56015,11 +56015,11 @@
     "pr:637"
    ],
    "time_s": {
-    "tasks": 1533,
+    "tasks": 1581,
     "stock: nothing found": 6,
     "planning": 538
    },
-   "mark_utc": "2027-01-02T13:42:37Z",
+   "mark_utc": "2027-01-02T13:43:25Z",
    "current": {
     "what": "ACQ-2123",
     "since_utc": "2027-01-02T13:40Z"
